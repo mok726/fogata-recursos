@@ -28,6 +28,7 @@ responsible:
   - Docente o Scouter
 prep_time: "10 min"
 participants: "6-30"
+participants_detail: "Toda la Colonia o la Manada, y después grupos chicos"
 location: "Interior o exterior"
 space_required: ""
 sdgs:

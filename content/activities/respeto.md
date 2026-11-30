@@ -33,6 +33,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "8-30"
+participants_detail: "Por momentos, en equipos de 4 a 6"
 location: "Interior o exterior"
 space_required: ""
 sdgs:

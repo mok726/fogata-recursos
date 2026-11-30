@@ -38,6 +38,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min (armar los rincones)"
 participants: "1-10"
+participants_detail: "En grupos chicos o de a uno"
 location: "Interior o exterior"
 space_required: ""
 

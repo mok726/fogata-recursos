@@ -38,6 +38,7 @@ responsible:
   - Docente o Scouter
 prep_time: "1 hora (preparar sobres y recorrido)"
 participants: "8-30"
+participants_detail: "Por seisenas o patrullas"
 location: "Interior o exterior"
 space_required: ""
 

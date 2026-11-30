@@ -32,6 +32,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "7-30"
+participants_detail: "En grupos de hasta 10 (Castores y Manada) o de unas 7 (Scouts y Caminantes), cada uno con un dirigente"
 location: "Interior o exterior"
 space_required: ""
 sdgs:

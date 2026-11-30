@@ -28,6 +28,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-30"
+participants_detail: "Toda la Unidad"
 location: "Exterior"
 location_detail: "Lejos de toda luz artificial"
 space_required: ""

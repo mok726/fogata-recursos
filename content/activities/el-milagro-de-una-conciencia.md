@@ -39,6 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min (preparar los textos)"
 participants: "15-40"
+participants_detail: "Por patrullas, mínimo 15"
 location: "Interior y exterior"
 space_required: ""
 

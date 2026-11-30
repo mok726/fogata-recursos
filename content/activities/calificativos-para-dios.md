@@ -27,6 +27,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
+participants_detail: "Comunidad o grupo de adultos"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
