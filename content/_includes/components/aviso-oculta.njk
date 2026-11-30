@@ -1,0 +1,52 @@
+{# Aviso de ficha oculta (front matter `estado: oculta`, ver lib/estado.js).
+   Se usa en la ficha y en su versión imprimible. Estilos propios para que
+   funcione igual en las dos y no dependa de otras hojas. #}
+<style>
+.aviso-oculta {
+  margin: 0 0 1.25rem;
+  padding: 1.1rem 1.25rem 1.1rem 1.25rem;
+  border: 4px solid #b00020;
+  border-radius: 10px;
+  background: #fff4f4;
+  color: #3a0008;
+  box-shadow: 0 0 0 4px #ffd400;
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.45;
+}
+.aviso-oculta-titulo {
+  display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+  margin: 0 0 .5rem; font-size: 1.45rem; font-weight: 800;
+  letter-spacing: .02em; text-transform: uppercase; color: #b00020;
+}
+.aviso-oculta-titulo .material-symbols-outlined { font-size: 2rem; }
+.aviso-oculta p { margin: .35rem 0 0; font-size: 1rem; }
+.aviso-oculta strong { color: #b00020; }
+.aviso-oculta-cinta {
+  position: fixed; z-index: 9999; right: 0; bottom: 0;
+  padding: .45rem 1rem; border-top-left-radius: 8px;
+  background: repeating-linear-gradient(-45deg, #b00020 0 14px, #8a0019 14px 28px);
+  color: #fff; font: 800 .95rem/1.2 Inter, system-ui, sans-serif;
+  letter-spacing: .06em; text-transform: uppercase;
+  box-shadow: 0 0 0 3px #ffd400; pointer-events: none;
+}
+@media print {
+  .aviso-oculta { box-shadow: none; background: #fff; }
+  .aviso-oculta-cinta { display: none; }
+}
+@media (prefers-color-scheme: dark) {
+  .aviso-oculta { background: #2a0006; color: #ffe9ec; }
+  .aviso-oculta-titulo, .aviso-oculta strong { color: #ff8a9a; }
+}
+</style>
+<div class="aviso-oculta" role="alert" data-pagefind-ignore="all">
+  <p class="aviso-oculta-titulo">
+    <span class="material-symbols-outlined" aria-hidden="true">visibility_off</span>
+    No publicada · Ficha en revisión
+  </p>
+  <p><strong>Esta actividad NO forma parte del sitio.</strong> No aparece en los listados, las insignias ni el buscador, y los buscadores de internet no la indexan. Sólo se puede ver con este enlace directo.</p>
+  {% if license and license.pending %}
+  <p><strong>Motivo:</strong> esperando el permiso del titular de los derechos para publicarla.</p>
+  {% endif %}
+  <p>El contenido puede cambiar o no publicarse nunca. Por favor, no compartas este enlace.</p>
+</div>
+<div class="aviso-oculta-cinta" aria-hidden="true">No publicada</div>

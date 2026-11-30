@@ -29,6 +29,12 @@ const fs = require("fs");
 
 const path = require("path");
 
+// Fichas ocultas (front matter `estado: oculta`): ver lib/estado.js.
+const { esOculta } = require("./lib/estado.js");
+const fichasPublicadas = api =>
+  api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => !esOculta(item.data));
+
 
 module.exports = function(eleventyConfig) {
 
@@ -62,13 +68,24 @@ module.exports = function(eleventyConfig) {
     "activities",
     function(collectionApi) {
 
-      return collectionApi
-        .getFilteredByGlob(
-          "content/activities/*.md"
-        );
+      return fichasPublicadas(collectionApi);
 
     }
   );
+
+// Todas las fichas, ocultas incluidas: versión imprimible y
+// «ficha actual» en la plantilla.
+eleventyConfig.addCollection("activitiesConOcultas", api =>
+  api.getFilteredByGlob("content/activities/*.md")
+);
+
+// Fichas ocultas por título (lista en /pendientes/ y contador
+// de «en espera de permiso»).
+eleventyConfig.addCollection("activitiesOcultas", api =>
+  api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => esOculta(item.data))
+    .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"))
+);
 
 eleventyConfig.addPassthroughCopy("js");
 
@@ -77,10 +94,7 @@ eleventyConfig.addCollection(
   "activitiesSorted",
   function(collectionApi) {
 
-    return collectionApi
-      .getFilteredByGlob(
-        "content/activities/*.md"
-      )
+    return fichasPublicadas(collectionApi)
       .sort((a, b) => {
 
         const titleA =
@@ -177,10 +191,7 @@ eleventyConfig.addCollection(
         item.inputPath.replace(/^\.\//, "")
       ] || "";
 
-    return collectionApi
-      .getFilteredByGlob(
-        "content/activities/*.md"
-      )
+    return fichasPublicadas(collectionApi)
       .sort((a, b) =>
         added(b).localeCompare(added(a)) ||
         (a.data.title || "").localeCompare(
@@ -204,8 +215,7 @@ eleventyConfig.addCollection(
   "activitiesDaily",
   function(collectionApi) {
 
-    const conImagen = collectionApi
-      .getFilteredByGlob("content/activities/*.md")
+    const conImagen = fichasPublicadas(collectionApi)
       .filter(item =>
         item.data.image &&
         fs.existsSync(path.join(__dirname, item.data.image))
@@ -296,10 +306,7 @@ eleventyConfig.addCollection(
   "activitiesByCode",
   function(collectionApi) {
 
-    return collectionApi
-      .getFilteredByGlob(
-        "content/activities/*.md"
-      )
+    return fichasPublicadas(collectionApi)
       .sort((a, b) => {
 
         const codeA = primaryCode(a.data.activity_code);
@@ -354,7 +361,8 @@ eleventyConfig.addCollection(
     /^\/css\//,
     /^\/feedback\//,
     /^\/404\.html$/,
-    /^\/pendientes\//
+    /^\/pendientes\//,
+    /^\/revision\//
   ];
 
   // Página interna de cosas a arreglar (/pendientes/).
