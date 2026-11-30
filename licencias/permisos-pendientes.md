@@ -34,7 +34,7 @@ Emails a la FAO, la OMMS, Solafrica y Scouts de Argentina enviados el 26/10/2026
 | Scouts de Argentina (Mundo Mejor) | 10 | publicar | 26/10/2026 |
 | Scouts de Argentina + OMMS (Go Solar; Solafrica ya autorizó) | 13 | publicar (`permiso-parcial`) | 26/10/2026 |
 
-Las fichas de terceros de ASDE, Les Scouts, Setem, Hegoa, AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) están en PRs en espera y no se publicaron todavía.
+Las fichas de terceros de ASDE, Setem, Hegoa, AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) están en PRs en espera y no se publicaron todavía.
 
 2026-11-24: se verificó en openknowledge.fao.org la licencia de Polinizadores (2021, CC BY-NC-SA 3.0 IGO), Reducción del Riesgo de Desastres (EN 2020 y ES 2022, CC BY-NC-SA 3.0 IGO) y Ciudades Verdes (2025, CC BY 4.0). Sus 113 fichas dejaron de figurar con permiso pendiente. Las 20 fichas del Cuaderno de Trabajo Solar 2022 de Solafrica quedaron sin `status`, porque no les falta ningún permiso.
 
@@ -92,6 +92,14 @@ Esto cubre a Solafrica. Siguen pendientes:
 - **Fichas alcanzadas:** «Noticias Volantes» (`manosunidas-E01`), que *Repensar el mundo* (ASDE, 2003) toma de los materiales educativos de Manos Unidas. Colección `manosunidas` creada el 18/11/2026; el resto de las fichas se suma más adelante.
 - **Fuera del permiso:** obras de otros autores que el material de Manos Unidas usa (por ejemplo, el relato «Un pequeño país», de Natalie Kuperman). Se citan, no se copian.
 - Las fichas muestran «© Manos Unidas – Publicación autorizada por Manos Unidas» y «Autorizado: Manos Unidas (18/11/2026)».
+
+## 6. Les Scouts ASBL (Bélgica): fichas Sens'Action. **AUTORIZADO el 30/11/2026**
+
+- **Permiso:** Les Scouts ASBL (departamento de Comunicación) autorizó, el 30/11/2026, el uso de las fichas Sens'Action producidas por Les Scouts ASBL, con las condiciones del pedido: traducción y adaptación al español con notas para educadores y el texto en el idioma original, licencia CC BY-NC-SA 4.0, crédito a Les Scouts y enlace a www.lesscouts.be. Crédito: «Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso.»
+- **Versión actual:** https://partage.lesscouts.be/fr/activites/sensaction/tous/tous (catálogo Sens'Action, en francés).
+- **Compromiso:** mandarles la versión final una vez traducida y publicada.
+- **Fichas alcanzadas:** las 7 de «Aprendiendo a ser II» (ASDE, 2011) que vienen de las Fiches Sensaction 2006: Ser Humano, Los Resortes del Placer, Un Tótem para Dios, El Milagro de una Conciencia, Hablemos de la Muerte, Mi Avatar y Rincones Sobre la Muerte.
+- **Fuera del permiso:** las actividades del catálogo subidas por particulares (no por Les Scouts ASBL) y las obras de otros autores que citan las fichas (por ejemplo, el texto de Saint-Exupéry). Se citan, no se copian.
 
 ## The Scout Association (UK): Wolf Cub's Handbook 1938 (agregado el 2026-11-01)
 - Motivo: es dominio público en AR y UK (B-P murió en 1941), pero en EE. UU. está protegido hasta 2033 por la URAA, y el sitio está alojado en GitHub (EE. UU.).

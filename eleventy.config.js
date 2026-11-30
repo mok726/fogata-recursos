@@ -273,6 +273,15 @@ eleventyConfig.addFilter("fechaAlta", function(inputPath) {
 
 
 
+// activity_code puede ser un texto o una lista de códigos
+// (una actividad que es propia de dos insignias). El primero
+// es el principal.
+const activityCodes = (code) =>
+  (Array.isArray(code) ? code : [code])
+    .filter(Boolean)
+    .map(c => String(c));
+const primaryCode = (code) => activityCodes(code)[0] || "";
+
 // Orden por activity_code.
 // Usada únicamente por badge-page.njk para que las
 // actividades aparezcan siguiendo el orden oficial
@@ -288,8 +297,8 @@ eleventyConfig.addCollection(
       )
       .sort((a, b) => {
 
-        const codeA = a.data.activity_code || "";
-        const codeB = b.data.activity_code || "";
+        const codeA = primaryCode(a.data.activity_code);
+        const codeB = primaryCode(b.data.activity_code);
 
         return codeA.localeCompare(
           codeB,
@@ -1171,8 +1180,17 @@ if (!belongsToBadge) {
 
 
 
+const codes =
+  activityCodes(clone.data.activity_code);
+
+// Si la actividad tiene un código de ESTA insignia, se usa ese;
+// si no, el principal.
 const code =
-  clone.data.activity_code || "";
+  codes.find(c =>
+    c.split("-")[0].toLowerCase() === badge.id.toLowerCase()
+  ) || codes[0] || "";
+
+clone.data.activity_code = code;
 
 const parts =
   code.split("-");
@@ -1293,10 +1311,10 @@ else {
       list.sort((a,b)=>{
 
         const ca =
-          a.data.activity_code || "";
+          primaryCode(a.data.activity_code);
 
         const cb =
-          b.data.activity_code || "";
+          primaryCode(b.data.activity_code);
 
         return ca.localeCompare(
           cb,
@@ -1406,7 +1424,7 @@ else {
         list(data.category).join(" "),
         list(data.tags).join(" ").replace(/-/g, " "),
         list(data.skills).join(" "),
-        data.activity_code,
+        activityCodes(data.activity_code).join(" "),
         badgeNames.join(" "),
         ageNames.join(" "),
         list(data.sdgs).map(n => "ods" + n).join(" "),
@@ -1717,7 +1735,7 @@ else {
           const id = String(entry.id);
           const org = String((entry.attribution && entry.attribution.organization) || "");
           if (PROPIAS.includes(id)) return PROPIAS.indexOf(id) / 10;
-          if (id.startsWith("asde") || id === "manosunidas") return 1;
+          if (id.startsWith("asde") || id === "manosunidas" || id === "sensaction") return 1;
           if (/OMMS|WOSM/.test(org) || id === "gosolar" || id === "mundomejor") return 3;
           if (/FAO|YUNGA/.test(org)) return 2;
           if (/WAGGGS|AMGS/.test(org)) return 4;
