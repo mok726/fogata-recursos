@@ -218,7 +218,7 @@ Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 
 Charlen un momento: ¿qué placeres descubrieron? ¿Hay algo que les guste y que no se habían dado cuenta de que lo disfrutaban? Y, sobre todo, ¡cumplan lo que planearon!
 
 ## Notas para el educador
-- **Los sobres de Castores y Manada:** en el original vienen en dos anexos de la ficha (situaciones y preguntas). Si no los tienen, sirven los once sobres de la versión de 2006, [Los Resortes del Placer](../los-resortes-del-placer/).
+- **Los sobres de Castores y Manada:** en el original vienen en dos anexos de la ficha (situaciones y preguntas). Si no los tienen, sirven los once sobres de la versión de 2006, [Los Resortes del Placer](/activities/los-resortes-del-placer/).
 - **Golosinas:** pregunten antes por alergias o restricciones alimentarias. Las pelotitas de cotillón o fichas sirven igual.
 - **Situaciones familiares:** si en el grupo hay chicos con situaciones familiares difíciles, elijan con cuidado las situaciones de los sobres y las preguntas de «familia o amigos».
 - **Adaptaciones:** cambiamos los euros por «una buena suma de plata» y los Chokotoff (un caramelo belga) por caramelos. Emmett Brown es el científico de «Volver al futuro»; si no lo conocen, cualquier nombre sirve.
