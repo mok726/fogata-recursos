@@ -39,7 +39,7 @@
           <span>{{ site.name }}</span>
         </div>
         <div class="ph-ficha">
-          {% if d.activity_code %}<span>{{ d.activity_code }}</span>{% endif %}
+          {% if d.activity_code %}<span>{% if d.activity_code is string %}{{ d.activity_code }}{% else %}{{ d.activity_code | join(" · ") }}{% endif %}</span>{% endif %}
           {% if d.version %}<span>v{% if d.version | isDraft %} borrador{% else %}{{ d.version }}{% endif %}</span>{% endif %}
         </div>
       </header>

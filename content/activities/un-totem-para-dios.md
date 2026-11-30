@@ -47,8 +47,11 @@ sdgs:
 
 # ========== INSIGNIAS / CÓDIGO ==========
 activity_badges:
+  - sensaction
   - asdeaprendiendo
-activity_code: "asdeaprendiendo-C03"
+activity_code:
+  - "sensaction-A02"
+  - "asdeaprendiendo-C03"
 required: false
 required_for: []
 required_comment: ""
