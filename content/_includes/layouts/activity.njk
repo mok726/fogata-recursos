@@ -172,6 +172,7 @@ async function shareActivity() {
     <div class="label">Cantidad de participantes</div>
     <div class="value">
       {{ participants or "N/E" }}
+      {% if participants_detail %}<div class="value-detail">{{ participants_detail }}</div>{% endif %}
     </div>
   </div>
 

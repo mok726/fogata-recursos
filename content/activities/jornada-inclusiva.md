@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "3 h"
-participants: "10-40 organizadores"
+participants: "10-40"
+participants_detail: "Organizadores"
 location: "Interior y exterior"
 location_detail: "Según el lugar elegido para la jornada"
 space_required: "El local scout o un espacio comunitario"

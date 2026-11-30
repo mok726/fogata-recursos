@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "2-30 (de a dos)"
+participants: "2-30"
+participants_detail: "De a dos"
 location: "Interior o exterior"
 space_required: "Mesas o piso"
 

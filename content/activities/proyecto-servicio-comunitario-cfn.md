@@ -41,7 +41,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Variable"
-participants: "Variable"
+participants: "1-30"
 location: "Interior o exterior"
 space_required: "Variable"
 

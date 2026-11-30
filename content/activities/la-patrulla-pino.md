@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "6-8 por patrulla"
+participants: "12-32"
+participants_detail: "En patrullas de 6 a 8"
 location: "Interior o exterior"
 space_required: "Lugar de reunión de patrulla"
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -34,7 +34,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "20 min (armar la sopa de letras)"
-participants: "Toda la Manada, por seisenas"
+participants: "6-30"
+participants_detail: "Toda la Manada, por seisenas"
 location: "Interior o exterior"
 space_required: "Mesas o piso para escribir"
 
