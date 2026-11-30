@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min (armar los rincones)"
-participants: "Grupos chicos o de a uno"
+participants: "1-10"
+participants_detail: "En grupos chicos o de a uno"
 location: "Interior o exterior"
 space_required: ""
 

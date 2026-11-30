@@ -14,9 +14,8 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "17-21 años"
+age: "18-22 años"
 age_group:
-  - "caminantes"
   - "rovers"
 momento: "día o noche"
 materials:
@@ -27,7 +26,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "Comunidad o grupo de adultos"
+participants: "4-20"
+participants_detail: "Comunidad o grupo de adultos"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -114,7 +114,7 @@ rama_rovers:
 # Calificativos para Dios
 
 ## Resumen
-En ronda, cada uno elige hasta tres calificativos para Dios (o escribe los suyos) y el grupo charla sobre cómo se lo representa cada uno. Al final descubren que esos calificativos vienen de la tradición musulmana. Es la versión actual de la actividad de 2006 [Un Tótem para Dios](/activities/un-totem-para-dios/), de Les Scouts (Bélgica), pensada para jóvenes desde 18 años.
+En ronda, cada uno elige hasta tres calificativos para Dios (o escribe los suyos) y el grupo charla sobre cómo se lo representa cada uno. Al final descubren que esos calificativos vienen de la tradición musulmana. Es la versión actual de la actividad de 2006 [Un Tótem para Dios](../un-totem-para-dios/), de Les Scouts (Bélgica), pensada para jóvenes desde 18 años.
 
 ## Objetivos
 - Compartir cómo se imagina cada uno a Dios, y escuchar a los demás.
@@ -139,13 +139,13 @@ Distribuyan en el piso papelitos con calificativos (Les Scouts los trae en un an
 - **Todas las posturas valen:** en el grupo puede haber personas de distintas religiones y personas que no creen. Nadie tiene que justificarse, y ninguna elección se usa para burlarse de la fe de otro.
 - **Otras tradiciones:** si el grupo lo pide, pueden repetir la experiencia con nombres de Dios de otras tradiciones (por ejemplo, los atributos de Dios en la Biblia, o los nombres de lo sagrado en las culturas originarias).
 - **Para Caminantes:** aunque Les Scouts la propone para mayores de 18, funciona con Caminantes grandes si el grupo ya tiene confianza para hablar de creencias.
-- **Versión 2006:** [Un Tótem para Dios](/activities/un-totem-para-dios/) propone elegirle un tótem a Dios; funciona mejor con Scouts y Caminantes más chicos.
+- **Versión 2006:** [Un Tótem para Dios](../un-totem-para-dios/) propone elegirle un tótem a Dios; funciona mejor con Scouts y Caminantes más chicos.
 
 ## Texto original completo de la actividad
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes (desde 18 años): «Qualification divine»
+### Adultes: «Qualification divine»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1115-qualification_divine>
 

@@ -15,7 +15,7 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-18 años"
+age: "6-17 años"
 age_group:
   - "castores"
   - "manada"
@@ -32,7 +32,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "20 min"
-participants: "Grupo; por momentos, equipos de 4 a 6"
+participants: "8-30"
+participants_detail: "Por momentos, en equipos de 4 a 6"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -149,8 +150,8 @@ Una actividad para pensar qué es el respeto, ponerse en el lugar del otro y arm
 
 ## Desarrollo
 
-### Castores y Manada (6 a 12 años)
-Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 12). Las diferencias están marcadas.
+### Castores y Manada
+Les Scouts tiene una versión para Baladins y otra para Louveteaux. Las diferencias están marcadas.
 
 **Paso 1: ¿respeto? (10 min).** Hagan una lluvia de ideas: escriban «respeto» en el medio de una hoja A3. Para que todos puedan hablar, dividan al grupo en grupos de hasta 15. Cuando todos dieron sus ideas, se juntan y leen todas las palabras. Cada uno habla libremente de las palabras que dio.
 
@@ -188,8 +189,8 @@ Elijan 10 frases sobre las que haya que opinar (Les Scouts trae una lista en el 
 
 Cuando las opiniones son distintas (o alguien dice «depende»), cada uno explica su postura. No hay respuestas hechas, pero de la charla puede salir un acuerdo, una regla o una carta de convivencia que todos se esfuercen por respetar.
 
-### Scouts y Caminantes (12 a 18 años)
-Les Scouts tiene una versión para Éclaireurs (12 a 16) y otra para Pionniers (16 a 18). Son casi iguales.
+### Scouts y Caminantes
+Les Scouts tiene una versión para Éclaireurs y otra para Pionniers. Son casi iguales.
 
 **Paso 1: ¿qué es el respeto? (20 min).** Dividan la Tropa (o la Comunidad) en grupos de unas cinco personas. Den a cada grupo tiras con situaciones (anexo de Les Scouts) para que las clasifiquen en tres columnas: situación respetuosa, situación irrespetuosa, y situación que no es especialmente una falta de respeto sino de buena onda (de amabilidad, de cuidado). Cada dirigente se suma a un grupo para coordinar la charla y que todos opinen libremente sobre la clasificación. Después, charlen sobre la importancia de la buena onda y el cuidado mutuo en el grupo y qué aporta.
 
@@ -223,7 +224,7 @@ A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins (6 a 8 años): «Respect»
+### Baladins: «Respect»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1143-respect>
 
@@ -297,7 +298,7 @@ Tu trouveras sur la plateforme des kits conseil un outil pour t’aider dans cet
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Louveteaux (8 a 12 años): «Respect»
+### Louveteaux: «Respect»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1146-respect>
 
@@ -376,7 +377,7 @@ Tu trouveras sur la plateforme le Kit conseils, un outil pour t’aider dans cet
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Éclaireurs (12 a 16 años): «Respect»
+### Éclaireurs: «Respect»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1149-respect>
 
@@ -432,7 +433,7 @@ Fais-leur comprendre qu’ils sont uniques avec leur propre identité et qu’il
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Pionniers (16 a 18 años): «Respect»
+### Pionniers: «Respect»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1152-respect>
 

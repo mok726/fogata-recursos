@@ -15,7 +15,7 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-18 años"
+age: "6-17 años"
 age_group:
   - "castores"
   - "manada"
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Todo el grupo"
+participants: "6-30"
+participants_detail: "Todo el grupo"
 location: "Interior"
 space_required: ""
 sdgs:
@@ -154,7 +155,7 @@ La «jornada de las palabras lindas». Cada protagonista lleva una hoja en la es
 
 ## Desarrollo
 
-### Castores (6 a 8 años): el pueblo de los pitufos
+### Castores: el pueblo de los pitufos
 1. **¡Un montón de cualidades! (25 min).** «Bienvenidos al mundo de los pitufos. Hoy se van a transformar en pitufos… ¿Los conocen a todos? Cada uno tiene cualidades distintas, como el pitufo carpintero o el pitufo bromista. ¿Saben qué son las cualidades? ¿Y ustedes, qué cualidades creen que tienen?»
 
    Prendan en la espalda de cada castor, con un alfiler de gancho o cinta, una hoja celeste con una lista de cualidades (en el original es el anexo 9.1). Cada uno circula con un lápiz de color y, en la espalda de quien se cruza, encierra en un círculo la frase que mejor describe a esa persona. Encierra una sola cualidad por persona. Una misma cualidad puede quedar marcada por varios.
@@ -166,7 +167,7 @@ La «jornada de las palabras lindas». Cada protagonista lleva una hoja en la es
    **Variante:** pueden sumar alrededor del pitufo algo que hacen muy bien, algo que no les gusta nada y algo que les encanta.
 4. **El pueblo de los pitufos (10 min).** Para cerrar, cuelguen todos los pitufos en el local, para recordarle a cada uno lo genial que es y la banda de castores geniales que forman.
 
-### Manada (8 a 12 años): el caparazón
+### Manada: el caparazón
 **Palabra clave de Won-Tolla:** «Mi pata herida no me impide avanzar».
 
 1. **Lo que ya sabemos (5 min).** Expliquen que hoy es el día de las palabras lindas: todos se van a regalar cualidades. «¿Saben qué son las cualidades? ¿Cuáles conocen?» Anoten en una hoja A3 todas las que digan.
@@ -176,7 +177,7 @@ La «jornada de las palabras lindas». Cada protagonista lleva una hoja en la es
 5. **¡Mi tortuga ninja! (25 min).** Cada uno recibe una tortuga para personalizar (anexo 9.3). Escribe alrededor sus tres cualidades y suma un talento (algo que hace muy bien), algo que le encanta y algo que odia. Después la dibuja y le agrega accesorios relacionados. Materiales y música, como en Castores.
 6. **El encuentro de los ninjas (10 min).** Para cerrar, pasean y les presentan su tortuga a los que se cruzan, contando las cualidades y características que eligieron.
 
-### Scouts (12 a 16 años): mi página de Instagram
+### Scouts: mi página de Instagram
 1. **Lo que ya sabemos (5 min).** Hoy es el día de las palabras lindas. «¿Qué cualidades conocen?» Hagan la lista entre todos.
 2. **Carrera de postas (15 min).** Dividan al grupo en dos o tres equipos y pongan una hoja grande al final de cada recorrido. Al silbato, griten una letra: el que sale corre y escribe en la hoja de su equipo la mayor cantidad de cualidades que empiecen con esa letra.
 
@@ -195,7 +196,7 @@ La «jornada de las palabras lindas». Cada protagonista lleva una hoja en la es
    - **Consigna 5:** «¡Mirá tu perfil y sentite orgulloso de vos!»
 6. **Intercambio de perfiles (10 min).** Para cerrar, pasean y les presentan su perfil a los que se cruzan.
 
-### Caminantes (16 a 18 años): autorretrato creativo
+### Caminantes: autorretrato creativo
 Los pasos 1 a 4 son iguales a los de Scouts (lo que ya sabemos, carrera de postas, palabras lindas en la espalda, leer y explicar).
 
 5. **Autorretrato creativo (50 min).** Después de pensar en las cualidades de los demás, cada uno piensa en las suyas. Arma un afiche «autorretrato» a partir de su nombre escrito en vertical, con palabras e imágenes recortadas de revistas: lo que le gusta, sus fortalezas, sus cualidades, lo que sabe hacer y también quién le gustaría llegar a ser. Repartan hojas blancas y dejen a mano lápices, marcadores, plasticola, tijeras y revistas. Pongan música suave.
@@ -219,7 +220,7 @@ En todas las ramas el cierre es mostrar lo que hicieron: colgar los pitufos, pre
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins (6 a 8 años): «Le village des schtroumpfs»
+### Baladins: «Le village des schtroumpfs»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/905-village_schtroumpfs>
 
@@ -264,7 +265,7 @@ Pour clôturer l’activité, on affiche les schtroumpfs dans le local pour rapp
 - Mise à jour le : 05/10/2022
 - Auteur : Les Scouts
 
-### Louveteaux (8 a 12 años): «La carapace»
+### Louveteaux: «La carapace»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/911-carapace>
 
@@ -339,7 +340,7 @@ Pour clôturer l’activité, les participants se promènent et présentent leur
 - Mise à jour le : 05/10/2022
 - Auteur : Les Scouts
 
-### Éclaireurs (12 a 16 años): «Ma page Instagram_Éclaireurs fiche 9»
+### Éclaireurs: «Ma page Instagram_Éclaireurs fiche 9»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/918-ma_page_instagram_eclaireurs_fiche_9>
 
@@ -417,7 +418,7 @@ Si certains participants n’ont pas Instagram, ce n’est pas grave. L’object
 - Mise à jour le : 06/10/2022
 - Auteur : Les Scouts
 
-### Pionniers (16 a 18 años): «Autoportrait créatif»
+### Pionniers: «Autoportrait créatif»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/925-autoportrait_creatif>
 

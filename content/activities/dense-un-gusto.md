@@ -15,7 +15,7 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-18 años"
+age: "6-17 años"
 age_group:
   - "castores"
   - "manada"
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "45 min"
-participants: "Grupos chicos o equipos de unas 8 personas"
+participants: "8-30"
+participants_detail: "En equipos de unas 8"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -155,8 +156,8 @@ Un juego de pistas para darse cuenta de que hay muchos tipos de placer y de que 
 
 ## Desarrollo
 
-### Castores y Manada (6 a 12 años)
-Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 12). Son iguales.
+### Castores y Manada
+Les Scouts tiene una versión para Baladins y otra para Louveteaux. Son iguales.
 
 **La historia.** Los marcianos están por atacar la Tierra, porque la vida acá es linda y los humanos conocen el placer, algo que ellos no conocen. Creen que conquistando la Tierra van a descubrir sí o sí qué es eso que parece tan bueno. Las Naciones Unidas le encargaron a la Colonia (o a la Manada) que les explique lo mejor posible a los marcianos qué es el placer. Como es una tarea difícil, el grupo consulta a un gran sabio, que dice que hay que ponerse en camino. El sabio señala una pista marcada con flechas en el piso.
 
@@ -168,7 +169,7 @@ Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 
 
 **Para seguir (Castores):** Les Scouts propone sumar algo al «baúl de golosinas» del grupo.
 
-### Scouts (12 a 16 años)
+### Scouts
 1. **Un pequeño placer (5 min).** Cada uno piensa en el último placer que vivió esta semana. Puede ser algo muy chiquito, un gusto de un instante. Quien quiera lo comparte. Una vez que definieron entre todos qué es el placer, arranca el juego de pistas.
 2. **La historia (5 min).** Una amenaza pesa sobre toda la Tierra: un viejo científico loco llamado Emmett Brown odia todo lo que tenga que ver con el placer.
 
@@ -200,7 +201,7 @@ Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 
 
 **Para el dirigente:** armen la «máquina de la depresión» como quieran. ¡Sean creativos!
 
-### Caminantes (16 a 18 años)
+### Caminantes
 1. **Un pequeño placer (5 min).** Cada uno anota en un papel el último placer que vivió esta semana, aunque sea algo muy chiquito. Quien quiera lo comparte. Después de definir juntos qué es el placer, arranca el juego de pistas.
 2. **La historia (3 min).** En la última cumbre, los grandes líderes políticos llegaron a la conclusión de que todo placer frena el desarrollo económico de la sociedad. Así que la Comunidad va a juntar la mayor cantidad posible de placeres para darles un lugar de honor en nuestras vidas.
 3. **¡Vamos! (50 min).** Por equipos, salen a buscar placeres en un juego de pistas. La meta es juntar la mayor cantidad posible (por ejemplo, caramelos o pelotitas de cotillón). En cada posta hay un dirigente. Siempre se llevan el pequeño placer, porque no hay respuestas buenas ni malas. Las postas son las mismas siete de Scouts, con un cambio en la posta 4: «¿Mirar una película con tus amigos o mirarla solo?».
@@ -218,7 +219,7 @@ Les Scouts tiene una versión para Baladins (6 a 8) y otra para Louveteaux (8 a 
 Charlen un momento: ¿qué placeres descubrieron? ¿Hay algo que les guste y que no se habían dado cuenta de que lo disfrutaban? Y, sobre todo, ¡cumplan lo que planearon!
 
 ## Notas para el educador
-- **Los sobres de Castores y Manada:** en el original vienen en dos anexos de la ficha (situaciones y preguntas). Si no los tienen, sirven los once sobres de la versión de 2006, [Los Resortes del Placer](/activities/los-resortes-del-placer/).
+- **Los sobres de Castores y Manada:** en el original vienen en dos anexos de la ficha (situaciones y preguntas). Si no los tienen, sirven los once sobres de la versión de 2006, [Los Resortes del Placer](../los-resortes-del-placer/).
 - **Golosinas:** pregunten antes por alergias o restricciones alimentarias. Las pelotitas de cotillón o fichas sirven igual.
 - **Situaciones familiares:** si en el grupo hay chicos con situaciones familiares difíciles, elijan con cuidado las situaciones de los sobres y las preguntas de «familia o amigos».
 - **Adaptaciones:** cambiamos los euros por «una buena suma de plata» y los Chokotoff (un caramelo belga) por caramelos. Emmett Brown es el científico de «Volver al futuro»; si no lo conocen, cualquier nombre sirve.
@@ -227,7 +228,7 @@ Charlen un momento: ¿qué placeres descubrieron? ¿Hay algo que les guste y que
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins (6 a 8 años): «Faites-vous plaisir!_Baladins fiche 8»
+### Baladins: «Faites-vous plaisir!_Baladins fiche 8»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/904-faites-vous_plaisir_baladins_fiche_8>
 
@@ -287,7 +288,7 @@ Alimentez votre malle à friandises.
 - Mise à jour le : 13/07/2020
 - Auteur : Les Scouts
 
-### Louveteaux (8 a 12 años): «Faites-vous plaisir_Louveteaux fiche 8»
+### Louveteaux: «Faites-vous plaisir_Louveteaux fiche 8»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/910-faites-vous_plaisir_louveteaux_fiche_8>
 
@@ -342,7 +343,7 @@ C’est parti ! Proposez aux participants de faire quelque chose qui leur font 
 - Mise à jour le : 13/07/2020
 - Auteur : Les Scouts
 
-### Éclaireurs (12 a 16 años): «Faites-vous plaisir!_Éclaireurs fiche 8»
+### Éclaireurs: «Faites-vous plaisir!_Éclaireurs fiche 8»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/917-faites-vous_plaisir_eclaireurs_fiche_8>
 
@@ -443,7 +444,7 @@ Libre à toi de créer la « machine à déprime » comme bon te semble, sois 
 - Mise à jour le : 28/08/2020
 - Auteur : Les Scouts
 
-### Pionniers (16 a 18 años): «Faites-vous plaisir!_Pionniers fiche 8»
+### Pionniers: «Faites-vous plaisir!_Pionniers fiche 8»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/924-faites-vous_plaisir_pionniers_fiche_8>
 
