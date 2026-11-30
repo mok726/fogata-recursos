@@ -22,6 +22,32 @@ styles:
     Página interna: no figura en el menú, el sitemap ni la búsqueda.
   </p>
 
+  {# Fichas ocultas (estado: oculta): no se ven en el sitio; estos son
+     sus enlaces de revisión, para revisarlas o pasárselos al titular. #}
+  {% set ocultas = collections.activitiesOcultas %}
+  <section id="ocultas" class="pend-group">
+    <details{% if ocultas.length %} open{% endif %}>
+      <summary>
+        <h2>Fichas ocultas <span class="pend-count{% if ocultas.length == 0 %} ok{% endif %}">{{ ocultas.length }}</span></h2>
+      </summary>
+      <p class="pend-help">Fichas con <code>estado: oculta</code>: no aparecen en el sitio ni en buscadores. Sólo se ven con estos enlaces. Para publicarlas, borrar <code>estado</code> (o poner <code>publicada</code>).</p>
+      {% if ocultas.length == 0 %}
+        <p class="pend-ok">No hay fichas ocultas.</p>
+      {% else %}
+      <ul class="pend-list">
+        {% for a in ocultas %}
+          <li>
+            <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+            {% if a.data.license and a.data.license.pending %}<span class="pend-tag warn">espera permiso</span>{% endif %}
+            <code>{{ site.url }}{{ a.url | url }}</code>
+            <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
+          </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </details>
+  </section>
+
   <nav class="pend-resumen">
     {% for g in p.groups %}
       <a href="#{{ g.id }}" class="pend-chip{% if g.items.length == 0 %} ok{% elif g.info %} info{% endif %}">
