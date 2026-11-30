@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "60 min"
-participants: "6-40 (por patrullas)"
+participants: "6-40"
+participants_detail: "Por patrullas"
 location: "Exterior"
 space_required: "Parque, barrio o terreno de campamento"
 

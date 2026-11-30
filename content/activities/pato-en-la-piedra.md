@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "5-15 por juego"
+participants: "5-30"
+participants_detail: "De 5 a 15 por juego"
 location: "Exterior"
 space_required: "Terreno plano y despejado"
 

@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "15 min"
-participants: "6-30, en equipos de 3 o 4"
+participants: "6-30"
+participants_detail: "En equipos de 3 o 4"
 location: "Interior y exterior"
 location_detail: "El local y su entrada desde la calle"
 space_required: "El local scout completo"

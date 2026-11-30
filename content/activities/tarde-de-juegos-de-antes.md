@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "1 semana (entrevistas)"
-participants: "10-40, más las familias"
+participants: "10-40"
+participants_detail: "Más las familias"
 location: "Interior o exterior"
 space_required: "El local y su patio, o una plaza"
 

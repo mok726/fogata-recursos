@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "20 min"
-participants: "4-8 por patrulla"
+participants: "8-30"
+participants_detail: "En patrullas de 4 a 8"
 location: "Exterior"
 space_required: "Ciudad o terreno que la patrulla no conozca"
 

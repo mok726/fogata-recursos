@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Deshidratación solar de alimentos (2026) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +43,8 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Construcción: hasta 6; uso: hasta 10"
+participants: "1-10"
+participants_detail: "Construcción: hasta 6; uso: hasta 10"
 location: "Exterior"
 location_detail: "Se construye adentro o afuera; se usa al sol"
 momento: "día"
