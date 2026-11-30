@@ -65,6 +65,7 @@ Quiero agradecer especialmente a quienes crearon el material que uso en el sitio
 - **Scouts de Argentina**.
 - **ASDE - Scouts de España** y los grupos scouts que aportaron actividades a sus publicaciones.
 - **Manos Unidas**.
+- **Les Scouts** (Bélgica), por las fichas *Sens'Action*.
 - **Solafrica**, por *Scouts Go Solar*.
 - **Girl Scouts of the USA** y **Boy Scouts of America**.
 - **Fideicomiso de Educación Marina (Marine Education Trust)**, **NOAA**, **WeatherWizKids** y el **Centro para la Educación Ambiental de la India**.
