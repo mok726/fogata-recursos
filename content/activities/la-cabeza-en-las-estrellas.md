@@ -158,9 +158,9 @@ Dejen un rato de silencio mirando el cielo antes de levantarse. Quien quiera pue
 ## Notas para el educador
 - **El cielo del sur:** Les Scouts toma como referencia la Osa Mayor, que se ve en el hemisferio norte. En Argentina, usen la Cruz del Sur y las Tres Marías (el cinturón de Orión), y aprovechen para ubicar el polo sur celeste.
 - **Para ir más lejos (Caminantes):** las constelaciones tienen leyendas sobre su origen y sus nombres (Casiopea, Andrómeda, Hércules…). Sumen también relatos de los pueblos originarios sobre el cielo, por ejemplo las leyendas guaraníes, mapuches o qom sobre la Vía Láctea y las Pléyades.
-- **Invertir la mirada:** Les Scouts propone leer el fragmento de «Tierra de hombres» de Antoine de Saint-Exupéry en el que recuerda su primera noche de vuelo sobre Argentina, cuando las luces de las casas en el campo brillaban como estrellas, cada una «el milagro de una conciencia». Está en francés en el texto original de abajo; búsquenlo en una edición en español. Es la base de la ficha [El Milagro de una Conciencia](../el-milagro-de-una-conciencia/).
+- **Invertir la mirada:** Les Scouts propone leer el fragmento de «Tierra de hombres» de Antoine de Saint-Exupéry en el que recuerda su primera noche de vuelo sobre Argentina, cuando las luces de las casas en el campo brillaban como estrellas, cada una «el milagro de una conciencia». Está en francés en el texto original de abajo; búsquenlo en una edición en español. Es la base de la ficha [El Milagro de una Conciencia](/activities/el-milagro-de-una-conciencia/).
 - **Seguridad:** de noche, cuenten a todos al salir y al volver, lleven linternas (mejor con luz roja, para no encandilar la vista) y abríguense: el suelo enfría rápido.
-- **Ficha relacionada:** [Mirar las Estrellas](../mirar-las-estrellas/), de Baden-Powell, se centra en reconocer estrellas y constelaciones.
+- **Ficha relacionada:** [Mirar las Estrellas](/activities/mirar-las-estrellas/), de Baden-Powell, se centra en reconocer estrellas y constelaciones.
 
 ## Texto original completo de la actividad
 

@@ -158,7 +158,7 @@ Surgió de ver, acampada tras acampada, lobatos sin neceser o con la mitad de la
 3. ¿Encontraron todas las palabras?
 4. En la próxima acampada, ¿todos llevaron su neceser completo?
 
-> **Nota para el educador:** la publicación de Scouts de España trae también un «Taller de mochila» (tercer premio del concurso), con una lista de todo lo que hay que llevar y una carrera por seisenas para armar la mochila. No lo sumamos como ficha aparte porque ya está [Preparar la Mochila](../preparar-la-mochila/), de Baden-Powell. El texto original se puede consultar en la publicación (ver enlace de la fuente).
+> **Nota para el educador:** la publicación de Scouts de España trae también un «Taller de mochila» (tercer premio del concurso), con una lista de todo lo que hay que llevar y una carrera por seisenas para armar la mochila. No lo sumamos como ficha aparte porque ya está [Preparar la Mochila](/activities/preparar-la-mochila/), de Baden-Powell. El texto original se puede consultar en la publicación (ver enlace de la fuente).
 
 > **Nota de adaptación:** agregamos a la lista el protector solar y el repelente, que en un campamento de verano en Argentina no pueden faltar.
 

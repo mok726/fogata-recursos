@@ -156,7 +156,7 @@ Abran la charla con estas preguntas:
 - ¿Creen que algunos chicos que conocen son tratados así? ¿Qué podrían hacer?
 
 ## Notas para el educador
-- **Dinámica parecida:** [Las Etiquetas](../las-etiquetas/), de la carpeta de fichas de ASDE (2001), usa la misma idea durante toda una jornada.
+- **Dinámica parecida:** [Las Etiquetas](/activities/las-etiquetas/), de la carpeta de fichas de ASDE (2001), usa la misma idea durante toda una jornada.
 - **Cuidado con las consignas negativas:** la actividad puede mover cosas. No den consignas negativas a quien ya está en una situación frágil en el grupo, eviten que alguien reciba una consigna que coincida con cómo lo tratan de verdad, y vean cómo se siente cada uno al terminar. Si alguien la pasó mal, acompáñenlo.
 - **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.

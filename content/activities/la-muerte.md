@@ -257,7 +257,7 @@ Terminen con una vuelta de palabra: cada uno cuenta cómo se siente y qué se ll
   - Manada: «Au revoir, Camille!», de Sylvie Desrosiers; «El vacío», de Anna Llenas; «Pourquoi faut-il mourir un jour?», de Patricia Goralczyk; «Faustine et le souvenir», de Sandrine Pernusch; «Si même les arbres meurent», de Jeanne Benameur.
   - Scouts y Caminantes: «Si même les arbres meurent», de Jeanne Benameur; «Óscar y Mamie Rose», de Éric-Emmanuel Schmitt; «Pourquoi on meurt?», de Françoise de Guibert y Marie-Sabine Roger.
 - **Anexos:** el tablero de la Manada y la curva del duelo están como adjuntos en las fichas originales (ver enlaces). No los reproducimos.
-- **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](../hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](../rincones-sobre-la-muerte/).
+- **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](/activities/hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](/activities/rincones-sobre-la-muerte/).
 
 ## Texto original completo de la actividad
 
