@@ -15,7 +15,7 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-18 años"
+age: "6-17 años"
 age_group:
   - "castores"
   - "manada"
@@ -37,7 +37,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Grupo; por momentos, equipos de 5 a 7"
+participants: "5-7 por equipo"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -168,7 +168,7 @@ La muerte no tiene que ser un tema tabú. Esta actividad propone hablar de ella 
 
 ## Desarrollo
 
-### Castores (6 a 8 años)
+### Castores
 **Paso 1: el ciclo de la vida en la naturaleza (15 min).** Este paso se hace una o dos semanas antes del resto. La naturaleza muestra muy bien la vida: crece, se alimenta y termina muriendo, y eso es normal.
 1. Armen con el grupo cabezas germinadoras (una cara dibujada en una maceta o vasito, con semillas que al crecer parecen pelo). Les Scouts usa la ficha «Green hair» de su Wood'kit.
 2. Pregunten qué necesitan las semillas para germinar, crecer y estar bien: luz, agua y aire.
@@ -190,7 +190,7 @@ Después, repasen por qué etapas pasó la semilla:
 
 Para cerrar, repartan una hoja en blanco y propongan escribir una palabra o hacer un dibujo para una persona o un animal que haya muerto. Quien nunca haya perdido a nadie puede dibujar libremente, recordando lo que acaba de vivir.
 
-### Manada (8 a 12 años)
+### Manada
 **Paso 1: el ciclo de la vida, qué pensamos (20 min).** Peguen cuatro afiches en la pared: «Para mí, nacer es…», «Para mí, crecer es…», «Para mí, envejecer es…» y «Para mí, morir es…». Repartan cuatro pósits a cada uno para que complete cada frase y la pegue en el afiche que corresponde. Después, charlen sobre cada tema. Dejen que se expresen libremente y animen a los más tímidos a participar.
 
 **Paso 2: juego del ciclo de la vida (1 h 30).** Después de hablar de las cuatro grandes etapas de la vida, propongan vivirlas en un juego de tablero. Usen el tablero del anexo de Les Scouts (inspirado en uno de la asociación belga FWSP); se imprime uno para todo el grupo.
@@ -222,8 +222,8 @@ Es importante que noten que hay reacciones distintas, y que se pregunten por qu�
 
 No hay respuestas correctas: las preguntas están para despertar la reflexión.
 
-### Scouts y Caminantes (12 a 18 años)
-Les Scouts tiene una versión para Éclaireurs (12 a 16) y otra para Pionniers (16 a 18). Son casi iguales.
+### Scouts y Caminantes
+Les Scouts tiene una versión para Éclaireurs y otra para Pionniers. Son casi iguales.
 
 **Paso 1: charla sobre la muerte (20 min).** Repartan dos pósits a cada uno. En uno escriben qué significa para ellos «vivir es…» y en el otro «morir es…», y los pegan en dos afiches con esos títulos. Quien quiera explica lo que escribió. Va a haber diferencias: charlen sobre por qué. No todos tenemos la misma sensibilidad ni la misma historia con la muerte, y es importante que cada uno entienda por qué las opiniones son distintas.
 
@@ -257,13 +257,13 @@ Terminen con una vuelta de palabra: cada uno cuenta cómo se siente y qué se ll
   - Manada: «Au revoir, Camille!», de Sylvie Desrosiers; «El vacío», de Anna Llenas; «Pourquoi faut-il mourir un jour?», de Patricia Goralczyk; «Faustine et le souvenir», de Sandrine Pernusch; «Si même les arbres meurent», de Jeanne Benameur.
   - Scouts y Caminantes: «Si même les arbres meurent», de Jeanne Benameur; «Óscar y Mamie Rose», de Éric-Emmanuel Schmitt; «Pourquoi on meurt?», de Françoise de Guibert y Marie-Sabine Roger.
 - **Anexos:** el tablero de la Manada y la curva del duelo están como adjuntos en las fichas originales (ver enlaces). No los reproducimos.
-- **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](/activities/hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](/activities/rincones-sobre-la-muerte/).
+- **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](../hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](../rincones-sobre-la-muerte/).
 
 ## Texto original completo de la actividad
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins (6 a 8 años): «La mort»
+### Baladins: «La mort»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1144-mort>
 
@@ -353,7 +353,7 @@ Louis aime bien parler avec Lucas, parce qu’il connaît toutes sortes de mots,
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Louveteaux (8 a 12 años): «La mort»
+### Louveteaux: «La mort»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1147-mort>
 
@@ -451,7 +451,7 @@ Le père de Céline et Mathieu est dans le coma, entre la vie et la mort. Seuls 
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Éclaireurs (12 a 16 años): «La mort»
+### Éclaireurs: «La mort»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1150-mort>
 
@@ -513,7 +513,7 @@ Pourquoi on meurt ? La question de la mort, Françoise de Guibert, 2001. Une his
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Pionniers (16 a 18 años): «La mort»
+### Pionniers: «La mort»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1153-mort>
 

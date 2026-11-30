@@ -15,7 +15,7 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-18 años"
+age: "6-17 años"
 age_group:
   - "castores"
   - "manada"
@@ -31,7 +31,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Grupos de hasta 10 (Castores y Manada) o de unas 7 personas (Scouts y Caminantes), cada uno con un dirigente"
+participants: "7-10 por grupo"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -153,7 +153,7 @@ Cada protagonista elige a un compañero «nuevo» imaginario (una foto o un perf
 
 ## Desarrollo
 
-### Castores (6 a 8 años)
+### Castores
 1. **Elegir un amigo imaginario (5 min).** Grupos de hasta diez, cada uno con un dirigente. Al empezar la reunión, cada uno toma una foto que va a representar a su amigo imaginario, el chico cuya vida va a inventar. Para que no se amontonen, se mueven por el lugar al ritmo de una música (en el original, «Les liens de l'amitié», de Kids United; sirve cualquier canción sobre la amistad) y miran tranquilos todas las fotos. Cuando termina la música, cada uno elige una con calma. *Alternativa:* cada uno dibuja a su amigo imaginario y lo inventa de cero.
 2. **El rincón de bienvenida (20 min).** Cada grupo arma un lugar para recibir a sus «recién llegados», donde cada uno va a poder presentar a su nuevo amigo. Es importante que este «nidito» lo armen en grupo y no cada uno por su lado, para que se arme grupo. «Si llegara este castor nuevo, ¿qué haríamos por él? ¿Una fiesta? ¿Cómo le preparamos un lugar bien lindo para recibirlo y que se pueda presentar?» Por ejemplo, en el bosque pueden armar un caminito con palitos que lleve a un pequeño escenario decorado con flores.
 3. **Inventar su vida (15 min).** Con el rincón listo, el dirigente hace preguntas de a una y cada uno imagina la respuesta de su amigo imaginario. Pueden escribirla o dibujarla:
@@ -174,7 +174,7 @@ Cada protagonista elige a un compañero «nuevo» imaginario (una foto o un perf
    - ¿Cómo te gustaría que te reciban en un grupo nuevo?
    - ¿Hay una forma de recibir mejor que otra? ¿Por qué?
 
-### Manada (8 a 12 años)
+### Manada
 Igual que Castores, con estos cambios:
 1. **Elegir un amigo imaginario (15 min).** Grupos de hasta diez, mezclando bien las edades. Cuiden que las fotos sean variadas: chicos de distintos orígenes y con distintas discapacidades.
 2. **El rincón de bienvenida (30 min).** Igual que en Castores.
@@ -186,8 +186,8 @@ Igual que Castores, con estos cambios:
    - ¿Hay una forma de recibir mejor que otra? ¿Por qué?
    - ¿Serías capaz de recibir bien a alguien que no te cae bien, dejando de lado sus diferencias?
 
-### Scouts y Caminantes (12 a 18 años)
-Les Scouts tiene una versión para Éclaireurs (12 a 16) y otra para Pionniers (16 a 18). Son casi iguales.
+### Scouts y Caminantes
+Les Scouts tiene una versión para Éclaireurs y otra para Pionniers. Son casi iguales.
 1. **Apropiarse de un perfil (15 min).** Grupos de unas siete personas, cada uno con un dirigente, mezclando bien las edades. Distribuyan los perfiles de adolescentes por el lugar (adentro, o afuera si el tiempo lo permite). Pongan una música tranquila mientras los leen; cuando la cortan, cada uno elige uno (sin repetir). Cada uno imagina la vida de esa persona respondiendo:
    - ¿Cuántos años tiene?
    - ¿Qué deporte hace?
@@ -221,7 +221,7 @@ Si en el grupo hay chicos nuevos, o van a llegar, aprovechen para poner en prác
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins (6 a 8 años): «Welcome !»
+### Baladins: «Welcome !»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/903-welcome_>
 
@@ -297,7 +297,7 @@ Un outil pour accueillir les nouveaux baladins à la ribambelle est proposé dan
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Louveteaux (8 a 12 años): «Welcome !»
+### Louveteaux: «Welcome !»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/909-welcome_>
 
@@ -379,7 +379,7 @@ L’accueil terminé, reste en petit groupe et lance quelques petites questions 
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Éclaireurs (12 a 16 años): «Welcome !»
+### Éclaireurs: «Welcome !»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/916-welcome_>
 
@@ -444,7 +444,7 @@ Un participant se place au centre du cercle et énonce un de ses loisirs ou trai
 - Auteur : Les Scouts
 - Source : Cette activité – dont l’inventeur est Joan Simpson- se trouve dans le concept « Je m’exprime » du livre Jeux coopératifs pour bâtir la paix de l’Université de Paix paru aux éditions Chroniqu
 
-### Pionniers (16 a 18 años): «Welcome»
+### Pionniers: «Welcome»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/923-welcome>
 

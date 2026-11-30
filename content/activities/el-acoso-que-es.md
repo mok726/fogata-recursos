@@ -14,9 +14,10 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "8-12 años"
+age: "8-11 años"
 age_group:
   - "manada"
+  - "scouts"
 momento: "día o noche"
 materials:
   - "Un cartel «De acuerdo»"
@@ -26,7 +27,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "Manada; si son más de 20, dos grupos"
+participants: "8-20"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -171,7 +172,7 @@ Tómense un rato para pensar con los lobatos lo que acaban de vivir:
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux (8 a 12 años): «Le harcèlement, c'est quoi ?»
+### Louveteaux: «Le harcèlement, c'est quoi ?»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1232-harcelement_est_quoi_>
 

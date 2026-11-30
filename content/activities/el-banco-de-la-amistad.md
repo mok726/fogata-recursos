@@ -15,10 +15,11 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-12 años"
+age: "6-11 años"
 age_group:
   - "castores"
   - "manada"
+  - "scouts"
 momento: "día o noche"
 materials:
   - "A definir con los chicos: un banco, un cono, un aro, una bandera…"
@@ -26,7 +27,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "Toda la Colonia o la Manada, y después grupos chicos"
+participants: "6-30"
 location: "Interior o exterior"
 space_required: ""
 sdgs:
@@ -145,7 +146,7 @@ Acuerden entre todos qué van a hacer cuando alguien se siente en el banco y emp
 
 Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux (6 a 12 años): «Le banc de l'amitié»
+### Baladins et Louveteaux: «Le banc de l'amitié»
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1214-banc_amitie>
 
