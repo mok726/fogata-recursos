@@ -37,7 +37,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "4-8 por patrulla"
+participants: "8-30"
 location: "Interior o exterior"
 space_required: ""
 
