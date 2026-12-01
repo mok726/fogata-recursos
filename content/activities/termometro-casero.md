@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -167,4 +167,4 @@ Los líquidos se agrandan con el calor y se achican con el frío. Con eso la pat
 
 > **Nota para el educador:** el termómetro casero es lento y poco preciso, y eso es parte del aprendizaje: sirve para hablar de por qué los instrumentos de verdad se calibran. Si arman la estación completa, la caja blanca puede alojar también el [Barómetro de Frasco](/activities/barometro-de-frasco/).
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone [Midiendo el Clima](/activities/midiendo-el-clima/), y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

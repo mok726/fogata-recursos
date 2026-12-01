@@ -19,6 +19,10 @@ image: "/imagenes/actividades/que-le-pasa-a-mi-estanque.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

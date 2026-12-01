@@ -18,6 +18,10 @@ image: "/imagenes/actividades/tira-comica-sobre-el-carbon.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

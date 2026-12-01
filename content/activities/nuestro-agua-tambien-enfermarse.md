@@ -19,6 +19,10 @@ image: "/imagenes/actividades/nuestro-agua-tambien-enfermarse.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

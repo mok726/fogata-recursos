@@ -18,6 +18,10 @@ image: "/imagenes/actividades/combatiendo-desperdicio-recursos.jpg"
 original: false
 Origin: "Scouts por los ODS - Mundo Mejor"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de Scouts de Argentina"
+titular_pendiente:
+  - saac
 
 # ========== CLASIFICACIÓN ==========
 branch:

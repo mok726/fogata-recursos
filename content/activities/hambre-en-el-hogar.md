@@ -18,6 +18,10 @@ image: "/imagenes/actividades/hambre-en-el-hogar.jpg"
 original: false
 Origin: "Insignia Acabar con el Hambre - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

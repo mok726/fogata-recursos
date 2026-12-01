@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -178,7 +178,7 @@ Las planillas completas están en el texto original de abajo.
 - **Residuos:** ¿usan las hojas de los dos lados? ¿Compran con poco envoltorio? ¿Usan vasos y platos descartables? ¿Hay recipientes para separar los residuos? ¿Qué hacen con las pilas, la pintura y el aceite?
 - **Individual:** ¿cerrás la canilla al terminar? ¿Apagás la luz al salir? ¿Avisás si ves algo roto o perdiendo agua?
 
-> **Nota para el educador:** la ecoauditoría da más resultado si después se hace algo: el plan del Ecocargo, un arreglo concreto o una campaña en el local. Ver [Ecocargo](https://mok726.github.io/fogata-recursos/activities/ecocargo/) y [Auditoría Personal del Agua](https://mok726.github.io/fogata-recursos/activities/auditoria-personal-del-agua/).
+> **Nota para el educador:** la ecoauditoría da más resultado si después se hace algo: el plan del Ecocargo, un arreglo concreto o una campaña en el local. Ver [Ecocargo](https://mok726.github.io/fogata-recursos/activities/ecocargo/) y Auditoría Personal del Agua.
 
 ## Texto original completo de la actividad
 

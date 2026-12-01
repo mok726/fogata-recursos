@@ -21,6 +21,10 @@ image: "/imagenes/actividades/observacion-de-hormigas.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

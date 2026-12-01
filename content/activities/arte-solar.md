@@ -22,6 +22,11 @@ image: "/imagenes/actividades/arte-solar.jpg"
 original: false
 Origin: "Scouts Go Solar - Manual de Energía Solar - Solafrica"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de Scouts de Argentina y la OMMS"
+titular_pendiente:
+  - saac
+  - omms
 
 # ========== CLASIFICACIÓN ==========
 branch:

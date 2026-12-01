@@ -17,6 +17,10 @@ image: "/imagenes/actividades/es-dificil-pasarse-del-h2o.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 branch:
   - Naturaleza
