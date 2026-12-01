@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Varias reuniones para organizar"
-participants: "Rovers con dirigentes, más familias y vecinos"
+participants: "10-100"
+participants_detail: "Rovers con dirigentes, más familias y vecinos"
 location: "Exterior"
 space_required: "El local del Grupo o un espacio público"
 

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/semana-sin-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,8 +39,9 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o grupo"
-location: "Ambos"
+participants: "1-30"
+participants_detail: "Individual o en grupo"
+location: "Interior o exterior"
 space_required: "Variable"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
