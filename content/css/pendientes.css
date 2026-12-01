@@ -31,3 +31,18 @@
 .pend-tag { font-size: .75rem; background: #eceae4; border-radius: 4px; padding: 0 .35rem; margin: 0 .25rem; }
 .pend-tag.warn { background: #fbe3d3; color: #7a3410; }
 .pend-src { font-size: .75rem; margin-left: .35rem; color: #888; }
+
+/* Página de revisión de un titular (/revision/titular/...) */
+.rev-aviso {
+  display: inline-block; margin: 0 0 .75rem; padding: .2rem .7rem;
+  border-radius: 999px; background: #b3261e; color: #fff;
+  font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+}
+.rev-titular-nombre { font-size: 1.15rem; font-weight: 600; color: #355b38; margin: 0 0 1rem; }
+.rev-en { color: #555; font-size: .95rem; border-left: 3px solid #0002; padding-left: .75rem; }
+.rev-lista { margin: 1.5rem 0 0; padding-left: 1.5rem; }
+.rev-lista li { padding: .5rem 0; border-bottom: 1px solid #0001; overflow-wrap: anywhere; }
+.rev-titulo { font-weight: 700; }
+.rev-resumen, .rev-origen { display: block; font-size: .9rem; color: #555; }
+.rev-origen { font-size: .8rem; color: #777; }
+.rev-print { font-size: .8rem; color: #888; }

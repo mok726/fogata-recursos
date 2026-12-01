@@ -1,22 +1,24 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Cinchada de Tres"
+title: "Cinchada Circular"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cinchada-de-tres/"
-description: "Tres jugadores agarran una soga cerrada en círculo. Detrás de cada uno, fuera de su alcance, hay un pañuelo. El primero que lo agarra sin soltar la soga, gana."
+description: "Tres jugadores agarran una soga cerrada en círculo. Detrás de cada uno, fuera de su alcance, hay un pañuelo. El primero que lo agarra, gana."
 summary: "Tirar de la soga hasta poder agarrar tu pañuelo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En revisión: traducción de Sixty Indoor Games for Scouts (Collyns)"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -56,6 +58,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -63,24 +66,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -129,30 +135,41 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# Cinchada de Tres
+# Cinchada Circular
 
 ## Resumen
-Tres jugadores agarran una soga cerrada en círculo y se separan a la misma distancia uno del otro, formando un triángulo. Detrás de cada uno, a un metro de su alcance, hay un pañuelo en el piso. A la orden, los tres tiran. El primero que logra agarrar su pañuelo sin soltar la soga, gana.
+Se unen las puntas de una soga para formar un círculo y la agarran tres jugadores, a la misma distancia uno del otro. Detrás de cada uno, fuera de su alcance, se pone una pesa, un guante de boxeo o un pañuelo scout. Los tres tensan la soga y, a la voz de «¡Ya!», tiran cada uno para su lado. El primero que levanta su objeto, gana.
 
 ## Desarrollo
-1. Unan las puntas de la soga con un nudo firme.
-2. Tres jugadores la agarran, formando un triángulo, y la tensan.
-3. Detrás de cada uno, a un metro de donde llega su mano, se pone un pañuelo.
-4. A la orden, los tres tiran para su lado.
-5. Hay que agarrar el pañuelo con una mano sin soltar la soga con la otra.
-6. El primero que lo levanta, gana.
-
-### Reglas
-- Nadie suelta la soga de golpe: si alguien quiere abandonar, avisa y suelta despacio.
+1. Unan las puntas de la soga con un nudo firme para formar un círculo.
+2. Tres jugadores la agarran, a la misma distancia uno del otro.
+3. Detrás de cada uno, fuera de su alcance, se pone un objeto: un pañuelo scout, una pesa chica, un guante de boxeo, etc.
+4. Los tres tensan la soga.
+5. A la voz de «¡Ya!», tiran cada uno para su lado.
+6. El primero que levanta su objeto, gana.
 
 ### Variante: De a cuatro
-Se juega igual, pero con cuatro jugadores que agarran la soga cerrada formando un cuadrado, y con un pañuelo detrás de cada uno. Para que no quede tan trabado entre cuatro, desde el principio cada jugador agarra la soga con una sola mano y tiene la otra libre para buscar el pañuelo. Si juegan cuatro patrullas, cada patrulla manda a un jugador por vuelta: los cuatro se enfrentan, el que levanta primero su pañuelo gana un punto para su patrulla, y en la vuelta siguiente salen otros cuatro, hasta que hayan pasado todos.
+Se juega igual, con cuatro jugadores que forman un cuadrado. Si juegan cuatro patrullas, cada una manda a un jugador por vuelta y el que gana suma un punto para su patrulla.
 
 ## Cierre
 - ¿Les convenía tirar todo el tiempo o esperar a que los otros dos se cansaran?
 
 ## Notas para el educador
 - Pensar la estrategia es parte del juego: a veces conviene aflojar y dejar que los otros dos se peleen.
+- Nadie suelta la soga de golpe: si alguien quiere abandonar, avisa y afloja despacio.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**CIRCULAR TUG-OF-WAR.**
+
+A rope is joined to make a circle, and held by three boys at equal distances. A dumb-bell, or boxing-glove, or Scout scarf, etc., is placed behind each boy and out of his reach. The boys take the strain of the rope, and on the word – Go, pull against each other. First boy to pick up the dumb-bell, or other article, wins.
 
 ---
-**Fuente:** inspirada en el juego «Circular Tug-of-War» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Circular Tug-of-War». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

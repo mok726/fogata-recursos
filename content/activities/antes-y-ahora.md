@@ -19,6 +19,8 @@ Origin: "Aprendiendo a ser II - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Editorial CCS"
+titular_pendiente:
+  - editorial-ccs
 
 # ========== CLASIFICACIÓN ==========
 branch:

@@ -1,22 +1,24 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Lazo al Poste"
+title: "Tiro de Lazo"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/lazo-al-poste/"
-description: "Desde una línea, enlazar con una soga un poste o una silla puesta arriba de una mesa. En la variante, embocar aros en un bastón."
-summary: "Practicar puntería enlazando una silla o un poste."
+description: "Práctica de lazo bajo techo: desde una línea de tiza, enlazar una silla puesta arriba de una mesa. Variante: atrapar aros con un bastón."
+summary: "Enlazar una silla desde una línea de tiza."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En revisión: traducción de Sixty Indoor Games for Scouts (Collyns)"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -57,6 +59,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -64,24 +67,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -132,34 +138,50 @@ rama_rovers:
   - 4   # Disfruto de las oportunidades y experiencias que brinda la vida en la naturaleza.
 ---
 
-# Lazo al Poste
+# Tiro de Lazo
 
 ## Resumen
-Se arma un lazo con una gaza en la punta de una soga. Se pone una silla arriba de una mesa, o se usa un poste, y desde una línea a 3 o 4 metros cada jugador intenta enlazarla. Cada lazo que queda enganchado suma un punto.
+El lazo se puede practicar bajo techo. Se pone una silla arriba de una mesa y se compite desde una línea de tiza, a una distancia razonable. Siempre es de los favoritos. En la variante, uno sostiene un bastón y otro le tira aros de goma desde unos 3 metros: gana el que atrapa más aros con el bastón.
 
 ## Preparación
-1. Hacé en una punta de la soga una gaza chica con un as de guía y pasá el resto de la soga por ella para formar un lazo grande.
+1. Hacé en una punta de la soga una gaza chica con un as de guía y pasá el resto de la soga por ella para formar un lazo.
 
 ## Desarrollo
-1. Pongan la silla arriba de la mesa, o elijan un poste. Marquen la línea de tiro.
-2. El jugador agarra el lazo abierto con una mano y las vueltas de la soga con la otra.
-3. Hace girar el lazo por arriba de la cabeza y lo tira hacia la silla.
-4. Si el lazo enlaza el respaldo o una pata, tira suave para cerrarlo. ¡Punto!
-5. Cada uno tiene cinco tiros. Gana el que enlaza más.
+1. Pongan una silla arriba de una mesa y marquen con tiza una línea de tiro a 3 o 4 metros.
+2. Por turno, cada uno tira el lazo desde la línea para enlazar la silla.
+3. Si el lazo engancha el respaldo o una pata, tira suave para cerrarlo: es un punto.
+4. Cada uno tiene cinco tiros. Gana el que enlaza más.
 
-### Reglas
-- Nadie se para entre la línea y el blanco.
-- Nunca se enlaza a una persona.
-
-### Variante: Aros al bastón
-Un jugador sostiene un bastón parado. Otro, desde 3 metros, le tira aros de soga o de goma y el del bastón los tiene que atrapar con la punta. Gana la pareja que atrapa más.
+### Variante: Atrapar aros
+1. Un jugador se para sosteniendo un bastón de un metro.
+2. Otro, desde unos 3 o 4 metros, le tira uno por uno varios aros de goma o de soga.
+3. El del bastón tiene que atraparlos con la punta.
+4. Juegan por turnos. Gana el que atrapa más aros. Hace falta buen ojo.
 
 ## Cierre
 - ¿Qué técnica funcionaba mejor? ¿Girar el lazo mucho o poco?
 
 ## Notas para el educador
-- El juego original enlazaba a un compañero: acá se enlaza solo una silla o un poste, por seguridad.
+- El original también propone enlazar a un compañero que hace de «paciente»: acá se enlaza solo una silla o un poste, por seguridad. Nunca se enlaza a una persona.
+- Nadie se para entre la línea y el blanco.
 - Buen momento para hablar del lazo de los gauchos y de su historia.
 
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**LARIAT THROWING.**
+
+Can easily be practised indoors, one boy standing as the patient. Or a chair can be placed on a table and the boys compete from a chalk line a convenient distance away. This will always be found a great favourite.
+
+**RING CATCHING.**
+
+One boy stands with cane as in previous game. A second boy is armed with a number of rubber rings or quoits which he throws to first boy from a distance of 10 or 12 feet. The boys play in turn and boy catching largest number on stick wins. Requires a quick eye.
+
 ---
-**Fuente:** inspirada en el juego «Lariat Throwing / Ring Catching» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juegos «Lariat Throwing» y «Ring Catching». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

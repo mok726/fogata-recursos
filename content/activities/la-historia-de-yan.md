@@ -19,6 +19,8 @@ Origin: "Repensar el mundo - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Setem"
+titular_pendiente:
+  - setem
 
 # ========== CLASIFICACIÓN ==========
 branch:

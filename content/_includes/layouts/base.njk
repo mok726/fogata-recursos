@@ -83,8 +83,9 @@
     href="{{ site.url }}{{ '/actividad-del-dia.xml' | url }}">
 
   {# Páginas internas o de prueba: front matter `noindex: true`. #}
-  {% if oculta %}
-  {# Ficha oculta (lib/estado.js): ni indexar ni seguir enlaces. #}
+  {% if oculta or revisionPrivada %}
+  {# Ficha oculta o página de revisión de un titular (lib/estado.js):
+     ni indexar ni seguir enlaces. #}
   <meta name="robots" content="noindex, nofollow, noarchive">
   {% elif noindex %}
   <meta name="robots" content="noindex, follow">

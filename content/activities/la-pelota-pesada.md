@@ -1,22 +1,24 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "La Pelota Pesada"
+title: "La Pelota Medicinal"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-pelota-pesada/"
-description: "En ronda se pasa una pelota pesada empujándola desde el pecho. Con dos pelotas, una tiene que alcanzar a la otra."
+description: "En una ronda grande se pasa una pelota medicinal casera empujándola desde el pecho. Con dos pelotas y dos equipos, gana el que alcanza la pelota del otro."
 summary: "Pasarse una pelota pesada desde el pecho, en ronda."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En revisión: traducción de Sixty Indoor Games for Scouts (Collyns)"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -56,6 +58,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -63,24 +66,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -129,33 +135,49 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# La Pelota Pesada
+# La Pelota Medicinal
 
 ## Resumen
-Los jugadores forman una ronda grande. El primero sostiene la pelota pesada contra el pecho y la empuja con las dos manos hacia el siguiente, que la recibe también contra el pecho, y así la pelota da toda la vuelta. Para competir se usan dos pelotas: la ronda se divide en dos equipos, cada equipo tiene su pelota, las dos arrancan en lados opuestos de la ronda y viajan en el mismo sentido. Gana el equipo cuya pelota alcanza a la del otro.
+Como pelota medicinal sirve una pelota de fútbol vieja rellena con papel, o una soga enrollada. Se juega en una ronda grande: cada uno sostiene la pelota contra el pecho y se la pasa al siguiente con un empujón de las dos manos. Se puede jugar con dos pelotas que arrancan en lados opuestos de la ronda: el juego es que una alcance a la otra. En la variante, la ronda se divide en dos equipos (pares e impares) y gana el equipo cuya pelota alcanza a la del otro.
 
 ## Preparación
-1. Armá la pelota pesada: una pelota de fútbol vieja rellena con trapos, o una soga gruesa enrollada en bollo y bien atada.
+1. Armá la pelota medicinal: una pelota de fútbol vieja rellena con papel o trapos, o una soga gruesa (por ejemplo, la de la patrulla) enrollada en bollo y bien atada.
 
 ## Desarrollo
-1. Formen una ronda grande, con dos pasos entre cada uno.
-2. El primero sostiene la pelota contra el pecho, con los codos abiertos.
-3. La empuja estirando los brazos, hacia el pecho del de al lado.
-4. El que la recibe la frena contra el pecho, flexionando los brazos, y la pasa igual.
-5. Cuando da toda la vuelta, se cambia de sentido.
-6. Para la carrera con dos pelotas, dividan la ronda en dos mitades: cada mitad es un equipo y tiene su pelota. El primer jugador de cada equipo arranca con la pelota de su equipo, así que las dos pelotas empiezan en lados opuestos de la ronda.
-7. A la orden, las dos pelotas se pasan en el mismo sentido (por ejemplo, las dos hacia la derecha). Cada pelota pasa por todos los jugadores de la ronda, de los dos equipos, y todos tienen que pasar las dos pelotas lo mejor posible.
-8. **Cómo se gana:** gana el equipo cuya pelota alcanza a la otra, es decir, la que llega a las manos de un jugador que todavía tiene la pelota del otro equipo.
+1. Formen una ronda grande y numérense.
+2. El n.º 1 sostiene la pelota contra el pecho y se la tira al n.º 2 con un empujón de las dos manos.
+3. El n.º 2 la recibe en la misma posición, contra el pecho, y se la pasa al n.º 3, y así.
+4. Se puede jugar con dos pelotas que arrancan en lados opuestos de la ronda. Entonces el juego es que una alcance a la otra.
 
-### Reglas
-- Siempre de pecho a pecho, nunca por arriba de la cabeza.
-- El que la va a recibir tiene que estar mirando.
+### Variante: Pares contra impares
+1. Las patrullas forman una ronda y se numeran. Ahora hay dos equipos: los números impares y los números pares.
+2. Una pelota la tiene el n.º 1 y la otra el n.º 8 (si son dieciséis jugadores; con otra cantidad, el jugador par que quede justo enfrente).
+3. A la voz de «¡Ya!», las dos pelotas se pasan en el mismo sentido: la de los impares va de impar en impar y la de los pares, de par en par.
+4. Gana el equipo cuya pelota alcanza a la del otro. Se pone muy emocionante.
 
 ## Cierre
 - ¿Qué músculos trabajaron? ¿Cómo se puede recibir algo pesado sin lastimarse?
 
 ## Notas para el educador
-- Que la pelota no pese más de dos kilos. Un poquito alcanza: cansa rápido.
+- Como dice el original: «un poquito de esto alcanza». Cansa rápido.
+- Que la pelota no pese más de uno o dos kilos, y que se pase siempre de pecho a pecho, nunca por arriba de la cabeza. El que la recibe tiene que estar mirando.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**MEDICINE BALL.**
+
+An old football stuffed with paper, or rope (a trek-cart rope does nicely) can be used as a medicine ball. The game is played in a large circle. No. 1 holds the ball on his chest and throws it to No. 2 with a pushing movement of the hands. No. 2 receives it in same position, and passes it to No. 3, etc. Can be played with two balls, started at opposite ends of the circle. The game is then for one to catch the other. A little of this goes a long way.
+
+**VARIATION OF ABOVE.**
+
+Patrols form a circle – number. There are now two teams – odd numbers and even numbers. One ball is given to No. 1, and the other to No. 8 (if there are sixteen players). On the word – Go, the balls are passed round in the same direction, going from odd to odd and from even to even numbers. The first team to catch up the other wins. This game gets very exciting.
 
 ---
-**Fuente:** inspirada en el juego «Medicine Ball» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Medicine Ball». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

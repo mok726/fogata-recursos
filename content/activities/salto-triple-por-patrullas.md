@@ -1,22 +1,24 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Salto Triple por Patrullas"
+title: "Salto Triple"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/salto-triple-por-patrullas/"
-description: "Salto triple (pique, paso y salto) y, en la versión por patrullas, saltos en largo encadenados: cada uno salta desde donde cayó el anterior."
-summary: "Encadenar saltos para que la patrulla llegue lo más lejos posible."
+description: "Salto triple (pique, paso y salto) desde una línea de tiza y, por patrullas, saltos en largo sin carrera encadenados: cada uno salta desde donde cayó el anterior."
+summary: "Pique, paso y salto; o saltos encadenados por patrulla."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En revisión: traducción de Sixty Indoor Games for Scouts (Collyns)"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -55,6 +57,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -62,24 +65,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -128,21 +134,39 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# Salto Triple por Patrullas
+# Salto Triple
 
 ## Resumen
-El salto triple tiene tres partes: un pique sobre el pie derecho, un paso largo cayendo en el izquierdo y un salto final cayendo con los dos pies. En la versión por patrullas, el primero salta en largo con los pies juntos desde la línea, el segundo salta desde donde cayó el primero, y así. Gana la patrulla que llega más lejos.
+Cada uno sale desde una línea de tiza: pique sobre el pie derecho cayendo en el derecho, un paso adelante con el izquierdo y, juntando el derecho, un salto final con los dos pies. También se puede hacer una competencia de salto entre patrullas: el primero salta en largo sin carrera, el segundo sigue saltando desde la marca del primero, y así. Gana la patrulla que llega más lejos.
 
 ## Desarrollo
-1. Marquen una línea de salida.
-2. Practiquen el salto triple: piquen con el pie derecho cayendo en el derecho, den un paso largo cayendo en el izquierdo y salten cayendo con los dos pies.
-3. Para la versión por patrullas, el primero se para con la punta de los pies en la línea y salta en largo con los pies juntos.
-4. Se marca dónde cayeron sus talones.
-5. El segundo se para en esa marca y salta otra vez. Y así, hasta el último.
-6. Gana la patrulla cuya última marca quedó más lejos.
+1. Marquen una línea con tiza.
+2. Cada uno sale desde la línea: pica con el pie derecho cayendo sobre el derecho, da un paso adelante con el izquierdo, junta el derecho y termina con un salto con los dos pies.
+
+### Variante: Salto por patrullas
+1. El primero de cada patrulla hace un salto en largo sin carrera, con los pies juntos, desde la línea.
+2. Se marca dónde cayeron sus talones.
+3. El segundo sigue con otro salto sin carrera desde esa marca, y así hasta el último.
+4. Gana la patrulla que llegó más lejos.
 
 ## Cierre
 - ¿Qué ayudaba a saltar más lejos: los brazos, flexionar las rodillas?
 
+## Notas para el educador
+- En un salón, que el piso no resbale y que haya lugar libre después de la última marca.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**HOP, STEP, AND JUMP.**
+
+Boys take off from a chalk line. Hop from right foot, landing on right foot, take a step forward with left foot, bring up the right foot and finish with a jump off both feet. Or a jumping competition can be arranged between Patrols. First boy makes a standing jump. Second boy carries on with a standing jump from his mark, and so on. Patrol jumping furthest wins.
+
 ---
-**Fuente:** inspirada en el juego «Hop, Step, and Jump» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Hop, Step, and Jump». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

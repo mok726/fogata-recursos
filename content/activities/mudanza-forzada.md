@@ -19,6 +19,8 @@ Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Christian Aid"
+titular_pendiente:
+  - christian-aid
 
 # ========== CLASIFICACIÓN ==========
 branch:

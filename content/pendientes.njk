@@ -49,6 +49,31 @@ styles:
     </details>
   </section>
 
+  {# Una página de revisión por titular (titular_pendiente): enlace
+     para pasarle a cada uno, con todas sus fichas ocultas. #}
+  {% set titulares = collections.titularesPendientes %}
+  <section id="titulares" class="pend-group">
+    <details{% if titulares.length %} open{% endif %}>
+      <summary>
+        <h2>Páginas de revisión por titular <span class="pend-count{% if titulares.length == 0 %} ok{% endif %}">{{ titulares.length }}</span></h2>
+      </summary>
+      <p class="pend-help">Una página por cada titular (o revisor) que tiene que dar el OK, con la lista de sus fichas ocultas. No está en el menú, el sitemap ni la búsqueda: sólo se llega desde acá o con el enlace. Las fichas se asignan con <code>titular_pendiente</code> en el front matter; los nombres están en <code>content/_data/titulares.js</code>.</p>
+      {% if titulares.length == 0 %}
+        <p class="pend-ok">No hay fichas esperando a un titular.</p>
+      {% else %}
+      <ul class="pend-list">
+        {% for t in titulares %}
+          <li>
+            <a href="{{ t.url | url }}">{{ t.nombre }}</a>
+            <span class="pend-tag warn">{{ t.fichas.length }} {{ "ficha" if t.fichas.length == 1 else "fichas" }}</span>
+            <code>{{ site.url }}{{ t.url | url }}</code>
+          </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </details>
+  </section>
+
   {# Fichas publicadas con una nota de estado (motivo_estado). #}
   {% set conNota = [] %}
   {% for a in collections.activitiesSorted %}{% if a.data.motivo_estado %}{% set conNota = (conNota.push(a), conNota) %}{% endif %}{% endfor %}

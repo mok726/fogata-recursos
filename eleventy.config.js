@@ -30,7 +30,7 @@ const fs = require("fs");
 const path = require("path");
 
 // Fichas ocultas (front matter `estado: oculta`): ver lib/estado.js.
-const { esOculta } = require("./lib/estado.js");
+const { esOculta, urlTitular } = require("./lib/estado.js");
 const fichasPublicadas = api =>
   api.getFilteredByGlob("content/activities/*.md")
     .filter(item => !esOculta(item.data));
@@ -99,6 +99,32 @@ eleventyConfig.addCollection("activitiesEnEdicion", api =>
   api.getFilteredByGlob("content/activities/*.md")
     .filter(item => esOculta(item.data) && !esperaPermiso(item))
 );
+
+// Una página de revisión por titular (front matter
+// `titular_pendiente` en las fichas ocultas; lista en
+// content/_data/titulares.js). Sólo los titulares con fichas.
+eleventyConfig.addCollection("titularesPendientes", api => {
+  const titulares = require("./content/_data/titulares.js");
+  const ids = new Set(titulares.map(t => t.id));
+  const ocultas = api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => esOculta(item.data))
+    .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"));
+  const idsDe = item => [].concat(item.data.titular_pendiente || []).map(String);
+  for (const item of ocultas) {
+    for (const id of idsDe(item)) {
+      if (!ids.has(id)) {
+        console.warn(`[titulares] ${item.inputPath}: titular_pendiente «${id}» no está en _data/titulares.js`);
+      }
+    }
+  }
+  return titulares
+    .map(t => ({
+      ...t,
+      url: urlTitular(t),
+      fichas: ocultas.filter(item => idsDe(item).includes(t.id))
+    }))
+    .filter(t => t.fichas.length);
+});
 
 eleventyConfig.addPassthroughCopy("js");
 

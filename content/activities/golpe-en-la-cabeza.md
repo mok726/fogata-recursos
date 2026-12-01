@@ -19,6 +19,8 @@ Origin: "Actividad original"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
+titular_pendiente:
+  - revision-primeros-auxilios
 
 # ========== CLASIFICACIÓN ==========
 branch:

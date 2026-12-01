@@ -1,0 +1,64 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.titularesPendientes
+  size: 1
+  alias: titular
+  addAllPagesToCollections: false
+permalink: "{{ titular.url }}"
+eleventyComputed:
+  title: "Fichas para revisar: {{ titular.nombre }}"
+noindex: true
+nosearch: true
+revisionPrivada: true
+eleventyExcludeFromCollections: true
+styles:
+  - /css/pendientes.css
+---
+{# Página de revisión de un titular: lista las fichas ocultas que
+   esperan su autorización (front matter `titular_pendiente`).
+   No está en el menú, el sitemap ni el buscador; sólo se llega
+   desde /pendientes/ o con el enlace. Ver licencias/fichas-ocultas.md. #}
+{% set fichas = titular.fichas %}
+
+<article class="pend rev-titular">
+
+  <p class="rev-aviso">No publicada · Página de revisión</p>
+
+  <h1>Fichas para revisar</h1>
+  <p class="rev-titular-nombre">{{ titular.nombre }}</p>
+
+  {% if titular.nota %}
+  <p>{{ titular.nota }}</p>
+  {% else %}
+  <p>
+    Estas {{ fichas.length }} fichas de <strong>{{ site.name }}</strong> están basadas en su material.
+    Están preparadas pero <strong>no publicadas</strong>:
+    no aparecen en el sitio ni en los buscadores, y sólo se ven con estos enlaces.
+    Se publican cuando recibamos su autorización. Cualquier corrección o pedido sobre
+    el texto, la atribución o la licencia es bienvenido.
+  </p>
+  {% endif %}
+
+  {% if titular.idioma == "en" %}
+  <p lang="en" class="rev-en">
+    These {{ fichas.length }} activity sheets on <strong>{{ site.name }}</strong> (a free, non-commercial
+    Scouting resource site from Argentina, in Spanish) are based on your material. They are ready but <strong>not published</strong>: they do not
+    appear on the site or in search engines and can only be reached through these links.
+    They will be published once we receive your permission. Any correction or request about
+    the text, credits or license is welcome.
+  </p>
+  {% endif %}
+
+  <ol class="rev-lista">
+    {% for a in fichas %}
+    <li>
+      <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
+      {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
+      {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
+      <a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>
+    </li>
+    {% endfor %}
+  </ol>
+
+</article>

@@ -96,6 +96,12 @@ collections.activities
 
 %}
 
+{# Fichas de esta insignia ocultas a la espera del permiso del titular
+   (estado: oculta + license.pending). Sólo el número, sin enlaces. #}
+{% set ocultasEnEspera =
+  (collections.activitiesEsperaPermiso | badgeView(badge)).stats.total
+%}
+
 
 
 
@@ -159,6 +165,12 @@ collections.activities
       <span class="chip">
         🌲 {{ badgeView.stats.total }}  actividades
       </span>
+
+      {% if ocultasEnEspera %}
+      <span class="chip chip-espera" title="Actividades ya preparadas que todavía no se publican porque esperan la autorización de quien tiene los derechos">
+        🔒 {{ ocultasEnEspera }} {{ "oculta, espera" if ocultasEnEspera == 1 else "ocultas, esperan" }} autorización
+      </span>
+      {% endif %}
 
       <span class="chip">
         🧩 {{ badge.sections | length }} secciones
@@ -560,6 +572,12 @@ collections.activities
       <small>
         actividades
       </small>
+
+      {% if ocultasEnEspera %}
+      <small class="activities-intro-espera">
+        y {{ ocultasEnEspera }} {{ "oculta, pendiente" if ocultasEnEspera == 1 else "ocultas, pendientes" }} de autorización
+      </small>
+      {% endif %}
 
     </div>
 
