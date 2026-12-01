@@ -87,6 +87,19 @@ eleventyConfig.addCollection("activitiesOcultas", api =>
     .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"))
 );
 
+// Ocultas que esperan el permiso del titular (tienen license.pending)
+// y ocultas que todavía estoy editando (el resto). Para /colaborar/.
+const esperaPermiso = item =>
+  !!(item.data.license && item.data.license.pending);
+eleventyConfig.addCollection("activitiesEsperaPermiso", api =>
+  api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => esOculta(item.data) && esperaPermiso(item))
+);
+eleventyConfig.addCollection("activitiesEnEdicion", api =>
+  api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => esOculta(item.data) && !esperaPermiso(item))
+);
+
 eleventyConfig.addPassthroughCopy("js");
 
 
