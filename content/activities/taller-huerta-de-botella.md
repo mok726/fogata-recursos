@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/taller-huerta-de-botella.jpg"
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,10 @@ tags:
   - huerta
   - botellas
   - taller
+
+# ========== MATERIAL DE APOYO ==========
+material_apoyo:
+  - calendario-de-siembra-de-la-huerta
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
