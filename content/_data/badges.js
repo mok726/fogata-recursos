@@ -3439,25 +3439,25 @@ sections: {
     year: "2025"
   },
   sections: {
-    E: {
-      title: "Extras",
-      description: "Actividades Inventadas por mi, o que vi implementar a otros Educadores y yo solo documento."
-    },
     B: {
       title: "Bienestar Emocional",
       description: "Reconocer las emociones, manejar el estrés y cuidarse: juegos, reflexiones y herramientas para sentirse bien."
+    },
+    C: {
+      title: "Cuidado de Mascotas",
+      description: "Qué necesita cada mascota, el bienestar animal y la tenencia responsable."
     },
     D: {
       title: "Ciudadanía Digital",
       description: "Contraseñas, estafas, huella digital, tiempo de pantalla, diseño persuasivo y redes sociales: usar la tecnología con criterio."
     },
+    E: {
+      title: "Extras",
+      description: "Actividades Inventadas por mi, o que vi implementar a otros Educadores y yo solo documento."
+    },
     I: {
       title: "Inclusión y Accesibilidad",
       description: "Detectar barreras, conocer las discapacidades que no se ven y organizar actividades en las que todos puedan participar."
-    },
-    C: {
-      title: "Cuidado de Mascotas",
-      description: "Qué necesita cada mascota, el bienestar animal y la tenencia responsable."
     },
     M: {
       title: "Estación Meteorológica",
