@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/fruta-para-ganar.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min diarios"
-participants: "Individual"
+participants: "1"
 location: "Interior"
 space_required: "Cocina o espacio para preparar frutas"
 

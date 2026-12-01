@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Manual de construcción de la Maleta Solar USB - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -55,7 +55,8 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "Conseguir los componentes"
-participants: "2-4 por maleta"
+participants: "2-30"
+participants_detail: "De 2 a 4 por maleta"
 location: "Interior o exterior"
 space_required: "Taller o mesa de trabajo"
 

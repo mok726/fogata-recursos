@@ -34,7 +34,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "20 min"
-participants: "6-30, en equipos de 3 o 4"
+participants: "6-30"
+participants_detail: "En equipos de 3 o 4"
 location: "Interior o exterior"
 location_detail: "Mejor al aire libre, entre árboles"
 space_required: "Un patio, una plaza o un salón amplio"

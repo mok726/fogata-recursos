@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "20 min"
-participants: "8-40, en parejas"
+participants: "8-40"
+participants_detail: "En parejas"
 location: "Interior o exterior"
 momento: "día o noche"
 space_required: "Espacio libre de 2 x 3 m por pareja"

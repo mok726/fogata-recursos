@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "30 min (preguntas y estrellas) + 15 min (esconderlas)"
-participants: "6-30, de a 2 o 3"
+participants: "6-30"
+participants_detail: "De a 2 o 3"
 location: "Exterior"
 momento: "día o noche"
 space_required: "Bosque o parque conocido, con límites claros"

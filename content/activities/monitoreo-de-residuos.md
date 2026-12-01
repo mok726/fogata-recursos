@@ -37,7 +37,8 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "1 hora (planificación)"
-participants: "Individual o familiar"
+participants: "1-6"
+participants_detail: "Individual o en familia"
 location: "Interior"
 space_required: "Hogar e instalación de residuos"
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "20 min"
-participants: "Toda la Manada, por seisenas"
+participants: "6-30"
+participants_detail: "Toda la Manada, por seisenas"
 location: "Interior o exterior"
 space_required: "10 metros para correr"
 

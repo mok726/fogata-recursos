@@ -18,6 +18,8 @@ source:
 original: true
 Origin: "Actividad original"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En edición: falta la imagen y la revisión final"
 
 # ========== CLASIFICACIÓN ==========
 branch:

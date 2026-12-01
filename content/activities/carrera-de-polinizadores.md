@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -136,7 +136,7 @@ rama_rovers: []
 # Carrera de Polinizadores
 
 ## Resumen
-Es la versión de cuerpo entero de [Sé un Polinizador](../se-un-polinizador/). Surgió porque necesitábamos una actividad en movimiento. Cada participante recibe una tarjeta con un polinizador y lo tiene que actuar. Recorre una pista de obstáculos, junta el «polen» (pelotitas de ping-pong) y lo lleva a la flor de su equipo. Hay una trampa: cada polinizador solo puede llevar el polen de una forma, como pasa en la naturaleza. Gana el equipo que junta más polen.
+Es la versión de cuerpo entero de [Sé un Polinizador](/activities/se-un-polinizador/). Surgió porque necesitábamos una actividad en movimiento. Cada participante recibe una tarjeta con un polinizador y lo tiene que actuar. Recorre una pista de obstáculos, junta el «polen» (pelotitas de ping-pong) y lo lleva a la flor de su equipo. Hay una trampa: cada polinizador solo puede llevar el polen de una forma, como pasa en la naturaleza. Gana el equipo que junta más polen.
 
 ## Objetivos
 - Conocer distintos tipos de polinizadores, no solo las abejas.

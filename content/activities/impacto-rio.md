@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "1 hora (marcar la pista y ubicar las pruebas)"
-participants: "Seis equipos («moléculas»)"
+participants: "12-36"
+participants_detail: "Seis equipos («moléculas»)"
 location: "Exterior"
 space_required: "Recorrido en el terreno del campamento"
 
