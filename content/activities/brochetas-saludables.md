@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,8 +37,9 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "Toda la Colonia"
-location: "Interior"
+participants: "6-30"
+participants_detail: "Toda la Colonia"
+location: "Interior o exterior"
 space_required: "Mesa y acceso a una pileta para lavar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

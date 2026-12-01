@@ -1,0 +1,10 @@
+---
+permalink: /robots.txt
+eleventyExcludeFromCollections: true
+---
+User-agent: *
+Allow: /
+# Formulario de comentarios: una URL por página con parámetros, sin valor para buscadores.
+Disallow: /feedback/
+
+Sitemap: {{ site.url }}{{ '/sitemap.xml' | url }}

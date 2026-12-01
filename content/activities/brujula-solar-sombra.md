@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/brujula-solar-sombra.jpg"
 original: false
 Origin: "Scouts Go Solar - Manual de Energía Solar - Solafrica"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,6 +43,7 @@ responsible:
 prep_time: "10 min"
 participants: "4-20"
 location: "Exterior"
+momento: "día"
 space_required: "Lugar con luz solar directa y tierra blanda"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -75,7 +76,10 @@ link:
   - url: "https://solafrica.ch/wp-content/uploads/2025/11/Manual-de-la-energia-solar-ESPANOL-revisado.pdf"
     caption: "Manual de la Energía Solar, 2.ª ed. 2022 - Solafrica (PDF)"
     icon: "pdf"
-files: []
+files:
+  - filepath: "/recursos/brujula-solar-sombra/tarjetas-metodo-sombra.pdf"
+    caption: "Tarjetas recordatorio del método de la sombra (A4)"
+    icon: "pdf"
 
 # ========== ACTIVIDAD HERMANA (Scouts for SDGs) ==========
 sister:
