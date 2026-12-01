@@ -19,6 +19,8 @@ Origin: "Aprendiendo a ser II - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Junta de Andalucía"
+titular_pendiente:
+  - junta-andalucia
 
 # ========== CLASIFICACIÓN ==========
 branch:

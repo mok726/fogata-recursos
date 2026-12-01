@@ -50,6 +50,35 @@ revise la ficha antes de dar el OK.
 Si un enlace circuló de más, se cambia con `clave_revision: <texto>` en
 el front matter.
 
+## Páginas por titular
+
+Cada ficha oculta que espera el OK de alguien lleva, además, el id del
+titular (o revisor) en el front matter:
+
+```yaml
+titular_pendiente:
+  - omms
+  - kaiciid
+```
+
+Los ids y nombres están en `content/_data/titulares.js` (con `idioma: en`
+la página suma un párrafo en inglés). Con eso se arma una página por
+titular en `/revision/titular/<id>-<clave>/` con todas sus fichas y sus
+enlaces de revisión: es el enlace que se le pasa en el mail. La clave
+sale del id; si el enlace circuló de más, se cambia con `clave` en
+`titulares.js`. Las páginas llevan `noindex, nofollow`, no están en el
+sitemap, el buscador ni los menús, y sólo se enlazan desde /pendientes/
+(sección «Páginas de revisión por titular»). Un titular sin fichas no
+tiene página. Un id que no está en `titulares.js` da un aviso en el build.
+
+Al publicar una ficha, borrar también `titular_pendiente`.
+
+## Contador en las insignias
+
+Cada página de insignia muestra cuántas de sus fichas están ocultas
+esperando permiso (`estado: oculta` + `license.pending`), sólo el número
+y sin enlazarlas.
+
 ## Cuidado
 
 - Oculta no es privada: el repositorio es público y el texto se puede leer
@@ -60,7 +89,7 @@ el front matter.
 
 ## Para publicarla
 
-Borrar `estado: oculta` y `motivo_estado`, subir `version` según
+Borrar `estado: oculta`, `motivo_estado` y `titular_pendiente`, subir `version` según
 la regla de siempre y mergear. Pasa a `/activities/<slug>/` y aparece en
 todo el sitio.
 

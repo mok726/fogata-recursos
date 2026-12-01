@@ -19,6 +19,8 @@ Origin: "OMMS - Desafío EQ in Action (Scouts for SDGs)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la OMMS"
+titular_pendiente:
+  - omms
 
 # ========== CLASIFICACIÓN ==========
 branch:

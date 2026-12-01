@@ -19,6 +19,8 @@ Origin: "Repensar el mundo - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Setem Catalunya"
+titular_pendiente:
+  - setem-catalunya
 
 # ========== CLASIFICACIÓN ==========
 branch:

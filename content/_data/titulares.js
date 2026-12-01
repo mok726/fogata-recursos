@@ -1,0 +1,38 @@
+// Titulares a los que les pedimos permiso para publicar fichas.
+// Cada ficha oculta que espera un permiso lleva en el front matter
+//   titular_pendiente: [id, ...]
+// con uno o más ids de esta lista. Con eso se arma una página por
+// titular en /revision/titular/<id>-<clave>/ con sus fichas, para
+// pasarle un solo enlace (ver licencias/fichas-ocultas.md).
+//
+//   nombre: cómo se lo nombra en la página.
+//   idioma: "en" agrega un párrafo en inglés arriba de la lista.
+//   clave:  pisa la clave del enlace si alguna vez circuló de más.
+module.exports = [
+  { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en" },
+  { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en" },
+  { id: "editorial-ccs", nombre: "Editorial CCS" },
+  { id: "junta-andalucia", nombre: "Junta de Andalucía (Consejería de Educación)" },
+  { id: "pastoral-la-salle", nombre: "Pastoral de La Salle" },
+  { id: "pedro-pablo-sacristan", nombre: "Pedro Pablo Sacristán" },
+  { id: "editorial-cepe", nombre: "Editorial CEPE" },
+  { id: "edualter", nombre: "Edualter" },
+  { id: "apdh", nombre: "Asociación Pro Derechos Humanos de España (APDH)" },
+  { id: "petra", nombre: "Asociación educativa PETRA" },
+  { id: "editorial-popular", nombre: "Editorial Popular / Colectivo Amani" },
+  { id: "valores-com-mx", nombre: "valores.com.mx" },
+  { id: "ceneam", nombre: "Ministerio para la Transición Ecológica de España (CENEAM)" },
+  { id: "setem", nombre: "Setem" },
+  { id: "setem-catalunya", nombre: "Setem Catalunya" },
+  { id: "los-libros-de-la-catarata", nombre: "Los Libros de la Catarata" },
+  { id: "hegoa", nombre: "Hegoa" },
+  { id: "pedro-saez", nombre: "Pedro Sáez" },
+  { id: "ediciones-morata", nombre: "Ediciones Morata" },
+  { id: "christian-aid", nombre: "Christian Aid", idioma: "en" },
+  { id: "new-society", nombre: "New Society Publishers", idioma: "en" },
+  { id: "danone-upc", nombre: "Danone / UPC" },
+  { id: "gerza", nombre: "Gerza" },
+  { id: "msc", nombre: "Movimiento Scout Católico (MSC)" },
+  { id: "escuela-animacion-madrid", nombre: "Escuela de Animación y Educación Juvenil (Comunidad de Madrid)" },
+  { id: "revision-primeros-auxilios", nombre: "Revisión de primeros auxilios", nota: "Fichas de primeros auxilios que esperan la revisión de alguien con formación en el tema antes de publicarse." }
+];

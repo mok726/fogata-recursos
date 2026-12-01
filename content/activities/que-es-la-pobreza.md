@@ -19,6 +19,9 @@ Origin: "Repensar el mundo - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Hegoa y Pedro Sáez"
+titular_pendiente:
+  - hegoa
+  - pedro-saez
 
 # ========== CLASIFICACIÓN ==========
 branch:

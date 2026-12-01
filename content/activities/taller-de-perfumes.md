@@ -20,6 +20,9 @@ Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de Editorial CCS y la Junta de Andalucía"
+titular_pendiente:
+  - editorial-ccs
+  - junta-andalucia
 
 # ========== CLASIFICACIÓN ==========
 branch:
