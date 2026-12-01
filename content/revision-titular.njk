@@ -52,6 +52,20 @@ styles:
   {% endif %}
   {% endif %}
 
+  {% if fichas.length %}
+  <h2 class="rev-fichas-titulo">Fichas</h2>
+  <ol class="rev-lista">
+    {% for a in fichas %}
+    <li>
+      <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
+      {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
+      {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
+      <a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
   {% if titular.insignias.length %}
   <section class="rev-logos">
     <h2>Logos de insignias</h2>
@@ -74,20 +88,6 @@ styles:
       {% endfor %}
     </ul>
   </section>
-  {% endif %}
-
-  {% if fichas.length %}
-  <h2 class="rev-fichas-titulo">Fichas</h2>
-  <ol class="rev-lista">
-    {% for a in fichas %}
-    <li>
-      <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
-      {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
-      {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
-      <a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>
-    </li>
-    {% endfor %}
-  </ol>
   {% endif %}
 
 </article>
