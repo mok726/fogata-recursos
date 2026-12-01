@@ -46,3 +46,8 @@
 .rev-resumen, .rev-origen { display: block; font-size: .9rem; color: #555; }
 .rev-origen { font-size: .8rem; color: #777; }
 .rev-print { font-size: .8rem; color: #888; }
+.rev-logos { margin-top: 1.5rem; }
+.rev-logos h2, .rev-fichas-titulo { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
+.rev-logos-lista { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 1rem; }
+.rev-logos-lista li { text-align: center; font-size: .85rem; }
+.rev-logos-lista img { display: block; width: 96px; height: 96px; object-fit: contain; margin: 0 auto .35rem; }

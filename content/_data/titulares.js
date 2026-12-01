@@ -8,11 +8,15 @@
 //   nombre: cómo se lo nombra en la página.
 //   idioma: "en" agrega un párrafo en inglés arriba de la lista.
 //   clave:  pisa la clave del enlace si alguna vez circuló de más.
+//   insignias: ids de insignias (badges.js) cuyo logo es del titular;
+//     la página pide también permiso para usar esas imágenes.
 module.exports = [
-  { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en" },
-  { id: "saac", nombre: "Scouts de Argentina" },
-  { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en" },
-  { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en" },
+  { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en",
+    insignias: ["agricultura", "bosques", "genero", "nutricion", "agua", "sacc", "cambioclimatico", "gobernanza", "restauracion", "saludmental", "oceano", "rrd", "biodiversidad", "energia", "desperdicio", "hambre", "suelos", "polinizadores", "ciudadesverdes"] },
+  { id: "saac", nombre: "Scouts de Argentina", insignias: ["mundomejor", "gosolar"] },
+  { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en",
+    insignias: ["plastics", "cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
+  { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en", insignias: ["dialogopaz", "interreligioso"] },
   { id: "editorial-ccs", nombre: "Editorial CCS" },
   { id: "junta-andalucia", nombre: "Junta de Andalucía (Consejería de Educación)" },
   { id: "pastoral-la-salle", nombre: "Pastoral de La Salle" },
