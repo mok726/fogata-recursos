@@ -36,7 +36,7 @@ styles:
     Estas {{ fichas.length }} fichas de <strong>{{ site.name }}</strong> están basadas en su material.
     Están preparadas pero <strong>no publicadas</strong>:
     no aparecen en el sitio ni en los buscadores, y sólo se ven con estos enlaces.
-    Se publican cuando recibamos su autorización. Cualquier corrección o pedido sobre
+    Se publican cuando reciba su autorización. Cualquier corrección o pedido sobre
     el texto, la atribución o la licencia es bienvenido.
   </p>
   {% endif %}
@@ -46,7 +46,7 @@ styles:
     These {{ fichas.length }} activity sheets on <strong>{{ site.name }}</strong> (a free, non-commercial
     Scouting resource site from Argentina, in Spanish) are based on your material. They are ready but <strong>not published</strong>: they do not
     appear on the site or in search engines and can only be reached through these links.
-    They will be published once we receive your permission. Any correction or request about
+    They will be published once I receive your permission. Any correction or request about
     the text, credits or license is welcome.
   </p>
   {% endif %}
@@ -70,13 +70,13 @@ styles:
   <section class="rev-logos">
     <h2>Logos de insignias</h2>
     <p>
-      También pedimos permiso para usar {{ "el logo de esta insignia" if titular.insignias.length == 1 else "los logos de estas " + titular.insignias.length + " insignias" }}
-      en sus páginas del sitio. No usamos el logo de la organización.
+      También pido permiso para usar {{ "el logo de esta insignia" if titular.insignias.length == 1 else "los logos de estas " + titular.insignias.length + " insignias" }}
+      en sus páginas del sitio para facilitar a los educadores la búsqueda y asociación de actividades. No uso el logo de la organización.
     </p>
     {% if titular.idioma == "en" %}
     <p lang="en" class="rev-en">
-      We also ask your permission to use {{ "this badge logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " badge logos" }}
-      on their pages of the site. We do not use the organization's logo.
+      I also ask your permission to use {{ "this badge logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " badge logos" }}
+      on their pages of the site, to help leaders find and relate activities. I do not use the organization's logo.
     </p>
     {% endif %}
     <ul class="rev-logos-lista">
