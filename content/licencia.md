@@ -38,7 +38,7 @@ Como alternativa, podés abrir un [issue en GitHub](https://github.com/mok726/fo
 
 ## Estado de las autorizaciones
 
-Actualizado el 24/11/2026. "Autorizado" es lo que la fuente permite por escrito; "en espera" significa que pedí permiso y todavía no tengo respuesta.
+Actualizado el 01/12/2026. "Autorizado" es lo que la fuente permite por escrito; "en espera" significa que pedí permiso y todavía no tengo respuesta.
 
 | Fuente | Titular | Qué está autorizado | Estado |
 |---|---|---|---|
@@ -47,8 +47,9 @@ Actualizado el 24/11/2026. "Autorizado" es lo que la fuente permite por escrito;
 | Insignia de Ciudades Verdes (2025) de la FAO | FAO | Adaptar y publicar citando la fuente (CC BY 4.0) | Autorizado |
 | Insignias de la FAO anteriores a 2019: Agua, Biodiversidad, Bosques, Cambio Climático, Seguridad Alimentaria, Nutrición, Océano, Hambre y Suelos | FAO | Copiar y usar el original con fines no comerciales, citando a la FAO. **No** traducir ni adaptar sin permiso | En espera: solicitado a la FAO el 26/10/2026 |
 | Imágenes de las insignias YUNGA | FAO | Sin confirmar (las licencias de la FAO excluyen su logo) | En espera: solicitado a la FAO el 26/10/2026 |
-| Kits Tide Turners Plastic Challenge y Champions for Nature | OMMS (World Scout Bureau Inc.) | CC BY-NC-SA 2.5 según los [términos de scout.org](https://www.scout.org/terms-and-conditions); los kits autorizan la reproducción por organizaciones scouts nacionales miembro | Parcial: confirmación expresa solicitada a la OMMS el 26/10/2026 y el 09/11/2026 |
-| Manual Scouts Go Solar | Solafrica (adaptación al español: A. Castillo Rosas) | Publicación en este sitio, autorizada por Solafrica el 09/11/2026 | Parcial: falta Scouts de Argentina (solicitado el 26/10/2026) y la confirmación expresa de la OMMS, cuyos términos (CC BY-NC-SA 2.5) lo permitirían |
+| Kits Tide Turners Plastic Challenge y Champions for Nature | OMMS (World Scout Bureau Inc.) | CC BY-NC-SA 2.5 según los [términos de scout.org](https://www.scout.org/terms-and-conditions); los kits autorizan la reproducción por organizaciones scouts nacionales miembro | Autorizado (licencia CC publicada) |
+| Manual Scouts Go Solar | Solafrica (adaptación al español: A. Castillo Rosas) | Publicación en este sitio, autorizada por Solafrica el 09/11/2026 | Autorizado |
+| Wolf Cub's Handbook (Baden-Powell) | Dominio público (B-P murió en 1941) | Traducir, adaptar y publicar | Autorizado; igual pedí permiso a The Scout Association y aviso a los relacionados |
 | Scouts por los ODS – Mundo Mejor | Scouts de Argentina | No hay licencia publicada | En espera: solicitado a Scouts de Argentina el 26/10/2026 |
 
 Si un titular rechaza el pedido, retiro el material afectado.

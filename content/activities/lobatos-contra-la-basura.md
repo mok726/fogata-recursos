@@ -88,13 +88,11 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Dominio público en Argentina, el Reino Unido y otros países"
+  name: "Dominio público"
   url: ""
   image: ""
-  note: "Robert Baden-Powell murió en 1941. Su obra es de dominio público en muchos países, entre ellos Argentina (donde se hace este sitio) y el Reino Unido (país de origen de la obra). La traducción y la adaptación son de Fogata de Recursos."
+  note: "Robert Baden-Powell murió en 1941. Su obra es de dominio público en muchos países, entre ellos Argentina (donde se hace este sitio) y el Reino Unido (país de origen de la obra). La traducción y la adaptación son de Fogata de Recursos. Igual se le está pidiendo permiso a The Scout Association (Reino Unido) y avisando a los relacionados."
   allowed: "Copiar, traducir, adaptar y difundir el texto original en los países donde la obra es de dominio público, como Argentina y el Reino Unido."
-  pending: "Para el resto de los países se pidió autorización a The Scout Association (Reino Unido) y se espera respuesta."
-  status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
 attributions:

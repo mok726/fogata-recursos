@@ -119,8 +119,9 @@ publicadas. Aplicarlos al publicar:
 
 - FAO y Scouts de Argentina (01/12/2026): se ocultaron las 765 fichas de
   ediciones FAO sin licencia CC (Agua, Biodiversidad, Bosques, SACC, Cambio
-  climático, Nutrición, Océano, Suelos, Hambre), las 10 de Mundo Mejor y las
-  13 de Go Solar. Al publicarlas, volver a enlazar «Solo Lluvia por el
+  climático, Nutrición, Océano, Suelos, Hambre), y las 10 de Mundo Mejor
+  (las 13 de Go Solar se volvieron a publicar ese mismo día: alcanza con
+  el permiso de Solafrica). Al publicarlas, volver a enlazar «Solo Lluvia por el
   Desagüe Pluvial» y «Midiendo el Clima» en la serie «Estación meteorológica
   de patrulla» (pluviómetro, barómetro, termómetro, arco iris, tornado,
   anemómetro, veleta) y «Auditoría personal del agua» en la ecoauditoría.
