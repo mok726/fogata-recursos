@@ -12,7 +12,10 @@
   })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ activity.data.title }}</title>
+  <title>{% if activity.data.oculta %}[NO PUBLICADA] {% endif %}{{ activity.data.title }}</title>
+  {% if activity.data.oculta %}
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  {% endif %}
 
   {# Versión imprimible: los buscadores deben indexar la ficha normal. #}
   <link rel="canonical" href="{{ site.url }}{{ activity.url | url }}">
@@ -28,6 +31,12 @@
 
 {% set d = activity.data %}
 
+{% if d.oculta %}
+{% set license = d.license %}
+{% set motivo_estado = d.motivo_estado %}
+{% include "components/aviso-oculta.njk" %}
+{% endif %}
+
 {# El encabezado se repite en cada hoja (thead). El pie lo pone el
    navegador (fecha, URL y número de página). #}
 <table class="print-document">
@@ -39,7 +48,7 @@
           <span>{{ site.name }}</span>
         </div>
         <div class="ph-ficha">
-          {% if d.activity_code %}<span>{{ d.activity_code }}</span>{% endif %}
+          {% if d.activity_code %}<span>{% if d.activity_code is string %}{{ d.activity_code }}{% else %}{{ d.activity_code | join(" · ") }}{% endif %}</span>{% endif %}
           {% if d.version %}<span>v{% if d.version | isDraft %} borrador{% else %}{{ d.version }}{% endif %}</span>{% endif %}
         </div>
       </header>
@@ -182,7 +191,7 @@
   {# ---------- Enlace a la ficha completa ---------- #}
   <section class="pf-pie">
     <div class="pf-online">
-      {% if activity.fileSlug %}
+      {% if activity.fileSlug and not d.oculta %}
       <img src="{{ '/imagenes/actividades/qr/' | url }}{{ activity.fileSlug }}.png" class="activity-qr" alt="QR de la ficha">
       {% endif %}
       <div>

@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "30 min"
-participants: "6-30, en equipos de 3 o 4"
+participants: "6-30"
+participants_detail: "En equipos de 3 o 4"
 location: "Interior o exterior"
 space_required: "Una mesa por equipo"
 

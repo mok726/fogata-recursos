@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min (imprimir las planillas)"
-participants: "Todo el Grupo, por ramas"
+participants: "10-100"
+participants_detail: "Todo el Grupo, por ramas"
 location: "Interior"
 space_required: "El local scout"
 

@@ -2529,10 +2529,6 @@ sections: {
       title: "Primeros Auxilios y Emergencias",
       description: "Actividades propias para prepararse ante una emergencia sin tratamientos: botiquín, pedir ayuda, llamar al 107 o al 911, la cadena de ayuda, señales de auxilio y emergencias del hogar."
     },
-    I: {
-      title: "Primeros Auxilios: Qué Hacer",
-      description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas. Se practican con un instructor con formación reconocida; no reemplazan un curso."
-    },
     J: {
       title: "Juegos de Orientación",
       description: "Juegos de mesa y de terreno para aprender la rosa de los vientos, leer mapas, seguir rumbos y organizar carreras de orientación (inspirados en la cartilla de Juan Manuel Lourenço)."
@@ -3038,6 +3034,67 @@ sections: {
     D: {
       title: "Respeto a los Demás",
       description: "Justicia, solidaridad y prejuicios: compartir, ponerse en el lugar del otro y cuidar la casa común."
+    }
+  }
+},
+{
+  id: "sensaction",
+  name: "Sensaciones en Acción (Les Scouts)",
+  description:
+    "Actividades de sentido y valores inspiradas en las fichas **«Sens'Action»** de *Les Scouts (Bélgica)*: asombro, autoestima, perdón, gratuidad, justicia, la muerte, la espiritualidad y la prevención del acoso.",
+  summary:
+    "*Esta no es una insignia oficial*: es una colección inspirada en **«Sens'Action»**, el programa de actividades de sentido y valores de **Les Scouts – Fédération des Scouts Baden-Powell de Belgique** (Les Scouts ASBL). \nSu nombre juega con *sens* (sentido) y *action* (acción): actividades para que cada protagonista se haga preguntas y las lleve a la vida del grupo.\n\n<p>Las fichas de Les Scouts tienen una versión para cada rama: Baladins (6 a 8 años) similar a nuestros Castores, Louveteaux (8 a 12) similar a nuestros Lobatos y Lobeznas, Éclaireurs (12 a 16)  similar a nuestra Unidad Scout, y Pionniers (16 a 18)  similar a nuestros Caminantes, los Rovers ya son considerados Adultos. Acá, para cada actividad hay una sola ficha con las instrucciones de cada rama, con una traducción al español con adaptaciones al lenguaje, los modos, y las costumbres de Argentina, y notas que creo utiles para el educador, se incluye tambien el texto original en francés (especialmente util para algunos ya que no es un leguaje que domine y debi apoyarme en la IA).\n\n<p>Las secciones agrupan las temáticas de Sens'Action. Incluye también las fichas de 2006 que **ASDE - Scouts de España** tradujo en **«Aprendiendo a ser II»**.\n\n<p>Las actividades son de **Les Scouts ASBL**, que autorizó su traducción y adaptación; acá solo las acercamos a otros dirigentes. \nBasado en **«Fiches Sensaction»***, *© Les Scouts – Fédération des Scouts Baden-Powell de Belgique*. Adaptado con permiso.",
+  logo: "/imagenes/insignias/sensaction.png",
+  hero_image: "/imagenes/insignias/sensaction-hero.jpg",
+  hero_prompt: "Kids and teenagers aged 7 to 17 at dusk at a campsite lying on blankets on the grass looking up at the first stars, some pointing at the sky, others sitting in a small circle talking quietly around a lantern, a leader kneeling with them, tents and trees in the background, calm blue and orange light. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Les Scouts ASBL – Fichas Sens'Action (catálogo actual, en francés)",
+      url: "https://partage.lesscouts.be/fr/activites/sensaction/tous/tous"
+    },
+    {
+      name: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique",
+      url: "https://www.lesscouts.be/"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. El permiso no cubre obras de otros autores que las fichas citen (libros, cuentos, películas, canciones): esas se citan, no se copian."
+  },
+  attribution: {
+    organization: "Les Scouts ASBL (Bélgica)",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Usá las instrucciones de tu rama: cada ficha trae una versión por edad",
+      "Las actividades no son confesionales: respetá las creencias de cada protagonista y las orientaciones de tu organización scout nacional",
+      "Lo que se dice en el grupo queda en el grupo: cuidá que nadie quede expuesto y que todos puedan pasar si no quieren hablar"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Asombro y Sentido",
+      description: "Maravillarse ante la naturaleza y el cielo, vivir el cambio, hablar de la muerte, de Dios y de las grandes preguntas."
+    },
+    B: {
+      title: "Conocerse y Quererse",
+      description: "Ser y tener, el placer, la confianza, la autoestima y lo que de verdad importa en la vida."
+    },
+    C: {
+      title: "Vivir con los Demás",
+      description: "Perdonar, dar sin esperar nada a cambio, recibir al que llega y compartir la vida del grupo."
+    },
+    D: {
+      title: "Un Mundo Más Justo",
+      description: "Otras culturas, desigualdad, derechos, libertad de expresión, respeto y compromiso con la comunidad."
+    },
+    E: {
+      title: "Convivir sin Acoso",
+      description: "Prevención del acoso: cohesión del grupo, conocerse, empatía, prejuicios y cómo actuar."
     }
   }
 },

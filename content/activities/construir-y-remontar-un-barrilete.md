@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "6-30, de a dos"
+participants: "6-30"
+participants_detail: "De a dos"
 location: "Exterior"
 location_detail: "Se construye adentro o afuera; se remonta al aire libre"
 space_required: "Mesas grandes y después un campo abierto, lejos de cables y árboles"

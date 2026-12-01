@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "Equipos de 3 a 5"
+participants: "6-30"
+participants_detail: "En equipos de 3 a 5"
 location: "Interior o exterior"
 space_required: ""
 

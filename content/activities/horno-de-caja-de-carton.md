@@ -44,7 +44,8 @@ tools: []
 responsible:
   - "Scouter"
 prep_time: "10 minutos"
-participants: "4-8 por patrulla"
+participants: "8-30"
+participants_detail: "En patrullas de 4 a 8"
 location: "Exterior"
 momento: "día o noche"
 space_required: "El lugar de fogón del campamento"

@@ -22,6 +22,56 @@ styles:
     Página interna: no figura en el menú, el sitemap ni la búsqueda.
   </p>
 
+  {# Fichas ocultas (estado: oculta): no se ven en el sitio; estos son
+     sus enlaces de revisión, para revisarlas o pasárselos al titular. #}
+  {% set ocultas = collections.activitiesOcultas %}
+  <section id="ocultas" class="pend-group">
+    <details{% if ocultas.length %} open{% endif %}>
+      <summary>
+        <h2>Fichas ocultas <span class="pend-count{% if ocultas.length == 0 %} ok{% endif %}">{{ ocultas.length }}</span></h2>
+      </summary>
+      <p class="pend-help">Fichas con <code>estado: oculta</code>: no aparecen en el sitio ni en buscadores. Sólo se ven con estos enlaces. Para publicarlas, borrar <code>estado</code> (o poner <code>publicada</code>).</p>
+      {% if ocultas.length == 0 %}
+        <p class="pend-ok">No hay fichas ocultas.</p>
+      {% else %}
+      <ul class="pend-list">
+        {% for a in ocultas %}
+          <li>
+            <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+            {% if a.data.motivo_estado %}<span class="pend-tag warn">{{ a.data.motivo_estado }}</span>
+            {% elif a.data.license and a.data.license.pending %}<span class="pend-tag warn">espera permiso</span>{% endif %}
+            <code>{{ site.url }}{{ a.url | url }}</code>
+            <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
+          </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </details>
+  </section>
+
+  {# Fichas publicadas con una nota de estado (motivo_estado). #}
+  {% set conNota = [] %}
+  {% for a in collections.activitiesSorted %}{% if a.data.motivo_estado %}{% set conNota = (conNota.push(a), conNota) %}{% endif %}{% endfor %}
+  {% if conNota.length %}
+  <section id="con-nota" class="pend-group">
+    <details open>
+      <summary>
+        <h2>Publicadas con nota de estado <span class="pend-count">{{ conNota.length }}</span></h2>
+      </summary>
+      <p class="pend-help">Fichas visibles en el sitio con <code>motivo_estado</code> (la nota sólo se ve acá).</p>
+      <ul class="pend-list">
+        {% for a in conNota %}
+          <li>
+            <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+            <span class="pend-tag warn">{{ a.data.motivo_estado }}</span>
+            <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </details>
+  </section>
+  {% endif %}
+
   <nav class="pend-resumen">
     {% for g in p.groups %}
       <a href="#{{ g.id }}" class="pend-chip{% if g.items.length == 0 %} ok{% elif g.info %} info{% endif %}">
