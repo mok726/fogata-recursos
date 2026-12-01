@@ -176,7 +176,82 @@ Se lee un cuento rimado que cuenta cómo sería un mundo al revés, en el que ga
 
 ## Texto original completo de la actividad
 
-El texto original completo (con las ilustraciones y los anexos) está en el PDF de Manos Unidas, en castellano: [El cuento del revés](https://www.manosunidas.org/sites/default/files/2026-10/El%20cuento%20del%20rev%C3%A9s%20castellano.pdf).
+Texto original de Manos Unidas, en castellano de España y sin cambios (se omiten las ilustraciones, las plantillas y los enlaces a vídeos y canciones). Material original: [El cuento del revés](https://www.manosunidas.org/sites/default/files/2026-10/El%20cuento%20del%20rev%C3%A9s%20castellano.pdf).
+
+
+#### Actividades para el Cuento del Revés
+
+Contenidos que puedes trabajar con esta actividad Área 1. Conocimiento de sí mismo y autonomía personal: Bloque 1, 2, 3.  
+Área 2. Conocimiento del entorno: Bloque 3.  
+Área 3. Lenguajes: comunicación y representación: Bloque 1, 3.  
+La bondad es aquel sentimiento que nos lleva a ser humildes, a no sentirnos superiores a los demás y a saber pedir perdón y reparar el daño causado.  
+Además, la bondad implica ser responsables de nuestros actos y hacer lo correcto.  
+Desde este enfoque y, a partir del contenido del cuento, profundizaremos en la necesidad de identificar aquellos comportamientos que nos llevan a alejarnos de lo que implica el valor de la bondad, en nuestra relación con los y las demás.
+
+#### Ficha de Lectura
+
+#### El Cuento del Revés
+
+Necesitaremos Texto de El cuento del revés (Anexo y enlace).  
+Desarrollo Leer a los niños y a las niñas el cuento acompañado de las imágenes la presentación.  
+Al finalizar la lectura, en caso de verse necesario, iniciar una ronda de preguntas para asegurarnos de que han seguido adecuadamente la historia.  
+Deberán responder si las siguientes frases son verdaderas o falsas.
+- Las personas buenas nunca piden perdón.
+- Las personas buenas no son envidiosas.
+- Las personas buenas se sienten superiores a los demás.
+- Las personas buenas comparten y son generosas.
+Continuar repasando el cuento con preguntas como estas:
+- ¿Qué es lo que más os ha llamado la atención de este cuento?
+- Se habla de ser envidioso o envidiosa ¿sabéis que es la envidia? ¿Es bueno comportarse así?
+- ¿Conocéis personas que no comparten? ¿Es bueno comportarse así?
+- Cuando se hace algo mal o se hace daño a otra persona, ¿hay que pedir perdón?
+Recordar y comentar los párrafos rimados del final del cuento:  
+Respeta, cuida y aprende a valorar lo que hay en el interior de los demás.  
+Ayuda, perdona y comparte,  
+sin envidias y alegrándote.  
+¿Qué habéis aprendido con este cuento?
+
+ANEXO
+
+#### El Cuento del Revés
+
+Este es el cuento del mundo al revés,  
+gana el premio quien no se porta bien.  
+Tienes envidia, no pasa nada,  
+a tu rival, dale una patada.  
+Yo quiero eso y esto también,  
+lo suyo, lo tuyo y lo de aquel.  
+Todo para mí. Compartir ¿para qué?  
+Me he equivocado, pero da igual,  
+te echo las culpas y a continuar.  
+¿Pedir perdón? ¡Jamás!  
+Por algo soy superior a los demás.  
+Pero este cuento no quiero leer,  
+yo quiero ser buena persona y hacerlo bien.  
+¡Dale la vuelta y empieza otra vez!  
+¡A la de una, a la de dos y a la de tres!  
+(Le damos la vuelta al cuento)  
+Respeta, cuida y aprende a valorar lo que hay en el interior de los demás.  
+Ayuda, perdona y comparte,  
+sin envidias y alegrándote.
+
+#### Gracias Por Tu Bondad
+
+#### Y Tu Buen Comportamiento,
+
+CON ELLO HAS CONSEGUIDO…  
+¡DARLE LA VUELTA A ESTE CUENTO!
+
+#### Le Damos la Vuelta Al Cuento
+
+Necesitaremos Texto de El cuento del revés.  
+Pinturas y folios.  
+Desarrollo Al finalizar la lectura del cuento, hacer una lista con lo que qué significa ser buena persona, tal y como aparece en los párrafos rimados del final del cuento.  
+En gran grupo, pedir a los niños y las niñas que añadan a la lista más cosas que nos ayuden a ser buenas personas.  
+Indicar que cada persona vaya eligiendo qué cualidad de esa lista va a dibujar (ej., compartir, pedir perdón, etc.).  
+Una vez que toda la clase ha elegido su cualidad, repartir folios y pinturas para que la plasmen en un dibujo.  
+Colgar en un lugar visible del aula todos los dibujos agrupándolos por la cualidad dibujada. Cada niño y niña explicará lo que ha dibujado y lo colgaremos en el mural.  
+Hacer un repaso de todas las propuestas y utilizar el mural para asentar lo trabajado con el cuento.
 
 ---
 **Fuente:** *El cuento del revés*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.

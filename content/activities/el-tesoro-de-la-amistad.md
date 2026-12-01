@@ -161,7 +161,55 @@ Se lee un texto en verso en el que la protagonista cuenta cómo es su amiga Dani
 
 ## Texto original completo de la actividad
 
-El texto original completo (con las ilustraciones y los anexos) está en el PDF de Manos Unidas, en castellano: [El tesoro de la Amistad](https://www.manosunidas.org/sites/default/files/2026-08/El%20tesoro%20de%20la%20Amistad%20castellano.pdf).
+Texto original de Manos Unidas, en castellano de España y sin cambios (se omiten las ilustraciones, las plantillas y los enlaces a vídeos y canciones). Material original: [El tesoro de la Amistad](https://www.manosunidas.org/sites/default/files/2026-08/El%20tesoro%20de%20la%20Amistad%20castellano.pdf).
+
+
+#### Actividades para Realizar con el Texto
+
+#### El Tesoro de la Amistad
+
+Contenidos que puedes trabajar con esta actividad Área Conocimiento de sí mismo y autonomía personal: Bloque 1, 2, 3 y 4.  
+Área Conocimiento del entorno: Bloque 2.  
+Área Lenguajes: Comunicación y representación: Bloque 1, 3 y 4.
+
+#### Ficha de Lectura
+
+#### El Tesoro de la Amistad
+
+Necesitaremos El tesoro de la Amistad (Anexo y enlace)  
+Consideraciones previas Con este texto, queremos hacer reflexionar al alumnado sobre qué aspectos y valores son importantes a la hora de consolidar nuestras amistades, de hacerlas auténticas y duraderas.  
+Formar y mantener amistades saludables implica dar y recibir. Hacer saber a tus amigos y amigas que te importan y que los aprecias puede ayudar a fortalecer el vínculo.  
+El mensaje que resume el contenido es:  
+Para mantener la amistad hay que aceptar a las otras personas como son, resaltar sus cosas buenas, escuchar,  
+ayudar y compartir.  
+Desarrollo
+- Leer a los niños y las niñas El Tesoro de la Amistad.
+- Una vez terminada la lectura, reflexionar a partir de preguntas como estas:
+- ¿Qué le gusta a la protagonista hacer con su amiga Daniela?
+- Es muy importante demostrarse el cariño, ¿Demostramos a nuestros amigos y amigas que les queremos? Si no es así, ¿debemos hacerlo?
+- ¿Qué tenemos que hacer cuando nos enfadamos con alguna amiga o amigo?
+- Explicar que es muy importante estar atentos/as a lo que les pasa a nuestros amigos/as para poder ayudarles si lo necesitan, animarles si están tristes, incluir a todos en los juegos y apoyarles en lo que necesiten.
+- ¿Lo habéis hecho en alguna ocasión? Dejar que cuenten.
+- Pedirles que cuenten ejemplos de lo que les gusta hacer o lo que comparten, con sus amigos y amigas.
+- Para terminar, recordar el último párrafo del cuento:
+Este mensaje debes valorar:  
+COMPARTIR, QUERERSE y PERDONAR hacen que la AMISTAD sea de VERDAD.  
+Y si la cuidas… ¡el tesoro más grande tendrás!  
+¿Os queda claro lo que quiere decir?
+
+#### El Tesoro de la Amistad
+
+Mi amiga Daniela es muy divertida, jugamos juntas todos los días.  
+Mi amiga Daniela piensa mucho en mí, es muy generosa y sabe compartir.  
+Mi amiga Daniela sabe cuáles son mis cosas favoritas y cuando hago algo bien siempre me felicita.  
+A mi amiga Daniela la quiero infinito porque me ayuda cuando lo necesito.  
+Mi amiga Daniela me anima si estoy triste y para alegrarme me cuenta un chiste.  
+Mi amiga Daniela siempre me apoya, y si lo hago mal, me ayuda a mejorar.  
+Mi amiga Daniela tiene un gran corazón y cuando nos enfadamos, nos pedimos perdón.  
+Mi amiga Daniela es muy especial, compartimos todo y lo pasamos genial.  
+Este mensaje debes valorar:  
+COMPARTIR, QUERERSE y PERDONAR hacen que la AMISTAD sea de VERDAD.  
+Y si la cuidas… ¡el tesoro más grande tendrás!
 
 ---
 **Fuente:** *El tesoro de la Amistad*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
