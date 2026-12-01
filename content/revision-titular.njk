@@ -28,6 +28,7 @@ styles:
   <h1>Fichas para revisar</h1>
   <p class="rev-titular-nombre">{{ titular.nombre }}</p>
 
+  {% if fichas.length %}
   {% if titular.nota %}
   <p>{{ titular.nota }}</p>
   {% else %}
@@ -49,7 +50,34 @@ styles:
     the text, credits or license is welcome.
   </p>
   {% endif %}
+  {% endif %}
 
+  {% if titular.insignias.length %}
+  <section class="rev-logos">
+    <h2>Logos de insignias</h2>
+    <p>
+      También pedimos permiso para usar {{ "el logo de esta insignia" if titular.insignias.length == 1 else "los logos de estas " + titular.insignias.length + " insignias" }}
+      en sus páginas del sitio. No usamos el logo de la organización.
+    </p>
+    {% if titular.idioma == "en" %}
+    <p lang="en" class="rev-en">
+      We also ask your permission to use {{ "this badge logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " badge logos" }}
+      on their pages of the site. We do not use the organization's logo.
+    </p>
+    {% endif %}
+    <ul class="rev-logos-lista">
+      {% for b in titular.insignias %}
+      <li>
+        <img src="{{ b.logo | url }}" alt="Logo de la insignia {{ b.name }}" loading="lazy" width="96" height="96">
+        <span>{{ b.name }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if fichas.length %}
+  <h2 class="rev-fichas-titulo">Fichas</h2>
   <ol class="rev-lista">
     {% for a in fichas %}
     <li>
@@ -60,5 +88,6 @@ styles:
     </li>
     {% endfor %}
   </ol>
+  {% endif %}
 
 </article>

@@ -121,9 +121,14 @@ eleventyConfig.addCollection("titularesPendientes", api => {
     .map(t => ({
       ...t,
       url: urlTitular(t),
-      fichas: ocultas.filter(item => idsDe(item).includes(t.id))
+      fichas: ocultas.filter(item => idsDe(item).includes(t.id)),
+      // Logos de insignias del titular (no el de la organización).
+      insignias: (t.insignias || [])
+        .map(id => badges.find(b => b.id === id))
+        .filter(Boolean)
+        .map(b => ({ id: b.id, name: b.name, logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
     }))
-    .filter(t => t.fichas.length);
+    .filter(t => t.fichas.length || t.insignias.length);
 });
 
 eleventyConfig.addPassthroughCopy("js");

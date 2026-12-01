@@ -243,7 +243,7 @@ sections: {
   license: {
     type: "CC BY-NC-SA 4.0",
     url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
-    note: "Las actividades de la FAO usan CC BY-NC-SA 4.0. Las del kit Tide Turners (© World Scout Bureau) esperan autorización, solicitada a la OMMS el 26/10/2026. Ver la licencia de cada actividad."
+    note: "Las actividades de la FAO usan CC BY-NC-SA 4.0. Las del kit Tide Turners (© World Scout Bureau) se publican según los términos de scout.org (CC BY-NC-SA 2.5). Ver la licencia de cada actividad."
   },
   attribution: {
     organization: "FAO",
@@ -621,7 +621,7 @@ sections: {
   license: {
     type: "© Solafrica – Publicación autorizada por Solafrica",
     url: "https://solafrica.ch/en/projects/scouts-go-solar-international/downloads/",
-    note: "Titular: Solafrica (manual Scouts Go Solar, 2015), que autorizó la publicación el 09/11/2026. Pendiente: Scouts de Argentina (solicitada el 26/10/2026) y la OMMS."
+    note: "Titular: Solafrica (manual Scouts Go Solar, 2015), que autorizó la publicación el 09/11/2026."
   },
   attribution: {
     organization: "Scouts de Argentina www.scouts.org.ar",
@@ -921,9 +921,9 @@ sections: {
         }
       ],
   license: {
-    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
-    url: "https://www.scout.org",
-    note: "Autorizado: reproducción por organizaciones miembro de la OMMS. Pendiente: publicación en este sitio, autorización solicitada a la OMMS el 26/10/2026."
+    type: "© World Scout Bureau Inc. – CC BY-NC-SA 2.5 (términos de scout.org)",
+    url: "https://www.scout.org/terms-and-conditions",
+    note: "Según los términos de scout.org, el material se ofrece bajo CC BY-NC-SA 2.5: las adaptaciones se publican con CC BY-NC-SA 4.0, citando a la OMMS."
   },
   attribution: {
     organization: "OMMS (World Organization of the Scout Movement)",
@@ -2384,7 +2384,7 @@ sections: {
   license: {
     type: "Dominio público en Argentina, el Reino Unido y otros países",
     url: "",
-    note: "Robert Baden-Powell murió en 1941. Su obra es de dominio público en muchos países, entre ellos Argentina (donde se hace este sitio) y el Reino Unido (país de origen de la obra). Para el resto de los países se pidió autorización a The Scout Association y se espera respuesta. Las traducciones y adaptaciones son de Fogata de Recursos."
+    note: "Robert Baden-Powell murió en 1941. Su obra es de dominio público en muchos países, entre ellos Argentina (donde se hace este sitio) y el Reino Unido (país de origen de la obra). Igual se le está pidiendo permiso a The Scout Association (Reino Unido) y avisando a los relacionados. Las traducciones y adaptaciones son de Fogata de Recursos."
   },
   attribution: {
     organization: "Robert Baden-Powell",
