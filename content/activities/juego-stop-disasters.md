@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "OMMS - Mensajeros de la Paz (Scouts for SDGs)"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la OMMS"
 
 # ========== CLASIFICACIÓN ==========
 branch:

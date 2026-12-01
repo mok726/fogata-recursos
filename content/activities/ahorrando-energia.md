@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/ahorrando-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o familiar"
+participants: "1-6"
+participants_detail: "Individual o en familia"
 location: "Interior"
 space_required: "Hogar"
 
@@ -110,14 +111,14 @@ complexity_execution: 2
 complexity_organizer: 2
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth making a list of energy uses at home, identifying energy-saving opportunities, and implementing tips like using LED lighting, sealing windows, and turning down thermostats. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, saving energy at home. Educational household sustainability scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
+  - Investigación
 category:
   - Hogar
   - Energía
