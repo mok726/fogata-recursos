@@ -18,7 +18,7 @@ original: true
 Origin: "Actividad original"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen y probar la construcción"
+motivo_estado: "En edición: falta probar la construcción"
 
 # ========== CLASIFICACIÓN ==========
 branch:
