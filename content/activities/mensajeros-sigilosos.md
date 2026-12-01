@@ -1,21 +1,21 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Mensajeros Sigilosos"
+title: "Carrera de Mensajes"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/mensajeros-sigilosos/"
-description: "Cuatro mensajeros, en distintos puntos del salón, se pasan un mensaje en secreto avanzando como si estuvieran acechando. Gana la patrulla que llega con el mensaje exacto y sin ruido."
-summary: "Pasar un mensaje exacto, en silencio y acechando."
+description: "Cuatro integrantes de una patrulla, repartidos por el salón, se pasan un mensaje al oído arrastrándose como al acecho. Se descuentan puntos por cada ruido. Importan el silencio y la exactitud."
+summary: "Pasar un mensaje arrastrándose, en silencio y sin cambiarlo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -55,6 +55,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -62,24 +63,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -129,25 +133,41 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# Mensajeros Sigilosos
+# Carrera de Mensajes
 
 ## Resumen
-Cuatro mensajeros de una patrulla se ubican en distintos puntos del salón. Los demás se sientan en el medio como vigías. El que dirige le dice un mensaje al primer mensajero, que lo lleva arrastrándose hasta el segundo, como si estuviera acechando, y se lo susurra. Así hasta el último. Los vigías anotan cada ruido. Gana la patrulla que llega con el mensaje exacto y con menos ruidos.
+Cuatro integrantes de una patrulla se reparten por el salón; los demás se sientan en el centro. Al que empieza se le da un mensaje de palabra. Va hasta el siguiente y se lo susurra, y así. Para ir de uno a otro hay que arrastrarse, como si estuvieran acechando o los estuvieran observando. Se descuentan puntos por cada ruido que se escuche. A la patrulla siguiente se le da un mensaje parecido. Lo que importa es el silencio y la exactitud, más que la velocidad.
 
 ## Desarrollo
-1. Las patrullas juegan por turnos. En cada turno, una patrulla elige a cuatro mensajeros, y esos cuatro se reparten por el salón, lejos entre sí.
-2. El resto de las patrullas se sienta en el centro: son los vigías. Cuando termina el turno, juega la patrulla siguiente y la que jugó pasa a ser vigía.
-3. El que dirige le susurra al primer mensajero un mensaje, que es distinto para cada patrulla. Por ejemplo: «Los yaguaretés cruzan el río antes del amanecer».
-4. El mensajero va hasta el segundo arrastrándose o en cuatro patas, en silencio, y le susurra el mensaje.
-5. Cada vez que un vigía escucha un ruido, levanta la mano, y la patrulla que está jugando se anota un punto en contra.
-6. El último mensajero dice el mensaje en voz alta. Se compara con el original.
-7. Gana la patrulla con el mensaje más exacto y menos puntos en contra. Importa más el silencio y la exactitud que la velocidad.
+1. Una patrulla reparte a cuatro de sus integrantes por el salón, lejos entre sí. Los demás se sientan en el centro.
+2. Al primero se le da un mensaje de palabra. Por ejemplo: «Los del otro campamento van a atacar antes de las tres».
+3. Ese jugador va hasta el siguiente arrastrándose, como si estuviera acechando o lo estuvieran observando, y le susurra el mensaje.
+4. El siguiente se lo pasa al otro de la misma manera, y así hasta el último.
+5. Por cada ruido que se escuche se descuentan puntos.
+6. El último dice el mensaje en voz alta y se compara con el original.
+7. Después juega la patrulla siguiente, con un mensaje parecido. Por ejemplo: «Los tres del otro campamento van a volver antes de las tres».
+8. Gana la patrulla que llegó con el mensaje más exacto y menos puntos descontados.
 
 ## Cierre
 - ¿Qué parte del mensaje se perdió? ¿En qué momento?
 
 ## Notas para el educador
-- Para cada patrulla, un mensaje distinto pero del mismo largo y con alguna palabra que se pueda confundir («tres» y «trenes»).
+- Los mensajes de las patrullas se parecen a propósito, con palabras que se pueden confundir.
+- Los que están sentados en el centro pueden levantar la mano cada vez que escuchan un ruido.
+- En el original, el mensaje habla de un ataque de los indios cree; acá se cambió por uno sin referencias a pueblos originarios.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**MESSAGE RACE.**
+
+Post four boys from a Patrol round the hall: the others to sit in centre. A verbal message as follows is given to boy who is to start the race: – "The Cree Indians will attack before three." This boy goes to next boy and whispers message. Next boy passes it on. Boys to crawl along as if stalking or under observation. Points to be deducted for any noise heard. Second Patrol is given a message as follows: – "The three Indians will be back before three." Object – silence and accuracy rather than speed.
 
 ---
-**Fuente:** inspirada en el juego «Message Race» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Message Race». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

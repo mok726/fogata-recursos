@@ -1,21 +1,21 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "La Rueda que Gira"
+title: "Carrera en Ronda"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-rueda-que-gira/"
-description: "Una ronda doble que gira saltando. Cuando suena el silbato, los de afuera se adelantan un lugar sin que la ronda deje de girar."
-summary: "Cambiar de lugar sin que se frene la ronda doble."
+description: "Ronda doble que gira saltando: los de adentro de la mano, los de afuera con las manos en los hombros. Con el silbato, los de afuera pasan al compañero siguiente sin frenar la ronda."
+summary: "Ronda doble que gira; al silbato, los de afuera cambian de lugar."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -55,6 +55,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -62,24 +63,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -128,18 +132,20 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# La Rueda que Gira
+# Carrera en Ronda
 
 ## Resumen
-Se forma una ronda doble. Los de adentro se agarran de las manos; los de afuera ponen las manos en los hombros del que tienen adelante. Todos giran hacia la derecha saltando, mirando al centro. La ronda de afuera tiene un jugador de más. Cuando suena el silbato, los de afuera tienen que pasar enseguida al compañero siguiente, sin que la ronda se detenga, y el que se queda sin lugar pasa al centro a dar las órdenes.
+Las patrullas forman una ronda, se numeran y se ponen de a dos en fondo, formando una ronda doble. Los de adentro se dan las manos; los de afuera apoyan las manos en los hombros del que tienen adelante. Al sonar el silbato, todos giran hacia la derecha (o la izquierda) saltando, siempre mirando al centro. Con otro silbato, los de afuera pasan enseguida a ponerse detrás del siguiente compañero de la derecha (o la izquierda), sin que la ronda deje de girar.
 
 ## Desarrollo
-1. Formen una ronda doble: una ronda adentro y otra afuera. La ronda de afuera tiene un jugador más que la de adentro: cada uno de afuera se para detrás de un compañero de adentro, y el que sobra se queda suelto, en un hueco de la ronda de afuera.
-2. Los de adentro se agarran de las manos. Los de afuera apoyan las manos en los hombros del de adelante; el suelto acompaña la ronda sin agarrarse de nadie.
-3. El que dirige se para en el centro con el silbato. A la orden, todos giran hacia la derecha, de costado y saltando, mirando siempre al centro.
-4. Cuando suena un silbato, todos los de afuera, también el suelto, sueltan y corren a ponerse detrás del siguiente compañero de la derecha, sin que la ronda se frene.
-5. Con dos silbatos, se cambia el sentido de giro.
-6. Como afuera hay un jugador más que lugares, en cada cambio alguien se queda sin compañero adelante. Ese jugador pasa al centro, toma el silbato y da las órdenes. El que estaba en el centro se suma a la ronda de afuera como el nuevo jugador suelto.
+1. Formen una ronda, numérense y pónganse de a dos en fondo: los impares adentro y los pares afuera, cada uno detrás de un compañero.
+2. Los de la ronda de adentro se dan las manos.
+3. Los de afuera apoyan las manos en los hombros del de adelante.
+4. Cuando suena el silbato, todos giran hacia la derecha (o la izquierda) saltando de costado, siempre mirando al centro.
+5. Cuando vuelve a sonar, los de afuera pasan enseguida a ponerse detrás del compañero siguiente de la derecha (o de la izquierda, según el sentido del giro), sin que la ronda se frene.
+
+### Variante: El que sobra
+La ronda de afuera tiene un jugador más que la de adentro. En cada cambio, alguien se queda sin compañero adelante: pasa al centro y toma el silbato, y el que estaba en el centro se suma a la ronda de afuera.
 
 ## Cierre
 - ¿Cómo hicieron para no chocarse?
@@ -147,5 +153,18 @@ Se forma una ronda doble. Los de adentro se agarran de las manos; los de afuera 
 ## Notas para el educador
 - Con música o una canción, queda como una danza de fogón.
 
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**CIRCULAR RACING.**
+
+Patrols form a circle – number – form two deep. The boys forming the inner circle join hands. The other boys place their hands on the shoulders of boys in front. On the whistle being blown, the boys move round to the right (or left) with a skipping movement, facing the centre the whole time. The whistle is again blown, and the boys forming the outer rank immediately move to position behind boy next on right (or left, as case may be) the circular movement being still continued. This game is quite a good one.
+
 ---
-**Fuente:** inspirada en el juego «Circular Racing» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Circular Racing». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

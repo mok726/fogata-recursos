@@ -1,21 +1,21 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Posta por Arriba y por Abajo de la Mesa"
+title: "Posta con Obstáculo"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/posta-por-arriba-y-por-abajo-de-la-mesa/"
-description: "Una mesa larga cruzada en medio del salón: a la ida se pasa por arriba y a la vuelta por abajo."
-summary: "Pasar por arriba de la mesa a la ida y por abajo a la vuelta."
+description: "Posta por patrullas con una mesa larga cruzada en el medio del salón: a la ida se pasa por arriba y a la vuelta, por abajo."
+summary: "A la ida por arriba de la mesa, a la vuelta por abajo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -55,6 +55,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -62,24 +63,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -128,30 +132,42 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# Posta por Arriba y por Abajo de la Mesa
+# Posta con Obstáculo
 
 ## Resumen
-Se pone una mesa firme cruzada en el medio del salón. Cada jugador corre hasta el fondo pasando por arriba de la mesa y vuelve pasando por abajo. Al llegar, toca al siguiente.
+Las patrullas se forman en fila india en un extremo del salón. En el medio se cruza un obstáculo, por ejemplo una mesa larga. A la voz de «¡Ya!», los n.º 1 corren hasta el fondo y vuelven: a la ida pasan por arriba de la mesa y a la vuelta, por abajo. Siguen los n.º 2, y así. También se pueden usar bancos o caballetes como obstáculos.
 
 ## Desarrollo
-1. Pongan una mesa larga y firme cruzada en el medio del salón. Todas las patrullas usan la misma mesa: cada patrulla se forma en fila, uno detrás del otro, en un extremo del salón, frente a su propio tramo de la mesa. Si la mesa no alcanza para todas, jueguen de a dos patrullas por vez o usen una mesa por patrulla.
-2. A la orden, el primero corre y pasa por arriba de la mesa (sentándose y pasando las piernas, no saltando de cabeza).
-3. Toca la pared del fondo.
-4. Vuelve pasando gateando por debajo de la mesa.
-5. Toca al siguiente, que hace lo mismo.
+1. Crucen una mesa larga y firme en el medio del salón.
+2. Cada patrulla se forma en fila india en un extremo del salón.
+3. A la voz de «¡Ya!», el n.º 1 de cada patrulla corre hasta el fondo del salón pasando por arriba de la mesa.
+4. Vuelve pasando por abajo de la mesa.
+5. Al llegar, sale el n.º 2, y así hasta el último.
 6. Gana la primera patrulla que termina.
 
-### Reglas
-- Por arriba de la mesa se pasa sentado o en cuatro patas, no se salta parado.
-
-### Variante: Con bancos
-Se usan dos bancos: uno se salta por arriba y el otro se pasa por abajo.
+### Variante: Con bancos o caballetes
+En lugar de la mesa se usan bancos o caballetes como obstáculos.
 
 ## Cierre
 - ¿Qué parte fue más rápida? ¿Dónde se trababan?
 
 ## Notas para el educador
-- Revisá que la mesa sea firme y no se mueva. Si es liviana, que dos dirigentes la sostengan.
+- Revisá que la mesa sea firme y no se mueva; si es liviana, que dos dirigentes la sostengan.
+- Por arriba de la mesa, que pasen sentados o en cuatro patas, sin saltar parados.
+- Si la mesa no alcanza para todas las patrullas, jueguen de a dos por vez o usen una mesa por patrulla.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**OBSTACLE RELAY.**
+
+Patrols fall in at one end of hall in Indian file. An obstacle such as a long table is placed across centre of hall. On word – Go, No. 1's run down hall and back, passing over table on way down and under on way back. No. 2's carry on, and so on. Can be varied by using forms or trestles as obstacles. This game goes down well.
 
 ---
-**Fuente:** inspirada en el juego «Obstacle Relay» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Obstacle Relay». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

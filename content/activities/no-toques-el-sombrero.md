@@ -1,21 +1,21 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "No Toques el Sombrero"
+title: "El Juego del Sombrero"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/no-toques-el-sombrero/"
-description: "La ronda, agarrada de las manos, tira para todos lados. El objetivo es que otro pise o toque el sombrero que está en el centro. El que lo toca, sale."
-summary: "Hacer que otro toque el sombrero sin tocarlo vos."
+description: "Todos agarrados de las manos en ronda alrededor de un sombrero scout. Tiran unos contra otros para que otro lo toque. El que lo toca, sale."
+summary: "Tirar de la ronda para que otro toque el sombrero."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Mariano S. Cosentino"
+  - "J. B. Collyns"
 source:
-  - "Inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+  - "Sixty Indoor Games for Scouts (J. B. Collyns)"
 
 # ========== IMAGEN Y ESTADO ==========
-original: true
-Origin: "Actividad original inspirada en Sixty Indoor Games for Scouts (J. B. Collyns)"
+original: false
+Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -55,6 +55,7 @@ tags:
   - "juego-scout"
   - "collyns"
   - "juegos-de-interior"
+  - "dominio-publico"
 
 # ========== ENLACES Y ARCHIVOS ==========
 link: []
@@ -62,24 +63,27 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow). Edición digital de «The Dump» en Scoutscan"
+  - title: "Sixty Indoor Games for Scouts (impreso original)"
+    author: "J. B. Collyns"
+    series: "Brown, Son & Ferguson, Glasgow"
+  - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
+    author: "«The Dump» en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea viene de un juego de Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow, década de 1920); el texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
-  allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Dominio público"
+  url: "http://www.thedump.scoutscan.com/"
+  image: ""
+  note: "Sixty Indoor Games for Scouts, de J. B. Collyns (Brown, Son & Ferguson, Glasgow), se publicó a principios del siglo XX: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "J. B. Collyns"
-    role: "recopilador del juego que inspiró la ficha (Sixty Indoor Games for Scouts)"
-    year: 1920
+    role: "recopilador y autor del original (Sixty Indoor Games for Scouts)"
   - entity: "Mariano S. Cosentino"
-    role: "texto, adaptación y desarrollo"
+    role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -128,27 +132,37 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# No Toques el Sombrero
+# El Juego del Sombrero
 
 ## Resumen
-Todos se agarran de las manos en ronda alrededor de un sombrero puesto en el piso. A la orden, tiran y empujan con los brazos para que otro jugador toque el sombrero. El que lo toca, sale. Gana el último.
+Los jugadores se dan las manos y forman una ronda, con un sombrero scout en el centro. Todos tiran unos contra otros: el objetivo es hacer que otro toque el sombrero. El que lo toca, sale.
 
 ## Desarrollo
-1. Pongan el sombrero en el centro y formen una ronda chica alrededor, agarrados de las manos.
-2. A la orden, todos tiran para un lado y para el otro, intentando que otro toque el sombrero con el pie.
-3. El que lo toca sale de la ronda. También sale el que se suelta.
-4. La ronda se vuelve a cerrar y se sigue.
+1. Pongan un sombrero scout (o un gorro) en el piso, en el centro.
+2. Formen una ronda alrededor, dados de las manos.
+3. A la orden, todos tiran unos contra otros, buscando que otro toque el sombrero.
+4. El que lo toca, sale. La ronda se vuelve a cerrar y se sigue.
 5. Gana el último que queda.
-
-### Reglas
-- Se tira de las manos, no se empuja con el cuerpo ni se patea.
-- Nada de tirones bruscos.
 
 ## Cierre
 - ¿Qué hicieron para no tocarlo? ¿Se aliaron con alguien?
 
 ## Notas para el educador
-- Con más de diez jugadores, armá dos rondas.
+- Se tira de las manos, sin patadas ni tirones bruscos. El que se suelta, también sale.
+- Con más de diez jugadores, conviene armar dos rondas.
+
+
+## Texto original completo de la actividad
+
+**English version:**
+
+**THE HAT GAME.**
+
+Boys join hands and form a circle, and a Scout hat is placed in the centre. The boys all pull against each other, the object being to make another boy touch the hat. Boys doing so drop out. This game is quite a good one.
 
 ---
-**Fuente:** inspirada en el juego «The Hat Game» de *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow). Edición digital: [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/). El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «The Hat Game». Impreso original en dominio público.
+
+**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.
