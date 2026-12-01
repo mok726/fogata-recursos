@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "Desde 12"
+participants: "12-40"
 location: "Interior o exterior"
 space_required: ""
 

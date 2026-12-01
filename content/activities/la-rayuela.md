@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "10 min"
-participants: "2-30, en grupos de 3 a 6"
+participants: "2-30"
+participants_detail: "En grupos de 3 a 6"
 location: "Exterior"
 space_required: "Patio de cemento o tierra lisa"
 

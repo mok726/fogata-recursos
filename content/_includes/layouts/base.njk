@@ -24,6 +24,7 @@
     content="width=device-width, initial-scale=1.0">
 
   {% set pageTitle %}
+    {% if oculta %}[NO PUBLICADA] {% endif %}
     {% if seo_title %}
       {{ seo_title }} - {{ site.name }}
     {% elif title %}
@@ -82,7 +83,10 @@
     href="{{ site.url }}{{ '/actividad-del-dia.xml' | url }}">
 
   {# Páginas internas o de prueba: front matter `noindex: true`. #}
-  {% if noindex %}
+  {% if oculta %}
+  {# Ficha oculta (lib/estado.js): ni indexar ni seguir enlaces. #}
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  {% elif noindex %}
   <meta name="robots" content="noindex, follow">
   {% endif %}
 
