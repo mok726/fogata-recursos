@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "30 min"
-participants: "8-30, en equipos de 4 a 6"
+participants: "8-30"
+participants_detail: "En equipos de 4 a 6"
 location: "Interior o exterior"
 space_required: "Lugares para armar varias escenas"
 

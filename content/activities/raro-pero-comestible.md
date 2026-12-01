@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min (coordinar la visita)"
-participants: "Grupo"
+participants: "6-30"
 location: "Exterior"
 space_required: "Feria, vivero o huerta comunitaria"
 

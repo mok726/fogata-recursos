@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso del Ministerio para la Transición Ecológica de España (CENEAM)"
 
 # ========== CLASIFICACIÓN ==========
 branch:

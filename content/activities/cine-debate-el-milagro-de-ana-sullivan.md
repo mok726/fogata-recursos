@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -34,7 +34,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Ver la película antes"
-participants: "Toda la unidad"
+participants: "6-30"
+participants_detail: "Toda la Unidad"
 location: "Interior"
 space_required: "Lugar cómodo para proyectar"
 

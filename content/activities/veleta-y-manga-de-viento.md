@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -170,7 +170,7 @@ El anemómetro dice cuánto sopla; la veleta dice **de dónde**. La patrulla arm
 4. La boca ancha mira **hacia donde viene el viento**. Si cuelga, hay calma; si está casi horizontal, hay viento fuerte.
 
 ### El registro
-Cada día, a la misma hora, anoten la dirección (N, NE, E…), la fuerza (con la manga o el [Anemómetro de Vasitos](../anemometro-de-vasitos/)) y cómo está el cielo. A los vientos se los nombra **por donde vienen**: el «viento norte» viene del norte.
+Cada día, a la misma hora, anoten la dirección (N, NE, E…), la fuerza (con la manga o el [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/)) y cómo está el cielo. A los vientos se los nombra **por donde vienen**: el «viento norte» viene del norte.
 
 ## Cierre
 - ¿Qué viento sopló más estos días? ¿Cambió antes de que lloviera o refrescara?
@@ -181,4 +181,4 @@ Cada día, a la misma hora, anoten la dirección (N, NE, E…), la fuerza (con l
 
 > **Nota para el educador:** la confusión más común es pensar que la flecha señala hacia dónde va el viento. Hacé la prueba con un ventilador o soplando: así lo ven enseguida.
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](../anemometro-de-vasitos/), [Veleta y Manga de Viento](../veleta-y-manga-de-viento/), [Pluviómetro Casero](../pluviometro-casero/), [Barómetro de Frasco](../barometro-de-frasco/), [Termómetro Casero](../termometro-casero/), [Arco Iris a Pedido](../arco-iris-a-pedido/) y [Tornado en una Botella](../tornado-en-una-botella/). Juntos arman la estación que propone [Midiendo el Clima](../midiendo-el-clima/), y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](../refranes-del-tiempo-ciencia-o-mito/).
+> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone [Midiendo el Clima](/activities/midiendo-el-clima/), y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "20 min"
-participants: "8-30, en equipos de 3 a 5"
+participants: "8-30"
+participants_detail: "En equipos de 3 a 5"
 location: "Interior o exterior"
 space_required: "Un lugar donde esconder tarjetas"
 

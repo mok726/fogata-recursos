@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +43,8 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "20 min"
-participants: "2-6 por estufa"
+participants: "2-30"
+participants_detail: "De 2 a 6 por estufa"
 location: "Interior o exterior"
 momento: "día"
 space_required: "Mesa de trabajo; sol directo para cocinar"

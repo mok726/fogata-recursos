@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "30 min"
-participants: "6-30, en equipos de 3 o 4 con un adulto"
+participants: "6-30"
+participants_detail: "En equipos de 3 o 4 con un adulto"
 location: "Exterior"
 momento: "día"
 space_required: "Una plaza, una calle comercial, una biblioteca o un centro cultural del barrio"

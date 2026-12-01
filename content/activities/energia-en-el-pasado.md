@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/energia-en-el-pasado.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o en parejas"
+participants: "1-2"
+participants_detail: "Individual o en parejas"
 location: "Interior o exterior"
 space_required: "Casa de un familiar o espacio para entrevista"
 

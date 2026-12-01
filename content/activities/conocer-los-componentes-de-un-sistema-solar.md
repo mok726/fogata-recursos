@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Conocer los componentes de un sistema solar fotovoltaico - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "Hasta 10"
+participants: "1-10"
 location: "Interior o exterior"
 location_detail: "También con lluvia"
 space_required: "Una mesa o el piso"

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "6-30, en rondas de 5 a 8"
+participants: "6-30"
+participants_detail: "En rondas de 5 a 8"
 location: "Interior o exterior"
 momento: "día o noche"
 space_required: "Ronda de sillas, troncos o en el piso"

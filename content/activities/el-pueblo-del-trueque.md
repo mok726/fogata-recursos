@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Falta identificar el origen de «Juegos de educación en el desarrollo para Scouts» y pedir permiso"
 
 # ========== CLASIFICACIÓN ==========
 branch:

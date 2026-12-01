@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Falta identificar a los autores de «Juegos para la paz» y pedirles permiso"
 
 # ========== CLASIFICACIÓN ==========
 branch:
