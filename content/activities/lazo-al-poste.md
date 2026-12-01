@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "En revisión: traducción de Sixty Indoor Games for Scouts (Collyns)"
 
 # ========== CLASIFICACIÓN ==========
 branch:
