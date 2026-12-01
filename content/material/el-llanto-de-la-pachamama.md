@@ -6,7 +6,7 @@ origin: "Cuento original inspirado en la figura andina de la Pachamama"
 region: "Noroeste argentino y región andina"
 age: "4 a 10 años"
 reading_time: "10 minutos"
-educator_note: "<p>Escrito para la actividad <a href=\"../../activities/no-llores-pachamama/\">No Llores, Pachamama</a>. Las indicaciones entre corchetes, como [se abrazan] o [se sienta], son para la ronda. Si lo leés sin la dinámica, salteálas.</p><p>Es una fábula moderna, no una leyenda tradicional: usa a la Pachamama y a Inti como personajes, con respeto por lo que significan para los pueblos andinos.</p>"
+educator_note: "<p>Escrito para la actividad «No Llores, Pachamama» (todavía sin publicar). Las indicaciones entre corchetes, como [se abrazan] o [se sienta], son para la ronda. Si lo leés sin la dinámica, salteálas.</p><p>Es una fábula moderna, no una leyenda tradicional: usa a la Pachamama y a Inti como personajes, con respeto por lo que significan para los pueblos andinos.</p>"
 source:
   author: "Mariano S. Cosentino"
   title: "El Llanto de la Pachamama"

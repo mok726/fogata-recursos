@@ -5,9 +5,7 @@
 // viven en PRs en borrador fuera de main: actualizar al abrir,
 // mergear o migrar uno de esos PRs.
 module.exports = {
-  // En espera de permiso: #83 (14) + #84 (2) + #86 (12) + #87 (8) + #88 (6)
-  // + #101 (28) + #135 (23) + #137 (3) = 96.
-  // En edición: #197 (9) + #209 (4) + #210 (11) = 24.
-  // Al 27/11/2026.
-  enEsperaDePermiso: 120
+  // Al 30/11/2026 todos los PRs en espera (#83 #84 #86 #87 #88 #101
+  // #135 #137 #197 #209 #210) pasaron a main como fichas ocultas.
+  enEsperaDePermiso: 0
 };

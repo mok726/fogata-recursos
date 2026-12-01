@@ -63,3 +63,27 @@ el front matter.
 Borrar `estado: oculta` y `motivo_estado`, subir `version` según
 la regla de siempre y mergear. Pasa a `/activities/<slug>/` y aparece en
 todo el sitio.
+
+## Cambios pendientes para cuando se publiquen
+
+Al pasar los PRs en espera a fichas ocultas (30/11/2026) quedaron afuera
+cambios de `content/_data/badges.js` que describen las fichas como
+publicadas. Aplicarlos al publicar:
+
+- OMMS (Diálogo para la Paz, Diálogo Interreligioso, Mensajeros de la Paz,
+  Impact Innovators, Mind Builders, EQ in Action): sacar del `summary` de
+  la insignia el párrafo «**Sobre las actividades:** … se mantienen ocultas
+  hasta recibir el permiso …». En Diálogo Interreligioso, cambiar «cuando
+  se publiquen, van a aparecer acá como complementarias» por «por eso
+  aparecen acá como complementarias».
+- Técnica Scout, sección G: agregar a la descripción «Además, elementos de
+  campamento de la patrulla, en fichas propias: banco, silla, mesa comedor
+  con bancos, fogón altar, escurridor, despensa, lavamanos de pie, estante
+  para mochilas, tendedero, mástil y puesto de residuos.»
+- Técnica Scout, sección I (primeros auxilios, `tecnicascout-I01`…`I09`):
+  agregar la sección:
+  `I: { title: "Primeros Auxilios: Qué Hacer", description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas. Se practican con un instructor con formación reconocida; no reemplazan un curso." }`
+- Material «El Llanto de la Pachamama» (`content/material/el-llanto-de-la-pachamama.md`):
+  al publicar «No Llores, Pachamama», volver a enlazarla en `educator_note`
+  (`<a href=\"../../activities/no-llores-pachamama/\">No Llores, Pachamama</a>`)
+  y sacar «(todavía sin publicar)».
