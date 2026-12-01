@@ -1139,7 +1139,7 @@ sections: {
       summary:
         "La insignia de Restauración de Ecosistemas invita a conocer cómo se degradan bosques, suelos, humedales y otros ambientes, y qué se puede hacer para recuperarlos.\n\nPromueve acciones concretas de cuidado y restauración en la comunidad.",
       logo: "/imagenes/insignias/ecosystemsrestoration.png",
-      hero_image: "/imagenes/insignias/general-hero.png",
+      hero_image: "/imagenes/insignias/ecosystemsrestoration-hero.png",
       sources: [
         {
           name: "YUNGA Ecosystems Restoration Challenge Badge",
@@ -1175,7 +1175,7 @@ sections: {
       summary:
         "La insignia de Salud Mental promueve el bienestar emocional y la comprensión de la salud mental como parte de la salud.\n\nFomenta el cuidado propio, la empatía y la búsqueda de ayuda cuando hace falta.",
       logo: "/imagenes/insignias/mentalhealth.png",
-      hero_image: "/imagenes/insignias/general-hero.png",
+      hero_image: "/imagenes/insignias/mentalhealth-hero.png",
       sources: [
         {
           name: "YUNGA Mental Health Challenge Badge",
@@ -2551,7 +2551,7 @@ sections: {
   summary:
     "Desafío Dialogue for Peace de la Organización Mundial del Movimiento Scout, desarrollado con KAICIID. El recorrido tiene tres etapas: Escuchar, Reconocer y Responder, y termina con un Café del Diálogo.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de KAICIID para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/dialogopaz.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/dialogopaz-hero.png",
   hero_prompt: "A diverse group of scouts aged 11 to 17 sitting in a circle on cushions in a bright scout hall, one speaking while the others listen attentively, a talking stick passed between them, colorful paper speech bubbles pinned on a wall behind them, warm afternoon light.",
   sources: [
     {
@@ -2604,7 +2604,7 @@ sections: {
   summary:
     "Desafío Interreligious Dialogue de la Organización Mundial del Movimiento Scout, desarrollado con KAICIID. Comparte sus actividades con Diálogo para la Paz: cuando se publiquen, van a aparecer acá como complementarias.\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de KAICIID para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/interreligioso.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/interreligioso-hero.png",
   hero_prompt: "Scouts aged 12 to 17 from different cultures and faiths sharing tea around a low wooden table outdoors at a campsite, some wearing headscarves or kippahs, laughing and talking, tents and trees behind them, soft golden light.",
   sources: [
     {
@@ -2635,7 +2635,7 @@ sections: {
   summary:
     "Mensajeros de la Paz (Messengers of Peace) es la iniciativa de la Organización Mundial del Movimiento Scout para que los jóvenes construyan paz en sus comunidades. En Scouts for SDGs funciona también como desafío.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/mensajerospaz.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/mensajerospaz-hero.png",
   hero_prompt: "Young scouts painting a colorful mural with doves and joined hands on a neighborhood wall, neighbors of different ages helping, buckets of paint and brushes on the sidewalk, sunny day.",
   sources: [
     {
@@ -2671,7 +2671,7 @@ sections: {
   summary:
     "Desafío Impact Innovators de la Organización Mundial del Movimiento Scout, desarrollado con Accenture y World's Largest Lesson. Propone el pensamiento de diseño (design thinking) para que los protagonistas encuentren problemas de su comunidad y diseñen soluciones.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/impactinnovators.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/impactinnovators-hero.png",
   hero_prompt: "A patrol of scouts aged 11 to 16 building a cardboard prototype of a small community project on a table covered with sticky notes, markers, tape and sketches, a city neighborhood visible through the window, bright daylight.",
   sources: [
     {
@@ -2718,7 +2718,7 @@ sections: {
   summary:
     "Desafío Mind Builders de la Organización Mundial del Movimiento Scout, parte de la iniciativa HealthAllies (Salud y Bienestar), desarrollado con contribución financiera y orientación técnica de la FAO (YUNGA).\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org). No reemplazan la atención profesional en salud mental.\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de la FAO para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/mindbuilders.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/mindbuilders-hero.png",
   hero_prompt: "Scouts aged 10 to 15 lying on the grass in a circle looking up at the sky and smiling, a calm lake and pine forest in the background, relaxed and peaceful mood, soft morning light.",
   sources: [
     {
@@ -2769,7 +2769,7 @@ sections: {
   summary:
     "Desafío EQ in Action de la Organización Mundial del Movimiento Scout, parte de la iniciativa LifeLeaders (Habilidades para la Vida).\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
   logo: "/imagenes/insignias/eqaccion.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/eqaccion-hero.png",
   hero_prompt: "Young scouts aged 8 to 12 playing a game with emotion cards showing faces on a picnic blanket at a campsite, laughing and acting out feelings, a leader kneeling with them, tents behind, warm afternoon light.",
   sources: [
     {
@@ -2924,7 +2924,7 @@ sections: {
   summary:
     "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Reúne juegos inspirados en dos clásicos de dominio público: **Gilcraft's Book of Games** (1928), del equipo de formación de *The Boy Scouts Association*, y **Sixty Indoor Games for Scouts**, de *J. B. Collyns* (década de 1920). \n\n<p>Los juegos de Gilcraft (secciones A a F) están traducidos fielmente del impreso original de 1928, que es de dominio público; solo se pasaron las medidas a metros, se cambiaron algunos términos por los que se usan hoy en la Argentina y se sumaron preparación, preguntas de cierre y notas para educadores. Cada ficha trae el texto original en inglés. Los de Collyns (sección G) son fichas propias inspiradas en el libro. Se dejaron afuera los juegos de golpes, de fuerza bruta o que hoy no son seguros, y los que ya estaban en Fogata con otro nombre. \n\n<p>Los juegos de *Scouting Games* y de *Escultismo para Muchachos* de B-P están en las insignias de Baden-Powell.",
   logo: "/imagenes/insignias/juegosscouts.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/juegosscouts-hero.png",
   hero_prompt: "A lively group of scouts aged 8 to 16 playing a team game on a sunny grass field, some running in a relay, others in a big circle laughing, a leader with a whistle, tents and trees in the background.",
   sources: [
     {
@@ -3370,7 +3370,7 @@ sections: {
   summary:
     "*Esta no es una insignia oficial*: es una colección de actividades tomadas de los **recursos educativos de Manos Unidas**, la ONG española de cooperación para el desarrollo, que los publica para docentes de Infantil, Primaria y Secundaria.\n\n<p>Las secciones siguen los temas de su sitio. Las actividades se adaptan al lenguaje y las costumbres de Argentina, con notas para el educador, y se reparten por rama según la edad para la que fueron pensadas.\n\n<p>Las actividades son de Manos Unidas, que autorizó su publicación; acá solo las adaptamos y las acercamos a otros dirigentes.\n\n<p>**Sobre las actividades:** la colección recién empieza. Por ahora tiene una sola ficha, y el resto se va a sumar en las próximas semanas.",
   logo: "/imagenes/insignias/manosunidas.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/manosunidas-hero.png",
   hero_prompt: "A group of scouts aged 7 to 16 from different backgrounds sitting on the grass in a circle around a large world map spread on the ground, placing small paper cutouts of food, water drops and houses on different countries while talking, a leader kneeling with them, trees and a scout hall behind, warm afternoon light.",
   sources: [
     {
@@ -3474,7 +3474,7 @@ sections: {
   summary:
     "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Las actividades están adaptadas de **CS Unplugged**, un proyecto del *Computer Science Education Research Group* de la *Universidad de Canterbury* (Nueva Zelanda) que enseña las ideas de la informática sin computadoras. \n\n<p>No hace falta saber de computación: alcanza con cartas, papel cuadriculado, tiza y ganas de jugar. Sirven para trabajar el ODS 9 (industria, innovación e infraestructura) y para que los chicos entiendan la tecnología que usan todos los días.",
   logo: "/imagenes/insignias/desenchufada.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_image: "/imagenes/insignias/desenchufada-hero.png",
   hero_prompt: "Scouts aged 8 to 14 in a bright scout hall playing with large cards showing dot patterns and walking along chalk lines drawn on the floor, a grid of black and white squares on a poster, no computers anywhere, cheerful daylight.",
   sources: [
     {
