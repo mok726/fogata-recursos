@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/lentes-solares.jpg"
 original: false
 Origin: "Scouts Go Solar - Manual de Energía Solar - Solafrica"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -44,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para manualidades"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -86,7 +86,10 @@ link:
   - url: "https://solafrica.ch/wp-content/uploads/2025/11/Manual-de-la-energia-solar-ESPANOL-revisado.pdf"
     caption: "Manual de la Energía Solar, 2.ª ed. 2022 - Solafrica (PDF)"
     icon: "pdf"
-files: []
+files:
+  - filepath: "/recursos/lentes-solares/plantilla-anteojos.pdf"
+    caption: "Plantilla de anteojos para recortar (A4)"
+    icon: "pdf"
 
 # ========== ACTIVIDAD HERMANA (Scouts for SDGs) ==========
 sister:

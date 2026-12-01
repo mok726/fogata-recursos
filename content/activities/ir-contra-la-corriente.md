@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/ir-contra-la-corriente.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual"
+participants: "1"
 location: "Interior"
 space_required: "Hogar"
 

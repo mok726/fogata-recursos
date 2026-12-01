@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Elegir los geocaches en la aplicación"
-participants: "Grupos de 3 a 5"
+participants: "6-30"
+participants_detail: "En grupos de 3 a 5"
 location: "Exterior"
 space_required: "Zona con geocaches registrados: plaza, parque, sendero o ciudad"
 
