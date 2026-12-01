@@ -5,7 +5,10 @@
 // viven en PRs en borrador fuera de main: actualizar al abrir,
 // mergear o migrar uno de esos PRs.
 module.exports = {
-  // Al 30/11/2026 todos los PRs en espera (#83 #84 #86 #87 #88 #101
-  // #135 #137 #197 #209 #210) pasaron a main como fichas ocultas.
-  enEsperaDePermiso: 0
+  // Fichas fuera de main (PRs abiertos) que esperan permiso o están en
+  // edición. Las fichas ocultas de main se cuentan solas: las que tienen
+  // license.pending van a «en espera de permiso» y el resto a «en edición».
+  // Al 30/11/2026 todos los PRs en espera pasaron a main como ocultas.
+  enEsperaDePermiso: 0,
+  enEdicion: 0
 };
