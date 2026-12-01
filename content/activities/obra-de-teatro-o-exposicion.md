@@ -17,6 +17,10 @@ image: "/imagenes/actividades/obra-de-teatro-o-exposicion.jpg"
 original: false
 Origin: "Insignia de la Seguridad Alimentaria y el Cambio Climático - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 branch:
   - Naturaleza

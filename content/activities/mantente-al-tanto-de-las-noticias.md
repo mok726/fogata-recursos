@@ -20,6 +20,10 @@ image: "/imagenes/actividades/mantente-al-tanto-de-las-noticias.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

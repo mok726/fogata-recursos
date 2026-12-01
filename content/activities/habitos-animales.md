@@ -16,6 +16,10 @@ image: "/imagenes/actividades/habitos-animales.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 branch:
   - Naturaleza

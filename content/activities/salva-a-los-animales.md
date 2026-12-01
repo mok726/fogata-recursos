@@ -19,6 +19,10 @@ image: "/imagenes/actividades/salva-a-los-animales.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

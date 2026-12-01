@@ -19,6 +19,10 @@ image: "/imagenes/actividades/quien-se-come-a-quien.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

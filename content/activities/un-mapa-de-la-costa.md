@@ -18,6 +18,10 @@ image: "/imagenes/actividades/un-mapa-de-la-costa.jpg"
 original: false
 Origin: "Insignia del Océano - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

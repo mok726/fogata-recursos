@@ -18,6 +18,10 @@ image: "/imagenes/actividades/mira-las-etiquetas.jpg"
 original: false
 Origin: "Insignia de la Nutrición - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

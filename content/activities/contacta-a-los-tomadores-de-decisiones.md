@@ -18,6 +18,10 @@ image: "/imagenes/actividades/contacta-a-los-tomadores-de-decisiones.jpg"
 original: "False"
 Origin: "Insignia de los Bosques - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

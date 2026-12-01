@@ -20,6 +20,10 @@ image: "/imagenes/actividades/necesidades-y-deseos.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
 version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la FAO"
+titular_pendiente:
+  - fao
 
 # ========== CLASIFICACIÓN ==========
 branch:

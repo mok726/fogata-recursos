@@ -9,6 +9,8 @@
 //   idioma: "en" agrega un párrafo en inglés arriba de la lista.
 //   clave:  pisa la clave del enlace si alguna vez circuló de más.
 module.exports = [
+  { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en" },
+  { id: "saac", nombre: "Scouts de Argentina" },
   { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en" },
   { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en" },
   { id: "editorial-ccs", nombre: "Editorial CCS" },

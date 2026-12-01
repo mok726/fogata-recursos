@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,6 +166,6 @@ rama_rovers: []
 
 > **Nota de seguridad:** el corte de la botella lo hace un adulto; si queda filoso, cúbranlo con cinta. Vacíen el pluviómetro cada semana aunque no llueva, para que no críe mosquitos (en zonas con dengue es muy importante).
 
-> **Nota para el educador:** la botella tiene que ser de lados rectos para que la escala sea pareja. Se puede seguir con [Solo Lluvia por el Desagüe Pluvial](/activities/solo-lluvia-desague-pluvial/) o con las actividades de la insignia del agua.
+> **Nota para el educador:** la botella tiene que ser de lados rectos para que la escala sea pareja. Se puede seguir con Solo Lluvia por el Desagüe Pluvial o con las actividades de la insignia del agua.
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone [Midiendo el Clima](/activities/midiendo-el-clima/), y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
