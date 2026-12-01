@@ -38,7 +38,8 @@ styles:
         {% for a in ocultas %}
           <li>
             <a href="{{ a.url | url }}">{{ a.data.title }}</a>
-            {% if a.data.license and a.data.license.pending %}<span class="pend-tag warn">espera permiso</span>{% endif %}
+            {% if a.data.motivo_oculta %}<span class="pend-tag warn">{{ a.data.motivo_oculta }}</span>
+            {% elif a.data.license and a.data.license.pending %}<span class="pend-tag warn">espera permiso</span>{% endif %}
             <code>{{ site.url }}{{ a.url | url }}</code>
             <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
           </li>
