@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Coordinar la charla con un profesional de la salud"
-participants: "Todo el grupo"
+participants: "6-30"
 location: "Interior o exterior"
 space_required: ""
 
@@ -86,8 +86,6 @@ license:
   image: ""
   note: "Titular de los derechos: Solafrica (Cuaderno de Trabajo Solar, 2.ª ed. 2022; la primera edición, de 2015, se desarrolló con YUNGA, la OMMS y Greenpeace). La edición 2022 permite utilizar y adaptar el documento para usos no comerciales."
   allowed: "Solafrica (09/11/2026)."
-  pending: ""
-  status: "permiso-parcial"
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -122,7 +120,7 @@ image_prompt: "A friendly health professional talking to a group of scouts sitti
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Visita / Charla
-  - Indagación
+  - Investigación
 category:
   - Salud
   - Protección solar

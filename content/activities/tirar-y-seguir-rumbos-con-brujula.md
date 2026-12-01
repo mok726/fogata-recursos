@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min"
-participants: "Grupos de 2 o 3"
+participants: "4-30"
+participants_detail: "En grupos de 2 o 3"
 location: "Exterior"
 space_required: "Espacio abierto: plaza, parque o campo"
 
