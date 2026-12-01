@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/diversion-congelada.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -132,17 +132,14 @@ category:
   - Hielo
   - Ciencia
 skills:
-  - Observación
+  - Experimentación
   - Pensamiento científico
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

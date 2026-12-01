@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/entrenamiento-cerebral.jpg"
 original: false
 Origin: "Insignia Acabar con el Hambre - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -106,7 +106,7 @@ main_type: "Juego"
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A crossword puzzle and word search with hunger-related vocabulary dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, playing word games and learning vocabulary. Educational game and language learning atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para crear y jugar"
 prep_time: "15 min"
 participants: ""
@@ -118,7 +118,6 @@ accessibility: []
 
 activity_type:
   - Juego
-  - Indagación
 
 category:
   - Vocabulario
@@ -127,16 +126,11 @@ category:
 
 skills:
   - Creatividad
-  - Comunicación
-  - Conciencia social
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Optimismo y Alegría
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 2-3)

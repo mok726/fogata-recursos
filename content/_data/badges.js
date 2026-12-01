@@ -25,6 +25,7 @@ module.exports = function () {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/agriculture-challenge-badge/en",
       
     requirements: {
   summary:
@@ -62,10 +63,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/forests/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -119,7 +119,7 @@ sections: {
       summary:
         "La insignia de Género promueve la igualdad, la inclusión y el respeto entre personas.\n\nFomenta la reflexión sobre roles sociales y derechos humanos.",
       logo: "/imagenes/insignias/genero.png",
-      hero_image: "/imagenes/insignias/genero-hero.png",
+      hero_image: "/imagenes/insignias/genero-hero.jpg",
       sources: [
         {
           name: "YUNGA Gender Badge",
@@ -135,6 +135,7 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/gender-challenge-badge/en",
       
     requirements: {
   summary:
@@ -172,10 +173,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/nutrition-challenge-badge/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -249,10 +249,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/plastics-challenge-badge/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -321,10 +320,9 @@ sections: {
     organization: "FAO",
     year: "2013"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/water-challenge-badge/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -764,7 +762,7 @@ sections: {
       summary:
         "La insignia Seguridad Alimentaria",
       logo: "/imagenes/insignias/seguridadalimentaria.png",
-      hero_image: "/imagenes/insignias/sacc-hero.png",  //https://www.fao.org/typo3temp/pics/1d0b6c2a30.jpg
+      hero_image: "/imagenes/insignias/sacc-hero.jpg",  //https://www.fao.org/typo3temp/pics/1d0b6c2a30.jpg
       sources: [
         {
           name: "YUNGA INSIGNIA DE LA SEGURIDAD ALIMENTARIA Y EL CAMBIO CLIMÁTICO",
@@ -780,13 +778,12 @@ sections: {
     organization: "FAO",
     year: "2009"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/food-security-and-climate-change-challenge/en",
       
   summary:
     "Esta insignia, relacionada con la del Cambio Climático, ayuda a crear conciencia sobre la forma en que nuestras actividades diarias contribuyen al cambio climático y cómo diferentes comunidades e individuos ya están siendo afectados por este, especialmente con relación al acceso al agua y a los alimentos.",
 
     requirements: {
-  summary:
-    "Los requerimientos varían, básicamente: Completar una actividad obligatoria de cada sección y 3 actividades adicionales por sección",
 
   rules: [
     "Completar una actividad obligatoria de cada sección A y B",
@@ -912,7 +909,7 @@ sections: {
       summary:
         "La insignia promueve el cuidado del planeta. y es parte del programa SCOUT",
       logo: "/imagenes/insignias/cfn.png",
-      hero_image: "/imagenes/insignias/cfn-hero.png",
+      hero_image: "/imagenes/insignias/cfn-hero.jpg",
       sources: [
         {
           name: "Champions for Nature Challenge – Action Kit (OMMS, 2020)",
@@ -984,7 +981,7 @@ sections: {
       summary:
         "La insignia de Cambio Climático aborda causas y efectos del calentamiento global.\n\nPromueve acciones de mitigación y adaptación.",
       logo: "/imagenes/insignias/cambioclimatico.png",
-      hero_image: "/imagenes/insignias/cambioclimatico-hero.png",  //https://www.fao.org/typo3temp/pics/c78dfee699.jpg",
+      hero_image: "/imagenes/insignias/cambioclimatico-hero.jpg",  //https://www.fao.org/typo3temp/pics/c78dfee699.jpg",
       sources: [
         {
           name: "YUNGA Climate Change Badge",
@@ -1000,10 +997,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://openknowledge.fao.org/items/8257d981-c731-4f30-a208-c42c99de8405",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1121,6 +1117,7 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/governance-challenge-badge/en",
       
     requirements: {
   summary:
@@ -1131,6 +1128,78 @@ sections: {
 },
 sections: {
 },
+      documents: []
+    },
+
+    {
+      id: "restauracion",
+      name: "Restauración de Ecosistemas",
+      description:
+        "Recuperar y cuidar los ecosistemas degradados.",
+      summary:
+        "La insignia de Restauración de Ecosistemas invita a conocer cómo se degradan bosques, suelos, humedales y otros ambientes, y qué se puede hacer para recuperarlos.\n\nPromueve acciones concretas de cuidado y restauración en la comunidad.",
+      logo: "/imagenes/insignias/ecosystemsrestoration.png",
+      hero_image: "/imagenes/insignias/general-hero.png",
+      sources: [
+        {
+          name: "YUNGA Ecosystems Restoration Challenge Badge",
+          url: "https://www.fao.org/yunga/activities/challenge-badges/ecosystems-restoration/en"
+        }
+      ],
+      license: {
+        type: "© FAO – Licencia sin confirmar",
+        url: "https://www.fao.org/yunga/resources/yunga-publications/en",
+        note: "Sin actividades publicadas. La FAO todavía no publicó el cuaderno de esta insignia."
+      },
+      attribution: {
+        organization: "FAO",
+        year: "2026"
+      },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/ecosystems-restoration/en",
+      requirements: {
+        summary:
+          "Esta insignia fue anunciada por la FAO, pero todavía está en desarrollo. Cuando se publique el cuaderno, agregamos los detalles y las actividades.",
+        rules: [
+        ]
+      },
+      sections: {
+      },
+      documents: []
+    },
+
+    {
+      id: "saludmental",
+      name: "Salud Mental",
+      description:
+        "Bienestar emocional, cuidado propio y de los demás.",
+      summary:
+        "La insignia de Salud Mental promueve el bienestar emocional y la comprensión de la salud mental como parte de la salud.\n\nFomenta el cuidado propio, la empatía y la búsqueda de ayuda cuando hace falta.",
+      logo: "/imagenes/insignias/mentalhealth.png",
+      hero_image: "/imagenes/insignias/general-hero.png",
+      sources: [
+        {
+          name: "YUNGA Mental Health Challenge Badge",
+          url: "https://www.fao.org/yunga/activities/challenge-badges/mental-health/en"
+        }
+      ],
+      license: {
+        type: "© FAO – Licencia sin confirmar",
+        url: "https://www.fao.org/yunga/resources/yunga-publications/en",
+        note: "Sin actividades publicadas. La FAO todavía no publicó el cuaderno de esta insignia."
+      },
+      attribution: {
+        organization: "FAO",
+        year: "2026"
+      },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/mental-health/en",
+      requirements: {
+        summary:
+          "Esta insignia fue anunciada por la FAO, pero todavía está en desarrollo. Cuando se publique el cuaderno, agregamos los detalles y las actividades.",
+        rules: [
+        ]
+      },
+      sections: {
+      },
       documents: []
     },
 
@@ -1158,10 +1227,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/the-ocean-challenge-badge/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1208,7 +1276,7 @@ sections: {
 
     {
       id: "rrd",
-      name: "REDUCCIÓN DEL RIESGO DE DESASTRES",
+      name: "Reducción del Riesgo de Desastres",
       description:
         "Reducción del riesgo de desastres.",
       summary:
@@ -1222,9 +1290,9 @@ sections: {
         }
       ],
   license: {
-    type: "© FAO – Licencia sin confirmar",
-    url: "https://www.fao.org/yunga/resources/yunga-publications/en",
-    note: "Licencia de la edición original sin confirmar. Pendiente: autorización solicitada a la FAO el 26/10/2026."
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Adaptación de una obra de la FAO publicada bajo CC BY-NC-SA 3.0 IGO."
   },
   attribution: {
     organization: "FAO",
@@ -1233,10 +1301,9 @@ sections: {
     location: "Roma",
     url: "https://doi.org/10.4060/ca7445es"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/disaster-risk-reduction/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1301,10 +1368,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://openknowledge.fao.org/items/85fb1f5d-9a29-4641-9592-4d967139984f",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1441,10 +1507,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/energy/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1491,8 +1556,70 @@ sections: {
     },
 
     {
+      id: "desperdicio",
+      name: "Pérdida y Desperdicio de Alimentos",
+      description:
+        "Entender por qué se pierde y se tira comida, qué impacto tiene y cómo evitarlo.",
+      summary:
+        "La insignia de Pérdida y Desperdicio de Alimentos invita a descubrir cuánta comida se pierde entre el campo y la mesa, y cuánta se tira en casa, en la escuela y en los comercios.\n\nPropone planificar, aprovechar las sobras, compostar, donar y llevar el mensaje a la comunidad.",
+      logo: "/imagenes/insignias/desperdicio.png",
+      hero_image: "/imagenes/insignias/desperdicio-hero.jpg",
+      hero_prompt: "A diverse group of scouts aged 11 to 17 sorting surplus fruit and vegetables at a community food bank, wooden crates of imperfect but fresh produce, a compost bin and a small school vegetable garden in the background, warm afternoon light.",
+      sources: [
+        {
+          name: "YUNGA Food loss & waste Challenge Badge",
+          url: "https://doi.org/10.4060/ce0688en"
+        }
+      ],
+      license: {
+        type: "CC BY-NC-SA 4.0",
+        url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+        note: "Adaptación y traducción de una obra de la FAO publicada bajo CC BY 4.0. Esta adaptación no fue creada por la FAO, que no respalda ninguna organización, producto o servicio. Las fotos de la FAO no están incluidas."
+      },
+      attribution: {
+        organization: "FAO",
+        year: "2026"
+      },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/food-loss-an-waste/en",
+      requirements: {
+        rules: [
+          "Sección A: hacer A.1 y A.2, más al menos una actividad opcional",
+          "Sección B: hacer B.1 o B.2, más al menos una actividad opcional",
+          "Sección C: hacer C.1 o C.2, más al menos una actividad opcional",
+          "Sección D: hacer D.1 o D.2, más al menos una actividad opcional"
+        ]
+      },
+      sections: {
+        A: {
+          title: "Entender las pérdidas y el desperdicio de alimentos",
+          description: "Qué son las pérdidas y el desperdicio de alimentos, por qué ocurren y cómo se relacionan con los Objetivos de Desarrollo Sostenible."
+        },
+        B: {
+          title: "Impactos de las pérdidas y el desperdicio",
+          description: "Cómo afectan a la seguridad alimentaria, al ambiente y a la economía."
+        },
+        C: {
+          title: "Soluciones a las pérdidas y el desperdicio",
+          description: "Qué se puede hacer en cada eslabón de la cadena de valor de los alimentos y qué políticas ayudan."
+        },
+        D: {
+          title: "Tomá acción",
+          description: "Llevar lo aprendido a la escuela, al grupo y a la comunidad."
+        }
+      },
+      documents: [
+        {
+          title: "Food loss & waste – Challenge badge",
+          title_es: "Insignia de Pérdida y Desperdicio de Alimentos – Cuaderno de actividades (en inglés)",
+          url: "https://doi.org/10.4060/ce0688en",
+          type: "pdf"
+        }
+      ]
+    },
+
+    {
       id: "hambre",
-      name: "ACABAR CON EL HAMBRE",
+      name: "Acabar con el Hambre",
       description:
         "Seguridad alimentaria y conciencia social.",
       summary:
@@ -1514,10 +1641,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/ending-hunger-challenge-badge/en",
       
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1585,10 +1711,9 @@ sections: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/soils-challenge-badge/en",
   
     requirements: {
-	  summary:
-	    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
 	  rules: [
 	    "Completar una actividad obligatoria de cada sección",
@@ -1759,18 +1884,17 @@ sections: {
     }
   ],
   license: {
-    type: "© FAO – Licencia sin confirmar",
-    url: "https://www.fao.org/yunga/resources/yunga-publications/en",
-    note: "Licencia de la edición original sin confirmar. Pendiente: autorización solicitada a la FAO el 26/10/2026."
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Adaptación de una obra de la FAO publicada bajo CC BY-NC-SA 3.0 IGO."
   },
   attribution: {
     organization: "FAO",
     year: "2021"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/pollinators-challenge-badge/en",
   
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -1971,18 +2095,17 @@ sections: {
         }
       ],
   license: {
-    type: "© FAO – Licencia sin confirmar",
-    url: "https://www.fao.org/yunga/resources/yunga-publications/en",
-    note: "Licencia de la edición original sin confirmar. Pendiente: autorización solicitada a la FAO el 26/10/2026."
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Adaptación de una obra de la FAO publicada bajo CC BY 4.0."
   },
   attribution: {
     organization: "FAO",
     year: "2025"
   },
+  yunga_url: "https://www.fao.org/yunga/activities/challenge-badges/green-cities-challenge-badge/en",
 
     requirements: {
-  summary:
-    "Completar una actividad obligatoria de cada sección y una actividad adicional por sección.",
 
   rules: [
     "Completar una actividad obligatoria de cada sección",
@@ -2124,72 +2247,23 @@ sections: {
 
 
 
-
-{
-  id: "asdeaprendiendo",
-  name: "Aprendiendo a Ser (Scouts de España)",
-  description:
-    "Actividades de desarrollo espiritual sobre la libertad, la autoestima, el sentido de la vida y el respeto a los demás, de la publicación «Aprendiendo a ser II» de ASDE - Scouts de España (2011).",
-  summary:
-    "Esta no es una insignia oficial: es una colección de actividades tomadas de «Aprendiendo a ser II. Recursos teóricos y prácticos para trabajar el desarrollo espiritual en los Grupos Scouts», que el Equipo de Desarrollo Espiritual de ASDE - Scouts de España publicó en 2011. La publicación entiende el desarrollo espiritual como una búsqueda personal en torno a grandes preguntas, entendidas o no como respuestas religiosas: ¿quiénes somos?, ¿de dónde venimos?, ¿a dónde vamos?, ¿qué estamos dispuestos a hacer por los demás?\n\nLas secciones siguen los cuatro temas de la publicación. Muchas actividades son cine-debates o canciones-debate: las fichas citan la película o la canción, pero no la incluyen; cada Grupo la consigue por su cuenta. Cada ficha trae el texto original de ASDE y una adaptación al lenguaje y las costumbres de Argentina.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
-  sources: [
-    {
-      name: "ASDE - Scouts de España, Aprendiendo a ser II (2011) – Biblioteca Scout",
-      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
-    }
-  ],
-  license: {
-    type: "CC BY-NC-SA 4.0",
-    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
-    note: "La publicación original de ASDE - Scouts de España tiene licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0). Esa licencia cubre solo lo que es de ASDE: las actividades basadas en material de otras organizaciones o autores se publican únicamente con su permiso. Las adaptaciones son de Fogata de Recursos y se comparten bajo CC BY-NC-SA 4.0."
-  },
-  attribution: {
-    organization: "ASDE - Scouts de España",
-    year: "2011"
-  },
-  requirements: {
-    summary:
-      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
-    rules: [
-      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
-      "Las actividades no son confesionales: respetá las creencias de cada protagonista y las orientaciones de tu organización scout nacional",
-      "Antes de un cine-debate, mirá la película y revisá su calificación por edad"
-    ]
-  },
-  sections: {
-    A: {
-      title: "La Libertad",
-      description: "Elegir, decidir y descubrir los límites de la libertad; ponerse en el lugar de quien la perdió."
-    },
-    B: {
-      title: "Fidelidad a Uno Mismo",
-      description: "Autoestima y autoconcepto: conocerse, aceptarse y quererse."
-    },
-    C: {
-      title: "El Sentido de la Vida",
-      description: "Las grandes preguntas: quién soy, qué me hace feliz, la muerte y la trascendencia."
-    },
-    D: {
-      title: "Respeto a los Demás",
-      description: "Justicia, solidaridad y prejuicios: compartir, ponerse en el lugar del otro y cuidar la casa común."
-    }
-  }
-},
 {
   id: "badenpowell",
   name: "Homenaje a Baden-Powell",
   description:
     "Juegos y actividades de Robert Baden-Powell, fundador del Movimiento Scout, tomados de sus libros.",
   summary:
-    "Esta no es una insignia oficial: es una forma de reunir y ordenar los juegos y actividades que Robert Baden-Powell (B-P) escribió para los scouts, y un merecido homenaje a él.\n\nLos textos vienen de sus libros, hoy de dominio público, empezando por Scouting for Boys (1908). Cada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy, con notas de seguridad. Las actividades son de B-P; acá solo las reusamos, traducimos y acercamos a nuevas generaciones.",
+    "**Esta no es una insignia oficial**: es una forma de reunir y ordenar los juegos y actividades que Robert Baden-Powell (BP) escribió para los scouts, y un merecido homenaje a él.\n\nLos textos vienen de sus libros, hoy de dominio público: **Scouting for Boys** (1908) y **Scouting Games** (6.ª ed., 1921).\n\nCada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy, con notas de seguridad.\n\nLas actividades son de B-P; acá solo las reusamos, traducimos y acercamos a nuevas generaciones.",
   logo: "/imagenes/insignias/badenpowell.png",
   hero_image: "/imagenes/insignias/badenpowell-hero.jpg",
   sources: [
     {
       name: "Robert Baden-Powell, Scouting for Boys (1908) – Project Gutenberg #65993",
       url: "https://www.gutenberg.org/ebooks/65993"
+    },
+    {
+      name: "Robert Baden-Powell, Scouting Games (The Scout Library n.º 4), 6.ª ed. (1921) – The Online Books Page",
+      url: "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141"
     }
   ],
   license: {
@@ -2245,18 +2319,58 @@ sections: {
     I: {
       title: "Juegos de Salón",
       description: "Los «juegos no scouts» que B-P recomienda para las noches en el local o en campamento, tomados del libro Social—to Save."
+    },
+    J: {
+      title: "Juegos de Exploración",
+      description: "Juegos del capítulo I de Scouting Games: mensajes, puestos, mapas y patrullas que se buscan en el terreno."
+    },
+    K: {
+      title: "Acecho y Rastreo",
+      description: "Juegos de los capítulos II y III de Scouting Games: seguir, emboscar y rastrear."
+    },
+    L: {
+      title: "Juegos de Interior",
+      description: "Juegos del capítulo IV de Scouting Games para el local: memoria, mesa y ronda."
+    },
+    M: {
+      title: "Juegos de Campamento",
+      description: "Juegos del capítulo V de Scouting Games para el campamento o el patio."
+    },
+    N: {
+      title: "Juegos en Bicicleta",
+      description: "Juegos del capítulo VI de Scouting Games, adaptados para Caminantes y Rovers en lugares sin tránsito."
+    },
+    O: {
+      title: "Juegos de Ciudad",
+      description: "Juegos del capítulo VII de Scouting Games: observar y moverse por el barrio."
+    },
+    P: {
+      title: "Juegos Nocturnos",
+      description: "Juegos del capítulo VIII de Scouting Games para jugar de noche."
+    },
+    Q: {
+      title: "Juegos de Invierno y de Agua",
+      description: "Juegos de los capítulos IX y X de Scouting Games: soga, postas, botes y agua."
+    },
+    R: {
+      title: "Juegos de Rescate",
+      description: "Los juegos del capítulo XI de Scouting Games que no dependen de técnicas de primeros auxilios de época."
+    },
+    S: {
+      title: "Juegos de Fuerza",
+      description: "Juegos del capítulo XII de Scouting Games: duelos y empujes por parejas o equipos."
     }
   }
 },
 {
   id: "badenpowellmanada",
-  name: "Homenaje a B-P: Manada",
+  name: "Homenaje a BP: Manada",
   description:
     "Juegos, danzas y prácticas para la Manada tomados del Wolf Cub's Handbook de Robert Baden-Powell.",
   summary:
-    "Esta no es una insignia oficial: es una colección hermana de «Homenaje a Baden-Powell», dedicada al libro que B-P escribió para los lobatos, The Wolf Cub's Handbook (1916). Las actividades salen de la 9.ª edición (1938), la última que revisó él mismo, cotejada con una reimpresión de época (India, 1944).\n\nCada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy, con notas de seguridad. Las actividades son de B-P; acá solo las reusamos, traducimos y acercamos a nuevas generaciones.",
-  logo: "/imagenes/insignias/badenpowell.png",
-  hero_image: "/imagenes/insignias/badenpowellmanada-hero.jpg",
+    "*Esta no es una insignia oficial*: es una colección hermana de *«Homenaje a Baden-Powell»*, dedicada al libro que B-P escribió para los lobatos: **The Wolf Cub's Handbook** (1916).\n\nLas actividades salen de la *9.ª edición* (1938), la última que *revisó él mismo*, cotejada con una reimpresión de época (India, 1944). \n\n<p>Cada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy, con notas de seguridad. \n\n<p>Las actividades son de B-P; acá solo las reusamos, traducimos y acercamos a nuevas generaciones.",
+  logo: "/imagenes/insignias/bpmanada-logo.png",
+  hero_image: "/imagenes/insignias/bpmanada-hero.jpg",
   sources: [
     {
       name: "Robert Baden-Powell, The Wolf Cub's Handbook, 9.ª ed. (1938)",
@@ -2320,63 +2434,16 @@ sections: {
     }
   }
 },
-{
-  id: "asdeambiente",
-  name: "Medio Ambiente y Espiritualidad (Scouts de España)",
-  description:
-    "Juegos, talleres y reflexiones sobre el agua, los residuos, la reforestación y la búsqueda de sentido, del concurso de actividades de ASDE - Scouts de España (2018).",
-  summary:
-    "Esta no es una insignia oficial: es una colección de actividades tomadas de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad», que ASDE - Scouts de España publicó en 2018. Las actividades las propusieron grupos scouts de toda España para compartir su trabajo en educación ambiental y en espiritualidad.\n\nLas secciones siguen los dos temas de la publicación, más el anexo del «Ecocargo», la comisión ambiental del Grupo Scout Chan 292. Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
-  sources: [
-    {
-      name: "ASDE - Scouts de España, Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad (2018) – Biblioteca Scout",
-      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17859/concurso-actividades-medio-ambiente-y-espiritualidad_2018_cmp.pdf"
-    }
-  ],
-  license: {
-    type: "CC BY-NC-SA 4.0",
-    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
-    note: "La publicación original de ASDE - Scouts de España tiene licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. Las adaptaciones son de Fogata de Recursos y se comparten bajo CC BY-NC-SA 4.0."
-  },
-  attribution: {
-    organization: "ASDE - Scouts de España",
-    year: "2018"
-  },
-  requirements: {
-    summary:
-      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
-    rules: [
-      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
-      "Respetá las notas de seguridad y de cuidado de cada actividad",
-      "Las actividades de espiritualidad no son confesionales: adaptalas a las creencias de cada protagonista y a las orientaciones de tu organización scout nacional"
-    ]
-  },
-  sections: {
-    A: {
-      title: "Medio Ambiente",
-      description: "El agua en el campamento, los residuos, la reforestación y el contacto con la naturaleza."
-    },
-    B: {
-      title: "Espiritualidad",
-      description: "La buena acción, los sueños y la fe, y las frases de Baden-Powell para pensar los valores scouts."
-    },
-    C: {
-      title: "Ecocargo",
-      description: "Una comisión del Grupo que se ocupa todo el año de reducir su impacto ambiental."
-    }
-  }
-},
+
 {
   id: "tecnicascout",
   name: "Técnica Scout",
   description:
-    "Nudos, amarres, campamento, refugios, orientación, señales y juegos tomados de manuales scouts clásicos (1911–1920), traducidos y puestos al día.",
+    "Nudos, amarres, pionerismo, campamento, cocina, refugios, orientación, señales y juegos: técnicas de manuales scouts clásicos puestas al día y fichas nuevas.",
   summary:
-    "Esta no es una insignia oficial: es una colección de Fogata de Recursos con técnicas scouts de manuales de dominio público. Las fuentes son el Boy Scouts Handbook (1911), Scouting for Girls de Girl Scouts of the USA (1920), con textos de Horace Kephart y Ernest Thompson Seton, Knots, Splices and Rope Work de A. Hyatt Verrill (1912) y Shelters, Shacks and Shanties de Daniel Carter Beard (1914). Los amarres y el armado de carpa vienen de la Pathfinder Wiki, con licencia libre CC BY-SA, porque no hay manuales de pionerismo de dominio público con autor conocido.\n\nCada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy. Lo que cambió desde entonces (seguridad, cuidado del ambiente, hemisferio sur) va en notas, sin tocar el original. Los primeros auxilios de esos libros quedaron afuera a propósito, porque están desactualizados.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+    "**Esta no es una insignia oficial**: es una colección de _Fogata de Recursos_ con técnicas scouts de manuales de dominio público. \n\n<p>Las fuentes son el **Boy Scouts Handbook** (1911), **Scouting for Girls** de *Girl Scouts of the USA* (1920), con textos de *Horace Kephart* y *Ernest Thompson Seton*, **Knots, Splices and Rope Work** de *A. Hyatt Verrill* (1912) y **Shelters, Shacks and Shanties** de *Daniel Carter Beard* (1914). \n\n<p>Los amarres y el armado de carpa vienen de la **Pathfinder Wiki*, con licencia libre CC BY-SA, porque no encontre manuales de escoutismo de dominio público con autor conocido.\n\n<p>Cada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy. \n\n<p>Lo que cambió desde entonces (seguridad, cuidado del ambiente, hemisferio sur) va en notas, sin tocar el original. \n\n<p>Los primeros auxilios de esos libros quedaron afuera a propósito, porque están desactualizados.\n\n<p>Las secciones J, K y L son fichas nuevas, sin texto original: juegos de orientación inspirados en la cartilla **50 Juegos de Orientación & Topografía** de *Juan Manuel Lourenço*, pionerismo adaptado del blog **Ropes and Poles** (CC BY-NC-SA) y cocina de campamento propia.",
+  logo: "/imagenes/insignias/tecnicascout.png",
+  hero_image: "/imagenes/insignias/tecnicascout-hero.jpg",
   sources: [
     {
       name: "Girl Scouts of the USA, Scouting for Girls, Official Handbook of the Girl Scouts (1920) – Project Gutenberg #28490",
@@ -2401,12 +2468,20 @@ sections: {
     {
       name: "ASDE - Scouts de España, Manual básico de Orientación (CC BY-NC)",
       url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17495/Manual-basico-de-Orientacion_2020.pdf"
+    },
+    {
+      name: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019)",
+      url: ""
+    },
+    {
+      name: "Ropes and Poles, blog de pionerismo scout de Sudáfrica (CC BY-NC-SA 2.5)",
+      url: "https://ropesandpoles.blogspot.com/"
     }
   ],
   license: {
     type: "Dominio público, CC BY-SA 4.0 y CC BY-NC-SA 4.0",
     url: "",
-    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las traducciones y adaptaciones son de Fogata de Recursos."
+    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las fichas de juegos de orientación (sección J) y de cocina de campamento (sección L) son propias, con CC BY-NC-SA 4.0. Las de pionerismo (sección K) adaptan el blog Ropes and Poles (CC BY-NC-SA 2.5) y se publican con CC BY-NC-SA 4.0. Las traducciones y adaptaciones son de Fogata de Recursos."
   },
   attribution: {
     organization: "Fogata de Recursos",
@@ -2449,18 +2524,695 @@ sections: {
     G: {
       title: "Amarres y Pionerismo",
       description: "Amarre cuadrado, japonés, diagonal, de tijera y trípode, amarre continuo y una mesa de patrulla que pase la prueba de carga (Pathfinder Wiki, CC BY-SA)."
+    },
+    H: {
+      title: "Primeros Auxilios y Emergencias",
+      description: "Actividades propias para prepararse ante una emergencia sin tratamientos: botiquín, pedir ayuda, llamar al 107 o al 911, la cadena de ayuda, señales de auxilio y emergencias del hogar."
+    },
+    J: {
+      title: "Juegos de Orientación",
+      description: "Juegos de mesa y de terreno para aprender la rosa de los vientos, leer mapas, seguir rumbos y organizar carreras de orientación (inspirados en la cartilla de Juan Manuel Lourenço)."
+    },
+    K: {
+      title: "Pionerismo e Ingeniería Scout",
+      description: "Construcciones sin nudos, catapultas, maquetas, control y ajuste de amarres, y cómo funcionan las fuerzas en una estructura (adaptado del blog Ropes and Poles)."
+    },
+    L: {
+      title: "Cocina de Campamento",
+      description: "Planificar el menú, cocinar en las brasas, en una vara, en una naranja o en un horno de cartón, con higiene y con el calentador seguro."
+    }
+  }
+},
+{
+  id: "dialogopaz",
+  name: "Diálogo para la Paz",
+  description:
+    "Escuchar, reconocer y responder: habilidades de diálogo para prevenir y transformar conflictos.",
+  summary:
+    "Desafío Dialogue for Peace de la Organización Mundial del Movimiento Scout, desarrollado con KAICIID. El recorrido tiene tres etapas: Escuchar, Reconocer y Responder, y termina con un Café del Diálogo.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de KAICIID para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/dialogopaz.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "A diverse group of scouts aged 11 to 17 sitting in a circle on cushions in a bright scout hall, one speaking while the others listen attentively, a talking stick passed between them, colorful paper speech bubbles pinned on a wall behind them, warm afternoon light.",
+  sources: [
+    {
+      name: "Dialogue for Peace – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/challenges/dialogue-peace"
+    },
+    {
+      name: "Dialogue for Peace Trainer Manual (OMMS – KAICIID)",
+      url: "https://learn.scout.org/resource/dialogue-peace-trainer-manual"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS (y, si corresponde, de KAICIID) para traducir y publicar estas actividades y usar el nombre y el logo del desafío."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement) y KAICIID",
+    year: "2022"
+  },
+  requirements: {
+    summary:
+      "Recorrer las etapas Escuchar, Reconocer y Responder y cerrar con un Café del Diálogo.",
+    rules: [
+      "Hacer actividades de las etapas Escuchar y Reconocer",
+      "Hacer al menos una actividad de la etapa Responder",
+      "Cerrar con un Café del Diálogo"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Escuchar",
+      description: "Principios del diálogo, identidad y percepciones: escuchar a los demás y a uno mismo."
+    },
+    B: {
+      title: "Reconocer",
+      description: "Reconocer las causas de los conflictos, la exclusión y el propio estilo ante un desacuerdo."
+    },
+    C: {
+      title: "Responder",
+      description: "Poner en práctica el diálogo en una ronda facilitada."
+    }
+  }
+},
+{
+  id: "interreligioso",
+  name: "Diálogo Interreligioso",
+  description:
+    "Diálogo entre personas de distintas creencias y culturas, con respeto por la identidad de cada uno.",
+  summary:
+    "Desafío Interreligious Dialogue de la Organización Mundial del Movimiento Scout, desarrollado con KAICIID. Comparte sus actividades con Diálogo para la Paz: cuando se publiquen, van a aparecer acá como complementarias.\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de KAICIID para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/interreligioso.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "Scouts aged 12 to 17 from different cultures and faiths sharing tea around a low wooden table outdoors at a campsite, some wearing headscarves or kippahs, laughing and talking, tents and trees behind them, soft golden light.",
+  sources: [
+    {
+      name: "Interreligious Dialogue – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/challenges/interreligious-dialogue"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS (y, si corresponde, de KAICIID)."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement) y KAICIID",
+    year: "2022"
+  },
+  requirements: {
+    summary: "Hacer las actividades de Diálogo para la Paz marcadas también para este desafío.",
+    rules: []
+  },
+  sections: {}
+},
+{
+  id: "mensajerospaz",
+  name: "Mensajeros de la Paz",
+  description:
+    "Construir paz en la comunidad: diálogo, servicio y preparación ante desastres.",
+  summary:
+    "Mensajeros de la Paz (Messengers of Peace) es la iniciativa de la Organización Mundial del Movimiento Scout para que los jóvenes construyan paz en sus comunidades. En Scouts for SDGs funciona también como desafío.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/mensajerospaz.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "Young scouts painting a colorful mural with doves and joined hands on a neighborhood wall, neighbors of different ages helping, buckets of paint and brushes on the sidewalk, sunny day.",
+  sources: [
+    {
+      name: "Messengers of Peace – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/initiatives/messengers-peace"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS para traducir y publicar estas actividades y usar el nombre y el logo."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement)",
+    year: "2022"
+  },
+  requirements: {
+    summary: "No hay actividades obligatorias: elegí las que se adapten a la edad del grupo.",
+    rules: []
+  },
+  sections: {
+    A: {
+      title: "Actividades",
+      description: "Actividades del desafío publicadas en Scouts for SDGs."
+    }
+  }
+},
+{
+  id: "impactinnovators",
+  name: "Impact Innovators",
+  description:
+    "Innovación social: detectar problemas de la comunidad, generar ideas, prototipar y probar soluciones.",
+  summary:
+    "Desafío Impact Innovators de la Organización Mundial del Movimiento Scout, desarrollado con Accenture y World's Largest Lesson. Propone el pensamiento de diseño (design thinking) para que los protagonistas encuentren problemas de su comunidad y diseñen soluciones.\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/impactinnovators.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "A patrol of scouts aged 11 to 16 building a cardboard prototype of a small community project on a table covered with sticky notes, markers, tape and sketches, a city neighborhood visible through the window, bright daylight.",
+  sources: [
+    {
+      name: "Impact Innovators – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/challenges/impact-innovators"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS para traducir y publicar estas actividades y usar el nombre y el logo del desafío."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement)",
+    year: "2024"
+  },
+  requirements: {
+    summary: "Recorrer las tres etapas: explorar el problema, generar ideas y prototipar y probar.",
+    rules: [
+      "Hacer al menos una actividad de cada sección",
+      "Las salidas a la comunidad se hacen con la cantidad de adultos que pida tu organización scout nacional"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Explorar el Problema",
+      description: "Conocer la comunidad e identificar los problemas que se pueden resolver."
+    },
+    B: {
+      title: "Generar Ideas",
+      description: "Técnicas lúdicas para inventar soluciones creativas."
+    },
+    C: {
+      title: "Prototipar y Probar",
+      description: "Construir, probar y mejorar las soluciones con la comunidad."
+    }
+  }
+},
+{
+  id: "mindbuilders",
+  name: "Mind Builders",
+  description:
+    "Salud mental y bienestar: conocerse, cuidar los vínculos y disfrutar de lo que hacemos.",
+  summary:
+    "Desafío Mind Builders de la Organización Mundial del Movimiento Scout, parte de la iniciativa HealthAllies (Salud y Bienestar), desarrollado con contribución financiera y orientación técnica de la FAO (YUNGA).\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org). No reemplazan la atención profesional en salud mental.\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) y de la FAO para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/mindbuilders.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "Scouts aged 10 to 15 lying on the grass in a circle looking up at the sky and smiling, a calm lake and pine forest in the background, relaxed and peaceful mood, soft morning light.",
+  sources: [
+    {
+      name: "Mind Builders – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/challenges/mind-builders"
+    },
+    {
+      name: "Mind Builders Challenge – Implementation Manual (OMMS, 2025)",
+      url: "https://learn.scout.org/node/9861"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS (y, si corresponde, de la FAO) para traducir y publicar estas actividades y usar el nombre y el logo del desafío."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement), con apoyo de FAO/YUNGA",
+    year: "2025"
+  },
+  requirements: {
+    summary: "No hay actividades obligatorias: elegí al menos una de cada sección según la edad del grupo.",
+    rules: [
+      "Nadie está obligado a compartir algo personal",
+      "Ante señales de malestar persistente, seguí el protocolo de cuidado de tu organización scout nacional"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Conocerme",
+      description: "Fortalezas, autoestima y propósito personal."
+    },
+    B: {
+      title: "Vínculos",
+      description: "Amabilidad, gratitud y escucha para cuidar las relaciones."
+    },
+    C: {
+      title: "Disfrutar Juntos",
+      description: "Actividades para vivir la concentración y el disfrute en equipo."
+    }
+  }
+},
+{
+  id: "eqaccion",
+  name: "EQ in Action",
+  description:
+    "Inteligencia emocional en acción: reconocer emociones, convivir con otros y ponerse metas.",
+  summary:
+    "Desafío EQ in Action de la Organización Mundial del Movimiento Scout, parte de la iniciativa LifeLeaders (Habilidades para la Vida).\n\nLas actividades son traducciones y adaptaciones de las fichas publicadas en Scouts for SDGs (sdgs.scout.org).\n\n<p>**Sobre las actividades:** las actividades de esta insignia ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la OMMS (Organización Mundial del Movimiento Scout) para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/eqaccion.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "Young scouts aged 8 to 12 playing a game with emotion cards showing faces on a picnic blanket at a campsite, laughing and acting out feelings, a leader kneeling with them, tents behind, warm afternoon light.",
+  sources: [
+    {
+      name: "EQ in Action – Scouts for SDGs (OMMS)",
+      url: "https://sdgs.scout.org/challenges/eq-action"
+    },
+    {
+      name: "EQ in Action Challenge (OMMS)",
+      url: "https://learn.scout.org/node/9809"
+    }
+  ],
+  license: {
+    type: "© World Scout Bureau Inc. – Todos los derechos reservados",
+    url: "https://www.scout.org",
+    note: "Pendiente: autorización de la OMMS para traducir y publicar estas actividades y usar el nombre y el logo del desafío."
+  },
+  attribution: {
+    organization: "OMMS (World Organization of the Scout Movement)",
+    year: "2025"
+  },
+  requirements: {
+    summary: "No hay actividades obligatorias: elegí al menos una de cada sección según la edad del grupo.",
+    rules: [
+      "Nadie está obligado a compartir algo personal"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Reconocer Emociones",
+      description: "Juegos para ponerle nombre a lo que sentimos y reconocerlo en otros."
+    },
+    B: {
+      title: "Convivir",
+      description: "Entender y respetar otras formas de hacer las cosas."
+    },
+    C: {
+      title: "Metas",
+      description: "Aprender de lo vivido y ponerse metas personales."
+    }
+  }
+},
+{
+  id: "vial",
+  name: "Seguridad Vial",
+  description:
+    "Aprender a moverse seguros por la calle, la ruta y en bici: señales, cruces, caminatas y travesías.",
+  summary:
+    "**No es una insignia oficial**, sino una creación propia de Fogata de Recursos. \n\n<p>Las actividades son prácticas y casi todas se hacen en la calle o al aire libre: recorridos por el barrio, caminatas por la ruta, revisión de la bici y acciones para mejorar la seguridad del barrio.\n\n<p>Las señales y reglas son las de uso internacional (Convención de Viena sobre la Señalización Vial). \n\n<p>Donde hace falta citar una ley o un organismo, va como ejemplo las de Argentina: consultá las normas de tu país.",
+  logo: "/imagenes/insignias/vial-logo.png",
+  hero_image: "/imagenes/insignias/vial-hero.jpg",
+  sources: [
+    {
+      name: "Agencia Nacional de Seguridad Vial (Argentina) – material educativo (referencia)",
+      url: "https://www.argentina.gob.ar/noticias/educacion-vial-en-las-escuelas-la-ansv-presento-una-plataforma-web-con-herramientas"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  },
+  attribution: {
+    organization: "MSC",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias todavía: elegí las que se adapten a la edad y al lugar.",
+    rules: [
+      "Toda salida a la calle se hace con la cantidad de adultos que pida tu organización scout nacional",
+      "Elegí recorridos cortos y conocidos, y revisalos antes de salir con los chicos",
+      "Respetá las notas de seguridad de cada actividad"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Conocer la Calle",
+      description: "Señales, semáforos y cruces: observar el barrio y aprender lo básico (Castores y Manada)."
+    },
+    B: {
+      title: "Peatón Seguro",
+      description: "Caminar en grupo, por la vereda y por la ruta; ver y ser visto."
+    },
+    C: {
+      title: "En Bici",
+      description: "Revisar la bici, manejarla con habilidad y planificar una travesía."
+    },
+    D: {
+      title: "Toma Acción",
+      description: "Detectar los puntos peligrosos del barrio, enseñar a los más chicos y saber qué hacer ante un choque."
+    }
+  }
+},
+
+
+
+
+
+
+
+	  
+{
+  id: "tradiciones",
+  name: "Tradiciones Argentinas",
+  description:
+    "Juegos tradicionales, costumbres, leyendas y la historia de nuestra región: lo que se juega, se cuenta y se comparte en la Argentina desde hace generaciones.",
+  summary:
+    "**No es una insignia oficial**, sino una creación propia de Fogata de Recursos. \n\n<p>Reúne actividades para conocer, jugar y transmitir la cultura popular argentina: los juegos de patio y de las fiestas criollas, las costumbres que se comparten en la mesa y en el fogón, las leyendas de los pueblos originarios y del campo, y la historia de cada región.\n\n<p>Las leyendas, cuentos y coplas completos están en el <a href=\"https://mok726.github.io/fogata-recursos/material/\">Material de apoyo</a>; las actividades de esta insignia los usan como punto de partida.\n\n<p>Muchos juegos cambian de nombre y de reglas según la provincia. Si en tu zona se juega distinto, usá la versión local: también es tradición.",
+  logo: "/imagenes/insignias/tradiciones.png",
+  hero_image: "/imagenes/insignias/tradiciones-hero.jpg",
+  sources: [],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  },
+  attribution: {
+    organization: "MSC",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias todavía: elegí las que se adapten a la edad y al lugar.",
+    rules: [
+      "Siempre que puedas, invitá a las familias y a los mayores de la comunidad: son quienes guardan la tradición",
+      "Respetá las notas de seguridad de cada actividad"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Juegos Tradicionales",
+      description: "Juegos de patio, de kermés y de fiestas criollas que jugaron nuestros padres y abuelos."
+    },
+    B: {
+      title: "Costumbres",
+      description: "Lo que compartimos en la mesa, en el fogón y en las fiestas: el mate, la cocina criolla, la danza y las fechas patrias."
+    },
+    C: {
+      title: "Leyendas en Acción",
+      description: "Actividades que parten de una leyenda para descubrir la naturaleza real que la inspiró, jugarla o representarla."
+    },
+    D: {
+      title: "Nuestra Región",
+      description: "Investigar los pueblos originarios, la historia y las costumbres del lugar donde vivimos."
+    }
+  }
+},
+
+{
+  id: "juegosscouts",
+  name: "Juegos Scouts Clásicos",
+  description:
+    "Juegos de patrulla, de ronda, de postas, de observación y de interior, traducidos de los grandes libros de juegos scouts de los años veinte.",
+  summary:
+    "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Reúne juegos inspirados en dos clásicos de dominio público: **Gilcraft's Book of Games** (1928), del equipo de formación de *The Boy Scouts Association*, y **Sixty Indoor Games for Scouts**, de *J. B. Collyns* (década de 1920). \n\n<p>Los juegos de Gilcraft (secciones A a F) están traducidos fielmente del impreso original de 1928, que es de dominio público; solo se pasaron las medidas a metros, se cambiaron algunos términos por los que se usan hoy en la Argentina y se sumaron preparación, preguntas de cierre y notas para educadores. Cada ficha trae el texto original en inglés. Los de Collyns (sección G) son fichas propias inspiradas en el libro. Se dejaron afuera los juegos de golpes, de fuerza bruta o que hoy no son seguros, y los que ya estaban en Fogata con otro nombre. \n\n<p>Los juegos de *Scouting Games* y de *Escultismo para Muchachos* de B-P están en las insignias de Baden-Powell.",
+  logo: "/imagenes/insignias/juegosscouts.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "A lively group of scouts aged 8 to 16 playing a team game on a sunny grass field, some running in a relay, others in a big circle laughing, a leader with a whistle, tents and trees in the background.",
+  sources: [
+    {
+      name: "Gilcraft's Book of Games (C. Arthur Pearson, Londres, 1928), impreso original en dominio público. Versión en línea: The Canadian Sea Scouts Homeport",
+      url: "http://www.seascouts.ca/"
+    },
+    {
+      name: "J. B. Collyns, Sixty Indoor Games for Scouts (Brown, Son & Ferguson, Glasgow) – «The Dump» en Scoutscan",
+      url: "http://www.thedump.scoutscan.com/"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Gilcraft's Book of Games (1928) es de dominio público: sus juegos se publican traducidos, con el texto original en inglés. Las fichas de la sección G (Collyns) son propias de Fogata de Recursos y se publican con CC BY-NC-SA 4.0; esa misma licencia cubre los agregados de Fogata (preparación, cierre y notas) en todas las fichas."
+  },
+  attribution: {
+    organization: "Fogata de Recursos",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según la edad, el lugar y el momento de la reunión.",
+    rules: [
+      "Respetá las notas de seguridad de cada juego",
+      "Adaptá las reglas a la edad y al espacio: si un juego no funciona, cambialo"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Sentidos y Observación",
+      description: "Juegos de Kim, de oído, de olfato, de memoria y de mirar con atención."
+    },
+    B: {
+      title: "Ingenio y Palabras",
+      description: "Juegos de adivinar, de palabras, de mímica y de pensar rápido."
+    },
+    C: {
+      title: "Juegos en Ronda",
+      description: "Juegos para toda la Manada o la Tropa en círculo, de reacción y de atención."
+    },
+    D: {
+      title: "Juegos por Equipos",
+      description: "Juegos de patrulla contra patrulla, de estrategia y de cooperación."
+    },
+    E: {
+      title: "Postas y Carreras",
+      description: "Carreras de relevos, postas con desafíos y juegos de velocidad."
+    },
+    F: {
+      title: "Juegos de Técnica Scout",
+      description: "Juegos para practicar nudos, rumbos, señales y otras técnicas jugando."
+    },
+    G: {
+      title: "Juegos de Interior",
+      description: "Juegos para el local scout o un salón, cuando llueve o no hay patio (J. B. Collyns)."
+    }
+  }
+},
+
+{
+  id: "asdeaprendiendo",
+  name: "Aprendiendo a Ser (ASDE)",
+  description:
+    "Actividades de desarrollo espiritual sobre la libertad, la autoestima, el sentido de la vida y el respeto a los demás, de la publicación «Aprendiendo a ser II» de ASDE - Scouts de España (2011).",
+  summary:
+    "**Esta no es una insignia oficial**: es una colección de actividades tomadas de **«Aprendiendo a ser II. Recursos teóricos y prácticos para trabajar el desarrollo espiritual en los Grupos Scouts»**, que el *Equipo de Desarrollo Espiritual* de *ASDE - Scouts de España* publicó en 2011. La publicación entiende el desarrollo espiritual como una búsqueda personal en torno a grandes preguntas, entendidas o no como respuestas religiosas: *¿quiénes somos?*, *¿de dónde venimos?*, *¿a dónde vamos?*, *¿qué estamos dispuestos a hacer por los demás?*\n\nLas secciones siguen los cuatro temas de la publicación. Muchas actividades son cine-debates o canciones-debate: las fichas citan la película o la canción, pero no la incluyen; cada Grupo la consigue por su cuenta. Cada ficha trae el texto original de ASDE y una adaptación al lenguaje y las costumbres de Argentina.",
+  logo: "/imagenes/insignias/asdeaprendiendo-logo.png",
+  hero_image: "/imagenes/insignias/asdeaprendiendo-hero.jpg",
+  sources: [
+    {
+      name: "ASDE - Scouts de España, Aprendiendo a ser II (2011) – Biblioteca Scout",
+      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "La publicación original de ASDE - Scouts de España tiene licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0). Esa licencia cubre solo lo que es de ASDE: las actividades basadas en material de otras organizaciones o autores se publican únicamente con su permiso. Las adaptaciones son de Fogata de Recursos y se comparten bajo CC BY-NC-SA 4.0."
+  },
+  attribution: {
+    organization: "ASDE - Scouts de España",
+    year: "2011"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
+      "Las actividades no son confesionales: respetá las creencias de cada protagonista y las orientaciones de tu organización scout nacional",
+      "Antes de un cine-debate, mirá la película y revisá su calificación por edad"
+    ]
+  },
+  sections: {
+    A: {
+      title: "La Libertad",
+      description: "Elegir, decidir y descubrir los límites de la libertad; ponerse en el lugar de quien la perdió."
+    },
+    B: {
+      title: "Fidelidad a Uno Mismo",
+      description: "Autoestima y autoconcepto: conocerse, aceptarse y quererse."
+    },
+    C: {
+      title: "El Sentido de la Vida",
+      description: "Las grandes preguntas: quién soy, qué me hace feliz, la muerte y la trascendencia."
+    },
+    D: {
+      title: "Respeto a los Demás",
+      description: "Justicia, solidaridad y prejuicios: compartir, ponerse en el lugar del otro y cuidar la casa común."
+    }
+  }
+},
+{
+  id: "sensaction",
+  name: "Sensaciones en Acción (Les Scouts)",
+  description:
+    "Actividades de sentido y valores inspiradas en las fichas **«Sens'Action»** de *Les Scouts (Bélgica)*: asombro, autoestima, perdón, gratuidad, justicia, la muerte, la espiritualidad y la prevención del acoso.",
+  summary:
+    "*Esta no es una insignia oficial*: es una colección inspirada en **«Sens'Action»**, el programa de actividades de sentido y valores de **Les Scouts – Fédération des Scouts Baden-Powell de Belgique** (Les Scouts ASBL). \nSu nombre juega con *sens* (sentido) y *action* (acción): actividades para que cada protagonista se haga preguntas y las lleve a la vida del grupo.\n\n<p>Las fichas de Les Scouts tienen una versión para cada rama: Baladins (6 a 8 años) similar a nuestros Castores, Louveteaux (8 a 12) similar a nuestros Lobatos y Lobeznas, Éclaireurs (12 a 16)  similar a nuestra Unidad Scout, y Pionniers (16 a 18)  similar a nuestros Caminantes, los Rovers ya son considerados Adultos. Acá, para cada actividad hay una sola ficha con las instrucciones de cada rama, con una traducción al español con adaptaciones al lenguaje, los modos, y las costumbres de Argentina, y notas que creo utiles para el educador, se incluye tambien el texto original en francés (especialmente util para algunos ya que no es un leguaje que domine y debi apoyarme en la IA).\n\n<p>Las secciones agrupan las temáticas de Sens'Action. Incluye también las fichas de 2006 que **ASDE - Scouts de España** tradujo en **«Aprendiendo a ser II»**.\n\n<p>Las actividades son de **Les Scouts ASBL**, que autorizó su traducción y adaptación; acá solo las acercamos a otros dirigentes. \nBasado en **«Fiches Sensaction»***, *© Les Scouts – Fédération des Scouts Baden-Powell de Belgique*. Adaptado con permiso.",
+  logo: "/imagenes/insignias/sensaction.png",
+  hero_image: "/imagenes/insignias/sensaction-hero.jpg",
+  hero_prompt: "Kids and teenagers aged 7 to 17 at dusk at a campsite lying on blankets on the grass looking up at the first stars, some pointing at the sky, others sitting in a small circle talking quietly around a lantern, a leader kneeling with them, tents and trees in the background, calm blue and orange light. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Les Scouts ASBL – Fichas Sens'Action (catálogo actual, en francés)",
+      url: "https://partage.lesscouts.be/fr/activites/sensaction/tous/tous"
+    },
+    {
+      name: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique",
+      url: "https://www.lesscouts.be/"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. El permiso no cubre obras de otros autores que las fichas citen (libros, cuentos, películas, canciones): esas se citan, no se copian."
+  },
+  attribution: {
+    organization: "Les Scouts ASBL (Bélgica)",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Usá las instrucciones de tu rama: cada ficha trae una versión por edad",
+      "Las actividades no son confesionales: respetá las creencias de cada protagonista y las orientaciones de tu organización scout nacional",
+      "Lo que se dice en el grupo queda en el grupo: cuidá que nadie quede expuesto y que todos puedan pasar si no quieren hablar"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Asombro y Sentido",
+      description: "Maravillarse ante la naturaleza y el cielo, vivir el cambio, hablar de la muerte, de Dios y de las grandes preguntas."
+    },
+    B: {
+      title: "Conocerse y Quererse",
+      description: "Ser y tener, el placer, la confianza, la autoestima y lo que de verdad importa en la vida."
+    },
+    C: {
+      title: "Vivir con los Demás",
+      description: "Perdonar, dar sin esperar nada a cambio, recibir al que llega y compartir la vida del grupo."
+    },
+    D: {
+      title: "Un Mundo Más Justo",
+      description: "Otras culturas, desigualdad, derechos, libertad de expresión, respeto y compromiso con la comunidad."
+    },
+    E: {
+      title: "Convivir sin Acoso",
+      description: "Prevención del acoso: cohesión del grupo, conocerse, empatía, prejuicios y cómo actuar."
+    }
+  }
+},
+{
+  id: "asdeambiente",
+  name: "Medio Ambiente y Espiritualidad (ASDE)",
+  description:
+    "Juegos, talleres y reflexiones sobre el agua, los residuos, la reforestación y la búsqueda de sentido, del concurso de actividades de ASDE - Scouts de España (2018).",
+  summary:
+    "*Esta no es una insignia oficial*: es una colección de actividades tomadas de **«Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad»**, que *ASDE - Scouts de España* publicó en 2018.\n\n<p> Las actividades las propusieron grupos scouts de toda España para compartir su trabajo en educación ambiental y en espiritualidad.\n\n<p>Las secciones siguen los dos temas de la publicación, más el anexo del **«Ecocargo»**, la comisión ambiental del *Grupo Scout Chan 292*.\n\n<p> Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador.\n\n<p> Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
+  logo: "/imagenes/insignias/asdeambiente-logo.png",
+  hero_image: "/imagenes/insignias/asdeambiente-hero.jpg",
+  sources: [
+    {
+      name: "ASDE - Scouts de España, Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad (2018) – Biblioteca Scout",
+      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17859/concurso-actividades-medio-ambiente-y-espiritualidad_2018_cmp.pdf"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "La publicación original de ASDE - Scouts de España tiene licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. Las adaptaciones son de Fogata de Recursos y se comparten bajo CC BY-NC-SA 4.0."
+  },
+  attribution: {
+    organization: "ASDE - Scouts de España",
+    year: "2018"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
+      "Respetá las notas de seguridad y de cuidado de cada actividad",
+      "Las actividades de espiritualidad no son confesionales: adaptalas a las creencias de cada protagonista y a las orientaciones de tu organización scout nacional"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Medio Ambiente",
+      description: "El agua en el campamento, los residuos, la reforestación y el contacto con la naturaleza."
+    },
+    B: {
+      title: "Espiritualidad",
+      description: "La buena acción, los sueños y la fe, y las frases de Baden-Powell para pensar los valores scouts."
+    },
+    C: {
+      title: "Ecocargo",
+      description: "Una comisión del Grupo que se ocupa todo el año de reducir su impacto ambiental."
+    }
+  }
+},
+{
+  id: "asdefichas2001",
+  name: "Carpeta de Fichas 2001 (ASDE)",
+  description:
+    "Fichas de valores, paz y desarrollo, igualdad e integración, ambiente y orientación vocacional para todas las ramas, de la carpeta de actividades de ASDE - Scouts de España (2001).",
+  summary:
+    "*Esta no es una insignia oficial*: es una colección de actividades tomadas de **«Fichas de actividades para las ramas/secciones educativas»**, la carpeta que *ASDE - Scouts de España* publicó en 2001.\n\n<p>La carpeta reúne fichas para Castores, Lobatos, Scouts, Escultas y Rovers, organizadas por ámbito educativo. Las secciones siguen esos ámbitos y, dentro de cada uno, las fichas van ordenadas por rama.\n\n<p>Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. Cuando una ficha trabaja sobre una canción, un poema o un cuento con derechos de autor, la obra se cita pero no se copia: cada dirigente la consigue por su cuenta.\n\n<p>Las actividades son de ASDE; acá solo las adaptamos y las acercamos a otros dirigentes.\n\n<p>**Sobre las fichas que faltan:** algunas actividades de la carpeta todavía no están acá porque se basan en material de otros autores u organizaciones y estamos esperando su permiso para publicarlas. No las dejamos afuera por una decisión editorial ni por su contenido: se van a sumar en cuanto llegue la autorización.\n\n<details class=\"license-details\"><summary>Fichas de la carpeta que no incluimos</summary><ul><li><b>Educación vial</b> (19 fichas): se basan en la ley y los organismos de tránsito de España. Para eso está la insignia Seguridad Vial.</li><li><b>Juegos de Kim</b>: ya está en el sitio (ver «El Juego de Kim»).</li><li><b>El náufrago</b>: el grupo vota a qué pasajero con discapacidad tirar al mar.</li><li><b>Cómo viven los demás</b> y <b>Silencio: juego límite</b>: simulan una discapacidad en la calle (horas con los ojos vendados o sin hablar), sin supervisión.</li><li><b>La Jaima</b>: propone reemplazar medicamentos por plantas, algunas tóxicas.</li></ul></details>",
+  logo: "/imagenes/insignias/asdefichas2001.png",
+  hero_image: "/imagenes/insignias/asdefichas2001-hero.jpg",
+  logo_prompt: "A round embroidered scout badge with an open ring binder of activity cards and a small campfire in front of it, warm colors, simple flat design.",
+  hero_prompt: "Scouts of all ages, from small children to young adults, sitting in a wide circle on the grass at a campsite, sharing a group activity with cards, paper and a guitar, tents and pine trees behind them, golden late-afternoon light.",
+  sources: [
+    {
+      name: "ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001) – Biblioteca Scout",
+      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
+    }
+  ],
+  license: {
+    type: "CC BY-NC-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "La publicación original de ASDE - Scouts de España está en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. Las adaptaciones son de Fogata de Recursos y se comparten bajo la misma licencia. Las canciones, poemas y películas que citan algunas fichas pertenecen a sus autores y no se reproducen."
+  },
+  attribution: {
+    organization: "ASDE - Scouts de España",
+    year: "2001"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
+      "Respetá las notas de seguridad y de cuidado de cada actividad",
+      "Algunas fichas son de 2001: revisá las notas de actualización"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Educación en Valores",
+      description: "Cuentos, canciones y dinámicas para descubrir y pensar los valores, desde el lema de los Castores hasta la Promesa."
+    },
+    B: {
+      title: "Paz y Desarrollo",
+      description: "Derechos de los chicos, desigualdad entre países, refugiados, migraciones y formas noviolentas de resolver conflictos."
+    },
+    C: {
+      title: "Igualdad e Integración",
+      description: "Discapacidad, accesibilidad, prejuicios y juegos para que todos participen."
+    },
+    D: {
+      title: "Ambiente y Consumo Responsable",
+      description: "Las 3R, el agua, la contaminación, los ecosistemas, los medios y el cambio climático."
+    },
+    E: {
+      title: "Orientación Vocacional y Autoestima",
+      description: "Autoestima, profesiones, liderazgo y primeros pasos en la búsqueda de trabajo."
     }
   }
 },
 {
   id: "asdesaludtic",
-  name: "Salud y TIC (Scouts de España)",
+  name: "Salud y TIC (ASDE)",
   description:
     "Juegos y talleres de hábitos saludables, autoestima y uso responsable de la tecnología, del concurso de actividades de ASDE - Scouts de España (2017).",
   summary:
-    "Esta no es una insignia oficial: es una colección de actividades tomadas de «Fichas de actividades. Concurso de actividades de Salud y TIC», que ASDE - Scouts de España publicó en 2017. Las actividades las propusieron grupos scouts de toda España para compartir su trabajo en educación para la salud y en el uso responsable de las tecnologías de la información y la comunicación (TIC).\n\nLas secciones siguen la clasificación por rama de la publicación. Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+    "**Esta no es una insignia oficial**: es una colección de actividades tomadas de **«Fichas de actividades. Concurso de actividades de Salud y TIC»**, que *ASDE - Scouts de España* publicó en 2017. \n\n<p>Las actividades las propusieron grupos scouts de toda España para compartir su trabajo en educación para la salud y en el uso responsable de las tecnologías de la información y la comunicación (TIC).\n\n<p>Las secciones siguen la clasificación por rama de la publicación. \n\n<p>Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. \n\n<p>Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
+  logo: "/imagenes/insignias/asdesaludtic-logo.png",
+  hero_image: "/imagenes/insignias/asdesaludtic-hero.jpg",
   sources: [
     {
       name: "ASDE - Scouts de España, Fichas de actividades. Concurso de actividades de Salud y TIC (2017) – Biblioteca Scout",
@@ -2505,65 +3257,72 @@ sections: {
   }
 },
 {
-  id: "vial",
-  name: "Seguridad Vial",
+  id: "asderepensar",
+  name: "Repensar el Mundo (ASDE)",
   description:
-    "Aprender a moverse seguros por la calle, la ruta y en bici: señales, cruces, caminatas y travesías.",
+    "Actividades de educación para la paz y el desarrollo para todas las ramas: cooperación, derechos, consumo responsable, comercio justo, pobreza, globalización y participación, de ASDE - Scouts de España (2003).",
   summary:
-    "Insignia propia de Fogata de Recursos. Las actividades son prácticas y casi todas se hacen en la calle o al aire libre: recorridos por el barrio, caminatas por la ruta, revisión de la bici y acciones para mejorar la seguridad del barrio.\n\nLas señales y reglas son las de uso internacional (Convención de Viena sobre la Señalización Vial). Donde hace falta citar una ley o un organismo, va como ejemplo: consultá las normas de tu país.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+    "*Esta no es una insignia oficial*: es una colección de actividades tomadas de **«Repensar el mundo. Educación para la Paz y el Desarrollo»**, el manual que *ASDE - Scouts de España* publicó en 2003.\n\n<p>El manual trae una propuesta de actividades para cada rama, de Castores a Rovers. Las secciones siguen esas ramas.\n\n<p>Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. Las fichas son de 2003: los datos, campañas y sitios que mencionan pueden haber cambiado, y cada una lo avisa con una nota de actualización.\n\n<p>Las actividades son de ASDE; acá solo las adaptamos y las acercamos a otros dirigentes.\n\n<p>**Sobre las fichas que faltan:** algunas actividades del manual todavía no están acá porque se basan en material de otros autores u organizaciones y estamos esperando su permiso para publicarlas. No las dejamos afuera por una decisión editorial ni por su contenido: se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/asderepensar.png",
+  hero_image: "/imagenes/insignias/asderepensar-hero.jpg",
+  logo_prompt: "A round embroidered scout badge showing the Earth held by two hands, with a small olive branch, blue and green tones, simple flat design.",
+  hero_prompt: "Young scouts gathered around a large world map spread on a wooden table in a scout hall, connecting countries with string and paper notes, a globe and fair trade products nearby, natural light from a window.",
   sources: [
     {
-      name: "Agencia Nacional de Seguridad Vial (Argentina) – material educativo (referencia)",
-      url: "https://www.argentina.gob.ar/noticias/educacion-vial-en-las-escuelas-la-ansv-presento-una-plataforma-web-con-herramientas"
+      name: "ASDE - Scouts de España, Repensar el mundo. Educación para la Paz y el Desarrollo (2003) – Biblioteca Scout",
+      url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf"
     }
   ],
   license: {
     type: "CC BY-NC-SA 4.0",
-    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "La publicación original de ASDE - Scouts de España está en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. Las adaptaciones son de Fogata de Recursos y se comparten bajo la misma licencia. Los textos de otros autores que cita el manual pertenecen a sus autores y no se reproducen."
   },
   attribution: {
-    organization: "MSC",
-    year: "2026"
+    organization: "ASDE - Scouts de España",
+    year: "2003"
   },
   requirements: {
     summary:
-      "No hay actividades obligatorias todavía: elegí las que se adapten a la edad y al lugar.",
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
     rules: [
-      "Toda salida a la calle se hace con la cantidad de adultos que pida tu organización scout nacional",
-      "Elegí recorridos cortos y conocidos, y revisalos antes de salir con los chicos",
-      "Respetá las notas de seguridad de cada actividad"
+      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
+      "Respetá las notas de seguridad y de cuidado de cada actividad",
+      "Las fichas son de 2003: revisá las notas de actualización"
     ]
   },
   sections: {
     A: {
-      title: "Conocer la Calle",
-      description: "Señales, semáforos y cruces: observar el barrio y aprender lo básico (Castores y Manada)."
+      title: "Castores",
+      description: "Juegos cooperativos para descubrir que llegamos más lejos juntos."
     },
     B: {
-      title: "Peatón Seguro",
-      description: "Caminar en grupo, por la vereda y por la ruta; ver y ser visto."
+      title: "Lobatos",
+      description: "Necesidades básicas, derechos de los chicos y valores de paz."
     },
     C: {
-      title: "En Bici",
-      description: "Revisar la bici, manejarla con habilidad y planificar una travesía."
+      title: "Scouts",
+      description: "Los conflictos del mundo, la intolerancia y cómo construir la paz."
     },
     D: {
-      title: "Toma Acción",
-      description: "Detectar los puntos peligrosos del barrio, enseñar a los más chicos y saber qué hacer ante un choque."
+      title: "Escultas / Caminantes",
+      description: "Consumo responsable, comercio justo y las dimensiones de la pobreza."
+    },
+    E: {
+      title: "Rovers / Compañeros",
+      description: "Globalización, participación ciudadana y democracia."
     }
   }
 },
 {
   id: "asdecoeducacion",
-  name: "Coeducación: Jugando Juntos y Juntas (Scouts de España)",
+  name: "Coeducación: Jugando Juntos y Juntas (ASDE)",
   description:
     "Actividades para trabajar la igualdad de género: lenguaje, roles, mujeres en la historia y prevención de la violencia, de la campaña «Jugando juntas/os» de ASDE - Scouts de España.",
   summary:
-    "Esta no es una insignia oficial: es una colección de actividades tomadas de la «Recopilación de experiencias de la campaña 2012 Jugando juntos/as», que la Red de Igualdad de Género y Coeducación de ASDE - Scouts de España publicó en 2013. Reúne las actividades que los grupos scouts de toda España hicieron en esa campaña.\n\nLas secciones siguen los tres bloques de la publicación. Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador. Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
-  logo: "/imagenes/insignias/general-logo.png",
-  hero_image: "/imagenes/insignias/general-hero.png",
+    "**Esta no es una insignia oficial**: es una colección de actividades tomadas de la **«Recopilación de experiencias de la campaña 2012 Jugando juntos/as»**, que la *Red de Igualdad de Género y Coeducación* de *ASDE - Scouts de España* publicó en 2013.\n\n<p> Reúne las actividades que los grupos scouts de toda España hicieron en esa campaña.\n\n<p>Las secciones siguen los tres bloques de la publicación.\n\n<p> Cada ficha trae el texto original completo y una adaptación al lenguaje y las costumbres de Argentina, con notas para el educador.\n\n<p> Las actividades son de los grupos que las crearon; acá solo las adaptamos y las acercamos a otros dirigentes.",
+  logo: "/imagenes/insignias/asdecoeducacion-logo.png",
+  hero_image: "/imagenes/insignias/asdecoeducacion-hero.jpg",
   sources: [
     {
       name: "ASDE - Scouts de España, Recopilación de experiencias de la campaña 2012 Jugando juntos/as (2013) – Biblioteca Scout",
@@ -2604,11 +3363,71 @@ sections: {
   }
 },
 {
+  id: "manosunidas",
+  name: "Manos Unidas",
+  description:
+    "Dinámicas, juegos y cuentos de educación para el desarrollo de Manos Unidas: valores, desigualdad, alimentación, consumo, paz y derechos humanos.",
+  summary:
+    "*Esta no es una insignia oficial*: es una colección de actividades tomadas de los **recursos educativos de Manos Unidas**, la ONG española de cooperación para el desarrollo, que los publica para docentes de Infantil, Primaria y Secundaria.\n\n<p>Las secciones siguen los temas de su sitio. Las actividades se adaptan al lenguaje y las costumbres de Argentina, con notas para el educador, y se reparten por rama según la edad para la que fueron pensadas.\n\n<p>Las actividades son de Manos Unidas, que autorizó su publicación; acá solo las adaptamos y las acercamos a otros dirigentes.\n\n<p>**Sobre las actividades:** la colección recién empieza. Por ahora tiene una sola ficha, y el resto se va a sumar en las próximas semanas.",
+  logo: "/imagenes/insignias/manosunidas.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "A group of scouts aged 7 to 16 from different backgrounds sitting on the grass in a circle around a large world map spread on the ground, placing small paper cutouts of food, water drops and houses on different countries while talking, a leader kneeling with them, trees and a scout hall behind, warm afternoon light.",
+  sources: [
+    {
+      name: "Manos Unidas – Recursos educativos",
+      url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
+    }
+  ],
+  license: {
+    type: "© Manos Unidas – Publicación autorizada por Manos Unidas",
+    url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos",
+    note: "Manos Unidas autorizó el 18/11/2026 el uso de su material educativo. El permiso no cubre obras de otros autores que ese material cite (relatos, canciones, videos): esas se citan, no se copian."
+  },
+  attribution: {
+    organization: "Manos Unidas",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir libremente según la rama y el momento del año.",
+    rules: [
+      "Elegí las actividades que mejor se adapten a tu rama, su edad y el lugar",
+      "Cerrá cada dinámica con el momento de reflexión que propone la ficha: es donde está el aprendizaje"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Valores y Convivencia",
+      description: "Empatía, escucha, compromiso, justicia y trabajo en equipo."
+    },
+    B: {
+      title: "Desigualdad y Pobreza",
+      description: "Cómo se reparten la riqueza y las oportunidades en el mundo, y qué significa ser pobre."
+    },
+    C: {
+      title: "Alimentos y Agua",
+      description: "La alimentación y el agua como derechos de todas las personas."
+    },
+    D: {
+      title: "Consumo y Ambiente",
+      description: "Nuestro rol como consumidores y el cuidado del planeta."
+    },
+    E: {
+      title: "Paz, Derechos Humanos y Género",
+      description: "La paz como justicia, los derechos humanos y la igualdad entre varones y mujeres."
+    },
+    F: {
+      title: "Cuentos para Castores",
+      description: "Cuentos ilustrados con actividades para los más chicos: amistad, respeto, solidaridad, responsabilidad y generosidad."
+    }
+  }
+},
+{
   id: "general",
   name: "Actividades Generales",
   description:
     "Actividades scouts sin una insignia específica asociada.",
-  logo: "/imagenes/insignias/general-logo.png",
+  logo: "/imagenes/insignias/general-sitio.png",
   hero_image: "/imagenes/insignias/general-hero.png",
    generic: true,
   license: {
@@ -2622,17 +3441,83 @@ sections: {
   sections: {
     E: {
       title: "Extras",
-      description: "Actividades Inventadas por mi, o que vi implementar a otros Educadores y solo documento."
+      description: "Actividades Inventadas por mi, o que vi implementar a otros Educadores y yo solo documento."
+    },
+    B: {
+      title: "Bienestar Emocional",
+      description: "Reconocer las emociones, manejar el estrés y cuidarse: juegos, reflexiones y herramientas para sentirse bien."
+    },
+    D: {
+      title: "Ciudadanía Digital",
+      description: "Contraseñas, estafas, huella digital, tiempo de pantalla, diseño persuasivo y redes sociales: usar la tecnología con criterio."
+    },
+    I: {
+      title: "Inclusión y Accesibilidad",
+      description: "Detectar barreras, conocer las discapacidades que no se ven y organizar actividades en las que todos puedan participar."
+    },
+    C: {
+      title: "Cuidado de Mascotas",
+      description: "Qué necesita cada mascota, el bienestar animal y la tenencia responsable."
+    },
+    M: {
+      title: "Estación Meteorológica",
+      description: "Instrumentos caseros para que la patrulla mida el tiempo (viento, lluvia, presión y temperatura) y experimentos para entender el cielo."
     },
   }  
+},
+
+{
+  id: "desenchufada",
+  name: "Computación Desenchufada",
+  description:
+    "Descubrir cómo piensan las computadoras sin usar ninguna: números binarios, imágenes, errores, programación, búsqueda y ordenamiento, jugando con cartas, tiza y el cuerpo.",
+  summary:
+    "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Las actividades están adaptadas de **CS Unplugged**, un proyecto del *Computer Science Education Research Group* de la *Universidad de Canterbury* (Nueva Zelanda) que enseña las ideas de la informática sin computadoras. \n\n<p>No hace falta saber de computación: alcanza con cartas, papel cuadriculado, tiza y ganas de jugar. Sirven para trabajar el ODS 9 (industria, innovación e infraestructura) y para que los chicos entiendan la tecnología que usan todos los días.",
+  logo: "/imagenes/insignias/desenchufada.png",
+  hero_image: "/imagenes/insignias/general-hero.png",
+  hero_prompt: "Scouts aged 8 to 14 in a bright scout hall playing with large cards showing dot patterns and walking along chalk lines drawn on the floor, a grid of black and white squares on a poster, no computers anywhere, cheerful daylight.",
+  sources: [
+    {
+      name: "CS Unplugged – Computer Science Education Research Group, Universidad de Canterbury (CC BY-SA 4.0)",
+      url: "https://www.csunplugged.org/es/topics/"
+    }
+  ],
+  license: {
+    type: "CC BY-SA 4.0",
+    url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+    note: "Las lecciones de CS Unplugged se publican con CC BY-SA 4.0. Las fichas están redactadas de nuevo y adaptadas por Fogata de Recursos, y se comparten con la misma licencia. No incluyen el texto original."
+  },
+  attribution: {
+    organization: "CS Unplugged (Universidad de Canterbury) y Fogata de Recursos",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: elegí las que se adapten a la edad. Varias se pueden encadenar (por ejemplo, las cartas binarias antes de los mensajes en binario).",
+    rules: [
+      "No hace falta ninguna computadora",
+      "Respetá las notas de cada actividad"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Números y Mensajes",
+      description: "Cómo guarda los números y las letras una computadora, y cómo se da cuenta de los errores."
+    },
+    B: {
+      title: "Imágenes",
+      description: "Píxeles y compresión: cómo se guarda una foto con números."
+    },
+    C: {
+      title: "Programar sin Computadora",
+      description: "Robots humanos, instrucciones exactas, errores y bucles."
+    },
+    D: {
+      title: "Buscar y Ordenar",
+      description: "Búsqueda binaria, árboles de búsqueda y redes de ordenamiento."
+    }
+  }
 }
-
-
-
-
-
-
-
 
   ];
 };

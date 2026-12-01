@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Plataformas en Línea"
-duration: "1.5 horas + seguimiento"
+duration: "1,5 h +"
+duration_detail: "1.5 horas + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/platformas-en-linea/"
 description: "Visitá y participación en plataformas en línea donde jóvenes comparten acciones sobre biodiversidad."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/platformas-en-linea.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -120,32 +121,24 @@ complexity_execution: 2  # Simple
 complexity_organizer: 2  # Requiere computadoras
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth connecting on online platforms sharing biodiversity actions and information on computer screens dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, exploring youth platforms about biodiversity. Digital community environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Servicio
+  - Investigación
 category:
   - Digital
   - Comunidad
   - Biodiversidad
 skills:
   - Alfabetización digital
-  - Comunicación
-  - Conciencia social
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Hermandad y Fraternidad
-  - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

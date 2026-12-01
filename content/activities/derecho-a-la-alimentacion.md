@@ -16,7 +16,7 @@ source:
 image: "/imagenes/actividades/derecho-a-la-alimentacion.jpg"
 original: false
 Origin: "Insignia de la Seguridad Alimentaria y el Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -95,11 +95,11 @@ active_component: 1  # Lectura y dibujo
 complexity_execution: 2  # Sencilla
 complexity_organizer: 2  # Fácil de organizar
 
-main_type: "Reflexión"
+main_type: "Debate / Diálogo"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A child learning about the right to food through a cartoon book and activity guide, discovering the human right to be free from hunger dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, reading and discussing. Human rights education and hunger awareness atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con acceso a internet"
 prep_time: "10 min"
 participants: "4-20"
@@ -108,9 +108,7 @@ accessibility: []
 
 
 activity_type:
-  - Reflexión
-  - Indagación
-  - Expresión artística
+  - Debate / Diálogo
 
 category:
   - Derechos humanos
@@ -118,17 +116,12 @@ category:
   - Hambre
 
 skills:
-  - Comunicación
-  - Pensamiento crítico
+  - Conciencia social
 
 scout_values:
   - Justicia y Equidad
-  - Solidaridad y Servicio
-  - Respeto y Valoración de la Diversidad
 
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 rama_castores: []
 rama_lobatos:

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/habitos-saludables-personas-saludables.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "6-20"
-location: "Interior o Exterior"
+location: "Interior o exterior"
 space_required: "Espacio amplio para jugar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -117,24 +117,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Dinámica de grupos
 category:
   - Salud
   - Higiene
   - Educación
 skills:
-  - Trabajo en equipo
+  - Salud y autocuidado
   - Conciencia social
-  - Pensamiento crítico
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Vida Sana y Bienestar
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

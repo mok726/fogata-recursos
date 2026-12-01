@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/semana-sin-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,8 +39,9 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o grupo"
-location: "Ambos"
+participants: "1-30"
+participants_detail: "Individual o en grupo"
+location: "Interior o exterior"
 space_required: "Variable"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -107,32 +108,26 @@ complexity_execution: 3  # Requiere planificación y constancia
 complexity_organizer: 1  # Organización simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Juego"
+main_type: "Cambio de hábitos"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A group of friends celebrating their commitment to a week without single-use plastics, showing reusable alternatives, sharing tips on WhatsApp, and reflecting on their experience. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, participating in a no-plastic week challenge. Educational lifestyle change scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Juego
+  - Cambio de hábitos
 category:
   - Desafío
   - Cero plástico
   - Hábitos
 skills:
   - Hábitos sostenibles
-  - Trabajo en equipo
-  - Autoconocimiento
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Superación Personal y Perseverancia
-  - Hermandad y Fraternidad
+  - Compromiso con la Naturaleza
   - Responsabilidad y Compromiso
-scout_method:
-  - Sistema de Equipos
-  - Progresión Personal
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

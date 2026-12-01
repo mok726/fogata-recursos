@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/a-todos-nos-gusta-el-agua.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -117,13 +117,11 @@ category:
 
 skills:
   - Observación
-  - Investigación
-  - Pensamiento crítico
+  - Conciencia ambiental
 
 scout_values:
   - Compromiso con la Naturaleza
   - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
 
 scout_method:
   - Vida en la Naturaleza

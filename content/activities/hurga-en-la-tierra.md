@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/hurga-en-la-tierra.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -106,7 +106,6 @@ accessibility: []
 
 activity_type:
   - Experimento
-  - Indagación
 
 category:
   - Agua
@@ -116,16 +115,12 @@ category:
 skills:
   - Experimentación
   - Observación
-  - Pensamiento crítico
 
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
 
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 rama_castores: []
 

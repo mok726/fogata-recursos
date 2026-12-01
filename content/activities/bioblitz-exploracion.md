@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "BioBlitz - Exploración del Área Natural"
-duration: "Semana 1: 2 horas, Semana 2: 4 horas, Semana 3: trabajo en grupos"
+duration: "3 semanas"
+duration_detail: "Semana 1: 2 horas, Semana 2: 4 horas, Semana 3: trabajo en grupos"
 layout: "layouts/activity.njk"
 permalink: "/activities/bioblitz-exploracion/"
 description: "Los participantes colaboran en la organización y ejecución de un BioBlitz, encontrando e identificando tantas especies como sea posible en un área específica."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/bioblitz-exploracion.jpg"
 original: false
 Origin: "Desafío Champions for Nature - OMMS"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -132,7 +133,7 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Salida / Exploración
-  - Indagación
+  - Investigación
 category:
   - Biodiversidad
   - Ciencia ciudadana

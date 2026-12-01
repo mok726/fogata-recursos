@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Los Ríos Más Largos del Mundo"
-duration: "2 horas (preparación + presentación)"
+duration: "2 h"
+duration_detail: "2 horas (preparación + presentación)"
 layout: "layouts/activity.njk"
 permalink: "/activities/rios-mas-largos/"
 description: "Los participantes investigan los ríos más largos del mundo y crean carteles informativos sobre ellos, descubriendo los beneficios que aportan a los seres vivos."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/rios-mas-largos.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +41,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con acceso a internet"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -112,32 +113,24 @@ complexity_execution: 2  # Sencilla de ejecutar
 complexity_organizer: 2  # Organización simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth researching the world's longest rivers, creating colorful poster boards with maps, facts, and country information about each river. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, researching world rivers. Educational geography scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Expresión artística
+  - Investigación
 category:
   - Ríos
   - Geografía
   - Agua
 skills:
   - Investigación
-  - Comunicación
-  - Conciencia social
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Compromiso con la Naturaleza
-  - Curiosidad y Deseo de Aprender
-  - Hermandad y Fraternidad
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

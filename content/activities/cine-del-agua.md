@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Cine del Agua"
-duration: "3-4 horas (1h preparación + 2-3h proyección)"
+duration: "3-4 h"
+duration_detail: "3-4 horas (1h preparación + 2-3h proyección)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-del-agua/"
 description: "Los participantes organizan una proyección de cine para recaudar fondos para un proyecto relacionado con el agua, aprendiendo sobre la importancia de la acción colectiva y la solidaridad."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/cine-del-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -125,24 +126,20 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Servicio
-  - Proyecto
 category:
   - Recaudación
   - Cine
   - Agua
 skills:
-  - Trabajo en equipo
   - Planificación y organización
-  - Conciencia social
+  - Trabajo en equipo
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
-  - Optimismo y Alegría
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
+  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

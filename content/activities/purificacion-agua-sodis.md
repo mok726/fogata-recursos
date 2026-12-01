@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Purificación de Agua (SODIS)"
-duration: "15 minutos + 6 horas de exposición"
+duration: "15 min + 6 h"
+duration_detail: "15 minutos + 6 horas de exposición"
 layout: "layouts/activity.njk"
 permalink: "/activities/purificacion-agua-sodis/"
 description: "Purifica agua usando la energía del Sol con el método SODIS, aprendiendo una técnica simple y efectiva para potabilizar agua."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/purificacion-agua-sodis.jpg"
 original: false
 Origin: "Scouts Go Solar - Manual de Energía Solar - Solafrica"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -44,6 +45,7 @@ responsible:
 prep_time: "15 min"
 participants: "4-20"
 location: "Exterior"
+momento: "día"
 space_required: "Lugar con luz solar directa"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

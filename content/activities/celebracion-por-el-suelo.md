@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/celebracion-por-el-suelo.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -93,11 +93,11 @@ active_component: 4  # Organización activa
 complexity_execution: 3  # Requiere planificación
 complexity_organizer: 4  # Requiere organización
 
-main_type: "Servicio"
+main_type: "Proyecto"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A community Soil Day celebration with posters, games, snacks, and people learning about soil benefits dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, organizing activities. Community celebration and soil awareness atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior y Exterior"
+location: "Interior o exterior"
 space_required: "Espacio comunitario para el evento"
 prep_time: "60 min"
 participants: "4-30"
@@ -106,8 +106,8 @@ accessibility: []
 
 
 activity_type:
-  - Servicio
-  - Juego
+  - Proyecto
+  - Campaña
 
 category:
   - Suelo
@@ -117,12 +117,9 @@ category:
 skills:
   - Planificación y organización
   - Comunicación
-  - Trabajo en equipo
 
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Optimismo y Alegría
 
 scout_method:
   - Involucramiento Comunitario

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Cine Debate: La Sociedad de los Poetas Muertos"
-duration: "2 horas y media (120 min de película y 30 de charla)"
+duration: "2 h 30 min"
+duration_detail: "2 horas y media (120 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-la-sociedad-de-los-poetas-muertos/"
 description: "Cine-debate con «La sociedad de los poetas muertos» sobre la libertad de pensar distinto y de elegir el propio camino."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Ver la película antes"
-participants: "Toda la unidad"
+participants: "6-30"
+participants_detail: "Toda la Unidad"
 location: "Interior"
 space_required: "Lugar cómodo para proyectar"
 

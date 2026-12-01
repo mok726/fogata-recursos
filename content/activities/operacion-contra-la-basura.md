@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Operación contra la Basura"
-duration: "3 días (encuesta) + 40 minutos (discusión)"
+duration: "3 días + 40 min"
+duration_detail: "3 días (encuesta) + 40 minutos (discusión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/operacion-contra-la-basura/"
 description: "Los jóvenes realizan una encuesta comunitaria para identificar las causas del comportamiento de tirar basura, entrevistando a personas de diferentes edades y analizando los factores que contribuyen a este problema ambiental."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/operacion-contra-la-basura.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "5-25"
-location: "Exterior / Interior"
+location: "Interior o exterior"
 space_required: "Salón para reuniones y espacio público para encuestas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -119,33 +120,27 @@ complexity_execution: 3  # Requiere planificación y trabajo de campo
 complexity_organizer: 3  # Requiere preparación de materiales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth conducting a community survey on littering behavior, interviewing diverse people on the street, educational environmental research. Left side contains open negative space reserved for website interface elements. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Servicio
+  - Investigación
 category:
   - Comportamiento social
   - Basura
   - Investigación
 skills:
-  - Comunicación
   - Investigación
-  - Pensamiento crítico
   - Conciencia social
+  - Trabajo en equipo
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
-  - Respeto y Valoración de la Diversidad
+scout_values: []
 scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+  - Sistema de Equipos
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

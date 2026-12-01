@@ -14,13 +14,57 @@
 }
 
 /* ---------- HERO ---------- */
+/* La imagen se ve COMPLETA: la caja toma la proporción de las
+   imágenes (1792×768) y la imagen va con contain. Si el texto
+   necesita más alto que eso, lo que sobra se rellena con la misma
+   imagen desenfocada en lugar de recortarla (pasa sobre todo en
+   móvil, donde el texto queda sobreimpreso igual que en escritorio). */
 .activity-hero {
-  background-size: cover;
-  background-position: center;
   width: 100%;
   margin: 0;
-  padding: 4rem 2rem;
+  padding: 3rem 2rem;
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  /* El hero ocupa todo el ancho: alto mínimo = proporción de la
+     imagen (con tope 85vh); si el texto pide más, crece. */
+  min-height: min(calc(100vw * 768 / 1792), 85vh);
+  display: flex;
+  align-items: center;
+  background: #1f2a22;
+}
+
+.activity-hero::before,
+.activity-hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Relleno: la misma imagen ampliada y desenfocada. */
+.activity-hero::before {
+  z-index: -2;
+  inset: -30px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.7), rgba(0,0,0,0.2)),
+    var(--hero-img) center / cover no-repeat;
+  filter: blur(14px) brightness(0.9);
+}
+
+/* La imagen entera, centrada, con los bordes de arriba y abajo
+   esfumados hacia el relleno (sin cortes ni franjas). */
+.activity-hero::after {
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: min(100%, calc(85vh * 1792 / 768));
+  aspect-ratio: 1792 / 768;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.7), rgba(0,0,0,0.2)),
+    var(--hero-img) center / 100% 100% no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
 }
 
 .activity-hero-container {
@@ -137,8 +181,42 @@ a.hero-category:focus-visible {
 .toolbar-actions,
 .activity-actions {
   display: flex;
-  gap: 0.75rem;
+  gap: 0.5rem;
   align-items: center;
+}
+
+/* Versión imprimible, Mochila y Compartir: mismo botón. */
+.ficha-accion {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .35rem .9rem;
+  border: 1px solid #e2d3b1;
+  border-radius: 999px;
+  background: white;
+  color: #23402a;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ficha-accion .material-symbols-outlined { font-size: 1.2rem; }
+.ficha-accion:hover { border-color: #23402a; }
+.ficha-accion:focus-visible { outline: 3px solid #e8732c; outline-offset: 2px; }
+
+.ficha-accion .txt-corto { display: none; }
+
+/* Celular: texto más chico y corto para que entren en un renglón. */
+@media (max-width: 600px) {
+  .activity-actions { flex-wrap: nowrap; gap: .35rem; }
+  .ficha-accion { padding: .3rem .6rem; font-size: .78rem; gap: .25rem; }
+  .ficha-accion .material-symbols-outlined { font-size: 1rem; }
+  .ficha-accion .txt-largo { display: none; }
+  .ficha-accion .txt-corto { display: inline; }
 }
 
 .toolbar-btn {
@@ -417,17 +495,13 @@ a.hero-category:focus-visible {
 /* ---------- FILA INFERIOR ---------- */
 .info-row {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  /* auto-fit: las tarjetas presentes se reparten todo el ancho,
+     así 2 o 3 tarjetas no dejan columnas vacías ni quedan angostas y altas */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px;
   align-items: start;
   margin-top: 40px;
   margin-bottom: 40px;
-}
-
-@media (max-width: 1200px) {
-  .info-row {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 
 @media (max-width: 768px) {
@@ -662,6 +736,36 @@ a.hero-category:focus-visible {
 .timeline-closing .timeline-circle     { background: #3477bc; }
 
 /* ---------- LICENCIAS ---------- */
+.license-block .license-name { margin-bottom: .4rem; }
+.license-details {
+  margin: .25rem 0 .75rem;
+  font-size: .9rem;
+}
+.license-details > summary {
+  cursor: pointer;
+  color: #34525a;
+  font-weight: 600;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+}
+.license-details > summary::-webkit-details-marker { display: none; }
+.license-details > summary::before {
+  content: "expand_more";
+  font-family: "Material Symbols Outlined";
+  font-size: 1.2rem;
+  transition: transform .2s;
+}
+.license-details[open] > summary::before { transform: rotate(180deg); }
+.license-details[open] > summary { margin-bottom: .5rem; }
+.license-details p { margin: 0 0 .6rem; }
+.license-disclaimer {
+  font-size: .82rem;
+  color: #4c5f63;
+  margin: .75rem 0 0 !important;
+}
+
 .license-block {
   margin-top: 1rem;
   padding-top: 1rem;
@@ -725,13 +829,16 @@ a.hero-category:focus-visible {
 /* ---------- VERSIÓN / BORRADOR ---------- */
 .hero-version {
   display: inline-block;
-  margin-left: 0.5rem;
-  padding: 0.35rem 0.8rem;
+  margin: 0 0 0.6rem;
+  padding: 0.2rem 0.7rem;
   border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .5);
+  background: rgba(0, 0, 0, .25);
+  color: rgba(255, 255, 255, .92);
   font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .04em;
+  font-weight: 600;
+  letter-spacing: .02em;
+  cursor: help;
 }
 
 .version-draft {
@@ -1015,4 +1122,140 @@ a.tag:focus-visible {
 
 .branch-others .branch-item img {
   opacity: 0.75;
+}
+
+/* Desglose de la duración (la versión corta va en el hero) */
+.info-item .value-detail {
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.75;
+  margin-top: 0.15rem;
+}
+
+
+/* Celular: el hero llena la caja (recorta un poco los costados)
+   en lugar de esfumar arriba y abajo. */
+@media (max-width: 640px) {
+  .activity-hero::after {
+    inset: 0;
+    translate: none;
+    width: auto;
+    aspect-ratio: auto;
+    background:
+      linear-gradient(90deg, rgba(0,0,0,0.7), rgba(0,0,0,0.2)),
+      var(--hero-img) center / cover no-repeat;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* ---------- PROGRAMA SCOUT: ayuda y tarjetita de cada número ---------- */
+.programa-ayuda {
+  font-size: .85rem;
+  color: #5c5640;
+  margin: -.25rem 0 .75rem;
+}
+
+a.competencia-pill {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.competencia-pill:focus-visible {
+  outline: 3px solid #e8732c;
+  outline-offset: 2px;
+}
+
+.competencia-pop {
+  position: absolute;
+  z-index: 1001;
+  width: min(300px, calc(100vw - 16px));
+  background: #faf5e8;
+  color: #2b2a22;
+  border: 1px solid #e2d3b1;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+.competencia-pop[hidden] { display: none; }
+
+/* Flechita hacia el número. */
+.competencia-pop::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: var(--flecha-x, 16px);
+  width: 12px;
+  height: 12px;
+  background: #faf5e8;
+  border-left: 1px solid #e2d3b1;
+  border-top: 1px solid #e2d3b1;
+  transform: rotate(45deg);
+}
+
+.competencia-pop.arriba::before {
+  top: auto;
+  bottom: -7px;
+  transform: rotate(225deg);
+}
+
+.competencia-pop-cuerpo {
+  display: block;
+  padding: .8rem 2.2rem .8rem 1rem;
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.competencia-pop-cuerpo:hover { background: #f3ecdb; }
+.competencia-pop-cuerpo:focus-visible { outline: 3px solid #e8732c; outline-offset: -3px; }
+
+.competencia-pop-cuerpo > span { display: block; }
+
+.competencia-pop-titulo {
+  font-weight: 700;
+  color: #23402a;
+}
+
+.competencia-pop-cat {
+  margin: .1rem 0 .35rem;
+  font-size: .8rem;
+  color: #5c5640;
+}
+
+.competencia-pop-link {
+  margin-top: .45rem;
+  font-weight: 600;
+  color: #c75a1a;
+}
+
+.competencia-pop-link .material-symbols-outlined {
+  font-size: 1rem;
+  vertical-align: -3px;
+}
+
+.competencia-pop-cerrar {
+  position: absolute;
+  z-index: 1;
+  top: .35rem;
+  right: .35rem;
+  border: 0;
+  background: none;
+  color: #5c5640;
+  cursor: pointer;
+  padding: .2rem;
+  line-height: 0;
+}
+
+a.branch-name-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.branch-name-link:hover,
+a.branch-name-link:focus-visible {
+  color: #c75a1a;
+  text-decoration: underline;
 }

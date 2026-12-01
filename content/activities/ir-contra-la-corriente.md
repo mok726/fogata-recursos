@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/ir-contra-la-corriente.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual"
+participants: "1"
 location: "Interior"
 space_required: "Hogar"
 
@@ -121,16 +121,12 @@ category:
   - Dependencia
 skills:
   - Autoconocimiento
-  - Conciencia ambiental
-  - Pensamiento crítico
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Superación Personal y Perseverancia
   - Sencillez y Austeridad
 scout_method:
-  - Progresión Personal
+  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

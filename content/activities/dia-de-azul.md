@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Día de Azul"
-duration: "1 hora 10 min (40 min organización + 30 min discusión)"
+duration: "1 h 10 min"
+duration_detail: "1 hora 10 min (40 min organización + 30 min discusión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/dia-de-azul/"
 description: "Los participantes organizan un 'Día de Azul' en su escuela o lugar de reunión para concienciar sobre la importancia del agua y el saneamiento, vistiendo de azul y compartiendo mensajes."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/dia-de-azul.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para preparar los pósters"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -118,24 +119,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Campaña
-  - Expresión artística
 category:
   - Concienciación
   - Agua
   - Eventos
 skills:
-  - Creatividad
   - Comunicación
-  - Conciencia social
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Optimismo y Alegría
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

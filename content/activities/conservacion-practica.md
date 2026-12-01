@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Conservación Práctica"
-duration: "2 horas + seguimiento"
+duration: "2 h +"
+duration_detail: "2 horas + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/conservacion-practica/"
 description: "Participación activa en conservación uniéndose a una organización y visitando un centro de rescate de animales."
@@ -19,7 +20,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -122,18 +123,15 @@ category:
   - Voluntariado
   - Biodiversidad
 skills:
-  - Conciencia social
-  - Empatía
-  - Conciencia ambiental
+  - Protección ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Solidaridad y Servicio
   - Compromiso con la Naturaleza
   - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
+  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

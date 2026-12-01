@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/dieta-energetica.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -42,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Hogar y escuela"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -114,29 +114,27 @@ complexity_execution: 3  # Requiere seguimiento
 complexity_organizer: 2  # Requiere coordinación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Reflexión"
+main_type: "Cambio de hábitos"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A family tracking their energy savings at home with charts and energy-efficient actions dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, monitoring energy consumption and implementing energy-saving measures. Energy conservation challenge environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Reflexión
+  - Cambio de hábitos
 category:
   - Energía
   - Sostenibilidad
   - Clima
 skills:
+  - Hábitos sostenibles
   - Planificación y organización
-  - Observación
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Sencillez y Austeridad
   - Compromiso con la Naturaleza
+  - Sencillez y Austeridad
 scout_method:
-  - Aprender Haciendo
   - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========

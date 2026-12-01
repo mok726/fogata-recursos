@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Reciclaje de Papel"
-duration: "2 horas + secado"
+duration: "2 horas"
+duration_detail: "2 horas + tiempo de secado"
 layout: "layouts/activity.njk"
 permalink: "/activities/reciclaje-de-papel-biodiversidad/"
 description: "Fabricación de papel reciclado para entender cómo el reciclaje ayuda a conservar la biodiversidad."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/reciclaje-de-papel-biodiversidad.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -47,7 +48,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con espacio para manualidades"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -130,29 +131,27 @@ complexity_execution: 3  # Requiere seguir pasos
 complexity_organizer: 3  # Requiere materiales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Expresión artística"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Handmade recycled paper being made with screens and pulp, showing the papermaking process dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, making recycled paper and creating crafts. Sustainable craft environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Expresión artística
+  - Taller / Construcción
 category:
   - Reciclaje
   - Arte
   - Biodiversidad
 skills:
-  - Creatividad
-  - Conciencia ambiental
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Sencillez y Austeridad
   - Compromiso con la Naturaleza
+  - Sencillez y Austeridad
 scout_method:
   - Aprender Haciendo
-  - Marco Simbólico
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

@@ -16,7 +16,7 @@ source:
 image: "/imagenes/actividades/comparte-y-reusa.jpg"
 original: false
 Origin: "Insignia de la Seguridad Alimentaria y el Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -89,11 +89,11 @@ active_component: 2  # Organización
 complexity_execution: 1  # Sencilla
 complexity_organizer: 1  # Sin preparación
 
-main_type: "Servicio"
+main_type: "Cambio de hábitos"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A child sharing and reusing belongings, giving away books and toys to friends, fixing and donating items dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, organizing donations. Sharing economy and circular consumption atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Hogar del participante"
 prep_time: "10 min"
 participants: "4-20"
@@ -102,8 +102,7 @@ accessibility: []
 
 
 activity_type:
-  - Servicio
-  - Reflexión
+  - Cambio de hábitos
 
 category:
   - Reuso
@@ -111,18 +110,14 @@ category:
   - Compartir
 
 skills:
-  - Conciencia social
-  - Planificación y organización
+  - Hábitos sostenibles
 
 scout_values:
-  - Responsabilidad y Compromiso
   - Sencillez y Austeridad
   - Solidaridad y Servicio
-  - Hermandad y Fraternidad
 
 scout_method:
   - Aprender Haciendo
-  - Involucramiento Comunitario
 
 rama_castores: []
 rama_lobatos:

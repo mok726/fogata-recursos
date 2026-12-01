@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "¿Cómo Afecta la Contaminación a la Naturaleza?"
-duration: "1 hora (preparación) + 5 sesiones de 10 min (observación) + 30 min (discusión)"
+duration: "2 h 20 min"
+duration_detail: "1 hora (preparación) + 5 sesiones de 10 min (observación) + 30 min (discusión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/como-afecta-contaminacion-naturaleza/"
 description: "Los participantes investigan los efectos de diferentes contaminantes en el crecimiento de las plantas a través de un experimento con semillas de poroto."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/como-afecta-contaminacion-naturaleza.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -44,7 +45,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -127,17 +128,14 @@ category:
   - Plantas
   - Ciencia
 skills:
-  - Observación
+  - Experimentación
   - Pensamiento científico
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Compromiso con la Naturaleza
   - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

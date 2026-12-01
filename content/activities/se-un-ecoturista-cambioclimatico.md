@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/se-un-ecoturista-cambioclimatico.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-20"
-location: "Interior / Exterior"
+location: "Interior o exterior"
 space_required: "Salón con mesas + espacio para caminata"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -123,24 +123,20 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Salida / Exploración
+  - Investigación
 category:
   - Turismo
   - Naturaleza
   - Clima
 skills:
-  - Liderazgo
-  - Comunicación
   - Conciencia ambiental
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Espíritu Aventurero
-  - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
   - Vida en la Naturaleza
-  - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

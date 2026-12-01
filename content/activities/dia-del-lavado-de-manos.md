@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Día del Lavado de Manos"
-duration: "2-3 horas (1-2h preparación + 1h presentación)"
+duration: "2-3 h"
+duration_detail: "2-3 horas (1-2h preparación + 1h presentación)"
 layout: "layouts/activity.njk"
 permalink: "/activities/dia-del-lavado-de-manos/"
 description: "Los participantes organizan una campaña educativa sobre el lavado de manos utilizando títeres para enseñar a otros sobre la importancia de este hábito para prevenir enfermedades."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/dia-del-lavado-de-manos.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con espacio para actuar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -112,31 +113,28 @@ complexity_execution: 3  # Preparación de títeres y obra
 complexity_organizer: 3  # Coordinación de la campaña
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Expresión artística"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Children performing a puppet show about handwashing, teaching others about hygiene and disease prevention. Educational creative activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, performing with puppets. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
+  - Campaña
   - Expresión artística
 category:
   - Higiene
   - Salud
   - Agua
 skills:
-  - Creatividad
   - Comunicación
-  - Conciencia social
+  - Creatividad
+  - Salud y autocuidado
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Vida Sana y Bienestar
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Limpieza de Arroyo"
-duration: "1 hora (organización) + 1 mañana (ejecución)"
+duration: "1 h + 1 mañana"
+duration_detail: "1 hora (organización) + 1 mañana (ejecución)"
 layout: "layouts/activity.njk"
 permalink: "/activities/limpieza-de-arroyo/"
 description: "Los participantes organizan y realizan una limpieza de un arroyo local, aprendiendo cómo acciones simples pueden mejorar el medio ambiente y la calidad del agua."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/limpieza-de-arroyo.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -134,17 +135,15 @@ category:
   - Agua
   - Comunidad
 skills:
-  - Trabajo en equipo
-  - Conciencia ambiental
+  - Protección ambiental
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Solidaridad y Servicio
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
+  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

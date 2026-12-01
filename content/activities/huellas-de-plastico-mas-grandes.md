@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Las Huellas de Plástico Más Grandes"
-duration: "20-25 minutos (más seguimiento)"
+duration: "20-25 min +"
+duration_detail: "20-25 minutos (más seguimiento)"
 layout: "layouts/activity.njk"
 permalink: "/activities/huellas-de-plastico-mas-grandes/"
 description: "Los jóvenes compiten en equipos para recolectar y comparar la cantidad de plástico que usan durante un período, reflexionando sobre su consumo y buscando formas de reducirlo."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/huellas-de-plastico-mas-grandes.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "10-30"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Salón para reunión y área para recolectar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -126,25 +127,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Reflexión
 category:
   - Consumo responsable
   - Plásticos
   - Competencia educativa
 skills:
-  - Trabajo en equipo
-  - Observación
-  - Conciencia ambiental
-  - Pensamiento científico
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
   - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Sistema de Equipos
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

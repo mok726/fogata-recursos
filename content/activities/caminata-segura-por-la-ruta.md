@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Caminata Segura por la Ruta"
-duration: "90 minutos de taller + la caminata"
+duration: "90 min +"
+duration_detail: "90 minutos de taller + la caminata"
 layout: "layouts/activity.njk"
 permalink: "/activities/caminata-segura-por-la-ruta/"
 description: "Taller y práctica para que Caminantes y Rovers planifiquen y hagan con seguridad un tramo a pie por el costado de una ruta, entre un campamento y otro o en una excursión."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,8 @@ responsible:
   - Docente o Scouter
 prep_time: "Una reunión previa para planificar"
 participants: "4-30"
-location: "Interior y Exterior"
+location: "Interior y exterior"
+momento: "día o noche"
 space_required: "Salón para el taller; para la práctica, un camino rural o calle de poco tránsito"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

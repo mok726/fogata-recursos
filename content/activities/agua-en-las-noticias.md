@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Agua a Nuestro Alrededor"
-duration: "1 hora (15 min explicación + 40 min revisión)"
+duration: "1 h"
+duration_detail: "1 hora (15 min explicación + 40 min revisión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/agua-en-las-noticias/"
 description: "Los participantes crean un álbum de recortes con artículos y fotografías sobre el agua, reflexionando sobre su importancia y presencia en los medios."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/agua-en-las-noticias.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -44,7 +45,7 @@ responsible:
   - Docente o Scouter
 prep_time: "10 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -113,15 +114,14 @@ complexity_execution: 2  # Tarea simple
 complexity_organizer: 2  # Preparación simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Children creating a water scrapbook with newspaper and magazine articles and photographs about water, learning about water importance in the news. Educational creative activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, working on their scrapbooks. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Expresión artística
+  - Investigación
 category:
   - Medios de comunicación
   - Agua
@@ -129,16 +129,10 @@ category:
 skills:
   - Investigación
   - Comunicación
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

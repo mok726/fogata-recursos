@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/debate-amp.jpg"
 original: false
 Origin: "Insignia del Océano - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -100,7 +100,7 @@ main_type: "Debate / Diálogo"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A formal debate setting with speakers and audience, marine conservation theme, dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, debating passionately. Democratic decision-making and environmental policy atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón amplio para el debate"
 prep_time: "30 min"
 participants: "8-25"
@@ -110,7 +110,7 @@ accessibility: []
 
 activity_type:
   - Debate / Diálogo
-  - Reflexión
+  - Simulación / Juego de roles
 
 category:
   - Áreas Marinas Protegidas
@@ -120,16 +120,11 @@ category:
 skills:
   - Pensamiento crítico
   - Comunicación
-  - Resolución de problemas
 
 scout_values:
-  - Justicia y Equidad
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
+  - Compromiso con la Naturaleza
 
-scout_method:
-  - Apoyo Adulto
-  - Involucramiento Comunitario
+scout_method: []
 
 rama_castores: []
 

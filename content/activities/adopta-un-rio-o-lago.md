@@ -16,7 +16,7 @@ source:
 image: "/imagenes/actividades/adopta-un-rio-o-lago.jpg"
 original: false
 Origin: "Insignia de la Seguridad Alimentaria y el Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -104,7 +104,7 @@ accessibility: []
 
 activity_type:
   - Servicio
-  - Salida / Exploración
+  - Proyecto
 
 category:
   - Río
@@ -112,14 +112,11 @@ category:
   - Recuperación
 
 skills:
-  - Planificación y organización
-  - Hábitos sostenibles
+  - Protección ambiental
   - Observación
 
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
 
 scout_method:
   - Vida en la Naturaleza

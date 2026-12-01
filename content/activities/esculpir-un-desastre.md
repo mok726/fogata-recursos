@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/esculpir-un-desastre.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -108,7 +108,7 @@ main_type: "Expresión artística"
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A wood carving sculpture depicting a natural disaster like a hurricane or flood dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, carving wood with tools. Artistic expression and resilience atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Espacio para tallar madera"
 prep_time: "20 min"
 participants: ""
@@ -121,7 +121,6 @@ accessibility:
 
 activity_type:
   - Expresión artística
-  - Reflexión
 
 category:
   - Desastres naturales
@@ -130,17 +129,11 @@ category:
 
 skills:
   - Creatividad
-  - Conciencia ambiental
-  - Pensamiento crítico
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
-scout_values:
-  - Superación Personal y Perseverancia
-  - Compromiso con la Naturaleza
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
-  - Vida en la Naturaleza
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 2-3)

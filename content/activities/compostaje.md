@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Compostaje"
-duration: "1 hora + seguimiento de 3 meses"
+duration: "1 h + 3 meses"
+duration_detail: "1 hora + seguimiento de 3 meses"
 layout: "layouts/activity.njk"
 permalink: "/activities/compostaje/"
 description: "Aprendizaje sobre el compostaje y creación de un compostador para reducir residuos orgánicos."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/compostaje.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -116,31 +117,27 @@ complexity_execution: 3  # Requiere seguimiento
 complexity_organizer: 3  # Requiere materiales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Experimento"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A compost bin with organic waste and composting creatures like worms, showing the decomposition process dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, creating and maintaining a compost system. Sustainable waste management environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Experimento
+  - Taller / Construcción
 category:
   - Reciclaje
   - Suelo
   - Biodiversidad
 skills:
-  - Resolución de problemas
-  - Observación
-  - Conciencia ambiental
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Sencillez y Austeridad
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
+  - Sencillez y Austeridad
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/graficos-del-suelo.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -94,7 +94,7 @@ main_type: "Expresión artística"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A comic strip about a superhero saving the soil from threats like climate change and construction, with creative characters dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, drawing comics. Creative storytelling and environmental advocacy atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas para dibujar"
 prep_time: "10 min"
 participants: "4-15"
@@ -104,7 +104,6 @@ accessibility: []
 
 activity_type:
   - Expresión artística
-  - Juego
 
 category:
   - Suelo
@@ -113,15 +112,10 @@ category:
 
 skills:
   - Creatividad
-  - Comunicación
 
-scout_values:
-  - Compromiso con la Naturaleza
-  - Optimismo y Alegría
+scout_values: []
 
-scout_method:
-  - Marco Simbólico
-  - Aprender Haciendo
+scout_method: []
 
 rama_castores: []
 rama_lobatos:

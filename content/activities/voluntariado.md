@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Voluntariado"
-duration: "2 horas/semana durante 2 meses"
+duration: "2 meses"
+duration_detail: "2 horas/semana durante 2 meses"
 layout: "layouts/activity.njk"
 permalink: "/activities/voluntariado/"
 description: "Participación como voluntario en una organización de conservación ambiental para contribuir activamente a la protección del medio ambiente."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/voluntariado.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -119,17 +120,15 @@ category:
   - Conservación
   - Clima
 skills:
-  - Trabajo en equipo
-  - Conciencia ambiental
+  - Protección ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
   - Compromiso con la Naturaleza
+  - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
+  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

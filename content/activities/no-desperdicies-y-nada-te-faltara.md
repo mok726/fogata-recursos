@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "No Desperdicies y Nada Te Faltará"
-duration: "1 semana + seguimiento"
+duration: "1 semana +"
+duration_detail: "1 semana + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/no-desperdicies-y-nada-te-faltara/"
 description: "Seguimiento del desperdicio de alimentos en el hogar y desarrollo de estrategias para reducirlo."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/no-desperdicies-y-nada-te-faltara.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -118,31 +119,27 @@ complexity_execution: 3  # Requiere seguimiento
 complexity_organizer: 2  # Requiere coordinación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A kitchen with food waste being sorted and measured with visible food savings strategies dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, tracking food waste and discussing reduction strategies. Food waste awareness environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Alimentación
   - Consumo
   - Clima
 skills:
   - Observación
-  - Planificación y organización
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Sencillez y Austeridad
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
 scout_method:
   - Aprender Haciendo
-  - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

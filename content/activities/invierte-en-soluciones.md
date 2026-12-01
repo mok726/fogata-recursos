@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Invierte en Soluciones"
-duration: "2 horas + recaudación"
+duration: "2 h +"
+duration_detail: "2 horas + recaudación"
 layout: "layouts/activity.njk"
 permalink: "/activities/invierte-en-soluciones/"
 description: "Investigación de iniciativas climáticas y organización de una recaudación de fondos para apoyar una solución al cambio climático."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/invierte-en-soluciones.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Salón o espacio para evento"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -137,7 +138,7 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Servicio
-  - Proyecto
+  - Campaña
 category:
   - Recaudación
   - Activismo
@@ -145,16 +146,12 @@ category:
 skills:
   - Planificación y organización
   - Comunicación
-  - Liderazgo
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
-  - Sistema de Equipos
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

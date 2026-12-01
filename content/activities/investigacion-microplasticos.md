@@ -38,7 +38,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Casa o salón para inventario"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -110,33 +110,26 @@ complexity_execution: 3  # Requiere investigación detallada
 complexity_organizer: 2  # Organización simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A home environment with youth examining everyday products like tennis balls, tea bags, wet wipes, glitter, face wash, and laundry tablets, looking for microplastics. Using the Beat the Microbead app to check products. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, conducting a microplastic investigation. Educational consumer awareness scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Microplásticos
   - Salud
   - Consumo responsable
 skills:
   - Investigación
-  - Pensamiento crítico
-  - Conciencia ambiental
-  - Alfabetización digital
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Vida Sana y Bienestar
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+  - Compromiso con la Naturaleza
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

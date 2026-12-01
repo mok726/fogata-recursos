@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Humanidad o Naturaleza"
-duration: "1 hora 10 min (10 min preparación + 1 hora charla)"
+duration: "1 h 10 min"
+duration_detail: "1 hora 10 min (10 min preparación + 1 hora charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/humanidad-o-naturaleza/"
 description: "Los participantes invitan a un experto en medio ambiente o conservación para reflexionar sobre el equilibrio entre las necesidades humanas y la protección de la naturaleza."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/humanidad-o-naturaleza.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +41,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para la charla"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -111,33 +112,25 @@ complexity_execution: 2  # Participación en charla
 complexity_organizer: 3  # Coordinación con experto
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Reflexión"
+main_type: "Visita / Charla"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth listening to an environmental expert speaking about the balance between human needs and nature protection, with images of nature and development. Educational reflective activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, listening to the expert. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Reflexión
-  - Debate / Diálogo
-  - Salida / Exploración
+  - Visita / Charla
 category:
   - Naturaleza
   - Desarrollo
   - Ética
 skills:
-  - Pensamiento crítico
-  - Comunicación
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Respeto y Valoración de la Diversidad
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

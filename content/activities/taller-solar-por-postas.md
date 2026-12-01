@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Organizar un Taller Solar por Postas"
-duration: "Medio día (unos 140 minutos de taller)"
+duration: "Medio día"
+duration_detail: "Medio día (unos 140 minutos de taller)"
 layout: "layouts/activity.njk"
 permalink: "/activities/taller-solar-por-postas/"
 description: "Organizá un taller de introducción a la energía solar por postas, para otro grupo o para la comunidad, en una plaza, una feria o cualquier lugar público."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +37,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Varias reuniones de preparación"
-participants: "El equipo organizador y el público que venga"
+participants: "10-100"
+participants_detail: "El equipo organizador y el público que venga"
 location: "Exterior"
 space_required: "Lugar público con sol: plaza, feria, escuela"
 
@@ -91,8 +93,6 @@ license:
   image: ""
   note: "Titular de los derechos: Solafrica (Cuaderno de Trabajo Solar, 2.ª ed. 2022; la primera edición, de 2015, se desarrolló con YUNGA, la OMMS y Greenpeace). La edición 2022 permite utilizar y adaptar el documento para usos no comerciales."
   allowed: "Solafrica (09/11/2026)."
-  pending: ""
-  status: "permiso-parcial"
 
 # ========== ATRIBUCIONES ==========
 attributions:

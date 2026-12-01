@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Plantas y Contaminación del Agua"
-duration: "40 minutos (dos sesiones: 20 min preparación + 20 min discusión)"
+duration: "40 min"
+duration_detail: "40 minutos (dos sesiones: 20 min preparación + 20 min discusión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/plantas-contaminacion-agua/"
 description: "Los participantes realizan un experimento con apio y colorante para demostrar cómo las plantas absorben contaminantes del agua y purifican los humedales."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/plantas-contaminacion-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -45,7 +46,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min (día 1)"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -128,18 +129,14 @@ category:
   - Plantas
   - Contaminación
 skills:
-  - Observación
-  - Pensamiento científico
+  - Experimentación
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Compromiso con la Naturaleza
   - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

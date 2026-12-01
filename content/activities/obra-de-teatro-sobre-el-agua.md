@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Obra de Teatro sobre el Agua"
-duration: "2 horas + presentación"
+duration: "2 h +"
+duration_detail: "2 horas + presentación"
 layout: "layouts/activity.njk"
 permalink: "/activities/obra-de-teatro-sobre-el-agua/"
 description: "Actividad creativa para escribir y representar una obra de teatro sobre una comunidad afectada por la escasez de agua debido al cambio climático."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/obra-de-teatro-sobre-el-agua.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -42,7 +43,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón amplio o espacio para teatro"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -121,7 +122,6 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Expresión artística
-  - Reflexión
 category:
   - Teatro
   - Agua
@@ -129,16 +129,10 @@ category:
 skills:
   - Creatividad
   - Trabajo en equipo
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Hermandad y Fraternidad
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Marco Simbólico
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

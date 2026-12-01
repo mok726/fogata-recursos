@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "¿Qué Está en Riesgo?"
-duration: "Semana 1: investigación, Semana 2: 1 hora de juego, Semana 3: investigación adicional (opcional)"
+duration: "2-3 semanas"
+duration_detail: "Semana 1: investigación, Semana 2: 1 hora de juego, Semana 3: investigación adicional (opcional)"
 layout: "layouts/activity.njk"
 permalink: "/activities/que-esta-en-riesgo/"
 description: "Los participantes experimentan los efectos del impacto de las especies invasoras en un ecosistema a través de un juego de Piedra-Papel-Tijera adaptado."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/que-esta-en-riesgo.jpg"
 original: false
 Origin: "Desafío Champions for Nature - OMMS"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "8-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con espacio para moverse"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Recaudación de Fondos"
-duration: "2 horas + seguimiento"
+duration: "2 h +"
+duration_detail: "2 horas + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/recaudacion-de-fondos-biodiversidad/"
 description: "Organización de una actividad de recaudación de fondos para una causa relacionada con la biodiversidad."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/recaudacion-de-fondos-biodiversidad.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Espacio para evento"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -119,22 +120,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Servicio
-  - Proyecto
 category:
   - Recaudación
   - Solidaridad
   - Biodiversidad
 skills:
   - Planificación y organización
-  - Comunicación
-  - Liderazgo
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
+  - Compromiso con la Naturaleza
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========

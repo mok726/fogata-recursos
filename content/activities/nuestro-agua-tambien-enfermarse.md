@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/nuestro-agua-tambien-enfermarse.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -44,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior o Exterior"
+location: "Interior o exterior"
 space_required: "Salón con mesas o espacio exterior"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -124,24 +124,15 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Reflexión
 category:
   - Salud
   - Enfermedades
   - Agua
-skills:
-  - Pensamiento crítico
-  - Conciencia social
-  - Empatía
+skills: []
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Vida Sana y Bienestar
-  - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

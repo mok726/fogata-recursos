@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/reportaje-sobre-el-carbono.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -101,13 +101,13 @@ complexity_execution: 4  # Requiere habilidades de producción
 complexity_organizer: 4  # Requiere planificación y coordinación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A television news studio with graphics about carbon markets and climate change dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, presenting a news report with cameras and microphones. Educational broadcast and climate action atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Espacio para grabar (estudio, salón, etc.)"
 prep_time: "1 hora"
 participants: ""
@@ -118,8 +118,8 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
-  - Indagación
-  - Debate / Diálogo
+  - Campaña
+  - Investigación
 
 category:
   - Carbono
@@ -129,16 +129,11 @@ category:
 skills:
   - Comunicación
   - Investigación
-  - Pensamiento crítico
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
-  - Apoyo Adulto
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 3)

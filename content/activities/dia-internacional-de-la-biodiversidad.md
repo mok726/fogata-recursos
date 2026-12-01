@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/dia-internacional-de-la-biodiversidad.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +43,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Espacio para actividades"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -116,31 +116,25 @@ complexity_execution: 4  # Requiere organización
 complexity_organizer: 4  # Requiere planificación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Servicio"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. People celebrating International Biodiversity Day on May 22 with posters, songs, poems, and art in a community setting dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, organizing a biodiversity celebration event. Community celebration environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Servicio
-  - Expresión artística
+  - Campaña
 category:
   - Celebración
   - Comunidad
   - Biodiversidad
 skills:
   - Planificación y organización
-  - Creatividad
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Hermandad y Fraternidad
-  - Optimismo y Alegría
   - Compromiso con la Naturaleza
 scout_method:
-  - Aprender Haciendo
   - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Biogás"
-duration: "2 horas + seguimiento de 5-10 días"
+duration: "2 h + 5-10 días"
+duration_detail: "2 horas + seguimiento de 5-10 días"
 layout: "layouts/activity.njk"
 permalink: "/activities/biogas/"
 description: "Experimento para observar la producción de biogás a partir de materia orgánica en descomposición y aprender sobre microorganismos."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/biogas.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con fuente de calor o sol"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -129,23 +130,19 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Experimento
-  - Indagación
 category:
   - Energía
   - Microorganismos
   - Biodiversidad
 skills:
-  - Experimentación
   - Observación
   - Pensamiento científico
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

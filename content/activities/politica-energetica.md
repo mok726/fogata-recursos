@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/politica-energetica.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,7 @@ responsible:
   - Docente o Scouter
 prep_time: "1 hora"
 participants: "4-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para investigación"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -106,15 +106,14 @@ complexity_execution: 4
 complexity_organizer: 3
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth researching national energy policies, reading policy texts, analyzing government initiatives for renewable energy and emissions reduction, and discussing improvements with the group. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, researching energy policy. Educational civic engagement scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
   - Debate / Diálogo
 category:
   - Política
@@ -123,16 +122,10 @@ category:
 skills:
   - Investigación
   - Pensamiento crítico
-  - Conciencia social
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Justicia y Equidad
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-scout_method:
-  - Progresión Personal
-  - Involucramiento Comunitario
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/suelos-calidos.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +43,7 @@ responsible:
   - Docente o Scouter
 prep_time: "25 min"
 participants: "4-15"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Área soleada o con lámpara"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -122,23 +122,19 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Experimento
-  - Indagación
 category:
   - Ciencia
   - Suelo
   - Clima
 skills:
   - Experimentación
-  - Observación
   - Pensamiento científico
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

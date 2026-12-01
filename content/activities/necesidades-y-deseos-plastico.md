@@ -19,7 +19,7 @@ source:
 image: "/imagenes/actividades/necesidades-y-deseos-plastico.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "5-25"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -130,18 +130,14 @@ category:
   - Plásticos
   - Hábitos sostenibles
 skills:
+  - Hábitos sostenibles
   - Pensamiento crítico
-  - Autoconocimiento
-  - Pensamiento científico
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Sencillez y Austeridad
   - Compromiso con la Naturaleza
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # OBLIGATORIO: siempre incluir TODAS las ramas, con valores o []

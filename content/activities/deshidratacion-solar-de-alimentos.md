@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Deshidratación Solar de Alimentos"
-duration: "3-5 horas de construcción; 1-3 días de secado"
+duration: "3-5 h + secado"
+duration_detail: "3-5 horas de construcción; 1-3 días de secado"
 layout: "layouts/activity.njk"
 permalink: "/activities/deshidratacion-solar-de-alimentos/"
 description: "Construí un deshidratador solar de cartón o de túnel y prepará fruta y verdura seca, o barritas energéticas, para la próxima caminata o campamento."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Deshidratación solar de alimentos (2026) - Solafrica"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -42,8 +43,11 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Construcción: hasta 6; uso: hasta 10"
-location: "Construcción: interior o exterior. Uso: exterior"
+participants: "1-10"
+participants_detail: "Construcción: hasta 6; uso: hasta 10"
+location: "Exterior"
+location_detail: "Se construye adentro o afuera; se usa al sol"
+momento: "día"
 space_required: "Lugar con muchas horas de sol, protegido del viento y de los animales"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -107,8 +111,6 @@ license:
   image: ""
   note: "Titular de los derechos: Solafrica (Cuaderno de Trabajo Solar, 2.ª ed. 2022; la primera edición, de 2015, se desarrolló con YUNGA, la OMMS y Greenpeace). La edición 2022 permite utilizar y adaptar el documento para usos no comerciales."
   allowed: "Solafrica (09/11/2026)."
-  pending: ""
-  status: "permiso-parcial"
 
 # ========== ATRIBUCIONES ==========
 attributions:

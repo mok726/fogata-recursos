@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Inventos Inteligentes para el Agua"
-duration: "2 horas (1h preparación + 1h presentación)"
+duration: "2 h"
+duration_detail: "2 horas (1h preparación + 1h presentación)"
 layout: "layouts/activity.njk"
 permalink: "/activities/inventos-inteligentes-agua/"
 description: "Los participantes investigan y presentan inventos innovadores diseñados para ahorrar y conservar agua, reflexionando sobre cómo la tecnología puede ayudar a proteger nuestros recursos hídricos."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/inventos-inteligentes-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -115,31 +116,25 @@ complexity_execution: 3  # Investigación y presentación
 complexity_organizer: 3  # Coordinación de equipos
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth researching and presenting innovative water-saving inventions and technologies, learning how innovation helps protect water resources. Educational research activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, presenting their findings. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Expresión artística
+  - Investigación
 category:
   - Innovación
   - Tecnología
   - Agua
 skills:
   - Investigación
-  - Creatividad
-  - Alfabetización digital
+  - Comunicación
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

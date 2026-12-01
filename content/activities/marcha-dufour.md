@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Preparar el plano recorriendo antes la ruta"
-participants: "Patrullas de 4 a 8"
+participants: "8-30"
+participants_detail: "En patrullas de 4 a 8"
 location: "Exterior"
 space_required: "Recorrido con cruces de caminos, sendas o calles"
 

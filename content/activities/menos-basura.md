@@ -16,7 +16,7 @@ source:
 image: "/imagenes/actividades/menos-basura.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -114,13 +114,11 @@ category:
   - Reciclaje
 
 skills:
-  - Trabajo en equipo
+  - Protección ambiental
   - Planificación y organización
 
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Sencillez y Austeridad
 
 scout_method:
   - Involucramiento Comunitario

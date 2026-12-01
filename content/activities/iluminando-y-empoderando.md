@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/iluminando-y-empoderando.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +41,7 @@ responsible:
   - Docente o Scouter
 prep_time: "2-3 días"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Espacio comunitario"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -122,26 +122,19 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Campaña
-  - Servicio
-  - Proyecto
 category:
   - Evento
   - Concientización
   - Energía
 skills:
-  - Planificación y organización
   - Comunicación
-  - Conciencia ambiental
-  - Liderazgo
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Hermandad y Fraternidad
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
+  - Compromiso con la Naturaleza
 scout_method:
   - Involucramiento Comunitario
-  - Sistema de Equipos
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/adivina-el-ods.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Espacio para actuar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -122,24 +122,17 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 activity_type:
   - Expresión artística
   - Juego
-  - Reflexión
 category:
   - ODS
   - Teatro
   - Energía
 skills:
   - Creatividad
-  - Comunicación
   - Trabajo en equipo
-  - Conciencia social
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Hermandad y Fraternidad
-  - Justicia y Equidad
-scout_method:
-  - Sistema de Equipos
-  - Aprender Haciendo
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

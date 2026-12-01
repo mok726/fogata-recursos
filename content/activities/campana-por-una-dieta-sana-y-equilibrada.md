@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/campana-por-una-dieta-sana-y-equilibrada.jpg"
 original: false
 Origin: "Insignia de la Nutrición - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -105,13 +105,13 @@ complexity_execution: 3  # Requiere organización
 complexity_organizer: 4  # Requiere planificación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Servicio"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A community health and nutrition event with workshops, talks, and interactive activities dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, organizing and participating. Community health awareness and activism atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Escuela o centro comunitario"
 prep_time: "1 hora"
 participants: ""
@@ -122,7 +122,7 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
-  - Servicio
+  - Campaña
 
 category:
   - Evento
@@ -132,17 +132,13 @@ category:
 skills:
   - Planificación y organización
   - Comunicación
-  - Salud y autocuidado
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
   - Vida Sana y Bienestar
-  - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
 
 scout_method:
   - Involucramiento Comunitario
-  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No hay competencias para castores

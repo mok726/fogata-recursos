@@ -42,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para trabajar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -118,24 +118,17 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Indagación
+  - Investigación
 category:
   - Alimentos
   - Energía
   - Juego
 skills:
-  - Creatividad
-  - Conciencia ambiental
-  - Trabajo en equipo
+  - Investigación
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Sencillez y Austeridad
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

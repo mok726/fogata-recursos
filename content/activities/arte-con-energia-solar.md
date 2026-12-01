@@ -40,6 +40,7 @@ responsible:
 prep_time: "30 min"
 participants: "4-15"
 location: "Exterior"
+momento: "día"
 space_required: "Espacio al aire libre con sol"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -124,17 +125,13 @@ category:
   - Arte
   - Ciencia
 skills:
+  - Observación
   - Creatividad
-  - Experimentación
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Compromiso con la Naturaleza
-  - Curiosidad y Deseo de Aprender
+scout_values: []
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

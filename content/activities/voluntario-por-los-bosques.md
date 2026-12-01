@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/voluntario-por-los-bosques.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -125,19 +125,16 @@ category:
   - Acción comunitaria
 
 skills:
-  - Trabajo en equipo
-  - Conciencia ambiental
+  - Protección ambiental
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
-  - Solidaridad y Servicio
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
+  - Responsabilidad y Compromiso
 
 scout_method:
   - Involucramiento Comunitario
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 2-3)

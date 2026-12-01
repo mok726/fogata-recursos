@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "¿Cuándo Se Degradan?"
-duration: "12 semanas (experimento)"
+duration: "12 semanas"
+duration_detail: "12 semanas (experimento)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cuando-se-degradan/"
 description: "Un experimento a largo plazo donde los jóvenes entierran diferentes materiales y observan su proceso de degradación, aprendiendo sobre biodegradabilidad y el impacto ambiental de los plásticos."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/cuando-se-degradan.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -129,24 +130,21 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Experimento
-  - Indagación
 category:
   - Ciencia ambiental
   - Biodegradación
   - Residuos
 skills:
+  - Experimentación
   - Pensamiento científico
-  - Pensamiento crítico
-  - Conciencia ambiental
+  - Observación
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Compromiso con la Naturaleza
   - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
+  - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

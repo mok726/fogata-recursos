@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Adoptá un Área Natural"
-duration: "2 horas + seguimiento"
+duration: "2 h +"
+duration_detail: "2 horas + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/adopta-un-area-natural/"
 description: "Adopción y limpieza de un área natural para hacer un inventario de su biodiversidad y dependencias entre especies."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/adopta-un-area-natural.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -122,23 +123,22 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Servicio
-  - Indagación
+  - Salida / Exploración
 category:
   - Conservación
   - Comunidad
   - Biodiversidad
 skills:
-  - Conciencia social
+  - Protección ambiental
   - Observación
-  - Conciencia ambiental
+  - Pensamiento sistémico
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Solidaridad y Servicio
   - Compromiso con la Naturaleza
   - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
+  - Vida en la Naturaleza
   - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========

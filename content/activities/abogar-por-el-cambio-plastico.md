@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/abogar-por-el-cambio-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,8 +38,9 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o grupo"
-location: "Interior"
+participants: "1-30"
+participants_detail: "Individual o en grupo"
+location: "Interior o exterior"
 space_required: "Espacio para escribir"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -116,26 +117,21 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Campaña
-  - Servicio
-  - Proyecto
+  - Investigación
 category:
   - Advocacy
   - Política
   - Plásticos
 skills:
   - Comunicación
-  - Conciencia social
-  - Pensamiento crítico
-  - Liderazgo
+  - Observación
+  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Justicia y Equidad
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
+  - Compromiso con la Naturaleza
 scout_method:
   - Involucramiento Comunitario
-  - Apoyo Adulto
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

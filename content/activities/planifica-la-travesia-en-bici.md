@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Planificá la Travesía en Bici"
-duration: "Una reunión de 90 minutos + la travesía"
+duration: "90 min +"
+duration_detail: "Una reunión de 90 minutos + la travesía"
 layout: "layouts/activity.njk"
 permalink: "/activities/planifica-la-travesia-en-bici/"
 description: "Los Caminantes o Rovers planifican una travesía en bicicleta: eligen el recorrido más seguro, organizan el grupo, el equipo y los horarios, y presentan el plan a los adultos."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "Conseguir mapas de la zona"
 participants: "4-20"
-location: "Interior y Exterior"
+location: "Interior o exterior"
 space_required: "Salón para planificar; la travesía, según el plan"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/calentamiento-de-la-tierra.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +43,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-15"
-location: "Interior o Exterior"
+location: "Interior o exterior"
 space_required: "Lugar soleado o con lámpara"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -119,23 +119,17 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Experimento
-  - Indagación
-  - Reflexión
 category:
   - Calentamiento global
   - Ciencia
   - Energía térmica
 skills:
   - Experimentación
-  - Observación
   - Pensamiento científico
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
 

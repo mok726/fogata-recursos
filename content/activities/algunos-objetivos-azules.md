@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Algunos Objetivos Azules"
-duration: "2 horas (1h preparación + 1h presentación)"
+duration: "2 h"
+duration_detail: "2 horas (1h preparación + 1h presentación)"
 layout: "layouts/activity.njk"
 permalink: "/activities/algunos-objetivos-azules/"
 description: "Los participantes investigan los Objetivos de Desarrollo del Milenio (ODM) y su relación con el agua y el saneamiento, presentando sus hallazgos al grupo."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/algunos-objetivos-azules.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "8-24"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con acceso a Internet"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -126,15 +127,14 @@ complexity_execution: 3  # Investigación y presentación
 complexity_organizer: 3  # Coordinación de grupos
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth researching and presenting about Millennium Development Goals and water, learning about global development challenges. Educational research activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, presenting their findings. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Desarrollo
   - ODM
@@ -146,12 +146,8 @@ skills:
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Solidaridad y Servicio
   - Justicia y Equidad
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/paseo-en-el-bosque.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -126,15 +126,12 @@ category:
   - Biodiversidad
 skills:
   - Observación
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Espíritu Aventurero
   - Curiosidad y Deseo de Aprender
 scout_method:
-  - Aprender Haciendo
   - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========

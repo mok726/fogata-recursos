@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "¿Qué Puede Hacer el Sol por Mí?"
-duration: "1 hora (+ 1 día de desafío)"
+duration: "1 h + 1 día"
+duration_detail: "1 hora (+ 1 día de desafío)"
 layout: "layouts/activity.njk"
 permalink: "/activities/que-puede-hacer-el-sol-por-mi/"
 description: "Hagan una lluvia de ideas con todo lo que el sol hace por nosotros en la vida diaria y animate a pasar un día usando solo energía solar."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "5 min"
-participants: "Grupos de 4 a 8"
+participants: "8-30"
+participants_detail: "En grupos de 4 a 8"
 location: "Interior o exterior"
 space_required: "Lugar para trabajar en grupos"
 
@@ -87,8 +89,6 @@ license:
   image: ""
   note: "Titular de los derechos: Solafrica (Cuaderno de Trabajo Solar, 2.ª ed. 2022; la primera edición, de 2015, se desarrolló con YUNGA, la OMMS y Greenpeace). La edición 2022 permite utilizar y adaptar el documento para usos no comerciales."
   allowed: "Solafrica (09/11/2026)."
-  pending: ""
-  status: "permiso-parcial"
 
 # ========== ATRIBUCIONES ==========
 attributions:

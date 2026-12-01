@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/monologos.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -93,7 +93,7 @@ main_type: "Debate / Diálogo"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A passionate debate about monoculture between farmers and corporations vs environmental groups, with arguments and counterarguments dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, debating intensely. Agricultural policy and environmental debate atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para el debate"
 prep_time: "20 min"
 participants: "4-15"
@@ -103,8 +103,7 @@ accessibility: []
 
 activity_type:
   - Debate / Diálogo
-  - Reflexión
-  - Indagación
+  - Simulación / Juego de roles
 
 category:
   - Suelo
@@ -115,14 +114,9 @@ skills:
   - Pensamiento crítico
   - Comunicación
 
-scout_values:
-  - Justicia y Equidad
-  - Responsabilidad y Compromiso
-  - Compromiso con la Naturaleza
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_method: []
 
 rama_castores: []
 rama_lobatos:

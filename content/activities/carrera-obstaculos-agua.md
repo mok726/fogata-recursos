@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Carrera de Obstáculos del Agua"
-duration: "1 hora (30 min preparación + 30-40 min juego)"
+duration: "1 h"
+duration_detail: "1 hora (30 min preparación + 30-40 min juego)"
 layout: "layouts/activity.njk"
 permalink: "/activities/carrera-obstaculos-agua/"
 description: "Los participantes experimentan cómo las personas que no tienen acceso al agua deben esforzarse para obtener este recurso, a través de una carrera de obstáculos que simula la recolección de agua."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/carrera-obstaculos-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -116,32 +117,27 @@ complexity_execution: 3  # Requiere esfuerzo físico
 complexity_organizer: 3  # Preparación de la carrera
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Juego"
+main_type: "Actividad física"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Children participating in an obstacle course with buckets, tires, ladders, and sacks, simulating the struggle to collect water. Active outdoor educational activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, running the obstacle course. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
+  - Actividad física
   - Juego
-  - Dinámica de grupos
 category:
   - Escasez de agua
   - Empatía
   - Educación física
 skills:
-  - Trabajo en equipo
   - Empatía
   - Conciencia social
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Solidaridad y Servicio
-  - Superación Personal y Perseverancia
-  - Espíritu Aventurero
-scout_method:
-  - Aprender Haciendo
-  - Vida en la Naturaleza
+  - Justicia y Equidad
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

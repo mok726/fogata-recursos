@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Reportero del Agua"
-duration: "2 horas (en dos reuniones) + trabajo en casa"
+duration: "2 h +"
+duration_detail: "2 horas (en dos reuniones) + trabajo en casa"
 layout: "layouts/activity.njk"
 permalink: "/activities/reportero-del-agua/"
 description: "En equipos, hagan videos sobre las causas principales de la falta de agua segura y suficiente."
@@ -17,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "6-30"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -111,22 +112,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
   - Campaña
+  - Expresión artística
 category:
   - Agua
   - Ciudadanía
 skills:
   - Comunicación
-  - Alfabetización digital
+  - Conciencia social
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Responsabilidad y Compromiso
-  - Compromiso con la Naturaleza
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

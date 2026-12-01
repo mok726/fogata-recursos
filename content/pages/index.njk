@@ -59,7 +59,7 @@ populares:
     </h1>
 
     <p>
-      Biblioteca abierta de actividades scouts, recursos educativos
+      Biblioteca abierta de actividades scouts/guías, recursos educativos
       y propuestas pedagógicas.
     </p>
 
@@ -99,10 +99,10 @@ populares:
 
 
 <ul class="home-stats">
-  <li><b>{{ collections.activities | length }}</b> actividades</li>
-  <li><b>{{ badges | length }}</b> insignias</li>
-  <li><b>{{ allSdgs | length }}</b> ODS</li>
-  <li><b>{{ ageGroups | length }}</b> ramas</li>
+  <li><a href="{{ '/activities/' | url }}"><b>{{ collections.activities | length }}</b> actividades</a></li>
+  <li><a href="{{ '/badges/' | url }}"><b>{{ badges | length }}</b> insignias</a></li>
+  <li><a href="{{ '/ods/' | url }}"><b>{{ allSdgs | length }}</b> ODS</a></li>
+  <li><a href="{{ '/edades/' | url }}"><b>{{ ageGroups | length }}</b> ramas</a></li>
 </ul>
 
 
@@ -119,65 +119,7 @@ populares:
      Izquierda: la portada de la card del sitio (tipo, duración,
      edades, ramas). Derecha: título, descripción, ODS e insignia. #}
   {% for d in diasHoy %}
-    {% set item = d.item.data %}
-    {% set activityUrl = d.item.url %}
-    <div class="home-daily-dia" data-fecha="{{ d.fecha }}" {% if not loop.first %}hidden{% endif %}>
-
-      {% set layout = "compact" %}
-      {% include "components/activity-card.njk" %}
-
-      <div class="home-daily-body">
-
-        {# Kicker e insignias en el mismo renglón. Hasta 2 insignias; si
-           hay más, la primera y un círculo «+N» (como en las cards). #}
-        <div class="home-daily-head">
-          <a class="home-daily-kicker" href="{{ activityUrl | url }}" tabindex="-1">
-            <span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span>
-            Actividad del día
-          </a>
-          {% if item.activity_badges and item.activity_badges.length %}
-            {% set totalBadges = item.activity_badges.length %}
-            {% set shownBadges = totalBadges if totalBadges <= 2 else 1 %}
-            <div class="home-daily-badges">
-              {% for rawBadge in item.activity_badges.slice(0, shownBadges) %}
-                {% set badgeId = rawBadge.id if rawBadge.id else (rawBadge | slugify) %}
-                <a href="{{ (badgeId | badgeHref(badges)) | url }}">
-                  <img class="badge-icon" loading="lazy" decoding="async"
-                    src="{{ (badgeId | badgeLogo(badges)) | url }}"
-                    alt="Insignia" title="{{ rawBadge.name if rawBadge.name else (rawBadge | smartTitle) }}">
-                </a>
-              {% endfor %}
-              {% if totalBadges > shownBadges %}
-                <a class="home-daily-more" href="{{ activityUrl | url }}"
-                  title="{{ totalBadges - shownBadges }} insignias más">+{{ totalBadges - shownBadges }}</a>
-              {% endif %}
-            </div>
-          {% endif %}
-        </div>
-
-        <h2 class="home-daily-title">
-          <a href="{{ activityUrl | url }}">{{ item.title | smartTitle }}</a>
-        </h2>
-
-        <a class="home-daily-desc" href="{{ activityUrl | url }}" tabindex="-1">{{ item.description or item.summary }}</a>
-
-        <div class="home-daily-foot">
-          <a class="home-more" href="{{ activityUrl | url }}">Ver la actividad →</a>
-          {% if item.sdgs and item.sdgs.length %}
-            <div class="home-daily-sdgs">
-              {% for sdg in item.sdgs.slice(0, 4) %}
-                <a href="{{ ('/ods/' + sdg + '/') | url }}">
-                  <img class="sdg-icon" loading="lazy" decoding="async"
-                    src="{{ ('/imagenes/ods/ods-' + sdg + '.png') | url }}"
-                    alt="ODS {{ sdg }}" title="ODS {{ sdg }}">
-                </a>
-              {% endfor %}
-            </div>
-          {% endif %}
-        </div>
-
-      </div>
-    </div>
+    {% include "components/actividad-del-dia-card.njk" %}
   {% endfor %}
   {% set layout = "" %}
 
@@ -249,15 +191,51 @@ populares:
 
   </div>
 
-  <div class="grid">
+  {# Cada card lleva arriba si es nueva o de qué día fue «Actividad
+     del día». Las «del día» se renderizan de más (ver filtro
+     destacadas) y el script deja las 3 anteriores a hoy según la
+     fecha del navegador. #}
+  <div class="grid" id="destacadas">
 
-    {% for activityItem in collections.activitiesRecent | destacadas(collections.activitiesDaily) %}
-        {% set item = activityItem.data %}
-        {% set activityUrl = activityItem.url %}
+    {% for d in collections.activitiesRecent | destacadas(collections.activitiesDaily) %}
+      <div class="home-destacada"{% if d.fecha %} data-fecha="{{ d.fecha }}"{% if not d.visible %} hidden{% endif %}{% endif %}>
+        <p class="home-destacada-etiqueta{% if d.fecha %} home-destacada-etiqueta-dia{% endif %}">
+          {% if d.fecha %}
+            <span class="material-symbols-outlined" aria-hidden="true">wb_sunny</span>
+            Actividad del día · {{ d.fecha | fechaCorta }}
+          {% else %}
+            <span class="material-symbols-outlined" aria-hidden="true">new_releases</span>
+            Recién agregada
+          {% endif %}
+        </p>
+        {% set item = d.item.data %}
+        {% set activityUrl = d.item.url %}
         {% include "components/activity-card.njk" %}
+      </div>
     {% endfor %}
 
   </div>
+
+  <script>
+  (function () {
+    try {
+      var hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires',
+        year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      var d = new Date(hoy + 'T12:00:00Z');
+      d.setUTCDate(d.getUTCDate() - 3);
+      var desde = d.toISOString().slice(0, 10);
+      var dias = document.querySelectorAll('#destacadas .home-destacada[data-fecha]');
+      var enRango = [];
+      dias.forEach(function (el) {
+        var f = el.getAttribute('data-fecha');
+        if (f >= desde && f < hoy) enRango.push(el);
+      });
+      // Si el build es muy viejo (ningún día en rango), queda como vino.
+      if (!enRango.length) return;
+      dias.forEach(function (el) { el.hidden = enRango.indexOf(el) < 0; });
+    } catch (e) {}
+  })();
+  </script>
 
 </section>
 
@@ -327,7 +305,11 @@ input.addEventListener("input", async () => {
     ? results.map(r => `
         <a class="home-search-result" href="${r.url}">
           <strong>${escapeHtml(r.meta.title || "Sin título")}</strong>
-          <span>${r.excerpt || ""}</span>
+          ${r.meta.tipo || r.meta.edades
+            ? `<em class="home-search-meta">${escapeHtml([r.meta.tipo, r.meta.edades].filter(Boolean).join(" · "))}</em>`
+            : ""}
+          ${r.meta.resumen ? `<span>${escapeHtml(r.meta.resumen)}</span>` : ""}
+          <small class="home-search-excerpt">${r.excerpt || ""}</small>
         </a>`).join("")
       + `<button type="submit" class="home-search-all">Ver todas las actividades con «${escapeHtml(query)}»</button>`
     : `<p class="home-search-empty">Sin resultados para «${escapeHtml(query)}».</p>`;

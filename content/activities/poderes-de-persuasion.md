@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/poderes-de-persuasion.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "1 hora"
 participants: "4-20"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Área comercial local"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -115,8 +115,6 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Campaña
-  - Servicio
-  - Expresión artística
 category:
   - Campaña
   - Concientización
@@ -124,17 +122,12 @@ category:
 skills:
   - Comunicación
   - Creatividad
-  - Liderazgo
-  - Conciencia social
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Hermandad y Fraternidad
+  - Compromiso con la Naturaleza
 scout_method:
   - Involucramiento Comunitario
-  - Aprender Haciendo
-  - Sistema de Equipos
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

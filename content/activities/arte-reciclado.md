@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/arte-reciclado.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -46,7 +46,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior / Exterior"
+location: "Interior o exterior"
 space_required: "Salón o espacio público"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -125,22 +125,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Expresión artística
+  - Campaña
 category:
   - Arte
   - Reciclaje
   - Clima
 skills:
   - Creatividad
-  - Trabajo en equipo
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Optimismo y Alegría
-scout_method:
-  - Aprender Haciendo
-  - Marco Simbólico
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

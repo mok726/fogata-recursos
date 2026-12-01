@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/haz-una-caminata.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -133,14 +133,12 @@ category:
 
 skills:
   - Observación
-  - Creatividad
   - Conciencia ambiental
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
-  - Curiosidad y Deseo de Aprender
   - Compromiso con la Naturaleza
-  - Espíritu Aventurero
+  - Curiosidad y Deseo de Aprender
 
 scout_method:
   - Vida en la Naturaleza

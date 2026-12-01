@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Reflexión Sobre la Carta de la Tierra"
-duration: "1 hora y media a 2 horas"
+duration: "1,5 a 2 h"
+duration_detail: "1 hora y media a 2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/reflexion-sobre-la-carta-de-la-tierra/"
 description: "Leer la Carta de la Tierra y, en pequeños grupos, convertir tres de sus principios en propuestas de acción. Una de ellas se vuelve el proyecto de servicio de la Comunidad Rover."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -33,7 +34,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "15 min (imprimir la Carta)"
-participants: "Toda la Comunidad, en tres grupos"
+participants: "6-20"
+participants_detail: "Toda la Comunidad, en tres grupos"
 location: "Interior o exterior"
 space_required: ""
 

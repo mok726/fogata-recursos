@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/extrayendo-el-agua-dulce.jpg"
 original: false
 Origin: "Insignia del Océano - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -110,7 +110,7 @@ complexity_execution: 2  # Sencilla de ejecutar
 complexity_organizer: 2  # Sencilla de organizar
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Experimento"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A solar still extracting fresh water from saltwater with condensation dripping into a cup dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, observing and collecting fresh water. Water purification and survival science education atmosphere. No text, no letters, no words. Wide shot."
@@ -127,8 +127,7 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
-  - Experimento
-  - Indagación
+  - Taller / Construcción
 
 category:
   - Agua dulce
@@ -136,18 +135,15 @@ category:
   - Experimentos
 
 skills:
-  - Observación
-  - Conciencia ambiental
   - Pensamiento científico
+  - Observación
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No hay competencias para castores

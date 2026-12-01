@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/jardineria-verde.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -107,13 +107,13 @@ complexity_execution: 3  # Requiere seguimiento continuo
 complexity_organizer: 3  # Requiere preparación del compost
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Experimento"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A compost bin with organic waste and rich soil dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, working with compost and gardening tools. Sustainable gardening and soil care atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Jardín o espacio para compost"
 prep_time: "30 min"
 participants: ""
@@ -124,8 +124,7 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
-  - Experimento
-  - Indagación
+  - Taller / Construcción
 
 category:
   - Compostaje
@@ -133,19 +132,15 @@ category:
   - Jardinería
 
 skills:
-  - Conciencia ambiental
-  - Observación
   - Hábitos sostenibles
+  - Observación
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Sencillez y Austeridad
 
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

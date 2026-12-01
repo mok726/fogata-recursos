@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Experto en Cuencas y Agua"
-duration: "1 hora 10 min (10 min explicación + 1 hora visita/charla)"
+duration: "1 h 10 min"
+duration_detail: "1 hora 10 min (10 min explicación + 1 hora visita/charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/experto-cuencas-agua/"
 description: "Los participantes invitan a un representante del gobierno local para aprender sobre las iniciativas que se implementan para mantener una cuenca saludable y prevenir la contaminación del agua."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/experto-cuencas-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +41,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para la charla"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -110,32 +111,24 @@ complexity_execution: 2  # Escucha y preguntas
 complexity_organizer: 3  # Coordinación con experto
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Visita / Charla"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth learning about watershed management and water protection from a local government expert, with maps and educational materials. Educational civic activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, listening to the expert. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Salida / Exploración
+  - Visita / Charla
 category:
   - Cuencas
   - Gestión del agua
   - Comunidad
 skills:
-  - Pensamiento crítico
-  - Conciencia social
-  - Comunicación
+  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

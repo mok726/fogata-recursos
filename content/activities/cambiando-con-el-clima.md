@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/cambiando-con-el-clima.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -103,13 +103,13 @@ complexity_execution: 3  # Requiere investigación y diseño
 complexity_organizer: 3  # Requiere preparación del juego
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Juego"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Different types of forests affected by climate change with matching cards dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, playing and creating card games about climate impacts. Environmental education and gaming atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para investigar y crear juego"
 prep_time: "20 min"
 participants: ""
@@ -120,8 +120,8 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
+  - Investigación
   - Juego
-  - Indagación
 
 category:
   - Cambio climático
@@ -130,16 +130,12 @@ category:
 
 skills:
   - Investigación
-  - Creatividad
   - Conciencia ambiental
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 2-3)

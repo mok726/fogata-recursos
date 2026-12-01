@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Auditoría Personal del Agua"
-duration: "1 hora (más tiempo para la tarea)"
+duration: "1 h +"
+duration_detail: "1 hora (más tiempo para la tarea)"
 layout: "layouts/activity.njk"
 permalink: "/activities/auditoria-personal-del-agua/"
 description: "Los participantes realizan una auditoría personal de su uso diario del agua, calculando cuántos litros consumen y reflexionando sobre la importancia de conservar este recurso."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/auditoria-personal-del-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -109,32 +110,27 @@ complexity_execution: 3  # Requiere cálculo y seguimiento
 complexity_organizer: 2  # Preparación simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Reflexión"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth conducting personal water audits with worksheets, calculating their daily water consumption and learning about conservation. Educational research activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, completing their water audits. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
-  - Proyecto
+  - Investigación
 category:
   - Conservación
   - Agua
   - Matemáticas
 skills:
-  - Pensamiento crítico
-  - Planificación y organización
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
+  - Sencillez y Austeridad
   - Compromiso con la Naturaleza
-  - Superación Personal y Perseverancia
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

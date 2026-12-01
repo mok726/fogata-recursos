@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/informe-de-prensa.jpg"
 original: false
 Origin: "Insignia de los Bosques - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -101,13 +101,13 @@ complexity_execution: 4  # Requiere contactar y entrevistar
 complexity_organizer: 4  # Requiere planificación y autorización
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT PARA IA ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A journalist interviewing an indigenous person about forest challenges dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, recording an interview and taking notes. Indigenous rights and environmental justice atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Lugar para entrevista y espacio para crear reportaje"
 prep_time: "30 min"
 participants: ""
@@ -118,8 +118,8 @@ accessibility: []
 # ========== CLASIFICACIONES ADICIONALES ==========
 
 activity_type:
-  - Indagación
-  - Servicio
+  - Investigación
+  - Expresión artística
 
 category:
   - Pueblos indígenas
@@ -127,19 +127,15 @@ category:
   - Derechos humanos
 
 skills:
-  - Comunicación
   - Investigación
   - Conciencia social
+  - Comunicación
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
   - Respeto y Valoración de la Diversidad
-  - Justicia y Equidad
-  - Curiosidad y Deseo de Aprender
 
-scout_method:
-  - Apoyo Adulto
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No aplica (actividad nivel 2-3)

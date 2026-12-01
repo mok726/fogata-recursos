@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/fiesta-de-mascaras-marinas.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -45,7 +45,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón amplio"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -124,23 +124,17 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 activity_type:
   - Juego
   - Expresión artística
-  - Dinámica de grupos
 category:
   - Animales Marinos
   - Juego
   - Biodiversidad
 skills:
   - Creatividad
-  - Trabajo en equipo
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Optimismo y Alegría
-  - Hermandad y Fraternidad
-scout_method:
-  - Aprender Haciendo
-  - Marco Simbólico
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

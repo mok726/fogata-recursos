@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Especies Raras de Árboles"
-duration: "2 horas + seguimiento"
+duration: "2 h +"
+duration_detail: "2 horas + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/especies-raras-de-arboles/"
 description: "Búsqueda y plantación de especies raras de árboles nativos para conservar la biodiversidad local."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/especies-raras-de-arboles.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -117,30 +118,29 @@ complexity_execution: 3  # Requiere investigación
 complexity_organizer: 3  # Requiere coordinación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Servicio"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A rare native tree being planted with research about its importance to local wildlife dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, planting a rare native tree species and learning about its ecological role. Conservation action environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Servicio
+  - Taller / Construcción
+  - Investigación
 category:
   - Árboles
   - Conservación
   - Biodiversidad
 skills:
   - Investigación
-  - Conciencia ambiental
+  - Protección ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
   - Responsabilidad y Compromiso
-  - Superación Personal y Perseverancia
 scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

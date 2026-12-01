@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Basura... ¿Por Qué Es Importante?"
-duration: "Flexible (1-2 horas)"
+duration: "1-2 h"
+duration_detail: "Flexible (1-2 horas)"
 layout: "layouts/activity.njk"
 permalink: "/activities/basura-por-que-es-importante/"
 description: "Los jóvenes investigan y reflexionan sobre el impacto de tirar basura, observando comportamientos en su comunidad y estableciendo la correlación entre la contaminación por plástico y el hábito de desechar residuos inadecuadamente."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/basura-por-que-es-importante.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "5-25"
-location: "Exterior / Interior"
+location: "Interior y exterior"
 space_required: "Salón para reuniones y espacio exterior para observaciones"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -119,33 +120,29 @@ complexity_execution: 3  # Requiere planificación y observación
 complexity_organizer: 3  # Requiere preparación de materiales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth observing litter in a park or street, taking notes in a notebook, educational environmental research scene. Left side contains open negative space reserved for website interface elements. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
+  - Salida / Exploración
 category:
   - Basura
   - Contaminación
   - Comportamiento social
 skills:
   - Observación
-  - Pensamiento crítico
   - Pensamiento sistémico
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Solidaridad y Servicio
 scout_method:
   - Aprender Haciendo
-  - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

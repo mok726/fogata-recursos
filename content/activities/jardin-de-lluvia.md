@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Jardín de Lluvia"
-duration: "3 horas (1h organización + 2h construcción)"
+duration: "3 h"
+duration_detail: "3 horas (1h organización + 2h construcción)"
 layout: "layouts/activity.njk"
 permalink: "/activities/jardin-de-lluvia/"
 description: "Los participantes construyen un jardín de lluvia en su escuela o lugar de reunión para filtrar el agua de lluvia, reducir la escorrentía y mejorar el medio ambiente local."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/jardin-de-lluvia.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -113,32 +114,27 @@ complexity_execution: 3  # Construcción del jardín
 complexity_organizer: 4  # Coordinación logística
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Servicio"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth building a rain garden with native plants, shovels and gardening tools, learning about water filtration and stormwater management. Outdoor community service activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, building the rain garden. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Servicio
+  - Taller / Construcción
 category:
   - Jardinería
   - Agua
   - Sostenibilidad
 skills:
-  - Trabajo en equipo
+  - Protección ambiental
   - Planificación y organización
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-  - Espíritu Aventurero
 scout_method:
-  - Aprender Haciendo
   - Vida en la Naturaleza
-  - Involucramiento Comunitario
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

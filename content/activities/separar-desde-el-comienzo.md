@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/separar-desde-el-comienzo.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "5-25"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón amplio con espacio para los contenedores"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -131,18 +131,12 @@ category:
   - Gestión de residuos
   - Plásticos
 skills:
-  - Pensamiento crítico
-  - Trabajo en equipo
-  - Conciencia ambiental
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

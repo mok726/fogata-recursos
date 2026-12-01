@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/prueba-de-densidad.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -46,7 +46,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Mesa para experimentos"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -129,17 +129,14 @@ category:
   - Salinidad
   - Ciencia
 skills:
-  - Observación
+  - Experimentación
   - Pensamiento científico
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

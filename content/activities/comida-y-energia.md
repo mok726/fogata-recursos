@@ -40,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "1 hora"
 participants: "4-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón y/o cocina"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -108,15 +108,14 @@ complexity_execution: 3  # Requiere investigación y cocina
 complexity_organizer: 3  # Requiere ingredientes
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth researching and cooking a low-energy meal with local, seasonal, vegetarian ingredients, comparing energy consumption of different foods. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, preparing an energy-efficient meal. Educational cooking scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Proyecto
+  - Investigación
 category:
   - Alimentos
   - Energía
@@ -124,17 +123,10 @@ category:
 skills:
   - Investigación
   - Conciencia ambiental
-  - Planificación y organización
-  - Resolución de problemas
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Vida Sana y Bienestar
-  - Sencillez y Austeridad
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

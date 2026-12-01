@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Auditá Tus Hábitos de Uso de Plásticos y Averiguá a Dónde Van Tus Residuos"
-duration: "Flexible (seguimiento de 1 mes)"
+duration: "1 mes"
+duration_detail: "Flexible (seguimiento de 1 mes)"
 layout: "layouts/activity.njk"
 permalink: "/activities/audita-residuos-plastico/"
 description: "Los jóvenes auditan su uso de plásticos durante un mes, identifican dónde van sus residuos y se comprometen a reducir su consumo de plásticos en un 50%, documentando su progreso en redes sociales o blogs."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/audita-residuos-plastico.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "5-25"
-location: "Ambos"
+location: "Interior o exterior"
 space_required: "Salón para reuniones"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -120,32 +121,31 @@ complexity_execution: 3  # Requiere disciplina y seguimiento
 complexity_organizer: 3  # Requiere planificación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Proyecto"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth documenting their plastic waste in a journal, with a smartphone and camera nearby, educational environmental audit scene. Left side contains open negative space reserved for website interface elements. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
+  - Proyecto
+  - Investigación
+  - Campaña
 category:
   - Consumo responsable
   - Plásticos
   - Auditoría ambiental
 skills:
-  - Autoconocimiento
+  - Hábitos sostenibles
   - Planificación y organización
   - Comunicación
-  - Liderazgo
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Superación Personal y Perseverancia
+  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

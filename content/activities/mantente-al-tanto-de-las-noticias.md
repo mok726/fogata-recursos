@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Mantente al Tanto de las Noticias"
-duration: "1.5 horas (semanal)"
+duration: "1,5 h"
+duration_detail: "1.5 horas (semanal)"
 layout: "layouts/activity.njk"
 permalink: "/activities/mantente-al-tanto-de-las-noticias/"
 description: "Seguimiento de noticias sobre cambio climático y eficiencia energética para mantenerse informado y generar ideas."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/mantente-al-tanto-de-las-noticias.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -42,7 +43,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -112,31 +113,24 @@ complexity_execution: 2  # Simple
 complexity_organizer: 2  # Requiere recursos
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Newspapers and online articles about climate change and energy efficiency dominate the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, reading news articles and writing summaries about climate topics. News research environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Medios
   - Clima
   - Actualidad
 skills:
   - Investigación
-  - Pensamiento crítico
-  - Alfabetización digital
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

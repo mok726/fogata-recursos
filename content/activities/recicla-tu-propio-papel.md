@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Reciclá Tu Propio Papel"
-duration: "2 horas + tiempo de secado"
+duration: "2 h +"
+duration_detail: "2 horas + tiempo de secado"
 layout: "layouts/activity.njk"
 permalink: "/activities/recicla-tu-propio-papel/"
 description: "Actividad práctica para fabricar papel reciclado casero a partir de papel de desecho, aprendiendo sobre el proceso de reciclaje."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/recicla-tu-propio-papel.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -45,7 +46,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-15"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con área de trabajo"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -122,28 +123,25 @@ complexity_execution: 3  # Requiere seguir pasos
 complexity_organizer: 3  # Requiere materiales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Expresión artística"
+main_type: "Taller / Construcción"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. The process of making recycled paper with soaking, grinding, and drying steps dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, making recycled paper by hand in a workshop. Hands-on recycling environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Expresión artística
-  - Experimento
+  - Taller / Construcción
 category:
   - Reciclaje
   - Manualidades
   - Clima
 skills:
-  - Creatividad
-  - Conciencia ambiental
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
-  - Sencillez y Austeridad
   - Compromiso con la Naturaleza
+  - Sencillez y Austeridad
 scout_method:
   - Aprender Haciendo
 

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Tu Cuerpo de Agua Favorito"
-duration: "2 horas (1h organización + 30 min exposición + 30 min revisión)"
+duration: "2 h"
+duration_detail: "2 horas (1h organización + 30 min exposición + 30 min revisión)"
 layout: "layouts/activity.njk"
 permalink: "/activities/tu-cuerpo-de-agua-favorito/"
 description: "Los participantes organizan un concurso de fotografía para descubrir el cuerpo de agua favorito de su escuela o grupo, reflexionando sobre la importancia de proteger los recursos hídricos locales."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/tu-cuerpo-de-agua-favorito.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -45,7 +46,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -128,17 +129,11 @@ category:
   - Agua
   - Naturaleza
 skills:
-  - Creatividad
-  - Observación
-  - Conciencia ambiental
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Compromiso con la Naturaleza
-  - Curiosidad y Deseo de Aprender
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

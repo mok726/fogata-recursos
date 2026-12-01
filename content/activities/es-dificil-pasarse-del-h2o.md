@@ -1,6 +1,7 @@
 ---
 title: "Es Difícil Pasarse del H₂O"
-duration: "1 día + seguimiento"
+duration: "1 día +"
+duration_detail: "1 día + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/es-dificil-pasarse-del-h2o/"
 description: "Experimentá un día sin usar agua para entender la realidad de quienes no tienen acceso."
@@ -15,7 +16,7 @@ source:
 image: "/imagenes/actividades/es-dificil-pasarse-del-h2o.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -91,11 +92,12 @@ active_component: 1  # Actividad de observación
 complexity_execution: 2  # Sencilla de ejecutar
 complexity_organizer: 1  # Sin preparación
 
-main_type: "Reflexión"
+main_type: "Cambio de hábitos"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A child going through a day without using water, realizing how difficult it is, with a diary documenting the experience dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, writing in their diary. Empathy and awareness atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior (hogar)"
+location: "Interior"
+location_detail: "En el hogar"
 space_required: "Hogar del participante"
 prep_time: "10 min"
 participants: "4-20"
@@ -104,6 +106,7 @@ accessibility: []
 
 
 activity_type:
+  - Cambio de hábitos
   - Reflexión
 
 category:
@@ -113,17 +116,13 @@ category:
 
 skills:
   - Empatía
-  - Pensamiento crítico
-  - Comunicación
+  - Hábitos sostenibles
 
 scout_values:
-  - Solidaridad y Servicio
-  - Justicia y Equidad
-  - Responsabilidad y Compromiso
+  - Sencillez y Austeridad
 
 scout_method:
   - Aprender Haciendo
-  - Involucramiento Comunitario
 
 rama_castores: []
 

@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/bolsas-de-arroz.jpg"
 original: false
 Origin: "Insignia Acabar con el Hambre - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -109,7 +109,7 @@ main_type: "Reflexión"
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A group measuring and dividing rice into small portions on a table dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, weighing and discussing rice portions. Food awareness and practical learning atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Mesa para medir y dividir"
 prep_time: "15 min"
 participants: ""
@@ -128,19 +128,15 @@ category:
   - Conciencia
 
 skills:
-  - Observación
-  - Pensamiento crítico
   - Conciencia social
+  - Empatía
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
 scout_values:
   - Solidaridad y Servicio
-  - Sencillez y Austeridad
-  - Responsabilidad y Compromiso
 
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No hay competencias para castores

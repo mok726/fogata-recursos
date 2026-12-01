@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/mision-reciclaje.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "0.99"
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para trabajar y espacio en casa"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -108,34 +108,28 @@ complexity_execution: 2  # Sencilla de ejecutar
 complexity_organizer: 3  # Requiere coordinación con autoridades locales
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Proyecto"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth learning about recycling codes and sorting plastics into different categories, creating labeled recycling bins for home and school. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, conducting a mission recycling activity. Educational environmental scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
   - Proyecto
-  - Servicio
+  - Investigación
 category:
   - Reciclaje
   - Plásticos
   - Economía circular
 skills:
-  - Conciencia ambiental
+  - Investigación
+  - Hábitos sostenibles
   - Planificación y organización
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Hermandad y Fraternidad
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

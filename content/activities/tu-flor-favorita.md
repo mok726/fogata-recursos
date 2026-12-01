@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/tu-flor-favorita.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -92,7 +92,7 @@ main_type: "Expresión artística"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A child writing a poem about their favorite flower with colorful illustrations of flowers and soil dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, writing and drawing. Creative expression and nature appreciation atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para escribir y dibujar"
 prep_time: "5 min"
 participants: "4-15"
@@ -102,8 +102,6 @@ accessibility: []
 
 activity_type:
   - Expresión artística
-  - Reflexión
-  - Juego
 
 category:
   - Suelo
@@ -112,16 +110,10 @@ category:
 
 skills:
   - Creatividad
-  - Comunicación
-  - Observación
 
-scout_values:
-  - Compromiso con la Naturaleza
-  - Optimismo y Alegría
+scout_values: []
 
-scout_method:
-  - Marco Simbólico
-  - Aprender Haciendo
+scout_method: []
 
 rama_castores: []
 

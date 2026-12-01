@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "1 hora (preparar las biografías)"
-participants: "Todo el Grupo o una rama"
+participants: "10-100"
+participants_detail: "Todo el Grupo o una rama"
 location: "Interior o exterior"
 space_required: "Lugar amplio para el juego de parejas"
 
@@ -125,7 +126,7 @@ image_prompt: "Scouts of different ages standing in front of a long paper timeli
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Indagación
+  - Investigación
 category:
   - Género
   - Historia

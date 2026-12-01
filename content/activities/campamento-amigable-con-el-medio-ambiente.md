@@ -16,7 +16,7 @@ source:
 image: "/imagenes/actividades/campamento-amigable-con-el-medio-ambiente.jpg"
 original: false
 Origin: "Insignia de la Seguridad Alimentaria y el Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -89,7 +89,7 @@ active_component: 5  # Actividades al aire libre
 complexity_execution: 4  # Requiere planificación avanzada
 complexity_organizer: 4  # Requiere organización avanzada
 
-main_type: "Servicio"
+main_type: "Proyecto"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A group organizing a summer camp that is environmentally friendly, using local food, recycling waste, cleaning a lake or river dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, participating in activities. Sustainable camping and environmental education atmosphere. No text, no letters, no words. Wide shot."
 
@@ -102,7 +102,7 @@ accessibility: []
 
 
 activity_type:
-  - Servicio
+  - Proyecto
   - Salida / Exploración
 
 category:
@@ -112,17 +112,14 @@ category:
 
 skills:
   - Planificación y organización
-  - Liderazgo
-  - Trabajo en equipo
+  - Hábitos sostenibles
 
 scout_values:
   - Compromiso con la Naturaleza
-  - Espíritu Aventurero
-  - Responsabilidad y Compromiso
 
 scout_method:
   - Vida en la Naturaleza
-  - Involucramiento Comunitario
+  - Aprender Haciendo
 
 rama_castores: []
 rama_lobatos:

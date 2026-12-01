@@ -39,7 +39,7 @@ responsible:
   - Docente o Scouter
 prep_time: "1 hora"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para debate"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -116,8 +116,7 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Debate / Diálogo
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Biocombustibles
   - Seguridad alimentaria
@@ -125,17 +124,12 @@ category:
 skills:
   - Pensamiento crítico
   - Investigación
-  - Comunicación
   - Conciencia social
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Justicia y Equidad
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-scout_method:
-  - Sistema de Equipos
-  - Progresión Personal
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

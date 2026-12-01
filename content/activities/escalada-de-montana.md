@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/escalada-de-montana.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -122,23 +122,22 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Salida / Exploración
+  - Actividad física
 category:
   - Montaña
   - Altitud
   - Biodiversidad
 skills:
   - Observación
-  - Autoconocimiento
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Espíritu Aventurero
-  - Compromiso con la Naturaleza
-  - Superación Personal y Perseverancia
+  - Curiosidad y Deseo de Aprender
 scout_method:
-  - Aprender Haciendo
   - Vida en la Naturaleza
+  - Aprender Haciendo
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

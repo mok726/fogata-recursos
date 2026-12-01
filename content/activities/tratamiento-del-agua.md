@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Tratamiento del Agua"
-duration: "1 hora (visita o charla)"
+duration: "1 h"
+duration_detail: "1 hora (visita o charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/tratamiento-del-agua/"
 description: "Los participantes aprenden cómo el agua entra y sale de los hogares, y cómo es tratada antes y después de su uso a través de una visita o charla con un experto local."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/tratamiento-del-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +41,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para la charla"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -109,32 +110,23 @@ complexity_execution: 2  # Actividad de escucha y preguntas
 complexity_organizer: 3  # Coordinación con experto
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Visita / Charla"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth learning about water treatment from a local expert or visiting a water treatment plant, understanding how water is cleaned before and after use. Educational activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, learning about water treatment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Salida / Exploración
+  - Visita / Charla
 category:
   - Saneamiento
   - Agua potable
   - Infraestructura
-skills:
-  - Pensamiento crítico
-  - Conciencia social
-  - Observación
+skills: []
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Responsabilidad y Compromiso
-  - Curiosidad y Deseo de Aprender
-  - Vida Sana y Bienestar
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

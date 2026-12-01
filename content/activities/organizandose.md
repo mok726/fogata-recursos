@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/organizandose.jpg"
 original: false
 Origin: "Insignia de los Suelos - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -89,11 +89,11 @@ active_component: 1  # Actividad de investigación
 complexity_execution: 2  # Sencilla
 complexity_organizer: 2  # Fácil de organizar
 
-main_type: "Indagación"
+main_type: "Investigación"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Children researching soil conservation organizations, finding projects and activities they can join, planning their involvement dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, working on computers. Global collaboration and environmental action atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con acceso a internet"
 prep_time: "15 min"
 participants: "4-15"
@@ -102,8 +102,7 @@ accessibility: []
 
 
 activity_type:
-  - Indagación
-  - Servicio
+  - Investigación
 
 category:
   - Suelo
@@ -113,16 +112,12 @@ category:
 skills:
   - Investigación
   - Planificación y organización
-  - Trabajo en equipo
 
 scout_values:
-  - Solidaridad y Servicio
-  - Hermandad y Fraternidad
-  - Responsabilidad y Compromiso
+  - Compromiso con la Naturaleza
 
 scout_method:
   - Involucramiento Comunitario
-  - Sistema de Equipos
 
 rama_castores: []
 rama_lobatos:

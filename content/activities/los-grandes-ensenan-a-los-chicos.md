@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Los Grandes Enseñan a los Chicos"
-duration: "Una reunión para preparar + 90 minutos de jornada"
+duration: "2 reuniones"
+duration_detail: "Una reunión para preparar + 90 minutos de jornada"
 layout: "layouts/activity.njk"
 permalink: "/activities/los-grandes-ensenan-a-los-chicos/"
 description: "Los Caminantes o Rovers preparan y conducen una jornada de juegos de seguridad vial por estaciones para la Manada o la Colonia de Castores."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -34,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Una reunión"
-participants: "Equipo de 4-10 + Manada o Colonia"
+participants: "10-40"
+participants_detail: "Un equipo de 4 a 10, más la Manada o la Colonia"
 location: "Exterior"
 space_required: "Patio del local o espacio cerrado al tránsito"
 

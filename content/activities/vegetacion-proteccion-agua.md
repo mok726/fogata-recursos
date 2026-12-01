@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/vegetacion-proteccion-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -47,7 +47,7 @@ responsible:
   - Docente o Scouter
 prep_time: "20 min"
 participants: "4-20"
-location: "Interior o Exterior"
+location: "Interior o exterior"
 space_required: "Mesa para el experimento"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -131,18 +131,15 @@ category:
   - Vegetación
   - Suelo
 skills:
-  - Observación
+  - Experimentación
   - Pensamiento científico
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Compromiso con la Naturaleza
   - Curiosidad y Deseo de Aprender
-  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
-  - Vida en la Naturaleza
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

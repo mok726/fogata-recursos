@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/chapoteando-en-el-agua.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -102,7 +102,6 @@ accessibility: []
 
 activity_type:
   - Salida / Exploración
-  - Juego
 
 category:
   - Agua
@@ -111,16 +110,12 @@ category:
 
 skills:
   - Observación
-  - Creatividad
-  - Investigación
 
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
 
 scout_method:
   - Vida en la Naturaleza
-  - Aprender Haciendo
 
 rama_castores: []
 

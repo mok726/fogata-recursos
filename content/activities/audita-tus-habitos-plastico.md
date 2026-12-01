@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/audita-tus-habitos-plastico.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - World Scout Bureau"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,7 @@ responsible:
   - Docente o Scouter
 prep_time: "5 min"
 participants: "4-30"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con espacio para diálogo"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -132,19 +132,14 @@ category:
   - Consumo responsable
   - Residuos
 skills:
-  - Conciencia ambiental
-  - Pensamiento crítico
+  - Hábitos sostenibles
   - Autoconocimiento
-  - Comunicación
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Cuidá la Energía"
-duration: "1 semana + seguimiento"
+duration: "1 semana +"
+duration_detail: "1 semana + seguimiento"
 layout: "layouts/activity.njk"
 permalink: "/activities/cuida-la-energia/"
 description: "Seguimiento del consumo de energía en el hogar y desarrollo de estrategias para reducirlo a través de cambios de hábitos."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/cuida-la-energia.jpg"
 original: false
 Origin: "Insignia del Cambio Climático - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -111,30 +112,27 @@ complexity_execution: 3  # Requiere seguimiento
 complexity_organizer: 2  # Requiere coordinación
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A household energy audit with charts showing energy savings and tips dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, tracking energy usage and implementing energy-saving habits at home. Energy conservation environment. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Investigación
 category:
   - Energía
   - Hogar
   - Clima
 skills:
   - Observación
-  - Planificación y organización
+  - Hábitos sostenibles
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Sencillez y Austeridad
-  - Compromiso con la Naturaleza
+  - Responsabilidad y Compromiso
 scout_method:
-  - Aprender Haciendo
   - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========

@@ -20,7 +20,7 @@ source:
 image: "/imagenes/actividades/experimento-de-capas-de-suelo.jpg"
 original: false
 Origin: "Insignia de la Biodiversidad - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -47,7 +47,7 @@ responsible:
   - Docente o Scouter
 prep_time: "30 min"
 participants: "4-20"
-location: "Interior/Exterior"
+location: "Interior o exterior"
 space_required: "Jardín o espacio con macetas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -125,24 +125,20 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Experimento
-  - Indagación
 category:
   - Suelo
   - Agricultura
   - Biodiversidad
 skills:
   - Experimentación
-  - Observación
   - Pensamiento científico
+  - Observación
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
 scout_method:
   - Aprender Haciendo
-  - Progresión Personal
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

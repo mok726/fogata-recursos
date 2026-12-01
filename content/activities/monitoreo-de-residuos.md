@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Monitoreo de Mis Residuos"
-duration: "3 semanas (4 horas cada semana)"
+duration: "3 semanas"
+duration_detail: "3 semanas (4 horas cada semana)"
 layout: "layouts/activity.njk"
 permalink: "/activities/monitoreo-de-residuos/"
 description: "Los participantes registran y pesan sus residuos domésticos durante una semana, visitan una instalación de gestión de residuos y desarrollan ideas para reducir el desperdicio."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/monitoreo-de-residuos.jpg"
 original: false
 Origin: "Desafío Champions for Nature - OMMS"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +37,8 @@ tools:
 responsible:
   - Docente o Scouter
 prep_time: "1 hora (planificación)"
-participants: "Individual o familiar"
+participants: "1-6"
+participants_detail: "Individual o en familia"
 location: "Interior"
 space_required: "Hogar e instalación de residuos"
 
@@ -115,14 +117,14 @@ complexity_execution: 3
 complexity_organizer: 3
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Investigación"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth weighing and recording their household waste, visiting a waste management facility, discussing statistics and learning about waste handling. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, monitoring waste. Educational research scene. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
+  - Investigación
   - Visita / Charla
 category:
   - Residuos

@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Arte Solar"
-duration: "15 minutos - 1 hora"
+duration: "15 min a 1 h"
+duration_detail: "15 minutos - 1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/arte-solar/"
 description: "Enfoca la luz del Sol con una lupa sobre una tabla de madera para marcar dibujos y palabras, aprendiendo sobre la potencia de la energía solar."
@@ -20,7 +21,7 @@ source:
 image: "/imagenes/actividades/arte-solar.jpg"
 original: false
 Origin: "Scouts Go Solar - Manual de Energía Solar - Solafrica"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -45,6 +46,7 @@ responsible:
 prep_time: "15 min"
 participants: "4-20"
 location: "Exterior"
+momento: "día"
 space_required: "Espacio al aire libre con luz solar directa"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

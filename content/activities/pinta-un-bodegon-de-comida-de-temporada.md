@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/pinta-un-bodegon-de-comida-de-temporada.jpg"
 original: false
 Origin: "Insignia de la Nutrición - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -107,7 +107,7 @@ main_type: "Expresión artística"
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A colorful still life drawing of seasonal fruits and vegetables dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, drawing and creating. Seasonal eating and artistic creativity atmosphere. No text, no letters, no words. Wide shot."
 
 # ========== ESPACIO Y LOGÍSTICA ==========
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón para dibujar"
 prep_time: "15 min"
 participants: ""
@@ -119,7 +119,6 @@ accessibility: []
 
 activity_type:
   - Expresión artística
-  - Indagación
 
 category:
   - Frutas
@@ -128,17 +127,11 @@ category:
 
 skills:
   - Creatividad
-  - Observación
-  - Conciencia ambiental
 
 # ========== VALORES SCOUT Y MÉTODO SCOUT ==========
-scout_values:
-  - Compromiso con la Naturaleza
-  - Vida Sana y Bienestar
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
-  - Marco Simbólico
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # No hay competencias para castores

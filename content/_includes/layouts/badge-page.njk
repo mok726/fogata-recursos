@@ -126,7 +126,7 @@ collections.activities
 </a>
 
   {% if badge.hero_image %}
-    <div class="badge-hero-image">
+    <div class="badge-hero-image" style="--hero-img: url('{{ badge.hero_image | url }}');">
       <img
         src="{{ badge.hero_image | url }}"
         alt="{{ badge.name }}">
@@ -149,9 +149,9 @@ collections.activities
 
 </div>
     {% if badge.description %}
-      <p class="badge-tagline">
-        {{ badge.description }}
-      </p>
+      <div class="badge-tagline">
+        {{ badge.description | textoRico | safe }}
+      </div>
     {% endif %}
 
     <div class="badge-stats">
@@ -187,7 +187,7 @@ collections.activities
 
 <div class="badge-content-container">
 
-  <div class="badge-layout">
+  <div class="badge-layout{% if not (badge.documents and badge.documents.length) %} badge-layout--solo{% endif %}">
 
 
     <div class="badge-main">
@@ -209,9 +209,15 @@ collections.activities
               Sobre esta insignia
             </h3>
 
-            <p>
-              {{ badge.summary }}
-            </p>
+            <div class="badge-summary-text">
+              {{ badge.summary | textoRico | safe }}
+            </div>
+
+            {% if badge.yunga_url %}
+              <p class="badge-yunga-link">
+                <a href="{{ badge.yunga_url }}" target="_blank" rel="noopener">Ver esta insignia en el sitio de YUNGA <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+              </p>
+            {% endif %}
 
           </div>
 
@@ -236,9 +242,9 @@ collections.activities
           </div>
            {% if badge.requirements.summary %}
 
-             <p>
-               {{ badge.requirements.summary }}
-             </p>
+             <div class="badge-requirements-summary">
+               {{ badge.requirements.summary | textoRico | safe }}
+             </div>
 
            {% endif %}
 
@@ -254,21 +260,30 @@ collections.activities
                     ✓
                     </div>
 
-                    <div>
-                      {{ rule }}
+                    <div class="badge-rule-text">
+                      {{ rule | textoRico | safe }}
                     </div>
 
                   </div>
 
                 {% endfor %}
 
+                {# Insignias YUNGA ya publicadas: cómo pedir la insignia al terminar. #}
+                {% if badge.yunga_url and (badge.sections | length) %}
+                  <div class="badge-rule">
+                    <div class="badge-rule-icon">✓</div>
+                    <div class="badge-rule-text">Sacar fotos o grabar videos durante todo el proceso</div>
+                  </div>
+                  <div class="badge-rule">
+                    <div class="badge-rule-icon">✓</div>
+                    <div class="badge-rule-text">Al terminar, enviar un mail a <a href="mailto:yunga@fao.org">yunga@fao.org</a> o completar <a href="https://forms.cloud.microsoft/e/tz7eJR0QGU" target="_blank" rel="noopener">este formulario</a></div>
+                  </div>
+                {% endif %}
+
             </div>
 
           {% endif %}
         {% endif %}
-
-
-
 
         <!-- INICIO seccion colapsable del sitios web -->
 
@@ -305,6 +320,40 @@ collections.activities
 
         <!-- FIN seccion colapsable del sitios web -->
 
+        {# Fuentes y licencia: plegadas en la columna principal para no
+           alargar la barra lateral (la licencia tiene notas de permisos). #}
+        {% if badge.sources and badge.sources.length %}
+          {% set dtitle = "Fuentes" %}
+          {% set dicon = "link" %}
+          {% set dcount = badge.sources.length %}
+          {% set dtype = "info" %}
+          {% set dcontent %}
+            <ul>
+              {% for source in badge.sources %}
+                <li>{% if source.url %}<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.name }}</a>{% else %}{{ source.name }}{% endif %}</li>
+              {% endfor %}
+            </ul>
+          {% endset %}
+          {% include "components/disclosure.njk" %}
+        {% endif %}
+
+        {% if badge.license or badge.attribution %}
+          {% set dtitle = "Licencia" + ((": " + badge.license.type) if badge.license and badge.license.type else "") %}
+          {% set dicon = "license" %}
+          {% set dcount = none %}
+          {% set dtype = "neutral" %}
+          {% set dcontent %}
+            {% if badge.license %}
+              <p>Licencia: <a href="{{ badge.license.url }}" target="_blank" rel="noopener">{{ badge.license.type }}</a></p>
+              {% if badge.license.note %}<p class="license-note">{{ badge.license.note }}</p>{% endif %}
+            {% endif %}
+            {% if badge.attribution %}
+              <p>Atribución: {{ badge.attribution.organization }}{% if badge.attribution.year %} ({{ badge.attribution.year }}){% endif %}</p>
+            {% endif %}
+          {% endset %}
+          {% include "components/disclosure.njk" %}
+        {% endif %}
+
 
 
 
@@ -319,11 +368,11 @@ collections.activities
 
 <!-- Inicio del sidebar -->
 
+{% if badge.documents and badge.documents.length %}
 <aside class="badge-sidebar">
 
 <div class="badge-sidebar-card">
 
-{% if badge.documents and badge.documents.length %}
 <section class="sidebar-section">
 
 
@@ -343,9 +392,13 @@ collections.activities
         target="_blank"
         rel="noopener">
 
+        {% if doc.image %}
         <img
           src="{{ doc.image | url }}"
           alt="{{ doc.title_es or doc.title }}">
+        {% else %}
+        <span class="badge-resource-text">📄 {{ doc.title_es or doc.title }}</span>
+        {% endif %}
 
 <!--        <span>
           {{ doc.title_es or doc.title }}
@@ -356,77 +409,10 @@ collections.activities
 
 
 </section>
-{% endif %}
-
-
-
-{% if badge.sources and badge.sources.length %}
-<section class="sidebar-section">
-
-<h3 class="sidebar-title">
-
-  <span class="sidebar-icon">
-    🔗
-  </span>
-
-  Fuentes
-
-</h3>
-  <ul>
-
-    {% for source in badge.sources %}
-      <li>
-        <a          href="{{ source.url }}"          target="_blank"          rel="noopener">
-          {{ source.name }}
-        </a>
-      </li>
-    {% endfor %}
-  </ul>
-
-</section>
-{% endif %}
-
-{% if badge.license or badge.attribution %}
-<section class="sidebar-section">
-<h3 class="sidebar-title">
-
-  <span class="sidebar-icon">
-    ⚖
-  </span>
-
-  Licencia
-
-</h3>
-  {% if badge.license %}
-    <p>
-      Licencia:
-      <a
-        href="{{ badge.license.url }}"
-        target="_blank"
-        rel="noopener">
-        {{ badge.license.type }}
-      </a>
-    </p>
-    {% if badge.license.note %}
-      <p class="license-note">{{ badge.license.note }}</p>
-    {% endif %}
-  {% endif %}
-
-  {% if badge.attribution %}
-    <p>
-      Attribution:
-      {{ badge.attribution.organization }}
-      {% if badge.attribution.year %}
-        ({{ badge.attribution.year }})
-      {% endif %}
-    </p>
-  {% endif %}
-
-</section>
-{% endif %}
 
 </div>
 </aside>
+{% endif %}
 
 <!-- fin del Sidebar -->
 
@@ -618,18 +604,15 @@ collections.activities
             <div class="badge-section-description-row">
               {% if section.description %}
 
-                {{ section.description | safe }}
+                {{ section.description | textoRico | safe }}
 
               {% endif %}
             </div>
 
         </div>
           <div class="badge-section-count">
-
-
-            {{ badgeView.sections[sectionId].count }}
-            actividades
-
+            <span>{{ badgeView.sections[sectionId].count }}</span>
+            <small>{{ "actividad" if badgeView.sections[sectionId].count == 1 else "actividades" }}</small>
           </div>
 
 

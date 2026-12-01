@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/aguas-en-literatura.jpg"
 original: false
 Origin: "Insignia del Agua - FAO"
-version: "0.99"
+version: "DRAFT"
 
 branch:
   - Naturaleza
@@ -91,11 +91,11 @@ active_component: 1  # Actividad de lectura
 complexity_execution: 2  # Sencilla de ejecutar
 complexity_organizer: 1  # Sin preparación
 
-main_type: "Reflexión"
+main_type: "Narración"
 
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A child reading a novel where water is an important feature, with illustrations of rivers or lakes from the story dominates the composition, filling most of the image. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic uniforms in background, seen from distance, positioned on right side, writing a book review. Literary exploration and reflection atmosphere. No text, no letters, no words. Wide shot."
 
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Biblioteca o salón de lectura"
 prep_time: "10 min"
 participants: "4-15"
@@ -104,9 +104,7 @@ accessibility: []
 
 
 activity_type:
-  - Reflexión
-  - Indagación
-  - Expresión artística
+  - Narración
 
 category:
   - Agua
@@ -115,15 +113,10 @@ category:
 
 skills:
   - Comunicación
-  - Pensamiento crítico
 
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Superación Personal y Perseverancia
+scout_values: []
 
-scout_method:
-  - Aprender Haciendo
-  - Progresión Personal
+scout_method: []
 
 rama_castores: []
 

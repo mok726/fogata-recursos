@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Día Mundial del Agua"
-duration: "40 minutos + 1 hora (más el evento, si lo organizan)"
+duration: "1 h 40 min +"
+duration_detail: "40 minutos + 1 hora (más el evento, si lo organizan)"
 layout: "layouts/activity.njk"
 permalink: "/activities/dia-mundial-del-agua/"
 description: "Organicen la celebración del Día Mundial del Agua (22 de marzo) en la escuela o el grupo."
@@ -17,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +42,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "6-30"
-location: "Interior y exterior"
+location: "Interior o exterior"
 space_required: "Escuela o lugar de reunión"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -106,28 +107,25 @@ complexity_execution: 2
 complexity_organizer: 3
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Servicio"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. A festive school courtyard decorated with blue banners and water drop shapes for a water celebration dominates the composition. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, organizing activities. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Servicio
+  - Campaña
 category:
   - Agua
   - Ciudadanía
 skills:
-  - Planificación y organización
   - Comunicación
+  - Planificación y organización
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []

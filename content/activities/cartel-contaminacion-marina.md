@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Confeccionar un Cartel sobre Contaminación Marina"
-duration: "20 minutos (más investigación previa)"
+duration: "20 min +"
+duration_detail: "20 minutos (más investigación previa)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cartel-contaminacion-marina/"
 description: "Los jóvenes investigan la contaminación por plásticos en los océanos y diseñan carteles para concienciar sobre este problema, desarrollando su creatividad y habilidades de comunicación ambiental."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/cartel-contaminacion-marina.jpg"
 original: false
 Origin: "Tide Turners Plastic Challenge - WSB/UNEP"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -39,7 +40,7 @@ responsible:
   - Docente o Scouter
 prep_time: "15 min"
 participants: "5-25"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas para trabajar"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -121,31 +122,28 @@ complexity_execution: 2  # Sencilla
 complexity_organizer: 2  # Preparación básica
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Expresión artística"
+main_type: "Campaña"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Youth creating posters about plastic pollution in the ocean, drawing marine life affected by plastic, educational environmental art activity. Left side contains open negative space reserved for website interface elements. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Expresión artística
+  - Campaña
+  - Investigación
 category:
   - Contaminación marina
   - Plásticos
   - Comunicación
 skills:
-  - Creatividad
   - Comunicación
-  - Pensamiento crítico
+  - Creatividad
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
   - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Involucramiento Comunitario
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 rama_castores: []  # SIEMPRE vacío, NO tiene competencias

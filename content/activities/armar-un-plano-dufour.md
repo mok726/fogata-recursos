@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Armar un Plano Dufour"
-duration: "Media jornada a una jornada"
+duration: "4 a 8 h"
+duration_detail: "Media jornada a una jornada"
 layout: "layouts/activity.njk"
 permalink: "/activities/armar-un-plano-dufour/"
 description: "Recorré una ruta, anotá cada cruce y referencia del terreno, y dibujá el plano Dufour para que otra patrulla o la Unidad Scout lo siga."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,8 +37,9 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Elegir la ruta en el mapa"
-participants: "Equipos de 2 a 4"
-location: "Exterior e interior"
+participants: "4-30"
+participants_detail: "En equipos de 2 a 4"
+location: "Interior y exterior"
 space_required: "Ruta con cruces de caminos"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========

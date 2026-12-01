@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "El Agua Subterránea"
-duration: "1 hora 40 minutos (dos sesiones de 50 min)"
+duration: "1 h 40 min"
+duration_detail: "1 hora 40 minutos (dos sesiones de 50 min)"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-agua-subterranea/"
 description: "Los participantes leen una historia de detectives sobre la calidad del agua subterránea y aprenden sobre la importancia de monitorear los cuerpos de agua para proteger los hábitats acuáticos."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/el-agua-subterranea.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "10 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -116,32 +117,24 @@ complexity_execution: 2  # Lectura y dibujo
 complexity_organizer: 2  # Preparación simple
 
 # ========== TIPO PRINCIPAL ==========
-main_type: "Indagación"
+main_type: "Narración"
 
 # ========== IMAGEN PROMPT ==========
 image_prompt: "Ultra-wide cinematic website hero banner, professional educational website header, wide storytelling composition. Children reading a detective story about water quality and drawing scenes from the story, learning about aquatic habitats and water monitoring. Educational reading activity. Left side contains open negative space reserved for website interface elements. Argentine scouts wearing authentic Scout Association of Argentina uniforms in the background, seen from a distance, positioned on the right side, reading and drawing. No text, no letters, no words. Wide shot."
 
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
-  - Indagación
-  - Reflexión
+  - Narración
 category:
   - Calidad del agua
   - Literatura
   - Educación
 skills:
-  - Comunicación
-  - Pensamiento crítico
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
-scout_values:
-  - Curiosidad y Deseo de Aprender
-  - Compromiso con la Naturaleza
-  - Responsabilidad y Compromiso
-scout_method:
-  - Aprender Haciendo
-  - Marco Simbólico
+scout_values: []
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,

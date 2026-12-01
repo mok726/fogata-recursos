@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Cine Debate: Bwana"
-duration: "2 horas (90 min de película y 30 de charla)"
+duration: "2 h"
+duration_detail: "2 horas (90 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-bwana/"
 description: "Cine-debate con «Bwana» (España, 1996) sobre el racismo y el rechazo a las personas migrantes, y cómo aparece incluso en quienes dicen no ser racistas."
@@ -16,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "0.99"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -34,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Ver la película antes"
-participants: "Toda la unidad"
+participants: "6-30"
+participants_detail: "Toda la Unidad"
 location: "Interior"
 space_required: "Lugar cómodo para proyectar"
 

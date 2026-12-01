@@ -1,7 +1,8 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Juego ¿A Dónde Va el Agua?"
-duration: "1 hora (40 min preparación + 20 min juego)"
+duration: "1 h"
+duration_detail: "1 hora (40 min preparación + 20 min juego)"
 layout: "layouts/activity.njk"
 permalink: "/activities/juego-a-donde-va-el-agua/"
 description: "Los participantes crean y juegan un juego de mesa para aprender cómo las acciones cotidianas pueden ayudar o dañar un cuerpo de agua."
@@ -18,7 +19,7 @@ source:
 image: "/imagenes/actividades/juego-a-donde-va-el-agua.jpg"
 original: false
 Origin: "Water Challenge Badge - FAO"
-version: "0.99"
+version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -43,7 +44,7 @@ responsible:
   - Docente o Scouter
 prep_time: "40 min"
 participants: "4-20"
-location: "Interior"
+location: "Interior o exterior"
 space_required: "Salón con mesas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
@@ -124,24 +125,18 @@ image_prompt: "Ultra-wide cinematic website hero banner, professional educationa
 # ========== CLASIFICACIONES ADICIONALES ==========
 activity_type:
   - Juego
-  - Dinámica de grupos
+  - Taller / Construcción
 category:
   - Contaminación
   - Agua
   - Educación
 skills:
-  - Trabajo en equipo
-  - Resolución de problemas
   - Conciencia ambiental
 
 # ========== VALORES SCOUT ==========
 scout_values:
-  - Responsabilidad y Compromiso
   - Compromiso con la Naturaleza
-  - Solidaridad y Servicio
-scout_method:
-  - Aprender Haciendo
-  - Sistema de Equipos
+scout_method: []
 
 # ========== COMPETENCIAS POR RAMA ==========
 # Nota: Se incluyen competencias para TODAS las ramas,
