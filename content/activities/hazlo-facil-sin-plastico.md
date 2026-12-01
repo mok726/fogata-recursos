@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/hazlo-facil-sin-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -40,7 +40,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "30 min"
-participants: "Individual o familiar"
+participants: "1-6"
+participants_detail: "Individual o en familia"
 location: "Interior"
 space_required: "Hogar"
 

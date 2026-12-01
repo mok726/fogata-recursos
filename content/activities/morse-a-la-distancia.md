@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -38,7 +38,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "15 min"
-participants: "6-30, en equipos de 4 a 6"
+participants: "6-30"
+participants_detail: "En equipos de 4 a 6"
 location: "Exterior"
 momento: "día o noche"
 space_required: "Un terreno con buena vista de punta a punta, de 50 a 200 m"

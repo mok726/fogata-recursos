@@ -37,7 +37,8 @@ tools: []
 responsible:
   - Scouter
 prep_time: "15 min"
-participants: "6-30, en parejas"
+participants: "6-30"
+participants_detail: "En parejas"
 location: "Interior o exterior"
 space_required: "Un lugar donde las parejas puedan hablar sin taparse"
 

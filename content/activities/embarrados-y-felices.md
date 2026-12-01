@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -42,7 +42,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "2 horas"
-participants: "Todo el Grupo, en dos grupos de edad"
+participants: "10-100"
+participants_detail: "Todo el Grupo, en dos grupos de edad"
 location: "Exterior"
 space_required: "Campo amplio con agua cerca"
 

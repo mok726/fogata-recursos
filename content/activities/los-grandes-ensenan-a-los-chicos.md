@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -35,7 +35,8 @@ tools: []
 responsible:
   - Docente o Scouter
 prep_time: "Una reunión"
-participants: "Equipo de 4-10 + Manada o Colonia"
+participants: "10-40"
+participants_detail: "Un equipo de 4 a 10, más la Manada o la Colonia"
 location: "Exterior"
 space_required: "Patio del local o espacio cerrado al tránsito"
 
