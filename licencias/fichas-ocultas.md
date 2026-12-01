@@ -12,7 +12,18 @@ En el front matter:
 estado: oculta
 ```
 
-Sin el campo (o con `estado: publicada`) la ficha se publica normalmente.
+Opcional, el motivo del estado (se muestra en el aviso de la ficha y en
+/pendientes/). Sirve también para fichas publicadas: en ese caso la nota
+sólo aparece en /pendientes/, no en la ficha.
+
+```yaml
+motivo_estado: "Pendiente de aprobación de FAO"
+```
+
+Si no hay motivo y la ficha tiene `license.pending`, el aviso dice que
+espera el permiso del titular.
+
+Sin `estado` (o con `estado: publicada`) la ficha se publica normalmente.
 
 ## Qué pasa con una ficha oculta
 
@@ -27,8 +38,7 @@ Sin el campo (o con `estado: publicada`) la ficha se publica normalmente.
   no cambia entre builds. La dirección `/activities/<slug>/` no existe.
 - Muestra arriba un aviso rojo «No publicada · Ficha en revisión» y una
   cinta fija «No publicada»; el título de la pestaña empieza con
-  «[NO PUBLICADA]». Si tiene `license.pending`, el aviso dice que espera
-  el permiso del titular.
+  «[NO PUBLICADA]». Debajo va el motivo (`motivo_estado`).
 - Se suma al número de «en espera de permiso» de /colaborar/.
 
 ## Dónde están los enlaces
@@ -50,6 +60,6 @@ el front matter.
 
 ## Para publicarla
 
-Borrar `estado: oculta` (o cambiarlo a `publicada`), subir `version` según
+Borrar `estado: oculta` y `motivo_estado`, subir `version` según
 la regla de siempre y mergear. Pasa a `/activities/<slug>/` y aparece en
 todo el sitio.
