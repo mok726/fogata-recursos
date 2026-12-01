@@ -44,8 +44,8 @@
     No publicada · Ficha en revisión
   </p>
   <p><strong>Esta actividad NO forma parte del sitio.</strong> No aparece en los listados, las insignias ni el buscador, y los buscadores de internet no la indexan. Sólo se puede ver con este enlace directo.</p>
-  {% if motivo_oculta %}
-  <p><strong>Motivo:</strong> {{ motivo_oculta }}</p>
+  {% if motivo_estado %}
+  <p><strong>Motivo:</strong> {{ motivo_estado }}</p>
   {% elif license and license.pending %}
   <p><strong>Motivo:</strong> esperando el permiso del titular de los derechos para publicarla.</p>
   {% endif %}
