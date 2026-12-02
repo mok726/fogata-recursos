@@ -12,13 +12,14 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «La alternativa del juego I» (APDH, 1989) y textos de la Asociación educativa PETRA, J. P. Lederach y J. M. Muller"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
-permiso_opcional:
+version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la APDH y la Asociación educativa PETRA"
+titular_pendiente:
   - apdh
   - petra
 
@@ -80,11 +81,13 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «La alternativa del juego I» (APDH, 1989) y textos de la Asociación educativa PETRA, J. P. Lederach y J. M. Muller; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (las imágenes y los textos teóricos del original (Galtung, Muller, Lederach)) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
-  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Material de terceros – Permiso pendiente"
+  url: ""
+  image: ""
+  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «La alternativa del juego I» (APDH, 1989) y textos de la Asociación educativa PETRA, J. P. Lederach y J. M. Muller. La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
+  pending: "Pedir permiso a la APDH y a la Asociación educativa PETRA. Las 7 imágenes del original no están en el texto: hay que conseguirlas o reemplazarlas."
+  status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -161,7 +164,7 @@ Una dinámica para aclarar los conceptos básicos de la noviolencia ante los con
 
 ## Texto original de la actividad
 
-Esta ficha es una versión escrita con nuestras palabras de la ficha de ASDE, que se basa en material de Asociación Pro Derechos Humanos de España (APDH) (ver fuentes). La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
+Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Asociación Pro Derechos Humanos de España (APDH) y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 
 ---
 **Citación requerida:**

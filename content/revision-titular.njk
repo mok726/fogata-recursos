@@ -70,21 +70,21 @@ styles:
   {% set opc = titular.opcionales %}
   {% if opc.length %}
   <section class="rev-opcionales">
-    <h2 class="rev-fichas-titulo">Fichas publicadas que usan su material</h2>
+    <h2 class="rev-fichas-titulo">Fichas publicadas que sólo mencionan su material</h2>
     <p>
-      {{ "Esta ficha ya está publicada" if opc.length == 1 else "Estas " + opc.length + " fichas ya están publicadas" }}:
-      la actividad es de otro autor, que la publicó con una licencia libre, y
-      su material (un cuento, una película, la obra en la que se basa) se cita
-      y se enlaza, pero no se reproduce. Con su autorización podría
-      incluirlo directamente en la ficha, para que los educadores lo tengan a mano.
+      {{ "Esta ficha ya está publicada, pero no usa" if opc.length == 1 else "Estas " + opc.length + " fichas ya están publicadas, pero no usan" }}
+      su material: la actividad es de otro autor, que la publicó con una licencia libre,
+      y su obra sólo se menciona, se referencia o se enlaza, sin reproducirla.
+      No hace falta su autorización para estas fichas. Si quisiera dármela,
+      podría incluir su material directamente para que los educadores lo tengan a mano.
     </p>
     {% if titular.idioma == "en" %}
     <p lang="en" class="rev-en">
-      {{ "This activity sheet is" if opc.length == 1 else "These " + opc.length + " activity sheets are" }} already published:
-      the activity belongs to another author, who released it under an open license,
-      and your material (a story, a film, the work it is based on) is credited and linked
-      but not reproduced. With your permission I could include it directly in the sheet,
-      so that leaders have it at hand.
+      {{ "This activity sheet is" if opc.length == 1 else "These " + opc.length + " activity sheets are" }} already published,
+      but they do not use your material: the activity belongs to another author, who released it
+      under an open license, and your work is only mentioned, referenced or linked, not reproduced.
+      Your permission is not needed for them. If you wish to grant it, I could include your
+      material directly so that leaders have it at hand.
     </p>
     {% endif %}
     <ol class="rev-lista">

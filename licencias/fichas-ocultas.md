@@ -97,7 +97,7 @@ permiso_opcional:
 ```
 
   Esas fichas aparecen en la página del titular, en una sección aparte
-  («Fichas publicadas que usan su material»), y /pendientes/ las cuenta
+  («Fichas publicadas que sólo mencionan su material»: aclara que no lo usan, sólo lo referencian o enlazan), y /pendientes/ las cuenta
   como «publicadas (permiso opcional)».
 
 ## Contador en las insignias

@@ -12,13 +12,14 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Educar para la paz. Una propuesta posible», de Rafael Grasa y Paco Cascón (Seminario de Educación para la Paz de la APDH, 1994)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
-permiso_opcional:
+version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de la APDH / Paco Cascón"
+titular_pendiente:
   - apdh
 
 # ========== CLASIFICACIÓN ==========
@@ -80,11 +81,13 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Educar para la paz. Una propuesta posible», de Rafael Grasa y Paco Cascón (Seminario de Educación para la Paz de la APDH, 1994); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
-  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Material de terceros – Permiso pendiente"
+  url: ""
+  image: ""
+  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Educar para la paz. Una propuesta posible», de Rafael Grasa y Paco Cascón (Seminario de Educación para la Paz de la APDH, 1994). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
+  pending: "Pedir permiso a la APDH / Paco Cascón por el método de los siete pasos."
+  status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -172,7 +175,7 @@ Elijan un problema real: algo que pase en el clan, el grupo o la familia.
 
 ## Texto original de la actividad
 
-Esta ficha es una versión escrita con nuestras palabras de la ficha de ASDE, que se basa en material de Rafael Grasa y Paco Cascón (ver fuentes). La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
+Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Rafael Grasa y Paco Cascón y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 
 ---
 **Citación requerida:**

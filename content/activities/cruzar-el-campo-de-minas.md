@@ -12,13 +12,14 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en un curso de habilidades directivas y trabajo en equipo que Danone dictó para la Universitat Politècnica de Catalunya (UPC)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
-permiso_opcional:
+version: "DRAFT"
+estado: oculta
+motivo_estado: "Pendiente de permiso de Danone / UPC"
+titular_pendiente:
   - danone-upc
 
 # ========== CLASIFICACIÓN ==========
@@ -78,11 +79,13 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Creative Commons BY-NC-SA 4.0"
-  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
-  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de un curso de habilidades directivas y trabajo en equipo que Danone dictó para la Universitat Politècnica de Catalunya (UPC); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
-  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
+  name: "Material de terceros – Permiso pendiente"
+  url: ""
+  image: ""
+  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente un curso de habilidades directivas y trabajo en equipo que Danone dictó para la Universitat Politècnica de Catalunya (UPC). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
+  pending: "Pedir permiso (o confirmar que es un juego de dominio común) a Danone / UPC."
+  status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -168,7 +171,7 @@ Para sumar presión, agregá un tiempo límite.
 
 ## Texto original de la actividad
 
-Esta ficha es una versión escrita con nuestras palabras de la ficha de ASDE, que se basa en material de Danone / Universitat Politècnica de Catalunya (ver fuentes). La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
+Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Danone / Universitat Politècnica de Catalunya y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 
 ---
 **Citación requerida:**
