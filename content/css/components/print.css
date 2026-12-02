@@ -283,6 +283,15 @@ body {
     border-left: 4px solid var(--pf-fuego);
 }
 
+.pf-material-apoyo a {
+    color: var(--pf-bosque);
+    font-weight: 600;
+}
+
+.pf-material-apoyo small {
+    color: var(--pf-gris);
+}
+
 /* Listas largas de materiales en dos columnas */
 .pf-materiales ul {
     columns: 2;

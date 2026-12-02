@@ -1,0 +1,227 @@
+---
+permalink: /mi-mochila/imprimir/
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="es">
+{# Kit completo para imprimir: la hoja de Mi Mochila (lista + notas) y,
+   detrás, la versión imprimible de cada ficha guardada y los textos de
+   material de apoyo que usan. Todo se arma en el navegador con los
+   datos del almacenamiento local: la página no tiene datos propios. #}
+<head>
+  <meta charset="utf-8">
+  <script>
+  (function () {
+    var m = new URLSearchParams(location.search).get('modo');
+    if (m === 'docente' || m === 'scout') document.documentElement.setAttribute('data-modo', m);
+  })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kit para imprimir · Mi Mochila · {{ site.name }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700&family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/css/components/print.css' | url }}?v={{ buildDate.getTime() }}">
+  <link rel="stylesheet" href="{{ '/css/components/print-kit.css' | url }}?v={{ buildDate.getTime() }}">
+</head>
+<body>
+
+<div class="kit-barra" role="region" aria-label="Opciones del kit">
+  <a href="{{ '/mi-mochila/' | url }}" class="kit-volver">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver a Mi Mochila
+  </a>
+  <p class="kit-estado" id="kit-estado" aria-live="polite">Armando el kit…</p>
+  <button type="button" class="kit-imprimir" id="kit-imprimir" disabled>
+    <span class="material-symbols-outlined" aria-hidden="true">print</span> Imprimir el kit
+  </button>
+</div>
+
+<noscript><p class="kit-noscript">El kit se arma con JavaScript a partir de tu mochila. Sin JavaScript podés imprimir cada ficha desde su botón «Versión imprimible».</p></noscript>
+
+<div id="kit"></div>
+
+<template id="kit-portada">
+  <table class="print-document kit-portada">
+    <thead><tr><td>
+      <header class="print-header">
+        <div class="ph-marca">
+          <img src="{{ '/imagenes/favicon.png' | url }}" class="ph-logo" alt="">
+          <span>{{ site.name }}</span>
+        </div>
+        <div class="ph-ficha"><span>Mi Mochila</span></div>
+      </header>
+    </td></tr></thead>
+    <tbody><tr><td>
+      <main class="print-main">
+        <section class="pf-titulo">
+          <h1>Plan de la reunión</h1>
+          <p class="pf-bajada kit-resumen"></p>
+        </section>
+        <ol class="kit-lista"></ol>
+        <section class="pf-caja kit-notas">
+          <h2 class="pf-caja-tit"><span class="material-symbols-outlined" aria-hidden="true">edit_note</span> Notas</h2>
+          <div class="kit-notas-texto"></div>
+        </section>
+        <p class="pf-impreso">Impreso el <span class="kit-fecha"></span> desde {{ site.url }}{{ '/mi-mochila/' | url }}</p>
+      </main>
+    </td></tr></tbody>
+  </table>
+</template>
+
+<template id="kit-material">
+  <table class="print-document kit-hoja kit-material">
+    <thead><tr><td>
+      <header class="print-header">
+        <div class="ph-marca">
+          <img src="{{ '/imagenes/favicon.png' | url }}" class="ph-logo" alt="">
+          <span>{{ site.name }}</span>
+        </div>
+        <div class="ph-ficha"><span>Material de apoyo</span></div>
+      </header>
+    </td></tr></thead>
+    <tbody><tr><td><main class="print-main kit-material-cuerpo"></main></td></tr></tbody>
+  </table>
+</template>
+
+<script>
+(function () {
+  var SITIO = {{ site.url | dump | safe }};
+  var kit = document.getElementById("kit");
+  var estado = document.getElementById("kit-estado");
+  var imprimir = document.getElementById("kit-imprimir");
+  var hoy = new Date().toLocaleDateString("es-AR");
+
+  function leer(clave, def) {
+    try { return localStorage.getItem(clave) || def; } catch (e) { return def; }
+  }
+  var items;
+  try { items = JSON.parse(leer("fogata-mochila", "[]")); } catch (e) { items = []; }
+  if (!Array.isArray(items)) items = [];
+  items = items.filter(function (x) { return x && x.url; });
+
+  imprimir.addEventListener("click", function () { window.print(); });
+
+  if (!items.length) {
+    estado.textContent = "Tu mochila está vacía: no hay nada para imprimir.";
+    return;
+  }
+
+  // ---------- Portada: la hoja de Mi Mochila ----------
+  var portada = document.getElementById("kit-portada").content.cloneNode(true);
+  var ol = portada.querySelector(".kit-lista");
+  items.forEach(function (it) {
+    var li = document.createElement("li");
+    var t = document.createElement("strong");
+    t.textContent = it.titulo || it.url;
+    li.append(t);
+    var meta = [it.tipo, it.dur].filter(Boolean).join(" · ");
+    if (meta) {
+      var m = document.createElement("span");
+      m.className = "kit-meta";
+      m.textContent = meta;
+      li.append(m);
+    }
+    ol.append(li);
+  });
+  portada.querySelector(".kit-resumen").textContent =
+    items.length + (items.length === 1 ? " actividad" : " actividades") +
+    ". Detrás de esta hoja va cada ficha completa y, al final, los textos de material de apoyo que usan.";
+  var notas = leer("fogata-mochila-notas", "").trim();
+  if (notas) portada.querySelector(".kit-notas-texto").textContent = notas;
+  else portada.querySelector(".kit-notas").classList.add("kit-notas-vacia");
+  portada.querySelector(".kit-fecha").textContent = hoy;
+  kit.append(portada);
+
+  // ---------- Fichas y material ----------
+  function traer(url) {
+    return fetch(url, { credentials: "same-origin" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (html) {
+      return new DOMParser().parseFromString(html, "text/html");
+    });
+  }
+
+  function sinBarra(u) { return u.replace(/\/?$/, "/"); }
+
+  function hojaError(texto, url) {
+    var d = document.createElement("section");
+    d.className = "kit-hoja kit-error";
+    var p = document.createElement("p");
+    p.textContent = texto + " ";
+    var a = document.createElement("a");
+    a.href = url;
+    a.textContent = SITIO + url;
+    p.append(a);
+    d.append(p);
+    return d;
+  }
+
+  var hechas = 0;
+  function avance() {
+    hechas++;
+    estado.textContent = "Cargando fichas: " + hechas + " de " + items.length + "…";
+  }
+
+  var materiales = [];
+  var fichas = items.map(function (it) {
+    return traer(sinBarra(it.url) + "print/").then(function (doc) {
+      var hoja = doc.querySelector(".print-document");
+      if (!hoja) throw new Error("sin ficha");
+      doc.querySelectorAll("a[data-material]").forEach(function (a) {
+        var u = a.getAttribute("href");
+        if (materiales.indexOf(u) < 0) materiales.push(u);
+      });
+      hoja.classList.add("kit-hoja");
+      hoja.querySelectorAll("[id]").forEach(function (el) { el.removeAttribute("id"); });
+      hoja.querySelectorAll(".pf-impreso span").forEach(function (s) { s.textContent = hoy; });
+      avance();
+      return document.importNode(hoja, true);
+    }).catch(function () {
+      avance();
+      return hojaError("No se pudo cargar «" + (it.titulo || it.url) + "». Imprimila desde", it.url);
+    });
+  });
+
+  Promise.all(fichas).then(function (hojas) {
+    hojas.forEach(function (h) { kit.append(h); });
+    if (!materiales.length) return [];
+    estado.textContent = "Cargando material de apoyo…";
+    return Promise.all(materiales.map(function (u) {
+      return traer(u).then(function (doc) {
+        var pag = doc.querySelector(".material-page");
+        if (!pag) throw new Error("sin material");
+        var hoja = document.getElementById("kit-material").content.cloneNode(true);
+        var cuerpo = hoja.querySelector(".kit-material-cuerpo");
+        [".material-header", ".material-nota", ".material-texto", ".material-fuente"].forEach(function (sel) {
+          var el = pag.querySelector(sel);
+          if (el) cuerpo.append(document.importNode(el, true));
+        });
+        cuerpo.querySelectorAll(".material-imprimir, script").forEach(function (el) { el.remove(); });
+        return hoja;
+      }).catch(function () {
+        return hojaError("No se pudo cargar este material de apoyo. Está en", u);
+      });
+    }));
+  }).then(function (hojas) {
+    hojas.forEach(function (h) { kit.append(h); });
+    // Que las imágenes (QR, insignias, ODS) estén listas antes de imprimir.
+    var imgs = Array.prototype.slice.call(kit.querySelectorAll("img"));
+    return Promise.all(imgs.map(function (img) {
+      if (img.complete) return null;
+      img.loading = "eager";
+      return new Promise(function (ok) { img.onload = img.onerror = ok; });
+    }));
+  }).then(function () {
+    var n = items.length, m = materiales.length;
+    estado.textContent = "Listo: la hoja de la mochila, " + n + (n === 1 ? " ficha" : " fichas") +
+      (m ? " y " + m + (m === 1 ? " texto" : " textos") + " de material de apoyo." : ".");
+    imprimir.disabled = false;
+    if (!/[?&]sinimprimir\b/.test(location.search)) setTimeout(function () { window.print(); }, 300);
+  });
+})();
+</script>
+
+</body>
+</html>

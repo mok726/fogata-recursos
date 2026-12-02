@@ -6,6 +6,7 @@ permalink: /linea-de-tiempo/
 styles:
   - /css/linea-de-tiempo.css
   - /css/historia-nav.css
+ir_al_final: true
 ---
 {% set iconos = {
   inicio: "local_fire_department",
@@ -28,16 +29,16 @@ styles:
       <a href="{{ '/historia-del-proyecto/' | url }}"><span class="material-symbols-outlined" aria-hidden="true">auto_stories</span>Relato</a>
       <a href="{{ '/linea-de-tiempo/' | url }}" aria-current="page"><span class="material-symbols-outlined" aria-hidden="true">timeline</span>Línea de tiempo</a>
     </nav>
-    <p>Los hitos del proyecto, del más viejo al más nuevo. Las insignias nuevas, las tandas grandes de fichas y las cantidades redondas se suman solas cada vez que se actualiza el sitio. Las fechas anteriores a mayo de 2026 son aproximadas.</p>
+    <p>Los hitos del proyecto, del más nuevo al más viejo. Las insignias nuevas, las tandas grandes de fichas y las cantidades redondas se suman solas cada vez que se actualiza el sitio. Las fechas anteriores a mayo de 2026 son aproximadas.</p>
     <p class="ldt-hoy">Hoy: <strong>{{ collections.activities | length }}</strong> fichas publicadas en <strong>{{ badges | length }}</strong> insignias.</p>
     <p class="ldt-leyenda"><span class="ldt-chip">Hito</span> <span class="ldt-chip ldt-chip-auto">Automático</span> <span class="ldt-chip ldt-chip-marca">Logro</span> <span class="ldt-chip ldt-chip-permiso">Permiso</span></p>
   </header>
 
-  {% for grupo in lineaDeTiempoGrupos %}
+  {% for grupo in lineaDeTiempoGrupos | reverse %}
   <section class="ldt-anio" id="anio-{{ grupo.anio | slugify }}">
     <h2 class="ldt-anio-titulo">{{ grupo.anio }}</h2>
     <ol class="ldt-lista">
-      {% for h in grupo.hitos %}
+      {% for h in grupo.hitos | reverse %}
       <li class="ldt-hito ldt-{{ h.tipo }}{% if h.auto %} ldt-auto{% endif %}">
         <span class="ldt-icono material-symbols-outlined" aria-hidden="true">{{ iconos[h.tipo] or "flag" }}</span>
         <div class="ldt-cuerpo">

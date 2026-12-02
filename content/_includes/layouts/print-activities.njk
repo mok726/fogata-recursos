@@ -162,6 +162,20 @@
   </section>
   {% endif %}
 
+  {# Material de apoyo (textos de /material/). El kit de Mi Mochila
+     usa los enlaces con data-material para sumar esos textos. #}
+  {% if (d.material_apoyo | default([])) | length %}
+  <section class="pf-caja pf-materiales pf-material-apoyo">
+    <h2 class="pf-caja-tit"><span class="material-symbols-outlined" aria-hidden="true">auto_stories</span> Material de apoyo</h2>
+    <ul>
+    {% for mslug in d.material_apoyo %}
+      {% set m = collections.material | selectattr('fileSlug', 'equalto', mslug) | first %}
+      {% if m %}<li><a href="{{ m.url | url }}" data-material>{{ m.data.title }}</a> <small>({{ site.url }}{{ m.url | url }})</small></li>{% endif %}
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   {# ---------- Desarrollo ---------- #}
   <section class="print-content">
     {% set sections = activity.templateContent | splitBySections %}

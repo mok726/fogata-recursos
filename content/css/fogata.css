@@ -109,6 +109,36 @@ body > footer {
 .volver-arriba .material-symbols-outlined { font-size: 1.6rem; }
 @media print { .volver-arriba { display: none; } }
 
+/* Ir al final: mismo estilo que «volver arriba», un escalón más arriba
+   para que los dos convivan cuando se ven a la vez. */
+.ir-al-final {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 52px);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: var(--fogata-forest);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+  opacity: .85;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.ir-al-final:hover,
+.ir-al-final:focus-visible { opacity: 1; background: var(--fogata-fire-dark); color: #fff; }
+.ir-al-final:focus-visible { outline: 3px solid var(--fogata-fire); outline-offset: 2px; }
+.ir-al-final[hidden] { display: none; }
+/* Si «volver arriba» no se ve, baja a su lugar. */
+body:has(.volver-arriba[hidden]) .ir-al-final { bottom: max(1rem, env(safe-area-inset-bottom)); }
+.ir-al-final .material-symbols-outlined { font-size: 1.6rem; }
+@media print { .ir-al-final { display: none; } }
+
 /* ---------- VISTA DOCENTE / SCOUT (?modo=) ---------- */
 html[data-modo="docente"] [data-modo-scout],
 html[data-modo="scout"] [data-modo-docente] { display: none !important; }

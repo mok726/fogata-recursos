@@ -574,8 +574,9 @@ collections.activities
       </small>
 
       {% if ocultasEnEspera %}
-      <small class="activities-intro-espera">
-        y {{ ocultasEnEspera }} {{ "oculta, pendiente" if ocultasEnEspera == 1 else "ocultas, pendientes" }} de autorización
+      <small class="activities-intro-espera" title="Actividades ya preparadas que todavía no se publican porque esperan la autorización de quien tiene los derechos">
+        <span class="material-symbols-outlined" aria-hidden="true">lock</span>
+        +{{ ocultasEnEspera }} {{ "oculta" if ocultasEnEspera == 1 else "ocultas" }}<span class="visually-hidden">, {{ "pendiente" if ocultasEnEspera == 1 else "pendientes" }} de autorización</span>
       </small>
       {% endif %}
 

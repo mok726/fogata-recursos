@@ -18,7 +18,7 @@ styles:
       <span class="material-symbols-outlined" aria-hidden="true">backpack</span>
       Mi Mochila
     </h1>
-    <p>Las actividades que guardaste para tu próxima reunión o clase. Ordenalas, anotá lo que necesites e imprimí el plan.</p>
+    <p>Las actividades que guardaste para tu próxima reunión o clase. Ordenalas, anotá lo que necesites e imprimí el plan solo, o el kit completo con todas las fichas.</p>
   </header>
 
   <aside class="mm-privacidad">
@@ -38,9 +38,13 @@ styles:
     <div class="mm-resumen">
       <p id="mm-total" aria-live="polite"></p>
       <div class="mm-acciones">
-        <button type="button" class="mm-btn mm-btn-primario" id="mm-imprimir">
-          <span class="material-symbols-outlined" aria-hidden="true">print</span> Imprimir el plan
+        <button type="button" class="mm-btn" id="mm-imprimir">
+          <span class="material-symbols-outlined" aria-hidden="true">print</span> Imprimir solo el plan
         </button>
+        <a class="mm-btn mm-btn-primario" id="mm-kit" href="{{ '/mi-mochila/imprimir/' | url }}" target="_blank" rel="noopener"
+          title="La hoja del plan y, detrás, cada ficha completa y su material de apoyo">
+          <span class="material-symbols-outlined" aria-hidden="true">menu_book</span> Imprimir el kit completo
+        </a>
         <button type="button" class="mm-btn" id="mm-vaciar">
           <span class="material-symbols-outlined" aria-hidden="true">delete</span> <span>Vaciar la mochila</span>
         </button>

@@ -7,6 +7,7 @@ permalink: /historia-del-proyecto/
 styles:
   - /css/historia.css
   - /css/historia-nav.css
+ir_al_final: true
 ---
 
 # Historia del Proyecto
