@@ -171,7 +171,7 @@ Una actividad para explorar la ayuda a otros países: por qué se da, cómo se d
 ## Cierre
 ¿Qué los convenció de cada ONG? ¿Qué imagen de las personas pobres transmitía cada una? ¿Qué pasa con la dignidad de quien recibe la ayuda? ¿Conocen campañas reales de cada tipo? ¿Cómo hace su servicio el clan?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a David Hicks (comp.) y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

@@ -83,6 +83,9 @@ link:
   - url: "https://www.batcon.org"
     caption: "Bat Conservation International"
     icon: "link"
+  - url: "https://www.hww.ca/hww2.asp?id=323"
+    caption: "hww.ca (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

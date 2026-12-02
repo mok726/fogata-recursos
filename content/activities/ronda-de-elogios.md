@@ -174,11 +174,12 @@ En ronda, pasando un peluche o una pelota, cada uno le dice un elogio sincero a 
 2. Que compartan los elogios que más les gustaron.
 3. Remarcá que la amabilidad y el reconocimiento construyen buenas relaciones.
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** cuidá que nadie reciba un «elogio» en broma o con doble sentido; si pasa, frenalo y pedí uno sincero.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Compliment Circle. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/compliment-circle
+Organización Mundial del Movimiento Scout. 2025. Compliment Circle. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/compliment-circle](https://sdgs.scout.org/activity-type/compliment-circle)
+

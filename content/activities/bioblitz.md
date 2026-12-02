@@ -84,6 +84,12 @@ link:
   - url: "https://web.archive.org/web/20131217030103/http://education.eol.org:80/bioblitz/gallery"
     caption: "Galería de BioBlitz - EOL"
     icon: "link"
+  - url: "https://www.education.eol.org/bioblitz/activities"
+    caption: "education.eol.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.education.eol.org/bioblitz/gallery"
+    caption: "education.eol.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

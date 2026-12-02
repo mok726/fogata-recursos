@@ -170,11 +170,12 @@ Una salida por el barrio para mirarlo con otros ojos: cada uno fotografía objet
 - Cada uno arma en su libreta un collage con las fotos y los objetos que juntó, como una representación visual de los problemas que vio.
 - Conversen sobre los problemas observados: sus causas, sus efectos y posibles soluciones.
 
-## Notas
+## Notas para el educador
 - **Nota de seguridad:** la salida se hace con la cantidad de adultos que pida tu organización scout nacional y por un recorrido conocido. Acuerden no fotografiar la cara de personas sin su permiso.
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Community Walkabout. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/community-walkabout
+Organización Mundial del Movimiento Scout. 2024. Community Walkabout. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/community-walkabout](https://sdgs.scout.org/activity-type/community-walkabout)
+

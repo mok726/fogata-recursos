@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -149,7 +149,7 @@ En una escuela para varones muy estricta, cuyo único objetivo es que los alumno
 
 > **Película:** «La sociedad de los poetas muertos (Dead Poets Society, 1989; en España, «El club de los poetas muertos»)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
-## Antes de ver la película
+## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.
 2. Revisen su calificación por edad y avisen a las familias si hace falta.
 3. Repartan una guía de observación para completar durante la película:
@@ -163,7 +163,7 @@ En una escuela para varones muy estricta, cuyo único objetivo es que los alumno
 
 La guía general de cine-debate de la publicación recuerda que la función del dirigente es motivar, para que las conclusiones las saquen los protagonistas. No hay que partir de respuestas armadas ni de miradas moralistas.
 
-## Después de la película
+## Desarrollo
 Charlen a partir de la guía de observación y de preguntas como estas:
 - ¿Qué significa «Carpe diem»? ¿Cómo lo vivirían ustedes?
 - ¿Quién decide qué van a hacer con su vida?
@@ -173,7 +173,7 @@ Charlen a partir de la guía de observación y de preguntas como estas:
 ## Cierre
 Propongan que imaginen otro final.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué enseñanza sacamos de la película? ¿Les gustó? ¿Participaron en la charla?
 
 > **Nota para el educador:** la película trata el suicidio de un adolescente. Prepárense para la charla: no lo presenten como una salida, refuercen que siempre hay a quién pedir ayuda y tengan a mano la línea de ayuda de su país y los protocolos de cuidado de su organización scout nacional. Estén atentos a reacciones fuertes.

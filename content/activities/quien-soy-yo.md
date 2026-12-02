@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ Cada protagonista responde, en un lugar tranquilo de la naturaleza, preguntas so
 3. **La pregunta clave:** deténganse en «¿Se va a cumplir algún día? ¿Por qué?». Aparecen respuestas como «porque tengo esa esperanza», «porque lo sé» o «porque voy a hacer todo lo necesario». Muestren que, al final, es cuestión de fe: creemos en ello, algo nos dice que lo vamos a lograr aunque no sepamos explicar por qué.
 4. **Segunda parte:** lancen preguntas al grupo: ¿cuándo nos movimos por fe? ¿Tenemos fe en algo? ¿Tener fe facilita las cosas? ¿Conocen a alguien que actúe por su fe? Si les cuesta, den ejemplos. Si el grupo está maduro para eso, cierren con: ¿es necesaria la fe? ¿Por qué?
 
-## Evaluación
+## Cierre
 ¿Se entregaron en sus respuestas e hicieron el esfuerzo de ir más allá? ¿Descubrieron cosas nuevas de sus compañeros? ¿Les costó mucho o poco responder? Eso muestra cuánto se conocen a sí mismos.
 
 > **Nota para el educador:** el original propone completar con un video o una lectura sobre alguien movido por su fe, famoso (como la Madre Teresa de Calcuta) o desconocido, o con una canción como «Habrá milagros» de la película «El príncipe de Egipto». Elijan ejemplos que respeten las distintas creencias del grupo, también las de quienes no tienen una religión: la fe se puede entender como confianza en uno mismo, en los demás o en algo más grande. Ninguna respuesta es obligatoria de compartir.

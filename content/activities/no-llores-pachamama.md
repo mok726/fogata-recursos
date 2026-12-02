@@ -162,6 +162,9 @@ Los chicos forman una ronda y cada uno es un elemento de la naturaleza: el agua 
 4. **¿Qué podemos hacer? (10 min).** Pará el cuento. Señalá a un elemento sentado y preguntá: «¿Qué podemos hacer para que el río se vuelva a parar?». Cuando alguien propone algo posible y concreto (cerrar la canilla al lavarse los dientes, usar las dos caras de la hoja, ir en bici o caminando, compartir juguetes en vez de comprar), el elemento se para. Seguí hasta que estén todos de pie.
 5. **Final del cuento y coplas (5 min).** Leé el final. La Pachamama deja de llorar y todos se dan un abrazo grande en ronda. Recitan juntos las coplas: el dirigente dice cada verso y la ronda lo repite.
 
+### Variantes
+- **Con el cuento propio del grupo:** después de jugarlo, que la Manada o la Colonia invente una tercera parte, en la que los Apurados ya aprendieron y le cuentan a otro pueblo qué cambiaron.
+- **Afuera:** al aire libre, cada chico puede buscar un elemento real (una hoja, una piedra, un poco de agua en un vaso) en vez de la tarjeta.
 ## Cierre
 Cada chico dibuja en una hoja el elemento que le tocó y, al lado, la acción que eligió para cuidarlo. Los dibujos se pegan en la pared del local como un compromiso de la Manada, la Colonia o el grado. En la reunión siguiente pregunten quién cumplió y cómo le fue.
 
@@ -171,6 +174,3 @@ Cada chico dibuja en una hoja el elemento que le tocó y, al lado, la acción qu
 - **La Pachamama:** en el noroeste argentino y en toda la región andina, la Pachamama es la Madre Tierra, y cada 1 de agosto muchas familias y comunidades le ofrecen comida y bebida para agradecerle. Este cuento no reproduce esa ceremonia, que es parte de una tradición viva. Si en el grupo hay chicos de familias que la celebran, invitalos a contar cómo lo viven en su casa, con respeto y sin convertirlo en una actuación.
 - **Marco Simbólico:** en la Manada funciona muy bien contarlo como si fuera una historia de la Selva que se escucha en la Roca del Consejo.
 
-## Variantes
-- **Con el cuento propio del grupo:** después de jugarlo, que la Manada o la Colonia invente una tercera parte, en la que los Apurados ya aprendieron y le cuentan a otro pueblo qué cambiaron.
-- **Afuera:** al aire libre, cada chico puede buscar un elemento real (una hoja, una piedra, un poco de agua en un vaso) en vez de la tarjeta.

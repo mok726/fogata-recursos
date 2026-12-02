@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -74,6 +74,9 @@ link:
   - url: "https://solafrica.ch/wp-content/uploads/2025/11/Manual-de-la-energia-solar-ESPANOL-revisado.pdf"
     caption: "Manual de la Energía Solar, 2.ª ed. 2022 - Solafrica (PDF)"
     icon: "pdf"
+  - url: "https://www.gaisma.com"
+    caption: "gaisma.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -175,7 +178,7 @@ rama_rovers:
 2. Si el sol manda tanta energía, ¿por qué se usa tan poca?
 3. ¿Qué podría hacer su comunidad para usar más energía renovable?
 
-> **Opción:** el original sugiere www.gaisma.com para los datos de radiación solar. También pueden usar el Global Solar Atlas (ver enlaces). Para la matriz eléctrica, busquen los datos oficiales de su país; en Argentina, por ejemplo, los publica CAMMESA.
+> **Opción:** el original sugiere [www.gaisma.com](https://www.gaisma.com) para los datos de radiación solar. También pueden usar el Global Solar Atlas (ver enlaces). Para la matriz eléctrica, busquen los datos oficiales de su país; en Argentina, por ejemplo, los publica CAMMESA.
 
 ## Texto original completo de la actividad
 

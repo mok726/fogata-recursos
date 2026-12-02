@@ -64,6 +64,9 @@ link:
   - url: "https://www.ehowenespanol.com/tarjetas-caseras-pictionary-como_20028/"
     caption: "Cómo hacer un juego de Pictionary (español)"
     icon: "read_more"
+  - url: "https://www.group-games.com/ice-breakers/homemade-pictionary-game.html"
+    caption: "group-games.com (enlace del original)"
+    icon: "link"
 
 files: []
 

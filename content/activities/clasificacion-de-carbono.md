@@ -77,6 +77,9 @@ link:
   - url: "https://www.theguardian.com/news/datablog/2011/jan/31/world-carbon-dioxide-emissions-country-data-co2"
     caption: "Emisiones de CO2 por país - The Guardian"
     icon: "link"
+  - url: "https://www.guardian.co.uk/news/datablog/2011/jan/31/worldcarbon-dioxide-emissions-country-data-co2"
+    caption: "guardian.co.uk (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

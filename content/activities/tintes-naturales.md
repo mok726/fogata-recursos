@@ -87,6 +87,9 @@ link:
   - url: "https://web.archive.org/web/20120626023801/http://tilz.tearfund.org:80/Espanol/Paso+a+Paso+21-30/Paso+a+Paso+21/Tintes+de+plantas+caseros.htm"
     caption: "Tintes de plantas caseros"
     icon: "link"
+  - url: "http://tilz.tearfund.org/Espanol/Paso+a+Paso+21-30/Paso+a+Paso+21/Tintes+de+plantas+caseros.htm"
+    caption: "tilz.tearfund.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

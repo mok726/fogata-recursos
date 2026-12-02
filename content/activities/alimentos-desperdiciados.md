@@ -65,6 +65,9 @@ tags:
 
 # ========== ENLACES ==========
 link:
+  - url: "https://www.endinghunger.org/es/educate/cutting_food_waste.html"
+    caption: "endinghunger.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ rama_rovers:
    - **El mundo y los demás:** vivo con otras personas, también con las que no me caen bien.
 3. Preguntas para el debate: ¿están de acuerdo con las frases? ¿Hay otros límites, puestos por las personas, como las leyes o las normas? ¿Los límites nos quitan libertad o nos ayudan a vivirla?
 
-## Evaluación
+## Cierre
 ¿Les costó imaginar límites de la libertad? ¿Qué aprendimos? ¿Lo podemos usar en nuestra vida?
 
 > **Nota de adaptación:** el original dice «no puedo dejar de haber nacido uruguayo». Usen el país de cada protagonista.

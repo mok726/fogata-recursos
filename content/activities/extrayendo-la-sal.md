@@ -66,8 +66,10 @@ tags:
   - seccion-a
 
 # ========== ENLACES ==========
-link: []
-
+link:
+  - url: "https://www.marinebio.net/marinescience/02ocean/swcomposition.htm"
+    caption: "marinebio.net (enlace del original)"
+    icon: "link"
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:
   - title: "Insignia del Océano"

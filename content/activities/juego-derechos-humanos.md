@@ -188,11 +188,6 @@ Imaginen crear una nueva sociedad desde cero. ¿Cuáles son los derechos humanos
 ### Paso 4: Reflexión final
 7. ¿Encontraron algún otro derecho que no habían mencionado y que quieran sumarlo a su sociedad?
 
-## ODS involucrados
-- **ODS 4:** Educación de calidad
-- **ODS 16:** Paz, justicia e instituciones sólidas
-- **ODS 17:** Alianzas para lograr los objetivos
-
 ## Cierre
 - ¿Qué derechos eligieron y por qué?
 - ¿Cómo se sintieron al definir los derechos de una nueva sociedad?

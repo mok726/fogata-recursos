@@ -156,7 +156,7 @@ Un juego para reconocer que todos nos equivocamos y aprender a cambiar de actitu
 
 > **Nota para el educador:** seguro se van a equivocar mucho. Aprovechen para mostrar que equivocarse es normal, no es grave y hasta puede ser gracioso. Cuiden que nadie se burle del que se traba.
 
-## Evaluación
+## Cierre
 ¿Conocían los trabalenguas? ¿Es divertido equivocarse? ¿Aceptás tus errores? ¿Qué hacés cuando te equivocás? ¿Y si tu error afectó a otro?
 
 ## Texto original completo de la actividad

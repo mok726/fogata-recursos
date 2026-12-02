@@ -173,4 +173,4 @@ Usando la imaginación y el dibujo, los protagonistas muestran cómo sería el m
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Designing the Future. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/designing-future
+Organización Mundial del Movimiento Scout. 2024. Designing the Future. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/designing-future](https://sdgs.scout.org/activity-type/designing-future)

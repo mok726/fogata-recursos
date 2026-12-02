@@ -155,7 +155,7 @@ Toda la patrulla tiene que cruzar un campo de minas sin hablarse.
 ## Preparación
 Marcá una cuadrícula en el piso (por ejemplo, de 4 columnas por 8 filas). En tu hoja, marcá **dos casillas seguras por fila**: el resto son minas.
 
-## Reglas
+## Desarrollo
 1. Toda la patrulla tiene que cruzar.
 2. Se pasa de a uno.
 3. Un pie por casilla, y los dos pies en una fila antes de pasar a la siguiente.
@@ -163,13 +163,13 @@ Marcá una cuadrícula en el piso (por ejemplo, de 4 columnas por 8 filas). En t
 5. No se puede hablar ni señalar con las manos o los pies (esta regla se puede aflojar; con un poco de imaginación, alcanza).
 6. A los costados del campo hay «precipicios».
 
-## Variante
+### Variante
 Para sumar presión, agregá un tiempo límite.
 
 ## Cierre
 ¿Quién resolvió el problema? ¿Quién pasó primero? ¿Quién se hizo cargo de ser el último? ¿Alguien trató de pasar desapercibido? ¿Los papeles del juego se parecen a lo que pasa en la patrulla? ¿Hubo trabajo en equipo?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Danone / Universitat Politècnica de Catalunya y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

@@ -69,6 +69,9 @@ link:
   - url: "www.fao.org/docrep/016/i0093s/i0093s.pdf"
     caption: "Guía sobre el derecho a la alimentación"
     icon: "read_more"
+  - url: "https://www.fao.org/docrep/016/i0093s/"
+    caption: "fao.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

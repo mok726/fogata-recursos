@@ -88,6 +88,12 @@ link:
   - url: "https://web.archive.org/web/20111016184154/http://www.castillalamancha.es/infantil/biodiversidad/bio_index.htm"
     caption: "Biodiversidad - Castilla La Mancha"
     icon: "link"
+  - url: "https://www.biodiversity911.org"
+    caption: "biodiversity911.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.castillalamancha.es/infantil/biodiversidad/bio_index.htm"
+    caption: "castillalamancha.es (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -167,7 +173,7 @@ rama_rovers:
 # ¡Juegos en Línea!
 
 ## Resumen
-Explorá una página web de biodiversidad como www.biodiversity911.org o www.eol.org. Jugá dos juegos en línea. Por ejemplo, aprendé cómo se llaman las especies al jugar un juego de emparejamiento en www.eol.org/games/identify_the_image. Visitá un mapa interactivo. Tomá un concurso en línea.
+Explorá una página web de biodiversidad como [www.biodiversity911.org](https://www.biodiversity911.org) o [www.eol.org](https://www.eol.org). Jugá dos juegos en línea. Por ejemplo, aprendé cómo se llaman las especies al jugar un juego de emparejamiento en [www.eol.org/games/identify_the_image](https://www.eol.org/games/identify_the_image). Visitá un mapa interactivo. Tomá un concurso en línea.
 
 ## Preparación
 1. Identificá páginas web con juegos de biodiversidad.

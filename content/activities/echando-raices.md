@@ -63,6 +63,9 @@ link:
   - url: "https://web.archive.org/web/20150502124914/http://urbanext.illinois.edu:80/firstgarden/basics/dirt.cfm"
     caption: "Consejos para preparar el suelo - Illinois Extension"
     icon: "read_more"
+  - url: "http://urbanext.illinois.edu/firstgarden/basics/dirt.cfm"
+    caption: "urbanext.illinois.edu (enlace del original)"
+    icon: "link"
 
 files: []
 

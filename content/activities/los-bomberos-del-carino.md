@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -146,7 +146,7 @@ Un juego de afirmación: algunos castores son incendios y otros, bomberos que lo
 4. El incendio apagado se queda sentado, pero si quiere más cariño puede «reavivarse» y volver a hacer las llamas.
 5. Cuando se apagaron todos, se cambian los roles.
 
-## Variantes
+### Variantes
 Otras profesiones: médicos y enfermos, panaderos y masa (le dan forma), constructores y casas (los ayudan a levantarse), carteros y cartas (los llevan a un punto).
 
 ## Cierre

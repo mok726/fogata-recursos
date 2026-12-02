@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -151,7 +151,7 @@ Ambientá el espacio como un gran lago congelado, con una orilla de partida y ot
 3. Se gana solo si todos los castores llegan a la otra orilla y ninguno quedó congelado.
 4. Mientras arman el puente, ayudá a que todos participen y a que vean que hace falta llegar todos juntos.
 
-## Variantes
+### Variantes
 - Dales mucho o poco papel, en hojas grandes o chicas.
 - Pediles que crucen todos a la vez, levantando los papeles de atrás para usarlos adelante.
 - Andá «achicando» el puente para que tengan que organizarse en menos espacio y cuidar que nadie se caiga.

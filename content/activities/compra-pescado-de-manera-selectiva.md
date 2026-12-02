@@ -67,6 +67,9 @@ link:
   - url: "www.oneworldoneocean.com/blog/entry/know-your-seafood-infographic"
     caption: "Conoce tu pescado - Infografía"
     icon: "read_more"
+  - url: "https://www.oneworldoneocean.com/blog/entry/know-your-seafoodinfographic"
+    caption: "oneworldoneocean.com (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

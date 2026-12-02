@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ La ficha original lo presenta como «Manuscrito de Baltimore», un texto supuest
    - ¿Qué les sugiere la frase final?
 3. Contales la historia real del texto. ¿Cambia algo saber quién lo escribió y cuándo?
 
-## Variantes
+### Variantes
 Antes de revelar el autor, pedí que en grupos imaginen quién lo escribió: si era hombre o mujer, en qué época y en qué lugar, y que inventen una pequeña historia.
 
 ## Cierre

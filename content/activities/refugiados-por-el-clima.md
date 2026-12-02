@@ -80,6 +80,9 @@ link:
   - url: "https://youtu.be/dW51esWhr04"
     caption: "Video sobre refugiados climáticos 2"
     icon: "link"
+  - url: "http://education.nationalgeographic.co.uk/education/encyclopedia/climate-refugee/?ar_a=1"
+    caption: "education.nationalgeographic.co.uk (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

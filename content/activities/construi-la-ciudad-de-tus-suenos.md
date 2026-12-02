@@ -200,13 +200,6 @@ Piensen que son arquitectos y tienen que desarrollar cada uno su ciudad soñada,
 9. Debatan cómo todos y todas pueden vivir de manera más sostenible en su propia comunidad.
 10. Identifiquen acciones concretas que puedan implementar.
 
-## ODS involucrados
-- **ODS 4:** Educación de calidad
-- **ODS 7:** Energía asequible y no contaminante
-- **ODS 9:** Industria, innovación e infraestructura
-- **ODS 11:** Ciudades y comunidades sostenibles
-- **ODS 12:** Producción y consumo responsables
-
 ## Cierre
 - ¿Qué características tiene tu ciudad soñada?
 - ¿Qué ODS elegiste y por qué?

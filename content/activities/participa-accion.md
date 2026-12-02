@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -172,7 +172,7 @@ Para terminar, la ficha original lee un ejemplo real de democracia participativa
 
 > **Nota:** en Argentina, por ejemplo, varias ciudades tienen presupuesto participativo (Rosario lo aplica desde 2002, y también hay experiencias en otros municipios), además de concejos deliberantes juveniles o de niñas y niños. Buscá qué existe en tu ciudad y, si se puede, inviten a alguien que haya participado.
 
-## Variantes
+### Variantes
 - Busquen otros textos o casos reales de participación.
 - Contacten organizaciones o redes que trabajen en participación ciudadana.
 

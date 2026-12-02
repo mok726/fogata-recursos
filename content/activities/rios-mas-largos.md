@@ -75,6 +75,12 @@ link:
   - url: "https://web.archive.org/web/20130504045114/http://www.ouramazingplanet.com:80/112-the-worlds-longest-rivers.html"
     caption: "Our Amazing Planet - Los ríos más largos del mundo"
     icon: "link"
+  - url: "https://www.ouramazingplanet.com/112-the-worlds-longest-rivers.html"
+    caption: "ouramazingplanet.com (enlace del original)"
+    icon: "link"
+  - url: "https://www.argentina.gob.ar/ina"
+    caption: "argentina.gob.ar (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -183,7 +189,7 @@ Cada pareja investiga uno de los ríos más largos del mundo:
 - Ob-Irtish
 - Río Amarillo (Huang He)
 
-**Fuente sugerida:** www.ouramazingplanet.com/112-the-worlds-longest-rivers.html
+**Fuente sugerida:** [www.ouramazingplanet.com/112-the-worlds-longest-rivers.html](https://www.ouramazingplanet.com/112-the-worlds-longest-rivers.html)
 
 ### Parte II - Creación del cartel
 Cada pareja crea un cartel que incluye:
@@ -199,7 +205,7 @@ Cada pareja presenta su cartel al grupo.
 - Las vías fluviales son un recurso compartido. ¿De quién es la responsabilidad de conservarlas?
 - ¿Por qué los países necesitan cooperar para proteger las aguas transfronterizas?
 
-> **Opción:** sumen ríos de la propia región. En América del Sur, por ejemplo, el **Paraná** (unos 4.880 km, el segundo más largo del continente) o el **Orinoco**. En Argentina, por ejemplo, se puede consultar el Instituto Nacional del Agua (INA, https://www.argentina.gob.ar/ina). El enlace de ouramazingplanet ya no funciona; se puede usar cualquier atlas o enciclopedia actual.
+> **Opción:** sumen ríos de la propia región. En América del Sur, por ejemplo, el **Paraná** (unos 4.880 km, el segundo más largo del continente) o el **Orinoco**. En Argentina, por ejemplo, se puede consultar el Instituto Nacional del Agua (INA, [https://www.argentina.gob.ar/ina](https://www.argentina.gob.ar/ina)). El enlace de ouramazingplanet ya no funciona; se puede usar cualquier atlas o enciclopedia actual.
 
 ## Texto original completo de la actividad
 

@@ -191,10 +191,11 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
 - ¿Qué identidades compartiste con tus compañeros y cuáles eran distintas? ¿Por qué sirve pensar en esas diferencias?
 - ¿Por qué puede importar esto para la paz y el diálogo?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Your Fullest Name. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/your-fullest-name
+Organización Mundial del Movimiento Scout. 2022. Your Fullest Name. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/your-fullest-name](https://sdgs.scout.org/activity-type/your-fullest-name)
+

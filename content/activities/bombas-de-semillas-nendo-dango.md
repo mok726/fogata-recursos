@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,12 +166,12 @@ rama_rovers:
 5. Las bolitas se dejan secar antes de usarlas.
 6. **Explicación final:** la bolita no se planta: alcanza con tirarla. La arcilla y la vermiculita se hidratan con la lluvia, y el clima hace el resto. Cuenten cómo germina la semilla.
 
-## Por rama
+### Por rama
 - **Castores y Manada:** ganan destreza con las manos y aprenden qué es y para qué sirve reforestar, mientras se divierten.
 - **Scouts:** tienen contacto directo con una acción concreta por el ambiente.
 - **Caminantes y Rovers:** toman conciencia de lo que significa reforestar. El taller puede ser parte de un gran proyecto de servicio.
 
-## Evaluación
+## Cierre
 Califiquen de 1 a 5: interés por la actividad, ambiente de trabajo y utilidad.
 
 > **Nota para el educador:** usen solo semillas de plantas nativas de la región; un vivero municipal, un jardín botánico o una organización ambiental pueden ayudar a elegirlas. Para tirar las bolitas en un terreno, pidan permiso a quien lo administre, y no las usen en áreas protegidas sin autorización. Elijan la época de lluvias, para que germinen.

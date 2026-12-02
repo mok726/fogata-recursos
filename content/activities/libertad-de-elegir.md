@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,10 +148,10 @@ Una dinámica corta sobre la importancia de poder elegir y tomar decisiones. Los
 5. Cada uno escribe sus 3 conclusiones y, si quiere, las comparte con la Manada.
 6. **Desafío de la semana:** todos los días, elegir la mejor de dos opciones. Por ejemplo: portarme bien o mal en clase, prestar atención o no, jugar bien con mis amigos o pelearme.
 
-## Variante
+### Variante
 Planteen otras situaciones, reales o imaginarias, y miren siempre qué se deja y qué se gana al elegir. Una ayuda simple: hacer una lista de lo bueno de cada opción.
 
-## Evaluación
+## Cierre
 ¿Qué aprendieron? ¿Les sirve para su vida? ¿Les cuesta decidir? ¿Se les ocurre algún truco que ayude a decidir?
 
 ## Texto original completo de la actividad

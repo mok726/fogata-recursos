@@ -175,10 +175,11 @@ Los protagonistas arman un mapa de su comunidad con recortes y lo usan para conv
 - ¿Cambiarías algo de tu comunidad?
 - Opcional: relacionen lo que aparece en los mapas con los Objetivos de Desarrollo Sostenible.
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** guarden los mapas; sirven como punto de partida para [Recorrida por la Comunidad](../recorrida-por-la-comunidad/).
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Community Map. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/community-map
+Organización Mundial del Movimiento Scout. 2024. Community Map. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/community-map](https://sdgs.scout.org/activity-type/community-map)
+

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/energia-creativa.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20210417171222/https://www.globalactionplan.org.uk/energy-bike"
     caption: "Ejemplo de bicicleta de energía"
+    icon: "link"
+  - url: "https://www.globalactionplan.org.uk/energy-bike"
+    caption: "globalactionplan.org.uk (enlace del original)"
     icon: "link"
 files: []
 
@@ -168,7 +171,7 @@ Mirá ejemplos de innovaciones energéticas:
 
 **Ejemplo:** Bicicleta de energía que genera electricidad para un reproductor de música y una lamparita.
 
-**Más información:** https://web.archive.org/web/20210417171222/https://www.globalactionplan.org.uk/energy-bike
+**Más información:** [https://web.archive.org/web/20210417171222/https://www.globalactionplan.org.uk/energy-bike](https://web.archive.org/web/20210417171222/https://www.globalactionplan.org.uk/energy-bike)
 
 ### Parte II - Escribir
 Escribí una historia corta sobre tu idea innovadora:

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -67,6 +67,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=n5lBl2K6RcU"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -146,10 +149,10 @@ rama_rovers:
 ## Resumen
 Un rap para analizar el racismo que se vive cerca de nosotros y tomar posición ante distintas situaciones.
 
-> **Canción:** «Rap contra el racismo», de El Chojin. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Rap contra el racismo», de El Chojin. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=n5lBl2K6RcU), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
-1. Miren el video.
+1. Miren [el video](https://www.youtube.com/watch?v=n5lBl2K6RcU).
 2. Charlen con la unidad qué les parece la canción y qué significa la letra para cada uno.
 3. Sigan con preguntas como estas, o las que se les ocurran:
    - ¿Qué consideran racismo?
@@ -159,7 +162,7 @@ Un rap para analizar el racismo que se vive cerca de nosotros y tomar posición 
 
 > **Nota para el educador:** la letra usa a propósito insultos y expresiones racistas muy duras, para mostrar cómo funciona el racismo. Escúchenla antes y anticipen a la unidad de qué se trata.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les parece que el rap es una buena forma de expresar sentimientos? ¿Les costaría expresarse con esa música? ¿Participaron?
 
 ## Texto original completo de la actividad

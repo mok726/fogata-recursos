@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -145,7 +145,7 @@ Un castor con los ojos tapados tiene que descubrir, solo con el oído, quién se
 4. Si alguno llega, cambian los roles.
 5. Al final, cada uno cuenta cómo reconocía a los demás: por el olor, la altura, la voz, el ruido de las zapatillas.
 
-## Variantes
+### Variantes
 Con papel picado en vez de agua. También se puede usar el olfato y el tacto para adivinar quién fue.
 
 > **Nota para el educador:** mejor en un día de calor y al aire libre.

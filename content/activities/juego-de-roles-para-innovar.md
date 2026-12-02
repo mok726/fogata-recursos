@@ -174,4 +174,4 @@ El grupo reflexiona sobre la actividad y conversa sobre lo que aprendió.
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Role Play. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/role-play
+Organización Mundial del Movimiento Scout. 2024. Role Play. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/role-play](https://sdgs.scout.org/activity-type/role-play)

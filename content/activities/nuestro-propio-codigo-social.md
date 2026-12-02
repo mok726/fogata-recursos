@@ -172,11 +172,12 @@ Cada grupo inventa su propia pequeña cultura, con reglas para caminar, hablar, 
 3. **Encontrarse.** Los grupos se encuentran, mejor sin educadores en el medio, y siguen estrictamente sus reglas mientras intentan entenderse.
 4. **Fusionarse.** Cuando se entienden, combinan sus culturas en una nueva, que también siguen.
 
-## Notas
+## Notas para el educador
 - **Sugerencia de cierre:** ¿qué sintieron cuando la otra cultura hacía cosas «raras»? ¿Qué reglas costó más dejar? ¿Qué pasa en la vida real cuando conviven culturas distintas?
 - La ficha original no trae preguntas de cierre: las de arriba son un agregado.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Making our own social code. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/making-our-own-social-code
+Organización Mundial del Movimiento Scout. 2025. Making our own social code. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/making-our-own-social-code](https://sdgs.scout.org/activity-type/making-our-own-social-code)
+

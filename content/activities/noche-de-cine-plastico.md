@@ -178,11 +178,11 @@ Una forma divertida y educativa para que los participantes aprendan más sobre e
 
 **Opción 1**: "Contaminación plástica: Cómo los Humanos están Convirtiendo el Mundo en Plástico"  
 - Duración: ~10 minutos  
-- Enlace: https://www.youtube.com/watch?v=RS7IzU2VJIQ
+- Enlace: [https://www.youtube.com/watch?v=RS7IzU2VJIQ](https://www.youtube.com/watch?v=RS7IzU2VJIQ)
 
 **Opción 2**: "¿Es este el océano del futuro?"  
 - Duración: ~5 minutos  
-- Enlace: https://www.youtube.com/watch?v=xKzqLdkuj6I
+- Enlace: [https://www.youtube.com/watch?v=xKzqLdkuj6I](https://www.youtube.com/watch?v=xKzqLdkuj6I)
 
 > **Nota para el educador:** el enlace del original llevaba a otro video (de Oceana); acá va el correcto.
 

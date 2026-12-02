@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -170,7 +170,7 @@ Cada casilla tiene tres partes, y el papel del dirigente es clave:
 3. Se juega con un dado, que hace de pelota. Se puede jugar de a uno o por equipos.
 4. **¿Quién gana?** No gana el primero que hace un gol, sino el que hace un **hat-trick** (tres goles): el primero solo, el segundo ayudando a un compañero, y el tercero... ese ya lo hizo el equipo. Para ganar hay que llegar dos veces a la casilla 35.
 
-## Las casillas
+### Las casillas
 1. **Pretemporada** (cuando el equipo se pone a punto). Cuántas amistades se arruinan por no prepararse, por no limpiar el corazón de pequeñas asperezas. *Prueba:* inflá un globo y dale toques sin usar las manos, sin que caiga; en cada toque decí el nombre y el apellido de un compañero.
 2. **Contrato** (el acuerdo entre jugador y club). No todo se negocia: muchas veces negociamos con la amistad («si vos me das, yo te doy»). *Prueba:* escribí en un papel un lema como «Dar sin esperar nada a cambio» y ponelo donde todos lo vean.
 3. **Pase** (cuando un jugador se incorpora a un equipo). Todos los días hay personas nuevas que quieren entrar en nuestra vida: ¿qué actitud tomamos? *Prueba:* en 20 segundos, nombrá a las personas que conociste en la última semana (que algún compañero lo confirme). Avanzás una casilla por cada una.
@@ -214,7 +214,7 @@ Al ganador se le puede dar un premio simbólico (una bolsa de caramelos, un dipl
 >
 > El juego está pensado para todo el Grupo (de 6 a 21 años). Adapten las reflexiones a la edad: con castores y lobatos dejen de lado los temas de cigarrillo, salidas o apuestas, y en la casilla 30 cambien el mensaje del celular por una carta o un dibujo. Si hay alguien que la está pasando mal, cuiden las casillas que piden contar situaciones personales (10, 14, 23, 24, 31): siempre se puede pasar.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Participaron? ¿Les costó expresarse?
 
 ## Texto original completo de la actividad

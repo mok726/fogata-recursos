@@ -84,6 +84,9 @@ link:
   - url: "https://web.archive.org/web/20160826202552/http://www.guiademanualidades.com/alimentador-casero-de-aves-2582.htm"
     caption: "Alimentador casero de aves"
     icon: "link"
+  - url: "https://www.guiademanualidades.com/alimentador-casero-de-aves-2582.htm"
+    caption: "guiademanualidades.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

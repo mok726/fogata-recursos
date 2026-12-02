@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -146,7 +146,7 @@ Una carrera en parejas: uno corre con los ojos tapados y el otro lo guía solo c
 2. Corren juntos. El corredor sigue el ruido de las palmas.
 3. Charla breve y se cambian los roles.
 
-## Variantes
+### Variantes
 Cada pareja inventa su propio ritmo de palmas y el palmero se queda en la meta.
 
 > **Nota de seguridad:** quien tenga los ojos tapados siempre va acompañado por alguien que ve. Despejá el lugar de obstáculos peligrosos, evitá escaleras y no ates manos ni pies a nadie que pueda caerse. Nadie participa con los ojos tapados si no quiere.

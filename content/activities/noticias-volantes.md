@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, en «Repensar el mundo» de ASDE - Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -216,10 +216,10 @@ Unos días antes, los dirigentes van seleccionando noticias de los diarios sobre
 
 > **Nota de cuidado:** elegí noticias sin imágenes crudas y tené en cuenta si hay chicos con familias que vienen de zonas en conflicto.
 
-## Sugerencias
+### Sugerencias
 - Se puede hacer un mural con noticias que hablen de paz y colocarlo en el local.
 
-## Evaluación
+## Cierre
 ¿Qué aprendieron? ¿Se habían puesto a pensar en la cantidad de conflictos que hay en el mundo? ¿Consideran que la paz es algo importante? ¿Qué compromisos podemos tomar para mantener la paz? ¿Qué es ser tolerante? ¿Y ser intolerante? ¿Qué consecuencias tienen ambas actitudes? ¿Qué actitudes intolerantes o tolerantes vemos en nuestro grupo? ¿Se pueden mejorar o modificar?
 
 ## Texto original completo de la actividad

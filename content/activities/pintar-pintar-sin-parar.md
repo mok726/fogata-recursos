@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ La manada pinta murales sin usar las manos. Después conversa sobre cómo se sin
 3. Conversen: ¿cómo se sintieron con las posibilidades limitadas? ¿Pudieron dibujar lo que querían?
 4. Contá que hay artistas que pintan con la boca o con los pies. Busquen alguna obra.
 
-## Variantes
+### Variantes
 Pintar con la boca, con fibrones.
 
 ## Cierre

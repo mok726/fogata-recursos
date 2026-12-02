@@ -56,6 +56,9 @@ link:
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
+  - url: "https://www.universitedepaix.org"
+    caption: "universitedepaix.org (enlace del original)"
+    icon: "link"
 files: []
 references:
   - title: "Sens'Action – Le banc de l'amitié (Baladins et Louveteaux)"

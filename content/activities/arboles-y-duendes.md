@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -161,7 +161,7 @@ Una dinámica para conectar con los sentidos y con quienes tenemos al lado, cono
 3. Mientras tanto, los duendes se mueven entre los árboles e interactúan con ellos: los pueden mover, acariciar, soplarles, hacerlos sentir bien.
 4. Después de unos 10 minutos, se cambian los roles: los árboles pasan a ser duendes y al revés.
 
-## Evaluación
+## Cierre
 Al terminar, una reflexión guiada con preguntas como:
 - ¿Cómo te sentiste mientras los duendes andaban por el bosque y vos no los veías?
 - ¿Te gusta que te toquen?

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/ahorrando-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20120902092055/http://www.energysavers.gov:80/tips/"
     caption: "Consejos para ahorrar energía"
+    icon: "link"
+  - url: "https://www.energysavers.gov/tips"
+    caption: "energysavers.gov (enlace del original)"
     icon: "link"
 files: []
 
@@ -188,7 +191,7 @@ Hacé una lista de cómo se usa la energía en tu hogar:
 ### Parte III - Implementar
 Probá algunos consejos de ahorro:
 
-**Fuente:** www.energysavers.gov/tips
+**Fuente:** [www.energysavers.gov/tips](https://www.energysavers.gov/tips)
 
 ### Parte IV - Compartir
 Hablá con tu familia sobre lo que pueden hacer para reducir el consumo de energía.

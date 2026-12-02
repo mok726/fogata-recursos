@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=QLtIDzZgwKw"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Esta canción se volvió un himno de la vuelta a la democracia en España, después de la dictadura de Franco. Sirve para pensar en momentos de la historia de un país en que faltó la libertad y para relacionar la libertad con la violencia y el miedo.
 
-> **Canción:** «Libertad sin ira», de Jarcha (1976). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Libertad sin ira», de Jarcha (1976). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=QLtIDzZgwKw), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -154,7 +157,7 @@ Esta canción se volvió un himno de la vuelta a la democracia en España, despu
    - ¿Qué es tener la violencia «a flor de piel»?
    - ¿Hubo momentos de nuestra historia sin libertad? ¿Cómo se recuperó?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo? ¿Pensaron en situaciones en las que la libertad puede estar asociada al miedo?
 
 > **Nota de adaptación:** la canción habla de España. Para trabajar la historia de su propio país, pueden sumar o reemplazarla por una canción local sobre la vuelta a la democracia. En Argentina, por ejemplo, «Como la cigarra» de María Elena Walsh o «Sólo le pido a Dios» de León Gieco.

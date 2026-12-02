@@ -167,7 +167,7 @@ Si la idea está pensada para un grupo concreto (vecinos, chicos de una escuela,
 3. Salgan a probar la idea. Por ejemplo: mostrá tus tres ideas favoritas, pediles que elijan la mejor y preguntales qué problemas podrían impedir que se haga realidad.
 4. De vuelta en el local, ordenen las respuestas y vean qué cambia en su idea.
 
-## Notas
+## Notas para el educador
 - **Nota de seguridad:** las salidas se hacen con la cantidad de adultos que pida tu organización scout nacional. Los más chicos encuestan siempre acompañados.
 - La duración depende del proyecto y del lugar.
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
@@ -175,4 +175,5 @@ Si la idea está pensada para un grupo concreto (vecinos, chicos de una escuela,
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Community Testing. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/community-testing
+Organización Mundial del Movimiento Scout. 2024. Community Testing. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/community-testing](https://sdgs.scout.org/activity-type/community-testing)
+

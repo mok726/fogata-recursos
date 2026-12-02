@@ -60,6 +60,9 @@ link:
   - url: "https://www.un.org/es/about-us/member-states"
     caption: "Países miembros de la ONU"
     icon: "read_more"
+  - url: "https://www.un.org/es/members/"
+    caption: "un.org (enlace del original)"
+    icon: "link"
 
 files: []
 

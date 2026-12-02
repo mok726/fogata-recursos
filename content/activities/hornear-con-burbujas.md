@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/hornear-con-burbujas.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20170302183836/http://projects-for-kids.com/food-projects/dough.php"
     caption: "Receta de pan"
+    icon: "link"
+  - url: "https://www.projects-for-kids.com/food-projects/dough.php"
+    caption: "projects-for-kids.com (enlace del original)"
     icon: "link"
 files: []
 

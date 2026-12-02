@@ -179,11 +179,12 @@ Cada protagonista piensa en sus valores, creencias y sueños, y crea su «declar
 - ¿Cómo puede ayudarte un propósito a tomar decisiones y a saber hacia dónde ir?
 - ¿Cómo podemos apoyarnos para lograr nuestras metas?
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** con Caminantes y Rovers se puede conectar con su proyecto de vida y su progresión personal.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Purpose Statement. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/purpose-statement
+Organización Mundial del Movimiento Scout. 2025. Purpose Statement. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/purpose-statement](https://sdgs.scout.org/activity-type/purpose-statement)
+

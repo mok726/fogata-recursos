@@ -168,11 +168,12 @@ Las acciones vinculadas a los Objetivos de Desarrollo Sostenible están conectad
 4. **Ordenar la cadena.** Ponen las fichas en fila sobre una mesa larga o en el piso: la primera es la acción inicial y la secuencia avanza hacia el objetivo.
 5. **Ver la reacción.** Alguien empuja suavemente la primera ficha. Mientras caen, conversen cómo cada acción lleva a la siguiente.
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** si no tienen dominó, sirven cajas de fósforos o tarjetas plegadas paradas.
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. SDG Domino Chain Reaction. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/sdg-domino-chain-reaction
+Organización Mundial del Movimiento Scout. 2024. SDG Domino Chain Reaction. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/sdg-domino-chain-reaction](https://sdgs.scout.org/activity-type/sdg-domino-chain-reaction)
+

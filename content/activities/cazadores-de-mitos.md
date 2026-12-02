@@ -157,6 +157,13 @@ rama_caminantes:
 rama_rovers:
   - 8   # Busco y evalúo el valor de diversas fuentes de información y las aplico de manera crítica.
   - 29  # Indago en las causas y consecuencias de las injusticias y problemáticas sociales.
+link:
+  - url: "http://es.wfp.org/historias/11-mitos-sobre-el-hambre-mundial"
+    caption: "es.wfp.org (enlace del original)"
+    icon: "link"
+  - url: "http://quiz.wfp.org"
+    caption: "quiz.wfp.org (enlace del original)"
+    icon: "link"
 ---
 
 # ¡Cazadores de Mitos!

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/iluminando-y-empoderando.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -73,6 +73,9 @@ link:
     icon: "link"
   - url: "https://web.archive.org/web/20161118123602/https://www.tvakids.com/electricity/conservation.htm"
     caption: "Conservación de electricidad"
+    icon: "link"
+  - url: "https://www.tvakids.com/electricity/conservation.htm"
+    caption: "tvakids.com (enlace del original)"
     icon: "link"
 files: []
 
@@ -173,8 +176,8 @@ Organizá un "Día de Concientización Energética" en tu comunidad. Creá carte
 Buscá consejos de ahorro de energía:
 
 **Fuentes sugeridas:**
-- https://www.alliantenergykids.com/EnergyandTheEnvironment/SavingEnergy/022391
-- https://web.archive.org/web/20161118123602/https://www.tvakids.com/electricity/conservation.htm
+- [https://www.alliantenergykids.com/EnergyandTheEnvironment/SavingEnergy/022391](https://www.alliantenergykids.com/EnergyandTheEnvironment/SavingEnergy/022391)
+- [https://web.archive.org/web/20161118123602/https://www.tvakids.com/electricity/conservation.htm](https://web.archive.org/web/20161118123602/https://www.tvakids.com/electricity/conservation.htm)
 
 ### Parte II - Crear materiales
 Diseñá carteles y volantes con:

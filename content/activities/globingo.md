@@ -158,6 +158,10 @@ A partir de dónde vienen las cosas que nos rodean, los lobatos descubren que vi
 3. Conversen sobre lo que descubrieron y agrupen los tipos de conexión: comercio, medios, migraciones.
 4. En un planisferio (mejor si es de proyección de Peters), marquen los países que aparecieron y únanlos con hilo a la ciudad donde viven.
 
+### Variantes
+- «Un mundo en la alacena»: ver de dónde vienen los productos de la heladera de casa.
+- Una visita al supermercado para mirar el origen de los productos.
+
 ## La planilla: encontrá a alguien que…
 1. haya viajado a otro país
 2. se escriba con gente de otro país
@@ -177,14 +181,10 @@ A partir de dónde vienen las cosas que nos rodean, los lobatos descubren que vi
 16. tenga un familiar nacido en otro país
 17. conozca a un escritor nacido en otro país
 
-## Variantes
-- «Un mundo en la alacena»: ver de dónde vienen los productos de la heladera de casa.
-- Una visita al supermercado para mirar el origen de los productos.
-
 ## Cierre
 ¿Qué aprendieron? ¿Se divirtieron? ¿Les sorprendió?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Edualter y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

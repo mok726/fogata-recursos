@@ -164,7 +164,7 @@ El Café del Diálogo es el cierre del recorrido del desafío: los protagonistas
 
 Trabaja los requisitos **Escuchar**, **Reconocer** y **Responder** del desafío Diálogo para la Paz.
 
-## Antes del café
+## Preparación
 - Hagan primero las actividades elegidas de las etapas Escuchar, Reconocer y Responder. Los temas base son: los 10 Principios, la identidad, el conflicto, el scout dialógico y las percepciones.
 - Planificá todo el proceso de cada café: cómo crear un espacio seguro, cuál es su propósito y que los facilitadores tengan el apoyo y las habilidades que necesitan.
 - Revisá el manual *Dialogue for Peace* (p. 81) y el manual de facilitadores para preparar y conducir el diálogo.
@@ -188,17 +188,16 @@ Trabaja los requisitos **Escuchar**, **Reconocer** y **Responder** del desafío 
 7. **Reflexión.** Cuando se termina el tiempo o el diálogo se cierra solo, empezá la reflexión.
 8. Si hay dos o más grupos, repetí todo con cada uno.
 
-## Para el educador
-- **Grupos de más de 10:** hacé el café en el centro del lugar y que el resto observe en silencio desde afuera. Al terminar el tiempo, pasan otros a las sillas y se cambia el tema.
-- El espacio seguro es la principal medida de cuidado: los participantes suspenden el juicio y comparten sentimientos y percepciones con cuidado.
-
 ## Cierre
 - Pregunta central: «¿Cómo te sentiste con este diálogo?». Invitá a cada uno a hablar y usá otras preguntas para profundizar.
 
-## Notas
+## Notas para el educador
+- **Grupos de más de 10:** hacé el café en el centro del lugar y que el resto observe en silencio desde afuera. Al terminar el tiempo, pasan otros a las sillas y se cambia el tema.
+- El espacio seguro es la principal medida de cuidado: los participantes suspenden el juicio y comparten sentimientos y percepciones con cuidado.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Dialogue Cafe. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/dialogue-cafe
+Organización Mundial del Movimiento Scout. 2022. Dialogue Cafe. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/dialogue-cafe](https://sdgs.scout.org/activity-type/dialogue-cafe)
+

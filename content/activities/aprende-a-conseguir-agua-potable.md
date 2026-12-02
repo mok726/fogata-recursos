@@ -70,6 +70,9 @@ link:
   - url: "www.who.int/household_water/scheme/en"
     caption: "Sistema para evaluar tecnologías de tratamiento de agua"
     icon: "read_more"
+  - url: "https://www.who.int/household_"
+    caption: "who.int (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

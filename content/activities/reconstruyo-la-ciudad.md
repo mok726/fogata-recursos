@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -170,7 +170,7 @@ Podés empezar con una charla corta sobre la guerra y sus consecuencias para la 
 
 > **Nota de cuidado:** algunos chicos pueden haber vivido de cerca la violencia, una guerra o un desplazamiento (por ejemplo, familias migrantes o refugiadas). Conocé a tu manada antes de elegir los ejemplos y evitá imágenes crudas.
 
-## Variantes
+### Variantes
 - Sumá en algún momento «catástrofes naturales» o «ayuda humanitaria» que hagan más difícil o más fácil la reconstrucción.
 - Mostrá algún caso real con una noticia del diario o de la tele.
 - En campamento, la maqueta puede ser más grande o convertirse en un juego de roles más largo, por ejemplo construyendo un refugio.

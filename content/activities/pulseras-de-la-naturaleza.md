@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ Los protagonistas buscan semillas, solos o con sus dirigentes. Después las aguj
 3. Pasen el hilo y enhebren las semillas.
 4. Hagan un nudo en la parte que sobra, para ponérsela o para regalarla.
 
-## Evaluación
+## Cierre
 La creatividad y lo que aprendieron sobre los distintos tipos de semillas.
 
 > **Nota de seguridad:** que el adulto haga los agujeros, o que los chicos lo hagan con supervisión y sobre una tabla. Junten solo semillas caídas, sin arrancar frutos. Ojo con las semillas tóxicas, que no se llevan a la boca. En Argentina, por ejemplo, son tóxicas las del ricino y las del paraíso. Lávense las manos al terminar.

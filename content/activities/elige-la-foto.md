@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -156,7 +156,7 @@ Eligiendo fotos para armar un collage, los castores descubren que en otras parte
 4. Se junta toda la colonia y cada grupo muestra sus fotos a los demás.
 5. Pegan todas las fotos en un mural grande, agrupadas por derecho: al lado de cada necesidad, su derecho.
 
-## Variantes
+### Variantes
 - Los castores buscan ellos mismos las fotos en diarios y revistas viejas sobre un tema (escuela, familia, hambre) y arman su collage.
 - Después de la primera parte, dibujan en el papel lo que para ellos son las necesidades básicas.
 

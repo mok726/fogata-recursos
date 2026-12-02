@@ -64,6 +64,9 @@ link:
   - url: "https://web.archive.org/web/20131029225538/http://www.imta.gob.mx/educacion-ambiental/aprende/interface.html"
     caption: "Experimentos sobre el agua (español)"
     icon: "read_more"
+  - url: "http://www.imta.gob.mx/educacion-ambiental/aprende/interface.html"
+    caption: "imta.gob.mx (enlace del original)"
+    icon: "link"
 
 files: []
 

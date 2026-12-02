@@ -187,7 +187,7 @@ Copiá el cuento de abajo y cortalo en sus seis partes. Prepará los temas que q
 ## Cierre
 ¿Qué aprendimos? ¿Participaron todos? ¿Se parece la vida de Yan a la nuestra? ¿Es justo que haya chicos que trabajen? ¿Todos los chicos tienen los mismos derechos? ¿Podemos hacer algo como consumidores?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Setem (Campaña Ropa Limpia) y no se reproduce acá. La versión de ASDE está en [Repensar el mundo - ASDE Scouts de España, 2003 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf).
 

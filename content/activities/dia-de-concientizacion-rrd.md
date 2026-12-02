@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/dia-de-concientizacion-rrd.jpg"
 original: false
 Origin: "Insignia de la Reducción del Riesgo de Desastres - FAO"
-version: "1.00"
+version: "1.01"
 
 branch:
   - Naturaleza
@@ -61,6 +61,9 @@ link:
   - url: "https://www.un.org/sustainabledevelopment/es/"
     caption: "Objetivos de Desarrollo Sostenible (ONU, en español)"
     icon: "read_more"
+  - url: "http://ow.ly/DupR30fKgmA"
+    caption: "ow.ly (enlace del original)"
+    icon: "link"
 
 files: []
 

@@ -61,6 +61,9 @@ link:
   - url: "https://www.waterfootprint.org/resources/interactive-tools/product-gallery/"
     caption: "Huella hídrica de los alimentos - Water Footprint Network (en inglés)"
     icon: "read_more"
+  - url: "https://www.fao.org/nr/water/promotional.html"
+    caption: "fao.org (enlace del original)"
+    icon: "link"
 
 files: []
 

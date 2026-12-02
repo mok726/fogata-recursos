@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/no-desperdiciar-no-querer.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20131129182941/http://www.thedailygreen.com:80/going-green/community-tips/reduce-food-waste-460708"
     caption: "Consejos para reducir el desperdicio de alimentos"
+    icon: "link"
+  - url: "https://www.thedailygreen.com/going-green/community-tips/reduce-food-waste-460708"
+    caption: "thedailygreen.com (enlace del original)"
     icon: "link"
 files: []
 
@@ -186,7 +189,7 @@ Hablá con tu familia sobre cómo reducir el desperdicio.
 - Usá las sobras
 - Congelá lo que no vas a comer pronto
 
-**Más ideas:** www.thedailygreen.com/going-green/community-tips/reduce-food-waste-460708
+**Más ideas:** [www.thedailygreen.com/going-green/community-tips/reduce-food-waste-460708](https://www.thedailygreen.com/going-green/community-tips/reduce-food-waste-460708)
 
 ### Parte IV - Compartir
 Después de una semana, compara notas con tus amigos. ¿Qué ideas funcionaron? ¿Cuáles no?

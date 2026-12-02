@@ -86,6 +86,12 @@ link:
   - url: "https://www.ecodes.org/cambio-climatico-y-ecodes/mercados-voluntarios-de-carbono"
     caption: "Mercados voluntarios de carbono"
     icon: "link"
+  - url: "https://www.forestsclimatechange.org/simplyredd1.html"
+    caption: "forestsclimatechange.org (enlace del original)"
+    icon: "link"
+  - url: "http://storyofstuff.com/capandtrade"
+    caption: "storyofstuff.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

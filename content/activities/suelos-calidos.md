@@ -76,6 +76,9 @@ tags:
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
+  - url: "https://www.ucar.edu/learn/1_1_2_5t.htm"
+    caption: "ucar.edu (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

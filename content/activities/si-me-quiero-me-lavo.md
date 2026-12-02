@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,6 +68,12 @@ link:
     icon: "pdf"
   - url: "https://www.orientacionandujar.es/"
     caption: "Orientación Andújar (fuente original)"
+    icon: "link"
+  - url: "https://www.youtube.com/watch?v=ZlIQ3GVF2dw"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
+  - url: "http://orientacionandujar.wordpress.com/"
+    caption: "orientacionandujar.wordpress.com (enlace del original)"
     icon: "link"
 files: []
 
@@ -162,7 +168,7 @@ Una actividad para valorar la higiene personal como una forma de respetarse y de
 
 Pueden cerrar con una canción sobre la higiene.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

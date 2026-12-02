@@ -157,7 +157,7 @@ Una actividad para trabajar la interioridad: conocerse a uno mismo, valorarse pa
 3. **Mi estrella.** Cada castor recibe una estrella de cartulina y escribe en ella un propósito para que su estrella brille más durante el año. Los dirigentes ayudan a quienes todavía no escriben.
 4. **El mural.** En un papel afiche largo, dibujen acciones buenas, que se ganan una estrella, y otras que no.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron?
 
 ## Texto original completo de la actividad

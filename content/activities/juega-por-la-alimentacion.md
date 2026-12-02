@@ -68,6 +68,9 @@ link:
   - url: "https://freerice.com"
     caption: "Juegos de beneficencia del PMA"
     icon: "read_more"
+  - url: "https://www.wfp.org/students-and-teachers/students/fun-and-learn"
+    caption: "wfp.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

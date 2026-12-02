@@ -68,7 +68,10 @@ tags:
   - expedicion-virtual
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.epa.gov/climatechange/students/expeditions/tropical/index.html"
+    caption: "epa.gov (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

@@ -72,7 +72,10 @@ tags:
   - educacion-ambiental
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://washdata.org"
+    caption: "washdata.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -211,7 +214,7 @@ Ningún ser vivo en la Tierra puede sobrevivir sin agua. El agua es esencial par
 - ¿Por qué podemos decir que el agua impacta todo?
 - ¿Podés vos y tu grupo hacer algo para ayudar a combatir la crisis del agua?
 
-> **Nota para el educador:** los datos del original son de 2013 y varios cambiaron. Para cifras actuales consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, https://washdata.org); también es una buena consigna que el grupo compare los datos de 2013 con los actuales.
+> **Nota para el educador:** los datos del original son de 2013 y varios cambiaron. Para cifras actuales consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, [https://washdata.org](https://washdata.org)); también es una buena consigna que el grupo compare los datos de 2013 con los actuales.
 
 ## Texto original completo de la actividad
 

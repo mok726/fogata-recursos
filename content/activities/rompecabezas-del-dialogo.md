@@ -170,11 +170,12 @@ Trabaja los requisitos **Escuchar**, **Reconocer** y **Responder** del desafío 
 - ¿Se te ocurre un ejemplo donde este principio te serviría en tu vida?
 - ¿Por qué estos principios funcionan bien juntos para que haya diálogo?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** usá los objetivos de aprendizaje por edad del manual para explicar, conducir y cerrar la actividad.
 - Pensá bien a quién le das cada restricción: que nadie quede afuera del juego.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Dialogue Puzzle. Messengers of Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/dialogue-puzzle
+Organización Mundial del Movimiento Scout. 2022. Dialogue Puzzle. Messengers of Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/dialogue-puzzle](https://sdgs.scout.org/activity-type/dialogue-puzzle)
+

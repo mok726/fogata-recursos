@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -188,7 +188,7 @@ Una jornada de campamento en dos partes. A la mañana, juegos en los que todos t
 ## Cierre
 Quien guía la charla deja que hablen los protagonistas y saca todo el jugo de cada foto. Si en una aparece alguien limpio que no la está pasando bien, al lado de otro embarrado pero feliz, analícenla juntos. Se puede llevar la charla a los modelos de belleza de la tele, las redes y la publicidad. El tema se relaciona con la salud por la importancia de la imagen corporal y la autoestima.
 
-## Evaluación
+### Evaluación
 1. Después de la actividad, ¿bajó la cantidad de cosas para «ponerse lindos» en el campamento?
 2. ¿Cambiaron los comentarios sobre la belleza?
 3. Un «¡Ah, es verdad!» espontáneo cuando alguien ve la belleza en la sonrisa de un compañero embarrado.

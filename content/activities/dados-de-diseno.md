@@ -171,11 +171,12 @@ Una forma lúdica de generar ideas: cada tirada de dados combina al azar un prob
 2. Conversen sobre los puntos fuertes y débiles de cada idea.
 3. Charlen sobre cómo los dados ayudaron a generar ideas y cómo pueden servir para resolver problemas de forma creativa.
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** para hacer los dados, dibujá el desarrollo de un cubo en cartulina. Un dado con problemas de la comunidad (los que salieron en el Mapa o la Recorrida), otro con presupuestos (sin plata, poca plata, mucha) y otro con resultados (más gente ayudada, menos residuos, más seguridad…).
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Design Dice. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/design-dice
+Organización Mundial del Movimiento Scout. 2024. Design Dice. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/design-dice](https://sdgs.scout.org/activity-type/design-dice)
+

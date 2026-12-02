@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ Con un juego de tablero sencillo, los scouts descubren las distintas situaciones
 ## Preparación
 Dibujá un recorrido de 54 casillas numeradas (salida en la 1, meta en la 54). Marcá las casillas especiales: 3, 7, 10, 12, 16, 18, 21, 24, 27, 30, 34, 37, 40, 42, 44, 46, 49, 52 y 54. Escribí una tarjeta por cada una con lo que le pasa al equipo **amarillo** y lo que le pasa al **resto** (ver abajo).
 
-## Reglas
+## Desarrollo
 - Hay cuatro equipos. Mezclá las fichas de colores y que cada equipo saque una al azar.
 - El amarillo recibe **21** porotos y los demás, **7** (así se reparten los recursos naturales entre el Norte y el Sur).
 - Se tira el dado para ver quién empieza y se juega por turnos. Si un equipo cae en una casilla especial, se lee su tarjeta (la primera vez completa, después solo la parte de su color).

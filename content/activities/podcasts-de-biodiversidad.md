@@ -77,6 +77,9 @@ link:
   - url: "https://web.archive.org/web/20160325230951/http://education.eol.org/podcast/"
     caption: "EOL Podcasts"
     icon: "link"
+  - url: "https://www.education.eol.org/podcast"
+    caption: "education.eol.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -164,7 +164,7 @@ Una actividad para conocer y trabajar la Carta de la Tierra, ampliar la idea de 
 3. Cada grupo presenta su plan.
 4. Entre todos eligen uno como proyecto de servicio de la Comunidad Rover para el año, o como proyecto personal de un rover.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Conocían la Carta de la Tierra? ¿Les parece que los afecta directamente? ¿Qué pueden hacer para que se cumpla en su entorno más cercano?
 
 ## Texto original completo de la actividad

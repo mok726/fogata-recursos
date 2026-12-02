@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/inspeccion-salud-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20140211130115/http://www.who.int:80/mediacentre/factsheets/fs292/en/index.html"
     caption: "Datos sobre contaminación de la OMS"
+    icon: "link"
+  - url: "https://www.who.int/mediacentre/factsheets/fs292/en/index.html"
+    caption: "who.int (enlace del original)"
     icon: "link"
 files: []
 
@@ -173,7 +176,7 @@ Investigá datos sobre contaminación y salud:
 - ¿Qué causa la contaminación del aire en tu comunidad?
 - ¿Cómo afecta la contaminación a la salud?
 
-**Fuente sugerida:** www.who.int/mediacentre/factsheets/fs292/en/index.html
+**Fuente sugerida:** [www.who.int/mediacentre/factsheets/fs292/en/index.html](https://www.who.int/mediacentre/factsheets/fs292/en/index.html)
 
 ### Parte II - Cuestionario
 Creá un cuestionario para tu familia o amigos:

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ Nemo, un pececito muy cuidado por su papá, termina en una pecera en el consulto
 
 > **Película:** «Buscando a Nemo (Pixar, 2003)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
-## Antes de ver la película
+## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.
 2. Revisen su calificación por edad y avisen a las familias si hace falta.
 3. Repartan una guía de observación para completar durante la película:
@@ -161,7 +161,7 @@ Nemo, un pececito muy cuidado por su papá, termina en una pecera en el consulto
 
 La guía general de cine-debate de la publicación recuerda que la función del dirigente es motivar, para que las conclusiones las saquen los protagonistas. No hay que partir de respuestas armadas ni de miradas moralistas.
 
-## Después de la película
+## Desarrollo
 Charlen a partir de la guía de observación y de preguntas como estas:
 - ¿Por qué Nemo quería salir de la pecera? ¿Cómo se sentían los peces encerrados?
 - ¿Por qué el papá de Nemo lo cuidaba tanto? ¿Se puede cuidar demasiado?
@@ -170,7 +170,7 @@ Charlen a partir de la guía de observación y de preguntas como estas:
 ## Cierre
 Propongan que inventen otro final para la historia, o que hagan un dibujo, cada uno o entre todos en un papel afiche.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué enseñanza sacamos de la película? ¿Les gustó? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

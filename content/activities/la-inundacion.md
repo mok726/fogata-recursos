@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -164,7 +164,7 @@ Armá una lista de objetos. Por ejemplo:
 3. En grupos de 4 o 5, tienen 15 minutos para elegir cuatro cosas **entre todos**. No se vota: se decide solo lo que todos aceptan.
 4. Cada grupo cuenta qué salvó y por qué.
 
-## Variantes
+### Variantes
 - En vez de la lista, mostrá objetos reales.
 - Un vocero por grupo se junta con los otros voceros para decidir por toda la unidad.
 - Ronda final: ¿qué salvarían en la vida real?

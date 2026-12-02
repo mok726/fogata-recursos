@@ -67,6 +67,9 @@ link:
   - url: "https://web.archive.org/web/20160131212537/http://kidshealth.org/teen/your_body/take_care/tips_sleep.html"
     caption: "Consejos para dormir mejor"
     icon: "read_more"
+  - url: "http://kidshealth.org/teen/your_body/take_care/tips_sleep"
+    caption: "kidshealth.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

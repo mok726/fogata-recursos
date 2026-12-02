@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -159,7 +159,7 @@ Los castores aprenden qué alimentos les hacen bien, arman su propia brochette d
 4. Merienden juntos.
 5. Al terminar, todos levantan la mesa, lavan sus platos y palitos, limpian la mesa y se lavan las manos y los dientes.
 
-## Evaluación
+## Cierre
 - ¿Participaron? ¿Probaron todas las frutas?
 - ¿Lavaron sus cosas?
 - ¿Escucharon y respetaron lo que se habló?

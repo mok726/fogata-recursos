@@ -167,7 +167,7 @@ Armen hojas con frases para completar:
 
 > **Nota para el educador:** con los castores que todavía no escriben, háganlo oral o con un dibujo.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

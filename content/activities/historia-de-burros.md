@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -149,7 +149,7 @@ Una historieta muy conocida: dos burros atados con una soga tiran cada uno hacia
 3. En seisenas, comenten las respuestas y saquen una conclusión común.
 4. Lleven la idea a otros problemas: del barrio, de la escuela, de la manada. ¿Cómo ayuda cooperar?
 
-## Variantes
+### Variantes
 Mostrá solo las cuatro primeras viñetas y pedí que inventen cómo pueden hacer los burros para comer.
 
 ## Cierre

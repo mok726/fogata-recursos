@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,10 +154,10 @@ Sirve para aprender a mirar «con otros ojos» a las personas con discapacidad, 
 ## La historia real
 Helen Keller quedó ciega y sorda por una enfermedad a los 19 meses. Exploraba el mundo con el tacto y el olfato, y de chica llegó a inventar unos 60 signos para comunicarse con su familia. Pero como no podía expresarse, su frustración y su enojo crecían. Antes de que cumpliera siete años, la familia contrató a Anne Sullivan, que había crecido en la pobreza, había perdido la vista de chica y la recuperó en parte tras dos operaciones. Anne le enseñó el alfabeto manual deletreándole palabras en la mano. Helen aprendió a leer y escribir en braille, a «leer» los labios con los dedos, se recibió con honores en 1904 y fue escritora y conferencista famosa. Colaboró en la creación de la Fundación Americana para Ciegos.
 
-## Antes de ver la película
+## Preparación
 Presten atención y hagan el esfuerzo de sentir lo que pasa. Imaginen que la protagonista es una amiga o alguien que conocen. Piensen en situaciones parecidas que hayan visto en la calle o en la tele.
 
-## Después de la película
+## Desarrollo
 Algunas preguntas para la charla:
 - ¿Qué vimos? ¿Conocen a alguien a quien le haya pasado algo parecido?
 - ¿Qué sintieron al ver la película? ¿Por qué?
@@ -169,7 +169,7 @@ Algunas preguntas para la charla:
 - En la escena del comedor, cuando Helen y Ana están solas, ¿hacía falta forzar tanto la situación hasta que Helen comiera bien y doblara la servilleta?
 - ¿Les gustó el final?
 
-## Para profundizar
+### Para profundizar
 - Hagan una lista de actitudes positivas y negativas hacia la discapacidad.
 - Piensen palabras despectivas que se usan para las personas con discapacidad y busquen otras más adecuadas.
 - ¿Qué barreras encuentran las personas con discapacidad para estudiar y para integrarse? ¿Qué cambios de actitud harían falta en la escuela, en las autoridades y en la sociedad?
@@ -179,7 +179,7 @@ Algunas preguntas para la charla:
 
 > **Nota para el educador:** la película (y la publicación original) usa palabras de su época, como «sordomudo» o «discapacitado». Hoy se prefiere decir «persona sorda», «persona ciega» o «persona con discapacidad». Es un buen punto para trabajar la pregunta sobre las palabras. La película tiene escenas de forcejeo físico fuertes entre Helen y Ana: conviene mirarlas antes.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían las protagonistas? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

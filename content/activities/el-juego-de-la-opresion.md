@@ -176,7 +176,7 @@ En el mazo hay algunas tarjetas marcadas que no valen. Nadie lo sabe, ni el dist
 ## Cierre
 Primero los sentimientos, después lo que pasó en el juego y por último cuánto se parece a la realidad. Llevá el debate a las relaciones laborales en el mundo, la explotación por parte de grandes empresas, el trabajo infantil y nuestra parte como consumidores. Esto pasa en países pobres y también en los ricos, y en la Argentina también: talleres clandestinos, trabajo rural no registrado.
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Virginia Coover y otros y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

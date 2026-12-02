@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -169,7 +169,7 @@ Una dinámica corta que fue el primer premio del concurso. Cada uno marca en el 
 5. La idea es que muchos terminen pasando su raya. Que miren para atrás: ¿cuánta diferencia hay?
 6. **Vuelta:** para regresar a la línea de partida, por turnos, cada uno dice algo que deja de hacer por estar frente a una pantalla. Cada actividad es un pasito atrás. No se pueden repetir, y tienen que llegar todos.
 
-## Evaluación
+## Cierre
 1. El momento clave es cuando dejan de avanzar y ven que pasaron su propia raya. ¿Creen que el nuevo resultado es real, o que esos pasitos no suman tanto?
 2. Si no se convencen, muéstrenles la cuenta: los 5 minutos de cada vez que miro el WhatsApp suman una hora o más por día; los 15 o 20 minutos de cada vez que entro a una red social son otra hora.
 

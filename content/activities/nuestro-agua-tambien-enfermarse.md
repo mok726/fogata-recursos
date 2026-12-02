@@ -78,6 +78,12 @@ link:
   - url: "https://web.archive.org/web/20151118100437/http://unep.org/tunza/children/images/flash/a_trip_with_drip/start.swf"
     caption: "UNEP - A Trip With Drip (juego interactivo)"
     icon: "link"
+  - url: "https://washdata.org"
+    caption: "washdata.org (enlace del original)"
+    icon: "link"
+  - url: "http://unep.org/tunza/children/images/flash/a_trip_with_drip/start.swf"
+    caption: "unep.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -241,7 +247,7 @@ T I F O I D E A U S C P U B
 - ¿Conocés a alguien que se haya enfermado por una enfermedad transmitida por el agua?
 - ¿Cómo te sentís al saber que un líquido tan vital puede enfermar a las personas? ¿Hay algo que puedas hacer al respecto?
 
-> **Nota para el educador:** los datos del original son de 2013. La cifra de "un niño cada 20 segundos" ya no está vigente: para datos actuales sobre agua, saneamiento y enfermedades diarreicas, consultá el Programa Conjunto OMS/UNICEF de Monitoreo (JMP, https://washdata.org) y las notas descriptivas de la OMS sobre agua para consumo humano.
+> **Nota para el educador:** los datos del original son de 2013. La cifra de "un niño cada 20 segundos" ya no está vigente: para datos actuales sobre agua, saneamiento y enfermedades diarreicas, consultá el Programa Conjunto OMS/UNICEF de Monitoreo (JMP, [https://washdata.org](https://washdata.org)) y las notas descriptivas de la OMS sobre agua para consumo humano.
 
 > **Nota de seguridad:** el agua "sucia" con chocolate es solo para mirar; no la beban. Tengan agua potable a mano para tomar al final, como indica el original.
 

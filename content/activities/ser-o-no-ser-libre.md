@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -144,10 +144,10 @@ Una dinámica para pensar en situaciones en las que las personas, o los animales
 2. Cada equipo prepara dos escenas de mímica: una en la que sus personajes son libres y otra en la que no lo son.
 3. Después de cada escena, el resto la comenta: ¿qué representaban? ¿Con qué intención? ¿Dónde estaba el abuso o la falta de libertad? ¿Qué harían para ayudar a esas personas a ser libres?
 
-## Ideas, si no se les ocurren
+### Ideas, si no se les ocurren
 Una persona presa, un pájaro en una jaula, un animal en un zoológico, personas bajo un gobierno autoritario, alguien que no puede dejar el celular.
 
-## Evaluación
+## Cierre
 ¿Les costó imaginar situaciones sin libertad? ¿Qué aprendimos? ¿Lo podemos usar en nuestra vida?
 
 ## Texto original completo de la actividad

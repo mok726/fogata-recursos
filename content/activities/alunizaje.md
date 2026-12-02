@@ -162,7 +162,7 @@ caja de fósforos · lata de alimento concentrado · 20 m de soga de nailon · 3
 2. Se forman grupos de seis a ocho, con un observador. Cada grupo tiene 20 minutos para ordenar la lista **por consenso**.
 3. Comparen los resultados individuales, los del grupo y los de la NASA (tabla de abajo). Para cada objeto, sumen la diferencia entre su número y el de la NASA: cuanto menor el total, mejor.
 
-## Respuesta de los expertos (NASA)
+### Respuesta de los expertos (NASA)
 | Orden | Objeto | Por qué |
 |---|---|---|
 | 1 | Tubos de oxígeno | En la Luna no hay aire. |
@@ -184,7 +184,7 @@ caja de fósforos · lata de alimento concentrado · 20 m de soga de nailon · 3
 ## Cierre
 ¿Mejoró el resultado en grupo? ¿Qué te aportó la discusión? ¿Fue fácil decidir juntos? ¿Cómo se llegó al acuerdo? ¿Qué vio el observador?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Seminario de Educación para la Paz (APDH) y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

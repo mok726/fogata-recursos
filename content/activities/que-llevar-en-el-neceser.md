@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ Surgió de ver, acampada tras acampada, lobatos sin neceser o con la mitad de la
 2. **Sopa de letras (15 min):** cada lobato busca las palabras de lo que va en el neceser. Sugerencia de palabras: cepillo de dientes, pasta dental, peine, jabón, toalla, desodorante, protector solar, protector labial, repelente, toallitas húmedas, crema.
 3. Al terminar, cada seisena repasa en voz alta la lista completa.
 
-## Evaluación
+## Cierre
 1. ¿Escucharon la explicación?
 2. ¿Reconocen todo lo que va en el neceser?
 3. ¿Encontraron todas las palabras?

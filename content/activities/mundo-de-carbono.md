@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/mundo-de-carbono.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20130524193514/http://www.kidsnewsroom.org/climatechange/carbon_cycle_version2.html"
     caption: "Más información sobre el ciclo del carbono"
+    icon: "link"
+  - url: "https://www.kidsnewsroom.org/climatechange/carbon_cycle_version2.html"
+    caption: "kidsnewsroom.org (enlace del original)"
     icon: "link"
 files: []
 

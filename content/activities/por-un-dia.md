@@ -160,7 +160,7 @@ Una actividad para estimular la autoimagen, el sentido de la libertad y la comun
 
 > **Nota para el educador:** sin juzgar, pueden retomar algunas respuestas que les llamaron la atención, o pedir a los compañeros que lo hagan, siempre cuidando de no herir a nadie.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

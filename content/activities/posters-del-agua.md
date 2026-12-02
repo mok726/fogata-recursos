@@ -176,7 +176,7 @@ En esta actividad, los participantes crean pósters educativos sobre el agua par
 
 ### Paso 1: Introducción
 1. Recordá a tu grupo todos los diferentes temas relacionados con el agua que han aprendido: cuencas hidrográficas, aguas residuales, aguas subterráneas, uso del agua, etc.
-2. Mostrá algunos ejemplos de pósters educativos sobre el agua del Servicio Geológico de Estados Unidos: https://water.usgs.gov/outreach/OutReach.html
+2. Mostrá algunos ejemplos de pósters educativos sobre el agua del Servicio Geológico de Estados Unidos: [https://water.usgs.gov/outreach/OutReach.html](https://water.usgs.gov/outreach/OutReach.html)
 
 ### Paso 2: Elección del tema
 3. Pedí a los participantes que elijan un tema para su póster, o pueden combinar varios temas para hacer un póster completo.

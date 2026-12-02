@@ -160,6 +160,13 @@ rama_caminantes:
 rama_rovers:
   - 8   # Busco y evalúo el valor de diversas fuentes de información y las aplico de manera crítica.
   - 29  # Indago en las causas y consecuencias de las injusticias y problemáticas sociales.
+link:
+  - url: "https://www.fao.org/countryprofiles/default/es"
+    caption: "fao.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.fao.org/"
+    caption: "fao.org (enlace del original)"
+    icon: "link"
 ---
 
 # Continentes Hambrientos
@@ -173,7 +180,7 @@ Investigá las estadísticas de hambre por continente y país. Creá pósters y 
 > **Nota para el educador:** la Antártida no tiene población permanente, así que alcanza con seis grupos; o usen el séptimo para comparar con el promedio mundial.
 
 2. Preparen material para pósters y acceso a internet.
-3. Usen el sitio web de la FAO: www.fao.org/countryprofiles/default/es.
+3. Usen el sitio web de la FAO: [www.fao.org/countryprofiles/default/es](https://www.fao.org/countryprofiles/default/es).
 
 ## Desarrollo
 1. **Investigación** (25 min): Cada grupo investiga su continente y elige un país para estudiar en detalle.

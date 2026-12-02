@@ -193,7 +193,7 @@ Prepará también la hoja de trabajo de la empresa, una textil inventada, con su
 
 > **Nota:** las características de los países de la ficha son de 2003 y están vistas desde Europa. Podés actualizarlas o sumar un país de América del Sur (por ejemplo, uno que exporta materias primas como algodón o soja, o que tiene talleres textiles informales) para conectar el juego con nuestra región.
 
-## Variantes
+### Variantes
 - Estirala en varias reuniones para que los rovers investiguen datos reales de cada país.
 - Cambiá las características de los países o los roles de las empresas.
 - Inviten a alguien de una campaña o una organización que trabaje por los derechos laborales en la industria textil, para abrir o cerrar el debate.
@@ -201,7 +201,7 @@ Prepará también la hoja de trabajo de la empresa, una textil inventada, con su
 ## Cierre
 Las decisiones económicas no son aisladas: tienen impactos, y más con la globalización. ¿Qué relación hay entre países ricos y pobres, entre países con más y menos poder? ¿Qué es la violencia estructural? ¿Qué podemos hacer en la vida diaria y como consumidores para presionar?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Setem (Campanya Roba Neta) y no se reproduce acá. La versión de ASDE está en [Repensar el mundo - ASDE Scouts de España, 2003 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf).
 

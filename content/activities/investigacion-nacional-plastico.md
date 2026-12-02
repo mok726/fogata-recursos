@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/investigacion-nacional-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -73,6 +73,9 @@ link:
   - url: "https://datacatalog.worldbank.org/search/dataset/0039597"
     caption: "Banco Mundial - Datos sobre plásticos"
     icon: "link"
+  - url: "https://openknowledge.fao.org/items/4d60acc8-36c3-4bfb-bbe5-68f17fd8c2ae"
+    caption: "Información de fondo del desafío (FAO, PDF en inglés)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -187,8 +190,8 @@ Investigá la situación de tu país con respecto a la contaminación plástica:
 - ¿Cuáles son las actitudes de la gente hacia la contaminación plástica?
 
 **Fuentes sugeridas:**
-- https://ourworldindata.org/plastic-pollution
-- https://datacatalog.worldbank.org/search/dataset/0039597
+- [https://ourworldindata.org/plastic-pollution](https://ourworldindata.org/plastic-pollution)
+- [https://datacatalog.worldbank.org/search/dataset/0039597](https://datacatalog.worldbank.org/search/dataset/0039597)
 - Sitios web de gobierno local y agencias ambientales
 
 ### Parte II - Análisis

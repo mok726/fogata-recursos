@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -150,7 +150,7 @@ Andy Dufresne, un banquero joven, es condenado injustamente a cadena perpetua po
 
 > **Película:** «Sueños de libertad (The Shawshank Redemption, 1994; en España, «Cadena perpetua»)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
-## Antes de ver la película
+## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.
 2. Revisen su calificación por edad y avisen a las familias si hace falta.
 3. Repartan una guía de observación para completar durante la película:
@@ -164,7 +164,7 @@ Andy Dufresne, un banquero joven, es condenado injustamente a cadena perpetua po
 
 La guía general de cine-debate de la publicación recuerda que la función del dirigente es motivar, para que las conclusiones las saquen los protagonistas. No hay que partir de respuestas armadas ni de miradas moralistas.
 
-## Después de la película
+## Desarrollo
 Charlen a partir de la guía de observación y de preguntas como estas:
 - ¿Qué le quitaron a Andy? ¿Qué no le pudieron quitar?
 - ¿Qué significa la esperanza en la película?
@@ -174,7 +174,7 @@ Charlen a partir de la guía de observación y de preguntas como estas:
 ## Cierre
 Propongan que imaginen qué pasa después con los protagonistas.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué enseñanza sacamos de la película? ¿Les gustó? ¿Participaron en la charla?
 
 > **Nota para el educador:** la película tiene escenas de violencia en la cárcel, incluida violencia sexual. Para Scouts, conviene elegir escenas o pensarlo dos veces; revisen la calificación y avisen a las familias.

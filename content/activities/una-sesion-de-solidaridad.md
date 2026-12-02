@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,7 +155,8 @@ Armen un mazo de tarjetas con cosas que usamos todos los días, a propósito des
 
 Para los castores, hagan cada cosa de un color, así las distinguen fácil.
 
-## Desarrollo (40 min)
+## Desarrollo
+*Duración: 40 min.*
 1. Repartan 10 tarjetas iguales a cada protagonista: uno recibe todas de agua, otro todas de comida, y así.
 2. **Objetivo:** conseguir una tarjeta de cada cosa, cambiando con los demás. No van a poder: no alcanzan las de agua, comida y remedios.
 3. Los dirigentes también juegan, y pueden hacer «trampa»: cambiar una tele por tres pelotas, por ejemplo.
@@ -167,7 +168,7 @@ Para los castores, hagan cada cosa de un color, así las distinguen fácil.
 
 > **Nota para el educador:** el «robo» del dirigente puede frustrar a los más chicos. Explíquenlo bien en la charla y cierren con algo concreto que la unidad pueda hacer.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Participaron?
 
 ## Texto original completo de la actividad

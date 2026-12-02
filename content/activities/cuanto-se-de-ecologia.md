@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/cuanto-se-de-ecologia.jpg"
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -179,15 +179,15 @@ Vamos a pensar y descubrir cuánto es nuestro impacto en la ecología y el medio
 5. Entre preguntas, el facilitador explica el impacto de las acciones en el medio ambiente.
 6. Se repite para cada pregunta/afirmación.
 
-## Lista de Preguntas
+### Lista de Preguntas
 
-### Concientización general
+#### Concientización general
 1. Quiero ayudar a disminuir el impacto humano en la naturaleza. (SÍ / NO / MÁS O MENOS)
 2. Sé cómo disminuir el impacto humano en la naturaleza. (SÍ / NO / MÁS O MENOS)
 3. Yo contamino. (MUCHO / POQUITO / NADA)
 4. Tiro basura en la calle. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 
-### Plásticos
+#### Plásticos
 5. Sé qué plásticos contaminan. (SÍ / NO / MÁS O MENOS)
 6. Uso pajitas de plástico para tomar gaseosas. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 7. Uso cubiertos descartables para comer. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
@@ -195,17 +195,17 @@ Vamos a pensar y descubrir cuánto es nuestro impacto en la ecología y el medio
 9. Tiro las botellas plásticas a la basura. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 10. Sé lo que son los plásticos de un solo uso. (SÍ / NO / MÁS O MENOS)
 
-### Hábitos de reciclaje
+#### Hábitos de reciclaje
 11. Separo la basura antes de tirarla. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 12. Cuando hago las compras llevo una bolsa. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 13. Tiro las pilas usadas a la basura. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 
-### Ahorro de recursos
+#### Ahorro de recursos
 14. Apago la luz al salir de la habitación. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 15. Cierro bien la canilla cuando no la uso. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 16. Cierro bien la canilla mientras me lavo los dientes. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 
-### Conocimiento e impacto
+#### Conocimiento e impacto
 17. Sé qué impacto tiene la contaminación en los ecosistemas, en la salud de las personas y en las comunidades. (SÍ / NO / MÁS O MENOS)
 18. Participo de eventos que abordan la contaminación de los ecosistemas acuáticos y terrestres. (SÍ / NO / MÁS O MENOS)
 

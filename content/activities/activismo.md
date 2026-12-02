@@ -66,6 +66,9 @@ tags:
 
 # ========== ENLACES ==========
 link:
+  - url: "https://www.endinghunger.org/es/act-petition.html"
+    caption: "endinghunger.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

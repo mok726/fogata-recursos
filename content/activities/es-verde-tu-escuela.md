@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/es-verde-tu-escuela.jpg"
 original: false
 Origin: "Insignia de Ciudades Verdes - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -72,6 +72,9 @@ link:
     icon: "link"
   - url: "https://8billiontrees.com/carbon-offsets-credits/carbon-ecological-footprint-calculators/carbon-footprint-calculator-for-students/"
     caption: "Calculadora de huella de carbono para estudiantes"
+    icon: "link"
+  - url: "https://www.greenschools.net/article.php-id=271.html"
+    caption: "greenschools.net (enlace del original)"
     icon: "link"
 files: []
 

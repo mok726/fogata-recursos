@@ -188,10 +188,11 @@ Hacela después de [Los 10 Principios del Diálogo](../los-10-principios-del-dia
 - ¿Qué lugar tiene el diálogo en tu vida fuera del escultismo?
 - ¿Qué podrías empezar a hacer, o hacer distinto, después de esta actividad?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Dialogical Scout. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/dialogical-scout
+Organización Mundial del Movimiento Scout. 2022. Dialogical Scout. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/dialogical-scout](https://sdgs.scout.org/activity-type/dialogical-scout)
+

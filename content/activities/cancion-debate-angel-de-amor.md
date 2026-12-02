@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=TiuTgJm_kAE"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Una canción sobre alas cortadas y sueños de volar. Sirve para imaginar situaciones en las que se pierde la libertad y para pensar qué nos «enjaula el alma».
 
-> **Canción:** «Ángel de amor», de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Ángel de amor», de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=TiuTgJm_kAE), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -154,7 +157,7 @@ Una canción sobre alas cortadas y sueños de volar. Sirve para imaginar situaci
    - ¿Cómo se le pueden cortar las alas a alguien?
    - ¿Y arrancarle los sueños? ¿Les pasó alguna vez?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo? ¿Cómo se pueden cortar las alas? ¿Y arrancar los sueños?
 
 ## Texto original completo de la actividad

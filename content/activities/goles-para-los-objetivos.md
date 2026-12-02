@@ -166,11 +166,12 @@ Un partido para generar ideas: cada vez que un equipo mete un gol, gana un «gol
 3. Los equipos juntan esos «goles» y los usan como inspiración para generar más ideas para su proyecto.
 4. Opcional: compiten por juntar más goles, ideas, presupuesto u otros recursos para su proyecto.
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** prepará antes un mazo de tarjetas con palabras disparadoras (agua, reciclar, vecinos, plaza, energía, escuela…) y al final del partido cada equipo arma una propuesta usando sus tarjetas.
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Goals for the Goals. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/goals-goals
+Organización Mundial del Movimiento Scout. 2024. Goals for the Goals. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/goals-goals](https://sdgs.scout.org/activity-type/goals-goals)
+

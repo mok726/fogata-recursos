@@ -175,4 +175,4 @@ Los protagonistas aprenden a reconocer emociones por la cara y el lenguaje corpo
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. It's mime time!. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/its-mime-time
+Organización Mundial del Movimiento Scout. 2025. It's mime time!. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/its-mime-time](https://sdgs.scout.org/activity-type/its-mime-time)

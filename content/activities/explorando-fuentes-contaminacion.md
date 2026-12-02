@@ -184,14 +184,15 @@ Las cuencas pueden ser afectadas por dos tipos de contaminación: fuente puntual
 5. Llevá las muestras de vuelta al salón y pregunta a los participantes cómo la introducción de esos elementos en la cuenca local podría afectar negativamente al cuerpo de agua donde terminarán.
 6. ¿Cómo podría esta situación afectar a la vida silvestre o a las personas allí?
 
-## ¡Tomá las precauciones de seguridad necesarias y supervisa a tu grupo para asegurarte de que nadie recoja artículos peligrosos!
-
 ## Cierre
 - ¿Cuál fue la peor fuente de contaminación que encontraste? Explicá por qué.
 - ¿Cómo podría la contaminación de la cuenca afectar a la vida acuática?
 - ¿Hay alguna fuente de contaminación en tu vecindario? ¿Cuál podría ser una posible solución?
 
 > **Nota de seguridad:** usen guantes y no levanten con la mano vidrios, jeringas, latas filosas ni envases de productos químicos: se marcan y se avisa a un adulto o a la autoridad local.
+
+## Seguridad
+¡Tomá las precauciones de seguridad necesarias y supervisa a tu grupo para asegurarte de que nadie recoja artículos peligrosos!
 
 ## Texto original completo de la actividad
 

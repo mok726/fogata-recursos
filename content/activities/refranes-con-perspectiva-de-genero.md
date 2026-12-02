@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,7 +166,7 @@ Los refranes y las frases que escuchamos todos los días también enseñan cómo
    - ¿De qué manera ayudan o frenan la igualdad de género?
 3. **Variante:** sumen palabras que cambian de sentido según el género, como «zorro» y «zorra», o «un hombre público» y «una mujer pública».
 
-## Evaluación
+## Cierre
 - ¿Reconocen los estereotipos de género?
 - ¿Ven el problema en la sociedad y lo discuten?
 - ¿Empiezan a fijarse en el lenguaje que usan ellos y los demás?

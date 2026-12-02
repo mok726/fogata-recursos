@@ -66,6 +66,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
+  - url: "https://www.ctv.es"
+    caption: "ctv.es (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -157,7 +160,7 @@ Con un juego de pelota, los castores aprenden a respetarse y descubren las desig
 ## Cierre
 ¿Se divirtieron? ¿Participaron todos? ¿Cómo se sintieron? ¿Se sintieron apoyados? ¿Jugaron para ganar o para divertirse? ¿Qué sintió el equipo con desventajas?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Juegos para la paz (www.ctv.es) y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

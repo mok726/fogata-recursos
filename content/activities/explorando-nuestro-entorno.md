@@ -198,14 +198,6 @@ Muchas veces no somos conscientes del entorno en que vivimos y qué es lo que pa
 ### Paso 4: Registro
 5. Registren cada hallazgo en el cuaderno de campo, con una foto, un dibujo o una descripción, y dejen todo donde lo encontraron. Si encontraron residuos, pueden juntarlos con guantes al final, para dejar el lugar mejor de lo que estaba.
 
-## ODS involucrados
-- **ODS 4:** Educación de calidad
-- **ODS 6:** Agua limpia y saneamiento
-- **ODS 12:** Producción y consumo responsables
-- **ODS 13:** Acción por el clima
-- **ODS 14:** Vida submarina
-- **ODS 15:** Vida de ecosistemas terrestres
-
 ## Cierre
 - ¿Qué elementos fueron más fáciles de encontrar? ¿Cuáles fueron más difíciles?
 - ¿Qué evidencias de intervención humana encontraron?

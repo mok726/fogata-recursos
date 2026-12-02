@@ -75,6 +75,9 @@ tags:
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
+  - url: "http://blackstonestudios.net/post-8"
+    caption: "blackstonestudios.net (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

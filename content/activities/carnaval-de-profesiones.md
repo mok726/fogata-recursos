@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,7 +148,7 @@ Juntá disfraces y accesorios. Si podés, preguntá antes qué profesiones les i
 2. Cada lobato se disfraza y lo cuenta a los demás.
 3. Por seisenas, o entre todos, elijan por consenso una profesión que represente al grupo.
 
-## Variantes
+### Variantes
 - Los dirigentes vienen disfrazados de lo que quieran.
 - Repetir el juego con un solo material para hacer el disfraz y comparar.
 - Usar las ideas para una fiesta de carnaval o una cacería.

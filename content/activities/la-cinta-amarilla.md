@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -156,7 +156,7 @@ Durante cualquier actividad habitual, algunos protagonistas llevan una cinta ama
 
 > **Nota de cuidado:** limitá la duración y la dureza de las «condiciones especiales». No elijas para la cinta a chicos que ya sufren exclusión o burlas en el grupo, y no la uses con quien tenga una situación personal delicada. Si alguien la pasa mal, cortá la actividad y explicá. La charla final es obligatoria y tiene que dejar claro que fue una simulación.
 
-## Variantes
+### Variantes
 En lugar de cintas: una marca en la cara, un sombrero de paja o cualquier distintivo.
 
 ## Cierre

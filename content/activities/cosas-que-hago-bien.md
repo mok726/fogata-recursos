@@ -163,7 +163,7 @@ Armen una ficha con dos flechas, una para arriba y otra para abajo, y esta lista
 
 > **Nota para el educador:** adapten la lista a la edad. La de arriba está pensada para la Unidad Scout; con caminantes y rovers sumen cosas como organizar una salida, hablar en público o cocinar para el grupo.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron? ¿Qué otras actividades se les ocurren?
 
 ## Texto original completo de la actividad

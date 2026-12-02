@@ -165,7 +165,7 @@ El agua es vida. Durante millones de años, la vida en la Tierra ha dependido de
 
 ## Preparación
 1. Asegurate de que los participantes tengan acceso a Internet.
-2. Prepará la dirección web: https://www.unwater.org/statistics_KWIP.html
+2. Prepará la dirección web: [https://www.unwater.org/statistics_KWIP.html](https://www.unwater.org/statistics_KWIP.html)
 3. Dividí a los participantes en grupos pequeños.
 
 ## Desarrollo

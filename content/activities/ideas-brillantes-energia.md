@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/ideas-brillantes-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -69,6 +69,9 @@ tags:
 link:
   - url: "https://web.archive.org/web/20120326121608/http://www.sustainableenergyforall.org:80/about/success-stories"
     caption: "Historias de éxito de Energía Sostenible para Todos"
+    icon: "link"
+  - url: "https://www.sustainableenergyforall.org/about/success-stories"
+    caption: "sustainableenergyforall.org (enlace del original)"
     icon: "link"
 files: []
 
@@ -168,7 +171,7 @@ Hay muchas ideas y proyectos geniales para la eficiencia energética. Por ejempl
 ### Parte I - Investigación
 Investigá un proyecto de energía sostenible:
 
-**Fuente sugerida:** www.sustainableenergyforall.org/about/success-stories
+**Fuente sugerida:** [www.sustainableenergyforall.org/about/success-stories](https://www.sustainableenergyforall.org/about/success-stories)
 
 **Ejemplos de proyectos:**
 - Riego por goteo solar en Benin

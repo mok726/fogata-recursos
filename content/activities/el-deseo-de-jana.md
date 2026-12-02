@@ -68,6 +68,9 @@ link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-09/El%20deseo%20de%20Jana%20castellano_0.pdf"
     caption: "Material original de Manos Unidas, en castellano (PDF)"
     icon: "pdf"
+  - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
+    caption: "Recursos educativos de Manos Unidas"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

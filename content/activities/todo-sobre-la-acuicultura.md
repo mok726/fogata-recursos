@@ -166,10 +166,11 @@ Investigá todo lo que puedas sobre la acuicultura y los tipos que se practican 
 - ¿Qué impactos negativos puede tener si no se gestiona bien?
 - ¿Cómo puede la acuicultura ser más sostenible?
 
-## Extensión
+### Extensión
 Investigá sobre nuevos enfoques para reducir el impacto ambiental de la acuicultura, como la acuicultura combinada que produce algas marinas, bivalvos y peces al mismo tiempo. ¿Por qué creés que estos métodos no han sido adoptados más rápidamente? ¿Cómo se podría promover este tipo de acuicultura?
 
 ---
+
 ## Texto original completo de la actividad
 
 **C.08 Todo sobre la Acuicultura**

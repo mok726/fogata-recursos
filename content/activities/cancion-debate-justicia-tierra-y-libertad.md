@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=1Ibhh4quX4I"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Una canción que recuerda a Emiliano Zapata y Pancho Villa, líderes de la Revolución Mexicana, y habla de hermanos de otras razas, de una revolución de amor, de democracia y burocracia. Sirve para pensar en lugares donde falta la libertad y en su relación con la guerra y la violencia.
 
-> **Canción:** «Justicia, tierra y libertad», de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Justicia, tierra y libertad», de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=1Ibhh4quX4I), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -155,7 +158,7 @@ Una canción que recuerda a Emiliano Zapata y Pancho Villa, líderes de la Revol
    - ¿Qué es tener libertad y dignidad?
    - ¿Saben quiénes fueron Zapata y Villa?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo? ¿Pensaron en qué significa tener libertad y dignidad?
 
 ## Texto original completo de la actividad

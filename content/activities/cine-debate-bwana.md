@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -67,6 +67,9 @@ tags:
 link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
+    icon: "pdf"
+  - url: "https://www.undiadecineiespiramidehuesca.com/Web/guiasdidacticas/Bwana.pdf"
+    caption: "Documento PDF en undiadecineiespiramidehuesca.com (del original)"
     icon: "pdf"
 files: []
 
@@ -153,7 +156,7 @@ Sirve para conocer el rechazo a la inmigración, entender las distintas posturas
 
 > **Nota para el educador:** es una película para público adulto, con escenas de violencia racista. Mírenla antes y decidan si la ven entera o por escenas con su unidad. Si la unidad es de chicos de 11 o 12 años, piénsenlo dos veces. Transcurre en España, pero el tema no es lejano: piensen también en cómo se trata a las personas migrantes en su país.
 
-## Después de la película
+## Desarrollo
 - Describan a cada personaje con una frase corta o unos adjetivos: Antonio, Dori, Ombasi, los hijos, los contrabandistas, el grupo de *skins*.
 - ¿Cuáles son las dos razones por las que Antonio y su familia se sienten amenazados y buscan ayuda?
 - ¿Qué personaje dice cada una de estas frases?
@@ -165,7 +168,7 @@ Sirve para conocer el rechazo a la inmigración, entender las distintas posturas
 - ¿Cuál es el tema principal de la película? ¿Y el mensaje que nos deja?
 - ¿Escucharon frases parecidas en su barrio, en la escuela o en las redes? ¿Qué hacemos cuando las escuchamos?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían los personajes? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

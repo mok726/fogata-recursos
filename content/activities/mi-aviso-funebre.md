@@ -68,6 +68,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "http://gerza.com/"
+    caption: "gerza.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -158,7 +161,7 @@ Una dinámica para ver la propia vida con más claridad desde la perspectiva de 
 
 > **Nota para el educador:** esta dinámica puede angustiar a algunas personas: transmitan tranquilidad. No la hagan si alguien del grupo está atravesando una pérdida, una enfermedad grave o un momento emocional difícil, y estén atentos a señales de riesgo. Si alguien se angustia, acompáñenlo aparte y sigan el protocolo de cuidado de su organización. Compartir es siempre voluntario.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron? ¿Cómo pueden aplicar lo aprendido en su vida diaria?
 
 ## Texto original completo de la actividad

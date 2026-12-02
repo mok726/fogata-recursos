@@ -68,6 +68,18 @@ link:
   - url: "../el-milagro-de-una-conciencia/"
     caption: "Ficha relacionada: El Milagro de una Conciencia"
     icon: "link"
+  - url: "https://stellarium.org/fr/"
+    caption: "stellarium.org (enlace del original)"
+    icon: "link"
+  - url: "https://mythologica.fr/grec/constellation.htm"
+    caption: "mythologica.fr (enlace del original)"
+    icon: "link"
+  - url: "https://dailygeekshow.com/constellations-noms-histoire/"
+    caption: "dailygeekshow.com (enlace del original)"
+    icon: "link"
+  - url: "http://www.dream-catcher.fr/doc/Legendes-Les-Etoiles.pdf"
+    caption: "Documento PDF en dream-catcher.fr (del original)"
+    icon: "pdf"
 files: []
 references:
   - title: "Sens'Action – La tête dans les étoiles_Éclaireurs fiche 1 (Éclaireurs)"

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf"
     caption: "Repensar el mundo - ASDE Scouts de España, 2003 (PDF)"
     icon: "pdf"
+  - url: "https://www.pangea.org/ropalimpia"
+    caption: "pangea.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -175,7 +178,7 @@ Los dirigentes tienen que manejar los conceptos de comercio justo y consumo resp
 
 > **Nota:** en Argentina y otros países de la región hay organizaciones y ferias de comercio justo y de economía social y solidaria, y productos de cooperativas y de la agricultura familiar. Averiguá qué hay cerca de tu grupo: puede ser más accesible que una «tienda de comercio justo» como las que menciona la ficha original.
 
-## Variantes
+### Variantes
 - Estirala en varias reuniones, para que tengan tiempo de investigar los productos.
 - Sumen los productos que se consumen en sus casas.
 - Visiten una feria o un comercio de comercio justo, o inviten a una organización que trabaje el tema a dar una charla.

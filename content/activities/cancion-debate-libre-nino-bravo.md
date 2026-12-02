@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=cA8ZjLAi_mE"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Pocos saben que «Libre» cuenta la historia de Peter Fechter, un obrero de 18 años que en 1962 quiso cruzar el Muro de Berlín junto con un amigo. Los guardias le dispararon y quedó una hora herido en la «franja de la muerte», sin que nadie se animara a ayudarlo. Su amigo logró escapar. Hoy hay un monumento en su honor. Con la canción y esta historia, los scouts se ponen en el lugar de quienes no tienen libertad.
 
-> **Canción:** «Libre», de Nino Bravo (1972). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Libre», de Nino Bravo (1972). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=cA8ZjLAi_mE), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -155,7 +158,7 @@ Pocos saben que «Libre» cuenta la historia de Peter Fechter, un obrero de 18 a
    - ¿Qué arriesgaba Peter? ¿Por qué nadie lo ayudó?
    - ¿Hay hoy muros, físicos o de otro tipo, que quitan libertad?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo? ¿Habían pensado antes en cómo era Alemania con el Muro de Berlín?
 
 ## Texto original completo de la actividad

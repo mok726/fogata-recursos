@@ -73,7 +73,10 @@ tags:
   - atmosfera
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "http://sln.fi.edu/tfi/activity/Earth/Earth-5.html"
+    caption: "sln.fi.edu (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

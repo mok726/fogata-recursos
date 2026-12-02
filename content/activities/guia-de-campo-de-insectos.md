@@ -73,7 +73,16 @@ tags:
   - guia-de-campo
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.amentsoc.org/bug-club/fun/experiment-pooter.html"
+    caption: "amentsoc.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.rspb.org.uk/Images/Make_a_sweep_net_tcm9-195580.pdf"
+    caption: "Documento PDF en rspb.org.uk (del original)"
+    icon: "pdf"
+  - url: "https://www.uc.cl/sw_educ/agronomia/insectos/html/colecta.html#aspirador"
+    caption: "uc.cl (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

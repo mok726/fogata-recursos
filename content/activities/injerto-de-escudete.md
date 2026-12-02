@@ -169,7 +169,7 @@ Injertar es «pegarle» a una planta un pedacito de otra para que crezcan juntas
 6. **Atar.** Atá firme con rafia o cinta, de abajo hacia arriba, cubriendo los cortes pero **dejando la yema al aire**.
 7. **Etiquetar.** Cada injerto lleva una etiqueta con la variedad, la fecha y quién lo hizo.
 
-## Seguimiento
+### Seguimiento
 - **A los 15 días:** tocá el pecíolo. Si se cae solo, el injerto **prendió**. Si está negro y duro, no prendió (se puede repetir más arriba o del otro lado del tallo). En los que prendieron, desatá la rafia para que no estrangule la planta.
 - **Invierno:** no se hace nada; la yema duerme.
 - **Agosto:** se **descopa** el pie: se corta el tallo unos **10 cm por encima** de la yema injertada.

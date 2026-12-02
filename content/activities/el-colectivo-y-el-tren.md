@@ -154,7 +154,7 @@ Un colectivo y un tren discuten quién es más libre.
 
 > **El cuento:** «El autobús y el ferrocarril», de valores.com.mx. Esta ficha no reproduce el cuento, que tiene derechos de autor. Lo encuentran en valores.com.mx.
 
-## Antes de empezar
+## Preparación
 Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen algunas preguntas para que a los protagonistas les resulte más fácil analizarlo.
 
 ## Desarrollo
@@ -164,12 +164,12 @@ Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen alguna
 4. Propongan que reinventen la historia como quieran, o denles alguna idea.
 5. Cada uno hace un dibujo inspirado en el cuento, o hagan uno entre todos en un papel afiche largo.
 
-## Preguntas
+### Preguntas
 - ¿Quién les parece más libre, el colectivo o el tren? ¿Por qué?
 - ¿Por qué cuanta más libertad hay, más responsabilidad hace falta?
 - ¿Cómo usan ustedes su libertad?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos del cuento? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

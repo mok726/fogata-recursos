@@ -65,6 +65,12 @@ tags:
   - conchas
 
 link:
+  - url: "https://www.youtube.com/watch?v=55D8TGRsl4k"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
+  - url: "http://science.howstuffworks.com/innovation/everyday-innovations/experiment1.htm"
+    caption: "science.howstuffworks.com (enlace del original)"
+    icon: "link"
 
 files: []
 
@@ -159,7 +165,7 @@ Realizá un experimento para entender cómo el aumento de la acidez del océano 
 
 ## Preparación
 1. Reuní los materiales: tres jarras, agua, vinagre, agua carbonatada, conchas y tiras de pH.
-2. Mirá el video sobre acidificación del océano.
+2. Mirá [el video sobre acidificación del océano](https://www.youtube.com/watch?v=55D8TGRsl4k).
 
 > **Opción:** si no consiguen conchas, usen cáscaras de huevo (también son de carbonato de calcio).
 

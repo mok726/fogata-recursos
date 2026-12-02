@@ -173,11 +173,12 @@ Una ronda de historias: por turnos, cada uno cuenta algo de su vida y los demás
 
 Remarcá cómo contar historias fortalece los vínculos y cómo conocer a alguien nos acerca.
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** funciona muy bien en el fogón de campamento.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Get to Know Me. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/get-know-me
+Organización Mundial del Movimiento Scout. 2025. Get to Know Me. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/get-know-me](https://sdgs.scout.org/activity-type/get-know-me)
+

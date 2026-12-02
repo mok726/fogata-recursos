@@ -64,6 +64,9 @@ tags:
 
 # ========== ENLACES ==========
 link:
+  - url: "https://www.un.org/Pubs/CyberSchoolBus"
+    caption: "un.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

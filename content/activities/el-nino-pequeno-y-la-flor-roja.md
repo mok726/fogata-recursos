@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -64,6 +64,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
+  - url: "https://www.terra.es/personal/kokopaco/florroja.html"
+    caption: "terra.es (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

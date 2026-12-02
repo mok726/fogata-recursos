@@ -63,6 +63,9 @@ link:
   - url: "https://web.archive.org/web/20160911031016/http://alquimistasdelapalabra.com/Poesia/7_limerik/index.html"
     caption: "Cómo escribir un limerick (español)"
     icon: "read_more"
+  - url: "https://www.alquimistasdelapalabra.com/Poesia/7_limerik/index.html"
+    caption: "alquimistasdelapalabra.com (enlace del original)"
+    icon: "link"
 
 files: []
 

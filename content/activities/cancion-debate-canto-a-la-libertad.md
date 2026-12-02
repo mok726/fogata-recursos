@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=Oa9S_9pbzKE"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Una canción escrita en los últimos años de la dictadura en España, que imagina un día en que habrá libertad. Habla del pan nunca repartido y de hacer un camino juntos. Sirve para pensar en lugares donde falta la libertad y en lo que cuesta conseguirla.
 
-> **Canción:** «Canto a la libertad», de José Antonio Labordeta (1975). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Canto a la libertad», de José Antonio Labordeta (1975). Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=Oa9S_9pbzKE), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -154,7 +157,7 @@ Una canción escrita en los últimos años de la dictadura en España, que imagi
    - ¿Qué quiere decir el viento que arrastre los matojos?
    - ¿Qué significa hacer un camino en un mismo trazado?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo?
 
 ## Texto original completo de la actividad

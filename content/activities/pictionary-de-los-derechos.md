@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ Revisá la Declaración Universal de Derechos Humanos y la Convención sobre los
 4. Gana el equipo que más adivinó cuando se acaban las tarjetas.
 5. Después de cada tarjeta, o al final, conversen sobre los valores que hay detrás: igualdad, justicia, respeto a las diferencias.
 
-## Variantes
+### Variantes
 Con mímica, como el juego de las películas.
 
 ## Cierre

@@ -80,6 +80,15 @@ link:
   - url: "../rincones-sobre-la-muerte/"
     caption: "Versión 2006: Rincones Sobre la Muerte"
     icon: "link"
+  - url: "https://kairosgame.com/roues-des-emotions"
+    caption: "kairosgame.com (enlace del original)"
+    icon: "link"
+  - url: "https://lesscouts.be/no_cache/telecharger/grenier1/-/edition/-/4263.html?L=0"
+    caption: "Les Scouts: descargas y herramientas (del original)"
+    icon: "link"
+  - url: "https://www.iletaitunehistoire.com/genres/contes-et-legendes/lire/biblidcon_076#histoire"
+    caption: "iletaitunehistoire.com (enlace del original)"
+    icon: "link"
 files: []
 references:
   - title: "Sens'Action – La mort (Baladins)"

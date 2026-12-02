@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/cuanto-plastico-uso.jpg"
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -179,14 +179,14 @@ Vamos a pensar y descubrir cuánto plástico usamos, y después vamos a pensar c
 5. Entre preguntas, el facilitador explica el impacto de las acciones en el medio ambiente.
 6. Se repite para cada pregunta/afirmación.
 
-## Lista de Preguntas
+### Lista de Preguntas
 
-### Lo que sé
+#### Lo que sé
 1. Sé qué objetos de plástico uso todos los días. (SÍ / NO / MÁS O MENOS)
 2. Sé qué es un plástico "de un solo uso". (SÍ / NO / MÁS O MENOS)
 3. Sé adónde va el plástico cuando lo tiro a la basura. (SÍ / NO / MÁS O MENOS)
 
-### Comer y tomar
+#### Comer y tomar
 4. Uso pajitas de plástico para tomar gaseosas. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 5. Compro agua o gaseosas en botellas descartables. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 6. Llevo mi propia botella o cantimplora reutilizable. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
@@ -194,11 +194,11 @@ Vamos a pensar y descubrir cuánto plástico usamos, y después vamos a pensar c
 8. Cuando pedimos delivery, pedimos que no manden cubiertos ni sobrecitos de plástico. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 9. Llevo la merienda en un táper o en una bolsa reutilizable, no en bolsitas o film. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 
-### Comprar
+#### Comprar
 10. Cuando hago las compras llevo una bolsa reutilizable. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 11. Elijo productos con menos envoltorio de plástico. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 
-### Después de usarlo
+#### Después de usarlo
 12. Separo el plástico del resto de la basura. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 13. Lleno botellas de amor con los plásticos que no se reciclan. (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)
 14. Reutilizo envases de plástico antes de tirarlos (macetas, lapiceros, organizadores). (SIEMPRE / CASI SIEMPRE / ALGUNAS VECES / NUNCA)

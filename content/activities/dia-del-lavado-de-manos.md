@@ -191,13 +191,13 @@ Lavarse las manos con jabón es la forma más efectiva y económica de prevenir 
 8. Cuando estén listos, contacten a otros grupos o clases para presentar su espectáculo de títeres sobre el lavado de manos.
 9. Pueden presentarlo también a la comunidad.
 
-## Nota
-Pueden realizar esta actividad el 15 de octubre, el Día Mundial del Lavado de Manos, o pueden elegir cualquier otra fecha. ¡Siempre es un buen momento para informar a otros sobre la importancia del lavado de manos!
-
 ## Cierre
 - ¿Por qué es importante enseñar a otros sobre el agua y el saneamiento?
 - ¿Después de qué actividades deberías lavarte las manos? ¿Por qué?
 - ¿Por qué podemos decir que "el agua es vida"?
+
+## Notas para el educador
+Pueden realizar esta actividad el 15 de octubre, el Día Mundial del Lavado de Manos, o pueden elegir cualquier otra fecha. ¡Siempre es un buen momento para informar a otros sobre la importancia del lavado de manos!
 
 ## Texto original completo de la actividad
 

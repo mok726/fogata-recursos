@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -184,7 +184,7 @@ Preparen una tarjeta por mujer, con su nombre y lo que logró. Algunos ejemplos:
   - Rosalind Franklin, clave en el descubrimiento de la estructura del ADN.
   - Olave Baden-Powell, Jefa Guía Mundial.
 
-## Propuestas
+## Desarrollo
 1. **Cada mujer con su logro (todo el Grupo):** al estilo de «cada oveja con su pareja», repartan a cada protagonista el nombre de una mujer o una reseña de lo que hizo. Los Rovers ayudan a los más chicos. Cuando el dirigente dice «¡ya!», cada uno busca su pareja. Al final, cada pareja presenta a su mujer.
 2. **Cómo vivían nuestras abuelas:** una semana antes, pidan que pregunten a sus abuelas cómo vivían cuando eran chicas. Después, por equipos (pueden mezclar ramas), ponen en común lo que averiguaron y actúan una escena de cómo se vivía hace 60 años. Cierren con un debate: ¿qué cambió? ¿Cómo creen que será en el futuro?
 3. **Mural:** armen un mural con los logros de las mujeres, con fechas y fotos.
@@ -194,7 +194,7 @@ Preparen una tarjeta por mujer, con su nombre y lo que logró. Algunos ejemplos:
    - En pequeños grupos, respondan: ¿en qué épocas encontraron más ejemplos? ¿En qué regiones? ¿Qué relación ven con el acceso de las niñas a la escuela?
    - Pongan en común las respuestas.
 
-## Evaluación
+## Cierre
 - ¿Recuerdan a algunas de estas mujeres y lo que hicieron?
 - ¿Reconocen los aportes de las mujeres a la sociedad?
 

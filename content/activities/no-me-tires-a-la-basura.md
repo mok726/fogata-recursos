@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -161,7 +161,7 @@ Empezá explicando que un **residuo** es cualquier cosa que dejamos de usar y ti
 
 > **Nota de actualización:** si no hay CD viejos, reemplazalos por tapitas de plástico o latas aplastadas.
 
-## Variante
+### Variante
 Con los títeres pueden armar después una función.
 
 ## Cierre

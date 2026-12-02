@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -169,11 +169,11 @@ Los cuentos tradicionales transmiten una idea de cómo tienen que ser los varone
    - ¿Quién toma las decisiones?
 5. Cierren con la idea central: las cualidades, las habilidades y los gustos de cada uno no vienen determinados por ser nena o varón.
 
-## Variantes
+### Variantes
 - En lugar de cuentos, usen chistes que conozcan los protagonistas.
 - La publicación propone seguir con «Rehaciendo cuentos»: reescribir el cuento cambiando los roles.
 
-## Evaluación
+## Cierre
 - ¿Reconocen los estereotipos de género?
 - ¿Reconocen que las características de cada persona no están ligadas a su género?
 

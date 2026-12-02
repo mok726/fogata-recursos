@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/junta-cuida-pesa.jpg"
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -168,8 +168,8 @@ Actividad recurrente de recolección de residuos para campamentos de Manada. Cad
 - Fomentar el trabajo en equipo y la competencia sana.
 - Vincular la actividad con el cuidado del medio ambiente.
 
-## Preparación (antes del campamento)
-
+## Preparación
+*Antes del campamento.*
 ### Materiales
 1. Preparar una bolsa resistente por seisena, y una bolsita chica y un par de guantes por lobato.
 2. Identificar cada bolsa con el nombre y color de la seisena.

@@ -155,7 +155,7 @@ Con una asociación libre de palabras, los lobatos descubren los estereotipos qu
 2. Elegí algunas palabras para analizar: silla de ruedas, ciego, sordo, bastón, anteojos.
 3. Comparen qué les sugirió a cada uno. ¿Qué estereotipos aparecieron? ¿Por qué?
 
-## Palabras sugeridas
+### Palabras sugeridas
 perro, televisión, libro, azul, planta, casa, nena, fuerza, bebé, sueño, pelo, bastón, muleta, sordo, mujer, cansancio, anteojos, grito, mesa, pueblo, miedo, policía, sentimientos, abuela, escalón, mar, agua, hoja, verde, silla de ruedas, guitarra, ciego, puerta, rockero, autismo.
 
 > **Adaptación:** la lista original incluye palabras como «cocaína», «drogadictos», «sida», «macho», «manco» o «cojo». Para lobatos de 8 a 11 años las sacamos o las cambiamos; con edades mayores podés usar la lista completa del original. Cambiá también las palabras según lo que quieras trabajar: migración, interculturalidad, cooperación.
@@ -165,7 +165,7 @@ perro, televisión, libro, azul, planta, casa, nena, fuerza, bebé, sueño, pelo
 ## Cierre
 ¿Qué palabras nos sorprendieron? ¿Pensamos lo mismo después de conversar?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Colectivo Amani y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

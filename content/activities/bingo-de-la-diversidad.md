@@ -182,10 +182,11 @@ Trabaja los requisitos **Escuchar** y **Responder** del desafío Diálogo para l
 - ¿Alguna diferencia cambió la primera impresión que tenías de alguien?
 - ¿Cómo podemos usar esto en los próximos proyectos del grupo?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Diversity Bingo. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/diversity-bingo
+Organización Mundial del Movimiento Scout. 2022. Diversity Bingo. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/diversity-bingo](https://sdgs.scout.org/activity-type/diversity-bingo)
+

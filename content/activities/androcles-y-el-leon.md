@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -150,7 +150,7 @@ La antigua fábula de Androcles, en la versión de ASDE que está más abajo, pa
    - ¿Por qué el león no lo atacó?
    - Si el león lo hubiera atacado, ¿a alguien le habría importado?
 
-## Variantes
+### Variantes
 Pueden incluir el cuento en una sesión de cuentos, con el lugar ambientado.
 
 ## Cierre

@@ -161,7 +161,7 @@ Pensá una palabra o frase relacionada con la vida de la colonia que tenga tanta
 ## Cierre
 ¿Se divirtieron? ¿Participaron todos? ¿Cómo se sintieron? ¿Pueden usar esto en la escuela o en casa?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Juegos de educación en el desarrollo para Scouts y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

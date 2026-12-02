@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/calificacion-carbono-pais.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -177,7 +177,7 @@ Investigá las emisiones de CO₂ por país:
 - ¿Cuáles son las razones de su posición?
 - ¿Cómo se compara con otros países?
 
-**Fuente sugerida:** https://footprint.wwf.org.uk/#/
+**Fuente sugerida:** [https://footprint.wwf.org.uk/#/](https://footprint.wwf.org.uk/#/)
 
 ### Parte II - Póster
 Creá un póster con tus hallazgos:

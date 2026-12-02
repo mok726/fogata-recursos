@@ -701,8 +701,16 @@ async function shareActivity() {
         <div class="download-list">
           {% for l in link %}
             {% set lurl = l.url if (l.url.startsWith('http') or l.url.startsWith('mailto:')) else 'https://' + l.url %}
-            <a href="{{ lurl }}" class="download-item" target="_blank" rel="noopener">
-              🔗 {{ l.caption or l.url }}
+            {% set lic = l.icon or "link" %}
+            {% if lurl.includes("youtube.com") or lurl.includes("youtu.be") %}{% set lic = "youtube" %}
+            {% elif lic == "link" and (lurl | lower).includes(".pdf") %}{% set lic = "pdf" %}{% endif %}
+            <a href="{{ lurl }}" class="download-item link-item" target="_blank" rel="noopener">
+              {% if lic == "youtube" %}<svg class="link-icon link-icon-youtube" viewBox="0 0 28 20" width="22" height="16" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
+              {% elif lic == "pdf" %}<span class="material-symbols-outlined link-icon" aria-hidden="true">picture_as_pdf</span>
+              {% elif lic == "app" %}<span class="material-symbols-outlined link-icon" aria-hidden="true">smartphone</span>
+              {% elif lic == "read_more" %}<span class="material-symbols-outlined link-icon" aria-hidden="true">read_more</span>
+              {% else %}<span class="material-symbols-outlined link-icon" aria-hidden="true">link</span>{% endif %}
+              {{ l.caption or l.url }}
             </a>
           {% endfor %}
         </div>

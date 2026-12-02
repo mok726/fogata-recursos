@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/biodegradable-o-no.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -76,6 +76,9 @@ link:
   - url: "https://www.sciencelearn.org.nz/resources/1549-biodegradability-experiment"
     caption: "Instrucciones detalladas del experimento"
     icon: "link"
+  - url: "https://openknowledge.fao.org/items/4d60acc8-36c3-4bfb-bbe5-68f17fd8c2ae"
+    caption: "Información de fondo del desafío (FAO, PDF en inglés)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========

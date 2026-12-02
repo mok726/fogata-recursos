@@ -69,6 +69,9 @@ link:
   - url: "www.poetry4kids.com/blog/lessons/how-to-write-an-acrostic-poem"
     caption: "Cómo escribir un poema acróstico"
     icon: "read_more"
+  - url: "https://www.poetry4kids.com/blog/lessons/"
+    caption: "poetry4kids.com (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:
