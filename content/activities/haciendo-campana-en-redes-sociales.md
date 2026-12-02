@@ -115,7 +115,7 @@ image_prompt: "Ultra-wide cinematic website hero banner. Ten-year-old children i
 activity_type:
   - "Expresión artística"
   - "Dinámica de grupos"
-  - "Proyecto comunitario"
+  - "Campaña"
 category:
   - "Paz y desarrollo"
 skills:
