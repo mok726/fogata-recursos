@@ -93,6 +93,12 @@ link:
   - url: "https://web.archive.org/web/20170124211946/http://www.dibujosparapintar.com:80/manualidades_hacer_papel_reciclado.html"
     caption: "Manualidades - papel reciclado"
     icon: "link"
+  - url: "https://www.terra.org/articulos/art02001.html"
+    caption: "terra.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.dibujosparapintar.com/manualidades_hacer_papel_reciclado.html"
+    caption: "dibujosparapintar.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

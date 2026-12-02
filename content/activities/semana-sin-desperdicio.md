@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -72,6 +72,12 @@ link:
   - url: "https://doi.org/10.4060/ce0688en"
     caption: "Food loss & waste – Challenge badge (FAO, 2026, PDF en inglés)"
     icon: "pdf"
+  - url: "https://www.fao.org/3/cb6601en/cb6601en.pdf"
+    caption: "Documento PDF en fao.org (del original)"
+    icon: "pdf"
+  - url: "https://www.un.org/en/observances/end-food-waste-day/resources"
+    caption: "un.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

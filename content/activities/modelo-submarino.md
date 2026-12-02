@@ -69,6 +69,12 @@ link:
   - url: "www.mbari.org/topics/biology/bio-seafloor.htm"
     caption: "Fotos del lecho marino"
     icon: "read_more"
+  - url: "https://www.mbari.org"
+    caption: "mbari.org (enlace del original)"
+    icon: "link"
+  - url: "http://deepseachallenge.com"
+    caption: "deepseachallenge.com (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:
@@ -170,7 +176,7 @@ Construí un modelo del profundo lecho marino con sus características geológic
 
 ## Preparación
 1. Investigá sobre el profundo lecho marino (cadenas montañosas, volcanes, fosas).
-2. Buscá fotografías de referencia (ej. www.mbari.org).
+2. Buscá fotografías de referencia (ej. [www.mbari.org](https://www.mbari.org)).
 3. Reuní materiales reciclados para el modelo.
 
 ## Desarrollo

@@ -173,6 +173,10 @@ rama_caminantes:
 rama_rovers:
   - 30  # Consumo y produzco de manera sostenible y sustentable.
   - 33  # Reconozco que la Tierra es nuestra casa común y promuevo la armonía con la naturaleza.
+link:
+  - url: "http://greenwave.cbd.int/resources/how-to-plant"
+    caption: "greenwave.cbd.int (enlace del original)"
+    icon: "link"
 ---
 
 # ¡Plantá un Árbol!
@@ -183,7 +187,7 @@ Trabajá con un maestro, dirigente o padre para buscar un espacio en la comunida
 ## Preparación
 1. Buscá un espacio en la comunidad donde tengan autorización para plantar un árbol.
 2. Investigá qué tipo de árbol es adecuado para tu área (clima, suelo, espacio disponible).
-3. Visitá el sitio web con instrucciones: http://greenwave.cbd.int/resources/how-to-plant
+3. Visitá el sitio web con instrucciones: [http://greenwave.cbd.int/resources/how-to-plant](http://greenwave.cbd.int/resources/how-to-plant)
 4. Conseguí los materiales necesarios: árbol/plántula, pala, tierra/compost, agua, guantes.
 5. Coordiná con un maestro, dirigente o padre para la supervisión.
 6. Invitá a amigos y familiares a la ceremonia.

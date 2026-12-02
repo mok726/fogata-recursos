@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,13 +154,13 @@ Sirve para ver que un gesto adecuado en el momento adecuado puede cambiarle la v
 
 > **Película:** «Diarios de la calle» (Freedom Writers, Alemania y EE. UU., 2007, 123 min, dirigida por Richard LaGravenese). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
-## Después de la película
+## Desarrollo
 - **Erin:** ¿cómo empieza su relación con los chicos? ¿Cómo reacciona ante el mal comienzo? ¿Por qué la historia de Ana Frank les sirve de ejemplo? ¿Cómo reaccionan cuando les propone escribir un diario?
 - **El curso:** ¿cómo cambia desde que empiezan a escribir hasta el final? ¿Cómo va cambiando su conducta a medida que escriben lo que les pasa?
 - **Los demás:** ¿cómo reaccionan las familias, los otros profesores y la escuela ante esos cambios?
 - ¿Alguien hizo por ustedes un gesto que les cambió algo? ¿Pueden hacerlo ustedes por otro?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían los protagonistas? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

@@ -201,11 +201,12 @@ Repasá los Principios del Diálogo y los conceptos de identidad antes de la act
 - ¿Alguna vez escondiste una parte de tu identidad?
 - ¿Ignorar la identidad de otros puede llevar a un conflicto?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la actividad puede movilizar emociones. Promové la reflexión personal y no obligues a nadie a compartir.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Identity Star. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/identity-star
+Organización Mundial del Movimiento Scout. 2022. Identity Star. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/identity-star](https://sdgs.scout.org/activity-type/identity-star)
+

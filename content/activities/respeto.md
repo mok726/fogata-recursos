@@ -68,6 +68,9 @@ link:
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
+  - url: "https://partage.lesscouts.be/conseil#"
+    caption: "Les Scouts: descargas y herramientas (del original)"
+    icon: "link"
 files: []
 references:
   - title: "Sens'Action – Respect (Baladins)"

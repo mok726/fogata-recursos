@@ -192,11 +192,6 @@ Junto a otros y otras jóvenes preparen un plan de ejercicios (10 minutos máxim
 7. Presenten la reflexión frente a todo el grupo.
 8. Inspiren a otros scouts a llevar una vida más sana.
 
-## ODS involucrados
-- **ODS 3:** Salud y bienestar
-- **ODS 4:** Educación de calidad
-- **ODS 12:** Producción y consumo responsables
-
 ## Cierre
 - ¿Cómo se sintieron al hacer ejercicio regularmente durante un mes?
 - ¿Qué cambios notaron en su cuerpo y en su estado de ánimo?

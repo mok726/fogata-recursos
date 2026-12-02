@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -178,7 +178,7 @@ Es un juego de tablero gigante. Los castores avanzan con un dado y, en cada casi
 1. ¿Qué cosas sanas ya hacen todos los días?
 2. ¿Cuál les cuesta más? ¿Qué podrían probar esta semana?
 
-## Evaluación
+### Evaluación
 La actividad salió bien si los castores participan, aprenden cosas nuevas y corrigen lo que sabían mal.
 
 > **Nota para el educador:** algunas respuestas del original conviene actualizarlas. Para chicos de 5 a 7 años se recomiendan entre 10 y 13 horas de sueño por día, no 7 u 8. Y es mejor comer la fruta entera que tomarla en jugo, aunque sea exprimido. Consultá las guías alimentarias de tu país (en Argentina, por ejemplo, las Guías Alimentarias para la Población Argentina). La casilla «¿Lloraste al vacunarte? Sí: avanzá» puede reemplazarse por una que no premie ni castigue el miedo.

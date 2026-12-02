@@ -168,7 +168,7 @@ El agua es indispensable para animales, plantas y personas. Con este juego, los 
 ## Cierre
 ¿Se divirtieron? ¿Participaron todos? ¿Qué podemos hacer en casa, en la escuela y en el local para cuidar el agua?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Teresa Franquesa y otros y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

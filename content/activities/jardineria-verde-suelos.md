@@ -63,6 +63,9 @@ link:
   - url: "https://www.epa.gov/recycle/composting-home"
     caption: "Guía de compostaje - EPA"
     icon: "read_more"
+  - url: "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/publicaciones/manual_compostaje_tcm30-185063.pdf"
+    caption: "Documento PDF en miteco.gob.es (del original)"
+    icon: "pdf"
 
 files: []
 

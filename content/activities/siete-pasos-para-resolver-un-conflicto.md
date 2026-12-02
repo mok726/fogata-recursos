@@ -173,7 +173,7 @@ Elijan un problema real: algo que pase en el clan, el grupo o la familia.
 ## Cierre
 ¿Cuánto se involucró cada uno? ¿Qué habilidades de comunicación usamos? ¿Podemos usar este método en otros ámbitos?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Rafael Grasa y Paco Cascón y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

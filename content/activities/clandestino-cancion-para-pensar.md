@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,7 +154,7 @@ rama_rovers:
    - ¿Refleja alguna realidad cercana a ustedes? ¿Cuál?
    - ¿Qué les sugieren palabras como «clandestino», «papel», «ilegal»?
 
-## Variantes
+### Variantes
 Puede ser el momento de reflexión dentro de una actividad más larga sobre migración.
 
 > **Nota para el educador:** si en el grupo hay chicos migrantes o hijos de migrantes, cuidá que nadie quede expuesto. Que cuenten su experiencia solo si quieren.

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -161,7 +161,7 @@ Una canción del uruguayo Jorge Drexler para analizar la segregación religiosa 
 
 > **Nota para el educador:** es un tema que despierta emociones fuertes y puede tocar de cerca a protagonistas o familias de la unidad. El rol del dirigente es moderar, no tomar partido. Cuiden que nadie quede señalado por su religión o su origen, y que la charla se centre en las personas que sufren el conflicto. El conflicto cambió mucho desde que se escribió esta actividad (2011): pueden actualizar las preguntas con la situación de hoy.
 
-## Evaluación
+## Cierre
 ¿Qué aprendieron? ¿Les gustó la canción? ¿Les costó entender lo que quiere decir? ¿Qué significa «mil vidas malgastadas»? ¿Y «la guerra es muy mala escuela, no importa el disfraz que viste»?
 
 ## Texto original completo de la actividad

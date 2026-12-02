@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -144,7 +144,7 @@ Una dinámica para conocerse un poco más: cada uno se dibuja en tamaño real y 
 3. Cuelguen todas las siluetas en un lugar visible.
 4. Sumen datos a cada silueta: nombre, edad, color y comida preferidos, qué le gusta hacer en la escuela, en el grupo scout y con la familia, música preferida y **qué cualidad suya valora más**.
 
-## Variantes
+### Variantes
 Pueden ir cambiando de pareja y escribir las respuestas del otro en colores vivos. Si se puede, dejen el mural colgado varios días.
 
 ## Cierre

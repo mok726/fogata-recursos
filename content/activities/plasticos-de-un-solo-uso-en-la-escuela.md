@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/plasticos-de-un-solo-uso-en-la-escuela.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,9 @@ link:
   - url: "https://www.plasticfreejuly.org/get-involved/what-you-can-do/at-school"
     caption: "Ideas para reducir plásticos en la escuela - Plastic Free July"
     icon: "link"
+  - url: "https://openknowledge.fao.org/items/4d60acc8-36c3-4bfb-bbe5-68f17fd8c2ae"
+    caption: "Información de fondo del desafío (FAO, PDF en inglés)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========

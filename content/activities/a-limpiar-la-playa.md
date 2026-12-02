@@ -174,7 +174,7 @@ Organizá una limpieza de playa, clasificá y pesá la basura encontrada, y cre�
 3. **Registro** (15 min): Contá y pesá cada tipo de basura.
 4. **Exposición** (10 min): Creá una exposición con ejemplos de basura y etiquetas informativas.
 
-## Extensión
+### Extensión
 - Averiguá cuánto tiempo tardan en descomponerse diferentes productos en el medio ambiente marino.
 - Investigá sobre los peligros de la basura para la vida marina.
 - Involucrá a los medios de comunicación locales.
@@ -185,6 +185,7 @@ Organizá una limpieza de playa, clasificá y pesá la basura encontrada, y cre�
 - ¿Qué podés hacer para reducir la basura en el océano?
 
 ---
+
 ## Texto original completo de la actividad
 
 **E.01 A Limpiar la Playa**

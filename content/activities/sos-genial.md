@@ -156,13 +156,13 @@ Un juego corto para aprender a valorar a los demás y sentirse valorado por ello
 2. Uno pica la pelota, dice una cualidad buena del compañero que tiene al lado y le pasa la pelota.
 3. Sigan hasta completar la ronda.
 
-## Variantes
+### Variantes
 - **Con sillas:** uno se levanta, le dice algo bueno a otro y se sienta en su silla. El que se quedó sin lugar elige a otro, le dice algo bueno y ocupa su silla. Termina cuando nadie está en su lugar de siempre.
 - **A cualquiera:** en vez del de al lado, se dice algo bueno de cualquier compañero y se le tira la pelota.
 
 > **Nota para el educador:** ayuden a quien no sepa qué decir, y cuiden que a todos les toque algo.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

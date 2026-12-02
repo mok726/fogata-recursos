@@ -188,11 +188,6 @@ Deben formar un círculo mirando hacia el centro, hombro con hombro. Todos los p
    - La importancia de trabajar en conjunto con los demás para lograr los objetivos.
    - Cómo todos y todas necesitamos de los y las demás.
 
-## ODS involucrados
-- **ODS 4:** Educación de calidad
-- **ODS 16:** Paz, justicia e instituciones sólidas
-- **ODS 17:** Alianzas para lograr los objetivos
-
 ## Cierre
 - ¿Fue fácil o difícil desenredar el nudo? ¿Por qué?
 - ¿Qué habilidades fueron necesarias para lograrlo?

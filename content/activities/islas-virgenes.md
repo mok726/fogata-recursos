@@ -175,7 +175,7 @@ Un explorador que recorrió medio mundo se enamoró de un archipiélago de tres 
 
 > **Dato:** hacen falta entre 100 y 2.500 años para formar 2,5 cm de suelo, y alcanzan 10 años para perderlo si no se cuida.
 
-## Variantes
+### Variantes
 - Hacer llover mucho de golpe y comparar.
 - Evaporar el agua del «mar» y pesar la tierra que arrastró.
 - Seguir en las noticias los problemas de suelo de tu zona: incendios, inundaciones, desmontes, asfalto.
@@ -185,7 +185,7 @@ Un explorador que recorrió medio mundo se enamoró de un archipiélago de tres 
 ## Cierre
 ¿Qué relación hay entre la vegetación y la erosión? En una ladera empinada con bosque, ¿qué efecto tendría una plantación, un incendio o un camino? ¿Qué harían para frenar la desertificación de una zona seca?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Teresa Franquesa y otros y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

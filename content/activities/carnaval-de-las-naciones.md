@@ -164,7 +164,8 @@ Cada protagonista elige un lugar del mundo, investiga qué lo caracteriza y arma
 
 Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para la Paz.
 
-## Preparación (antes de la reunión)
+## Preparación
+*Antes de la reunión.*
 1. Cada protagonista elige un lugar, país o ciudad para representar.
 2. Busca lo que lo caracteriza: comida, ropa, música, edificios, personas conocidas, paisajes, tradiciones o su escultismo.
 3. Lo decora o lo expone en una mesa o un rincón del local (o en un espacio de su casa, si la reunión es virtual), como quiera.
@@ -176,11 +177,6 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
 4. Animalos a contar por qué eligieron ese lugar: ¿qué lo caracteriza?, ¿tiene un significado personal?, ¿en qué se parece o se diferencia de ellos?
 5. Cerrá con una charla grupal sobre lo que descubrieron.
 
-## Para el educador
-- La identidad, la cultura y la forma de ver el mundo están muy unidas: lo que pensamos, nuestros hábitos y creencias se forman según dónde nacimos y cómo nos criamos.
-- Esas creencias moldean cómo vivimos el mundo, y la forma en que compartimos nuestras ideas puede hacer que un ambiente sea pacífico o conflictivo.
-- Aferrarse solo al propio punto de vista da una imagen parcial. Conocer otras culturas y hablar con gente de otros países amplía la mirada y reduce los prejuicios que llevan a la discriminación y al conflicto.
-
 ## Cierre
 - Contá una o dos cosas que descubriste o te interesaron de otros países, regiones o culturas.
 - ¿Encontraste algo en común con tu cultura? ¿Algo muy distinto?
@@ -189,10 +185,14 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
 - ¿Cómo ayudan estas características a definir la identidad de un país o región?
 - ¿Qué características de tu país y tu comunidad son parte de tu identidad?
 
-## Notas
+## Notas para el educador
+- La identidad, la cultura y la forma de ver el mundo están muy unidas: lo que pensamos, nuestros hábitos y creencias se forman según dónde nacimos y cómo nos criamos.
+- Esas creencias moldean cómo vivimos el mundo, y la forma en que compartimos nuestras ideas puede hacer que un ambiente sea pacífico o conflictivo.
+- Aferrarse solo al propio punto de vista da una imagen parcial. Conocer otras culturas y hablar con gente de otros países amplía la mirada y reduce los prejuicios que llevan a la discriminación y al conflicto.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Nations Carnival. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/nations-carnival
+Organización Mundial del Movimiento Scout. 2022. Nations Carnival. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/nations-carnival](https://sdgs.scout.org/activity-type/nations-carnival)
+

@@ -188,12 +188,13 @@ Una búsqueda del tesoro por equipos: hay que descifrar pistas, encontrar objeto
 2. Que compartan sus momentos y hallazgos favoritos.
 3. Remarcá que el trabajo en equipo y la resolución de problemas son clave para lograr metas comunes.
 
-## Notas
+## Notas para el educador
 - **Nota de seguridad:** delimitá la zona, acordá un punto de encuentro y una señal de regreso, y que nadie ande solo. La salida se hace con la cantidad de adultos que pida tu organización scout nacional.
-- La ficha original no indica duración ni ODS: se toman 1 hora y los ODS del desafío (3 y 4).
+- La ficha original no indica duración: se toma 1 hora.
 - Ejemplos adaptados a la fauna y flora locales (la original menciona ardillas).
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Secret agent Scavenger Hunt. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/secret-agent-scavenger-hunt
+Organización Mundial del Movimiento Scout. 2025. Secret agent Scavenger Hunt. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/secret-agent-scavenger-hunt](https://sdgs.scout.org/activity-type/secret-agent-scavenger-hunt)
+

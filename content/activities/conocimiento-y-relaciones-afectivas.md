@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -143,7 +143,7 @@ rama_rovers:
 ## Resumen
 Una dinámica para ponerse en el lugar de los compañeros, analizar cómo son las relaciones afectivas en la unidad y pensar distintas reacciones ante situaciones de riesgo.
 
-## Antes de empezar
+## Preparación
 - Funciona mejor con 10 a 15 protagonistas y unas 10 preguntas (más gente la hace lenta).
 - Los chicos tienen que conocerse bastante, porque se trata de ver hasta qué punto se conocen. Si no hay confianza entre ellos, no tiene sentido hacerla.
 
@@ -153,7 +153,7 @@ Una dinámica para ponerse en el lugar de los compañeros, analizar cómo son la
 3. Pongan en común y, después, la persona en cuestión cuenta qué haría ella de verdad.
 4. Para cada pregunta, vuelvan a repartir los papeles, así cada uno se pone en la piel de varios compañeros.
 
-## Situaciones
+### Situaciones
 Pueden cambiarlas como les parezca. Estas son una adaptación de las que propone la publicación:
 - Tu mejor amigo o amiga empieza a fumar marihuana. No sabés si hablarle, porque seguro no te hace caso, si contarle a su familia o si hablar con otra persona. ¿Qué hacés?
 - Están en la pileta con un grupo que no conocen mucho. De repente, a un amigo le pasa algo muy vergonzoso delante de todos (se le rompe la malla, por ejemplo). ¿Qué hacés?
@@ -170,7 +170,7 @@ Pueden cambiarlas como les parezca. Estas son una adaptación de las que propone
 >
 > Cuiden la intimidad: cualquiera puede pasar si no quiere contestar, y nadie tiene que contar nada que lo exponga. Eviten que la ronda se convierta en burlas o en «escrache». Si aparece algo serio (consumo, una relación violenta, algo que preocupa), no lo resuelvan en la ronda: retómenlo después en privado y, si hace falta, con el apoyo adecuado.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron?
 
 ## Texto original completo de la actividad

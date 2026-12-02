@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ Hagan los conos: un tubo de cartulina del ancho de los ojos, con un elástico en
 
 > **Nota sobre discapacidad:** la ficha es de 2001 y usa palabras que hoy se evitan («minusválido», «deficiente», «normalizado»). Hablamos de **personas con discapacidad**, personas ciegas, sordas o usuarias de silla de ruedas. Ponerse por un rato «en el lugar de» ayuda a descubrir barreras, pero no muestra cómo es vivir con una discapacidad. Cerrá siempre destacando lo que las personas con discapacidad **pueden** hacer y las barreras que pone el entorno, no la lástima. Si podés, invitá a una persona con discapacidad o a una organización que las represente para que cuente su experiencia.
 
-## Variantes
+### Variantes
 Jugar sin usar un brazo, a una pierna o sin oír.
 
 ## Cierre

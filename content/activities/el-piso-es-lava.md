@@ -164,7 +164,7 @@ El clásico «el piso es lava» con una vuelta de innovación: hay que planifica
 2. Animalos a usar todo lo que tienen alrededor para planificar el escape, incluidos los objetos y la ayuda de las personas cercanas.
 3. Que dibujen un mapa de escape que otra persona pueda seguir si queda atrapada en el mismo camino.
 
-## Notas
+## Notas para el educador
 - **Nota de seguridad:** usá solo objetos estables y a poca altura. Sacá sillas que se puedan volcar y cuidá que nadie salte entre muebles.
 - **Sugerencia de cierre:** ¿el mapa sirvió para que otro grupo cruzara? Relacionalo con las soluciones a problemas reales: alguien las tiene que poder entender y repetir.
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
@@ -172,4 +172,5 @@ El clásico «el piso es lava» con una vuelta de innovación: hay que planifica
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. The Floor is Lava. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/floor-lava
+Organización Mundial del Movimiento Scout. 2024. The Floor is Lava. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/floor-lava](https://sdgs.scout.org/activity-type/floor-lava)
+

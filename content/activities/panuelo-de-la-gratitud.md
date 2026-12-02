@@ -174,11 +174,12 @@ Opcional: compartir el minipañuelo en redes con el hashtag del evento, siempre 
 ## Cierre
 Agradeceles, invitalos a pensar en lo que valoran y a practicar la gratitud todos los días, en su vida y en su comunidad.
 
-## Notas
+## Notas para el educador
 - La ficha original menciona alambre y tijeras sin explicar el uso; se interpreta que el alambre sirve para colgar el minipañuelo.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Gratefulness Scarf. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/gratefulness-scarf
+Organización Mundial del Movimiento Scout. 2025. Gratefulness Scarf. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/gratefulness-scarf](https://sdgs.scout.org/activity-type/gratefulness-scarf)
+

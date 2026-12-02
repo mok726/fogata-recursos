@@ -162,6 +162,10 @@ rama_caminantes:
 rama_rovers:
   - 19  # Tomo decisiones económicas que acompañen mi proyecto de vida de manera consciente y responsable.
   - 29  # Indago en las causas y consecuencias de las injusticias y problemáticas sociales.
+link:
+  - url: "https://www.endinghunger.org/es/educate/food_budget_challenge.html"
+    caption: "endinghunger.org (enlace del original)"
+    icon: "link"
 ---
 
 # Un Dólar al Día

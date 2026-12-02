@@ -187,10 +187,11 @@ Trabaja el requisito **Escuchar** del desafío Diálogo para la Paz.
 - ¿Por qué estos principios funcionan bien juntos para que haya diálogo?
 - ¿Cómo podés compartirlos y ayudar a otros a entender por qué el diálogo importa?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. 10 Principles of Dialogue. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/10-principles-dialogue
+Organización Mundial del Movimiento Scout. 2022. 10 Principles of Dialogue. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/10-principles-dialogue](https://sdgs.scout.org/activity-type/10-principles-dialogue)
+

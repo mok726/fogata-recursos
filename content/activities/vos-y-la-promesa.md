@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ Una reunión para descubrir la relación entre la Promesa y los propios valores,
 3. Mientras trabajan, recorré los grupos para tomar ideas y reencauzar a quien se pierda.
 4. Puesta en común y debate con todos.
 
-## Variantes
+### Variantes
 Puede ser el arranque de un debate después de ver una película o leer una biografía de alguien comprometido con su comunidad.
 
 > **Nota para el educador:** usá el texto de la Promesa de tu organización scout nacional. Si la charla termina con propuestas concretas, puede nacer un proyecto de servicio.

@@ -190,10 +190,11 @@ Trabaja los requisitos **Escuchar**, **Reconocer** y **Responder** del desafío 
 - ¿Cómo ayuda esta práctica a crear un espacio de diálogo y un ambiente seguro?
 - ¿Aprendiste algo nuevo?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Compassionate Listening. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/compassionate-listening
+Organización Mundial del Movimiento Scout. 2022. Compassionate Listening. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/compassionate-listening](https://sdgs.scout.org/activity-type/compassionate-listening)
+

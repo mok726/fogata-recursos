@@ -83,6 +83,9 @@ link:
   - url: "https://web.archive.org/web/20151007055711/http://www.uniteforclimate.org:80/?lang=es"
     caption: "Unite for Climate"
     icon: "link"
+  - url: "http://uniteforclimate.org/?lang=es"
+    caption: "uniteforclimate.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

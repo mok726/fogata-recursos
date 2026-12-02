@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -146,7 +146,7 @@ Cada castor escribe o elige algo positivo sobre un compañero que le tocó en un
 3. En esa tarjeta escribe o dibuja algo positivo sobre el compañero que le tocó y la pega en su corazón.
 4. Para los que todavía no escriben, usen un código de colores: rojo = alegre, amarillo = ordenado, azul = colaborador… Cada castor elige el color que mejor describe a su compañero.
 
-## Variantes
+### Variantes
 - Un corazón gigante para toda la colonia, donde cada uno pega su tarjeta.
 - Hacerlo durante varios días, si el grupo lo acuerda.
 

@@ -164,7 +164,7 @@ Investigá un incidente grave de contaminación marina en tu área o en el mundo
 3. **Creación** (25 min): Diseñá y creá un cartel ilustrado.
 4. **Presentación** (5 min): Compartí tu cartel con el grupo.
 
-## Extensión
+### Extensión
 Si trabajan en grupos más pequeños, pueden crear carteles para diferentes incidentes y luego compararlos. ¿Cuáles incidentes fueron manejados más satisfactoriamente? ¿Cuáles son todavía un problema?
 
 ## Cierre
@@ -173,6 +173,7 @@ Si trabajan en grupos más pequeños, pueden crear carteles para diferentes inci
 - ¿Qué se podría haber hecho para prevenirlo?
 
 ---
+
 ## Texto original completo de la actividad
 
 **D.04 Contaminación y Accidentes**

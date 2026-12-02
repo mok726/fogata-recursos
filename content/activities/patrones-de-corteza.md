@@ -158,6 +158,10 @@ rama_caminantes:
 
 rama_rovers:
   - 4  # Disfruto de las oportunidades y experiencias que brinda la vida en la naturaleza.
+link:
+  - url: "https://www.wikihow.com/Make-a-Bark-Rubbing"
+    caption: "wikihow.com (enlace del original)"
+    icon: "link"
 ---
 
 # Patrones de Corteza

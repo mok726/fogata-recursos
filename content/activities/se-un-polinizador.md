@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/se-un-polinizador.jpg"
 original: false
 Origin: "Insignia de Polinizadores - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -169,7 +169,7 @@ Seguí las instrucciones para polinizar manualmente algunas flores. ¡Voilà! Ah
 3. Esperá y observá los resultados.
 4. Reflexioná: ¿Sabías que Mendel cruzó plantas de arvejas altas y bajas? ¿Qué creés que obtuvo? Si adivinaste "medianas", Mendel también lo pensó, ¡pero se equivocaron! Obtuvo plantas altas, porque ese era el rasgo dominante.
 
-> **Nota para el educador:** las instrucciones de polinización están en la p. 47 del cuadernillo de FAO (en inglés): https://doi.org/10.4060/cb4803en. Los resultados (semillas, plantas nuevas) tardan semanas en verse, así que planeen un seguimiento.
+> **Nota para el educador:** las instrucciones de polinización están en la p. 47 del cuadernillo de FAO (en inglés): [https://doi.org/10.4060/cb4803en](https://doi.org/10.4060/cb4803en). Los resultados (semillas, plantas nuevas) tardan semanas en verse, así que planeen un seguimiento.
 5. Cronometrá cuánto te lleva hacer 20 viajes de polinización.
 
 ## Cierre

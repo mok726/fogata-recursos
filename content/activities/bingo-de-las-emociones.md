@@ -166,11 +166,12 @@ Un bingo en el que, en lugar de números, salen situaciones de la vida real. Cad
 6. Todos marcan en su cartón la emoción que más asocian a esa situación.
 7. El primero que completa cinco casilleros en fila, columna o diagonal grita «¡Bingo!» y gana.
 
-## Notas
+## Notas para el educador
 - **Sugerencia de cierre:** ¿todos marcaron la misma emoción para la misma situación? ¿Por qué creés que cambia de persona a persona?
 - **Nota para el educador:** pedí que las situaciones no nombren a nadie del grupo.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. The Bingo of Emotions. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/bingo-emotions
+Organización Mundial del Movimiento Scout. 2025. The Bingo of Emotions. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/bingo-emotions](https://sdgs.scout.org/activity-type/bingo-emotions)
+

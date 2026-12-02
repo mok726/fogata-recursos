@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,7 +155,7 @@ Antes de jugar, hablen con los castores sobre los hábitos de higiene: lavarse l
 3. **¿Quién empieza?:** todos en ronda menos uno, que sale. Se elige en secreto quién dirige. El que dirige hace una acción de higiene (peinarse, lavarse los dientes) y el resto la copia. El de afuera entra al centro y tiene que adivinar quién la empieza.
 4. **¿Qué alimento soy?:** cada castor lleva pegado en la espalda el dibujo de un alimento, sin verlo. Tiene que encontrar a su pareja (el mismo alimento) sin decirle qué es: solo dando pistas («sos amarillo», «te pelan»).
 
-## Evaluación
+## Cierre
 - ¿Se divirtieron?
 - ¿Conocen las acciones de higiene y las saben representar?
 - ¿Jugaron en equipo?

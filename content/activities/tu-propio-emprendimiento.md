@@ -191,12 +191,6 @@ Divídanse en equipos de 3 personas y armen su propia microempresa. Usen la crea
 7. Cada equipo presenta su empresa tratando de **vender su producto**.
 8. El resto de los participantes pueden hacer preguntas y "comprar" los productos.
 
-## ODS involucrados
-- **ODS 1:** Fin de la pobreza
-- **ODS 8:** Trabajo decente y crecimiento económico
-- **ODS 9:** Industria, innovación e infraestructura
-- **ODS 12:** Producción y consumo responsables
-
 ## Cierre
 - ¿Qué producto crearon? ¿Por qué lo eligieron?
 - ¿Cuál es la "salsa especial" de su producto?

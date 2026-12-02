@@ -69,6 +69,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.edualter.org/"
+    caption: "edualter.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -158,7 +161,7 @@ Sirve para conocer las duras condiciones de vida de las personas migrantes, ente
 
 > **Película:** «Las cartas de Alou» (España, 1990, 92 min, dirigida por Montxo Armendáriz). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
-## Después de la película
+## Desarrollo
 - ¿Cómo ve Alou nuestros valores y nuestra forma de vida? ¿Qué le resulta más extraño y qué más parecido a lo suyo?
 - ¿Por qué medio conocemos sus opiniones?
 - ¿Qué costumbres de Alou les parecen más extrañas?
@@ -167,14 +170,14 @@ Sirve para conocer las duras condiciones de vida de las personas migrantes, ente
 - ¿Cuáles son las comunidades migrantes más numerosas de su ciudad? ¿En qué barrios viven? ¿Cómo son esos barrios?
 - ¿Qué tipos de conflicto muestra la película (sociales, políticos, legales, económicos, personales)? ¿Cuál pesa más en la situación de Alou?
 
-## Para profundizar
+### Para profundizar
 - Averigüen qué dice hoy la ley de su país sobre las personas migrantes.
 - Detecten actitudes racistas cotidianas en su entorno.
 - ¿Qué significa «integración»? ¿Aceptar las diferencias o borrarlas?
 - ¿Qué imagen de las personas migrantes dan los medios?
 - Busquen películas recientes sobre el tema, también de su país, y compárenlas.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían los protagonistas? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

@@ -82,6 +82,9 @@ link:
   - url: "https://web.archive.org/web/20151206082552/http://www.connect4climate.org:80/blog/visualising-a-warming-world"
     caption: "Visualizando un mundo que se calienta - Connect4Climate"
     icon: "link"
+  - url: "http://www.connect4climate.org/blog/visualising-a-warming-world"
+    caption: "connect4climate.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

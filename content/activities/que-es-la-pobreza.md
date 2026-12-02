@@ -182,14 +182,14 @@ Los dirigentes tienen que manejar los conceptos que pueden aparecer (pobreza, de
 5. Profundizá en género: ¿qué roles de género aparecen en los relatos? ¿Qué diferencias de poder, necesidades y expectativas hay entre chicos y chicas, entre mujeres y varones? ¿Cómo les afecta la pobreza?
 6. Para terminar, propongan qué puede hacer el grupo scout desde su lugar. Elijan las propuestas más posibles, escríbanlas en cartulinas y cuélguenlas en el local.
 
-## Variantes
+### Variantes
 - Inviten a alguna organización que trabaje con personas en situación de pobreza para que cuente cómo trabaja.
 - Hagan una pequeña investigación en el barrio: qué situaciones de pobreza hay, a quién afectan y qué programas tienen el municipio y las organizaciones sociales.
 
 ## Cierre
 La pobreza tiene muchas dimensiones, no es solo un problema de plata: acceso a derechos básicos, género, percepciones. ¿A quién afecta? ¿Cómo? ¿Qué consecuencias tiene? ¿Por qué las mujeres y las niñas quedan más invisibles? ¿Qué tiene que ver con nosotros? ¿Qué podemos hacer? ¿Qué consecuencias tiene el modelo de desarrollo actual?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Hegoa y Pedro Sáez y no se reproduce acá. La versión de ASDE está en [Repensar el mundo - ASDE Scouts de España, 2003 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf).
 

@@ -67,7 +67,10 @@ tags:
   - investigacion
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.discoveryeducation.com/teachers/free-lesson-plans/earths-waters.cfm"
+    caption: "discoveryeducation.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

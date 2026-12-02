@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -159,7 +159,7 @@ Una búsqueda del tesoro donde lo importante es la compañía: nadie busca solo.
 3. Cuando tienen los siete, buscan la piedra con el círculo bien escondida. Ahí está el reto final.
 4. **Reto final:** claven dos palos a unos 4 metros. Con los objetos encontrados, decoren el espacio entre los palos, con creatividad y usando nudos.
 
-## Evaluación
+## Cierre
 Motivación, satisfacción, creatividad y originalidad, trabajo en equipo y capacidad para organizarse.
 
 > **Nota para el educador:** el original usa aerosoles de colores; con pintura al agua es más seguro para la Manada. Al terminar, desarmen todo y llévense los residuos (botellas y globos incluidos).

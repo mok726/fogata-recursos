@@ -164,7 +164,7 @@ Una actividad para ver que un mismo hecho admite interpretaciones distintas y ha
 4. Vuelvan a leer la historia y su interpretación. Separen en dos columnas: **hechos seguros** (lo que saben con certeza) y **hechos supuestos** (lo que imaginaron).
 5. Charlen: ¿en qué situaciones de su vida sacaron conclusiones apuradas?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Participaron?
 
 ## Texto original completo de la actividad

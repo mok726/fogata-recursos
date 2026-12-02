@@ -155,6 +155,10 @@ rama_caminantes:
 rama_rovers:
   - 7   # Aplico técnicas y tecnologías de la información disponibles.
   - 8   # Busco y evalúo el valor de diversas fuentes de información.
+link:
+  - url: "https://itunes.apple.com/en/app/fao-forestry/id490653521?mt=8"
+    caption: "Aplicación en la App Store (del original)"
+    icon: "app"
 ---
 
 # Probá Boscosa

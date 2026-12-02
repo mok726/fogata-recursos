@@ -477,6 +477,13 @@ a.hero-category:focus-visible {
   gap: 0.5rem;
 }
 
+.link-item .link-icon {
+  flex: 0 0 auto;
+  font-size: 1.15rem;
+  color: #2e6b3d;
+}
+.link-item .link-icon-youtube { width: 22px; height: 16px; }
+
 .download-item {
   display: flex;
   align-items: center;

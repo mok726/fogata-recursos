@@ -81,6 +81,9 @@ link:
   - url: "https://www.unisdr.org/2004/campaign/pa-camp04-riskland-eng.htm"
     caption: "Juego Riesgolandia - UNICEF"
     icon: "link"
+  - url: "https://www.redcross.org/prepare/location/school/preparedness-education"
+    caption: "redcross.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

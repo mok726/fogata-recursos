@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/financia-tu-favorito.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -72,6 +72,9 @@ link:
     icon: "link"
   - url: "https://www.powertheworld.org"
     caption: "Power the World - acceso a energía"
+    icon: "link"
+  - url: "https://www.practicalaction.org/energy"
+    caption: "practicalaction.org (enlace del original)"
     icon: "link"
 files: []
 
@@ -174,8 +177,8 @@ Investigá diferentes proyectos de acceso a energía en el mundo. Elegí el que 
 Buscá proyectos de acceso a energía:
 
 **Fuentes sugeridas:**
-- https://web.archive.org/web/20170106034942/https://practicalaction.org/energy
-- https://www.powertheworld.org
+- [https://web.archive.org/web/20170106034942/https://practicalaction.org/energy](https://web.archive.org/web/20170106034942/https://practicalaction.org/energy)
+- [https://www.powertheworld.org](https://www.powertheworld.org)
 
 **Ejemplos:**
 - Energía solar en África

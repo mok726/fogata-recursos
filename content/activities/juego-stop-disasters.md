@@ -167,11 +167,12 @@ Un juego en línea de simulación: hay que proteger a una comunidad de desastres
 - ¿Qué cambios se podrían hacer en tu comunidad para que sea más segura y menos vulnerable a los desastres?
 - ¿Qué podrían hacer vos y tu grupo scout para ayudar?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** el juego está en inglés (y en otros idiomas según la versión). Con los más chicos, jueguen en equipos con un adulto o un protagonista más grande que ayude con la lectura.
 - La ficha original indica «1 hora» y «30 minutos»; se toma 90 minutos como duración total.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Stop Disasters Game. Messengers of Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/stop-disasters-game
+Organización Mundial del Movimiento Scout. 2022. Stop Disasters Game. Messengers of Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/stop-disasters-game](https://sdgs.scout.org/activity-type/stop-disasters-game)
+

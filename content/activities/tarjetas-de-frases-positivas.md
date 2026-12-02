@@ -170,7 +170,8 @@ Cada protagonista escribe frases positivas sobre sí mismo en tarjetas y las pon
 6. Recordales leerlas en voz alta todos los días.
 7. **Para 15 años en adelante:** que cada uno piense una inseguridad y escriba lo contrario como afirmación (por ejemplo, «Tengo confianza y hablo bien en público») y la repase todos los días. Explicá que todos tenemos inseguridades y que replantearlas puede hacerlas más manejables.
 
-## Cierre (una semana después)
+## Cierre
+*Una semana después.*
 1. Reuní al grupo.
 2. Cada uno comparte una frase y cómo se sintió al leerla.
 3. Conversen:
@@ -180,10 +181,11 @@ Cada protagonista escribe frases positivas sobre sí mismo en tarjetas y las pon
 4. Remarcá que la forma en que nos hablamos influye en cómo nos vemos.
 5. Animalos a seguir usando sus tarjetas como parte de su rutina.
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Positive Affirmation Cards. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/positive-affirmation-cards
+Organización Mundial del Movimiento Scout. 2025. Positive Affirmation Cards. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/positive-affirmation-cards](https://sdgs.scout.org/activity-type/positive-affirmation-cards)
+

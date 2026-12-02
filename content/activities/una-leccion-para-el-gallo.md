@@ -154,7 +154,7 @@ Un gallo mandón y un pajar que se organiza.
 
 > **El cuento:** «Una lección para el gallo», de valores.com.mx. Esta ficha no reproduce el cuento, que tiene derechos de autor. Lo encuentran en valores.com.mx.
 
-## Antes de empezar
+## Preparación
 Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen algunas preguntas para que a los protagonistas les resulte más fácil analizarlo.
 
 ## Desarrollo
@@ -164,14 +164,14 @@ Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen alguna
 4. Propongan que reinventen la historia como quieran, o denles alguna idea.
 5. Cada uno hace un dibujo inspirado en el cuento, o hagan uno entre todos en un papel afiche largo.
 
-## Preguntas
+### Preguntas
 - ¿Qué opinan de lo que hace el gallo?
 - ¿Qué significa ser libre?
 - ¿Cómo podemos usar nuestra libertad sin perjudicar a otros?
 - ¿Por qué es importante decir lo que pensamos y tener libertad de pensamiento?
 - ¿Cómo aprendemos a tomar decisiones?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos del cuento? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -172,7 +172,7 @@ Si una isla pierde por completo sus bosques, sus ríos y lagos, sus cultivos o s
 ## Cierre
 Hagan la cuenta de lo que le queda a cada isla: personas, comida, agua, barcos. Charlen: ¿de verdad valen la pena las guerras, o las peleas entre compañeros? Al final todos perdemos, y con odio no se arregla nada.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó entender cómo se jugaba? ¿Participaron?
 
 ## Texto original completo de la actividad

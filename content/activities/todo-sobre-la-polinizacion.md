@@ -17,7 +17,7 @@ source:
 image: "/imagenes/actividades/todo-sobre-la-polinizacion.jpg"
 original: false
 Origin: "Insignia de Polinizadores - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ link:
   - url: "https://www.youtube.com/watch?v=SiFaN2xQg5g"
     caption: "Video sobre polinización"
     icon: "link"
+  - url: "https://www.youtube.com/watch?v=W90iGA5_mVs"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -157,7 +160,7 @@ rama_rovers:
 # ¡Todo sobre la Polinización!
 
 ## Resumen
-Mirá un video para aprender más sobre los diferentes pasos de la polinización. Creá una presentación, usando videos y animaciones, sobre los diferentes tipos de polinización y polinizadores. Por ejemplo, el viento y el agua también pueden ser polinizadores, y algunas plantas pueden autopolinizarse.
+Mirá [un video](https://www.youtube.com/watch?v=SiFaN2xQg5g) para aprender más sobre los diferentes pasos de la polinización. Creá una presentación, usando videos y animaciones, sobre los diferentes tipos de polinización y polinizadores. Por ejemplo, el viento y el agua también pueden ser polinizadores, y algunas plantas pueden autopolinizarse.
 
 ## Preparación
 1. Mirá videos sobre polinización.

@@ -165,7 +165,7 @@ Una celebración para sentirnos afortunados por tener nuestras necesidades cubie
 7. Prendan las luces. Cada uno le regala su lapicera, que es su luz, al compañero de la derecha, para que la guarde todo el año.
 8. Canten juntos una canción sobre el lema.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la fiesta? ¿Participaron? ¿Se divirtieron?
 
 ## Texto original completo de la actividad

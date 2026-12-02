@@ -66,6 +66,9 @@ link:
   - url: "https://washdata.org"
     caption: "Programa Conjunto de Vigilancia de la OMS y UNICEF"
     icon: "read_more"
+  - url: "https://www.wssinfo.org"
+    caption: "wssinfo.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

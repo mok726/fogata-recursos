@@ -179,10 +179,11 @@ Trabaja los requisitos **Reconocer** y **Responder** del desafío Diálogo para 
 - ¿Cuándo te serviría usar otro estilo?
 - ¿Qué fuentes de conflicto hay en tu comunidad? ¿Cómo afectan los distintos estilos a la dinámica de un grupo?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Your Conflict Resolution Style. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/your-conflict-resolution-style
+Organización Mundial del Movimiento Scout. 2022. Your Conflict Resolution Style. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/your-conflict-resolution-style](https://sdgs.scout.org/activity-type/your-conflict-resolution-style)
+

@@ -62,6 +62,12 @@ link:
   - url: "http://piensafueradelacaja.blogspot.it/2010/04/la-historia-del-agua-mineral.html"
     caption: "La historia del agua mineral"
     icon: "read_more"
+  - url: "https://www.canadians.org/water/issues/Unbottle_It/factsheet.html"
+    caption: "canadians.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.natura-medioambiental.com/2007/08/razones-para-no-comprar-agua-en.html"
+    caption: "natura-medioambiental.com (enlace del original)"
+    icon: "link"
 
 files: []
 

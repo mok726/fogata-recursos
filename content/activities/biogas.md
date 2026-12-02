@@ -84,6 +84,9 @@ link:
   - url: "https://www4.biblioredes.cl/BiblioRed/Nosotros+en+Internet/ciencias+y+ninos/uno.htm"
     caption: "Experimento de biogás - Biblioredes"
     icon: "link"
+  - url: "https://www.pge.com/microsite/safety_esw_ngsw/ngsw/basics/experiment2.html"
+    caption: "pge.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

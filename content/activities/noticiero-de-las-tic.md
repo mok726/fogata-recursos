@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -173,7 +173,7 @@ Un fogón (velada) con forma de noticiero de televisión. Los dirigentes son los
 2. Cada equipo actúa su escena.
 3. Después de cada una, los conductores pueden hacer una pregunta corta al público: ¿les pasó algo así?, ¿qué se podría hacer?
 
-## Evaluación
+## Cierre
 1. ¿Se cumplieron los objetivos?
 2. ¿Les gustó la actividad?
 3. ¿Se respetó el tiempo?

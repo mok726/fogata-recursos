@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,10 +154,10 @@ La mejor decisión no es solo la que me beneficia a mí, sino la que busca el bi
 2. Los resuelven en un cuadro con cuatro columnas: problema; análisis (¿qué pasa? ¿por qué?); decisión (¿qué hago? ¿me beneficia? ¿beneficia a otros?); acción (¿cómo lo hago?).
 3. Cada patrulla presenta lo que hizo.
 
-## Variante
+### Variante
 Si no se les ocurren problemas, propongan alguna situación que haya vivido la patrulla.
 
-## Evaluación
+## Cierre
 ¿Les costó analizar antes de decidir? ¿Es fácil tomar decisiones? ¿Qué aprendimos? ¿Lo podemos usar en nuestra vida?
 
 ## Texto original completo de la actividad

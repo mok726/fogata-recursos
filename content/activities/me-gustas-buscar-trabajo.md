@@ -159,7 +159,7 @@ Una actividad para analizar las cualidades y aptitudes para buscar trabajo, y la
 3. **Leer las claves.** Cada uno lee las falacias y las claves de la búsqueda de empleo.
 4. **Conversar.**
 
-## Siete falacias
+### Siete falacias
 1. Conseguir trabajo es cuestión de suerte: da lo mismo buscar o no.
 2. Ya lo intenté y no salió.
 3. Voy a esperar a que me salga el trabajo que quiero.
@@ -168,7 +168,7 @@ Una actividad para analizar las cualidades y aptitudes para buscar trabajo, y la
 6. Voy a trabajar de lo que estudié.
 7. Siempre voy a trabajar de lo mismo.
 
-## Siete claves
+### Siete claves
 1. Planificá tu camino: buscá de forma ordenada.
 2. Sacá algo útil de cada fracaso.
 3. Movete: es más fácil conseguir trabajo estando activo.
@@ -180,7 +180,7 @@ Una actividad para analizar las cualidades y aptitudes para buscar trabajo, y la
 ## Cierre
 ¿Cómo se sintieron? ¿Qué aprendieron? ¿Qué tiene que ver con buscar trabajo? ¿Es importante conocerse antes de una entrevista?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Escuela de Animación y Educación Juvenil de la Comunidad de Madrid y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

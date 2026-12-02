@@ -67,6 +67,9 @@ link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-10/El%20cuento%20del%20rev%C3%A9s%20castellano.pdf"
     caption: "Material original de Manos Unidas, en castellano (PDF)"
     icon: "pdf"
+  - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
+    caption: "Recursos educativos de Manos Unidas"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

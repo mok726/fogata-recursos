@@ -63,6 +63,12 @@ link:
   - url: "http://www.ehowenespanol.com/construir-desalinizador-como_62257/"
     caption: "Construir un desalinizador (español)"
     icon: "read_more"
+  - url: "http://scienceillustrated.com.au/blog/in-the-mag/do-it-yourself-science-projects-make-your-own-solar-desalination-plant/"
+    caption: "scienceillustrated.com.au (enlace del original)"
+    icon: "link"
+  - url: "https://www.buenastareas.com/ensayos/Desalar-Agua-De-Mar-De-Forma/2002208.html"
+    caption: "buenastareas.com (enlace del original)"
+    icon: "link"
 
 files: []
 

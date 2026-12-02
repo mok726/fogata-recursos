@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Pathfinder Wiki: Amarres - Pathfinder Wiki (2022)"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -64,7 +64,10 @@ tags:
   - nudos
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://wiki.pathfindersonline.org/w/AY_Honors/Lashing/Answer_Key/es"
+    caption: "Pathfinder Wiki, versión en español"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

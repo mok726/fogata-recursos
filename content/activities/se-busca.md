@@ -161,7 +161,7 @@ Un juego para pensar en uno mismo, valorar las propias habilidades y reconocer l
 
 Se puede hacer en varias reuniones, hasta que todos (o casi todos) hayan sido «buscados».
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

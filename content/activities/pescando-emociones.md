@@ -168,10 +168,11 @@ Armá un mazo de 48 cartas: 12 emociones con 4 cartas cada una. Las emociones so
 ## Cierre
 Al terminar, cada uno puede compartir más experiencias con las emociones que le tocaron.
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** nadie está obligado a contar algo muy personal; vale un ejemplo inventado o algo que le pasó a un personaje de una película.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Fishing for Emotions. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/fishing-emotions
+Organización Mundial del Movimiento Scout. 2025. Fishing for Emotions. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/fishing-emotions](https://sdgs.scout.org/activity-type/fishing-emotions)
+

@@ -156,7 +156,7 @@ Un cuento sobre experimentos con la libertad, para charlar y dibujar.
 
 > **El cuento:** «Los experimentos de la señorita Elisa», de Pedro Pablo Sacristán. Esta ficha no reproduce el cuento, que tiene derechos de autor. Pueden leerlo en el sitio del autor (enlace al pie).
 
-## Antes de empezar
+## Preparación
 Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen algunas preguntas para que a los protagonistas les resulte más fácil analizarlo.
 
 ## Desarrollo
@@ -166,13 +166,13 @@ Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen alguna
 4. Propongan que reinventen la historia como quieran, o denles alguna idea.
 5. Cada uno hace un dibujo inspirado en el cuento, o hagan uno entre todos en un papel afiche largo.
 
-## Preguntas
+### Preguntas
 - ¿Es importante tener opciones para poder elegir?
 - ¿Qué tiene que ver eso con la libertad?
 - ¿Están de acuerdo con la frase «sin verdad no hay libertad»?
 - ¿La libertad tiene límites?
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos del cuento? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

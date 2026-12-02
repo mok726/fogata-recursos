@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/aventuras-linguisticas-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,6 +71,9 @@ tags:
 link:
   - url: "https://www.un.org/en/about-us/member-states"
     caption: "Lista de países miembros de la ONU"
+    icon: "link"
+  - url: "https://www.un.org/en/members"
+    caption: "un.org (enlace del original)"
     icon: "link"
 files: []
 
@@ -157,7 +160,7 @@ translation_notice:
 Asigná a cada miembro del grupo un país diferente. Investigá cómo se dice "energía" en el idioma principal de ese país. ¡Compartan sus hallazgos y creen trabalenguas divertidos!
 
 ## Preparación
-1. Obtené una lista de países (podés usar www.un.org/en/members).
+1. Obtené una lista de países (podés usar [www.un.org/en/members](https://www.un.org/en/members)).
 2. Asigná un país a cada miembro del grupo.
 3. Prepará materiales para anotar.
 

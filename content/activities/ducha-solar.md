@@ -171,7 +171,7 @@ rama_rovers:
 Ducha de Sol es un proyecto que busca proveer de agua caliente a todo tipo de hogares aprovechando la energía del Sol. Descubran el funcionamiento de la ducha solar y armen una propia siguiendo las instrucciones.
 
 ## Preparación
-1. Visiten el sitio web de Ducha de Sol para ver el instructivo: https://duchadesol5.webnode.com/proyectos/
+1. Visiten el sitio web de Ducha de Sol para ver el instructivo: [https://duchadesol5.webnode.com/proyectos/](https://duchadesol5.webnode.com/proyectos/)
 2. Reúnan los materiales necesarios.
 3. Busquen un lugar con luz solar directa para la instalación.
 

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -164,7 +164,7 @@ Antes del encuentro, repartan bien las tareas y los materiales: invitaciones, an
    - Repartan información sobre perspectiva de género y prevención de la violencia.
 3. **Variantes:** talleres sobre igualdad de oportunidades, un video-fórum o una mesa de información.
 
-## Evaluación
+## Cierre
 - ¿Rechazan cualquier tipo de violencia?
 - ¿Expresan sus opiniones de forma razonada y sin violencia?
 - ¿Mantienen una mirada crítica frente a cualquier conducta violenta?

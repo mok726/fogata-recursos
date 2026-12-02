@@ -166,7 +166,7 @@ Un cartel grande con dibujos de estrellas (los pueden pintar los mismos scouts),
    - ¿Qué podemos hacer para ser estrellas?
 4. **El compromiso.** Cada uno escribe o dibuja dentro de su lupa algo bueno: una acción, una forma de portarse, una persona a la que quiere. Después, se levanta y la deja en el baúl de los tesoros, como símbolo de lo que se compromete a hacer este año por los demás, en el Grupo, en casa o con su familia. Quien quiera lo dice en voz alta; si no, simplemente la deja.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron?
 
 ## Texto original completo de la actividad

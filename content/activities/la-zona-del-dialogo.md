@@ -235,11 +235,12 @@ Preguntas:
 - ¿Cómo podés usar esto para empezar un diálogo con alguien?
 - ¿Cómo podemos ayudar a otros a pasar de la zona de confort o de pánico a la de aprendizaje?
 
-## Notas
+## Notas para el educador
 - **Nota de seguridad:** algunos temas de la lista son sensibles. Nadie tiene que explicar por qué se paró en una zona, y cuidá el movimiento en la parte rápida para que nadie se lastime.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Dialogue Zone. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/dialogue-zone
+Organización Mundial del Movimiento Scout. 2022. Dialogue Zone. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/dialogue-zone](https://sdgs.scout.org/activity-type/dialogue-zone)
+

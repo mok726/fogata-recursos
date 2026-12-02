@@ -162,7 +162,7 @@ Una actividad para pensar en uno mismo, conocer y valorar las propias habilidade
    - lo que son;
    - lo que quieren ser.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?
 
 ## Texto original completo de la actividad

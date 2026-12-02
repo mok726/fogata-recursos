@@ -163,7 +163,7 @@ rama_rovers:
 # ¡La Ola Verde!
 
 ## Resumen
-Alienten a sus amigos y al grupo a que participen en La Ola Verde. Obtengan más información en http://greenwave.cbd.int/es/node/602
+Alienten a sus amigos y al grupo a que participen en La Ola Verde. Obtengan más información en [http://greenwave.cbd.int/es/node/602](http://greenwave.cbd.int/es/node/602)
 
 ## Preparación
 1. Investigá sobre La Ola Verde.

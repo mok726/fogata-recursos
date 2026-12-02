@@ -66,6 +66,9 @@ link:
   - url: "http://www.ehowenespanol.com/actividades-hidroelectricas-ninos-info_98668/"
     caption: "Actividades hidroeléctricas (español)"
     icon: "read_more"
+  - url: "https://www.uptoten.com/kids/coloringpage-mixedbag-craft-colorfulwatermillcraft.html"
+    caption: "uptoten.com (enlace del original)"
+    icon: "link"
 
 files: []
 

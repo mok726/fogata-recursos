@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,7 +154,7 @@ Una propuesta para que los rovers conozcan un parque cercano y organicen recorri
 5. Marquen los puntos en el plano y armen el recorrido. Hagan un folleto o una hoja con el plano, la ruta y lo que se va a ver.
 6. Hagan el recorrido con los dirigentes de otras ramas para que lo conozcan.
 
-## Variante
+### Variante
 Los rovers pueden preparar la ruta para los castores o la manada y ser ellos los guías.
 
 ## Cierre

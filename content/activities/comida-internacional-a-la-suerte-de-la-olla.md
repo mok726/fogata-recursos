@@ -72,6 +72,9 @@ link:
   - url: "www.fao.org/getinvolved/worldfoodday/home/es"
     caption: "Día Mundial de la Alimentación"
     icon: "read_more"
+  - url: "https://www.endinghunger.org/es/"
+    caption: "endinghunger.org (enlace del original)"
+    icon: "link"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

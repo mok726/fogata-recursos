@@ -164,11 +164,12 @@ Sirve para soluciones físicas: objetos, construcciones o productos. Los protago
 4. Repiten los pasos 2 y 3 varias veces.
 5. Prueban el prototipo en una situación real para ver si la solución es viable.
 
-## Notas
+## Notas para el educador
 - **Sugerencia de planilla:** ¿qué funciona?, ¿qué no?, ¿qué cambiarías?, ¿qué pregunta te queda?
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Prototyping. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/prototyping
+Organización Mundial del Movimiento Scout. 2024. Prototyping. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/prototyping](https://sdgs.scout.org/activity-type/prototyping)
+

@@ -69,6 +69,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.ciudadseva.com/textos/cuentos/ing/wilde/principe.htm"
+    caption: "ciudadseva.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -164,7 +167,7 @@ Una celebración para que los lobatos piensen en sí mismos y en lo que son capa
    - ¿Qué podemos hacer para ser mejores personas y estar contentos con nosotros mismos?
 4. **El compromiso.** En silencio, cada uno piensa un deseo-compromiso. Lo escribe en un ángel o hada de papel: un compromiso para ser mejor persona y así ser aire y luz para los demás. Llévense a casa una segunda copia con el mismo compromiso, para recordarlo cada día. Revísenlo durante el año.
 
-## Evaluación
+## Cierre
 Repasen las palabras que no hayan entendido. ¿Conocen a personas de hoy que actúen como los protagonistas? ¿Alguien cercano que ayude a los demás? Imaginen que en el grupo empieza una pelea y los dirigentes están lejos: ¿qué harían? ¿Les pasó alguna vez? ¿Los ayudaron?
 
 ## Texto original completo de la actividad

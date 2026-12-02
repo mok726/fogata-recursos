@@ -192,13 +192,14 @@ En los últimos años, nuestro mundo ha enfrentado la destrucción de hábitats 
 7. Permite que los participantes investiguen los cambios que ocurren en la textura de estos materiales.
 8. Pedí a cada equipo que describa, compare y contraste cómo se sienten los elementos en los dos recipientes usando la lista de palabras que crearon anteriormente.
 
-## ¡Asegurate de limpiar cuando hayas terminado!
-
 ## Cierre
 - ¿Cómo cambió el agua después de añadir el aceite?
 - ¿Cómo afectó el aceite a los diferentes elementos que usaste?
 - ¿Cómo podría el aceite afectar a los animales y plantas en la vida real?
 - ¿Cómo afectan los derrames de petróleo a los seres humanos?
+
+## Seguridad
+¡Asegurate de limpiar cuando hayas terminado!
 
 ## Texto original completo de la actividad
 

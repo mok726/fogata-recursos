@@ -69,6 +69,9 @@ link:
   - url: "https://www.inaturalist.org"
     caption: "iNaturalist - plataforma de ciencia ciudadana"
     icon: "link"
+  - url: "https://www.argentinat.org"
+    caption: "argentinat.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -156,7 +156,7 @@ Una búsqueda del tesoro para conocer mejor la situación de los chicos en el mu
 3. Cada grupo guarda las piezas que encuentra.
 4. Cuando están todas, arman el mapa entre todos. Lean la información de cada pieza y conversen: ¿con qué derecho tiene que ver? ¿Saben algo más de ese país? Volvé de vez en cuando a las ideas del principio.
 
-## Variante
+### Variante
 En vez de la lluvia de ideas, cada grupo escribe en una cartulina cinco cosas de cómo es el mundo hoy y, al lado, qué se podría hacer para mejorarlas.
 
 > **Nota para el educador:** es clave que todos participen al armar el rompecabezas del final.

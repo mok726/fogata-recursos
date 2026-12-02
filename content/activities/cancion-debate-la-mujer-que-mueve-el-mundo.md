@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,6 +68,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.todomusica.org/presuntos_implicados/videos/"
+    caption: "todomusica.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -151,14 +154,14 @@ Una canción para analizar cómo fue cambiando, con las épocas, la forma de ver
 > **Canción:** «La mujer que mueve el mundo», de Presuntos Implicados. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
-1. Miren el video de la canción.
+1. Miren el video de la canción (el original lo enlazaba en [todomusica.org](https://www.todomusica.org/presuntos_implicados/videos/)).
 2. Lean la letra.
 3. Analicen la situación de la mujer en distintas épocas.
 4. Charlen: ¿qué cambió en la forma de considerar a las mujeres? ¿Qué falta cambiar todavía?
 
 > **Nota para el educador:** para la tercera parte pueden sumar ejemplos de mujeres de su país y de su región. En esta misma colección, la ficha [Mujeres en la Historia](https://mok726.github.io/fogata-recursos/activities/mujeres-en-la-historia/) tiene una lista para arrancar.
 
-## Evaluación
+## Cierre
 ¿Qué aprendimos? ¿Les gustó la canción? ¿Les costó expresarse? ¿Participaron?
 
 ## Texto original completo de la actividad

@@ -167,7 +167,7 @@ Armen una ficha con la lista de nombres del grupo y dos columnas al lado: «Ante
 
 > **Nota para el educador:** funciona en grupos con cierta historia juntos. Cuidado con herir a alguien: puede darle demasiado peso a lo que se dijo del «antes». Háganla en un clima de confianza, donde se pueda charlar en forma personal y sincera.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Les resultó fácil completar las fichas? ¿Participaron?
 
 ## Texto original completo de la actividad

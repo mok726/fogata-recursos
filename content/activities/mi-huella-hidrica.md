@@ -167,7 +167,7 @@ translation_notice:
 
 ## Preparación
 1. Asegurate de que los participantes tengan acceso a Internet.
-2. Prepará la dirección web: https://www.waterfootprint.org/en/resources/interactive-tools/personal-water-footprint-calculator/
+2. Prepará la dirección web: [https://www.waterfootprint.org/en/resources/interactive-tools/personal-water-footprint-calculator/](https://www.waterfootprint.org/en/resources/interactive-tools/personal-water-footprint-calculator/)
 3. Revisá las preguntas de la calculadora antes de la actividad para que los participantes sepan si necesitan obtener información de sus padres.
 
 ## Desarrollo

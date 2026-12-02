@@ -166,14 +166,14 @@ Una actividad para comprender la importancia del diálogo y la comunicación par
 7. **Ronda 3:** otra carta: ahora cada grupo elige un **negociador** que puede hablar con el del otro color antes de decidir. En la primera jugada hay seis casas y en las dos últimas, nueve.
 8. Anotá en el pizarrón lo que gana cada color en cada jugada.
 
-## Sugerencias
+### Sugerencias
 - Si el grupo ya es muy unido y solidario, pon a los dos barrios en salones separados.
 - Prepará las cartas para darle más realismo.
 
 ## Cierre
 Primero conversan por barrio y después todos juntos; pueden empezar los observadores. ¿Cómo se sintieron? ¿Qué estrategias usaron? ¿Fue fácil cooperar sin hablar? ¿Y hablando? ¿Vieron al otro color como enemigo? ¿Cambió eso al negociar?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Colectivo Amani y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

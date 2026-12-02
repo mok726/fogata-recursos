@@ -67,7 +67,10 @@ tags:
   - juego
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.projectwet.org/pdfs/WASH/LAC_EdGuide_EN.pdf"
+    caption: "Documento PDF en projectwet.org (del original)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========

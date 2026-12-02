@@ -165,6 +165,10 @@ rama_caminantes:
 rama_rovers:
   - 21  # Valoro mi identidad y promuevo la herencia cultural.
   - 35  # Promuevo el diálogo y el entendimiento más allá de las creencias personales.
+link:
+  - url: "https://www.worldcook.net/Cooking/Fish/FI-TanzanianFishCurry.htm"
+    caption: "worldcook.net (enlace del original)"
+    icon: "link"
 ---
 
 # Alimentos Extranjeros

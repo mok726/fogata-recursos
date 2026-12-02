@@ -210,13 +210,14 @@ Menos del 1 por ciento de toda el agua del planeta puede ser utilizada por las p
 
 **El agua del balde debe estar un poco turbia, mézclala con un poco de tierra.**
 
-## ¡Asegurate de tomar las precauciones de seguridad necesarias para evitar que alguien se lastime!
-
 ## Cierre
 - ¿Creés que podrías hacer esto todos los días solo para obtener un poco de agua?
 - ¿Qué actividades tendrías que abandonar si tuvieras que pasar varias horas cada día recolectando agua?
 - ¿Beberías el agua del balde? ¿Qué harías si no tuvieras otra opción?
 - ¿Qué podés hacer diferente en tu vida para proteger nuestros recursos hídricos?
+
+## Seguridad
+¡Asegurate de tomar las precauciones de seguridad necesarias para evitar que alguien se lastime!
 
 ## Texto original completo de la actividad
 

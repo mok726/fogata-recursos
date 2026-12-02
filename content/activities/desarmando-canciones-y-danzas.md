@@ -190,10 +190,6 @@ En grupos de entre 3 a 6 personas piensen en canciones y danzas scouts, que usua
 6. Hagan las canciones y danzas cambiadas en voz alta.
 7. Compártanlas con scouts de su grupo y rama.
 
-## ODS involucrados
-- **ODS 4:** Educación de calidad
-- **ODS 5:** Igualdad de género
-
 ## Cierre
 - ¿Qué canciones o danzas identificaron con mensajes discriminatorios?
 - ¿Qué cambios hicieron en las letras?

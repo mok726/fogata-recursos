@@ -60,6 +60,9 @@ link:
   - url: "https://web.archive.org/web/20170116155745/https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050949.pdf"
     caption: "Experimento de filtrado de agua - USDA"
     icon: "read_more"
+  - url: "https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050949.pdf"
+    caption: "Documento PDF en nrcs.usda.gov (del original)"
+    icon: "pdf"
 
 files: []
 

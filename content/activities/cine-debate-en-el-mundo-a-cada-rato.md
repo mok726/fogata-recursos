@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,7 +166,7 @@ Sirve para conocer las duras condiciones de vida de chicos de otros países, ent
 2. Vean la película.
 3. Comenten cada una de las partes.
 
-## Después de la película
+### Después de la película
 - ¿La película refleja la situación real de muchos chicos y chicas?
 - ¿Qué problemas de todos los días tienen los personajes?
 - ¿Se parece la imagen de estos países que da la película a la que muestran los noticieros?
@@ -176,7 +176,7 @@ Sirve para conocer las duras condiciones de vida de chicos de otros países, ent
 
 > **Nota para el educador:** la película dura casi dos horas. Si se hace larga, pueden ver dos o tres historias y dejar el resto para otra reunión.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían los protagonistas? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

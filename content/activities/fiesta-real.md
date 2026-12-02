@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
+  - url: "https://www.ctv.es"
+    caption: "ctv.es (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -155,14 +158,14 @@ Con un juego, los lobatos aprenden a respetarse y a trabajar en grupo.
 3. Cada seisena tiene 15 a 20 minutos para hacer su propuesta.
 4. Cada seisena explica por qué eligió esa fiesta y, entre todos, eligen la que más les guste.
 
-## Variantes
+### Variantes
 - En una acampada, se disfrazan y representan la historia: cada uno tiene un papel en el pueblo. Después ¡hacen la fiesta de verdad!
 - Hacer un mural con todas las propuestas para el rey.
 
 ## Cierre
 ¿Participaron todos? ¿Se sintieron escuchados? ¿Qué aprendieron?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Juegos para la paz (www.ctv.es) y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

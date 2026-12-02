@@ -165,7 +165,7 @@ Cada uno se ata un globo al tobillo e intenta reventar los de los demás sin per
 
 Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para la Paz.
 
-## Objetivos por edad
+## Objetivos
 - **Menores de 11:** tratar a los demás con respeto a pesar de las diferencias; distinguir un problema de un conflicto.
 - **11 a 15:** reconocer que hay muchas perspectivas, reflexionar sobre los propios prejuicios, entender que personas con experiencias distintas perciben las cosas distinto y que nuestras acciones pueden malinterpretarse.
 - **15 en adelante:** ayudar a otros a entender por qué todos merecen respeto, revisar los propios prejuicios y su efecto en el trato, y conversar con respeto sobre semejanzas y diferencias.
@@ -191,10 +191,11 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
 - ¿Cómo podés manejar tus propias percepciones y respetar las diferencias?
 - ¿Cómo te sirve esto para trabajar con otros?
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Balloon Perceptions. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/balloon-perceptions
+Organización Mundial del Movimiento Scout. 2022. Balloon Perceptions. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/balloon-perceptions](https://sdgs.scout.org/activity-type/balloon-perceptions)
+

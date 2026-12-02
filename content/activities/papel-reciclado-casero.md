@@ -70,6 +70,9 @@ link:
   - url: "https://web.archive.org/web/20161012074839/http://www.hacerpapel.com/2008/08/6-el-resultado-papel-reciclado-casero.html"
     caption: "Cómo hacer papel reciclado casero"
     icon: "read_more"
+  - url: "http://www.hacerpapel.com/2008/08/6-el-resultado-papel-reciclado-casero.html"
+    caption: "hacerpapel.com (enlace del original)"
+    icon: "link"
 
 files: []
 

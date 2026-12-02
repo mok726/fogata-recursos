@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -151,7 +151,7 @@ Buscá un terreno lo más plano posible y delimitá con soga el área a dibujar.
 3. Recorre el lugar mirando y busca sus errores.
 4. Conversen: ¿qué les sirvió para orientarse? ¿Dónde tuvieron más dificultad?
 
-## Variantes
+### Variantes
 Bajo techo: se guían por las paredes y ubican ventanas, puertas, estantes y columnas. Puertas y ventanas cerradas, para evitar accidentes.
 
 > **Nota de seguridad:** quien tenga los ojos tapados siempre va acompañado por alguien que ve. Despejá el lugar de obstáculos peligrosos, evitá escaleras y no ates manos ni pies a nadie que pueda caerse. Nadie participa con los ojos tapados si no quiere.

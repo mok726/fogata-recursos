@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -158,7 +158,7 @@ Una actividad vivencial: los caminantes arman una parcela de tierra, le aplican 
 
 > **Nota para el educador:** en la Argentina el tema de los agroquímicos y las napas es muy actual. Buscá información de organismos como el INTA o de tu provincia para que el debate tenga datos y no solo opiniones.
 
-## Variante
+### Variante
 Invitá a la comunidad a inventar otros dispositivos para simular otro fenómeno que quieran estudiar.
 
 ## Cierre

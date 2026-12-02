@@ -83,6 +83,12 @@ link:
   - url: "https://www.libroverde.cl/basura/basura.htm"
     caption: "Basura - Libro Verde"
     icon: "link"
+  - url: "https://www.globalfootprints.org/pdf/waste_num34.pdf"
+    caption: "Documento PDF en globalfootprints.org (del original)"
+    icon: "pdf"
+  - url: "https://www.mma.es/secciones_formacion_educacion/programas_ceneam/escuela_ciudad/pdf/residuos.pdf"
+    caption: "Documento PDF en mma.es (del original)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========

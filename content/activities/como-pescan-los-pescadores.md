@@ -68,6 +68,9 @@ link:
   - url: "www.youtube.com/watch?v=g1TPeM9EAK0"
     caption: "Video sobre equipos de pesca"
     icon: "read_more"
+  - url: "https://www.youtube.com/watch?v=MdkU678ZwjA"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:

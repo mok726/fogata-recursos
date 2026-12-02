@@ -62,6 +62,9 @@ link:
   - url: "https://www.fao.org/docrep/pdf/009/a1301s/a1301s.pdf"
     caption: "El derecho a la alimentación: una ventana abierta al mundo - Guía de referencias y actividades (FAO, PDF)"
     icon: "read_more"
+  - url: "https://www.feedingminds.org/info/info_cartoon_es.htm"
+    caption: "feedingminds.org (enlace del original)"
+    icon: "link"
 
 files: []
 

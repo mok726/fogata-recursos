@@ -198,11 +198,12 @@ Suelen estar muy ligadas a lo estructural y lo cultural:
 3. Ahora que entendés mejor las causas, ¿podés reconocer más fácil las señales de un malentendido? ¿Cómo ayuda el diálogo a prevenir conflictos?
 4. ¿Dónde podrían los malentendidos de tu comunidad terminar en conflicto?
 
-## Notas
+## Notas para el educador
 - La ficha original no indica duración: la estimada es orientativa.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Visible and Invisible. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/visible-and-invisible
+Organización Mundial del Movimiento Scout. 2022. Visible and Invisible. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/visible-and-invisible](https://sdgs.scout.org/activity-type/visible-and-invisible)
+

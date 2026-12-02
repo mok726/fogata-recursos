@@ -179,11 +179,12 @@ Se puede hacer de forma individual o por patrulla, con un muro compartido por eq
 - ¿Qué aprendiste sobre el poder de las palabras amables, para vos y para quien las recibe?
 - ¿Cómo podés sumar amabilidad a tu día a día? ¿Qué podrías hacer concretamente?
 
-## Notas
+## Notas para el educador
 - **Sugerencia:** los mensajes se pueden entregar a sus destinatarios después de un tiempo en el muro.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. A Teaspoon of Happiness. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/teaspoon-happiness
+Organización Mundial del Movimiento Scout. 2025. A Teaspoon of Happiness. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/teaspoon-happiness](https://sdgs.scout.org/activity-type/teaspoon-happiness)
+

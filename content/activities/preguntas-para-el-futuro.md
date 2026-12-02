@@ -177,4 +177,4 @@ En parejas o en grupos chicos, se turnan para hacerse preguntas como estas:
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Questions for the future. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/questions-future
+Organización Mundial del Movimiento Scout. 2025. Questions for the future. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/questions-future](https://sdgs.scout.org/activity-type/questions-future)

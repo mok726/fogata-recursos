@@ -89,6 +89,9 @@ link:
   - url: "https://www.un.org/millenniumgoals/"
     caption: "UN Millennium Development Goals"
     icon: "link"
+  - url: "https://www.un.org/sustainabledevelopment/es/water-and-sanitation/"
+    caption: "un.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -193,7 +196,7 @@ Los Objetivos de Desarrollo del Milenio (ODM) son ocho objetivos internacionales
 ### Paso 2: Investigación
 2. Dividí a los participantes en grupos pequeños y asigná uno de los ODM a cada grupo.
 3. Explicá que cada grupo tendrá que preparar un informe que incluya información y datos sobre su ODM para presentarlo al resto del grupo y ayudar a todos a ser más conscientes sobre el tema de la escasez de agua.
-4. Los grupos pueden encontrar información útil en la página web de los Objetivos de Desarrollo del Milenio de la ONU: https://www.un.org/millenniumgoals/
+4. Los grupos pueden encontrar información útil en la página web de los Objetivos de Desarrollo del Milenio de la ONU: [https://www.un.org/millenniumgoals/](https://www.un.org/millenniumgoals/)
 
 ### Paso 3: Presentación
 5. Da a los grupos tiempo suficiente para preparar su trabajo.

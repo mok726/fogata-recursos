@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,14 +152,14 @@ Una serie de frases de Baden-Powell sobre temas importantes del escultismo. Cada
 2. Cada uno se va a un lugar donde no tenga contacto con nadie y reflexiona.
 3. **Puesta en común:** cada uno cuenta lo que pensó.
 
-## Algunas de las frases (del original)
+### Algunas de las frases (del original)
 - **Alegría:** «Una dificultad deja de serlo en cuanto le sonreís y la enfrentás». «Una sonrisa te lleva el doble de lejos que un gruñido». «Una sonrisa es una llave secreta que abre muchos corazones».
 - **Amplitud de miras:** «Como scouts, es nuestro deber descubrir el punto de vista de los demás antes de insistir en el nuestro».
 - **Aprender haciendo:** «Todo scout tiene que empezar como novato y cometer algunos errores al principio. Como dijo Napoleón: quien nunca se equivocó, nunca hizo nada».
 - **Buena acción:** «Por "hacer el bien" quiero decir ser útil y tener pequeñas atenciones con los demás, sean amigos o desconocidos… No importa lo pequeña que sea la buena acción: lo importante es hacer algo».
 - **Deber:** «El scout hace su trabajo porque es su deber, no por una recompensa». «El escultismo no es solo diversión: también te exige mucho».
 
-## Evaluación
+## Cierre
 ¿Comprenden y comparten el mensaje de las frases? ¿Conocían estos aspectos del escultismo? ¿Las aplican en su vida diaria? En Rovers, ¿alguna de estas frases podría formar parte de su proyecto de vida?
 
 > **Nota para el educador:** pueden elegir los temas según lo que necesite el grupo. El original sugiere que también se pueden sumar las frases de B-P sobre religión, en general o sobre alguna en particular. Si lo hacen, respeten las creencias de cada protagonista. Las frases están traducidas al castellano y adaptadas al voseo; el original de abajo trae la versión de ASDE.

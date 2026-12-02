@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,12 +153,12 @@ Consigan una caja del tamaño de una caja de zapatos y peguen un espejo en el fo
 4. Cuando todos miraron, revelen el secreto juntos: adentro había un **espejo**. Es decir, vos y yo.
 5. Charlen a partir de ahí sobre qué es la autoestima.
 
-## Para completar
+### Para completar
 Hagan una ronda sobre qué nos hace especiales a cada uno. Las cualidades las puede decir cada protagonista de sí mismo o las pueden señalar sus compañeros.
 
 > **Nota para el educador:** cuiden que la ronda de cualidades sea positiva para todos. Si alguien queda sin que le digan nada, el dirigente puede sumar una cualidad. Para quien tiene la autoestima baja, esta ronda puede ser movilizante: estén atentos.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Participaron?
 
 ## Texto original completo de la actividad

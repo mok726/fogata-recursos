@@ -164,6 +164,10 @@ rama_caminantes:
 rama_rovers:
   - 30  # Consumo y produzco de manera sostenible y sustentable.
   - 33  # Reconozco que la Tierra es nuestra casa común y promuevo la armonía con la naturaleza.
+link:
+  - url: "http://greenwave.cbd.int/es/node/2"
+    caption: "greenwave.cbd.int (enlace del original)"
+    icon: "link"
 ---
 
 # Olas Verdes
@@ -175,7 +179,7 @@ Organizá una celebración por la Ola Verde en el Día Internacional de la Biodi
 1. Identificá el Día Internacional de la Diversidad Biológica (22 de mayo).
 2. Conseguí árboles/plántulas para plantar.
 3. Prepará las herramientas necesarias.
-4. Inscríbete en http://greenwave.cbd.int/es/node/2.
+4. Inscríbete en [http://greenwave.cbd.int/es/node/2](http://greenwave.cbd.int/es/node/2).
 
 ## Desarrollo
 1. **Investigación** (15 min): Aprendé sobre la Ola Verde y su significado.

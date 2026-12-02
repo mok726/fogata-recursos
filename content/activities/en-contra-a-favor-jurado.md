@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -162,7 +162,7 @@ Escribí el **acta de acusación**: qué se juzga y por qué. Dos casos de ejemp
    - El juez resume y dicta sentencia.
 4. **Plenario:** relacionen lo debatido con la realidad y saquen conclusiones.
 
-## Variantes
+### Variantes
 Repetir con los roles invertidos: quienes estaban en contra ahora defienden. También es muy buena para rovers y para el equipo de dirigentes.
 
 > **Nota para el educador:** la técnica del Jurado 13 aparece en libros de educación popular, como «Técnicas participativas para la educación popular» (Vargas, Bustillos y Marfán). Hoy el enfoque de la inclusión parte de los derechos y de lo que la persona quiere y puede: aprovechá el debate para mostrarlo.

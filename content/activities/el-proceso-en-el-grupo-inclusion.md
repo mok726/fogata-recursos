@@ -171,7 +171,7 @@ En cada entrega, debaten en grupos chicos y ponen en común, a favor o en contra
 ## Cierre
 La inclusión es un proceso, no una receta. ¿Qué aprendieron? ¿Qué preguntas les quedaron? ¿Costó llegar al consenso? ¿Podríamos empezar un proceso real en nuestro grupo?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Movimiento Scout Católico y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

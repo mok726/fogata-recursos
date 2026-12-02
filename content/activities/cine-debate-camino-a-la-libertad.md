@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,7 +148,7 @@ En 1940, siete prisioneros escapan de un campo de trabajo soviético en medio de
 
 > **Película:** «Camino a la libertad (The Way Back, 2010)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
-## Antes de ver la película
+## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.
 2. Revisen su calificación por edad y avisen a las familias si hace falta.
 3. Repartan una guía de observación para completar durante la película:
@@ -162,7 +162,7 @@ En 1940, siete prisioneros escapan de un campo de trabajo soviético en medio de
 
 La guía general de cine-debate de la publicación recuerda que la función del dirigente es motivar, para que las conclusiones las saquen los protagonistas. No hay que partir de respuestas armadas ni de miradas moralistas.
 
-## Después de la película
+## Desarrollo
 Charlen a partir de la guía de observación y de preguntas como estas:
 - ¿Qué los hace seguir adelante?
 - ¿Qué papel juegan la confianza y la compasión en el grupo?
@@ -172,7 +172,7 @@ Charlen a partir de la guía de observación y de preguntas como estas:
 ## Cierre
 Propongan que imaginen otro final.
 
-## Evaluación
+### Evaluación
 ¿Cómo se sintieron? ¿Qué enseñanza sacamos de la película? ¿Les gustó? ¿Participaron en la charla?
 
 ## Texto original completo de la actividad

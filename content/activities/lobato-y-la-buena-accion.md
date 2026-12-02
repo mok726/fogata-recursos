@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,13 +155,13 @@ Una carrera de relevos para diferenciar las obligaciones de las buenas acciones.
 3. De a uno, por turnos, cada lobato corre, toma una frase y la pega en la columna que le parece.
 4. Cuando se pegaron todas, abran un debate: ¿qué es una obligación? ¿Qué es una buena acción? ¿Por qué pusimos esta acá?
 
-## Ejemplos de frases
+### Ejemplos de frases
 El original no trae las frases. Estas son algunas sugerencias:
 - **Obligación:** hacer la tarea; ordenar mi cuarto cuando me lo piden; lavarme los dientes; ir a la escuela; cumplir mi tarea en la seisena.
 - **Buena acción:** ayudar a un compañero que se cayó; regalarle un dibujo a mi abuela; ayudar a un vecino con las bolsas; levantar un papel que tiró otro; consolar a alguien que está triste.
 - **Para debatir** (pueden ir en cualquiera de las dos): poner la mesa sin que me lo pidan; prestar un juguete; ayudar en casa a cambio de un premio.
 
-## Evaluación
+## Cierre
 ¿Distinguen una buena acción de una obligación? ¿Cumplen las reglas del juego, respetan su turno y muestran interés?
 
 ## Texto original completo de la actividad

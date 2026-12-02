@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,7 +155,7 @@ Un Twister donde, en lugar de círculos de colores, hay contenedores de reciclaj
 3. **Collage:** con materiales usados (cartón, latas, retazos, diarios, pintura que sobró de otras actividades), cada uno hace un collage sobre «lugares que no me gustaría ver llenos de basura».
 4. **Orden final:** al levantar, separan lo que sobró en bolsas de colores.
 
-## Evaluación
+## Cierre
 - En el juego se ve quién acierta: el Twister refuerza la explicación inicial.
 - Al final, ¿separan bien en las bolsas de colores?
 

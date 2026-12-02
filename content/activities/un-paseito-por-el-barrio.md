@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,7 +155,7 @@ La comunidad aprende a mirar con ojo crítico la cantidad de barreras físicas y
 5. Un secretario anota conclusiones y propuestas en una cartulina que queda colgada en el local.
 6. Envíen las propuestas al municipio o a la junta vecinal.
 
-## Variantes
+### Variantes
 - Hacer autoadhesivos llamativos que digan «Acá hay una barrera» y, con permiso, pegarlos en los lugares no accesibles.
 - Recorrer un tramo con una silla de ruedas prestada o con muletas, siempre acompañados.
 

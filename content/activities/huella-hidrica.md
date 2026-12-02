@@ -80,6 +80,9 @@ link:
   - url: "https://www.waterfootprint.org/resources/interactive-tools/product-gallery/"
     caption: "Huella hídrica de los productos - Water Footprint Network (en inglés)"
     icon: "read_more"
+  - url: "https://www.swfwm.d.state.fl.us/conservation/thepowerof10"
+    caption: "swfwm.d.state.fl.us (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

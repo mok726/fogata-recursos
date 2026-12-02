@@ -159,14 +159,14 @@ Leé el cuento antes y elegí la enseñanza que querés trabajar. Al leer en voz
 1. Leé el cuento.
 2. Conversen: ¿qué les pareció? ¿Qué hace la bruja? ¿Y sus compañeras? ¿Y los soldados? ¿Y los chicos? ¿Pasan cosas parecidas en casa o en la colonia?
 
-## Variantes
+### Variantes
 - Dramatizar algunas escenas.
 - Repartir partes del cuento sin el final: los castores lo reconstruyen y le inventan otro desenlace.
 
 ## Cierre
 ¿Cómo se sintieron? ¿Qué enseñanza nos deja el cuento? ¿Les gustó?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a José Tuvilla Rayo y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

@@ -168,7 +168,7 @@ Cada grupo es el concejo de una ciudad de Tierra de Limones, donde todos los ciu
 
 Trabaja los requisitos **Reconocer** y **Responder** del desafío Diálogo para la Paz.
 
-## Antes de empezar
+## Preparación
 - Presentá la actividad sin mencionar la discriminación ni la migración.
 - Dejá que participen sin buscar un significado oculto: así la conversación sale más natural.
 
@@ -185,11 +185,6 @@ Trabaja los requisitos **Reconocer** y **Responder** del desafío Diálogo para 
 10. Cada grupo decide si la pera se puede quedar: sí, sí con condiciones, o no, y por qué.
 11. Resumí las decisiones y empezá la reflexión.
 
-## Para el educador
-- Animá la conversación sobre las características de los limones y sugerí aspectos que no hayan pensado.
-- Si aparece un comentario racista o discriminatorio, frenalo de forma clara y positiva.
-- Tené en cuenta que algunos comentarios pueden ofender más a unas personas que a otras.
-
 ## Cierre
 Según la edad, relacioná la actividad con la migración y los refugiados, la inclusión o la discriminación. Ayudalos a ver que es fácil hablar de migración o discriminación en abstracto y olvidarse de que se trata de personas, no de números. Remarcá la inclusión, los derechos humanos y lo que se siente estar aislado o excluido.
 
@@ -200,10 +195,14 @@ Según la edad, relacioná la actividad con la migración y los refugiados, la i
 - ¿Viviste algo parecido?
 - ¿Qué te hizo pensar y sentir? ¿Con qué otras situaciones lo relacionás?
 
-## Notas
+## Notas para el educador
+- Animá la conversación sobre las características de los limones y sugerí aspectos que no hayan pensado.
+- Si aparece un comentario racista o discriminatorio, frenalo de forma clara y positiva.
+- Tené en cuenta que algunos comentarios pueden ofender más a unas personas que a otras.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Lemon Land. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/lemon-land
+Organización Mundial del Movimiento Scout. 2022. Lemon Land. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/lemon-land](https://sdgs.scout.org/activity-type/lemon-land)
+

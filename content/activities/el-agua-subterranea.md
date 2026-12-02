@@ -179,7 +179,7 @@ En esta actividad, los participantes leen una divertida historia de detectives q
 2. Encontrá la historia en la página web del Día Mundial del Monitoreo del Agua:
 
 **"The Water Down Under" por Deborah Rodney**  
-https://www.worldwatermonitoringday.org/The_Water_Down_Under.aspx
+[https://www.worldwatermonitoringday.org/The_Water_Down_Under.aspx](https://www.worldwatermonitoringday.org/The_Water_Down_Under.aspx)
 
 ### Paso 2: Lectura en grupo
 3. Leé la historia con tu grupo. Podés pedirles que te ayuden a leerla.

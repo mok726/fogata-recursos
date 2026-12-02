@@ -77,6 +77,9 @@ link:
   - url: "https://web.archive.org/web/20120721001716/http://planetgreen.discovery.com:80/games-quizzes/biodiversity-hotspots-quiz/"
     caption: "Prueba de Puntos Calientes de Biodiversidad"
     icon: "link"
+  - url: "http://planetgreen.discovery.com/games-quizzes/biodiversity-hotspots-quiz"
+    caption: "planetgreen.discovery.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -157,7 +160,7 @@ rama_rovers:
 # ¡Puntos Calientes de Biodiversidad!
 
 ## Resumen
-¿Qué es un punto caliente (o hotspot) de la biodiversidad? ¿Por qué creés que existen? ¿Dónde se encuentran los puntos calientes de la biodiversidad alrededor del mundo? Tomá la prueba de Puntos Calientes de la Biodiversidad en http://planetgreen.discovery.com/games-quizzes/biodiversity-hotspots-quiz
+¿Qué es un punto caliente (o hotspot) de la biodiversidad? ¿Por qué creés que existen? ¿Dónde se encuentran los puntos calientes de la biodiversidad alrededor del mundo? Tomá la prueba de Puntos Calientes de la Biodiversidad en [http://planetgreen.discovery.com/games-quizzes/biodiversity-hotspots-quiz](http://planetgreen.discovery.com/games-quizzes/biodiversity-hotspots-quiz)
 
 ## Preparación
 1. Investigá sobre puntos calientes de biodiversidad.

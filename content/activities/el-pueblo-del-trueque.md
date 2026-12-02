@@ -159,7 +159,7 @@ Con un juego, los lobatos aprenden a colaborar y a relacionarse con los demás.
 3. Dales 15 a 20 minutos. Después revisan lo que consiguió cada uno.
 4. Conversen: ¿fueron justos o engañaron a alguien? ¿Qué fue lo más importante de conseguir? ¿Valen lo mismo todos los productos?
 
-## Variantes
+### Variantes
 - Dar cinco fichas de una cosa y cinco de otra.
 - Armar el lugar como un pueblo con «mostradores».
 - Meter algún producto que no pega con el resto, como una consola de videojuegos o una secadora de pelo.
@@ -167,7 +167,7 @@ Con un juego, los lobatos aprenden a colaborar y a relacionarse con los demás.
 ## Cierre
 ¿Se divirtieron? ¿Les pareció justo? ¿Pueden aplicarlo en su vida diaria?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Juegos de educación en el desarrollo para Scouts y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

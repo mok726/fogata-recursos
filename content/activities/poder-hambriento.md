@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/poder-hambriento.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -175,8 +175,8 @@ Diferentes partes del mundo tienen diferentes niveles de acceso a energía moder
 La persona con la computadora busca los datos reales y dice qué tan cerca (o lejos) estuvo.
 
 **Fuentes sugeridas:**
-- https://data.worldbank.org/topic/energy-and-mining
-- https://www.iea.org/weo/slide_library.asp
+- [https://data.worldbank.org/topic/energy-and-mining](https://data.worldbank.org/topic/energy-and-mining)
+- [https://www.iea.org/weo/slide_library.asp](https://www.iea.org/weo/slide_library.asp)
 
 ### Parte III - Compartir
 Compartan lo que aprendieron sobre diferentes regiones.

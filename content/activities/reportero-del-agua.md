@@ -69,7 +69,10 @@ tags:
   - acceso-al-agua
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.un.org/waterforlifedecade/index.shtml"
+    caption: "un.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

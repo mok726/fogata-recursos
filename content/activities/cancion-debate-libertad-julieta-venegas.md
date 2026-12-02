@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -65,6 +65,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=jcxud6ul-vY"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -144,7 +147,7 @@ rama_rovers:
 ## Resumen
 Una canción que se pregunta hasta dónde llega lo que llamamos libertad. Sirve para imaginar situaciones en las que falta libertad y para pensar qué significa para cada uno.
 
-> **Canción:** «Libertad», de Julieta Venegas. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en una plataforma de música o en video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** «Libertad», de Julieta Venegas. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=jcxud6ul-vY), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.
@@ -154,7 +157,7 @@ Una canción que se pregunta hasta dónde llega lo que llamamos libertad. Sirve 
    - ¿Hasta dónde creen que llega la libertad?
    - ¿Qué quiere decir hacer lo que sentimos y sentir lo que decimos?
 
-## Evaluación
+## Cierre
 ¿Les gustó la canción? ¿Aprendieron algo? ¿Hasta dónde creés que llega lo que llamamos libertad?
 
 ## Texto original completo de la actividad

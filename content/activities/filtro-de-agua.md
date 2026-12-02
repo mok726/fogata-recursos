@@ -72,7 +72,10 @@ tags:
   - microscopio
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "http://library.thinkquest.org/04apr/00222/spanish/filter1.htm"
+    caption: "library.thinkquest.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

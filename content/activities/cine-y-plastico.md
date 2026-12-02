@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/cine-y-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -76,6 +76,9 @@ link:
   - url: "https://www.youtube.com/watch?v=xKzqLdkuj6I"
     caption: "Is this the ocean of the future?"
     icon: "link"
+  - url: "https://openknowledge.fao.org/items/4d60acc8-36c3-4bfb-bbe5-68f17fd8c2ae"
+    caption: "Información de fondo del desafío (FAO, PDF en inglés)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -173,10 +176,10 @@ Ver documentales sobre contaminación plástica es una forma entretenida de apre
 Miren uno de estos documentales:
 
 **Opción 1:** "Plastic Pollution: How Humans are Turning the World into Plastic" - Clean Seas
-🔗 https://www.youtube.com/watch?v=RS7IzU2VJIQ
+🔗 [https://www.youtube.com/watch?v=RS7IzU2VJIQ](https://www.youtube.com/watch?v=RS7IzU2VJIQ)
 
 **Opción 2:** "Is this the ocean of the future?" - cortometraje sobre plásticos en el océano
-🔗 https://www.youtube.com/watch?v=xKzqLdkuj6I
+🔗 [https://www.youtube.com/watch?v=xKzqLdkuj6I](https://www.youtube.com/watch?v=xKzqLdkuj6I)
 
 ### Parte II - Debate
 Después de ver la película, organicen un debate en grupo:

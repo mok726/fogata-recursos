@@ -173,7 +173,7 @@ Los equipos compiten para hacer la mayor cantidad de barcos de papel que floten 
 
 Trabaja el requisito **Escuchar** del desafío Diálogo para la Paz.
 
-## Objetivos por edad
+## Objetivos
 - **Menores de 11:** escuchar a los demás y respetar lo que dicen; reconocer que personas con habilidades distintas se ayudan; distinguir un problema de un conflicto; saber que se puede vivir en armonía si hay comunicación y confianza.
 - **11 a 15:** reconocer y respetar perspectivas distintas; dialogar con uno mismo cuando aparecen emociones fuertes; entender que las acciones pueden malinterpretarse y que los malentendidos pueden convertirse en conflictos; identificar las partes de un conflicto y escucharlas a todas; proponer formas de prevenirlo con los principios del diálogo.
 - **15 en adelante:** sostener el diálogo con uno mismo sobre lo que pensamos, sentimos y hacemos; chequear con otros que se nos entendió bien; entender cómo el diálogo reduce los malentendidos y evita que escalen; trabajar con otros para usar el diálogo ante conflictos de la comunidad.
@@ -223,11 +223,12 @@ Volvé sobre cómo las diferencias implican necesidades y miradas distintas que 
 - El mundo es un barco y todos cuentan.
 - Que estemos divididos en grupos no quiere decir que tengamos que competir.
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** la injusticia del paso 6 es parte del juego. Explicala en la reflexión para que nadie se vaya con la sensación de que fue a propósito contra su equipo.
 - **Nota para el educador:** la ficha original remite a los objetivos de aprendizaje por edad del manual *Dialogue for Peace* (en inglés). Elegí las preguntas según la edad de tu grupo y sumá las tuyas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2022. Boat Building. Desafío Dialogue for Peace – Scouts for SDGs. https://sdgs.scout.org/activity-type/boat-building
+Organización Mundial del Movimiento Scout. 2022. Boat Building. Desafío Dialogue for Peace – Scouts for SDGs. [https://sdgs.scout.org/activity-type/boat-building](https://sdgs.scout.org/activity-type/boat-building)
+

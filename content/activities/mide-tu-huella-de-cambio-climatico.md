@@ -62,6 +62,12 @@ link:
   - url: "https://www.gba.gob.ar/desarrollo_agrario/huella_de_carbono/calculadora_hc_personal"
     caption: "Calculadora de huella de carbono personal (Provincia de Buenos Aires, Argentina)"
     icon: "read_more"
+  - url: "http://www.myfootprint.org/es/about_the_quiz/what_it_measures/"
+    caption: "myfootprint.org (enlace del original)"
+    icon: "link"
+  - url: "http://desarrollosustentable.pemex.com/portal/index.cfm?action=mapa&flashid=huella"
+    caption: "desarrollosustentable.pemex.com (enlace del original)"
+    icon: "link"
 
 files: []
 

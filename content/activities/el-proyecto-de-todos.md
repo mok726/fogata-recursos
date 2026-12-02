@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ La comunidad elige su proyecto como siempre, pero se divide en comisiones y cada
 4. Todas las comisiones tienen los mismos roles, para poder comparar.
 5. Llevan adelante el proyecto.
 
-## Variantes
+### Variantes
 Sirve para otras ramas: una gran cacería o un gran juego.
 
 ## Cierre

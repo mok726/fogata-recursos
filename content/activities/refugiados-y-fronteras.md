@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -168,11 +168,11 @@ Pongan en común lo que charlaron.
 
 > **Nota de cuidado:** si en el grupo hay chicos migrantes o refugiados, o hijos de familias que lo son, cuidá que nadie quede expuesto. Hablalo antes con ellos o con sus familias.
 
-## Preguntas
+### Preguntas
 - **A los refugiados:** ¿por qué se fueron? ¿Cómo se sintieron: rechazados o apoyados? ¿Y ahora?
 - **A los países:** ¿por qué los recibieron o por qué no? Si el grupo creció, ¿eso es bueno para la comunidad? Si cerraron la frontera, ¿por qué?
 
-## Variante
+### Variante
 Para crear clima, llevá al grupo sin explicación a un lugar incómodo (poca luz, sin sillas) y usá eso como entrada al tema.
 
 ## Cierre

@@ -183,7 +183,7 @@ Cada vez que comemos un durazno tiramos un futuro árbol. En este proyecto, el g
 2. Seguí regando y sacando yuyos alrededor.
 3. Cuando el tallo tiene el grosor de un lápiz, la planta está lista para injertar en **febrero–marzo** del año siguiente.
 
-## Variante: cítricos
+### Variante: cítricos
 - Los cítricos se siembran en **primavera** (septiembre es el mejor mes). Las semillas se sacan de la fruta madura y se siembran enseguida. Si no, se guardan en bolsitas, secas a la sombra, en la parte de abajo de la heladera.
 - Se siembran en almácigo, en surcos separados **25 cm**, a **4 cm** de profundidad y una semilla al lado de la otra. Se riega todos los días hasta que nacen y después más espaciado. Si hace mucho calor, se cubren con media sombra o ramas.
 - **Trasplante:** de marzo a agosto, después de una lluvia o un riego, cuando el plantín tiene unos 20 cm. Se eligen los más parejos: se descartan los raquíticos y los demasiado vigorosos. En el vivero van a **1 m entre líneas y 30 cm entre plantas**, o en bolsas-maceta grandes. Planta trasplantada, planta regada.

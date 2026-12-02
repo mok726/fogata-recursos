@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,7 +148,7 @@ La colonia se va de viaje a Marte en una nave espacial. Cada castor tiene que ar
 5. Por grupos, elijan qué se llevarían **del planeta Tierra**. Después hagan una sola lista entre todos.
 6. Charla final: ¿por qué eligieron esas cosas? Destacá que la diversidad es una riqueza.
 
-## Variantes
+### Variantes
 Con ramas mayores, la charla puede ir hacia la identidad cultural, los nacionalismos y la xenofobia.
 
 ## Cierre

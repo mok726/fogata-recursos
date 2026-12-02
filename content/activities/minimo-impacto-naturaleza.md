@@ -70,6 +70,15 @@ link:
   - url: "https://web.archive.org/web/20220422121354/https://www.scouts.scot/media/1595/17-activities-for-17-goals-print-friendly-scout-cards.pdf"
     caption: "17 actividades para 17 ODS - Scouts Escocia"
     icon: "pdf"
+  - url: "https://www.globalforestwatch.org"
+    caption: "globalforestwatch.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.scouts.scot/media/1606/goal-15-life-on-land.pdf"
+    caption: "Documento PDF en scouts.scot (del original)"
+    icon: "pdf"
+  - url: "https://www.scouts.scot/media/1595/17-activities-for-17-goals-print-friendly-scout-cards.pdf"
+    caption: "Documento PDF en scouts.scot (del original)"
+    icon: "pdf"
 files: []
 
 # ========== ACTIVIDAD HERMANA (Scouts for SDGs) ==========

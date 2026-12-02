@@ -55,8 +55,10 @@ tags:
   - voluntariado
   - alianzas
 
-link: []
-
+link:
+  - url: "https://www.fao.org/global-soil-partnership/es/"
+    caption: "fao.org (enlace del original)"
+    icon: "link"
 files: []
 
 references:

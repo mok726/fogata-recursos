@@ -164,13 +164,12 @@ Cada uno responde, por escrito o en una charla:
 6. ¿Planifiqué algo que no salió bien? ¿Qué pasó?
 7. ¿Planifiqué algo que salió muy bien? ¿Qué hizo que funcionara?
 
-## Para el educador
+## Notas para el educador
 Ayudá a reflexionar con preguntas que guíen y profundicen. Así los protagonistas pueden descubrir nuevas posibilidades a futuro, a veces a partir de preguntas críticas sobre sus experiencias pasadas.
-
-## Notas
 - **Sugerencia:** encaja muy bien en la evaluación de la progresión personal de Caminantes y Rovers, antes de plantear metas nuevas.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Learning from the Past. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). https://sdgs.scout.org/activity-type/learning-past
+Organización Mundial del Movimiento Scout. 2025. Learning from the Past. Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders). [https://sdgs.scout.org/activity-type/learning-past](https://sdgs.scout.org/activity-type/learning-past)
+

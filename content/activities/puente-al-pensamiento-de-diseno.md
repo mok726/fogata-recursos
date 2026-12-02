@@ -178,10 +178,11 @@ Una introducción al pensamiento de diseño (*design thinking*), una forma de cr
 ## Cierre
 Viviendo el pensamiento de diseño con los puentes, los protagonistas ven que estas habilidades sirven para muchos problemas, y que con práctica se vuelven más hábiles para resolver problemas e innovar.
 
-## Notas
+## Notas para el educador
 - La ficha original no indica qué usar como peso: un paquete de yerba de 1 kg es lo más fácil de conseguir.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Bridge to Design Thinking. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/bridge-design-thinking
+Organización Mundial del Movimiento Scout. 2024. Bridge to Design Thinking. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/bridge-design-thinking](https://sdgs.scout.org/activity-type/bridge-design-thinking)
+

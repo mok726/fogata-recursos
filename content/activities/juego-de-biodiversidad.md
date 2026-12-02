@@ -85,6 +85,15 @@ link:
   - url: "https://web.archive.org/web/20170131202440/http://blog.educastur.es:80/blogmedioambiente/enlaces-juegos-interactivos/"
     caption: "Juegos interactivos - Educastur"
     icon: "link"
+  - url: "https://www.bgci.org/education/article/443"
+    caption: "bgci.org (enlace del original)"
+    icon: "link"
+  - url: "https://www.ecopibes.com/problemas/biodiversidad/index.html"
+    caption: "ecopibes.com (enlace del original)"
+    icon: "link"
+  - url: "http://blog.educastur.es/blogmedioambiente/enlaces-juegos-interactivos/"
+    caption: "blog.educastur.es (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

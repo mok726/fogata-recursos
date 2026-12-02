@@ -165,7 +165,7 @@ Los protagonistas reciben escenarios o desafíos y un presupuesto en billetes de
 3. Cada grupo diseña una solución que entre en su presupuesto y la anota.
 4. Presentan sus soluciones.
 
-## Notas
+## Notas para el educador
 - **Sugerencia de escenarios:** «la plaza no tiene luz», «el arroyo está lleno de basura», «los chicos del barrio no tienen dónde hacer la tarea». Comparen cómo cambia la solución con mucho y con poco presupuesto.
 - **Sugerencia de cierre:** ¿la solución más cara fue la mejor? ¿Qué recursos que no son plata usaron?
 - **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
@@ -173,4 +173,5 @@ Los protagonistas reciben escenarios o desafíos y un presupuesto en billetes de
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2024. Problem-solving with Play Money. Desafío Impact Innovators – Scouts for SDGs. https://sdgs.scout.org/activity-type/problem-solving-play-money
+Organización Mundial del Movimiento Scout. 2024. Problem-solving with Play Money. Desafío Impact Innovators – Scouts for SDGs. [https://sdgs.scout.org/activity-type/problem-solving-play-money](https://sdgs.scout.org/activity-type/problem-solving-play-money)
+

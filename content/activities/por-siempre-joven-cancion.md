@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -153,7 +153,7 @@ Bob Dylan fue en los años sesenta la voz de una generación que quería ampliar
    - ¿Qué les sugieren «escalera a las estrellas», «luces», «vientos de cambio» y «que permanezcas por siempre joven»?
 3. Busquen otras canciones, del mismo autor o de otros, para trabajar valores.
 
-## Variantes
+### Variantes
 Cada rover escribe su propia «bendición» para otra persona del clan.
 
 ## Cierre

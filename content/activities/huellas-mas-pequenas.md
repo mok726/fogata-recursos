@@ -63,6 +63,9 @@ link:
   - url: "https://web.archive.org/web/20150907194045/http://www.epa.gov:80/climatestudents/solutions/actions/index.html"
     caption: "Ideas para reducir emisiones - EPA"
     icon: "read_more"
+  - url: "https://www.epa.gov/climatestudents/solutions/actions/index.html"
+    caption: "epa.gov (enlace del original)"
+    icon: "link"
 
 files: []
 

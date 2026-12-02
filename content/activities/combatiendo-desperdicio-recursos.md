@@ -202,13 +202,6 @@ Construí un sistema de clasificación de residuos para tu grupo scout o tu casa
 11. Hagan un seguimiento del uso del sistema.
 12. Pueden medir la cantidad de residuos que lograron reciclar.
 
-## ODS involucrados
-- **ODS 2:** Hambre cero (reducción del desperdicio de alimentos)
-- **ODS 4:** Educación de calidad (aprendizaje sobre sostenibilidad)
-- **ODS 12:** Producción y consumo responsables
-- **ODS 13:** Acción por el clima
-- **ODS 15:** Vida de ecosistemas terrestres
-
 ## Cierre
 - ¿Qué materiales fueron más fáciles de conseguir?
 - ¿Qué tipo de residuo creen que generan más en su hogar o grupo?

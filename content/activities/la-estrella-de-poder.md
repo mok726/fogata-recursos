@@ -176,7 +176,7 @@ Una simulación de comercio que va creando estructuras de poder: el grupo que lo
 ## Cierre
 ¿Cómo se desarrolló el juego? ¿Qué conflictos surgieron? ¿Se resolvieron? ¿Qué se parece a lo que pasa entre países y en nuestro entorno?
 
-## Texto original de la actividad
+## Texto original completo de la actividad
 
 Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Edualter y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -160,7 +160,7 @@ Un juego de puntos en el que los caminantes analizan la diferencia entre elegir 
 4. Los equipos no pueden hablarse. El dirigente que anota mantiene silencio absoluto: solo dice el resultado y los puntos.
 5. Jueguen al menos diez rondas.
 
-## Variantes
+### Variantes
 - Dos grupos grandes en lugares separados, o dos jugadores solos y el resto mirando.
 - Se puede usar para pensar situaciones reales: países que producen petróleo y países que lo compran, dos países que negocian bajar sus armas, dos presos a los que les ofrecen delatarse (el clásico «dilema del prisionero»).
 

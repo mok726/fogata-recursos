@@ -70,7 +70,10 @@ tags:
   - afiches
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://www.nwf.org/Global-Warming/School-Solutions/Eco-Schools-USA/Become-an-Eco-School/Steps/Eco-Code.aspx"
+    caption: "nwf.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

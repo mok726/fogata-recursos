@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ Prepará la hoja de consignas, mejor con dibujos. Por ejemplo:
 2. Puesta en común: ¿en qué coincidieron? ¿Qué descubrieron que no sabían?
 3. Cerrá destacando que cada uno guarda grandes valores: es un tesoro humano que vamos descubriendo.
 
-## Variantes
+### Variantes
 Se adapta a cualquier rama cambiando las consignas.
 
 ## Cierre

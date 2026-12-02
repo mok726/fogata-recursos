@@ -74,6 +74,9 @@ link:
   - url: "https://web.archive.org/web/20170110145840/http://www.un.org:80/waterforlifedecade/pdf/human_right_to_water_and_sanitation_media_brief.pdf"
     caption: "UN - El derecho humano al agua y al saneamiento"
     icon: "link"
+  - url: "https://washdata.org"
+    caption: "washdata.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -207,7 +210,7 @@ Tener acceso a agua potable y saneamiento es central para vivir una vida con dig
 
 **Asequible:** Las instalaciones y servicios de agua y saneamiento deben estar disponibles y ser asequibles para todos. Los costos no deben exceder el cinco por ciento de los ingresos del hogar.
 
-> **Nota para el educador:** los datos del original son de 2013. Para cifras actuales sobre saneamiento consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, https://washdata.org).
+> **Nota para el educador:** los datos del original son de 2013. Para cifras actuales sobre saneamiento consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, [https://washdata.org](https://washdata.org)).
 
 ## Texto original completo de la actividad
 

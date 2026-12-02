@@ -181,10 +181,11 @@ Cada uno decora una estrella con sus fortalezas, la presenta al grupo y suma una
 
 Para cerrar: conocer tus fortalezas te ayuda a encontrar tu propósito. Todos somos buenos en algo y todos podemos mejorar en otras cosas.
 
-## Notas
+## Notas para el educador
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---
 **Citación requerida / Required citation:**
 
-Organización Mundial del Movimiento Scout. 2025. Strengths Star Showcase. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). https://sdgs.scout.org/activity-type/strengths-star-showcase
+Organización Mundial del Movimiento Scout. 2025. Strengths Star Showcase. Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies). [https://sdgs.scout.org/activity-type/strengths-star-showcase](https://sdgs.scout.org/activity-type/strengths-star-showcase)
+

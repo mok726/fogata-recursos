@@ -58,6 +58,9 @@ link:
   - url: "/activities/horno-solar-cocina-solar/"
     caption: "Actividad: Horno Solar / Cocina Solar (instrucciones de construcción)"
     icon: "read_more"
+  - url: "http://www.sitiosolar.com/Horno%20Solar%20de%20caja.htm#procesodeconstruccion"
+    caption: "sitiosolar.com (enlace del original)"
+    icon: "link"
 
 files: []
 

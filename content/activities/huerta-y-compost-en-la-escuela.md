@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -77,6 +77,18 @@ link:
   - url: "https://doi.org/10.4060/ce0688en"
     caption: "Food loss & waste – Challenge badge (FAO, 2026, PDF en inglés)"
     icon: "pdf"
+  - url: "https://www.fao.org/3/i1118e/i1118e.pdf"
+    caption: "Documento PDF en fao.org (del original)"
+    icon: "pdf"
+  - url: "https://www.usda.gov/media/blog/2013/08/13/start-school-garden-heres-how"
+    caption: "usda.gov (enlace del original)"
+    icon: "link"
+  - url: "https://learn.eartheasy.com/guides/how-to-start-a-school-garden-your-complete-guide/"
+    caption: "learn.eartheasy.com (enlace del original)"
+    icon: "link"
+  - url: "https://www.growveg.com/guides/how-to-set-up-a-school-garden"
+    caption: "growveg.com (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

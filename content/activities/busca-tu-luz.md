@@ -69,6 +69,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/19353/Aprendiendo-a-Ser-II_.pdf"
     caption: "Aprendiendo a ser II - ASDE Scouts de España (PDF)"
     icon: "pdf"
+  - url: "https://www.youtube.com/watch?v=FmNYpe6EKaY"
+    caption: "Video en YouTube (del original)"
+    icon: "youtube"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -159,12 +162,12 @@ Una actividad para trabajar la simbología de la luz y descubrir lo que cada uno
    - ¿Cómo podemos ser luz?
    - ¿Dónde y qué podemos iluminar?
    - ¿Por qué? ¿Tiene sentido que seamos luz?
-3. **Canción (opcional):** «Para cambiar el mundo», de Alex Lerner. Escúchenla en una plataforma de música; esta ficha no reproduce la letra.
+3. **Canción (opcional):** «Para cambiar el mundo», de Alex Lerner. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=FmNYpe6EKaY) o en una plataforma de música; esta ficha no reproduce la letra.
 4. **Cierre.** Con un ambiente tranquilo y una vela por grupo, cada grupo lee su reflexión o muestra su trabajo.
 
 > **Nota para el educador:** si usan velas, tengan cuidado con el fuego y con el pelo largo; en lugares cerrados, mejor velas LED.
 
-## Evaluación
+## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron?
 
 ## Texto original completo de la actividad

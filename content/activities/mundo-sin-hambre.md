@@ -57,8 +57,10 @@ tags:
   - juventud
   - mundo
 
-link: []
-
+link:
+  - url: "https://www.feedingminds.org/yw/index_es.htm"
+    caption: "feedingminds.org (enlace del original)"
+    icon: "link"
 files: []
 
 references:

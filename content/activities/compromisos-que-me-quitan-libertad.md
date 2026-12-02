@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -144,7 +144,7 @@ De a uno, cada rover escribe sobre dos temas:
 1. ¿En qué aspectos de mi vida me siento «esclavo» de algo? Pueden ser hábitos, el celular, la mirada de los demás, una relación, un consumo. ¿Qué podría hacer para superarlo?
 2. ¿Por qué hago cada cosa que hago, en el estudio, el trabajo, la casa, la familia, los amigos o los scouts? ¿Lo elijo yo o lo hago por otros motivos?
 
-## Evaluación
+## Cierre
 ¿Les costó encontrar cosas que les quitan libertad? ¿Qué aprendimos? ¿Lo podemos usar en nuestra vida?
 
 > **Nota para el educador:** lo que cada uno escribe es personal: nadie está obligado a compartirlo. Puede ser un buen insumo para el proyecto de vida.

@@ -74,6 +74,9 @@ tags:
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
+  - url: "https://www.energystar.gov/index.cfm?c=kids.kids_index"
+    caption: "energystar.gov (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

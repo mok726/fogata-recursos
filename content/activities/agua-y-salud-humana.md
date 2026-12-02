@@ -74,6 +74,9 @@ link:
   - url: "https://water.org/water-crisis/water-facts/water/"
     caption: "Water.org - Datos sobre el agua"
     icon: "link"
+  - url: "https://washdata.org"
+    caption: "washdata.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -190,7 +193,7 @@ translation_notice:
 - ¿Por qué es importante informar a otros sobre los problemas relacionados con el agua?
 - ¿Cómo podría tu comunidad contribuir a ayudar a otros a superar la escasez de agua?
 
-> **Nota para el educador:** las cifras del original son de 2012–2013 y ya no están vigentes. Para datos actuales consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, https://washdata.org) y las notas descriptivas de la OMS sobre agua para consumo humano y saneamiento.
+> **Nota para el educador:** las cifras del original son de 2012–2013 y ya no están vigentes. Para datos actuales consultá el Programa Conjunto OMS/UNICEF de Monitoreo del Abastecimiento de Agua, el Saneamiento y la Higiene (JMP, [https://washdata.org](https://washdata.org)) y las notas descriptivas de la OMS sobre agua para consumo humano y saneamiento.
 
 ## Texto original completo de la actividad
 

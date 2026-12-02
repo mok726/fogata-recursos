@@ -63,8 +63,10 @@ tags:
   - seccion-a
 
 # ========== ENLACES ==========
-link: []
-
+link:
+  - url: "https://www.WeatherWizKids.com"
+    caption: "WeatherWizKids.com (enlace del original)"
+    icon: "link"
 # ========== REFERENCIAS BIBLIOGRÁFICAS ==========
 references:
   - title: "Insignia del Océano"

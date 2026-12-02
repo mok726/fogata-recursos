@@ -82,6 +82,9 @@ link:
   - url: "https://www.argentinat.org/"
     caption: "ArgentiNat - iNaturalist en Argentina"
     icon: "link"
+  - url: "https://www.worldbirds.org/mapportal/worldmap.php?l=2&m=0"
+    caption: "worldbirds.org (enlace del original)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========

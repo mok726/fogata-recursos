@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -163,7 +163,7 @@ Elegí con anticipación algunas noticias ambientales y juntá todo lo que publi
 5. Después, cada grupo saca conclusiones sobre cómo su medio trata la noticia: el lenguaje, la influencia, los intereses que hay detrás. Reescriben la noticia para que sea lo más objetiva posible.
 6. Un vocero por grupo presenta sus conclusiones y su noticia en el plenario. Anotá todo en un papel afiche y abran el debate.
 
-## Variante corta
+### Variante corta
 En una sola reunión, dales a los grupos recortes, grabaciones o videos de distintos medios sobre un mismo tema y que comparen cómo lo cuenta cada uno.
 
 ## Cierre

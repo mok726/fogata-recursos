@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -149,7 +149,7 @@ Una técnica para descubrir en qué estamos de acuerdo y en qué no sobre un tem
 3. Puesta en común. En el pizarrón se anotan en dos columnas las afirmaciones en las que **hay acuerdo** y aquellas en las que **no**.
 4. Debate sobre los desacuerdos.
 
-## Variantes
+### Variantes
 Preparen varias preguntas sobre el tema. En ronda, cada uno da sus argumentos sobre cada pregunta, hasta llegar a puntos de acuerdo y de desacuerdo.
 
 ## Cierre
