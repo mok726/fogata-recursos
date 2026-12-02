@@ -289,8 +289,43 @@ put this inside the body
     {% endif %}
 
   </main>
+  {% if ir_al_final %}<span id="final" tabindex="-1"></span>{% endif %}
 
   {% include "components/footer.njk" %}
+
+  {# Ir al final (páginas largas con «ir_al_final: true»): es un enlace
+     al ancla del pie, así funciona aunque no haya JavaScript. Con JS se
+     esconde cuando ya se está cerca del final. #}
+  {% if ir_al_final %}
+  <a class="ir-al-final" id="ir-al-final" href="#final"
+    aria-label="Ir al final de la página" title="Ir al final">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+  </a>
+  <script>
+  (function () {
+    var b = document.getElementById('ir-al-final');
+    var fin = document.getElementById('final');
+    if (!b || !fin || !window.addEventListener) return;
+    var pendiente = false;
+    function revisar() {
+      pendiente = false;
+      var falta = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+      b.hidden = falta < window.innerHeight;
+    }
+    window.addEventListener('scroll', function () {
+      if (!pendiente) { pendiente = true; window.requestAnimationFrame(revisar); }
+    }, { passive: true });
+    window.addEventListener('resize', revisar);
+    revisar();
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: quieto ? 'auto' : 'smooth' });
+      fin.focus({ preventScroll: true });
+    });
+  })();
+  </script>
+  {% endif %}
 
   {# Volver arriba: oculto hasta bajar una pantalla. Lleva el foco
      al principio de la página para que el teclado siga desde ahí. #}

@@ -1,0 +1,181 @@
+/* =======================================================
+   KIT DE MI MOCHILA (/mi-mochila/imprimir/)
+   Se suma a print.css: barra de pantalla, portada con la lista
+   y saltos de hoja entre fichas y textos de material de apoyo.
+======================================================= */
+.kit-barra {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2mm 5mm;
+    padding: 3mm 16px;
+    background: var(--pf-bosque);
+    color: #fff;
+}
+
+.kit-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.5mm;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.kit-estado {
+    flex: 1 1 12rem;
+    margin: 0;
+}
+
+.kit-imprimir {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.5mm;
+    padding: 2mm 5mm;
+    border: 0;
+    border-radius: 999px;
+    background: var(--pf-fuego);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.kit-imprimir:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+
+.kit-imprimir:not(:disabled):hover,
+.kit-imprimir:focus-visible {
+    background: var(--pf-fuego-osc);
+}
+
+.kit-noscript {
+    max-width: 210mm;
+    margin: 8mm auto;
+    padding: 4mm;
+    background: #fff;
+}
+
+/* Portada */
+.kit-lista {
+    margin: 0 0 6mm;
+    padding-left: 7mm;
+    font-size: 11.5pt;
+}
+
+.kit-lista li {
+    padding: 1.6mm 0;
+    border-bottom: 1px solid var(--pf-papel-osc);
+}
+
+.kit-lista li::marker {
+    color: var(--pf-fuego);
+    font-weight: 700;
+}
+
+.kit-meta {
+    display: block;
+    color: var(--pf-gris);
+    font-size: 9.5pt;
+}
+
+.kit-notas-texto {
+    white-space: pre-wrap;
+    min-height: 30mm;
+}
+
+/* Sin notas: queda el recuadro en blanco para escribir a mano. */
+.kit-notas-vacia .kit-notas-texto {
+    min-height: 60mm;
+}
+
+/* Material de apoyo */
+.kit-material .material-header h1 {
+    margin: 0 0 2mm;
+    font-family: var(--pf-slab);
+    color: var(--pf-bosque);
+}
+
+.kit-material .material-summary {
+    font-style: italic;
+    color: var(--pf-gris);
+}
+
+.kit-material .material-datos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1mm 5mm;
+    margin: 0 0 3mm;
+    font-size: 9.5pt;
+}
+
+.kit-material .material-datos div { display: flex; gap: 1mm; }
+.kit-material .material-datos dt { font-weight: 700; }
+.kit-material .material-datos dt::after { content: ":"; }
+.kit-material .material-datos dd { margin: 0; }
+
+.kit-material .material-nota {
+    margin: 0 0 4mm;
+    padding: 1mm 4mm 2mm;
+    border: 1px solid var(--pf-papel-osc);
+    border-left: 4px solid var(--pf-fuego);
+    border-radius: 3mm;
+}
+
+.kit-material h2 {
+    display: flex;
+    align-items: center;
+    gap: 1.5mm;
+    font-family: var(--pf-slab);
+    font-size: 11pt;
+    color: var(--pf-bosque);
+    break-after: avoid;
+}
+
+.kit-material .material-texto p,
+.kit-material .material-texto li,
+.kit-material .material-texto tr {
+    break-inside: avoid;
+}
+
+.kit-material .material-texto table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.kit-material .material-texto th,
+.kit-material .material-texto td {
+    border: 1px solid var(--pf-papel-osc);
+    padding: 1mm 2mm;
+    text-align: left;
+}
+
+.kit-material .material-fuente {
+    margin-top: 5mm;
+    font-size: 9pt;
+    color: var(--pf-gris);
+    break-inside: avoid;
+}
+
+.kit-material a {
+    color: inherit;
+}
+
+.kit-error {
+    max-width: 210mm;
+    margin: 8mm auto;
+    padding: 6mm 10mm;
+    background: #fff;
+    border-left: 4px solid var(--pf-fuego);
+}
+
+/* Cada ficha y cada texto empiezan en hoja nueva. */
+@media print {
+    .kit-barra { display: none; }
+    .kit-hoja { break-before: page; }
+}

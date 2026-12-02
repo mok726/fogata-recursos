@@ -384,7 +384,7 @@
   text-align: center;
   min-width: 90px;
 }
-.activities-intro-count span {
+.activities-intro-count > span:first-child {
   display: block;
   font-size: 2rem;
   font-weight: 800;
@@ -397,6 +397,25 @@
   font-weight: 700;
   color: #7a8578;
 }
+/* Fichas ocultas en espera de permiso: una pastilla chica debajo del
+   total, sin robarle ancho a la columna de la izquierda. */
+.activities-intro-count .activities-intro-espera {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: .2rem;
+  margin: .45rem auto 0;
+  padding: .12rem .55rem .12rem .4rem;
+  border-radius: 999px;
+  background: #f6efdd;
+  border: 1px solid #e6d6ad;
+  color: #7a6326;
+  font-size: .72rem;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  cursor: help;
+}
+.activities-intro-espera .material-symbols-outlined { font-size: .95rem; }
 
 .activities-sections-nav {
   display: flex;

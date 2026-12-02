@@ -87,3 +87,34 @@
   border-top: 2px solid #e3e9de; margin-top: 2rem; padding-top: 0.5rem;
   font-size: 0.92rem; color: #4a5a4d;
 }
+
+/* Imprimir: el educador se lleva el texto a la actividad. */
+.material-imprimir {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  margin: 0 0 0.5rem;
+  padding: 0.45rem 1rem;
+  border: 0; border-radius: 999px;
+  background: #23402a; color: #fff;
+  font: inherit; font-weight: 700;
+  cursor: pointer;
+}
+.material-imprimir[hidden] { display: none; }
+.material-imprimir:hover, .material-imprimir:focus-visible { background: #c75a1a; }
+.material-imprimir .material-symbols-outlined { font-size: 1.2rem; }
+.material-url-impresa { display: none; }
+
+@media print {
+  @page { size: A4 portrait; margin: 14mm; }
+  .navbar, footer, .volver-arriba, .ir-al-final, .scout-deco,
+  .material-migas, .material-imprimir, .material-usan { display: none !important; }
+  body, main { background: #fff !important; }
+  .material-page { max-width: none; padding: 0; font-size: 11pt; line-height: 1.5; }
+  .material-header h1 { margin-top: 0; }
+  .material-url-impresa { display: block; margin: 0; font-size: 9pt; color: #5c5640; }
+  .material-texto { font-size: 11pt; }
+  .material-texto h2, .material-texto h3 { break-after: avoid; }
+  .material-texto p, .material-texto li, .material-texto tr { break-inside: avoid; }
+  .material-nota, .material-fuente { break-inside: avoid; }
+  .material-nota { border: 1px solid #e2d3b1; border-left-width: 5px; }
+  a { color: inherit; text-decoration: none; }
+}

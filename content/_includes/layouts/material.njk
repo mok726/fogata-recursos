@@ -24,6 +24,10 @@ styles:
       {% if age %}<div><dt>Edad sugerida</dt><dd>{{ age }}</dd></div>{% endif %}
       {% if reading_time %}<div><dt>Lectura</dt><dd>{{ reading_time }}</dd></div>{% endif %}
     </dl>
+    <button type="button" class="material-imprimir" id="material-imprimir" hidden>
+      <span class="material-symbols-outlined" aria-hidden="true">print</span> Imprimir
+    </button>
+    <p class="material-url-impresa">{{ site.url }}{{ page.url | url }}</p>
   </header>
 
   {% if educator_note %}
@@ -65,3 +69,11 @@ styles:
   </footer>
 
 </article>
+<script>
+(function () {
+  var b = document.getElementById("material-imprimir");
+  if (!b || !window.print) return;
+  b.hidden = false;
+  b.addEventListener("click", function () { window.print(); });
+})();
+</script>
