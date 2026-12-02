@@ -13,14 +13,13 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
+  - "Basada en «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "DRAFT"
-estado: oculta
-motivo_estado: "Pendiente de permiso del Ministerio para la Transición Ecológica de España (CENEAM)"
-titular_pendiente:
+version: "1.00"
+permiso_opcional:
   - ceneam
 
 # ========== CLASIFICACIÓN ==========
@@ -83,13 +82,11 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Material de terceros – Permiso pendiente"
-  url: ""
-  image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
-  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Pedir permiso al Ministerio para la Transición Ecológica de España (CENEAM) por la guía de Franquesa y otros."
-  status: "permiso-pendiente"
+  name: "Creative Commons BY-NC-SA 4.0"
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
+  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -187,7 +184,7 @@ Un explorador que recorrió medio mundo se enamoró de un archipiélago de tres 
 
 ## Texto original de la actividad
 
-Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Teresa Franquesa y otros y no se reproduce acá. La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
+Esta ficha es una versión escrita con nuestras palabras de la ficha de ASDE, que se basa en material de Teresa Franquesa y otros (ver fuentes). La versión de ASDE está en [Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf).
 
 ---
 **Citación requerida:**

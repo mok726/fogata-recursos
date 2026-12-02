@@ -12,14 +12,13 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Aprendiendo a ser II. Recursos teóricos y prácticos para trabajar el desarrollo espiritual en los Grupos Scouts (2011)
+  - "Basada en el libro «Educar en la autoestima: propuestas para la escuela y el tiempo libre», de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "DRAFT"
-estado: oculta
-motivo_estado: "Pendiente de permiso de Editorial CCS"
-titular_pendiente:
+version: "1.00"
+permiso_opcional:
   - editorial-ccs
 
 # ========== CLASIFICACIÓN ==========
@@ -79,13 +78,11 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "© Editorial CCS – Sin autorización todavía"
-  url: "https://www.editorialccs.com/"
-  image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Educar en la autoestima: propuestas para la escuela y el tiempo libre», de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
-  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
-  pending: "Editorial CCS y los autores (Quiles y Espada): autorización solicitada el 19/11/2026, esperando respuesta."
-  status: "permiso-pendiente"
+  name: "Creative Commons BY-NC-SA 4.0"
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
+  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de el libro «Educar en la autoestima: propuestas para la escuela y el tiempo libre», de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:

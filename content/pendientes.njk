@@ -57,7 +57,7 @@ styles:
       <summary>
         <h2>Páginas de revisión por titular <span class="pend-count{% if titulares.length == 0 %} ok{% endif %}">{{ titulares.length }}</span></h2>
       </summary>
-      <p class="pend-help">Una página por cada titular (o revisor) que tiene que dar el OK, con la lista de sus fichas ocultas. No está en el menú, el sitemap ni la búsqueda: sólo se llega desde acá o con el enlace. Las fichas se asignan con <code>titular_pendiente</code> en el front matter; los nombres están en <code>content/_data/titulares.js</code>.</p>
+      <p class="pend-help">Una página por cada titular (o revisor) que tiene que dar el OK, con la lista de sus fichas ocultas. No está en el menú, el sitemap ni la búsqueda: sólo se llega desde acá o con el enlace. Las fichas se asignan con <code>titular_pendiente</code> (ocultas, el permiso es necesario) o <code>permiso_opcional</code> (publicadas: sólo enlazan material del titular o son adaptaciones de otro autor; el permiso no es necesario) en el front matter; los nombres están en <code>content/_data/titulares.js</code>.</p>
       {% if titulares.length == 0 %}
         <p class="pend-ok">No hay fichas esperando a un titular.</p>
       {% else %}
@@ -65,7 +65,8 @@ styles:
         {% for t in titulares %}
           <li>
             <a href="{{ t.url | url }}">{{ t.nombre }}</a>
-            <span class="pend-tag warn">{{ t.fichas.length }} {{ "ficha" if t.fichas.length == 1 else "fichas" }}</span>
+            {% if t.fichas.length %}<span class="pend-tag warn">{{ t.fichas.length }} {{ "oculta" if t.fichas.length == 1 else "ocultas" }}</span>{% endif %}
+            {% if t.opcionales.length %}<span class="pend-tag">{{ t.opcionales.length }} {{ "publicada" if t.opcionales.length == 1 else "publicadas" }} (permiso opcional)</span>{% endif %}
             <code>{{ site.url }}{{ t.url | url }}</code>
           </li>
         {% endfor %}

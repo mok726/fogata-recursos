@@ -34,9 +34,44 @@ Emails a la FAO, la OMMS, Solafrica y Scouts de Argentina enviados el 26/10/2026
 | Scouts de Argentina (Mundo Mejor) | 10 | publicar | 26/10/2026 |
 | Scouts de Argentina + OMMS (Go Solar; Solafrica ya autorizó) | 13 | publicar (`permiso-parcial`) | 26/10/2026 |
 
-Las fichas de terceros de ASDE, Setem, Hegoa, AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) están en PRs en espera y no se publicaron todavía.
+Las fichas de terceros de ASDE pasaron a publicarse el 2026-12-02 (ver «Permisos opcionales»). Las de AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) siguen ocultas o todavía no tienen fichas.
 
 2026-11-24: se verificó en openknowledge.fao.org la licencia de Polinizadores (2021, CC BY-NC-SA 3.0 IGO), Reducción del Riesgo de Desastres (EN 2020 y ES 2022, CC BY-NC-SA 3.0 IGO) y Ciudades Verdes (2025, CC BY 4.0). Sus 113 fichas dejaron de figurar con permiso pendiente. Las 20 fichas del Cuaderno de Trabajo Solar 2022 de Solafrica quedaron sin `status`, porque no les falta ningún permiso.
+
+## Permisos opcionales (no limitantes): material auxiliar y adaptaciones de ASDE (2026-12-02)
+
+Criterio de Mariano (2026-12-02): si la ficha sólo **enlaza o cita** material de terceros (un cuento, una película, un anexo), o si la actividad es una **adaptación** que ASDE hizo a partir de una obra ajena, no se oculta. La licencia es la de la actividad (ASDE: CC BY-NC 3.0 en «Aprendiendo a ser II», CC BY-NC-SA 4.0 en las fichas 2001 y «Repensar el mundo»), y la ficha se publica con CC BY-NC-SA 4.0. Los autores originales se citan en las fuentes («Basada en …») pero no son dueños de la licencia. Cuando hay material auxiliar, la nota de licencia dice que pertenece a sus autores, que no se reproduce por falta de permiso y que sólo se enlaza.
+
+Se publicaron así **47 fichas** que estaban ocultas. Igual conviene pedir el permiso: no es necesario, pero permitiría reproducir el material directamente. Cada ficha lleva `permiso_opcional: [id]` y aparece en la página del titular (/revision/titular/<id>-<clave>/, enlazada desde /pendientes/).
+
+| Titular | Fichas | Tipo |
+|---|---|---|
+| Editorial CCS | 6: «Taller de Perfumes», «La Bruja Doña Paz», «Antes y Ahora», «Cosas Que Hago Bien», «¡Sos Genial!», «Todo Depende» | adaptación de ASDE / material auxiliar enlazado |
+| Pastoral de La Salle | 5: «Buscá Tu Luz», «La Fiesta del Compartir», «La Fiesta del Compartir de la Manada», «La Fiesta del Compartir de la Unidad Scout», «Todo lo Bueno Que Hay en Vos» | material auxiliar enlazado |
+| Autores sin identificar («Juegos para la paz», «Juegos de educación en el desarrollo para Scouts») | 4: «Azúcar», «Fiesta Real», «Colaborar», «El Pueblo del Trueque» | adaptación de ASDE |
+| Junta de Andalucía (Consejería de Educación) | 4: «Taller de Perfumes», «Por un Día», «Yo Soy», «Los Materiales y el Calor» | adaptación de ASDE |
+| Editorial CEPE | 3: «Equivocarse Es de Humanos», «Mi Autorretrato», «Se Busca» | adaptación de ASDE |
+| Edualter | 3: «Globingo», «La Estrella de Poder», «Cine Debate: Las Cartas de Alou» | adaptación de ASDE / material auxiliar enlazado |
+| Asociación Pro Derechos Humanos de España (APDH) | 3: «Alunizaje», «Siete Pasos para Resolver un Conflicto», «El Proceso en el Grupo: Noviolencia» | adaptación de ASDE / material auxiliar enlazado |
+| Pedro Pablo Sacristán | 3: «Atrapados en Tururulandia», «El Robo de la Alegría», «Los Experimentos de la Señorita Elisa» | material auxiliar enlazado |
+| Editorial Popular / Colectivo Amani | 2: «Rojos Contra Azules», «Una Palabra, Otra Palabra» | adaptación de ASDE |
+| Asociación educativa PETRA | 2: «El Proceso en el Grupo: Noviolencia», «Una de Cuentos: la Espiral de Violencia» | adaptación de ASDE / material auxiliar enlazado |
+| valores.com.mx | 2: «El Colectivo y el Tren», «Una Lección para el Gallo» | material auxiliar enlazado |
+| Ministerio para la Transición Ecológica de España (CENEAM) | 2: «Gota a Gota», «Islas Vírgenes» | adaptación de ASDE |
+| Christian Aid | 1: «Mudanza Forzada» | adaptación de ASDE |
+| Danone / UPC | 1: «Cruzar el Campo de Minas» | adaptación de ASDE |
+| Ediciones Morata | 1: «Ayuda: ¿Caridad o Solidaridad?» | material auxiliar enlazado |
+| Gerza | 1: «Mi Aviso Fúnebre» | adaptación de ASDE |
+| Hegoa | 1: «¿Qué Es la Pobreza?» | material auxiliar enlazado |
+| Pedro Sáez | 1: «¿Qué Es la Pobreza?» | material auxiliar enlazado |
+| Los Libros de la Catarata | 1: «Alunizaje» | adaptación de ASDE |
+| New Society Publishers | 1: «El Juego de la Opresión» | adaptación de ASDE |
+| Setem Catalunya | 1: «El Juego de las Multinacionales» | adaptación de ASDE |
+| Setem | 1: «La Historia de Yan» | adaptación de ASDE |
+| Escuela de Animación y Educación Juvenil (Comunidad de Madrid) | 1: «Me Gustás: Buscar Trabajo» | adaptación de ASDE |
+| Movimiento Scout Católico (MSC) | 1: «El Proceso en el Grupo: Inclusión» | adaptación de ASDE |
+
+Nota: en las fichas cuya única referencia en el original es «FUENTE: <libro>» (Editorial CCS, CEPE, Proyecto Gades, Edualter 2001, etc.) no se puede comprobar sin el libro si ASDE reescribió la actividad o la copió casi textual. Se las trató como adaptación de ASDE, como pidió Mariano. Si algún titular reclama, se ocultan de nuevo con `estado: oculta`.
 
 ## 1. FAO: 765 actividades con permiso pendiente
 

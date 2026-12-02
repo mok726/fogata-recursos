@@ -12,14 +12,13 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Aprendiendo a ser II. Recursos teóricos y prácticos para trabajar el desarrollo espiritual en los Grupos Scouts (2011)
+  - "Basada en actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "DRAFT"
-estado: oculta
-motivo_estado: "Pendiente de permiso de Pastoral de La Salle"
-titular_pendiente:
+version: "1.00"
+permiso_opcional:
   - pastoral-la-salle
 
 # ========== CLASIFICACIÓN ==========
@@ -80,13 +79,11 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "© Pastoral de La Salle – Sin autorización todavía"
-  url: "https://www.lasalle.es/"
-  image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España. La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros. Los cuentos y canciones de terceros que cita la actividad no se reproducen."
-  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
-  pending: "Pastoral de La Salle (Hermanos de La Salle, España): autorización pendiente de solicitar (borrador de mail preparado el 10/11/2026)."
-  status: "permiso-pendiente"
+  name: "Creative Commons BY-NC-SA 4.0"
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
+  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
