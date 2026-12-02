@@ -621,7 +621,7 @@ sections: {
   license: {
     type: "© Solafrica – Publicación autorizada por Solafrica",
     url: "https://solafrica.ch/en/projects/scouts-go-solar-international/downloads/",
-    note: "Titular: Solafrica (manual Scouts Go Solar, 2015), que autorizó la publicación el 09/11/2026."
+    note: "Titular: Solafrica (manual Scouts Go Solar, 2015), que autorizó la publicación el 09/11/2026. El logo de la insignia pertenece a la Organización Mundial del Movimiento Scout (OMMS)."
   },
   attribution: {
     organization: "Scouts de Argentina www.scouts.org.ar",
