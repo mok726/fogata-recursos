@@ -747,7 +747,7 @@ sections: {
           title_es: "Scouts por los ODS – Mundo Mejor (Scouts de Argentina, 2021)",
           url: "https://scouts.org.ar/biblioteca/1497/mundo-mejor/28889/scouts-por-los-ods-mundo-mejor.pdf",
           type: "pdf",
-          image: "/imagenes/varios/Scouts-Go-Solar-Tribu-Tierra.jpg"
+          image: "/imagenes/varios/scouts-por-los-ods.png"
         },
        ]
     },
