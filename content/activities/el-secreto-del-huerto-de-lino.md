@@ -17,8 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El secreto del huerto de Lino"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
