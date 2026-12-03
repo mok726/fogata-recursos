@@ -34,7 +34,7 @@ Emails a la FAO, la OMMS, Solafrica y Scouts de Argentina enviados el 26/10/2026
 | Scouts de Argentina (Mundo Mejor) | 10 | publicar | 26/10/2026 |
 | Scouts de Argentina + OMMS (Go Solar; Solafrica ya autorizó) | 13 | publicar (`permiso-parcial`) | 26/10/2026 |
 
-Las fichas de terceros de ASDE pasaron a publicarse el 2026-12-02 (ver «Permisos opcionales»). Las de AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) siguen ocultas o todavía no tienen fichas.
+Las fichas de terceros de ASDE pasaron a publicarse el 2026-12-02 (ver «Permisos opcionales»). Las de AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) siguen ocultas o todavía no tienen fichas (de WAGGGS hay 16 ocultas de Todas por el Planeta).
 
 2026-11-24: se verificó en openknowledge.fao.org la licencia de Polinizadores (2021, CC BY-NC-SA 3.0 IGO), Reducción del Riesgo de Desastres (EN 2020 y ES 2022, CC BY-NC-SA 3.0 IGO) y Ciudades Verdes (2025, CC BY 4.0). Sus 113 fichas dejaron de figurar con permiso pendiente. Las 20 fichas del Cuaderno de Trabajo Solar 2022 de Solafrica quedaron sin `status`, porque no les falta ningún permiso.
 
@@ -141,5 +141,5 @@ Inventario completo y decisiones: `fuentes/chile/inventario-chile.md`. Todavía 
 | Titular | Material | Contacto | Email | Estado |
 |---|---|---|---|---|
 | Guías y Scouts de Chile (AGSCh) | Yunga Agricultura (Choyu), Desafío Migrantes, Diversia, otras fichas propias | planetasostenible@guiasyscoutschile.cl | `email-guias-scouts-chile.md` | Enviado por Mariano (2026-11-17), esperando respuesta |
-| AMGS/WAGGGS | Todas por el Planeta, IA y género #AINeedsHer, Surf Smart 2.0, Voces contra la Violencia; opcional Libre de Ser Yo y Girl Powered Nutrition | wagggs@wagggs.org (CC opcional wtd@wagggs.org); no hay dirección de permisos publicada | `email-wagggs.md` (inglés para enviar, español de referencia) | SIN ENVIAR |
+| AMGS/WAGGGS | Todas por el Planeta, IA y género #AINeedsHer, Surf Smart 2.0, Voces contra la Violencia; opcional Libre de Ser Yo y Girl Powered Nutrition | wagggs@wagggs.org (CC opcional wtd@wagggs.org); no hay dirección de permisos publicada | `email-wagggs.md` (inglés para enviar, español de referencia) | Enviado por Mariano; acuse de recibo de WAGGGS (2026-11-19), esperando respuesta. 16 fichas de Todas por el Planeta ocultas desde 2026-12-03 (`titular_pendiente: wagggs`, insignia `todasporelplaneta`, página `/revision/titular/wagggs-…/`); el resto del material todavía no tiene fichas |
 | OMMS | He For She (con ONU Mujeres), Innovadores de Impacto en español (PR #86), opcional Patrimonito (con UNESCO) | worldbureau@scout.org, CC digital@scout.org (responder en el hilo existente) | `email-omms-agregado-chile.md` | SIN ENVIAR |
