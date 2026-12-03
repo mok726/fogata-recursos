@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El texto «El tesoro de la Amistad» (en el PDF)"
+  - "El texto «El tesoro de la Amistad» (en Material de apoyo)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -58,6 +58,9 @@ tags:
   - "compartir"
   - "perdon"
   - "castores"
+
+material_apoyo:
+  - cuento-el-tesoro-de-la-amistad
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -146,6 +149,8 @@ rama_rovers:
 Se lee un texto en verso en el que la protagonista cuenta cómo es su amiga Daniela: divertida, generosa, atenta, y la que la anima, la ayuda y le pide perdón cuando se enojan. Después se charla sobre qué hace que una amistad sea de verdad.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Tesoro de la Amistad»](../../material/cuento-el-tesoro-de-la-amistad/). El PDF de Manos Unidas trae además las ilustraciones.
+
 1. Leé a los protagonistas «El tesoro de la amistad».
 2. Al terminar, conversen a partir de preguntas como estas:
    - ¿Qué le gusta hacer a la protagonista con su amiga Daniela?

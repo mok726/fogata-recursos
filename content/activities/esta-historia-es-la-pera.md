@@ -61,6 +61,9 @@ tags:
   - "consumo"
   - "rap"
 
+material_apoyo:
+  - cuento-esta-historia-es-la-pera
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20P.pdf"
@@ -149,6 +152,8 @@ rama_rovers:
 Una pera cuenta su vida: la mejor de la huerta, pasa la selección, llega a una tienda exclusiva y luego a la heladera de una casa donde los alimentos se quedan semanas sin comerse y cada «gran compra» manda a los más viejos a la basura. Cuando va a pasarle lo mismo, una niña pregunta si en su casa tiran comida. El cuento termina con un rap.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«Esta Historia Es la Pera»](../../material/cuento-esta-historia-es-la-pera/). El PDF de Manos Unidas trae además las ilustraciones.
+
 1. Colgá las ilustraciones del cuento y leelo en voz alta.
 2. Opcional según la edad: pedí que respondan verdadero o falso. Por ejemplo: «A nuestra protagonista no le gusta ser un alimento», «El aspecto de las peras no es importante para que las elijan», «En la heladera pasa mucho tiempo», «Los niños la eligen antes que los batidos», «Antes de una gran compra terminan con lo que tienen», «Con una menestra de verduras final, nuestra protagonista cumple su sueño».
 3. Reflexionen: ¿por qué se descartan algunas peras antes de llegar a las tiendas? ¿Tiene sentido? ¿Cómo se sienten esas frutas y verduras? ¿Qué dos momentos muestran desperdicio de alimentos y cuáles son los motivos? ¿Es barato desperdiciar alimentos? ¿Vieron en casa, en la escuela o en otro lugar que se tiraban alimentos?

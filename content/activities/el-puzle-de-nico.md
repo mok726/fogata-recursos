@@ -62,6 +62,9 @@ tags:
   - "equipo"
   - "castores"
 
+material_apoyo:
+  - cuento-el-puzle-de-nico
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/El_puzle_de_Nico%20castellano.pdf"
@@ -152,6 +155,8 @@ rama_rovers:
 Cinco y Seis son dos fichas de un puzle de números que se escapan de noche para conocer la sala de juegos. Cuando se enteran de que sin ellas el puzle va a la basura, vuelven corriendo y se ayudan para llegar a tiempo. Después cada protagonista colorea una pieza con su nombre y arman el puzle del grupo para ver que cada uno importa; en una segunda ronda, dibujan una vez que hayan actuado mal con alguien.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Puzle de Nico»](../../material/cuento-el-puzle-de-nico/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Leemos el cuento
 1. Leé el cuento y, con preguntas, asegurate de que lo entendieron: ¿por qué querían escapar Cinco y Seis? ¿Qué les dijeron las piezas de los otros puzles? ¿Por qué su huida afectaba a sus compañeras? ¿Qué plan pensaron para volver a su caja?
 2. Conversen: ¿no podría Nico haber esperado más antes de tirar las piezas? ¿No hubiera sido mejor hablarlo entre todas? El camino de vuelta fue difícil, sobre todo para Seis: a veces cuesta reparar lo que hicimos y necesitamos ayuda de los demás. ¿Cómo se ve en el cuento? ¿Qué hemos aprendido sobre nuestra responsabilidad hacia los demás?

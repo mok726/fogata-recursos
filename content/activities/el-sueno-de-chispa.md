@@ -63,6 +63,9 @@ tags:
   - "teatro"
   - "castores"
 
+material_apoyo:
+  - cuento-el-sueno-de-chispa
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/El%20sue%C3%B1o%20de%20Chispa%20castellano.pdf"
@@ -153,6 +156,8 @@ rama_rovers:
 Chispa es un girasol que sueña con viajar pero no puede moverse de la tierra. Cuando una oca llamada Fito se lastima el ala, Chispa la cuida todo el verano. Para agradecerle, Fito se lleva sus semillas y las siembra en cada lugar que recorre: así Chispa viaja. Después se alimenta a los «nidos» de la sala con bolitas de colores y se prepara una obra de teatro.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Sueño de Chispa»](../../material/cuento-el-sueno-de-chispa/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Lectura del cuento
 1. Leé el cuento comentando cada aspecto que aparece.
 2. Hacé preguntas para ver si siguieron la historia: ¿por qué no podía viajar Chispa? ¿De qué manera visitaba otros lugares? ¿Qué le pasó a Fito mientras volaba? ¿Qué hace Chispa para ayudarlo? ¿Cómo ayuda Fito a Chispa para que su sueño se cumpla?

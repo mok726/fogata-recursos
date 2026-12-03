@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Darío y el concurso de dibujo» (en el PDF)"
+  - "El cuento «Darío y el concurso de dibujo» (en Material de apoyo)"
   - "Papel continuo (o varios pliegos pegados)"
   - "Lápices y pinturas"
 tools: []
@@ -60,6 +60,9 @@ tags:
   - "amistad"
   - "trabajo-en-equipo"
   - "castores"
+
+material_apoyo:
+  - cuento-dario-y-el-concurso-de-dibujo
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -150,6 +153,8 @@ rama_rovers:
 A Darío, el mejor dibujante de la clase, le piden que haga solo el dibujo que representará a la escuela en un concurso. Pero él prefiere hacerlo con todos. Pintan un mural entre todos, no ganan el primer premio, pero descubren que el verdadero premio es la amistad. Después, el grupo hace su propio mural sobre lo mejor de tener amigos.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«Darío y el Concurso de Dibujo»](../../material/cuento-dario-y-el-concurso-de-dibujo/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Lectura del cuento
 1. Leé a los protagonistas «Darío y el concurso de dibujo».
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:

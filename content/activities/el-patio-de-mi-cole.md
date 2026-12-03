@@ -61,6 +61,9 @@ tags:
   - "compartir"
   - "castores"
 
+material_apoyo:
+  - cuento-el-patio-de-mi-cole
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/El%20patio%20de%20mi%20cole%20castellano.pdf"
@@ -151,6 +154,8 @@ rama_rovers:
 Fono es un reportero que va al patio de una escuela a averiguar si los chicos son generosos. Entrevista a la banana, a la palmera, al sándwich y al chocolate: comparten lo que no quieren o lo que les gusta poco. Al final, escriben un mensaje en la pared: ser generoso no es dar lo que no queremos, es pensar en los demás y compartir lo que tenemos.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«El Patio de Mi Cole»](../../material/cuento-el-patio-de-mi-cole/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Leemos el cuento
 1. Leé el cuento con las ilustraciones y verificá que todos lo entendieron.
 2. Conversen de manera sencilla: ¿quién se queja porque los chicos no se ponen contentos cuando lo sacan de la mochila? ¿Qué le cuenta el sándwich a Fono? ¿A quién nunca quieren compartir? ¿Por qué? ¿Los chicos de esa escuela comparten lo que les gusta? Compartir lo que no queremos o no nos gusta, ¿es ser generoso? ¿Qué dice el mensaje de la pared?

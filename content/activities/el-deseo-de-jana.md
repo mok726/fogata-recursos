@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El deseo de Jana» (en el PDF) y sus imágenes"
+  - "El cuento «El deseo de Jana» (en Material de apoyo) y sus imágenes"
   - "Un corazón dibujado y recortado en cartulina"
   - "Música para bailar"
   - "Un espacio amplio"
@@ -62,6 +62,9 @@ tags:
   - "empatia"
   - "trabajo-en-equipo"
   - "castores"
+
+material_apoyo:
+  - cuento-el-deseo-de-jana
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -152,6 +155,8 @@ rama_rovers:
 Jana sueña con ser una gran bailarina. En su primera clase solo se mira al espejo, pone mala cara cuando le toca bailar con Jorge y se ríe cuando Violeta se cae. Su profesora le explica que, para llegar a ser buena bailarina, primero tiene que ser buena persona. Después de leer el cuento se hace una cadena en la que se ve que el trabajo en equipo depende de todos, y se inventa una coreografía entre todos.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Deseo de Jana»](../../material/cuento-el-deseo-de-jana/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:
