@@ -16,6 +16,7 @@ module.exports = [
   { id: "saac", nombre: "Scouts de Argentina", insignias: ["mundomejor", "gosolar"] },
   { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en",
     insignias: ["plastics", "cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
+  { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en", insignias: ["todasporelplaneta"] },
   { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en", insignias: ["dialogopaz", "interreligioso"] },
   { id: "editorial-ccs", nombre: "Editorial CCS" },
   { id: "junta-andalucia", nombre: "Junta de Andalucía (Consejería de Educación)" },
