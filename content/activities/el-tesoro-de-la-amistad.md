@@ -16,8 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El tesoro de la Amistad"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
