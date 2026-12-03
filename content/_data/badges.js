@@ -2987,7 +2987,7 @@ sections: {
 
 {
   id: "asdeaprendiendo",
-  name: "Aprendiendo a Ser (ASDE)",
+  name: "Aprendiendo a Ser",
   description:
     "Actividades de desarrollo espiritual sobre la libertad, la autoestima, el sentido de la vida y el respeto a los demás, de la publicación «Aprendiendo a ser II» de ASDE - Scouts de España (2011).",
   summary:
@@ -3039,7 +3039,7 @@ sections: {
 },
 {
   id: "sensaction",
-  name: "Sensaciones en Acción (Les Scouts)",
+  name: "Sensaciones en Acción",
   description:
     "Actividades de sentido y valores inspiradas en las fichas **«Sens'Action»** de *Les Scouts (Bélgica)*: asombro, autoestima, perdón, gratuidad, justicia, la muerte, la espiritualidad y la prevención del acoso.",
   summary:
@@ -3100,7 +3100,7 @@ sections: {
 },
 {
   id: "asdeambiente",
-  name: "Medio Ambiente y Espiritualidad (ASDE)",
+  name: "Medio Ambiente y Espiritualidad",
   description:
     "Juegos, talleres y reflexiones sobre el agua, los residuos, la reforestación y la búsqueda de sentido, del concurso de actividades de ASDE - Scouts de España (2018).",
   summary:
@@ -3148,7 +3148,7 @@ sections: {
 },
 {
   id: "asdefichas2001",
-  name: "Carpeta de Fichas 2001 (ASDE)",
+  name: "Carpeta de Fichas 2001",
   description:
     "Fichas de valores, paz y desarrollo, igualdad e integración, ambiente y orientación vocacional para todas las ramas, de la carpeta de actividades de ASDE - Scouts de España (2001).",
   summary:
@@ -3206,7 +3206,7 @@ sections: {
 },
 {
   id: "asdesaludtic",
-  name: "Salud y TIC (ASDE)",
+  name: "Salud y TIC",
   description:
     "Juegos y talleres de hábitos saludables, autoestima y uso responsable de la tecnología, del concurso de actividades de ASDE - Scouts de España (2017).",
   summary:
@@ -3258,7 +3258,7 @@ sections: {
 },
 {
   id: "asderepensar",
-  name: "Repensar el Mundo (ASDE)",
+  name: "Repensar el Mundo",
   description:
     "Actividades de educación para la paz y el desarrollo para todas las ramas: cooperación, derechos, consumo responsable, comercio justo, pobreza, globalización y participación, de ASDE - Scouts de España (2003).",
   summary:
@@ -3316,7 +3316,7 @@ sections: {
 },
 {
   id: "asdecoeducacion",
-  name: "Coeducación: Jugando Juntos y Juntas (ASDE)",
+  name: "Coeducación: Jugando Juntos y Juntas",
   description:
     "Actividades para trabajar la igualdad de género: lenguaje, roles, mujeres en la historia y prevención de la violencia, de la campaña «Jugando juntas/os» de ASDE - Scouts de España.",
   summary:
@@ -3520,7 +3520,7 @@ sections: {
 },
 {
   id: "todasporelplaneta",
-  name: "Todas por el Planeta (AMGS)",
+  name: "Todas por el Planeta",
   description:
     "Cambio climático e igualdad de género: entender el problema, ver a quién afecta más y prepararse para actuar en la comunidad.",
   summary:
