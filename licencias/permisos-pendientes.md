@@ -34,9 +34,38 @@ Emails a la FAO, la OMMS, Solafrica y Scouts de Argentina enviados el 26/10/2026
 | Scouts de Argentina (Mundo Mejor) | 10 | publicar | 26/10/2026 |
 | Scouts de Argentina + OMMS (Go Solar; Solafrica ya autorizó) | 13 | publicar (`permiso-parcial`) | 26/10/2026 |
 
-Las fichas de terceros de ASDE, Setem, Hegoa, AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) están en PRs en espera y no se publicaron todavía.
+Las fichas de terceros de ASDE pasaron a publicarse el 2026-12-02 (ver «Permisos opcionales»). Las de AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) siguen ocultas o todavía no tienen fichas.
 
 2026-11-24: se verificó en openknowledge.fao.org la licencia de Polinizadores (2021, CC BY-NC-SA 3.0 IGO), Reducción del Riesgo de Desastres (EN 2020 y ES 2022, CC BY-NC-SA 3.0 IGO) y Ciudades Verdes (2025, CC BY 4.0). Sus 113 fichas dejaron de figurar con permiso pendiente. Las 20 fichas del Cuaderno de Trabajo Solar 2022 de Solafrica quedaron sin `status`, porque no les falta ningún permiso.
+
+## Permisos opcionales (no limitantes): material auxiliar y adaptaciones de ASDE (2026-12-02)
+
+Criterio de Mariano (2026-12-02): si la ficha sólo **enlaza o cita** material de terceros (un cuento, una película, un anexo), o si ASDE **declara** que la actividad es una adaptación suya («adaptado de», «inspirado en», «basado en») de una obra ajena, no se oculta. La licencia es la de la actividad (ASDE: CC BY-NC 3.0 en «Aprendiendo a ser II», CC BY-NC-SA 4.0 en las fichas 2001 y «Repensar el mundo»), y la ficha se publica con CC BY-NC-SA 4.0. Los autores originales se citan en las fuentes («Basada en …») pero no son dueños de la licencia. Cuando hay material auxiliar, la nota de licencia dice que pertenece a sus autores, que no se reproduce por falta de permiso y que sólo se enlaza.
+
+Se publicaron así **26 fichas** que estaban ocultas. Igual conviene el permiso: no es necesario, pero permitiría reproducir el material directamente. Cada ficha lleva `permiso_opcional: [id]` y aparece en la página del titular (/revision/titular/<id>-<clave>/, enlazada desde /pendientes/), en una sección aparte.
+
+| Titular | Fichas | Tipo |
+|---|---|---|
+| Pastoral de La Salle | 5: «Buscá Tu Luz», «La Fiesta del Compartir», «La Fiesta del Compartir de la Manada», «La Fiesta del Compartir de la Unidad Scout», «Todo lo Bueno Que Hay en Vos» | material auxiliar enlazado |
+| Pedro Pablo Sacristán | 3: «Atrapados en Tururulandia», «El Robo de la Alegría», «Los Experimentos de la Señorita Elisa» | material auxiliar enlazado |
+| Editorial CCS | 2: «Taller de Perfumes», «La Bruja Doña Paz» | adaptación declarada por ASDE / material auxiliar enlazado |
+| Junta de Andalucía (Consejería de Educación) | 2: «Taller de Perfumes», «Los Materiales y el Calor» | adaptación declarada por ASDE |
+| Editorial Popular / Colectivo Amani | 2: «Rojos Contra Azules», «Una Palabra, Otra Palabra» | adaptación declarada por ASDE |
+| valores.com.mx | 2: «El Colectivo y el Tren», «Una Lección para el Gallo» | material auxiliar enlazado |
+| Ministerio para la Transición Ecológica de España (CENEAM) | 2: «Gota a Gota», «Islas Vírgenes» | adaptación declarada por ASDE |
+| Autores sin identificar («Juegos para la paz») | 1: «Fiesta Real» | adaptación declarada por ASDE |
+| Christian Aid | 1: «Mudanza Forzada» | adaptación declarada por ASDE |
+| Edualter | 1: «Cine Debate: Las Cartas de Alou» | material auxiliar enlazado |
+| Gerza | 1: «Mi Aviso Fúnebre» | adaptación declarada por ASDE |
+| Hegoa | 1: «¿Qué Es la Pobreza?» | material auxiliar enlazado |
+| Pedro Sáez | 1: «¿Qué Es la Pobreza?» | material auxiliar enlazado |
+| Los Libros de la Catarata | 1: «Alunizaje» | adaptación declarada por ASDE |
+| Asociación Pro Derechos Humanos de España (APDH) | 1: «Alunizaje» | adaptación declarada por ASDE |
+| Setem Catalunya | 1: «El Juego de las Multinacionales» | adaptación declarada por ASDE |
+| Setem | 1: «La Historia de Yan» | adaptación declarada por ASDE |
+| Movimiento Scout Católico (MSC) | 1: «El Proceso en el Grupo: Inclusión» | adaptación declarada por ASDE |
+
+**Siguen ocultas (21), a pedido de Mariano (2026-12-02):** las fichas donde el original de ASDE sólo dice «FUENTE: <obra>», «extraída de» u «obtenido de», sin declarar adaptación, porque no se puede saber si ASDE la reescribió o la copió. Esperan que el titular las revise y responda (los mails ya se enviaron; los enlaces por titular no cambian): Editorial CCS (4: Antes y Ahora, Cosas Que Hago Bien, ¡Sos Genial!, Todo Depende), Editorial CEPE (3), Junta de Andalucía / Proyecto Gades (2), Juegos para la paz (Azúcar), Juegos de educación en el desarrollo para Scouts (2), Edualter (Globingo, La Estrella de Poder), New Society Publishers, APDH / Paco Cascón (Siete Pasos), PETRA (Espiral de Violencia), APDH + PETRA (Noviolencia), Escuela de Animación de Madrid, Danone / UPC, Ediciones Morata.
 
 ## 1. FAO: 765 actividades con permiso pendiente
 

@@ -103,17 +103,26 @@ eleventyConfig.addCollection("activitiesEnEdicion", api =>
 // Una página de revisión por titular (front matter
 // `titular_pendiente` en las fichas ocultas; lista en
 // content/_data/titulares.js). Sólo los titulares con fichas.
+// También lista las fichas publicadas con `permiso_opcional`: usan
+// material auxiliar del titular (un cuento, una película) que sólo se
+// enlaza, o son adaptaciones de otro autor basadas en su obra. Su
+// permiso no es necesario para publicarlas, pero permitiría
+// reproducir el material directamente.
 eleventyConfig.addCollection("titularesPendientes", api => {
   const titulares = require("./content/_data/titulares.js");
   const ids = new Set(titulares.map(t => t.id));
   const ocultas = api.getFilteredByGlob("content/activities/*.md")
     .filter(item => esOculta(item.data))
     .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"));
+  const opcionales = api.getFilteredByGlob("content/activities/*.md")
+    .filter(item => !esOculta(item.data) && item.data.permiso_opcional)
+    .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"));
   const idsDe = item => [].concat(item.data.titular_pendiente || []).map(String);
-  for (const item of ocultas) {
-    for (const id of idsDe(item)) {
+  const idsOpc = item => [].concat(item.data.permiso_opcional || []).map(String);
+  for (const item of [...ocultas, ...opcionales]) {
+    for (const id of [...idsDe(item), ...idsOpc(item)]) {
       if (!ids.has(id)) {
-        console.warn(`[titulares] ${item.inputPath}: titular_pendiente «${id}» no está en _data/titulares.js`);
+        console.warn(`[titulares] ${item.inputPath}: titular «${id}» (titular_pendiente o permiso_opcional) no está en _data/titulares.js`);
       }
     }
   }
@@ -122,13 +131,14 @@ eleventyConfig.addCollection("titularesPendientes", api => {
       ...t,
       url: urlTitular(t),
       fichas: ocultas.filter(item => idsDe(item).includes(t.id)),
+      opcionales: opcionales.filter(item => idsOpc(item).includes(t.id)),
       // Logos de insignias del titular (no el de la organización).
       insignias: (t.insignias || [])
         .map(id => badges.find(b => b.id === id))
         .filter(Boolean)
         .map(b => ({ id: b.id, name: b.name, logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
     }))
-    .filter(t => t.fichas.length || t.insignias.length);
+    .filter(t => t.fichas.length || t.opcionales.length || t.insignias.length);
 });
 
 eleventyConfig.addPassthroughCopy("js");

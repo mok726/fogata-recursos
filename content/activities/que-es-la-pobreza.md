@@ -12,14 +12,13 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Repensar el mundo. Educación para la Paz y el Desarrollo (2003)
+  - "Basada en «El Sur en el aula» (Pedro Sáez) y «Vidas paralelas. Guía de educación para el desarrollo con enfoque de género» (Hegoa)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "DRAFT"
-estado: oculta
-motivo_estado: "Pendiente de permiso de Hegoa y Pedro Sáez"
-titular_pendiente:
+version: "1.00"
+permiso_opcional:
   - hegoa
   - pedro-saez
 
@@ -85,13 +84,11 @@ references:
 
 # ========== LICENCIA ==========
 license:
-  name: "Material de terceros – Permiso pendiente"
-  url: ""
-  image: ""
-  note: "Actividad tomada de «Repensar el mundo. Educación para la Paz y el Desarrollo» (ASDE - Scouts de España, 2003), que indica como fuente «El Sur en el aula» (Pedro Sáez) y «Vidas paralelas. Guía de educación para el desarrollo con enfoque de género» (Hegoa). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
-  allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Pedir permiso a Hegoa (hegoa.ehu.eus) por «Vidas paralelas» y a Pedro Sáez (o su editorial) por «El Sur en el aula». Los relatos del anexo no se copian."
-  status: "permiso-pendiente"
+  name: "Creative Commons BY-NC-SA 4.0"
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+  image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
+  note: "Actividad de ASDE - Scouts de España, publicada en «Repensar el mundo. Educación para la Paz y el Desarrollo» (2003) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «El Sur en el aula» (Pedro Sáez) y «Vidas paralelas. Guía de educación para el desarrollo con enfoque de género» (Hegoa); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los relatos del anexo del original) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
@@ -191,7 +188,7 @@ La pobreza tiene muchas dimensiones, no es solo un problema de plata: acceso a d
 
 ## Texto original completo de la actividad
 
-Esta ficha es una versión escrita con nuestras palabras. El texto de base pertenece a Hegoa y Pedro Sáez y no se reproduce acá. La versión de ASDE está en [Repensar el mundo - ASDE Scouts de España, 2003 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf).
+Esta ficha es una versión escrita con nuestras palabras de la ficha de ASDE, que se basa en material de Hegoa y Pedro Sáez (ver fuentes). La versión de ASDE está en [Repensar el mundo - ASDE Scouts de España, 2003 (PDF)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf).
 
 ---
 **Citación requerida:**

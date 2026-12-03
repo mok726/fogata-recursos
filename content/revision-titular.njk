@@ -16,7 +16,8 @@ styles:
   - /css/pendientes.css
 ---
 {# Página de revisión de un titular: lista las fichas ocultas que
-   esperan su autorización (front matter `titular_pendiente`).
+   esperan su autorización (front matter `titular_pendiente`) y las
+   publicadas que sólo enlazan su material (`permiso_opcional`).
    No está en el menú, el sitemap ni el buscador; sólo se llega
    desde /pendientes/ o con el enlace. Ver licencias/fichas-ocultas.md. #}
 {% set fichas = titular.fichas %}
@@ -64,6 +65,38 @@ styles:
     </li>
     {% endfor %}
   </ol>
+  {% endif %}
+
+  {% set opc = titular.opcionales %}
+  {% if opc.length %}
+  <section class="rev-opcionales">
+    <h2 class="rev-fichas-titulo">Fichas publicadas que sólo mencionan su material</h2>
+    <p>
+      {{ "Esta ficha ya está publicada, pero no usa" if opc.length == 1 else "Estas " + opc.length + " fichas ya están publicadas, pero no usan" }}
+      su material: la actividad es de otro autor, que la publicó con una licencia libre,
+      y su obra sólo se menciona, se referencia o se enlaza, sin reproducirla.
+      No hace falta su autorización para estas fichas. Si quisiera dármela,
+      podría incluir su material directamente para que los educadores lo tengan a mano.
+    </p>
+    {% if titular.idioma == "en" %}
+    <p lang="en" class="rev-en">
+      {{ "This activity sheet is" if opc.length == 1 else "These " + opc.length + " activity sheets are" }} already published,
+      but they do not use your material: the activity belongs to another author, who released it
+      under an open license, and your work is only mentioned, referenced or linked, not reproduced.
+      Your permission is not needed for them. If you wish to grant it, I could include your
+      material directly so that leaders have it at hand.
+    </p>
+    {% endif %}
+    <ol class="rev-lista">
+      {% for a in opc %}
+      <li>
+        <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
+        {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
+        {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
   {% endif %}
 
   {% if titular.insignias.length %}

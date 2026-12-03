@@ -68,10 +68,37 @@ enlaces de revisión: es el enlace que se le pasa en el mail. La clave
 sale del id; si el enlace circuló de más, se cambia con `clave` en
 `titulares.js`. Las páginas llevan `noindex, nofollow`, no están en el
 sitemap, el buscador ni los menús, y sólo se enlazan desde /pendientes/
-(sección «Páginas de revisión por titular»). Un titular sin fichas no
+(sección «Páginas de revisión por titular»). Un titular sin fichas (ocultas u opcionales) no
 tiene página. Un id que no está en `titulares.js` da un aviso en el build.
 
 Al publicar una ficha, borrar también `titular_pendiente`.
+
+## Material auxiliar y adaptaciones (no se ocultan)
+
+Criterio de Mariano (2026-12-02): **no** se oculta una ficha porque
+use material de terceros que sólo se enlaza o se cita (un cuento, una
+película, una canción), ni porque la actividad sea una adaptación que
+otro autor hizo a partir de una obra ajena (por ejemplo, ASDE sobre
+material de Pastoral de La Salle).
+
+- La licencia es la de la actividad (la del autor de la adaptación, por
+  ejemplo ASDE), no la del tercero. Los autores originales se citan en
+  `source` («Basada en …») y en `attributions`, pero no son dueños de la
+  licencia.
+- Si hay material auxiliar, `license.note` lo aclara: pertenece a sus
+  autores, no se reproduce por no tener su permiso y sólo se enlaza.
+- Sin `estado`, `motivo_estado` ni `license.pending`.
+- El titular igual va en el front matter, como permiso opcional (no
+  limitante; serviría para reproducir el material directamente):
+
+```yaml
+permiso_opcional:
+  - pedro-pablo-sacristan
+```
+
+  Esas fichas aparecen en la página del titular, en una sección aparte
+  («Fichas publicadas que sólo mencionan su material»: aclara que no lo usan, sólo lo referencian o enlazan), y /pendientes/ las cuenta
+  como «publicadas (permiso opcional)».
 
 ## Contador en las insignias
 
