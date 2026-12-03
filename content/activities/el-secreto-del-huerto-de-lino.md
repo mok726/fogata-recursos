@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El secreto del huerto de Lino» (en el PDF)"
+  - "El cuento «El secreto del huerto de Lino» (en Material de apoyo)"
   - "Plantillas de hortalizas para colorear (tomate, lechuga, champiñón, pimiento, calabacín, arveja)"
   - "Fotos de hortalizas"
   - "Semillas de tomate cherry, maceta, tierra y abono"
@@ -66,6 +66,9 @@ tags:
   - "semillas"
   - "familia"
   - "castores"
+
+material_apoyo:
+  - cuento-el-secreto-del-huerto-de-lino
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -165,6 +168,8 @@ Las hortalizas del huerto de Lino compiten por ser la más grande. Los calabacin
 3. Dibujá un afiche «El huerto de los valores» y colgalo en un lugar visible.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«El Secreto del Huerto de Lino»](../../material/cuento-el-secreto-del-huerto-de-lino/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Adivinanzas y trabalenguas (antes del cuento)
 1. Para partir de lo que ya saben, usá adivinanzas y un trabalenguas para que averigüen el nombre de algunas hortalizas del cuento (por ejemplo, la del pimiento y la del champiñón). Podés ayudarte con fotos.
 

@@ -63,6 +63,9 @@ tags:
   - "bosque"
   - "castores"
 
+material_apoyo:
+  - cuento-el-gorrion-valentino
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/El%20gorri%C3%B3n%20Valentino%20castellano.pdf"
@@ -153,6 +156,8 @@ rama_rovers:
 Valentino es un gorrión que vive en un pinar y se alimenta de los frutos rojos del acebo. Una mañana no hay nada: en el pueblo cortaron todo el acebo para decorar en Navidad. La hormiga Manuela y una nena llamada Ángela hacen que el pueblo se entere del daño y decida plantar acebo. Antes de leer, los protagonistas conocen el bosque, arman uno de papel y hacen un paseo imaginario.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Gorrión Valentino»](../../material/cuento-el-gorrion-valentino/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Los árboles y los bosques
 1. Mostrá imágenes de bosques, pinares y acebos. Preguntá: ¿qué es un bosque? ¿Qué árboles conocen y cómo son? ¿Por qué son importantes? Podés mencionar: hay mucha biodiversidad, ayudan con el ciclo del agua, las raíces sostienen el suelo y muchos remedios vienen de plantas del bosque.
 2. Contá que Valentino vive en un pinar (un bosque de pinos) y se alimenta de los frutos rojos del acebo. Preguntá si estuvieron en un pinar, si conocen el acebo y qué animales viven en los bosques.

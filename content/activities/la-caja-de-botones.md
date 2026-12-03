@@ -66,6 +66,9 @@ tags:
   - "cancion"
   - "castores"
 
+material_apoyo:
+  - cuento-la-caja-de-botones
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/La%20caja%20de%20botones%20castellano.pdf"
@@ -156,6 +159,8 @@ rama_rovers:
 Los protagonistas colorean botones y, agrupados por color, son los botones de una caja en el cuento de Celia, la sastre, que elige botones de todos los colores y formas para su abrigo azul. Cada grupo actúa cuando le toca, y al final se mezclan y bailan. Después aprenden la canción «Los botones»: «no es importante estar más adelante, sólo importa el corazón».
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«La Caja de Botones»](../../material/cuento-la-caja-de-botones/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Los botones
 1. Explicá que los personajes del cuento son botones y que van a conocerlos. Dale a cada protagonista una plantilla de botón (que se repartan parejo los cuatro modelos) y pocas fibras: solo seis colores (azul, negro, verde, rojo, amarillo y naranja).
 2. En ronda, cada uno muestra su botón. Recogelos y guardalos para el cuento.

@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La petición de las estrellas» (en el PDF) y sus imágenes"
+  - "El cuento «La petición de las estrellas» (en Material de apoyo) y sus imágenes"
   - "Plantilla de estrella para cada protagonista"
   - "Fibras o crayones"
   - "Letra y canción del cuento"
@@ -62,6 +62,9 @@ tags:
   - "bondad"
   - "empatia"
   - "castores"
+
+material_apoyo:
+  - cuento-la-peticion-de-las-estrellas
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -151,6 +154,8 @@ rama_rovers:
 Se lee el cuento de unas estrellas que no se animaban a salir por vergüenza y de la lechuza Huju, que las convence: cada vez que una persona haga algo bueno por otra, sin esperar nada a cambio, una estrella se va a encender en el cielo. Después se arma un cielo estrellado con las buenas acciones de cada protagonista, se escucha la canción del cuento y se representa la historia.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«La Petición de las Estrellas»](../../material/cuento-la-peticion-de-las-estrellas/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:

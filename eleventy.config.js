@@ -64,6 +64,11 @@ module.exports = function(eleventyConfig) {
     ".cache/thumbs": "imagenes/_thumbs"
   });
 
+  // Material de apoyo por slug (selectattr con dos argumentos no filtra en Nunjucks)
+  eleventyConfig.addFilter("materialPorSlug", (lista, slug) =>
+    (lista || []).find((m) => m.fileSlug === slug)
+  );
+
   eleventyConfig.addCollection(
     "activities",
     function(collectionApi) {

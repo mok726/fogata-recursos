@@ -723,7 +723,7 @@ async function shareActivity() {
         <p>Texto para usar en esta actividad:</p>
         <div class="download-list">
           {% for mslug in material_apoyo %}
-            {% set m = collections.material | selectattr('fileSlug', 'equalto', mslug) | first %}
+            {% set m = collections.material | materialPorSlug(mslug) %}
             {% if m %}
             <a href="{{ m.url | url }}" class="download-item">
               📖 {{ m.data.title }}

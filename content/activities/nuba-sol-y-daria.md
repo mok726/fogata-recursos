@@ -61,6 +61,9 @@ tags:
   - "desigualdad"
   - "castores"
 
+material_apoyo:
+  - cuento-nuba-sol-y-daria
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Nuba%20Sol%20y%20Daria%20castellano.pdf"
@@ -151,6 +154,8 @@ rama_rovers:
 Se lee la historia de Nuba, una nube que riega el Bosque del Norte y un día viaja al Desierto Marrón, donde conoce a dos plantas, Sol y Daria, que necesitan un poco de agua. Nuba convence a las demás nubes de que repartir el agua es ser solidarias. Luego conversan sobre la historia y dibujan al personaje que más los marcó.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«Nuba, Sol y Daria»](../../material/cuento-nuba-sol-y-daria/). El PDF de Manos Unidas trae además las ilustraciones.
+
 1. Leé el cuento a los protagonistas o mostrá el video del material original.
 2. Para ver si siguieron la historia, decí estas frases y pedí que respondan si son verdaderas o falsas:
    - Nuba es una nube que vive sobre el océano.

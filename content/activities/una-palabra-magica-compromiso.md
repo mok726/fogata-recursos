@@ -62,6 +62,9 @@ tags:
   - "responsabilidad"
   - "castores"
 
+material_apoyo:
+  - cuento-una-palabra-magica
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Una%20palabra%20m%C3%A1gica%20castellano.pdf"
@@ -152,6 +155,8 @@ rama_rovers:
 Se lee un texto adivinanza en el que cada letra de la palabra COMPROMISO es un ejemplo de conducta responsable (cuido el material, ordeno mis juguetes, reconozco cuando me equivoco, escucho a los demás…). Se aprende la canción, se colorean las letras para armar un cartel y cada protagonista elige un compromiso para la sala y recibe una medalla para llevar a casa.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«Una Palabra Mágica»](../../material/cuento-una-palabra-magica/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Leemos y cantamos
 1. Leé el texto «Una palabra mágica» hasta que aparezca por primera vez la palabra COMPROMISO. Preguntá si la escucharon y qué creen que significa. Seguí leyendo hasta el final.
 2. Escuchen la canción y repasen sus contenidos con el texto, aclarando dudas.

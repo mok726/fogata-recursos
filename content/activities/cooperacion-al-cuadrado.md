@@ -60,6 +60,9 @@ tags:
   - "equipo"
   - "puntos de vista"
 
+material_apoyo:
+  - cuento-cooperacion-al-cuadrado
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-10/Actividades%20cooperaci%C3%B3n%20y%20encuentro%20castellano%20P.pdf"
@@ -149,6 +152,8 @@ rama_rovers:
 Cubi, un dado de parchís, se encuentra con una ficha de dominó gigante que no deja pasar. Los dados discuten qué hacer (usar la fuerza, pedir por favor, imponer las reglas) y no se ponen de acuerdo. Cuando ven cómo muchas gotas pequeñas forman una corriente, deciden actuar todos juntos y ordenados. El cuento se corta antes del final para que cada grupo proponga su solución.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«Cooperación al Cuadrado»](../../material/cuento-cooperacion-al-cuadrado/). El PDF de Manos Unidas trae además las ilustraciones.
+
 1. Dividí al grupo en varios equipos sentados en círculo. Leé el cuento en voz alta y pará cuando empieza a llover y los dados se dispersan.
 2. Conversen: ¿cómo es el comportamiento de la ficha del seis doble? Elegí con ellos una opción (egoísta, maleducada, caprichosa, irrespetuosa, dominante). ¿Cómo describe el cuento a los dados? ¿Es adecuado ser así? ¿Qué soluciones plantean los dados y son apropiadas?
 3. Pedí a los equipos que se pongan en el lugar de los dados y piensen cómo resolverían el problema. Que expongan sus ideas y anotalas en la pizarra sin comentarlas.

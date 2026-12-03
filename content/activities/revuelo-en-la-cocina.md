@@ -63,6 +63,9 @@ tags:
   - "tareas"
   - "castores"
 
+material_apoyo:
+  - cuento-revuelo-en-la-cocina
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Revuelo%20en%20la%20cocina%20castellano.pdf"
@@ -153,6 +156,8 @@ rama_rovers:
 Los utensilios de cocina son los protagonistas: los «chicos» (el tenedor, el plato, el vaso, el cuchillo, el salero, el cazo) se creen más importantes y se van de la mesa; las «chicas» (la cuchara, la copa, la bandeja, la servilleta, la escudilla) sacan la comida adelante igual. Los protagonistas reflexionan sobre la igualdad entre varones y mujeres y sobre quién hace las tareas de la casa.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«Revuelo en la Cocina»](../../material/cuento-revuelo-en-la-cocina/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### ¿Chicas o chicos?
 1. Colgá a la vista el póster con las ilustraciones del cuento. Explicá que van a escuchar una historia sobre los utensilios de la mesa, algunos «chicos» y otros «chicas», y que los que llevan «el» delante son chicos y los que llevan «la» son chicas.
 2. Repasá varias veces la lista: chicos (el tenedor, el plato, el vaso, el cuchillo, el salero, el cazo) y chicas (la cuchara, la copa, la bandeja, la servilleta, la escudilla).

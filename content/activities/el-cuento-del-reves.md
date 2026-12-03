@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El texto de «El cuento del revés» (en el PDF) y sus imágenes"
+  - "El texto de «El cuento del revés» (en Material de apoyo) y sus imágenes"
   - "Hojas"
   - "Fibras o crayones"
 tools: []
@@ -61,6 +61,9 @@ tags:
   - "perdon"
   - "compartir"
   - "castores"
+
+material_apoyo:
+  - cuento-el-cuento-del-reves
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -152,6 +155,8 @@ rama_rovers:
 Se lee un cuento rimado que cuenta cómo sería un mundo al revés, en el que gana el que se porta mal: envidioso, egoísta, que no pide perdón. En el medio, se le «da la vuelta» al cuento y se muestra lo que significa ser buena persona. Después cada protagonista dibuja una cualidad de la buena persona y se arma un mural.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«El Cuento del Revés»](../../material/cuento-el-cuento-del-reves/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:

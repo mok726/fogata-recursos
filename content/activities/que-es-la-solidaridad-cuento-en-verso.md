@@ -59,6 +59,9 @@ tags:
   - "valores"
   - "castores"
 
+material_apoyo:
+  - cuento-que-es-la-solidaridad
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/la%20solidaridad%20castellano.pdf"
@@ -148,6 +151,8 @@ rama_rovers:
 Primero se plantean situaciones cotidianas con tres respuestas posibles (ignorar, ayudar, burlarse) para que los protagonistas decidan cómo actuarían. Después se lee un cuento en versos que responde, escena por escena, qué es la solidaridad: apoyar, cuidar, pensar en los demás, escuchar, dar cariño y compartir.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«¿Qué Es la Solidaridad?»](../../material/cuento-que-es-la-solidaridad/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Qué haríamos
 1. En ronda, planteá situaciones y pedí que elijan cómo actuarían:
    - Veo que un chico está llorando: no hago caso / me acerco y le pregunto qué le pasa / me río.

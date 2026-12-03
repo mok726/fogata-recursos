@@ -65,6 +65,9 @@ tags:
   - "reciclaje"
   - "castores"
 
+material_apoyo:
+  - cuento-la-tienda-de-robots
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/La%20tienda%20de%20robots%20castellano.pdf"
@@ -155,6 +158,8 @@ rama_rovers:
 Robi es un robot armado con piezas que sobraron de otros. Nunca lo eligen para la vidriera de la tienda, hasta que él mismo se cuela y baila delante de todos: ahora todos quieren comprarlo. Los protagonistas arman un robot con materiales reciclados y ensayan una coreografía. En el último ensayo viven la exclusión (primero «solo bailan los varones» y después «solo los que tienen anteojos») y la comparan con lo que le pasó a Robi.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«La Tienda de Robots»](../../material/cuento-la-tienda-de-robots/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Leemos el cuento
 1. Leé el cuento apoyándote en las ilustraciones y asegurate de que lo entendieron.
 2. Conversen: ¿cómo son las piezas con las que armaron a Robi? ¿Qué sabe hacer y qué le gusta más? ¿Por qué nunca lo eligen para la vidriera? ¿Por qué cree que él también tiene derecho a estar? ¿Les parece justo? ¿Qué plan pone en marcha Robi para demostrar lo que vale y defender que todos debemos tener las mismas oportunidades?

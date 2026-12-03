@@ -64,6 +64,9 @@ tags:
   - "andes"
   - "titicaca"
 
+material_apoyo:
+  - cuento-el-tesoro-del-titicaca
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20clima%20castellano%20P.pdf"
@@ -150,6 +153,8 @@ rama_rovers:
 Phuyu va a pescar con su abuela, que decide parar aunque tengan suerte. Para explicarle por qué, le cuenta la historia de Pachakúteq, un cuy que excava debajo de la isla de totoras para vender un descubrimiento. Al imitarlo otros, los túneles se llenan de agua y la isla se hunde. Al final queda la duda de si las personas somos tan distintas de los cuyes.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«El Tesoro del Titicaca»](../../material/cuento-el-tesoro-del-titicaca/). El PDF de Manos Unidas trae además las ilustraciones.
+
 1. Leé el cuento en voz alta. Si los chicos son más grandes, podés hacer una prueba de atención con afirmaciones verdaderas o falsas: «A la protagonista no le gusta ir de pesca», «Phuyu y su abuela salen al mar a pescar», «Los cuyes vivían en islas de totoras en el Titicaca», «Los habitantes de la isla dejaban que viviera en ella todo el mundo», «Pachakúteq cultivaba verduras en la isla», «Las totoras del subsuelo sabían realmente mal», «Contrató a muchos cuyes para producir y vender más», «Los túneles comenzaron a llenarse de agua», «Al darse cuenta, los cuyes pararon de excavar», «La isla terminó por hundirse».
 2. Anotá en la pizarra los personajes antes de profundizar y conversen: ¿qué mueve a Pachakúteq a actuar y cómo lo hace? ¿Qué consecuencias tiene su actuación sobre su negocio, sobre otros productores y sobre la isla? ¿Qué hacen los cuyes cuando ven las consecuencias? ¿Cuál es «el tesoro perdido» del título, solamente las totoras? ¿Qué conclusión sacamos y qué paralelismo tiene con la actividad humana en la Tierra? ¿Dónde nos refugiaremos nosotros cuando hagamos inhabitable la Tierra?
 

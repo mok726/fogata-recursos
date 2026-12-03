@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La mariquita Rita» (en el PDF)"
+  - "El cuento «La mariquita Rita» (en Material de apoyo)"
   - "Plantilla de la mariquita Rita para colorear (en el PDF)"
   - "Fibras o crayones"
   - "La canción «Solo distinta» (enlace en el PDF)"
@@ -62,6 +62,9 @@ tags:
   - "inclusion"
   - "amistad"
   - "castores"
+
+material_apoyo:
+  - cuento-la-mariquita-rita
 
 # ========== ENLACES Y ARCHIVOS ==========
 link:
@@ -153,6 +156,8 @@ rama_rovers:
 Primero, un juego de ronda para descubrir cuánto tenemos en común con los demás. Después, el cuento de Rita, una mariquita verde con lunares amarillos que llega a una escuela de mariquitas rojas con lunares negros: solo Elia se le acerca y descubre que es una gran voladora. Al final todas se animan a jugar con ella y pintan sus lunares con sus colores favoritos. Cada protagonista colorea su mariquita y se arma una exposición.
 
 ## Desarrollo
+> **El texto del cuento en verso** está en el material de apoyo: [«La Mariquita Rita»](../../material/cuento-la-mariquita-rita/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### ¿Nos conocemos?
 1. Pedí que se sienten en ronda. Vas a hacer preguntas a cada uno, por turno (una comida o fruta que le gusta o no, una canción o cantante, una afición, el color preferido…). Los demás prestan atención y, cuando la respuesta coincide con la suya, levantan la mano.
 2. Contá las manos que se levantan y mostrá cuántos coinciden con el que respondió. Si en alguna afición no coincide nadie, guardá ese ejemplo para la charla.

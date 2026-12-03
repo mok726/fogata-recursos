@@ -64,6 +64,9 @@ tags:
   - "cancion"
   - "castores"
 
+material_apoyo:
+  - cuento-me-gusta
+
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Me%20gusta%20%20castellano.pdf"
@@ -154,6 +157,8 @@ rama_rovers:
 Con un juego de colores y frutas, los protagonistas descubren que cuantos más colores hay, más cosas se pueden pintar. Después se lee un cuento que celebra las diferencias entre compañeros («Me gusta Anuar porque es de chocolate», «Me gusta Sandra porque puede leer con las manos») y se aprende una canción. Cierra un retrato de cada uno, con su familia y amigos, para armar un mural.
 
 ## Desarrollo
+> **El texto del cuento** está en el material de apoyo: [«Me Gusta»](../../material/cuento-me-gusta/). El PDF de Manos Unidas trae además las ilustraciones.
+
 ### Valoramos la diversidad
 1. Poné a los protagonistas en ronda y pegá a cada uno un sticker de color en la mano (amarillo, rojo, verde o naranja). Verificá que sepan qué color tienen.
 2. Explicá que cuando digas en voz alta «Me gusta el… (color)», los que tienen ese color pasan al centro, donde está la caja con las cuatro frutas dibujadas.
