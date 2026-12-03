@@ -1494,6 +1494,22 @@ else {
 
   eleventyConfig.addFilter("normalizeText", normalizeText);
 
+  // Agrupa actividades por la inicial del título (sin «¡», «¿»,
+  // comillas, etc.), para el índice liviano /activities/todas/.
+  eleventyConfig.addFilter("porInicial", items => {
+    const clave = it => normalizeText(it.data.title || "").replace(/^[^a-z0-9]+/, "");
+    const orden = [...(items || [])].sort((a, b) => clave(a).localeCompare(clave(b), "es"));
+    const grupos = [];
+    for (const it of orden) {
+      const l = (clave(it)[0] || "#").toUpperCase();
+      const letra = /[A-Z]/.test(l) ? l : "#";
+      let g = grupos[grupos.length - 1];
+      if (!g || g.letra !== letra) grupos.push(g = { letra, items: [] });
+      g.items.push(it);
+    }
+    return grupos;
+  });
+
   // Agrupa la duración (texto libre) en tres rangos útiles
   // para planificar una reunión. "" si no se puede saber.
   //   corta: hasta 45 min · media: hasta 2 h · larga: más
