@@ -234,13 +234,40 @@
 <div class="acts-bar">
 
   <p class="acts-count" id="acts-count" aria-live="polite">
-    {{ browserItems | length }} actividades
+    {% if (browserItems | length) > pageSize %}<span class="acts-solo-sin-js">{{ pageSize }} de </span>{% endif %}{{ browserItems | length }} actividades
   </p>
 
   <div class="acts-chips" id="acts-chips"></div>
 
 
 </div>
+
+
+{# Sin JavaScript no hay búsqueda, filtros ni «Mostrar más»: se
+   esconden esos controles y se manda al índice completo (una lista
+   liviana, sin imágenes) o a las insignias, que listan todo. Las
+   páginas de rama, ODS, etc. tienen el mismo límite, así que no se
+   ofrecen como salida. #}
+<noscript>
+  <style>
+    .acts-search, .acts-suggest, .acts-filtros-caja, #acts-chips { display: none !important; }
+    .acts-solo-sin-js { display: inline !important; }
+  </style>
+  {% if (browserItems | length) > pageSize %}
+  <p class="acts-noscript">
+    Sin JavaScript se muestran solo las primeras {{ pageSize }} de
+    {{ browserItems | length }} actividades, y no funcionan la búsqueda
+    ni los filtros. Podés ver todas en el
+    <a href="{{ '/activities/todas/' | url }}">índice completo de actividades</a>
+    o recorrerlas por <a href="{{ '/badges/' | url }}">insignia</a>.
+  </p>
+  {% else %}
+  <p class="acts-noscript">
+    Sin JavaScript no funcionan la búsqueda ni los filtros. Podés ver el
+    <a href="{{ '/activities/todas/' | url }}">índice completo de actividades</a>.
+  </p>
+  {% endif %}
+</noscript>
 
 
 <div class="grid acts-grid" id="acts-grid">
@@ -270,15 +297,6 @@
   <button type="button" class="acts-btn" id="acts-more" hidden>Mostrar más</button>
 </div>
 
-<noscript>
-  <p class="acts-noscript">
-    Se muestran las primeras {{ pageSize }} actividades. Para buscar y ver
-    todas, activá JavaScript o recorrelas por
-    <a href="{{ '/badges/' | url }}">insignia</a>,
-    <a href="{{ '/edades/' | url }}">rama</a> u
-    <a href="{{ '/ods/' | url }}">ODS</a>.
-  </p>
-</noscript>
 
 </div>
 

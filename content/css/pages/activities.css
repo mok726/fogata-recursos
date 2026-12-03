@@ -353,8 +353,10 @@ body:has(.acts) {
   color: var(--fogata-muted);
 }
 
+.acts-solo-sin-js { display: none; }
+
 .acts-noscript {
-  margin-top: 2rem;
+  margin: 0 0 1.2rem;
   text-align: center;
   color: var(--fogata-muted);
 }

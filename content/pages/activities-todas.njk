@@ -1,0 +1,38 @@
+---
+title: Índice de actividades
+description: Lista completa de las actividades de la Fogata, por orden alfabético, sin imágenes.
+layout: layouts/base.njk
+permalink: /activities/todas/
+styles:
+  - /css/pages/activities-todas.css
+---
+{# Índice liviano (títulos y ramas, sin imágenes). Sirve sobre todo
+   a quien navega sin JavaScript: en /activities/ y en las páginas
+   de rama, ODS, etc. sólo se ven las primeras tarjetas sin JS. #}
+{% set lista = collections.activitiesSorted %}
+<article class="indice" data-pagefind-ignore="all">
+
+  <h1>Índice de actividades</h1>
+  <p class="indice-intro">
+    Las {{ lista | length }} actividades de la Fogata, por orden alfabético.
+    Para buscar y filtrar usá <a href="{{ '/activities/' | url }}">Actividades</a>.
+  </p>
+
+  {% set grupos = lista | porInicial %}
+  <nav class="indice-letras" aria-label="Ir a la letra">
+    {% for g in grupos %}<a href="#letra-{{ g.letra }}">{{ g.letra }}</a>{% endfor %}
+  </nav>
+
+  {% for g in grupos %}
+  <h2 id="letra-{{ g.letra }}">{{ g.letra }}</h2>
+  <ul class="indice-lista">
+    {% for a in g.items %}
+    <li>
+      <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+      {% if a.data.age_group and a.data.age_group.length %}<span class="indice-ramas">{% for r in a.data.age_group %}{% set n = r | normalizeAge(ageGroups) %}{{ n.name if n else r }}{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+
+</article>
