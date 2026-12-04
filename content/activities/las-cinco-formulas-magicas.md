@@ -164,7 +164,7 @@ Cuatro grupos abren cada uno su «caja» en una presentación digital y resuelve
 
 ## Preparación
 1. Leé las consideraciones previas del material original y recorré al menos una vez la presentación completa como si fueras uno de los grupos, para saber qué van a ver.
-2. Tené a mano las respuestas y contraseñas de enigmas y jeroglíficos (están en el texto original, más abajo). No se las muestres a los participantes.
+2. Tené a mano las respuestas y contraseñas de enigmas y jeroglíficos (están en el texto original, más abajo, en el desplegable «Ver soluciones y contraseñas»). No se las muestres a los participantes.
 3. Prepará las cuatro computadoras con la pantalla de inicio de la presentación abierta.
 
 ## Desarrollo
@@ -189,7 +189,7 @@ Cuatro grupos abren cada uno su «caja» en una presentación digital y resuelve
 
 ## Notas para el educador
 - Las cinco fórmulas incluyen las «tres R» (reducir, reciclar, reutilizar) y dos más: reparar y reflexionar.
-- El texto original trae las soluciones de los enigmas y los jeroglíficos: es material para el educador. No lo proyectes ni lo compartas con los participantes antes de la actividad.
+- Las soluciones de los enigmas y los jeroglíficos están ocultas en un desplegable dentro del texto original: es material para el educador. No lo proyectes ni lo compartas con los participantes antes de la actividad.
 - Manos Unidas pide a los docentes que completen una evaluación de la actividad (enlace en la ficha).
 
 
@@ -227,11 +227,18 @@ Mientras tiene lugar esta reflexión, les aparecerá a los grupos una flecha de 
 Al resolverlo, ya tienen la palabra clave (en negrita para cada grupo) que permite desbloquear la última contraseña y acceder a las cinco fórmulas mágicas, comunes a todos los equipos.  
 Las cinco fórmulas mágicas incluyen las “tres R” y dos más, buscando una manera de actuar más ecológica y sostenible: Reducir, Reciclar, Reutilizar, Reparar y Reflexionar.  
 Ante cualquier duda que pueda surgir, las soluciones a los enigmas y los jeroglíficos, son estas:
+
+<details class="soluciones-educador">
+<summary>Ver soluciones y contraseñas (solo para el educador: no lo muestres a los participantes)</summary>
+
 - Grupo 1: enigma «saej»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que consumimos: reducir».
 - Grupo 2: enigma «bntc»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que tiramos: reciclar».
 - Grupo 3: enigma «cpoa»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que nos cansamos: reutilizar».
 - Grupo 4: enigma «yblq»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que se estropea: reparar».
-(La contraseña final de cada grupo es la última palabra de su jeroglífico.)  
+(La contraseña final de cada grupo es la última palabra de su jeroglífico.)
+
+</details>
+
 Esta actividad es novedosa, al combinar una dinámica dirigida presencialmente con una actividad en pantalla, por lo que consideramos muy importantes las opiniones y valoraciones del profesorado que la trabajéis. Por favor, rellenad la evaluación a la que podéis acceder en este enlace. Vuestra opinión es muy valiosa para diseñar futuras propuestas de este tipo.
 
 **Desarrollo**
