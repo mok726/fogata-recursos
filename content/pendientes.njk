@@ -121,7 +121,7 @@ styles:
         {% for it in g.items %}
           <li>
             {% if g.kind == "file" %}
-              <a href="{{ ('/' + it.file) | url }}"><code>{{ it.file }}</code></a>
+              <a href="{{ base }}/blob/main/{{ it.file }}"><code>{{ it.file }}</code></a>
               {% if it.size %}<span class="pend-tag">{{ it.size }}</span>{% endif %}
             {% elif g.kind == "ficha-img" %}
               <a href="{{ it.url | url }}">{{ it.title }}</a>

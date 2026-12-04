@@ -61,7 +61,7 @@ module.exports = {
     fit: "cover",
     position: "attention",
     format: "jpeg",
-    quality: 80
+    quality: 72
   },
 
   // Fogata del hero de la home (~360px de ancho, x2 para retina).
