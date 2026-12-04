@@ -415,8 +415,6 @@ eleventyConfig.addCollection(
   const sitemapExcluded = [
     /\/print\/$/,
     /^\/lab\//,
-    /^\/galeria_/,
-    /^\/listimagenes\//,
     /^\/css\//,
     /^\/feedback\//,
     /^\/404\.html$/,

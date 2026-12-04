@@ -68,6 +68,7 @@ jobs:
           path: |
             .cache/thumbs
             .cache/thumbs-manifest.json
+            .cache/aligerar
           key: thumbs-${{ github.run_id }}
           restore-keys: thumbs-
 

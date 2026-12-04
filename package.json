@@ -8,8 +8,9 @@
     "build:thumbs": "node scripts/make-thumbs.js",
     "build:11ty": "eleventy",
     "build:redes": "node scripts/tarjeta-redes.js",
+    "build:aligerar": "node scripts/aligerar-salida.js",
     "build:search": "pagefind --site docs",
-    "build": "npm run clean && npm run build:thumbs && npm run build:11ty && npm run build:redes && npm run build:search",
+    "build": "npm run clean && npm run build:thumbs && npm run build:11ty && npm run build:redes && npm run build:aligerar && npm run build:search",
     "serve": "npx @11ty/eleventy --serve",
     "dev": "npm run build && npm run serve"
   },
