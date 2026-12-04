@@ -13,9 +13,8 @@
 //
 // Una imagen cuenta como usada si su ruta aparece en algún archivo
 // de texto de docs/ (html, json, xml, css, js, txt, webmanifest),
-// salvo las páginas de mantenimiento que listan todo lo que hay en la
-// carpeta, borradores incluidos: galerías (listimagenes, galeria_*) y
-// /pendientes/ (sus «archivos sin uso» enlazan al repo en GitHub).
+// salvo /pendientes/, que lista los archivos sin uso (enlazan al repo
+// en GitHub).
 //
 // Uso: node scripts/aligerar-salida.js
 
@@ -39,7 +38,7 @@ const IMAGEN = /\.(jpe?g|png|webp|gif|avif)$/i;
 const CALIDAD = 70;
 
 // Páginas cuyas referencias no cuentan (ver arriba).
-const IGNORAR = /^(listimagenes|galeria_[^/]*|pendientes)\//;
+const IGNORAR = /^pendientes\//;
 
 
 function walk(dir, filtro, out = []) {
