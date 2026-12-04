@@ -22,9 +22,11 @@ estado: oculta
 # ========== CLASIFICACIÓN ==========
 branch:
   - Comunidad
-age: "6-12 años"
+age: "6-17 años"
 age_group:
   - "manada"
+  - "scouts"
+  - "caminantes"
 
 # ========== LOGÍSTICA ==========
 materials:
@@ -71,6 +73,9 @@ link:
   - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
     caption: "Recursos educativos de Manos Unidas"
     icon: "link"
+  - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20S.pdf"
+    caption: "Versión de Secundaria de Manos Unidas, mismo texto (PDF)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -162,6 +167,7 @@ Con 45 piezas sobre una mesa, cinco colaboradores reciben una tarjeta con el esl
 - ¿Qué papel tenemos nosotros como consumidores?
 
 ## Notas para el educador
+- Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
 - Los porcentajes (producción 11 %, procesado 19 %, venta 5 %, servicios alimentarios 12 %, hogares 50 %) son de la UE, según la fuente. Si cambiás el número de piezas, ajustá las cantidades.
 
 
