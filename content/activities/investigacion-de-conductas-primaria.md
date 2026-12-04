@@ -1,6 +1,6 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Investigación de Conductas: Nuestro Modelo de Consumo (Primaria)"
+title: "Investigación de Conductas: Nuestro Modelo de Consumo"
 duration: "1 hora"
 duration_detail: "El cuestionario puede responderse en una semana; la reflexión en grupo, una sesión"
 layout: "layouts/activity.njk"
@@ -23,9 +23,11 @@ estado: oculta
 # ========== CLASIFICACIÓN ==========
 branch:
   - Comunidad
-age: "6-12 años"
+age: "6-17 años"
 age_group:
   - "manada"
+  - "scouts"
+  - "caminantes"
 
 # ========== LOGÍSTICA ==========
 materials:
@@ -68,6 +70,9 @@ tags:
 link:
   - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20clima%20castellano%20P.pdf"
     caption: "Material original de Manos Unidas, en castellano (PDF)"
+    icon: "pdf"
+  - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20clima%20castellano%20S.pdf"
+    caption: "Versión de Secundaria de Manos Unidas, mismo texto (PDF)"
     icon: "pdf"
 files: []
 
@@ -144,7 +149,7 @@ rama_rovers:
   - 31   # Desarrollo acciones de preservación y protección ambiental a partir de una conciencia crítica y responsable de las causas y consecuencias del impacto ambiental.
 ---
 
-# Investigación de Conductas: Nuestro Modelo de Consumo (Primaria)
+# Investigación de Conductas: Nuestro Modelo de Consumo
 
 ## Resumen
 Cada participante completa un cuestionario de 14 preguntas sobre consumo de energía, reducción de basuras y desperdicios, y hábitos de consumo, eligiendo entre tres respuestas tipo (F: punto fuerte, D: punto débil, M: área a mejorar). Después, en grupos de 4 o 5, ponen en común los puntos fuertes y débiles que más se repiten y los comparten con la clase.
@@ -160,6 +165,7 @@ Cada participante completa un cuestionario de 14 preguntas sobre consumo de ener
 - Las debilidades detectadas, ¿son difíciles de cambiar o está a nuestro alcance hacerlo?
 
 ## Notas para el educador
+- Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
 - Algunas preguntas del cuestionario se refieren a hábitos de la familia (calefacción, auto, productos de limpieza): tomalo con cuidado para no incomodar a ningún chico. Podés remitir a «Despilfarro casero» para la pregunta sobre comida desperdiciada.
 
 

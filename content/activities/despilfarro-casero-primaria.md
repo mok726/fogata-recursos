@@ -23,9 +23,11 @@ estado: oculta
 # ========== CLASIFICACIÓN ==========
 branch:
   - Comunidad
-age: "6-12 años"
+age: "6-17 años"
 age_group:
   - "manada"
+  - "scouts"
+  - "caminantes"
 
 # ========== LOGÍSTICA ==========
 materials:
@@ -71,6 +73,9 @@ link:
   - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
     caption: "Recursos educativos de Manos Unidas"
     icon: "link"
+  - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20S.pdf"
+    caption: "Versión de Secundaria de Manos Unidas, mismo texto (PDF)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -161,6 +166,7 @@ Cada participante anota durante una semana qué alimentos se tiran a la basura e
 - ¿Qué comida se tira más en nuestros hogares y por qué?
 
 ## Notas para el educador
+- Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
 - El objetivo no es medir con exactitud, que es estadísticamente complejo, sino acercarse a la realidad del despilfarro y reflexionar sobre lo que vivieron en primera persona.
 
 

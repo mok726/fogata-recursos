@@ -1,6 +1,6 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "¿Nos Alimentamos Igual? (Primaria)"
+title: "¿Nos Alimentamos Igual?"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/nos-alimentamos-igual-primaria/"
@@ -22,9 +22,11 @@ estado: oculta
 # ========== CLASIFICACIÓN ==========
 branch:
   - Comunidad
-age: "6-12 años"
+age: "6-17 años"
 age_group:
   - "manada"
+  - "scouts"
+  - "caminantes"
 
 # ========== LOGÍSTICA ==========
 materials:
@@ -71,6 +73,9 @@ link:
   - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
     caption: "Recursos educativos de Manos Unidas"
     icon: "link"
+  - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20S.pdf"
+    caption: "Versión de Secundaria de Manos Unidas, mismo texto (PDF)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -146,7 +151,7 @@ rama_rovers:
   - 30   # Consumo y produzco de manera sostenible y sustentable.
 ---
 
-# ¿Nos Alimentamos Igual? (Primaria)
+# ¿Nos Alimentamos Igual?
 
 ## Resumen
 Se divide al grupo en equipos que representan a los países del mundo agrupados por su Índice de Desarrollo Humano (muy alto, alto, medio y bajo), en proporción a su población. Cada equipo recibe una ficha con los cuadros de cada tipo de alimento que tiene su «país» (cereales, frutas y hortalizas, carne y huevos, lácteos, pescado) y los pinta repartidos en las comidas del día. Al comparar las fichas se ve la desigualdad.
@@ -163,6 +168,7 @@ Se divide al grupo en equipos que representan a los países del mundo agrupados 
 - ¿Cuánto cereal hace falta para producir carne y qué pasaría si subieran los precios de los cereales?
 
 ## Notas para el educador
+- Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
 - Los datos de alimentos son de la FAO (FAOSTAT, 2019). Las diferencias nos hablan también de desigualdad en el reparto de las rentas.
 
 

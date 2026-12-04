@@ -23,9 +23,11 @@ estado: oculta
 # ========== CLASIFICACIÓN ==========
 branch:
   - Comunidad
-age: "6-12 años"
+age: "6-17 años"
 age_group:
   - "manada"
+  - "scouts"
+  - "caminantes"
 
 # ========== LOGÍSTICA ==========
 materials:
@@ -71,6 +73,9 @@ link:
   - url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
     caption: "Recursos educativos de Manos Unidas"
     icon: "link"
+  - url: "https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20S.pdf"
+    caption: "Versión de Secundaria de Manos Unidas, mismo texto (PDF)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -167,6 +172,7 @@ En grupos, los chicos observan y anotan durante una semana qué alimentos se des
 - ¿Nos sorprendieron los resultados?
 
 ## Notas para el educador
+- Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
 - Respetá la privacidad: no hace falta anotar nombres, solo lugares y tipos de alimentos.
 
 
