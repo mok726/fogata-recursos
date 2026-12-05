@@ -593,7 +593,7 @@ sections: {
 
     {
       id: "gosolar",
-      oficial: { sigla: "OMMS", org: "OMMS y Solafrica", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/scouts-go-solar", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS y Solafrica", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/scouts-go-solar", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
       name: "Go Solar",
       description:
         "Energía solar y sostenibilidad.",
@@ -904,7 +904,7 @@ sections: {
 
     {
       id: "cfn",
-      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/champions-nature", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/champions-nature", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
       name: "Campeones de la Naturaleza",
       description:
         "Cuidado del planeta y sostenibilidad.",
@@ -2547,7 +2547,7 @@ sections: {
 },
 {
   id: "dialogopaz",
-      oficial: { sigla: "OMMS", org: "OMMS y KAICIID", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/dialogue-peace", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS y KAICIID", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/dialogue-peace", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "Diálogo para la Paz",
   description:
     "Escuchar, reconocer y responder: habilidades de diálogo para prevenir y transformar conflictos.",
@@ -2601,7 +2601,7 @@ sections: {
 },
 {
   id: "interreligioso",
-      oficial: { sigla: "OMMS", org: "OMMS y KAICIID", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/interreligious-dialogue", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS y KAICIID", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/interreligious-dialogue", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "Diálogo Interreligioso",
   description:
     "Diálogo entre personas de distintas creencias y culturas, con respeto por la identidad de cada uno.",
@@ -2633,7 +2633,7 @@ sections: {
 },
 {
   id: "mensajerospaz",
-      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/initiatives/messengers-peace", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/initiatives/messengers-peace", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "Mensajeros de la Paz",
   description:
     "Construir paz en la comunidad: diálogo, servicio y preparación ante desastres.",
@@ -2670,7 +2670,7 @@ sections: {
 },
 {
   id: "impactinnovators",
-      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/impact-innovators", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/impact-innovators", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "Impact Innovators",
   description:
     "Innovación social: detectar problemas de la comunidad, generar ideas, prototipar y probar soluciones.",
@@ -2718,7 +2718,7 @@ sections: {
 },
 {
   id: "mindbuilders",
-      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/mind-builders", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/mind-builders", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "Mind Builders",
   description:
     "Salud mental y bienestar: conocerse, cuidar los vínculos y disfrutar de lo que hacemos.",
@@ -2770,7 +2770,7 @@ sections: {
 },
 {
   id: "eqaccion",
-      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/eq-action", como: ["Acordar con el educador las actividades del desafío", "Hacer las actividades y un proyecto de servicio a la comunidad", "Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
+      oficial: { sigla: "OMMS", org: "OMMS", programa: "Scouts for SDGs", url: "https://sdgs.scout.org/challenges/eq-action", como: ["Hacer una evaluación con el educador y compartir el proyecto en sdgs.scout.org", "La insignia digital queda en la cuenta de sdgs.scout.org; la de tela se pide a la organización scout nacional, si implementó el desafío"] },
   name: "EQ in Action",
   description:
     "Inteligencia emocional en acción: reconocer emociones, convivir con otros y ponerse metas.",
