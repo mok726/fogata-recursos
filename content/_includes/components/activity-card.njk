@@ -206,7 +206,7 @@
 
               {% set badgeInfo = badgeId | badgeById(badges) %}
 
-              <a href="{{ (badgeId | badgeHref(badges)) | url }}">
+              <a href="{{ (badgeId | badgeHref(badges)) | url }}"{% if badgeInfo and badgeInfo.oficial %} class="con-insignia" title="{{ badgeName }} (insignia {{ badgeInfo.oficial.sigla }})"{% endif %}>
                 <img
                   class="badge-icon" loading="lazy" decoding="async"
                   src="{{ (badgeId | badgeLogo(badges)) | url }}"

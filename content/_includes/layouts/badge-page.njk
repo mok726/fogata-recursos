@@ -244,12 +244,7 @@ collections.activities
           <span class="material-symbols-outlined badge-oficial-icon" aria-hidden="true">verified</span>
           <div>
             <h3>Insignia {{ badge.oficial.sigla }}</h3>
-            <p>La insignia <strong>«{{ badge.name }}»</strong> la entrega <strong>{{ badge.oficial.org }}</strong> ({{ badge.oficial.programa }}), no Fogata de Recursos. Las actividades de esta colección sirven para trabajarla.</p>
-            {% if badge.oficial.como %}
-              <ul>
-                {% for paso in badge.oficial.como %}<li>{{ paso | textoRico | safe }}</li>{% endfor %}
-              </ul>
-            {% endif %}
+            <p>La insignia <strong>«{{ badge.name }}»</strong> la entrega <strong>{{ badge.oficial.org }}</strong>. Fogata de Recursos solo comparte las actividades y difunde la insignia, para que sea más fácil elegir y encontrar qué hacer. Cómo conseguirla se detalla más abajo.</p>
             <p><a href="{{ badge.oficial.url }}" target="_blank" rel="noopener">Página oficial de la insignia <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a></p>
           </div>
         </div>
@@ -270,7 +265,12 @@ collections.activities
             </h2>
 
           </div>
-           {% if badge.requirements.summary %}
+           {% if not badge.oficial %}
+             <div class="badge-requirements-summary">
+               <p>Esta es una colección: no tiene una insignia oficial asociada, así que no hay actividades obligatorias. Elegí libremente, jueguen y experimenten.</p>
+             </div>
+           {% endif %}
+           {% if badge.requirements.summary and (badge.oficial or not (badge.requirements.summary | string).startsWith("No hay actividades obligatorias")) %}
 
              <div class="badge-requirements-summary">
                {{ badge.requirements.summary | textoRico | safe }}
@@ -296,6 +296,14 @@ collections.activities
 
                   </div>
 
+                {% endfor %}
+
+                {# Pasos propios del programa oficial (OMMS, AMGS). #}
+                {% for paso in (badge.oficial.como if badge.oficial and badge.oficial.como else []) %}
+                  <div class="badge-rule">
+                    <div class="badge-rule-icon">✓</div>
+                    <div class="badge-rule-text">{{ paso | textoRico | safe }}</div>
+                  </div>
                 {% endfor %}
 
                 {# Insignias YUNGA ya publicadas: cómo pedir la insignia al terminar. #}
