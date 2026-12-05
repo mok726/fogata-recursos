@@ -1762,7 +1762,8 @@ else {
               title: entry.name,
               text: textoPlano(entry.description),
               icon: entry.logo || "",
-              oficial: entry.oficial ? entry.oficial.org : "",
+              oficial: entry.oficial ? (entry.oficial.sigla || entry.oficial.org) : "",
+              oficialOrg: entry.oficial ? entry.oficial.org : "",
               cover: entry.hero_image && fs.existsSync(path.join(__dirname, entry.hero_image)) && fs.statSync(path.join(__dirname, entry.hero_image)).size > 0 ? thumb(entry.hero_image, "badgeHero") : ""
             };
             break;

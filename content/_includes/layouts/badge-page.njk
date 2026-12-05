@@ -154,7 +154,7 @@ collections.activities
   <div>
     <h1>{{ badge.name }}</h1>
     {% if badge.oficial %}
-      <span class="badge-tipo badge-tipo-oficial"><span class="material-symbols-outlined" aria-hidden="true">verified</span> Insignia oficial · {{ badge.oficial.org }}</span>
+      <span class="badge-tipo badge-tipo-oficial"><span class="material-symbols-outlined" aria-hidden="true">verified</span> Insignia {{ badge.oficial.sigla }}</span>
     {% else %}
       <span class="badge-tipo"><span class="material-symbols-outlined" aria-hidden="true">collections_bookmark</span> Colección</span>
     {% endif %}

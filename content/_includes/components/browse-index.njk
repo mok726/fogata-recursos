@@ -27,8 +27,8 @@
         </span>
 
         {% if card.oficial %}
-          <span class="idx-sello" title="Existe la insignia oficial ({{ card.oficial }})">
-            <span class="material-symbols-outlined" aria-hidden="true">verified</span> Insignia oficial
+          <span class="idx-sello" title="Existe una insignia de {{ card.oficialOrg }} para esta colección">
+            <span class="material-symbols-outlined" aria-hidden="true">verified</span> Insignia {{ card.oficial }}
           </span>
         {% endif %}
 
