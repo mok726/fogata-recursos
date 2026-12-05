@@ -243,8 +243,8 @@ collections.activities
         <div class="badge-oficial-block">
           <span class="material-symbols-outlined badge-oficial-icon" aria-hidden="true">verified</span>
           <div>
-            <h3>Existe la insignia oficial</h3>
-            <p>Esta colección corresponde a la insignia oficial <strong>«{{ badge.name }}»</strong> de <strong>{{ badge.oficial.org }}</strong> ({{ badge.oficial.programa }}). Fogata de Recursos no la entrega: acá están las actividades para trabajarla, y abajo, cómo se obtiene.</p>
+            <h3>Insignia {{ badge.oficial.sigla }}</h3>
+            <p>La insignia <strong>«{{ badge.name }}»</strong> la entrega <strong>{{ badge.oficial.org }}</strong> ({{ badge.oficial.programa }}), no Fogata de Recursos. Las actividades de esta colección sirven para trabajarla.</p>
             {% if badge.oficial.como %}
               <ul>
                 {% for paso in badge.oficial.como %}<li>{{ paso | textoRico | safe }}</li>{% endfor %}
