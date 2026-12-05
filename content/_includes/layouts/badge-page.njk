@@ -266,7 +266,7 @@ collections.activities
             </div>
 
             <h2>
-              {{ "Cómo se obtiene la insignia oficial" if badge.oficial else "Cómo usar esta colección" }}
+              {{ "Cómo se obtiene la insignia" if badge.oficial else "Cómo usar esta colección" }}
             </h2>
 
           </div>
@@ -412,7 +412,7 @@ collections.activities
     📘
   </span>
 
-  {{ "Guía de la insignia oficial" if badge.oficial else "Material de la colección" }}
+  {{ "Guía de la insignia" if badge.oficial else "Material de la colección" }}
 
 </h3>
     {% for doc in badge.documents %}
