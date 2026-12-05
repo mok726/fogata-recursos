@@ -126,6 +126,10 @@ Igual no me terminaba de gustar, y cuando los equipos de Manos Unidas y de Les S
 
 Fogata de Recursos no pretende ser una colección cerrada. Es una biblioteca viva que va a seguir sumando actividades, corrigiendo errores y mejorando su organización con el tiempo.
 
+Lo que ves publicado es solo una parte de lo que fui juntando. Cada actividad está en distinto grado de «lista»: hay que traducirla, adaptarla y pensarla para ver si es algo que haría con mis lobatos (y me cuesta más pensarla para las ramas en las que nunca participé). Al material más nuevo le doy prioridad, porque detrás hay alguien que decidió darme el visto bueno para compartirlo, y le pongo más empeño para que vea cómo imagino compartirlo. Por eso el material del archivo tarda más en salir.
+
+Si tenés algo para compartir, por favor pasámelo y lo agregamos: mi sueño es que el sitio sea un repositorio de todos, no algo que solo crea y mantiene Kotick. En [Colaborar](/colaborar/) te cuento cómo.
+
 Si llegaste hasta acá, gracias por acompañar este recorrido.
 
 </div>
