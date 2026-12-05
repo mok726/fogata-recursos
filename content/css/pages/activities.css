@@ -798,3 +798,5 @@ body:has(.acts) {
   .acts-modo-label { display: none; }
   .acts-modo button { padding: .3rem .6rem; font-size: .85rem; }
 }
+
+.idx-intro a { color: var(--fogata-fire-dark, #b0491a); text-decoration: underline; }
