@@ -152,3 +152,8 @@ publicadas. Aplicarlos al publicar:
   Desagüe Pluvial» y «Midiendo el Clima» en la serie «Estación meteorológica
   de patrulla» (pluviómetro, barómetro, termómetro, arco iris, tornado,
   anemómetro, veleta) y «Auditoría personal del agua» en la ecoauditoría.
+- Técnica Scout, sección K (pionerismo de Ropes and Poles, `tecnicascout-K16`…`K23`,
+  05/12/2026): al publicar esas fichas, agregar a la descripción de la sección K
+  «Además, balsas (de cartón y de dos tambores), un portal con reja levadiza,
+  un caballete con precintos, una pista de obstáculos para la Manada, un cubo de
+  tensegridad, el amarre trébol y un mástil colgante.»

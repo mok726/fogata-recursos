@@ -68,6 +68,8 @@ files: []
 references:
   - title: "Ropes and Poles, «Testing round lashings vs German round lashing» (2011)"
     url: "https://ropesandpoles.blogspot.com/2011/02/testing-round-lashings-german-round.html"
+  - title: "Ropes and Poles, «German Round Lashing» (2011)"
+    url: "https://ropesandpoles.blogspot.com/2011/02/german-round-lashing.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
 
