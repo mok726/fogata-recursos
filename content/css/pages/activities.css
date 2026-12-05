@@ -628,6 +628,30 @@ body:has(.acts) {
   color: var(--fogata-muted);
 }
 
+/* Sello «Insignia oficial» sobre la portada (colecciones que
+   corresponden a una insignia oficial: YUNGA, OMMS, AMGS). */
+.idx-card { position: relative; }
+
+.idx-sello {
+  position: absolute;
+  top: .6rem;
+  right: .6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .25rem .6rem .25rem .45rem;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: var(--fogata-forest);
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+
+.idx-sello .material-symbols-outlined { font-size: 1.05rem; }
+
 @media (max-width: 560px) {
   .idx-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -652,6 +676,8 @@ body:has(.acts) {
   .idx-body h2 { font-size: 1rem; }
   .idx-body p { font-size: .82rem; }
   .idx-count { font-size: .75rem; padding: .2rem .5rem; }
+  .idx-sello { top: .4rem; right: .4rem; font-size: .68rem; padding: .15rem .45rem .15rem .3rem; }
+  .idx-sello .material-symbols-outlined { font-size: .9rem; }
 
   /* Títulos largos ("Competencias") no entran a 2.6rem. */
   .acts-detail .acts-hero h1 { font-size: clamp(1.7rem, 8.5vw, 2.6rem); }

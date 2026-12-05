@@ -26,6 +26,12 @@
           {% endif %}
         </span>
 
+        {% if card.oficial %}
+          <span class="idx-sello" title="Existe la insignia oficial ({{ card.oficial }})">
+            <span class="material-symbols-outlined" aria-hidden="true">verified</span> Insignia oficial
+          </span>
+        {% endif %}
+
         <span class="idx-body">
           <h2>{{ card.title }}</h2>
           {% if card.text %}<p>{{ card.text }}</p>{% endif %}

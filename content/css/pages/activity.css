@@ -1266,3 +1266,22 @@ a.branch-name-link:focus-visible {
   color: #c75a1a;
   text-decoration: underline;
 }
+
+/* Colección que corresponde a una insignia oficial: tilde verde sobre el logo. */
+.badges-mini .badge-mini-oficial { position: relative; display: inline-block; }
+.badges-mini .badge-mini-oficial::after {
+  content: "verified";
+  font-family: "Material Symbols Outlined";
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--fogata-forest, #2f5d3a);
+  color: #fff;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+  border: 2px solid #fff;
+}

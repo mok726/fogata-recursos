@@ -129,7 +129,7 @@
       {% if d.activity_badges or d.sdgs %}
       <div class="pf-caja">
         {% if d.activity_badges %}
-        <h2 class="pf-caja-tit">Insignias</h2>
+        <h2 class="pf-caja-tit">Colecciones</h2>
         <div class="icon-grid">
           {% for rawBadge in d.activity_badges %}
           {% set badgeId = rawBadge.id if rawBadge.id else (rawBadge | slugify) %}

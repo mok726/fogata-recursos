@@ -7,7 +7,7 @@ pagination:
 permalink: "/badges/{{ badge.id }}/"
 
 eleventyComputed:
-  title: "Insignia {{ badge.name }}"
+  title: "{{ 'Insignia' if badge.oficial else 'Colección' }} {{ badge.name }}"
   description: "{{ badge.description | textoPlano }}"
 
 layout: layouts/badge-page.njk

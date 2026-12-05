@@ -888,3 +888,35 @@
   text-decoration: underline;
   font-weight: 600;
 }
+
+/* Tipo de colección bajo el título: «Insignia oficial · ORG» o «Colección». */
+.badge-tipo {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  margin-top: .35rem;
+  padding: .2rem .7rem .2rem .5rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,.85);
+  color: var(--fogata-ink, #333);
+  font-size: .85rem;
+  font-weight: 700;
+}
+.badge-tipo .material-symbols-outlined { font-size: 1.1rem; }
+.badge-tipo-oficial { background: var(--fogata-forest, #2f5d3a); color: #fff; }
+
+/* Bloque «Existe la insignia oficial». */
+.badge-oficial-block {
+  display: flex;
+  gap: 1rem;
+  margin: 1.2rem 0;
+  padding: 1rem 1.2rem;
+  border: 2px solid var(--fogata-forest, #2f5d3a);
+  border-radius: 14px;
+  background: #f1f6ef;
+}
+.badge-oficial-icon { font-size: 2.2rem; color: var(--fogata-forest, #2f5d3a); }
+.badge-oficial-block h3 { margin: 0 0 .4rem; }
+.badge-oficial-block p { margin: .3rem 0; }
+.badge-oficial-block ul { margin: .4rem 0 .4rem 1.1rem; }
+.badge-oficial-block a .material-symbols-outlined { font-size: 1rem; vertical-align: -2px; }

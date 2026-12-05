@@ -1,15 +1,15 @@
 ---
 layout: layouts/base.njk
-title: Insignias
-description: "Insignias de desafío y especialidades, con sus actividades."
+title: Colecciones
+description: "Colecciones de actividades. Algunas corresponden a insignias oficiales (YUNGA, OMMS, AMGS)."
 styles:
   - /css/pages/activities.css
 fonts:
   - https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Roboto+Slab:wght@600;800&display=swap
 ---
 {% set heroKicker = "Explorar por" %}
-{% set heroTitle = "Insignias" %}
-{% set heroText = "Insignias de desafío y especialidades, con sus actividades." %}
+{% set heroTitle = "Colecciones" %}
+{% set heroText = "Actividades agrupadas por tema o por fuente. Las que llevan el sello «Insignia oficial» corresponden a una insignia que existe de verdad: en su página explico cómo se obtiene." %}
 {% set cards = badges | indexCards("badge", collections.activitiesSorted, ageGroups, badges) %}
 {% set symbol = "military_tech" %}
 {% include "components/browse-index.njk" %}
