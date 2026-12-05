@@ -80,7 +80,7 @@ window.addEventListener("DOMContentLoaded", () => {
                         <div class="feedback-context-text">
 
                             <strong>
-                                Estás enviando comentarios sobre esta insignia
+                                Estás enviando comentarios sobre esta colección
                             </strong>
 
                             <div>

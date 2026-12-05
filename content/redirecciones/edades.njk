@@ -1,0 +1,13 @@
+---
+# Direcciones viejas de cada rama: /edades/<id>/ → /ramas/<id>/.
+pagination:
+  data: ageGroups
+  size: 1
+  alias: age
+permalink: "/edades/{{ age.id }}/"
+layout: null
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  destino: "/ramas/{{ age.id }}/"
+---
+{% include "components/redireccion.njk" %}

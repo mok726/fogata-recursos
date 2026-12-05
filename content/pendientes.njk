@@ -140,7 +140,7 @@ styles:
               <a href="{{ it.url | url }}">{{ it.url }}</a>
               → <code>{{ it.file }}</code>
             {% elif g.kind == "badge" %}
-              <a href="{{ ('/badges/' + it.id + '/') | url }}">{{ it.name }}</a>
+              <a href="{{ ('/colecciones/' + it.id + '/') | url }}">{{ it.name }}</a>
               <span class="pend-tag warn">{{ it.what }}</span>
               {% if it.file %}<code>{{ it.file }}</code>{% endif %}
             {% elif g.kind == "dup" %}

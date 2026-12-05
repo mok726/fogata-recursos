@@ -16,7 +16,7 @@ Actualmente el sitio contiene cientos de actividades clasificadas por:
 
 - Grupos etarios
 - Objetivos de Desarrollo Sostenible (ODS)
-- Insignias
+- Colecciones (algunas con insignia de YUNGA, OMMS o AMGS)
 - Competencias
 - Valores Scout
 - Método Scout

@@ -23,10 +23,10 @@
        <span class="activity-marker activity-marker-original" title="Actividad propia"><span class="material-symbols-outlined" role="img" aria-label="Actividad propia">star</span></span>
     {% endif %}
     {% if isRequired %}
-       <span class="activity-marker activity-marker-required" title="Actividad mandatoria"><span class="material-symbols-outlined" role="img" aria-label="Actividad mandatoria">priority_high</span></span>
+       <span class="activity-marker activity-marker-required" title="Actividad obligatoria para la insignia"><span class="material-symbols-outlined" role="img" aria-label="Actividad obligatoria para la insignia">priority_high</span></span>
     {% endif %}
     {% if isComplementary %}
-       <span class="activity-marker activity-marker-complementary" title="Actividad complementaria"><span class="material-symbols-outlined" role="img" aria-label="Actividad complementaria">add</span></span>
+       <span class="activity-marker activity-marker-complementary" title="Actividad de otra colección"><span class="material-symbols-outlined" role="img" aria-label="Actividad de otra colección">add</span></span>
     {% endif %}
 
         {% if item.main_type %}
@@ -100,7 +100,7 @@
 
 	    	  {% if enabled %}
 		     <a
-		       href="{{ ('/edades/' + age.id + '/') | url }}">
+		       href="{{ ('/ramas/' + age.id + '/') | url }}">
 		       <img
 		          class="hero-branch-icon" loading="lazy" decoding="async"
 			  src="{{ ('/imagenes/ramas/' + age.icon) | thumb("rama") | url }}"
@@ -206,7 +206,7 @@
 
               {% set badgeInfo = badgeId | badgeById(badges) %}
 
-              <a href="{{ (badgeId | badgeHref(badges)) | url }}">
+              <a href="{{ (badgeId | badgeHref(badges)) | url }}"{% if badgeInfo and badgeInfo.oficial %} class="con-insignia" title="{{ badgeName }} (insignia {{ badgeInfo.oficial.sigla }})"{% endif %}>
                 <img
                   class="badge-icon" loading="lazy" decoding="async"
                   src="{{ (badgeId | badgeLogo(badges)) | url }}"

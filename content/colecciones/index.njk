@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+title: Colecciones
+description: "Colecciones de actividades. Algunas corresponden a insignias oficiales (YUNGA, OMMS, AMGS)."
+styles:
+  - /css/pages/activities.css
+fonts:
+  - https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Roboto+Slab:wght@600;800&display=swap
+---
+{% set heroKicker = "Explorar por" %}
+{% set heroTitle = "Colecciones" %}
+{% set heroText = "Actividades agrupadas por tema o por fuente. Las que llevan el sello «Insignia YUNGA», «Insignia OMMS» o «Insignia AMGS» tienen una insignia que entrega esa organización: en su página explico cómo se obtiene." %}
+{% set cards = badges | indexCards("badge", collections.activitiesSorted, ageGroups, badges) %}
+{% set symbol = "military_tech" %}
+{% set indexIntro %}
+<p>Las colecciones son mi forma de agrupar las actividades en lo que espero sea un orden lógico: por tema o por la fuente de donde salen. Algunas permiten conseguir una insignia que entrega otra organización (YUNGA, OMMS o AMGS) y llevan su sello; en su página explico cómo se obtiene. Las demás son solo colecciones: no hay actividades obligatorias, se elige libremente. <a href="{{ '/historia-del-proyecto/' | url }}#de-insignias-a-colecciones">Por qué antes se llamaban «insignias»</a>.</p>
+{% endset %}
+{% include "components/browse-index.njk" %}

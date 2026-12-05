@@ -74,7 +74,7 @@ styles:
   {% set badge = {
     id: badge.id,
     name: badge.id | smartTitle,
-    description: "Insignia detectada automáticamente desde actividades.",
+    description: "Colección detectada automáticamente desde actividades.",
     summary: null,
     logo: null,
     generic: true,
@@ -111,8 +111,8 @@ collections.activities
 <section class="badge-hero">
 <a
   class="badge-hero-nav badge-hero-prev"
-  href="{{ ('/badges/' + previousBadge.id + '/') | url }}"
-  aria-label="Insignia anterior">
+  href="{{ ('/colecciones/' + previousBadge.id + '/') | url }}"
+  aria-label="Colección anterior">
 
   <span class="material-symbols-outlined" aria-hidden="true">
     chevron_left
@@ -122,8 +122,8 @@ collections.activities
 
 <a
   class="badge-hero-nav badge-hero-next"
-  href="{{ ('/badges/' + nextBadge.id + '/') | url }}"
-  aria-label="Siguiente insignia">
+  href="{{ ('/colecciones/' + nextBadge.id + '/') | url }}"
+  aria-label="Siguiente colección">
 
   <span class="material-symbols-outlined" aria-hidden="true">
     chevron_right
@@ -151,7 +151,14 @@ collections.activities
       alt="{{ badge.name }}">
   {% endif %}
 
-  <h1>{{ badge.name }}</h1>
+  <div>
+    <h1>{{ badge.name }}</h1>
+    {% if badge.oficial %}
+      <span class="badge-tipo badge-tipo-oficial"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span> Insignia {{ badge.oficial.sigla }}</span>
+    {% else %}
+      <span class="badge-tipo"><span class="material-symbols-outlined" aria-hidden="true">collections_bookmark</span> Colección</span>
+    {% endif %}
+  </div>
 
 </div>
     {% if badge.description %}
@@ -218,23 +225,29 @@ collections.activities
           <div class="badge-summary-content">
 
             <h3>
-              Sobre esta insignia
+              Sobre esta colección
             </h3>
 
             <div class="badge-summary-text">
               {{ badge.summary | textoRico | safe }}
             </div>
 
-            {% if badge.yunga_url %}
-              <p class="badge-yunga-link">
-                <a href="{{ badge.yunga_url }}" target="_blank" rel="noopener">Ver esta insignia en el sitio de YUNGA <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
-              </p>
-            {% endif %}
 
           </div>
 
         </div>
 
+      {% endif %}
+
+      {% if badge.oficial %}
+        <div class="badge-oficial-block">
+          <span class="material-symbols-outlined badge-oficial-icon" aria-hidden="true">workspace_premium</span>
+          <div>
+            <h3>Insignia {{ badge.oficial.sigla }}</h3>
+            <p>La insignia <strong>«{{ badge.name }}»</strong> la entrega <strong>{{ badge.oficial.org }}</strong>. Fogata de Recursos solo comparte las actividades y difunde la insignia, para que sea más fácil elegir y encontrar qué hacer. Cómo conseguirla se detalla más abajo.</p>
+            <p><a href="{{ badge.oficial.url }}" target="_blank" rel="noopener">Página oficial de la insignia <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a></p>
+          </div>
+        </div>
       {% endif %}
 
       <hr class="badge-intro-divider">
@@ -248,11 +261,16 @@ collections.activities
             </div>
 
             <h2>
-              Cómo obtener esta insignia
+              {{ "Cómo se obtiene la insignia" if badge.oficial else "Cómo usar esta colección" }}
             </h2>
 
           </div>
-           {% if badge.requirements.summary %}
+           {% if not badge.oficial %}
+             <div class="badge-requirements-summary">
+               <p>Esta es una colección: no tiene una insignia oficial asociada, así que no hay actividades obligatorias. Elegí libremente, jueguen y experimenten.</p>
+             </div>
+           {% endif %}
+           {% if badge.requirements.summary and (badge.oficial or not (badge.requirements.summary | string).startsWith("No hay actividades obligatorias")) %}
 
              <div class="badge-requirements-summary">
                {{ badge.requirements.summary | textoRico | safe }}
@@ -278,6 +296,14 @@ collections.activities
 
                   </div>
 
+                {% endfor %}
+
+                {# Pasos propios del programa oficial (OMMS, AMGS). #}
+                {% for paso in (badge.oficial.como if badge.oficial and badge.oficial.como else []) %}
+                  <div class="badge-rule">
+                    <div class="badge-rule-icon">✓</div>
+                    <div class="badge-rule-text">{{ paso | textoRico | safe }}</div>
+                  </div>
                 {% endfor %}
 
                 {# Insignias YUNGA ya publicadas: cómo pedir la insignia al terminar. #}
@@ -394,7 +420,7 @@ collections.activities
     📘
   </span>
 
-  Guía de la insignia
+  {{ "Guía de la insignia" if badge.oficial else "Material de la colección" }}
 
 </h3>
     {% for doc in badge.documents %}
@@ -475,11 +501,11 @@ collections.activities
     <div class="activities-intro-content">
 
       <h2>
-        Actividades de la insignia
+        Actividades de la colección
       </h2>
 
       <p>
-        Explora las actividades organizadas por sección temática y encuentra propuestas para trabajar cada aspecto de la insignia.
+        Explora las actividades organizadas por sección temática y encuentra propuestas para trabajar cada aspecto {{ "de la insignia" if badge.oficial else "del tema" }}.
       </p>
 
 
@@ -541,7 +567,7 @@ collections.activities
                 </span>
 
                 <span class="title">
-                  Actividades Complementarias
+                  De otras colecciones
                 </span>
 
                 <span class="count">
@@ -712,7 +738,7 @@ collections.activities
 
 <p>
 
-Actividades asociadas a esta insignia pero con una sección inexistente o mal definida.
+Actividades asociadas a esta colección pero con una sección inexistente o mal definida.
 
 </p>
 
@@ -752,12 +778,12 @@ Actividades asociadas a esta insignia pero con una sección inexistente o mal de
 
 
 <h2>
-Actividades complementarias
+Actividades de otras colecciones
 </h2>
 
 <p>
-La mayori ad elas insignias aceptan que el educador introduzca una actividad opcional distinta, de manera de adecuar el proceso a las necesidades del grupo.
-En esta seccion se listan actividades que se consideran relacionadas con la temática de la insignia pero que no forman parte de la misma.
+Actividades que pertenecen a otras colecciones pero que también trabajan este tema.
+{% if badge.oficial %}No forman parte del programa oficial de la insignia, aunque la mayoría de las insignias aceptan que el educador sume una actividad distinta para adaptar el recorrido al grupo.{% endif %}
 </p>
 
 <div class="grid">
@@ -787,18 +813,18 @@ En esta seccion se listan actividades que se consideran relacionadas con la tem�
 </section>
 
 
-<!-- Navegacion entre insignias -->
+<!-- Navegacion entre colecciones -->
 
 <section class="badge-navigation">
 
   <a
     class="badge-nav-card previous"
-    href="{{ ('/badges/' + previousBadge.id + '/') | url }}">
+    href="{{ ('/colecciones/' + previousBadge.id + '/') | url }}">
 
     ←
     <div>
 
-      <small>Insignia anterior</small>
+      <small>Colección anterior</small>
 
       <strong>{{ previousBadge.name }}</strong>
 
@@ -808,11 +834,11 @@ En esta seccion se listan actividades que se consideran relacionadas con la tem�
 
   <a
     class="badge-nav-card next"
-    href="{{ ('/badges/' + nextBadge.id + '/') | url }}"  >
+    href="{{ ('/colecciones/' + nextBadge.id + '/') | url }}"  >
 
     <div>
 
-      <small>Siguiente insignia</small>
+      <small>Siguiente colección</small>
 
       <strong>{{ nextBadge.name }}</strong>
 

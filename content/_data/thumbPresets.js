@@ -14,7 +14,7 @@ module.exports = {
     quality: 70
   },
 
-  // Hero de cada insignia como portada en /badges/.
+  // Hero de cada insignia como portada en /colecciones/.
   badgeHero: {
     dir: "imagenes/insignias",
     files: require("./badges.js")()
@@ -34,7 +34,7 @@ module.exports = {
     quality: 70
   },
 
-  // Íconos de rama (36px en tarjetas, más grandes en /edades/).
+  // Íconos de rama (36px en tarjetas, más grandes en /ramas/).
   rama: {
     dir: "imagenes/ramas",
     width: 256,

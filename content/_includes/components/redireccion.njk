@@ -1,0 +1,15 @@
+{# Página que solo redirige (GitHub Pages no tiene redirecciones de
+   servidor). Espera `destino`: ruta nueva del sitio, ej. "/ramas/". #}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Esta página se mudó</title>
+  <link rel="canonical" href="{{ site.url }}{{ destino | url }}">
+  <meta http-equiv="refresh" content="0; url={{ destino | url }}">
+  <script>location.replace({{ (destino | url) | dump | safe }} + location.search + location.hash);</script>
+</head>
+<body>
+  <p>Esta página se mudó a <a href="{{ destino | url }}">{{ site.url }}{{ destino | url }}</a>.</p>
+</body>
+</html>

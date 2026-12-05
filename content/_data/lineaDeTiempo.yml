@@ -63,7 +63,7 @@
   titulo: "Primeras actividades propias"
   texto: "Para que la Manada complete Campeones de la Naturaleza y Plastic Tide Turners creo o adapto mis primeros talleres: La Basura en Su Lugar, Tejido de Papel y de Plástico, Botella de Amor, Huerta de Botella, Macetas y Germinadoras, Leños Ecológicos y Papel Ecológico."
   tipo: inicio
-  enlace: "/badges/general/"
+  enlace: "/colecciones/general/"
 
 - fecha: "2023-10"
   titulo: "Tres programas completos"
@@ -190,3 +190,9 @@
   tipo: sitio
   enlace: "/mi-mochila/"
 
+
+- fecha: "2026-12-05"
+  titulo: "Las insignias pasan a ser colecciones"
+  texto: "Lo que llamaba «insignias» pasan a ser colecciones: una forma de agrupar las actividades por tema o por fuente. Las que permiten conseguir una insignia de YUNGA, OMMS o AMGS llevan su sello."
+  tipo: sitio
+  enlace: "/historia-del-proyecto/#de-insignias-a-colecciones"

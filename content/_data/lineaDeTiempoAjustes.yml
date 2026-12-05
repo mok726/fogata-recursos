@@ -55,7 +55,7 @@ colecciones:
 # Notas de las pseudo insignias: la primera, por fecha, lleva el primer
 # texto; las siguientes van rotando los demás.
 nota_colecciones:
-  - "No es una insignia oficial: es una pseudo insignia que armé para ordenar y que no quede todo en Generales."
-  - "Otra pseudo insignia, para mantener el orden."
-  - "Pseudo insignia, como las anteriores."
-  - "También es una pseudo insignia."
+  - "No es una insignia: es una colección que armé para ordenar y que no quede todo en Generales."
+  - "Otra colección, para mantener el orden."
+  - "Una colección más, como las anteriores."
+  - "También es una colección."

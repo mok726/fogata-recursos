@@ -17,8 +17,10 @@
 
   var SECCIONES = {
     activities: "Actividades",
-    badges: "Insignias",
-    edades: "Edades",
+    colecciones: "Colecciones",
+    badges: "Colecciones",
+    ramas: document.documentElement.getAttribute("data-modo") === "docente" ? "Edades" : "Ramas",
+    edades: "Ramas",
     ods: "ODS",
     habilidades: "Habilidades",
     valoresScout: "Valores Scout",

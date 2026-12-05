@@ -30,7 +30,8 @@
         <div class="home-daily-insignias">
         {% for rawBadge in (item.activity_badges or []).slice(0, 3) %}
           {% set badgeId = rawBadge.id if rawBadge.id else (rawBadge | slugify) %}
-          <a href="{{ (badgeId | badgeHref(badges)) | url }}">
+          {% set badgeInfoDia = badgeId | badgeById(badges) %}
+          <a href="{{ (badgeId | badgeHref(badges)) | url }}"{% if badgeInfoDia and badgeInfoDia.oficial %} class="con-insignia"{% endif %}>
             <img class="badge-icon" loading="lazy" decoding="async"
               src="{{ (badgeId | badgeLogo(badges)) | url }}"
               alt="Insignia" title="{{ rawBadge.name if rawBadge.name else (rawBadge | smartTitle) }}">

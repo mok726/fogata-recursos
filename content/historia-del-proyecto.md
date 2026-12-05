@@ -110,9 +110,25 @@ Al publicar también llegó la toma de conciencia: no todas las actividades eran
 
 Dejé de publicar las actividades no autorizadas y me enfoqué en las muchas que son de dominio público o tienen licencias permisivas. Las que requieren permiso quedan en espera hasta que llegue la respuesta.
 
+<a id="de-insignias-a-colecciones"></a>
+
+## De insignias a colecciones
+
+Las colecciones son una forma de agrupar las actividades en lo que espero sea un orden lógico. Ese orden fueron las insignias mucho antes de que existiera el sitio: ya cuando trabajaba con mis planillas CSV las agrupaba así, porque las primeras actividades que adapté estaban basadas en las insignias de desafío de YUNGA y de la OMMS.
+
+Cuando empecé a crear mis propias actividades, o a adoptar las que hacían otros educadores, necesité algo para agruparlas, y así nació la «insignia» General: básicamente, un rejunte de todo lo que no pertenecía a algo oficial.
+
+Al sumar los libros de Baden-Powell, y después material publicado por otras organizaciones, forcé el concepto y fui creando «insignias» que no lo eran, cada una con un cartelito avisando que no era una insignia oficial. No era muy prolijo pero, como dice el dicho, cuando lo único que tenés es un martillo, todos los tornillos son clavos.
+
+Igual no me terminaba de gustar, y cuando los equipos de Manos Unidas y de Les Scouts me dieron permiso para usar su material, decidí que tenía que encontrar una forma mejor de decir qué son. Así se convirtieron en **colecciones**, que refleja mejor el concepto. Las colecciones que permiten conseguir una insignia se identifican con el sello de quien la entrega (YUNGA, OMMS o AMGS), y en su página explico cómo obtenerla.
+
 ## Una biblioteca en construcción
 
 Fogata de Recursos no pretende ser una colección cerrada. Es una biblioteca viva que va a seguir sumando actividades, corrigiendo errores y mejorando su organización con el tiempo.
+
+Lo que ves publicado es solo una parte de lo que fui juntando. Cada actividad está en distinto grado de «lista»: hay que traducirla, adaptarla y pensarla para ver si es algo que haría con mis lobatos (y me cuesta más pensarla para las ramas en las que nunca participé). Al material más nuevo le doy prioridad, porque detrás hay alguien que decidió darme el visto bueno para compartirlo, y le pongo más empeño para que vea cómo imagino compartirlo. Por eso el material del archivo tarda más en salir.
+
+Si tenés algo para compartir, por favor pasámelo y lo agregamos: mi sueño es que el sitio sea un repositorio de todos, no algo que solo crea y mantiene Kotick. En [Colaborar](/colaborar/) te cuento cómo.
 
 Si llegaste hasta acá, gracias por acompañar este recorrido.
 

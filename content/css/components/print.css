@@ -548,3 +548,23 @@ html[data-modo="docente"] [data-modo-scout] {
     color: var(--pf-gris);
     font-size: 8pt;
 }
+
+
+/* Logo de una colección con insignia oficial (YUNGA, OMMS, AMGS):
+   medallita en la esquina, proporcional al logo. Es un SVG en línea
+   (no depende de fuentes), así que sale igual en pantalla e impresión. */
+.con-insignia { position: relative; display: inline-block; line-height: 0; }
+.con-insignia::after {
+  content: "";
+  position: absolute;
+  right: -8%;
+  bottom: -8%;
+  width: 40%;
+  max-width: 26px;
+  min-width: 13px;
+  aspect-ratio: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7.5 13 4.5 22l3.6-1.6L10 23.6 12.4 15z' fill='%23c0392b' stroke='white' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cpath d='M16.5 13l3 9-3.6-1.6L14 23.6 11.6 15z' fill='%23c0392b' stroke='white' stroke-width='1.2' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='9.5' r='8' fill='%23e0a526' stroke='white' stroke-width='1.6'/%3E%3Cpath d='M12 5.2l1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z' fill='white'/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  pointer-events: none;
+}

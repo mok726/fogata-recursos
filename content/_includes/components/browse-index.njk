@@ -26,6 +26,12 @@
           {% endif %}
         </span>
 
+        {% if card.oficial %}
+          <span class="idx-sello" title="Existe una insignia de {{ card.oficialOrg }} para esta colección">
+            <span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span> Insignia {{ card.oficial }}
+          </span>
+        {% endif %}
+
         <span class="idx-body">
           <h2>{{ card.title }}</h2>
           {% if card.text %}<p>{{ card.text }}</p>{% endif %}

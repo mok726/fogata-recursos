@@ -84,7 +84,7 @@
 
 			   	{% if enabled %}
 				   <a
-		                     href="{{ ('/edades/' + age.id + '/') | url }}">
+		                     href="{{ ('/ramas/' + age.id + '/') | url }}">
 		            		<img
 		                  	  class="hero-branch-icon" loading="lazy" decoding="async"
 			                  src="{{ ('/imagenes/ramas/' + age.icon) | thumb("rama") | url }}"
@@ -191,7 +191,7 @@
 
     {% set badgeInfo = badgeId | badgeById(badges) %}
 
-    <a href="{{ ('/badges/' + badgeId + '/') | url }}">
+    <a href="{{ ('/colecciones/' + badgeId + '/') | url }}">
       <img
         class="badge-icon"
         src="{{
