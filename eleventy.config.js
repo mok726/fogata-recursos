@@ -1028,7 +1028,7 @@ eleventyConfig.addFilter("taxonomyHref", function(name, list, base) {
 
 eleventyConfig.addFilter("badgeHref", function(badgeId, badges) {
   const info = resolveBadge(badgeId, badges);
-  return "/badges/" + (info ? info.id : "general") + "/";
+  return "/colecciones/" + (info ? info.id : "general") + "/";
 });
 
 eleventyConfig.addFilter(
@@ -1710,7 +1710,7 @@ else {
 
 
 
-  // Tarjetas de los índices (/badges/, /ods/, /edades/,
+  // Tarjetas de los índices (/colecciones/, /ods/, /ramas/,
   // /habilidades/, /valoresScout/, /metodoScout/, /activityType/)
   // para components/browse-index.njk: url, título, texto, ícono,
   // cantidad de actividades (con el mismo criterio que la página
@@ -1758,7 +1758,7 @@ else {
           case "badge":
             matched = badgeActivities(entry);
             card = {
-              url: "/badges/" + entry.id + "/",
+              url: "/colecciones/" + entry.id + "/",
               title: entry.name,
               text: textoPlano(entry.description),
               icon: entry.logo || "",
@@ -1780,7 +1780,7 @@ else {
           case "age":
             matched = activitiesFor(activities, "age", entry.id, ageGroups);
             card = {
-              url: "/edades/" + entry.id + "/",
+              url: "/ramas/" + entry.id + "/",
               title: entry.name,
               text: entry.agefrom ? "De " + entry.agefrom + " a " + entry.ageto + " años" : "",
               icon: entry.icon ? thumb("/imagenes/ramas/" + entry.icon, "rama") : "",
@@ -1803,7 +1803,7 @@ else {
 
         // Portada: hero_image de la entrada (insignias), o
         // imagenes/heroes/<sección>-<id>.png|jpg|webp si existe
-        // (ej. ods-13.png, edades-manada.jpg), o el hero por defecto.
+        // (ej. ods-13.png, ramas-manada.jpg), o el hero por defecto.
         return {
           ...card,
           count: matched.length,

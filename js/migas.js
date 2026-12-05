@@ -17,7 +17,9 @@
 
   var SECCIONES = {
     activities: "Actividades",
+    colecciones: "Colecciones",
     badges: "Colecciones",
+    ramas: "Edades",
     edades: "Edades",
     ods: "ODS",
     habilidades: "Habilidades",

@@ -1,0 +1,13 @@
+---
+# Direcciones viejas de cada colección: /badges/<id>/ → /colecciones/<id>/.
+pagination:
+  data: badges
+  size: 1
+  alias: badge
+permalink: "/badges/{{ badge.id }}/"
+layout: null
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  destino: "/colecciones/{{ badge.id }}/"
+---
+{% include "components/redireccion.njk" %}

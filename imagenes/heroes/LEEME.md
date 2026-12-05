@@ -5,7 +5,7 @@ Si existe `<sección>-<id>.png` (o `.jpg`, `.webp`), la card del
 (`imagenes/actividades/activity-card.png`). Ejemplos:
 
 - `ods-13.png` → ODS 13 en /ods/
-- `edades-manada.png` → Manada en /edades/
+- `ramas-manada.png` → Manada en /ramas/
 - `habilidades-liderazgo.png` → /habilidades/liderazgo/
 - `valoresscout-hermandad-y-fraternidad.jpg`, `metodoscout-marco-simbolico.png`,
   `activitytype-juego.png`

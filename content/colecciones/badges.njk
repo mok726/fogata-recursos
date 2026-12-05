@@ -4,7 +4,7 @@ pagination:
   size: 1
   alias: badge
 
-permalink: "/badges/{{ badge.id }}/"
+permalink: "/colecciones/{{ badge.id }}/"
 
 eleventyComputed:
   title: "{{ 'Insignia' if badge.oficial else 'Colección' }} {{ badge.name }}"
