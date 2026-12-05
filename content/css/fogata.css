@@ -249,3 +249,8 @@ html[data-modo="docente"] .modo-aviso p { margin: 0 0 .5rem; color: var(--fogata
   print-color-adjust: exact;
   pointer-events: none;
 }
+
+/* Textos que cambian con la vista: «Ramas» (scout y todas) / «Edades» (docente). */
+.txt-docente { display: none; }
+html[data-modo="docente"] .txt-docente { display: inline; }
+html[data-modo="docente"] .txt-no-docente { display: none; }
