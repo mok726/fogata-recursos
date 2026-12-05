@@ -88,7 +88,7 @@ activity_type:
   - "Juego"
   - "Reflexión"
 category:
-  - "Confianza"
+  - "Convivencia"
   - "Trabajo en equipo"
 skills:
   - "Comunicación"

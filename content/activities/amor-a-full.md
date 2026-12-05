@@ -88,7 +88,7 @@ activity_type:
   - "Debate / Diálogo"
   - "Reflexión"
 category:
-  - "Afectividad"
+  - "Autoestima"
   - "Valores"
 skills:
   - "Empatía"

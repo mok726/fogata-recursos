@@ -89,7 +89,7 @@ activity_type:
   - "Reflexión"
 category:
   - "Espiritualidad"
-  - "Vida en campamento"
+  - "Campamento"
 skills:
   - "Pensamiento crítico"
   - "Comunicación"

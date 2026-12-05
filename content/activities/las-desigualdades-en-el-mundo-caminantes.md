@@ -93,7 +93,7 @@ activity_type:
   - "Reflexión"
 category:
   - "Paz y desarrollo"
-  - "Conciencia social"
+  - "Igualdad e integración"
 skills:
   - "Pensamiento crítico"
   - "Conciencia social"
