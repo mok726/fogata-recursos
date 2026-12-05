@@ -114,7 +114,7 @@ Dejé de publicar las actividades no autorizadas y me enfoqué en las muchas que
 
 ## De insignias a colecciones
 
-Las colecciones son una forma de agrupar las actividades en lo que espero sea un orden lógico. Al principio ese orden eran las insignias, porque las primeras actividades que subí estaban basadas en las insignias de desafío de YUNGA y de la OMMS.
+Las colecciones son una forma de agrupar las actividades en lo que espero sea un orden lógico. Ese orden fueron las insignias mucho antes de que existiera el sitio: ya cuando trabajaba con mis planillas CSV las agrupaba así, porque las primeras actividades que adapté estaban basadas en las insignias de desafío de YUNGA y de la OMMS.
 
 Cuando empecé a crear mis propias actividades, o a adoptar las que hacían otros educadores, necesité algo para agruparlas, y así nació la «insignia» General: básicamente, un rejunte de todo lo que no pertenecía a algo oficial.
 
