@@ -3470,9 +3470,9 @@ sections: {
   id: "desenchufada",
   name: "Computación Desenchufada",
   description:
-    "Descubrir cómo piensan las computadoras sin usar ninguna: números binarios, imágenes, errores, programación, búsqueda y ordenamiento, jugando con cartas, tiza y el cuerpo.",
+    "Descubrir cómo piensan las computadoras sin usar ninguna: números binarios, imágenes, errores, programación, búsqueda y ordenamiento, redes y diseño, jugando con cartas, tiza y el cuerpo.",
   summary:
-    "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Las actividades están adaptadas de **CS Unplugged**, un proyecto del *Computer Science Education Research Group* de la *Universidad de Canterbury* (Nueva Zelanda) que enseña las ideas de la informática sin computadoras. \n\n<p>No hace falta saber de computación: alcanza con cartas, papel cuadriculado, tiza y ganas de jugar. Sirven para trabajar el ODS 9 (industria, innovación e infraestructura) y para que los chicos entiendan la tecnología que usan todos los días.",
+    "**No es una insignia oficial**, sino una colección de Fogata de Recursos. \n\n<p>Las actividades están adaptadas de **CS Unplugged**, un proyecto del *Computer Science Education Research Group* de la *Universidad de Canterbury* (Nueva Zelanda) que enseña las ideas de la informática sin computadoras, tanto de su sitio actual como de su colección clásica (Classic CS Unplugged). \n\n<p>No hace falta saber de computación: alcanza con cartas, papel cuadriculado, tiza y ganas de jugar. Sirven para trabajar el ODS 9 (industria, innovación e infraestructura) y para que los chicos entiendan la tecnología que usan todos los días.",
   logo: "/imagenes/insignias/desenchufada.png",
   hero_image: "/imagenes/insignias/desenchufada-hero.png",
   hero_prompt: "Scouts aged 8 to 14 in a bright scout hall playing with large cards showing dot patterns and walking along chalk lines drawn on the floor, a grid of black and white squares on a poster, no computers anywhere, cheerful daylight.",
@@ -3480,12 +3480,16 @@ sections: {
     {
       name: "CS Unplugged – Computer Science Education Research Group, Universidad de Canterbury (CC BY-SA 4.0)",
       url: "https://www.csunplugged.org/es/topics/"
+    },
+    {
+      name: "Classic CS Unplugged – Tim Bell, Ian H. Witten y Mike Fellows, Universidad de Canterbury (CC BY-NC-SA 4.0)",
+      url: "https://classic.csunplugged.org/activities/"
     }
   ],
   license: {
-    type: "CC BY-SA 4.0",
+    type: "CC BY-SA 4.0 y CC BY-NC-SA 4.0",
     url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
-    note: "Las lecciones de CS Unplugged se publican con CC BY-SA 4.0. Las fichas están redactadas de nuevo y adaptadas por Fogata de Recursos, y se comparten con la misma licencia. No incluyen el texto original."
+    note: "Las lecciones del sitio actual de CS Unplugged se publican con CC BY-SA 4.0; esas fichas están redactadas de nuevo por Fogata de Recursos y se comparten con la misma licencia. Las actividades de Classic CS Unplugged (secciones E a G y algunas de A, C y D) se publican con CC BY-NC-SA 4.0; esas fichas son traducciones adaptadas y se comparten con esa licencia. Cada ficha indica la suya."
   },
   attribution: {
     organization: "CS Unplugged (Universidad de Canterbury) y Fogata de Recursos",
@@ -3514,7 +3518,19 @@ sections: {
     },
     D: {
       title: "Buscar y Ordenar",
-      description: "Búsqueda binaria, árboles de búsqueda y redes de ordenamiento."
+      description: "Búsqueda binaria, árboles de búsqueda, redes de ordenamiento y métodos para ordenar."
+    },
+    E: {
+      title: "Redes",
+      description: "Conectar casas al menor costo, evitar que todo se trabe y mandar mensajes que lleguen completos."
+    },
+    F: {
+      title: "Problemas Muy Difíciles",
+      description: "Acertijos fáciles de explicar que hasta las computadoras tardan años en resolver."
+    },
+    G: {
+      title: "Personas y Computadoras",
+      description: "Diseñar cosas fáciles de usar y preguntarse si una computadora puede pensar."
     }
   }
 },
