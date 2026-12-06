@@ -22,11 +22,50 @@ styles:
     Página interna: no figura en el menú, el sitemap ni la búsqueda.
   </p>
 
+  {# Cola de la publicación semanal: qué sale cada lunes, en orden.
+     Sale de lib/cola-publicacion.js, igual que la tarea de los lunes. #}
+  {% set cola = collections.colaPublicacion[0] %}
+  <section id="cola" class="pend-group">
+    <details>
+      <summary>
+        <h2>Próximas a publicarse <span class="pend-count{% if cola.total == 0 %} ok{% endif %}">{{ cola.total }}</span></h2>
+      </summary>
+      <p class="pend-help">Fichas ocultas listas (con permiso e imagen) que la publicación semanal va a liberar, de a {{ cola.tandas[0].fichas.length if cola.tandas.length else 10 }} por lunes, alternando colecciones. Calculado al compilar el sitio: si cambia una ficha, cambia la cola. <strong>Para frenar una</strong>, agregá en su front matter <code>frenar: true</code> (o <code>frenar: "motivo"</code>); queda oculta y sale de la cola hasta que lo borres. Bloqueadas: {{ cola.bloqueadas["permiso"] }} sin permiso, {{ cola.bloqueadas["edición"] }} en edición, {{ cola.bloqueadas["imagen"] }} sin imagen.</p>
+      {% if cola.total == 0 %}
+        <p class="pend-ok">No hay fichas en la cola.</p>
+      {% endif %}
+      {% for t in cola.tandas %}
+        <h3 class="pend-tanda">Lunes {{ t.fecha.toISOString().slice(8, 10) }}/{{ t.fecha.toISOString().slice(5, 7) }}/{{ t.fecha.toISOString().slice(0, 4) }} <span class="pend-tag">{{ t.fichas.length }}</span></h3>
+        <ol class="pend-list">
+          {% for a in t.fichas %}
+            <li>
+              <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+              <span class="pend-tag">{{ a.coleccion }}</span>
+              <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
+            </li>
+          {% endfor %}
+        </ol>
+      {% endfor %}
+      {% if cola.frenadas.length %}
+        <h3 class="pend-tanda">Frenadas a mano <span class="pend-tag warn">{{ cola.frenadas.length }}</span></h3>
+        <ul class="pend-list">
+          {% for a in cola.frenadas %}
+            <li>
+              <a href="{{ a.url | url }}">{{ a.data.title }}</a>
+              {% if a.data.frenar != true %}<span class="pend-tag warn">{{ a.data.frenar }}</span>{% endif %}
+              <a class="pend-src" href="{{ base }}/blob/main/{{ a.inputPath | replace('./', '') }}">fuente</a>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </details>
+  </section>
+
   {# Fichas ocultas (estado: oculta): no se ven en el sitio; estos son
      sus enlaces de revisión, para revisarlas o pasárselos al titular. #}
   {% set ocultas = collections.activitiesOcultas %}
   <section id="ocultas" class="pend-group">
-    <details{% if ocultas.length %} open{% endif %}>
+    <details>
       <summary>
         <h2>Fichas ocultas <span class="pend-count{% if ocultas.length == 0 %} ok{% endif %}">{{ ocultas.length }}</span></h2>
       </summary>
@@ -53,7 +92,7 @@ styles:
      para pasarle a cada uno, con todas sus fichas ocultas. #}
   {% set titulares = collections.titularesPendientes %}
   <section id="titulares" class="pend-group">
-    <details{% if titulares.length %} open{% endif %}>
+    <details>
       <summary>
         <h2>Páginas de revisión por titular <span class="pend-count{% if titulares.length == 0 %} ok{% endif %}">{{ titulares.length }}</span></h2>
       </summary>
@@ -80,7 +119,7 @@ styles:
   {% for a in collections.activitiesSorted %}{% if a.data.motivo_estado %}{% set conNota = (conNota.push(a), conNota) %}{% endif %}{% endfor %}
   {% if conNota.length %}
   <section id="con-nota" class="pend-group">
-    <details open>
+    <details>
       <summary>
         <h2>Publicadas con nota de estado <span class="pend-count">{{ conNota.length }}</span></h2>
       </summary>
@@ -108,7 +147,7 @@ styles:
 
   {% for g in p.groups %}
   <section id="{{ g.id }}" class="pend-group">
-    <details{% if g.items.length and g.items.length <= 40 and not g.info %} open{% endif %}>
+    <details>
       <summary>
         <h2>{{ g.title }} <span class="pend-count{% if g.items.length == 0 %} ok{% endif %}">{{ g.items.length }}</span></h2>
       </summary>
