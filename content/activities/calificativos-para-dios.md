@@ -13,7 +13,9 @@ original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "Tengo que adaptar mejor la parte religiosa y que lo vea alguien que entienda del Islam"
+motivo_estado: "Pendiente de revisión: que la vea alguien que conozca el islam antes de publicarla (adaptar mejor la parte religiosa)"
+titular_pendiente:
+  - revision-islam
 branch:
   - "Naturaleza"
 age: "18-22 años"
