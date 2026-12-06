@@ -167,6 +167,8 @@ permiso e imagen), alternando colecciones. La lógica está en
 `node scripts/cola-publicacion.js` (`--todas` para ver todas las
 tandas, `--aplicar` para publicar la próxima).
 
-Para frenar una ficha de la cola: `frenar: true` o
+Entra a la cola sólo la ficha oculta sin `license.pending`, sin
+`titular_pendiente`, SIN `motivo_estado` (cualquier motivo la deja
+afuera) y con `image`. Para frenar una ficha de la cola: `frenar: true` o
 `frenar: "motivo"` en el front matter. Sigue oculta y aparece en
 «Frenadas a mano» hasta que se borre el campo.
