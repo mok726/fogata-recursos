@@ -155,8 +155,6 @@ collections.activities
     <h1>{{ badge.name }}</h1>
     {% if badge.oficial %}
       <span class="badge-tipo badge-tipo-oficial"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span> Insignia {{ badge.oficial.sigla }}</span>
-    {% else %}
-      <span class="badge-tipo"><span class="material-symbols-outlined" aria-hidden="true">collections_bookmark</span> Colección</span>
     {% endif %}
   </div>
 
@@ -267,7 +265,7 @@ collections.activities
           </div>
            {% if not badge.oficial %}
              <div class="badge-requirements-summary">
-               <p>Esta es una colección: no tiene una insignia oficial asociada, así que no hay actividades obligatorias. Elegí libremente, jueguen y experimenten.</p>
+               <p>No hay actividades obligatorias: elegí libremente, jueguen y experimenten.</p>
              </div>
            {% endif %}
            {% if badge.requirements.summary and (badge.oficial or not (badge.requirements.summary | string).startsWith("No hay actividades obligatorias")) %}

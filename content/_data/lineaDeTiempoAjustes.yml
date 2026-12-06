@@ -35,27 +35,5 @@ insignias:
 
 # Texto propio para el hito de una insignia.
 notas:
-  general: "La creé como un rejunte, un cambalache como en el tango: acá van las actividades que no pertenecen a ninguna insignia."
+  general: "La creé como un rejunte, un cambalache como en el tango: acá van las actividades que no pertenecen a ninguna otra colección."
 
-# Insignias que no son insignias oficiales: las inventé para ordenar.
-colecciones:
-  - badenpowell
-  - badenpowellmanada
-  - tecnicascout
-  - vial
-  - tradiciones
-  - asdeaprendiendo
-  - asdeambiente
-  - asdefichas2001
-  - asdesaludtic
-  - asderepensar
-  - asdecoeducacion
-  - manosunidas
-
-# Notas de las pseudo insignias: la primera, por fecha, lleva el primer
-# texto; las siguientes van rotando los demás.
-nota_colecciones:
-  - "No es una insignia: es una colección que armé para ordenar y que no quede todo en Generales."
-  - "Otra colección, para mantener el orden."
-  - "Una colección más, como las anteriores."
-  - "También es una colección."
