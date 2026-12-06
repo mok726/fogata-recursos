@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Revuelo en la cocina"
+image: "/imagenes/actividades/revuelo-en-la-cocina.jpg"
 version: "DRAFT"
 estado: oculta
 

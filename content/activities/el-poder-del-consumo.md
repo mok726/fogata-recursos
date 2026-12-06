@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El poder del consumo"
+image: "/imagenes/actividades/el-poder-del-consumo.jpg"
 version: "DRAFT"
 estado: oculta
 

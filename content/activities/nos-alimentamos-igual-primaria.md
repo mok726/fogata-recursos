@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Nos alimentamos… ¿igual?"
+image: "/imagenes/actividades/nos-alimentamos-igual-primaria.jpg"
 version: "DRAFT"
 estado: oculta
 

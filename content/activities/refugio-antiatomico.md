@@ -11,9 +11,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Abri antiatomique» (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/refugio-antiatomico.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "8-17 años"

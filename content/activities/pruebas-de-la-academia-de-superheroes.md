@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Recurso didáctico de la Academia de Superhéroes de Verdad"
+image: "/imagenes/actividades/pruebas-de-la-academia-de-superheroes.jpg"
 version: "DRAFT"
 estado: oculta
 

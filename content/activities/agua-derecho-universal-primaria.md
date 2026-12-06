@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Agua, ¿derecho universal?"
+image: "/imagenes/actividades/agua-derecho-universal-primaria.jpg"
 version: "DRAFT"
 estado: oculta
 

@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Esta historia es la pera"
+image: "/imagenes/actividades/esta-historia-es-la-pera.jpg"
 version: "DRAFT"
 estado: oculta
 

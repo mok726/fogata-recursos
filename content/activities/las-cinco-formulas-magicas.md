@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Las cinco fórmulas mágicas"
+image: "/imagenes/actividades/las-cinco-formulas-magicas.jpg"
 version: "DRAFT"
 estado: oculta
 

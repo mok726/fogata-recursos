@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Desperdicio de alimentos"
+image: "/imagenes/actividades/desperdicio-de-alimentos-investigacion.jpg"
 version: "DRAFT"
 estado: oculta
 

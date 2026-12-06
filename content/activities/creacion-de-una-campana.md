@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Creación de una campaña"
+image: "/imagenes/actividades/creacion-de-una-campana.jpg"
 version: "DRAFT"
 estado: oculta
 

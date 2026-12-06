@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, La caja de botones"
+image: "/imagenes/actividades/la-caja-de-botones.jpg"
 version: "DRAFT"
 estado: oculta
 

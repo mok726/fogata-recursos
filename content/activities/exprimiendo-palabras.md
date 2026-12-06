@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Exprimiendo palabras"
+image: "/imagenes/actividades/exprimiendo-palabras.jpg"
 version: "DRAFT"
 estado: oculta
 

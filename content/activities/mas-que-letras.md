@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Más que letras"
+image: "/imagenes/actividades/mas-que-letras.jpg"
 version: "DRAFT"
 estado: oculta
 

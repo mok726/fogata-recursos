@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Elegir a la persona adecuada"
+image: "/imagenes/actividades/elegir-a-la-persona-adecuada.jpg"
 version: "DRAFT"
 estado: oculta
 

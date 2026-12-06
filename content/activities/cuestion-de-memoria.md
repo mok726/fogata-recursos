@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Cuestión de… ¿memoria?"
+image: "/imagenes/actividades/cuestion-de-memoria.jpg"
 version: "DRAFT"
 estado: oculta
 

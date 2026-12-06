@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Visibilizar desigualdades"
+image: "/imagenes/actividades/visibilizar-desigualdades.jpg"
 version: "DRAFT"
 estado: oculta
 

@@ -12,9 +12,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Boite à bonheurs» (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/la-caja-de-las-alegrias.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "6-14 años"

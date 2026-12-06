@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Letras desiguales"
+image: "/imagenes/actividades/letras-desiguales.jpg"
 version: "DRAFT"
 estado: oculta
 
