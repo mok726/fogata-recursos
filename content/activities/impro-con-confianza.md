@@ -120,7 +120,7 @@ rama_rovers:
 # Impro con Confianza
 
 ## Resumen
-Un match de improvisación sobre situaciones de confianza, para que los caminantes reaccionen y piensen cómo se la representan y cómo la definen. Después hacen circular sobres con preguntas y cierran reaccionando a una cita. Es la ficha 4 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). Para las otras ramas, ver [¡Me Animo!](/activities/me-animo/).
+Un match de improvisación sobre situaciones de confianza, para que los caminantes reaccionen y piensen cómo se la representan y cómo la definen. Después hacen circular sobres con preguntas y cierran reaccionando a una cita. Es la ficha 4 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). Para las otras ramas, ver [Me Animo](/activities/me-animo/) (Castores y Manada) y [Me Animo: Confiar sin Ponerse en Riesgo](/activities/me-animo-confiar-sin-ponerse-en-riesgo/) (Scouts).
 
 ## Objetivos
 - Pensar, a partir de la improvisación, qué entendemos por confianza.
