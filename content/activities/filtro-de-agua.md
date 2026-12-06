@@ -76,6 +76,9 @@ link:
   - url: "http://library.thinkquest.org/04apr/00222/spanish/filter1.htm"
     caption: "library.thinkquest.org (enlace del original)"
     icon: "link"
+  - url: "https://spejderne.dk/better-world/"
+    caption: "Referencia alternativa: Build a Better World (Guías y Scouts de Dinamarca, 2018), en inglés"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -85,6 +88,10 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/019/i3225s/i3225s.pdf"
+  - title: "Activity #14: Clean water (Build a Better World)"
+    author: "The Guides and Scouts of Denmark"
+    year: 2018
+    url: "https://spejderne.dk/better-world/"
 
 # ========== LICENCIA ==========
 license:
@@ -169,6 +176,9 @@ Recolectá una muestra de agua de un arroyo o estanque, examinala con un microsc
 ## Cierre
 - ¿Qué pruebas podrías hacer para saber si el agua está contaminada?
 - ¿Por qué el filtro no alcanza para que el agua sea potable?
+
+## Notas para el educador
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #14 «Clean water», arma el filtro con una bolsa colgada, con capas de carbón molido, arena, ripio y piedras, y lo prueba echando café: si pasa rápido, las capas son muy finas. Recuerda que el filtro saca partículas pero no bacterias: hay que hervir. Para los más chicos, propone una carrera de obstáculos llevando un vaso de agua del «río» a la «aldea» sin derramar.
 
 ## Texto original completo de la actividad
 

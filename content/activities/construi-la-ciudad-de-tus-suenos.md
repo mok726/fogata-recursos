@@ -74,7 +74,10 @@ tags:
   - creatividad
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://spejderne.dk/better-world/"
+    caption: "Referencia alternativa: Build a Better World (Guías y Scouts de Dinamarca, 2018), en inglés"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -83,6 +86,10 @@ references:
     author: "Scouts de Argentina"
     year: 2021
     url: "https://scouts.org.ar/biblioteca/1497/mundo-mejor/28889/scouts-por-los-ods-mundo-mejor.pdf"
+  - title: "Activity #06: Build a dream city (Build a Better World)"
+    author: "The Guides and Scouts of Denmark"
+    year: 2018
+    url: "https://spejderne.dk/better-world/"
 
 # ========== LICENCIA ==========
 license:
@@ -205,6 +212,9 @@ Piensen que son arquitectos y tienen que desarrollar cada uno su ciudad soñada,
 - ¿Qué ODS elegiste y por qué?
 - ¿Qué aprendiste sobre las ciudades sostenibles?
 - ¿Qué acciones pueden tomar en su comunidad para hacerla más sostenible?
+
+## Notas para el educador
+- **Referencia alternativa:** la misma actividad aparece en *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #06 «Build a dream city», que parece ser su origen. Agrega una lista de preguntas para diseñar la ciudad: ¿cuánta gente vive y quiénes? ¿Cómo consiguen comida, agua y energía? ¿De qué trabajan? ¿Quién decide y cómo se mantiene la paz? ¿Qué relación tienen con los pueblos vecinos? ¿Qué pasa con la basura y las aguas servidas? ¿Cómo se cuida la salud y la educación? ¿Cómo se mueve la gente? ¿La ciudad es sólo para personas? ¿Dónde está el grupo scout? También propone decidir en qué parte del mundo está la ciudad, mirar los planes del propio barrio o asistir a una sesión abierta del concejo deliberante.
 
 ## Texto original completo de la actividad
 

@@ -32,6 +32,8 @@ Emails a la FAO, la OMMS, Solafrica y Scouts de Argentina enviados el 26/10/2026
 | The Scout Association (UK), Wolf Cub's Handbook | 68 | solo para EE. UU. (URAA) | 01/11/2026 |
 | OMMS (Tide Turners, Champions for Nature) | 40 | confirmación expresa (`permiso-parcial`) | 26/10 y 09/11/2026 |
 | Scouts de Argentina (Mundo Mejor) | 10 | publicar | 26/10/2026 |
+| Guías y Scouts de Dinamarca (Spejderne), Build a Better World | 12 (ocultas) | traducir, adaptar y publicar bajo CC BY-NC-SA 4.0 | SIN ENVIAR |
+| Scouts South Africa, Pro-Plan Charts | 3 (ocultas) | traducir, adaptar y publicar bajo CC BY-NC-SA 4.0 | SIN ENVIAR |
 | Scouts de Argentina + OMMS (Go Solar; Solafrica ya autorizó) | 13 | publicar (`permiso-parcial`) | 26/10/2026 |
 
 Las fichas de terceros de ASDE pasaron a publicarse el 2026-12-02 (ver «Permisos opcionales»). Las de AGSCh, WAGGGS/AMGS y OMMS (sdgs.scout.org) siguen ocultas o todavía no tienen fichas (de WAGGGS hay 16 ocultas de Todas por el Planeta).
@@ -143,3 +145,12 @@ Inventario completo y decisiones: `fuentes/chile/inventario-chile.md`. Todavía 
 | Guías y Scouts de Chile (AGSCh) | Yunga Agricultura (Choyu), Desafío Migrantes, Diversia, otras fichas propias | planetasostenible@guiasyscoutschile.cl | `email-guias-scouts-chile.md` | Enviado por Mariano (2026-11-17), esperando respuesta |
 | AMGS/WAGGGS | Todas por el Planeta, IA y género #AINeedsHer, Surf Smart 2.0, Voces contra la Violencia; opcional Libre de Ser Yo y Girl Powered Nutrition | wagggs@wagggs.org (CC opcional wtd@wagggs.org); no hay dirección de permisos publicada | `email-wagggs.md` (inglés para enviar, español de referencia) | Enviado por Mariano; acuse de recibo de WAGGGS (2026-11-19), esperando respuesta. 16 fichas de Todas por el Planeta ocultas desde 2026-12-03 (`titular_pendiente: wagggs`, insignia `todasporelplaneta`, página `/revision/titular/wagggs-…/`); el resto del material todavía no tiene fichas |
 | OMMS | He For She (con ONU Mujeres), Innovadores de Impacto en español (PR #86), opcional Patrimonito (con UNESCO) | worldbureau@scout.org, CC digital@scout.org (responder en el hilo existente) | `email-omms-agregado-chile.md` | SIN ENVIAR |
+
+## Guías y Scouts de Dinamarca y Scouts South Africa (agregado el 2026-12-06)
+
+| Titular | Material | Contacto | Email | Estado |
+|---|---|---|---|---|
+| Guías y Scouts de Dinamarca (Det Danske Spejderkorps, hoy Spejderne) | *Build a Better World: activities based on the Sustainable Development Goals* (2018). 12 fichas ocultas en la colección `construirmundomejor` (A01, B01–B05, C01–C04, D01–D02), `titular_pendiente: dds`. Otras 4 actividades del cuadernillo ya existían con otra fuente (Construí la Ciudad de Tus Sueños, Amigrantes, Contenedores de Reciclaje, Filtro de Agua): ahí figura sólo como referencia alternativa | kontakt@spejderne.dk, con copia a Margrethe.gronvold@spejderne.dk (contacto del material ODS en spejderne.dk/better-world) | `email-dds.md` | SIN ENVIAR |
+| Scouts South Africa | Pro-Plan Charts 26 (Camp Fireplaces), 27 (Fire Lore) y 30 (Purifying Water). 3 fichas ocultas en `tecnicascout` (K24–K26), `titular_pendiente: scouts-sudafrica`. La ScoutWiki dice: «All content, including PDF files, images, and other materials on this page, are protected by copyright. Any reproduction or distribution without prior authorisation is strictly prohibited.» Las fichas no reproducen los dibujos. Si dan permiso, se pueden sumar las 24 Pro-Plan de pionerismo | No hay dirección publicada en la ScoutWiki: usar el formulario de contacto de scouts.org.za o la oficina nacional | `email-scouts-sudafrica.md` | SIN ENVIAR |
+
+Páginas de revisión para pasar en el email: https://fogata.com.ar/revision/titular/dds-96d4372055/ y https://fogata.com.ar/revision/titular/scouts-sudafrica-1b0fb2940e/
