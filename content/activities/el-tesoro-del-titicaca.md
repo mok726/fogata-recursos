@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El tesoro del Titicaca"
+image: "/imagenes/actividades/el-tesoro-del-titicaca.jpg"
 version: "DRAFT"
 estado: oculta
 

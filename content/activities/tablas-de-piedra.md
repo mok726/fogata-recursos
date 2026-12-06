@@ -16,9 +16,9 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
+image: "/imagenes/actividades/tablas-de-piedra.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "Ficha nueva: falta la imagen"
 
 # ========== CLASIFICACIÓN ==========
 branch:

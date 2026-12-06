@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Una palabra mágica"
+image: "/imagenes/actividades/una-palabra-magica-compromiso.jpg"
 version: "DRAFT"
 estado: oculta
 

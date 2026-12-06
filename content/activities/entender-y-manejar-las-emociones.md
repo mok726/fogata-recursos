@@ -11,9 +11,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Comprendre et gérer ses émotions» (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/entender-y-manejar-las-emociones.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "5-8 años"

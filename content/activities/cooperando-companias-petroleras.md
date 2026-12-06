@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Cooperando"
+image: "/imagenes/actividades/cooperando-companias-petroleras.jpg"
 version: "DRAFT"
 estado: oculta
 

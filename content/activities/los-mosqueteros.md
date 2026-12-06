@@ -11,9 +11,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Les mousquetaires» (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/los-mosqueteros.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "7-18 años"

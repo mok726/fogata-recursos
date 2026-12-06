@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Concepto de pobreza"
+image: "/imagenes/actividades/concepto-de-pobreza.jpg"
 version: "DRAFT"
 estado: oculta
 

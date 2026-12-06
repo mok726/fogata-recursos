@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El gorrión Valentino"
+image: "/imagenes/actividades/el-gorrion-valentino.jpg"
 version: "DRAFT"
 estado: oculta
 

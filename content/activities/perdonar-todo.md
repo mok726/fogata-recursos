@@ -12,9 +12,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Tout pardonner ?» (Pionniers); «Soif de vengeance ?» (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/perdonar-todo.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "16-18 años"

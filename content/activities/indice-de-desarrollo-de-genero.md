@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Índice de Desarrollo de Género"
+image: "/imagenes/actividades/indice-de-desarrollo-de-genero.jpg"
 version: "DRAFT"
 estado: oculta
 

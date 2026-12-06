@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El patio de mi cole"
+image: "/imagenes/actividades/el-patio-de-mi-cole.jpg"
 version: "DRAFT"
 estado: oculta
 

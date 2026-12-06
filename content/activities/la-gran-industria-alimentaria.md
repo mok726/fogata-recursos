@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, La gran industria alimentaria"
+image: "/imagenes/actividades/la-gran-industria-alimentaria.jpg"
 version: "DRAFT"
 estado: oculta
 

@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Haciendo campaña 1"
+image: "/imagenes/actividades/haciendo-campana-contra-el-despilfarro.jpg"
 version: "DRAFT"
 estado: oculta
 

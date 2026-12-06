@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Despilfarro casero"
+image: "/imagenes/actividades/despilfarro-casero-primaria.jpg"
 version: "DRAFT"
 estado: oculta
 

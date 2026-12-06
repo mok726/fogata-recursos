@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Haciendo campaña 2: redes sociales"
+image: "/imagenes/actividades/haciendo-campana-en-redes-sociales.jpg"
 version: "DRAFT"
 estado: oculta
 

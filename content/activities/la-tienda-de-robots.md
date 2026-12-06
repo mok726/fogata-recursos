@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, La tienda de Robots"
+image: "/imagenes/actividades/la-tienda-de-robots.jpg"
 version: "DRAFT"
 estado: oculta
 

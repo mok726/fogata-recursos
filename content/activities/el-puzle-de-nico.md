@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El puzle de Nico"
+image: "/imagenes/actividades/el-puzle-de-nico.jpg"
 version: "DRAFT"
 estado: oculta
 

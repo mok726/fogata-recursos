@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Rap para el despilfarro frenar"
+image: "/imagenes/actividades/rap-para-el-despilfarro-frenar.jpg"
 version: "DRAFT"
 estado: oculta
 
