@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +70,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
+  - url: "https://spejderne.dk/better-world/"
+    caption: "Referencia alternativa: Build a Better World (Guías y Scouts de Dinamarca, 2018), en inglés"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -78,6 +81,10 @@ references:
     author: "ASDE - Scouts de España"
     year: 2001
     url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
+  - title: "Activity #10: On the run (Build a Better World)"
+    author: "The Guides and Scouts of Denmark"
+    year: 2018
+    url: "https://spejderne.dk/better-world/"
 
 # ========== LICENCIA ==========
 license:
@@ -195,6 +202,9 @@ Durante el juego, anotá lo que veas para no cortarlo. Después lean los cuadern
 Llevá el debate a la situación de las personas migrantes en tu país, con mirada crítica y sin estereotipos.
 
 > **Autoría:** el juego es del Grupo Scout Amaranto 370 (ASDE-Exploradores de Castilla y León).
+
+## Notas para el educador
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #10 «On the run», propone una simulación parecida: identidades y pasaportes nuevos, familias, un recorrido con personajes que ayudan o ponen trabas (contrabandear plata, memorizar el pasaporte, cruzar un río sin que te vea la frontera, ayudar a otro refugiado a hacer fuego o a curar una herida) y la llegada a un campamento de refugiados con un «paquete de supervivencia». Sugiere preguntas antes y después: ¿cómo creen que es ser refugiado? ¿Qué haría falta para que ustedes dejaran su casa? ¿A dónde irían?
 
 ## Texto original completo de la actividad
 

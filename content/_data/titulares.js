@@ -41,5 +41,7 @@ module.exports = [
   { id: "gerza", nombre: "Gerza" },
   { id: "msc", nombre: "Movimiento Scout Católico (MSC)" },
   { id: "escuela-animacion-madrid", nombre: "Escuela de Animación y Educación Juvenil (Comunidad de Madrid)" },
+  { id: "dds", nombre: "Guías y Scouts de Dinamarca (Spejderne / The Guides and Scouts of Denmark)", idioma: "en" },
+  { id: "scouts-sudafrica", nombre: "Scouts South Africa", idioma: "en" },
   { id: "revision-primeros-auxilios", nombre: "Revisión de primeros auxilios", nota: "Fichas de primeros auxilios que esperan la revisión de alguien con formación en el tema antes de publicarse." }
 ];

@@ -2443,10 +2443,14 @@ sections: {
   description:
     "Nudos, amarres, pionerismo, campamento, cocina, refugios, orientación, señales y juegos: técnicas de manuales scouts clásicos puestas al día y fichas nuevas.",
   summary:
-    "Técnicas scouts de manuales de dominio público. \n\n<p>Las fuentes son el **Boy Scouts Handbook** (1911), **Scouting for Girls** de *Girl Scouts of the USA* (1920), con textos de *Horace Kephart* y *Ernest Thompson Seton*, **Knots, Splices and Rope Work** de *A. Hyatt Verrill* (1912) y **Shelters, Shacks and Shanties** de *Daniel Carter Beard* (1914). \n\n<p>Los amarres y el armado de carpa vienen de la **Pathfinder Wiki*, con licencia libre CC BY-SA, porque no encontre manuales de escoutismo de dominio público con autor conocido.\n\n<p>Cada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy. \n\n<p>Lo que cambió desde entonces (seguridad, cuidado del ambiente, hemisferio sur) va en notas, sin tocar el original. \n\n<p>Los primeros auxilios de esos libros quedaron afuera a propósito, porque están desactualizados.\n\n<p>Las secciones J, K y L son fichas nuevas, sin texto original: juegos de orientación inspirados en la cartilla **50 Juegos de Orientación & Topografía** de *Juan Manuel Lourenço*, pionerismo adaptado del blog **Ropes and Poles** (CC BY-NC-SA) y cocina de campamento propia.",
+    "Técnicas scouts de manuales de dominio público. \n\n<p>Las fuentes son el **Boy Scouts Handbook** (1911), **Scouting for Girls** de *Girl Scouts of the USA* (1920), con textos de *Horace Kephart* y *Ernest Thompson Seton*, **Knots, Splices and Rope Work** de *A. Hyatt Verrill* (1912) y **Shelters, Shacks and Shanties** de *Daniel Carter Beard* (1914). \n\n<p>Los amarres y el armado de carpa vienen de la **Pathfinder Wiki*, con licencia libre CC BY-SA, porque no encontre manuales de escoutismo de dominio público con autor conocido.\n\n<p>Cada actividad incluye el original en inglés, su traducción completa y una adaptación para hoy. \n\n<p>Lo que cambió desde entonces (seguridad, cuidado del ambiente, hemisferio sur) va en notas, sin tocar el original. \n\n<p>Los primeros auxilios de esos libros quedaron afuera a propósito, porque están desactualizados.\n\n<p>Las secciones J, K y L son fichas nuevas, sin texto original: juegos de orientación inspirados en la cartilla **50 Juegos de Orientación & Topografía** de *Juan Manuel Lourenço*, pionerismo adaptado del blog **Ropes and Poles** (CC BY-NC-SA) y de las planillas **Pro-Plan** de *Scouts South Africa* (fogones, fuego y agua, a la espera de su permiso), y cocina de campamento propia.",
   logo: "/imagenes/insignias/tecnicascout.png",
   hero_image: "/imagenes/insignias/tecnicascout-hero.jpg",
   sources: [
+    {
+      name: "Scouts South Africa – Pro-Plan Charts históricas (ScoutWiki)",
+      url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
+    },
     {
       name: "Girl Scouts of the USA, Scouting for Girls, Official Handbook of the Girl Scouts (1920) – Project Gutenberg #28490",
       url: "https://www.gutenberg.org/ebooks/28490"
@@ -2483,7 +2487,7 @@ sections: {
   license: {
     type: "Dominio público, CC BY-SA 4.0 y CC BY-NC-SA 4.0",
     url: "",
-    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las fichas de juegos de orientación (sección J) y de cocina de campamento (sección L) son propias, con CC BY-NC-SA 4.0. Las de pionerismo (sección K) adaptan el blog Ropes and Poles (CC BY-NC-SA 2.5) y se publican con CC BY-NC-SA 4.0. Las traducciones y adaptaciones son de Fogata de Recursos."
+    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las fichas de juegos de orientación (sección J) y de cocina de campamento (sección L) son propias, con CC BY-NC-SA 4.0. Las de pionerismo (sección K) adaptan el blog Ropes and Poles (CC BY-NC-SA 2.5) y se publican con CC BY-NC-SA 4.0. Las fichas K24 a K26 adaptan las Pro-Plan Charts de Scouts South Africa (© Scouts South Africa) y siguen ocultas hasta que llegue su permiso. Las traducciones y adaptaciones son de Fogata de Recursos."
   },
   attribution: {
     organization: "Fogata de Recursos",
@@ -3539,6 +3543,53 @@ sections: {
     G: {
       title: "Personas y Computadoras",
       description: "Diseñar cosas fáciles de usar y preguntarse si una computadora puede pensar."
+    }
+  }
+},
+{
+  id: "construirmundomejor",
+  name: "Construir un Mundo Mejor",
+  description:
+    "Juegos, simulaciones y talleres scouts sobre los Objetivos de Desarrollo Sostenible: identidad, privilegios, pobreza, escuela, trabajo, paz, derechos humanos, comida, energía y plástico.",
+  summary:
+    "Actividades del cuadernillo **«Build a Better World: activities based on the Sustainable Development Goals»** (2018) de *The Guides and Scouts of Denmark* (Det Danske Spejderkorps, hoy dentro de **Spejderne**), hecho con el apoyo de Tuborgfondet. Cada actividad trae un tema de los ODS, propuestas de reflexión y variantes para distintas edades, pensadas para reuniones de patrulla, para el programa del mes o para grandes grupos.\n\n<p>Acá cada ficha trae la traducción al español con adaptaciones al lenguaje y las costumbres de la Argentina, notas para el educador y el texto original en inglés. Cuatro actividades del cuadernillo ya existían en el sitio con otra fuente («Construí la Ciudad de Tus Sueños», «Amigrantes», «Contenedores de Reciclaje» y «Filtro de Agua»): ahí el cuadernillo danés figura como referencia.\n\n<p>En Dinamarca existe una insignia ODS de los scouts daneses; esta colección no la otorga.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de los scouts daneses para publicarlas.",
+  logo: "/imagenes/insignias/construirmundomejor.png",
+  hero_prompt: "Wide shot of a sunny scout campsite meadow where several small activity stations are going on at once: kids building a hay-box cooker from a wooden crate, others moving tokens on a large hand-drawn board game on a tarp, others sculpting small white clay doves at a table, a group about to sprint on a rope-marked running track, tents and trees in the background. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Spejderne (Dinamarca) – Build a Better World",
+      url: "https://spejderne.dk/better-world/"
+    },
+    {
+      name: "Build a Better World en learn.scout.org (OMMS)",
+      url: "https://learn.scout.org/node/9245"
+    }
+  ],
+  license: {
+    type: "© The Guides and Scouts of Denmark – Todos los derechos reservados",
+    url: "https://spejderne.dk/better-world/",
+    note: "Pendiente: autorización de los scouts daneses (Spejderne) para traducir, adaptar y publicar estas actividades. El logo de la colección es propio."
+  },
+  attribution: {
+    organization: "The Guides and Scouts of Denmark",
+    year: "2018"
+  },
+  sections: {
+    A: {
+      title: "Primeros Pasos",
+      description: "La Ley, la Promesa y los 17 ODS."
+    },
+    B: {
+      title: "Las Personas",
+      description: "Identidad, privilegios, escuela, trabajo y pobreza."
+    },
+    C: {
+      title: "El Planeta",
+      description: "Comida, energía, consumo y plástico."
+    },
+    D: {
+      title: "Paz y Derechos",
+      description: "La paz y los derechos humanos."
     }
   }
 },

@@ -55,7 +55,10 @@ tags:
   - separacion
   - residuos
 
-link: []
+link:
+  - url: "https://spejderne.dk/better-world/"
+    caption: "Referencia alternativa: Build a Better World (Guías y Scouts de Dinamarca, 2018), en inglés"
+    icon: "link"
 
 files: []
 
@@ -65,6 +68,10 @@ references:
     year: 2010
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/4/i1091s/i1091s.pdf"
+  - title: "Activity #04: Fighting resource waste (Build a Better World)"
+    author: "The Guides and Scouts of Denmark"
+    year: 2018
+    url: "https://spejderne.dk/better-world/"
 
 license:
   name: "© FAO – Todos los derechos reservados"
@@ -156,6 +163,9 @@ Asegurá contenedores separados para reciclaje en tu casa y escuela, y hacé let
 - ¿Qué materiales separaste?
 - ¿Cómo ayudan los contenedores al reciclaje?
 - ¿Qué aprendiste?
+
+## Notas para el educador
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #04 «Fighting resource waste», propone armar el sistema de separación para el local scout: una biblioteca vieja con cajas de colores para vidrio, metal, papel, cartón, pilas, plástico blando y plástico duro; símbolos claros en cada caja; ubicarlo en un lugar central, y poner cajas extra donde hacen falta (papel junto a la impresora, plástico en la cocina). Suma ideas: juntar celulares viejos para reciclar, hacer compost, visitar la planta de reciclaje y acordar quién saca la basura.
 
 ---
 ## Texto original completo de la actividad
