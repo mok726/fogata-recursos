@@ -1,9 +1,9 @@
 ---
-title: "Harcel’Stop: Escenas contra el Acoso en la Tropa"
+title: "Stop al Acoso: Escenas en la Tropa"
 duration: "2 h a 2 h 15"
 duration_detail: "Descubrir las situaciones 20 a 30 min, preparar las escenas 20 min, presentarlas y charlarlas 45 a 60 min, conclusión y carta 20 min."
 layout: "layouts/activity.njk"
-permalink: "/activities/harcelstop-scouts/"
+permalink: "/activities/stop-al-acoso-scouts/"
 description: "Ocho situaciones de acoso entre scouts (manoseo, el «bautismo» de los nuevos, una foto humillante en redes, burlas por la plata, insultos y golpes como venganza, burlas que siguen de la escuela a los scouts, comentarios gordofóbicos): los grupos las actúan, imaginan cómo siguen, charlan sobre víctimas, acosadores y testigos, y arman una carta «cero acoso»."
 summary: "Actuar situaciones de acoso entre scouts y pensar cómo salir de ellas."
 author:
@@ -121,10 +121,10 @@ rama_rovers:
   - 10  # Contribuyo pacíficamente a la resolución de conflictos evitando toda forma de intolerancia y violencia, promoviendo la paz.
 ---
 
-# Harcel’Stop: Escenas contra el Acoso en la Tropa
+# Stop al Acoso: Escenas en la Tropa
 
 ## Resumen
-Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta «cero acoso» para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir», para Éclaireurs (Scouts).
+Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta «cero acoso» para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir» (en el original, «Harcel’Stop»: *harcèlement*, acoso, + *stop*), para Éclaireurs (Scouts).
 
 ## Objetivos
 - Fortalecer la cohesión del grupo.
