@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Nos parecemos"
+image: "/imagenes/actividades/nos-parecemos-me-gusta-me-da-miedo.jpg"
 version: "DRAFT"
 estado: oculta
 

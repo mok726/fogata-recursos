@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Conocer los derechos humanos"
+image: "/imagenes/actividades/conocer-los-derechos-humanos.jpg"
 version: "DRAFT"
 estado: oculta
 

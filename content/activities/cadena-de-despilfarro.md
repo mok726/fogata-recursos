@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Cadena de despilfarro"
+image: "/imagenes/actividades/cadena-de-despilfarro.jpg"
 version: "DRAFT"
 estado: oculta
 

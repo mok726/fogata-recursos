@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Reparto de la riqueza"
+image: "/imagenes/actividades/reparto-de-la-riqueza.jpg"
 version: "DRAFT"
 estado: oculta
 

@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El poder de una palabra"
+image: "/imagenes/actividades/el-poder-de-una-palabra.jpg"
 version: "DRAFT"
 estado: oculta
 

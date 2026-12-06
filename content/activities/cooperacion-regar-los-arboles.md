@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Cooperación"
+image: "/imagenes/actividades/cooperacion-regar-los-arboles.jpg"
 version: "DRAFT"
 estado: oculta
 

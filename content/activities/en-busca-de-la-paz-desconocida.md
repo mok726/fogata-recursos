@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, En busca de la paz desconocida"
+image: "/imagenes/actividades/en-busca-de-la-paz-desconocida.jpg"
 version: "DRAFT"
 estado: oculta
 

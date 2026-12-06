@@ -11,9 +11,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Questions innocentes» (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/preguntas-inocentes.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "18+ años"

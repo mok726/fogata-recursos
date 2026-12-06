@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Investigación de conductas"
+image: "/imagenes/actividades/investigacion-de-conductas-primaria.jpg"
 version: "DRAFT"
 estado: oculta
 

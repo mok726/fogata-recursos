@@ -12,9 +12,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Impro en toute confiance» (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/impro-con-confianza.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "16-18 años"

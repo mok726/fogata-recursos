@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, ¿Te escucho?"
+image: "/imagenes/actividades/te-escucho.jpg"
 version: "DRAFT"
 estado: oculta
 

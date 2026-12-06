@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Las cifras de la desigualdad"
+image: "/imagenes/actividades/las-cifras-de-la-desigualdad.jpg"
 version: "DRAFT"
 estado: oculta
 

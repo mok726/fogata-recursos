@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Eslabones de la cadena"
+image: "/imagenes/actividades/eslabones-de-la-cadena-secundaria.jpg"
 version: "DRAFT"
 estado: oculta
 

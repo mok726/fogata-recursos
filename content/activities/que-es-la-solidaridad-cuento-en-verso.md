@@ -17,6 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, ¿Qué es la solidaridad?"
+image: "/imagenes/actividades/que-es-la-solidaridad-cuento-en-verso.jpg"
 version: "DRAFT"
 estado: oculta
 

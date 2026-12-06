@@ -16,6 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Torres de recursos"
+image: "/imagenes/actividades/torres-de-recursos.jpg"
 version: "DRAFT"
 estado: oculta
 

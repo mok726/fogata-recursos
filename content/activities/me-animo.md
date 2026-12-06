@@ -12,9 +12,10 @@ source:
   - "Les Scouts ASBL, fichas Sens'Action: «Je me lance!» (Baladins); «Je me lance !» (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
+image: "/imagenes/actividades/me-animo.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: falta la imagen"
+motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "6-11 años"
