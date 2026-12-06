@@ -157,3 +157,16 @@ publicadas. Aplicarlos al publicar:
   «Además, balsas (de cartón y de dos tambores), un portal con reja levadiza,
   un caballete con precintos, una pista de obstáculos para la Manada, un cubo de
   tensegridad, el amarre trébol y un mástil colgante.»
+
+## Publicación semanal y cola
+
+Los lunes a las 9:37 se publican hasta 10 fichas ocultas listas (con
+permiso e imagen), alternando colecciones. La lógica está en
+`lib/cola-publicacion.js` y la usan las dos cosas: la sección
+«Próximas a publicarse» de /pendientes/ (por tanda, con fecha) y
+`node scripts/cola-publicacion.js` (`--todas` para ver todas las
+tandas, `--aplicar` para publicar la próxima).
+
+Para frenar una ficha de la cola: `frenar: true` o
+`frenar: "motivo"` en el front matter. Sigue oculta y aparece en
+«Frenadas a mano» hasta que se borre el campo.

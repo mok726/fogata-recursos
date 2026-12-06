@@ -92,6 +92,15 @@ eleventyConfig.addCollection("activitiesOcultas", api =>
     .sort((a, b) => (a.data.title || "").localeCompare(b.data.title || "", "es"))
 );
 
+// Cola de la publicación semanal (lib/cola-publicacion.js, la misma
+// lógica que usa scripts/cola-publicacion.js los lunes).
+eleventyConfig.addCollection("colaPublicacion", api => {
+  const { armarCola } = require("./lib/cola-publicacion");
+  const fichas = api.getFilteredByGlob("content/activities/*.md")
+    .map(item => ({ slug: item.fileSlug, data: item.data, url: item.url, inputPath: item.inputPath }));
+  return [armarCola(fichas, { raiz: __dirname })];
+});
+
 // Ocultas que esperan el permiso del titular (tienen license.pending)
 // y ocultas que todavía estoy editando (el resto). Para /colaborar/.
 const esperaPermiso = item =>
