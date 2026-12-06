@@ -43,5 +43,6 @@ module.exports = [
   { id: "escuela-animacion-madrid", nombre: "Escuela de Animación y Educación Juvenil (Comunidad de Madrid)" },
   { id: "dds", nombre: "Guías y Scouts de Dinamarca (Spejderne / The Guides and Scouts of Denmark)", idioma: "en" },
   { id: "scouts-sudafrica", nombre: "Scouts South Africa", idioma: "en" },
+  { id: "revision-islam", nombre: "Revisión de contenido sobre el islam", nota: "Fichas que mencionan el islam y esperan la revisión de alguien que lo conozca, para no cometer errores que puedan malinterpretarse." },
   { id: "revision-primeros-auxilios", nombre: "Revisión de primeros auxilios", nota: "Fichas de primeros auxilios que esperan la revisión de alguien con formación en el tema antes de publicarse." }
 ];
