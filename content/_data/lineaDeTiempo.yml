@@ -190,6 +190,12 @@
   tipo: sitio
   enlace: "/mi-mochila/"
 
+- fecha: "2026-11-30"
+  titulo: "Permiso de Les Scouts (Bélgica)"
+  texto: "Les Scouts ASBL autoriza traducir y adaptar sus fichas Sens'Action."
+  tipo: permiso
+  enlace: "/badges/sensaction/"
+
 
 - fecha: "2026-12-05"
   titulo: "Las insignias pasan a ser colecciones"
