@@ -3566,7 +3566,7 @@ sections: {
   license: {
     type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
     url: "https://www.wagggs.org/es/",
-    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades y para usar el nombre del programa. El logo de la insignia es propio."
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades y para usar el nombre del programa. \nEl logo de la colección es un diseño propio, si WAGGGS autoriza el uso del logo oficial entonce reemplazo el mío, caso contrario quedara este."
   },
   attribution: {
     organization: "AMGS (WAGGGS)",
