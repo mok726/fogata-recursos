@@ -14,7 +14,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/enfrentar-la-incertidumbre.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "18+ años"

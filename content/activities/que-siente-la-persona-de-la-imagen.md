@@ -14,7 +14,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/que-siente-la-persona-de-la-imagen.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "6-18 años"

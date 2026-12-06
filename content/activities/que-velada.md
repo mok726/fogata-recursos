@@ -15,7 +15,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/que-velada.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "6-18 años"
@@ -146,7 +145,7 @@ rama_rovers:
 # ¡Qué Velada!
 
 ## Resumen
-Una actividad para planificar una velada (o una fiesta) que tenga sentido para cada uno, sean cuales sean sus convicciones. Cada uno cuenta quién es su familia, dónde vive y cómo festejan en casa una fecha importante; con esas ideas, el grupo elige qué quiere para su velada. Es una ficha Sens'Action de Les Scouts (Bélgica), con versiones para las cuatro ramas, casi iguales.
+Una actividad para planificar una velada (o una fiesta) que tenga sentido para cada uno, sean cuales sean sus convicciones. Cada uno cuenta quién es su familia, dónde vive y cómo festejan en casa una fecha importante; con esas ideas, el grupo elige qué quiere para su velada. Es una ficha Sens'Action de Les Scouts (Bélgica), para todas las ramas.
 
 ## Objetivos
 - Conocer cómo viven los demás las fiestas importantes de su familia y qué sentido les dan.

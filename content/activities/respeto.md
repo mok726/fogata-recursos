@@ -1,33 +1,30 @@
 ---
-title: "Respeto"
-duration: "1 h 10 a 1 h 30"
-duration_detail: "Castores: 1 h 10. Manada: 1 h 15. Scouts y Caminantes: 1 h 30."
+title: "Respeto: Manzanas Únicas"
+duration: "1 h 10 a 1 h 15"
+duration_detail: "Castores: 1 h 10. Manada: 1 h 15."
 layout: "layouts/activity.njk"
 permalink: "/activities/respeto/"
-description: "¿Qué es el respeto? Una lluvia de ideas, el juego de los mosqueteros, unas manzanas «únicas» y una votación con los dedos para Castores y Manada; tiras para clasificar, una carta de convivencia y el juego de las etiquetas para Scouts y Caminantes."
-summary: "Pensar qué es el respeto y armar juntos los acuerdos del grupo."
+description: "Una lluvia de ideas, el juego de los mosqueteros, unas manzanas «únicas» y una votación con los dedos para pensar qué es el respeto."
+summary: "Pensar qué es el respeto con juegos y manzanas únicas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Respect» (Baladins); «Respect» (Louveteaux); «Respect» (Éclaireurs); «Respect» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: «Respect» (Baladins); «Respect» (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
 branch:
   - "Naturaleza"
-age: "6-17 años"
+age: "6-11 años"
 age_group:
   - "castores"
   - "manada"
   - "scouts"
-  - "caminantes"
 momento: "día"
 materials:
   - "Hojas A3 o afiches y marcadores"
-  - "Una manzana por grupo chico (Castores y Manada)"
+  - "Una manzana por grupo chico"
   - "Frases para opinar (Castores y Manada) o tiras con situaciones (Scouts y Caminantes); anexos de Les Scouts"
-  - "Etiquetas con comportamientos para pegar en la frente (Scouts y Caminantes; anexo de Les Scouts)"
-  - "Pósits, hojas y un poco de soga para colgarse una hoja en la espalda (Scouts y Caminantes)"
 tools: []
 responsible:
   - Docente o Scouter
@@ -59,12 +56,6 @@ link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1146-respect"
     caption: "Ficha original: «Respect» – Louveteaux (Les Scouts, en francés)"
     icon: "link"
-  - url: "https://partage.lesscouts.be/fr/activites/sensaction/1149-respect"
-    caption: "Ficha original: «Respect» – Éclaireurs (Les Scouts, en francés)"
-    icon: "link"
-  - url: "https://partage.lesscouts.be/fr/activites/sensaction/1152-respect"
-    caption: "Ficha original: «Respect» – Pionniers (Les Scouts, en francés)"
-    icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
@@ -81,14 +72,6 @@ references:
     author: "Les Scouts ASBL"
     year: 2023
     url: "https://partage.lesscouts.be/fr/activites/sensaction/1146-respect"
-  - title: "Sens'Action – Respect (Éclaireurs)"
-    author: "Les Scouts ASBL"
-    year: 2023
-    url: "https://partage.lesscouts.be/fr/activites/sensaction/1149-respect"
-  - title: "Sens'Action – Respect (Pionniers)"
-    author: "Les Scouts ASBL"
-    year: 2023
-    url: "https://partage.lesscouts.be/fr/activites/sensaction/1152-respect"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
@@ -108,7 +91,7 @@ active_component: 3
 complexity_execution: 2
 complexity_organizer: 3
 main_type: "Dinámica de grupos"
-image_prompt: "Kids aged 8 to 11 in a scout hall playing a team game: one kid holding arms stretched out, another sitting against the wall in a wall-sit, a third standing on one leg, and a fourth running to take someone's place, all laughing with effort, a leader watching. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border."
+image_prompt: "A row of red and green apples on a wooden table, each slightly different in shape and color, one cut in half showing a small bruise, beside them a sheet of paper with an apple drawn and named like a character, colored pencils, warm light. No written words, no logos."
 activity_type:
   - "Dinámica de grupos"
   - "Juego"
@@ -141,10 +124,10 @@ rama_rovers:
   - 10  # Contribuyo pacíficamente a la resolución de conflictos evitando toda forma de intolerancia y violencia, promoviendo la paz.
 ---
 
-# Respeto
+# Respeto: Manzanas Únicas
 
 ## Resumen
-Una actividad para pensar qué es el respeto, ponerse en el lugar del otro y armar entre todos los acuerdos de convivencia del grupo. Es la ficha 14 de Sens'Action, de Les Scouts (Bélgica), en su versión 2023.
+Una actividad para pensar qué es el respeto y ponerse en el lugar del otro: una lluvia de ideas, el juego de los mosqueteros, unas manzanas «únicas» y una votación con los dedos. Es la ficha 14 de Sens'Action, de Les Scouts (Bélgica), en su versión 2023, para Baladins (Castores) y Louveteaux (Manada).
 
 ## Objetivos
 - Definir juntos qué es el respeto, hacia los demás y hacia uno mismo.
@@ -152,9 +135,6 @@ Una actividad para pensar qué es el respeto, ponerse en el lugar del otro y arm
 - Acordar los comportamientos que hacen que todos se sientan respetados.
 
 ## Desarrollo
-
-### Castores y Manada
-Les Scouts tiene una versión para Baladins y otra para Louveteaux. Las diferencias están marcadas.
 
 **Paso 1: ¿respeto? (10 min).** Hagan una lluvia de ideas: escriban «respeto» en el medio de una hoja A3. Para que todos puedan hablar, dividan al grupo en grupos de hasta 15. Cuando todos dieron sus ideas, se juntan y leen todas las palabras. Cada uno habla libremente de las palabras que dio.
 
@@ -192,36 +172,13 @@ Elijan 10 frases sobre las que haya que opinar (Les Scouts trae una lista en el 
 
 Cuando las opiniones son distintas (o alguien dice «depende»), cada uno explica su postura. No hay respuestas hechas, pero de la charla puede salir un acuerdo, una regla o una carta de convivencia que todos se esfuercen por respetar.
 
-### Scouts y Caminantes
-Les Scouts tiene una versión para Éclaireurs y otra para Pionniers. Son casi iguales.
-
-**Paso 1: ¿qué es el respeto? (20 min).** Dividan la Tropa (o la Comunidad) en grupos de unas cinco personas. Den a cada grupo tiras con situaciones (anexo de Les Scouts) para que las clasifiquen en tres columnas: situación respetuosa, situación irrespetuosa, y situación que no es especialmente una falta de respeto sino de buena onda (de amabilidad, de cuidado). Cada dirigente se suma a un grupo para coordinar la charla y que todos opinen libremente sobre la clasificación. Después, charlen sobre la importancia de la buena onda y el cuidado mutuo en el grupo y qué aporta.
-
-**Paso 2: el respeto hacia los demás (30 min).** El respeto se muestra de muchas formas. En grupos de cinco, hagan una lluvia de ideas: ¿por qué es importante el respeto? ¿Cómo se nota (el lenguaje, los gestos, lo que no se dice)? Después piensan qué comportamientos hay que tener en el grupo para que todos se sientan respetados, y los escriben en un afiche. Junten a todos y cada grupo cuenta lo que pensó. Decidan entre todos (cogestión) qué comportamientos les parecen más importantes y escríbanlos en una carta de convivencia. Para cerrar, protagonistas y dirigentes la firman.
-
-**Paso 3: desarrollar la autoestima (40 min).** Cada uno recibe una etiqueta con un comportamiento escrito (anexo de Les Scouts) y se la pega en la frente sin mirarla. Caminan libremente por una zona marcada y tratan a cada persona que cruzan como dice la etiqueta de esa persona. Después, charlen:
-- ¿Quién se sintió respetado y quién no? ¿Por qué?
-- ¿Es lindo (o no) sentirse respetado? ¿Por qué?
-- ¿Cómo quieren que los demás los traten?
-- ¿Cómo se sienten cuando no respetan a alguien? ¿Es lindo?
-- ¿Creen que todos tienen derecho a ser respetados?
-- ¿Qué hacer cuando uno no se siente respetado?
-
-Respetarse a uno mismo también es muy importante, y para eso es clave mejorar la autoestima. En general, la gente que no respeta a los demás suele tener una mala imagen de sí misma.
-- Cada uno se cuelga en la espalda algo donde escribir (por ejemplo, una hoja con un hilo).
-- Caminan por la zona (no muy grande, así se cruzan seguido).
-- Cada vez que se cruzan con alguien, le escriben un elogio, algo lindo, algo que valoran de esa persona… ¡pero tiene que ser sincero!
-
-Cuando todos escribieron en la espalda de todos, cada uno mira su hoja. Pregunten: ¿les costó escribirles a los demás? ¿Les gustó? ¿Sabían todo eso? ¿Alguien se lo había dicho alguna vez? Después, invítenlos a escribir ellos mismos sus fortalezas y cualidades. A algunos les puede costar: propónganles que, en cambio, escriban un momento en el que se sintieron orgullosos de sí mismos. Que se lleven la idea de que son únicos, con su propia identidad, y que pueden exigir que los demás los respeten.
-
 ## Cierre
 A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia (los acuerdos) de su Unidad, y vuelvan a ella cuando haga falta. Les Scouts ofrece herramientas para tomar decisiones en grupo en su plataforma («Kit conseil»).
 
 ## Notas para el educador
 - **Los mosqueteros:** las posturas cansan. Ajústenlas a la edad y al estado físico del grupo, y que nadie se fuerce hasta lastimarse: el objetivo es estar atentos al otro, no aguantar más que nadie.
 - **Las manzanas:** golpéenlas un rato antes para que se vean las marcas al cortarlas. Después, se las pueden comer.
-- **Las etiquetas:** elijan comportamientos que no humillen a nadie y estén atentos a cómo se siente cada uno. Al terminar, que todos se saquen la etiqueta y la lean, y charlen sobre lo vivido antes de pasar a los elogios.
-- **Anexos:** las frases, las tiras y las etiquetas están como adjuntos en las fichas originales (ver enlaces). Si no los tienen, armen las suyas con situaciones de la vida del grupo.
+- **Anexos:** las frases están como adjuntos en las fichas originales (ver enlaces). Si no los tienen, armen las suyas con situaciones de la vida del grupo.
 
 ## Texto original completo de la actividad
 
@@ -376,118 +333,6 @@ Tu trouveras sur la plateforme le Kit conseils, un outil pour t’aider dans cet
 - Annexe_L_14.1_phrases
 - Pièces jointes:
 - sensaction_annexe_14.1_Phrases.pdf
-- Créée le : 14/02/2023
-- Mise à jour le : 14/02/2023
-- Auteur : Les Scouts
-
-### Éclaireurs: «Respect»
-
-Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1149-respect>
-
-Étape 1 Qu’est-ce que le respect ? (20 minutes)
-
-Sépare la troupe en groupes. Distribue à chaque groupe des bandelettes qui proviennent de l’annexe_E_14.1_phrases. Demande-leur de classer ces bandelettes dans 3 colonnes distinctes : situation respectueuse – situation irrespectueuse – situation qui ne propose pas un manque de respect spécialement mais de bienveillance. Invite chaque animateur à rejoindre un groupe pour animer un débat et laisser les participants discuter et s’exprimer librement du classement. Propose ensuite de discuter sur l’importance de la bienveillance dans la troupe et de ce qu’elle apporte.
-
-Étape 2 Le respect envers les autres (30 minutes)
-
-Le respect se présente sous différentes formes, à travers différents moyens.
-
-Place les participants en petits-groupes de 5 et demande-leur de réaliser un brainstorming sur les raisons qui montrent que le respect est important et comment il se manifeste (langage, non-verbal, ect). Ensuite, demande-leur de réfléchir sur les comportements à adopter avec le groupe pour que chacun se sente respecté. Ils les écrivent sur un flipchart.
-
-Rassemble les groupes et propose leur d’expliquer leur réflexion. En cogestion, décidez quels comportements vous semblent les plus pertinents et inscrivez-les sur une charte. Pour conclure cette activité, invite les participants et les animateurs à venir la signer.
-
-Étape 3 Développer l’estime de soi (40 minutes)
-
-Donne à chaque participant une étiquette de l’annexe_E_14.2_étiquettes qu’ils collent sur leur front sans la regarder. Des comportements sont inscrits sur ces étiquettes, les participants vont devoir agir de telle sorte à y correspondre.
-
-Invite les participants à se balader librement dans une zone établie et à se comporter de la manière qui est indiquée sur l’étiquette de la personne qu’ils croisent.
-
-Ensuite, rassemble le groupe pour discuter de l’activité vécue avec eux :
-
-- Qui s’est senti respecté, pas respecté et pourquoi ?
-- Est-ce agréable de (ne pas) se sentir respecté et pourquoi ?
-- Comment voulez-vous que les autres se comportent avec vous ?
-- Comment vous sentez-vous lorsque vous ne respectez pas quelqu’un ? Est-ce agréable ?
-- Pensez-vous que chacun a le droit d’être respecté ?
-- Que faire lorsqu’on ne se sent pas respecté ?
-
-Se respecter soi-même, c’est également quelque chose de très important. Pour cela, améliorer l’estime de soi est primordial. Généralement, les gens qui ne respectent pas les autres ont tendance à avoir une mauvaise estime d’eux.
-
-- Invite les participants à placer un support pour écrire attaché sur leur dos (une feuille avec de la corde, par exemple)
-- Demande-leur de se balader dans la zone où vous vous trouvez (Ils vont régulièrement être en contact, donc pas trop grande).
-- Chaque fois qu’ils croisent un autre participant, ils doivent écrire un compliment, un mot gentil, quelque chose qu’ils apprécient chez la personne, etc. mais cela doit rester sincère !
-
-Une fois que tout le monde a écrit dans le dos de tout le monde, invite les participants à regarder le support qui était dans leur dos. Demande-leur de réagir à l’activité qu’ils ont vécue. Est-ce que c’était compliqué d’écrire chez les autres ?  Est-ce que vous avez apprécié ? Est-ce que vous étiez au courant de tout ça ? Cela vous a-t-il déjà été verbalisé ?  Ensuite, fais-leur comprendre qu’ils peuvent s’autoriser à écrire, à leur tour, leurs différentes forces et qualités. Cela peut s’avérer compliqué pour certains, propose-leur donc d’écrire à la place un moment où ils ont été fiers d’eux.
-
-Fais-leur comprendre qu’ils sont uniques avec leur propre identité et qu’ils peuvent exiger des autres qu’ils les respectent.
-
-- Matériel
-- Post-it
-- Crayons/bic/marqueurs
-- Affiches
-- Feuilles de papier
-- Corde
-- Annexe_E_14.1_phrases
-- Annexe_E_14.2_étiquettes
-- Pièces jointes:
-- annexe_14_1_phrases.pdf
-- annexe_14_2_étiquettes.pdf
-- Créée le : 14/02/2023
-- Mise à jour le : 14/02/2023
-- Auteur : Les Scouts
-
-### Pionniers: «Respect»
-
-Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1152-respect>
-
-Étape 1 : Qu’est-ce que le respect ? (20’)
-
-Sépare le poste en groupes de 5 personnes. Distribue à chaque groupe des bandelettes qui proviennent de l’Annexe_P_14.1_phrases. Demande-leur de classer ces bandelettes en 3 colonnes distinctes : situation respectueuse – situation irrespectueuse – situation qui ne propose pas un manque de respect spécialement mais de bienveillance. Invite chaque animateur à rejoindre un groupe pour animer un débat et laisser les participants discuter et s’exprimer librement du classement. Propose ensuite de discuter sur l’importance de la bienveillance dans la troupe et de ce qu’elle apporte.
-
-Étape 2 : Le respect envers les autres (30’)
-
-Le respect se présente sous différentes formes, à travers différents moyens.
-
-Place les participants en petits-groupes de 5 participants et demande-leur de réaliser un brainstorming sur les raisons pour lesquelles le respect est important et comment il se manifeste (langage, non-verbal, etc.). Ensuite, demande-leur de réfléchir aux comportements à adopter avec le groupe pour que chacun se sente respecté. Ils notent leurs réflexions sur… ?
-
-Rassemble les groupes et propose leur de partager leurs réflexions. En cogestion, décidez des comportements qui vous semblent les plus pertinents et inscrivez-les sur une charte. Pour conclure cette étape, invite les participants et les animateurs à venir la signer.
-
-Étape 3 Développer l’estime de soi (40’)
-
-Donne à chaque participant une étiquette sur laquelle est inscrit un comportement (Annexe_P_14.2_étiquettes). Ils la collent sur leur front sans la regarder.
-
-Invite les participant à se balader librement dans une zone établie et à se comporter de la manière qui est indiquée sur l’étiquette de la personne qu’ils croisent.
-
-Ensuite, rassemble le groupe pour discuter de l’activité vécue avec eux :
-
-- Qui s’est senti respecté, pas respecté et pourquoi ?
-- Est-ce agréable de (ne pas) se sentir respecté et pourquoi ?
-- Comment voulez-vous que les autres se comportent avec vous ?
-- Comment vous sentez-vous lorsque vous ne respectez pas quelqu’un ? Est-ce agréable ?
-- Pensez-vous que chacun a le droit d’être respecté ?
-- Que faire lorsqu’on ne se sent pas respecté ?
-
-Se respecter soi-même, c’est également quelque chose de très important. Pour cela, améliorer l’estime de soi est primordial. Généralement, les gens qui ne respectent pas les autres ont tendance à avoir une mauvaise estime d’eux.
-
-- Invite les participants à placer un support pour écrire attaché sur leur dos (une feuille avec de la corde par exemple)
-- Demande-leur de se balader dans la zone où vous vous trouvez (Ils vont régulièrement être en contact, donc pas trop grande).
-- Chaque fois qu’ils croisent un autre participant, ils doivent écrire un compliment, un mot gentil, quelque chose qu’ils apprécient chez la personne, ect, mais cela doit rester sincère !
-
-Une fois que tout le monde a écrit dans le dos de tout le monde, invite les participants à regarder le support qui était dans leur dos. Demande-leur de partager leurs réactions. Est-ce que c’était compliqué d’écrire chez les autres ?  Est-ce que vous avez apprécié ? Est-ce que vous étiez au courant de tout ça ? Cela vous a-t-il déjà été verbalisé ?  Ensuite, fais-leur comprendre qu’ils peuvent s’autoriser à écrire, à leur tour, leurs différentes forces et qualités. Cela peut s’avérer compliqué pour certains, propose-leur donc d’écrire à la place un moment où ils ont été fiers d’eux.
-
-Fais-leur comprendre qu’ils sont uniques avec leur propre identité et qu’ils peuvent exiger des autres qu’ils les respectent.
-
-- Matériel
-- Post-it
-- Crayons/bic/marqueurs
-- Affiches
-- Feuilles de papier
-- Corde
-- Annexe_P_14.1_phrases
-- Annexe_P_14.2_étiquettes
-- Pièces jointes:
-- Annexe_14_1_phrases_pio.pdf
-- Annexe_14_2_étiquettes_pio.pdf
 - Créée le : 14/02/2023
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
