@@ -14,7 +14,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/los-mosqueteros.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Salud"
 age: "7-18 años"

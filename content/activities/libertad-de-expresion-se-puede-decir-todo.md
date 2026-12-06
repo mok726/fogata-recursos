@@ -15,7 +15,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/libertad-de-expresion-se-puede-decir-todo.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "12-15 años"

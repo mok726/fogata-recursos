@@ -14,7 +14,6 @@ Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/es-gratis-senora.jpg"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "En edición: separar las versiones por rama"
 branch:
   - "Comunidad"
 age: "16-18 años"
