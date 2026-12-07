@@ -13,8 +13,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-castores.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Salud"
 age: "5-7 años"
