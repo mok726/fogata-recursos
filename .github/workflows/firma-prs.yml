@@ -8,12 +8,14 @@
 # - A mano (Actions → «Firma de los PR» → Run workflow) revisa todos
 #   los PR, abiertos y cerrados.
 #
-# Usa pull_request_target sin checkout: no corre código del PR.
+# Usa pull_request (pull_request_target no arranca en este repo). Los PR
+# salen de ramas de este mismo repo, así que el token tiene escritura.
+# No hace checkout: no corre código del PR.
 
 name: Firma de los PR
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, edited]
   workflow_dispatch:
 
@@ -70,7 +72,7 @@ jobs:
               core.info(`#${pr.number}: firma corregida`);
             }
 
-            if (context.eventName === 'pull_request_target') {
+            if (context.eventName === 'pull_request') {
               await revisar(context.payload.pull_request);
             } else {
               const prs = await github.paginate(github.rest.pulls.list, {
