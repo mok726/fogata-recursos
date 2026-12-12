@@ -39,9 +39,12 @@ jobs:
 
             function limpiar(body) {
               if (!body) return null;
-              const lineas = body.replace(/\r\n/g, '\n').split('\n');
+              // Comentarios HTML de atribución, aunque ocupen varias líneas.
+              const norm = body.replace(/\r\n/g, '\n');
+              const sinComentarios = norm.replace(new RegExp(`<!--\\s*${H}[\\s\\S]*?-->\\n?`, 'gi'), '');
+              const lineas = sinComentarios.split('\n');
               const quedan = lineas.filter(l => !quitar.some(r => r.test(l)));
-              if (quedan.length === lineas.length) return null;
+              if (quedan.length === lineas.length && sinComentarios === norm) return null;
               // Saca separadores y líneas vacías que quedaron al final.
               while (quedan.length && /^\s*(---+|\*\*\*+|___+)?\s*$/.test(quedan[quedan.length - 1])) quedan.pop();
               while (quedan.length && /^\s*$/.test(quedan[0])) quedan.shift();
