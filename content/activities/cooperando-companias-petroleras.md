@@ -17,8 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Cooperando"
 image: "/imagenes/actividades/cooperando-companias-petroleras.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
