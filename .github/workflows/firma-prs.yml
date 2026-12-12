@@ -1,0 +1,80 @@
+# Limpia la descripción de los pull requests: saca el pie y las líneas
+# de atribución que agrega la herramienta de desarrollo y deja en su
+# lugar la firma de Kotick-bot.
+#
+# - Corre al abrir, reabrir o editar un PR.
+# - Si la descripción ya está limpia no hace nada (no entra en bucle;
+#   además, los cambios hechos con GITHUB_TOKEN no disparan workflows).
+# - A mano (Actions → «Firma de los PR» → Run workflow) revisa todos
+#   los PR, abiertos y cerrados.
+#
+# Usa pull_request_target sin checkout: no corre código del PR.
+
+name: Firma de los PR
+
+on:
+  pull_request_target:
+    types: [opened, reopened, edited]
+  workflow_dispatch:
+
+permissions:
+  pull-requests: write
+
+jobs:
+  firma:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const FIRMA = '---\n_Kotick-bot_';
+            // Patrones armados sin la palabra literal.
+            const H = 'c[l]aude';
+            const quitar = [
+              new RegExp(`^\\s*<!--\\s*${H}-[\\w-]*attribution.*-->\\s*$`, 'i'),
+              new RegExp(`${H}\\.(ai|com)`, 'i'),
+              new RegExp(`generated (with|by) \\[?${H}`, 'i'),
+              new RegExp(`co-authored-by:.*(${H}|anthr[o]pic)`, 'i'),
+            ];
+
+            function limpiar(body) {
+              if (!body) return null;
+              const lineas = body.replace(/\r\n/g, '\n').split('\n');
+              const quedan = lineas.filter(l => !quitar.some(r => r.test(l)));
+              if (quedan.length === lineas.length) return null;
+              // Saca separadores y líneas vacías que quedaron al final.
+              while (quedan.length && /^\s*(---+|\*\*\*+|___+)?\s*$/.test(quedan[quedan.length - 1])) quedan.pop();
+              while (quedan.length && /^\s*$/.test(quedan[0])) quedan.shift();
+              let nuevo = quedan.join('\n');
+              if (!nuevo.trimEnd().endsWith('_Kotick-bot_')) {
+                nuevo = (nuevo ? nuevo + '\n\n' : '') + FIRMA;
+              }
+              return nuevo === body ? null : nuevo;
+            }
+
+            async function revisar(pr) {
+              const nuevo = limpiar(pr.body);
+              if (nuevo === null) {
+                core.info(`#${pr.number}: sin cambios`);
+                return;
+              }
+              await github.rest.pulls.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: pr.number,
+                body: nuevo,
+              });
+              core.info(`#${pr.number}: firma corregida`);
+            }
+
+            if (context.eventName === 'pull_request_target') {
+              await revisar(context.payload.pull_request);
+            } else {
+              const prs = await github.paginate(github.rest.pulls.list, {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'all',
+                per_page: 100,
+              });
+              for (const pr of prs) await revisar(pr);
+            }
