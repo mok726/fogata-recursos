@@ -13,8 +13,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-museo-salvaje.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Naturaleza"
 age: "6-12 años"
