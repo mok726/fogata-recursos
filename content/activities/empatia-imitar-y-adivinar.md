@@ -17,8 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Empatía"
 image: "/imagenes/actividades/empatia-imitar-y-adivinar.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:

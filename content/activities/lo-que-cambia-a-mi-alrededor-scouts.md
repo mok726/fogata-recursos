@@ -13,8 +13,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-scouts.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Comunidad"
 age: "12-16 años"
