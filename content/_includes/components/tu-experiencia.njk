@@ -9,17 +9,14 @@
   data-turnstile="{{ site.experiencia.turnstile }}"
   aria-labelledby="exp-titulo">
 
-  <h2 id="exp-titulo">
-    <span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span>
-    Tu experiencia con esta actividad
-  </h2>
+  {# Un renglón siempre visible (en PC): título, «Yo la hice» y
+     estrellas. Lo demás queda plegado en «Contanos más». #}
+  <div class="exp-cabecera">
+    <h2 class="exp-titulo" id="exp-titulo">
+      <span class="material-symbols-outlined exp-ico" aria-hidden="true">local_fire_department</span>
+      Tu experiencia
+    </h2>
 
-  <p class="exp-conteo" data-exp-conteo hidden>
-    <span class="material-symbols-outlined" aria-hidden="true">groups</span>
-    <span data-exp-conteo-txt></span>
-  </p>
-
-  <div class="exp-fila">
     <button type="button" class="ficha-accion exp-hecha" data-exp-hecha aria-pressed="false">
       <span class="material-symbols-outlined" aria-hidden="true">task_alt</span>
       <span data-exp-hecha-txt>Yo la hice</span>
@@ -31,7 +28,20 @@
         <button type="button" class="exp-estrella" data-exp-estrella="{{ n }}" aria-pressed="false" aria-label="{{ n }} de 5" title="{{ n }} de 5">★</button>
       {% endfor %}
     </div>
+
+    <span class="exp-conteo" data-exp-conteo hidden>
+      <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+      <span data-exp-conteo-txt></span>
+    </span>
   </div>
+
+  <details class="exp-mas">
+    <summary>
+      <span class="exp-mas-txt">Contanos más<span class="exp-mas-det">: cómo te fue, tu nota privada o un problema</span></span>
+      <span class="exp-resumen" data-exp-resumen></span>
+      <span class="material-symbols-outlined exp-flecha" aria-hidden="true">expand_more</span>
+    </summary>
+    <div class="exp-cuerpo">
 
   <details class="exp-bloque">
     <summary>Contanos cómo te fue <small>(opcional)</small></summary>
@@ -58,7 +68,7 @@
   </details>
 
   <details class="exp-bloque">
-    <summary>Mi nota privada</summary>
+    <summary>Tu nota privada</summary>
     <textarea data-exp-nota rows="3" placeholder="Por ejemplo: la hicimos en el campamento de 2026, faltó soga."></textarea>
     <small>Queda solo en este navegador: no se envía a ningún lado.</small>
   </details>
@@ -89,8 +99,10 @@
   <p class="exp-estado" data-exp-estado role="status" aria-live="polite"></p>
 
   <p class="exp-legal">
-    Sin cuentas ni cookies. Lo que marcás queda guardado en tu navegador; «Yo la hice», la calificación y los datos de cómo te fue se envían en forma anónima para mejorar las fichas.
+    <strong>100 % anónimo.</strong> Sin cuentas ni cookies. Lo que marcás queda guardado en tu navegador; «Yo la hice», la calificación y los datos de cómo te fue se envían en forma anónima para mejorar las fichas.
     <a href="{{ '/privacidad/' | url }}#tu-experiencia">Más detalles</a>.
   </p>
+    </div>
+  </details>
 </section>
 <script src="{{ '/js/experiencia.js' | url }}?v={{ buildDate.getTime() }}" defer></script>

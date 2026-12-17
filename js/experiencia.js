@@ -151,6 +151,7 @@
   var campos = caja.querySelectorAll("[data-exp-campo]");
   var nota = caja.querySelector("[data-exp-nota]");
   var lineaEstado = caja.querySelector("[data-exp-estado]");
+  var resumen = caja.querySelector("[data-exp-resumen]");
 
   function estado(txt) {
     lineaEstado.textContent = txt;
@@ -177,6 +178,12 @@
       c.value = v === null || v === undefined ? "" : v;
     });
     if (document.activeElement !== nota) nota.value = d.nota || "";
+    // Resumen en la línea plegada: lo que esta persona ya marcó.
+    var partes = [];
+    if (d.dificultad || d.funciono || d.duracion) partes.push("ya contaste cómo te fue");
+    if (d.nota) partes.push("tenés una nota");
+    resumen.textContent = partes.join(" · ");
+    resumen.hidden = !partes.length;
   }
 
   function fecha(iso) {
@@ -271,7 +278,7 @@
     boton.disabled = true;
     llamar("POST", "/problema", cuerpo).then(function () {
       form.reset();
-      form.closest("details").open = false;
+      form.closest(".exp-bloque").open = false;
       estado("Reporte enviado. ¡Gracias por avisar!");
     }, function (err) {
       estado("No se pudo enviar el reporte (" + err.message + "). Probá de nuevo más tarde o usá el formulario de comentarios.");
