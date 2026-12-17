@@ -288,6 +288,14 @@
     });
   });
 
+  var mas = caja.querySelector(".exp-mas");
+  var cerrar = caja.querySelector("[data-exp-cerrar]");
+  if (mas && cerrar) cerrar.addEventListener("click", function () {
+    mas.open = false;
+    mas.querySelector("summary").focus();
+    if (caja.getBoundingClientRect().top < 0) caja.scrollIntoView({ block: "nearest" });
+  });
+
   // ---------- contador público ----------
 
   function contador() {

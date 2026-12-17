@@ -1397,3 +1397,10 @@ a.branch-name-link:focus-visible {
   .exp-mas-det { display: none; }
   .exp-cabecera { gap: .4rem .75rem; }
 }
+
+/* Abierta: el renglón dice «Cerrar» y hay otro botón al final. */
+.exp-txt-abierto { display: none; }
+.exp-mas[open] .exp-txt-cerrado,
+.exp-mas[open] .exp-resumen { display: none; }
+.exp-mas[open] .exp-txt-abierto { display: inline; font-weight: 600; color: #23402a; }
+.exp-cerrar { margin-top: .75rem; }
