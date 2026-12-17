@@ -40,6 +40,18 @@ module.exports = {
   },
 
   repository:
-    "https://github.com/mok726/fogata-recursos"
+    "https://github.com/mok726/fogata-recursos",
+
+  // «Tu experiencia» en cada ficha (js/experiencia.js). `api` es el
+  // servicio de servicios/experiencia (Cloudflare Worker + D1); vacío =
+  // solo funciona lo personal (marca, estrellas y nota en el navegador),
+  // sin envíos ni contador. `mostrarDesde`: el contador «la hicieron»
+  // aparece recién con esa cantidad. `turnstile`: clave pública
+  // (site key) de Cloudflare Turnstile para los reportes; vacía = sin.
+  experiencia: {
+    api: process.env.EXPERIENCIA_API ?? "https://api.fogata.com.ar",
+    mostrarDesde: 3,
+    turnstile: ""
+  }
 
 };

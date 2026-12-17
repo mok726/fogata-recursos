@@ -1,0 +1,29 @@
+# Servicio «Tu experiencia» de Fogata de Recursos (ver README.md).
+name = "fogata-experiencia"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Dominio propio: Cloudflare crea solo el registro DNS de
+# api.fogata.com.ar al publicar (la zona ya está en esta cuenta).
+routes = [
+  { pattern = "api.fogata.com.ar", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fogata-experiencia"
+# Reemplazar por el id que devuelve `npx wrangler d1 create fogata-experiencia`.
+database_id = "PONER-AQUI-EL-ID"
+
+[vars]
+# Sitios que pueden llamar al servicio (separados por coma).
+ORIGENES = "https://fogata.com.ar,https://www.fogata.com.ar,http://localhost:8080"
+# Escrituras por día y por conexión (hash de IP) antes de frenar.
+LIMITE_DIARIO = "120"
+# Reportes de problemas por día y por conexión.
+LIMITE_PROBLEMAS = "6"
+
+# Secretos (no van acá; se cargan con `npx wrangler secret put …`):
+#   SECRETO           texto largo al azar, para los hashes de las respuestas
+#   ADMIN_TOKEN       clave para leer el resumen y los problemas
+#   TURNSTILE_SECRET  opcional: si existe, los reportes piden Turnstile

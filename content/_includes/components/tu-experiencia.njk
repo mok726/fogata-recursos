@@ -1,0 +1,96 @@
+{# «Tu experiencia»: acciones anónimas de quien usó la ficha.
+   Todo se guarda en el navegador (js/experiencia.js); lo que no es
+   la nota privada se manda sin identificar a nadie al servicio de
+   servicios/experiencia. Sin JavaScript no se muestra. #}
+<section class="experiencia" data-experiencia hidden
+  data-ficha="{{ page.fileSlug }}"
+  data-api="{{ site.experiencia.api }}"
+  data-mostrar-desde="{{ site.experiencia.mostrarDesde }}"
+  data-turnstile="{{ site.experiencia.turnstile }}"
+  aria-labelledby="exp-titulo">
+
+  <h2 id="exp-titulo">
+    <span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span>
+    Tu experiencia con esta actividad
+  </h2>
+
+  <p class="exp-conteo" data-exp-conteo hidden>
+    <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+    <span data-exp-conteo-txt></span>
+  </p>
+
+  <div class="exp-fila">
+    <button type="button" class="ficha-accion exp-hecha" data-exp-hecha aria-pressed="false">
+      <span class="material-symbols-outlined" aria-hidden="true">task_alt</span>
+      <span data-exp-hecha-txt>Yo la hice</span>
+    </button>
+
+    <div class="exp-estrellas" role="group" aria-label="Tu calificación (de 1 a 5)">
+      <span class="exp-etq">Tu calificación:</span>
+      {% for n in range(1, 6) %}
+        <button type="button" class="exp-estrella" data-exp-estrella="{{ n }}" aria-pressed="false" aria-label="{{ n }} de 5" title="{{ n }} de 5">★</button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <details class="exp-bloque">
+    <summary>Contanos cómo te fue <small>(opcional)</small></summary>
+    <div class="exp-campos">
+      <fieldset class="exp-dificultad">
+        <legend>Dificultad real</legend>
+        <label><input type="radio" name="exp-dificultad" value="facil"> Fácil</label>
+        <label><input type="radio" name="exp-dificultad" value="media"> Media</label>
+        <label><input type="radio" name="exp-dificultad" value="dificil"> Difícil</label>
+      </fieldset>
+
+      <fieldset class="exp-funciono">
+        <legend>Funcionó con</legend>
+        <label>Edades de <input type="number" inputmode="numeric" min="3" max="99" data-exp-campo="edad_min"> a <input type="number" inputmode="numeric" min="3" max="99" data-exp-campo="edad_max"> años</label>
+        <label><input type="number" inputmode="numeric" min="1" max="1000" data-exp-campo="cantidad"> participantes</label>
+      </fieldset>
+
+      <fieldset class="exp-duracion">
+        <legend>¿Cuánto tardó?</legend>
+        <label><input type="number" inputmode="numeric" min="1" max="1440" data-exp-campo="duracion"> minutos</label>
+        {% if duration %}<small>La ficha dice: {{ duration }}</small>{% endif %}
+      </fieldset>
+    </div>
+  </details>
+
+  <details class="exp-bloque">
+    <summary>Mi nota privada</summary>
+    <textarea data-exp-nota rows="3" placeholder="Por ejemplo: la hicimos en el campamento de 2026, faltó soga."></textarea>
+    <small>Queda solo en este navegador: no se envía a ningún lado.</small>
+  </details>
+
+  <details class="exp-bloque exp-problema">
+    <summary>Reportar un problema</summary>
+    <form data-exp-problema>
+      <label>Tipo
+        <select name="categoria" required>
+          <option value="enlace">Enlace roto</option>
+          <option value="error">Error en la ficha</option>
+          <option value="seguridad">Problema de seguridad</option>
+          <option value="otro">Otro</option>
+        </select>
+      </label>
+      <label>Qué pasa
+        <textarea name="texto" rows="3" minlength="3" maxlength="1000" required placeholder="Contanos qué está mal y, si podés, dónde."></textarea>
+      </label>
+      <div data-exp-turnstile></div>
+      <button type="submit" class="ficha-accion">
+        <span class="material-symbols-outlined" aria-hidden="true">flag</span>
+        Enviar reporte
+      </button>
+      <small>Es anónimo. Si querés que te responda, usá el <a href="{{ '/feedback/' | url }}?type=activity&amp;title={{ title | urlencode }}&amp;url={{ page.url | url | urlencode }}">formulario de comentarios</a>.</small>
+    </form>
+  </details>
+
+  <p class="exp-estado" data-exp-estado role="status" aria-live="polite"></p>
+
+  <p class="exp-legal">
+    Sin cuentas ni cookies. Lo que marcás queda guardado en tu navegador; «Yo la hice», la calificación y los datos de cómo te fue se envían en forma anónima para mejorar las fichas.
+    <a href="{{ '/privacidad/' | url }}#tu-experiencia">Más detalles</a>.
+  </p>
+</section>
+<script src="{{ '/js/experiencia.js' | url }}?v={{ buildDate.getTime() }}" defer></script>
