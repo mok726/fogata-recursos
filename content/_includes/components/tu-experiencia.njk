@@ -37,7 +37,8 @@
 
   <details class="exp-mas">
     <summary>
-      <span class="exp-mas-txt">Contanos más<span class="exp-mas-det">: cómo te fue, avisanos de un problema o creá tu nota privada</span></span>
+      <span class="exp-mas-txt exp-txt-cerrado">Contanos más<span class="exp-mas-det">: cómo te fue, avisanos de un problema o creá tu nota privada</span></span>
+      <span class="exp-mas-txt exp-txt-abierto">Cerrar</span>
       <span class="exp-resumen" data-exp-resumen></span>
       <span class="material-symbols-outlined exp-flecha" aria-hidden="true">expand_more</span>
     </summary>
@@ -103,6 +104,10 @@
     <strong>100 % anónimo.</strong> Sin cuentas ni cookies. Lo que marcás queda guardado en tu navegador; «Yo la hice», la calificación y los datos de cómo te fue se envían en forma anónima para mejorar las fichas.
     <a href="{{ '/privacidad/' | url }}#tu-experiencia">Más detalles</a>.
   </p>
+      <button type="button" class="ficha-accion exp-cerrar" data-exp-cerrar>
+        <span class="material-symbols-outlined" aria-hidden="true">expand_less</span>
+        Cerrar
+      </button>
     </div>
   </details>
 </section>
