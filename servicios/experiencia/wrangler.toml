@@ -12,8 +12,8 @@ routes = [
 [[d1_databases]]
 binding = "DB"
 database_name = "fogata-experiencia"
-# Reemplazar por el id que devuelve `npx wrangler d1 create fogata-experiencia`.
-database_id = "PONER-AQUI-EL-ID"
+# Base creada el 17/12/2026 (`npx wrangler d1 create fogata-experiencia`).
+database_id = "75b1952f-71f3-4404-b128-0276636771cb"
 
 [vars]
 # Sitios que pueden llamar al servicio (separados por coma).
