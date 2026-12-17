@@ -1269,42 +1269,60 @@ a.branch-name-link:focus-visible {
 
 
 /* ===== Tu experiencia (components/tu-experiencia.njk) ===== */
+/* Compacta: un renglón (título, «Yo la hice», estrellas) y el resto
+   plegado en «Contanos más». */
 .experiencia {
-  margin: 2rem 0;
-  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  padding: .6rem 1.1rem;
   background: #fffaf0;
   border: 1px solid #e2d3b1;
-  border-radius: 24px;
+  border-radius: 18px;
 }
-.experiencia h2 {
-  display: flex;
-  align-items: center;
-  gap: .5rem;
-  margin: 0 0 .75rem;
-  font-size: 1.25rem;
-  color: #23402a;
-}
-.experiencia h2 .material-symbols-outlined { color: #e8732c; }
-.exp-conteo {
-  display: flex;
-  align-items: center;
-  gap: .4rem;
-  margin: 0 0 .75rem;
-  font-weight: 600;
-  color: #23402a;
-}
-.exp-fila {
+.exp-cabecera {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .75rem 1.5rem;
-  margin-bottom: .75rem;
+  gap: .4rem 1.25rem;
 }
+.exp-titulo {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  margin: 0;
+  font-size: 1.1rem;
+  color: #23402a;
+}
+.exp-ico { color: #e8732c; }
 .exp-hecha[aria-pressed="true"] {
   background: #23402a;
   border-color: #23402a;
   color: white;
 }
+.exp-conteo {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  margin-left: auto;
+  font-size: .9rem;
+  font-weight: 600;
+  color: #23402a;
+}
+.exp-mas { margin-top: .4rem; }
+.exp-mas > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem .75rem;
+  cursor: pointer;
+  list-style: none;
+  font-size: .9rem;
+  color: #6b6b6b;
+}
+.exp-mas > summary::-webkit-details-marker { display: none; }
+.exp-mas > summary:hover .exp-mas-txt { color: #23402a; text-decoration: underline; }
+.exp-mas[open] .exp-flecha { transform: rotate(180deg); }
+.exp-resumen { color: #b06a12; font-weight: 600; }
+.exp-cuerpo { padding-top: .25rem; }
 .exp-estrellas { display: flex; align-items: center; gap: .1rem; }
 .exp-etq { margin-right: .4rem; font-size: .95rem; }
 .exp-estrella {
@@ -1368,10 +1386,14 @@ a.branch-name-link:focus-visible {
 .exp-problema button { align-self: flex-start; }
 .exp-bloque small { display: block; color: #6b6b6b; }
 .exp-bloque summary small { display: inline; }
-.experiencia[hidden], .exp-conteo[hidden], .exp-problema[hidden] { display: none; }
+.experiencia[hidden], .exp-conteo[hidden], .exp-cabecera .exp-conteo[hidden], .exp-problema[hidden], .exp-resumen[hidden] { display: none; }
 .exp-estado { min-height: 1.2em; margin: .5rem 0 0; font-weight: 600; color: #23402a; }
 .exp-legal { margin: .5rem 0 0; font-size: .85rem; color: #6b6b6b; }
 
 @media print {
   .experiencia { display: none !important; }
+}
+@media (max-width: 600px) {
+  .exp-mas-det { display: none; }
+  .exp-cabecera { gap: .4rem .75rem; }
 }
