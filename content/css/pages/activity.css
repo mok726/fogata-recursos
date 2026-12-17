@@ -1267,3 +1267,111 @@ a.branch-name-link:focus-visible {
   text-decoration: underline;
 }
 
+
+/* ===== Tu experiencia (components/tu-experiencia.njk) ===== */
+.experiencia {
+  margin: 2rem 0;
+  padding: 1.25rem 1.5rem;
+  background: #fffaf0;
+  border: 1px solid #e2d3b1;
+  border-radius: 24px;
+}
+.experiencia h2 {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0 0 .75rem;
+  font-size: 1.25rem;
+  color: #23402a;
+}
+.experiencia h2 .material-symbols-outlined { color: #e8732c; }
+.exp-conteo {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  margin: 0 0 .75rem;
+  font-weight: 600;
+  color: #23402a;
+}
+.exp-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.5rem;
+  margin-bottom: .75rem;
+}
+.exp-hecha[aria-pressed="true"] {
+  background: #23402a;
+  border-color: #23402a;
+  color: white;
+}
+.exp-estrellas { display: flex; align-items: center; gap: .1rem; }
+.exp-etq { margin-right: .4rem; font-size: .95rem; }
+.exp-estrella {
+  border: 0;
+  background: none;
+  padding: 0 .1rem;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #d8cbb0;
+  cursor: pointer;
+}
+.exp-estrella.encendida { color: #e8a12c; }
+.exp-estrella:hover,
+.exp-estrella:focus-visible { color: #e8732c; outline-offset: 2px; }
+.exp-bloque {
+  margin: .5rem 0;
+  border-top: 1px solid #eadfc6;
+  padding-top: .5rem;
+}
+.exp-bloque summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #23402a;
+}
+.exp-bloque summary small { font-weight: normal; color: #6b6b6b; }
+.exp-campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: .75rem 1.5rem;
+  margin-top: .75rem;
+}
+.exp-campos fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+}
+.exp-campos legend { font-weight: 600; margin-bottom: .25rem; }
+.exp-dificultad { flex-direction: row !important; flex-wrap: wrap; gap: .35rem 1rem !important; }
+.exp-campos input[type="number"] {
+  width: 4.5em;
+  padding: .2rem .35rem;
+  border: 1px solid #d1c4a5;
+  border-radius: 8px;
+  font: inherit;
+}
+.exp-bloque textarea,
+.exp-bloque select {
+  width: 100%;
+  margin: .5rem 0 .25rem;
+  padding: .4rem .5rem;
+  border: 1px solid #d1c4a5;
+  border-radius: 10px;
+  font: inherit;
+  box-sizing: border-box;
+}
+.exp-problema form { display: flex; flex-direction: column; gap: .5rem; margin-top: .5rem; }
+.exp-problema form label { display: block; }
+.exp-problema button { align-self: flex-start; }
+.exp-bloque small { display: block; color: #6b6b6b; }
+.exp-bloque summary small { display: inline; }
+.experiencia[hidden], .exp-conteo[hidden], .exp-problema[hidden] { display: none; }
+.exp-estado { min-height: 1.2em; margin: .5rem 0 0; font-weight: 600; color: #23402a; }
+.exp-legal { margin: .5rem 0 0; font-size: .85rem; color: #6b6b6b; }
+
+@media print {
+  .experiencia { display: none !important; }
+}
