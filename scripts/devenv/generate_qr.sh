@@ -5,7 +5,7 @@
 
 
 # Directorios (relativos a la raíz del repo, sin importar desde dónde se corra)
-REPO="$(cd "$(dirname "$(readlink -f "$0")")/../.." && pwd)"
+REPO="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 ACTIVITIES_DIR="$REPO/content/activities"
 QR_DIR="$REPO/imagenes/actividades/qr"
 
