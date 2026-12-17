@@ -37,7 +37,7 @@
 
   <details class="exp-mas">
     <summary>
-      <span class="exp-mas-txt">Contanos más<span class="exp-mas-det">: cómo te fue, tu nota privada o un problema</span></span>
+      <span class="exp-mas-txt">Contanos más<span class="exp-mas-det">: cómo te fue, avisanos de un problema o creá tu nota privada</span></span>
       <span class="exp-resumen" data-exp-resumen></span>
       <span class="material-symbols-outlined exp-flecha" aria-hidden="true">expand_more</span>
     </summary>
@@ -67,14 +67,8 @@
     </div>
   </details>
 
-  <details class="exp-bloque">
-    <summary>Tu nota privada</summary>
-    <textarea data-exp-nota rows="3" placeholder="Por ejemplo: la hicimos en el campamento de 2026, faltó soga."></textarea>
-    <small>Queda solo en este navegador: no se envía a ningún lado.</small>
-  </details>
-
   <details class="exp-bloque exp-problema">
-    <summary>Reportar un problema</summary>
+    <summary>Avisanos de un problema</summary>
     <form data-exp-problema>
       <label>Tipo
         <select name="categoria" required>
@@ -95,6 +89,13 @@
       <small>Es anónimo. Si querés que te responda, usá el <a href="{{ '/feedback/' | url }}?type=activity&amp;title={{ title | urlencode }}&amp;url={{ page.url | url | urlencode }}">formulario de comentarios</a>.</small>
     </form>
   </details>
+
+  <details class="exp-bloque">
+    <summary>Tu nota privada</summary>
+    <textarea data-exp-nota rows="3" placeholder="Por ejemplo: la hicimos en el campamento de 2026, faltó soga."></textarea>
+    <small>Queda solo en este navegador: no se envía a ningún lado.</small>
+  </details>
+
 
   <p class="exp-estado" data-exp-estado role="status" aria-live="polite"></p>
 
