@@ -41,7 +41,7 @@ Hace falta Node 20 o más y la cuenta de Cloudflare donde está la zona
 ```sh
 npx wrangler login
 npx wrangler d1 create fogata-experiencia
-# copiar el database_id que muestra a wrangler.toml
+# (ya hecho: el database_id quedó en wrangler.toml)
 npx wrangler d1 execute fogata-experiencia --remote --file=schema.sql
 npx wrangler secret put SECRETO        # pegar un texto largo al azar
 npx wrangler secret put ADMIN_TOKEN    # otra clave larga, para leer los datos
