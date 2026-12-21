@@ -13,8 +13,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/que-velada.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Comunidad"
 age: "6-18 años"

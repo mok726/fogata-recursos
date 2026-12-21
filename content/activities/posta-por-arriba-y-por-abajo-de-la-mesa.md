@@ -17,8 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/posta-por-arriba-y-por-abajo-de-la-mesa.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:

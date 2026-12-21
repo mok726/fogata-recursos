@@ -12,8 +12,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/preguntas-inocentes.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Comunidad"
 age: "18+ años"
