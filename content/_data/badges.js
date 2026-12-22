@@ -2480,6 +2480,10 @@ sections: {
       url: ""
     },
     {
+      name: "«Juegos de Stalking», 20 juegos de acecho (manual sin autor ni fecha, compartido por la Agrupación Nacional de Boy Scouts de Chile; solo mecánicas, texto propio)",
+      url: "https://boyscouts.cl/download/juegos-de-stalking/"
+    },
+    {
       name: "Ropes and Poles, blog de pionerismo scout de Sudáfrica (CC BY-NC-SA 2.5)",
       url: "https://ropesandpoles.blogspot.com/"
     }
@@ -2546,6 +2550,10 @@ sections: {
     L: {
       title: "Cocina de Campamento",
       description: "Planificar el menú, cocinar en las brasas, en una vara, en una naranja o en un horno de cartón, con higiene y con el calentador seguro."
+    },
+    N: {
+      title: "Acecho y Camuflaje",
+      description: "Juegos tradicionales para acercarse sin ser visto, esconderse rápido, observar y anotar detalles a distancia y explorar un terreno con táctica (mecánicas de «Juegos de Stalking», con texto propio)."
     }
   }
 },
@@ -3472,6 +3480,10 @@ sections: {
     M: {
       title: "Estación Meteorológica",
       description: "Instrumentos caseros para que la patrulla mida el tiempo (viento, lluvia, presión y temperatura) y experimentos para entender el cielo."
+    },
+    P: {
+      title: "Consumos y Cuidados",
+      description: "Publicidad, ultraprocesados, alcohol y consumos problemáticos: mirar críticamente lo que nos venden, cuidarnos entre pares y saber a quién pedir ayuda (de «Tomá la voz», Ministerio de Educación y SEDRONAR, CC BY-NC-SA)."
     },
   }  
 },

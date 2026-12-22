@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,6 +79,10 @@ references:
     year: 1908
     series: "Project Gutenberg, eBook #65993"
     url: "https://www.gutenberg.org/ebooks/65993"
+  - title: "Juegos de Stalking, juego 6: «Juego de las manifestaciones» (referencia alternativa)"
+    author: "Autor desconocido"
+    series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
+    url: "https://boyscouts.cl/download/juegos-de-stalking/"
 
 # ========== LICENCIA ==========
 license:
@@ -173,6 +177,9 @@ Un juego al aire libre para practicar acercarse sin ser visto y, al mismo tiempo
 - ¿Dónde se usa este tipo de observación (observación de aves y animales, guardaparques)?
 
 > **Nota de seguridad:** con chicos, el área tiene que estar bien delimitada y conocida. Nada de esconderse en lugares peligrosos (zanjas, agua, alambrados), y se cuenta a todos al volver.
+
+## Notas para el educador
+- En «Juegos de Stalking» (juego 6, enlace en las referencias) el árbitro avisa cada «manifestación» con un silbido largo y el brazo en alto; los espías anotan lo que ven y el árbitro les descuenta un punto cada vez que los descubre.
 
 ## Texto original completo de la actividad
 
