@@ -3660,6 +3660,61 @@ sections: {
       description: "Emociones, la propia comunidad y metas concretas para actuar."
     }
   }
+},
+
+{
+  id: "cienideas",
+  name: "100 Ideas para la Manada",
+  description:
+    "Juegos, salidas, manualidades y dinámicas para reuniones de Manada sacados de un viejo folleto de ideas para Akelas.",
+  summary:
+    "Treinta ideas elegidas del folleto **«100 Ideas para Reuniones de Manadas y Rondas»**, una traducción chilena mecanografiada, sin autor ni fecha, de un folleto anglosajón de ideas para dirigentes de Manada (por lo que cuenta, de los años sesenta). \n\n<p>Se dejaron afuera las ideas que son solo consejos de organización (cuadros de adelanto, trofeos, memoria anual, invitaciones al Comité de Grupo), las que dependen del esquema de progresión de la época y las que hoy no van (como fumar en el local para simular un incendio). \n\n<p>Cada ficha trae el texto pasado al castellano rioplatense, ordenado en pasos, con notas para hoy y el texto original completo.",
+  logo: "/imagenes/insignias/cienideas.png",
+  hero_prompt: "Wide shot of a lively cub scout meeting in a community hall with bare walls and an open door to a sunny yard: one group of children aged 7 to 10 building little boats at a table, another acting a short scene, another following arrows on the floor with a compass, an adult leader laughing in the middle. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "«100 Ideas para Reuniones de Manadas y Rondas» (folleto mecanografiado, traducción chilena, sin autor ni fecha)",
+      url: ""
+    }
+  ],
+  license: {
+    type: "Autor desconocido",
+    url: "",
+    note: "El folleto no dice autor, año ni licencia. Se reproduce con mención de la fuente y sin fines de lucro; si sos titular y preferís que no esté publicado, lo retiro. Los agregados de Fogata se publican con CC BY-NC-SA 4.0."
+  },
+  attribution: {
+    organization: "Fogata de Recursos",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según la reunión, el lugar y lo que la Manada tenga ganas de hacer.",
+    rules: [
+      "Adaptá cada idea a tu Manada y a las metas de tu organización scout nacional"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Salidas y Rastros",
+      description: "Mapas del tesoro, rumbos con brújula y salidas al parque o al campo."
+    },
+    B: {
+      title: "Reuniones Distintas",
+      description: "La Manada muda, la reunión accidentada, la pista de los nativos y una inspección en forma de juego."
+    },
+    C: {
+      title: "Observación",
+      description: "Juegos para mirar con atención: qué cambió, qué hay en el local, qué hay en la lista."
+    },
+    D: {
+      title: "Manos a la Obra",
+      description: "Siluetas, nudos, barcos, sombras, zumbas, flores de pan y utensilios de arcilla."
+    },
+    E: {
+      title: "Contar, Actuar y Pensar",
+      description: "Historias, actuaciones, la patria en un rompecabezas, los peligros de la casa y la Ley y la Promesa."
+    }
+  }
 }
 
   ];
