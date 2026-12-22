@@ -80,6 +80,10 @@ references:
   - title: "Scouting Games, by Robert Baden-Powell"
     author: "The Online Books Page"
     url: "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141"
+  - title: "Juegos de Stalking, juego 11: «Equipo contra equipo» (referencia alternativa)"
+    author: "Autor desconocido"
+    series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
+    url: "https://boyscouts.cl/download/juegos-de-stalking/"
 
 # ========== LICENCIA ==========
 license:
@@ -170,6 +174,9 @@ Un juego de avance a cubierto y de vista: unas patrullas atacan un campamento y 
 - ¿Qué fue más fácil: atacar o defender?
 
 > **Nota de seguridad:** marcá bien los límites del terreno, que nadie juegue solo fuera de la vista de un adulto y contá a todos al terminar.
+
+## Notas para el educador
+- En «Juegos de Stalking» (juego 11, enlace en las referencias) los dos equipos llevan número en la frente y una marca de equipo; cada número bien anotado vale un punto y cada error resta dos.
 
 ## Texto original completo de la actividad
 

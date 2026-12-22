@@ -77,6 +77,10 @@ references:
     year: 1944
     series: "Internet Archive, 2015.206592"
     url: "https://archive.org/details/in.ernet.dli.2015.206592"
+  - title: "Juegos de Stalking, juegos 2 y 3: «La aproximación» y «Aproximación adivinada» (referencia alternativa)"
+    author: "Autor desconocido"
+    series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
+    url: "https://boyscouts.cl/download/juegos-de-stalking/"
 
 # ========== LICENCIA ==========
 license:
@@ -161,6 +165,9 @@ Un juego para aprender a acercarse sin ser visto, como un cazador que se acerca 
 ## Cierre
 - ¿Qué técnica funcionó mejor para no ser visto?
 - ¿Cómo se pisa sin hacer ruido?
+
+## Notas para el educador
+- Variante con más reglas en «Juegos de Stalking» (juegos 2 y 3, enlace en las referencias): el árbitro, quieto en un círculo, nombra a cada jugador que ve; al final gana el que quedó más cerca, y en la variante el árbitro se esconde y silba de vez en cuando. Otra forma parecida: [El Invisible](/activities/el-invisible/).
 
 ## Texto original completo de la actividad
 
