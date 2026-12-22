@@ -79,6 +79,13 @@ references:
   - title: "Scouting Games, by Robert Baden-Powell"
     author: "The Online Books Page"
     url: "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Contrabandistas» (versión parecida del mismo juego)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 1997
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
+  - title: "Juegos de noche: «Ataque nocturno por el río» (versión parecida del mismo juego)"
+    author: "Ágora Marianista"
+    url: "https://www.marianistas.org/"
 
 # ========== LICENCIA ==========
 license:

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,6 +81,10 @@ references:
     year: 1908
     series: "Project Gutenberg, eBook #65993"
     url: "https://www.gutenberg.org/ebooks/65993"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Toma de la Bandera (Conquista del Estandarte, Guerra de Banderas)» (versión parecida del mismo juego)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 1997
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
 # ========== LICENCIA ==========
 license:
