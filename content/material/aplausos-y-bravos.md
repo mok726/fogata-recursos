@@ -5,7 +5,7 @@ category: fogon
 origin: "Recopilación de Juan Manuel «Gaviota Graciosa» Lourenço (Hoja de Campo N.º 3, 1997): formas conocidas en los campamentos y otras creadas por el autor y sus grupos"
 region: "Argentina"
 age: "Todas las edades"
-educator_note: "<p>Se reproduce tal como lo publicó el autor; solo se ordenó según el índice del folleto y se corrigieron tildes y signos. Algunos bravos son de autores que él nombra (Fernando Trigniagui, Jirafa Mazzoni) y el «Coca-Cola» y el «Tanguero» se cantan con melodías ajenas.</p><p>Como dice el autor, el aplauso conducido es un reconocimiento del grupo, no un premio: si el grupo aplaude solo, no hace falta conducirlo. El «Matemático de los Enamorados» arma parejas de chica y varón y termina con un beso: adaptalo o salteálo según el grupo.</p>"
+educator_note: "<p>Se reproduce tal como lo publicó el autor; solo se ordenó según el índice del folleto y se corrigieron tildes y signos. Algunos bravos son de autores que él nombra (Fernando Trigniagui, Jirafa Mazzoni) y el «Coca-Cola» y el «Tanguero» se cantan con melodías ajenas.</p><p>Como dice el autor, el aplauso conducido es un reconocimiento del grupo, no un premio: si el grupo aplaude solo, no hace falta conducirlo. El «Matemático de los Enamorados» está adaptado: en lugar del beso, se choca los cinco (va aclarado en el texto).</p>"
 source:
   author: "Juan Manuel «Gaviota Graciosa» Lourenço"
   title: "Hoja de Campo N.º 3: Algunos Aplausos & Bravos (extracto del Cuaderno de Campo N.º 13 «Reuniones de Fogón»)"
@@ -189,9 +189,11 @@ Se hace en posición de rodillas. La primera parte se golpea en el piso con las 
 
 Se ejecuta con los pies golpeando el piso. Debe ser mucho más lento.
 
-### Matemático de los Enamorados
+### Matemático de los Amigos
 
-Se ejecuta normalmente pero el grupo está mezclado de modo que hay una chica y un varón, una chica y un varón... En el pulso final, en lugar de hacer un golpe se da un beso a la persona de al lado.
+Se ejecuta normalmente pero en el pulso final, en lugar de hacer un golpe, cada uno choca los cinco con la persona de al lado.
+
+*Adaptado por Fogata de Recursos. En el original, «Matemático de los Enamorados», el grupo se mezcla en parejas de chica y varón y en el pulso final se da un beso a la persona de al lado.*
 
 ### Matemático Falseado
 
