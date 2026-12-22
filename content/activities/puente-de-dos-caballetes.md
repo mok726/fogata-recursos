@@ -19,6 +19,7 @@ original: true
 Origin: "Actividad original"
 version: "DRAFT"
 estado: oculta
+frenar: "Revisión de Mariano antes de publicar: construcción con riesgo (altura, agua, peso o fuego en recipiente cerrado), diseño sin probar"
 
 # ========== CLASIFICACIÓN ==========
 branch:
