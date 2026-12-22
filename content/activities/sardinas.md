@@ -68,6 +68,17 @@ references:
   - title: "Gilcraft's Book of Games: edición digital (versión alternativa en línea)"
     author: "The Canadian Sea Scouts Homeport"
     url: "http://www.seascouts.ca/"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Las Sardinas» (versión parecida del mismo juego)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 1997
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «El Loco (variante de Las Sardinas: el escondido grita «¡Locooo!» y puede cambiar de lugar)» (versión parecida del mismo juego)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 1997
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
+  - title: "Juegos de noche: «Las sardinas» (versión parecida del mismo juego)"
+    author: "Ágora Marianista"
+    url: "https://www.marianistas.org/"
 
 # ========== LICENCIA ==========
 license:

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,7 +70,11 @@ link: []
 files: []
 
 # ========== REFERENCIAS ==========
-references: []
+references:
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Señales en la Noche» (versión parecida del mismo juego)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 1997
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
 # ========== LICENCIA ==========
 license:

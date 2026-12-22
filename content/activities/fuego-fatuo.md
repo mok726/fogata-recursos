@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,6 +78,9 @@ references:
     year: 1911
     series: "Project Gutenberg, eBook #29558"
     url: "https://www.gutenberg.org/ebooks/29558"
+  - title: "Juegos de noche: «Caza nocturna» (versión parecida del mismo juego)"
+    author: "Ágora Marianista"
+    url: "https://www.marianistas.org/"
 
 # ========== LICENCIA ==========
 license:
