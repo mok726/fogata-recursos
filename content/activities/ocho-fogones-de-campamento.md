@@ -70,6 +70,10 @@ references:
     author: "Scouts South Africa"
     year: 2022
     url: "https://scoutwiki.scouts.org.za/w/images/6/6b/Pro-Plan-Chart-26-Camp-Fireplaces.pdf"
+  - title: "Cuaderno de Campo N.º 12: Fuegos, «Fogatas a nivel y bajo nivel» (versión parecida: pirámide, estrella, cazador, reflector, zanja, cruz y polinesio)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 2004
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 license:
   name: "© Scouts South Africa – Todos los derechos reservados"
   url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
