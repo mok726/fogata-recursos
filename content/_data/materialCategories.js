@@ -26,6 +26,12 @@ module.exports = [
     description: "Coplas y rondas anónimas del cancionero popular, sin autor conocido.",
   },
   {
+    id: "fogon",
+    name: "Danzas, Aplausos y Bravos",
+    icon: "local_fire_department",
+    description: "Canciones bailadas, aplausos conducidos y bravos para animar el fogón y la velada.",
+  },
+  {
     id: "guia",
     name: "Guías Prácticas",
     icon: "table_chart",
