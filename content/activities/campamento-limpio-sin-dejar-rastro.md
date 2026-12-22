@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,6 +80,10 @@ references:
     year: 1920
     series: "Project Gutenberg, eBook #28490"
     url: "https://www.gutenberg.org/ebooks/28490"
+  - title: "Cuaderno de Campo N.º 4: Amarres y Construcciones Rústicas, «Letrinas» (versión parecida: zanja de 1 m × 30 cm × 60 cm para 10 a 12 personas durante 4 o 5 días, a más de 50 m del agua)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 2002
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
 # ========== LICENCIA ==========
 license:

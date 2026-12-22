@@ -2486,12 +2486,16 @@ sections: {
     {
       name: "Ropes and Poles, blog de pionerismo scout de Sudáfrica (CC BY-NC-SA 2.5)",
       url: "https://ropesandpoles.blogspot.com/"
+    },
+    {
+      name: "Juan Manuel Lourenço, Cuadernos de Campo N.º 4 «Amarres y Construcciones Rústicas» y N.º 12 «Fuegos» (solo ideas, texto propio)",
+      url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
     }
   ],
   license: {
     type: "Dominio público, CC BY-SA 4.0 y CC BY-NC-SA 4.0",
     url: "",
-    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las fichas de juegos de orientación (sección J) y de cocina de campamento (sección L) son propias, con CC BY-NC-SA 4.0. Las de pionerismo (sección K) adaptan el blog Ropes and Poles (CC BY-NC-SA 2.5) y se publican con CC BY-NC-SA 4.0. Las fichas K24 a K26 adaptan las Pro-Plan Charts de Scouts South Africa (© Scouts South Africa) y siguen ocultas hasta que llegue su permiso. Las traducciones y adaptaciones son de Fogata de Recursos."
+    note: "Las fichas de manuales (1911–1920) son de dominio público: obras publicadas en EE. UU. antes de 1930 cuyos autores murieron hace más de 70 años, o textos institucionales de más de cien años. Las fichas de amarres y de carpa adaptan la Pathfinder Wiki (CC BY-SA 3.0) y se publican con CC BY-SA 4.0. Las fichas de orientación de ASDE - Scouts de España (CC BY-NC) se publican con CC BY-NC-SA 4.0. Las fichas de juegos de orientación (sección J), de cocina de campamento (sección L) y de construcciones y fuego (sección M) son propias, con CC BY-NC-SA 4.0. Las de pionerismo (sección K) adaptan el blog Ropes and Poles (CC BY-NC-SA 2.5) y se publican con CC BY-NC-SA 4.0. Las fichas K24 a K26 adaptan las Pro-Plan Charts de Scouts South Africa (© Scouts South Africa) y siguen ocultas hasta que llegue su permiso. Las traducciones y adaptaciones son de Fogata de Recursos."
   },
   attribution: {
     organization: "Fogata de Recursos",
@@ -2550,6 +2554,10 @@ sections: {
     L: {
       title: "Cocina de Campamento",
       description: "Planificar el menú, cocinar en las brasas, en una vara, en una naranja o en un horno de cartón, con higiene y con el calentador seguro."
+    },
+    M: {
+      title: "Construcciones y Fuego de Campamento",
+      description: "Hornos, ducha, escalones, perchas, portones, puentes, mangrullo y cañizos; la leña, encender sin fósforos, cocinar sin fuego abierto, señales de fuego y cómo apagar cada clase de fuego (fichas propias inspiradas en los Cuadernos de Campo de Juan Manuel Lourenço)."
     },
     N: {
       title: "Acecho y Camuflaje",

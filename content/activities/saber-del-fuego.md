@@ -68,6 +68,10 @@ references:
     author: "Scouts South Africa"
     year: 2022
     url: "https://scoutwiki.scouts.org.za/w/images/e/ec/Pro-Plan-Chart-27-Fire-Lore.pdf"
+  - title: "Cuaderno de Campo N.º 12: Fuegos, «La reserva de leña» y «El apagado» (versión parecida)"
+    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    year: 2004
+    url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 license:
   name: "© Scouts South Africa – Todos los derechos reservados"
   url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
