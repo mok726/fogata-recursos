@@ -82,6 +82,10 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5039/"
+  - title: "Set de actividades Día Mundial de la Alimentación: «Fiesta colorida» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2024
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
@@ -235,3 +239,4 @@ Todos se quedan tranquilos, con la panza llena de comida sana y rica.
 
 **Citación requerida / Required citation:**
 Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad «Actividades azules: Fiesta colorida / Programa de cocina».
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Fiesta colorida», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.

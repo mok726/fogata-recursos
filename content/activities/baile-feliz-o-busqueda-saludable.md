@@ -79,6 +79,10 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5040/"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «Baile feliz» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2025
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
@@ -251,3 +255,4 @@ Un juego de movimiento corto.
 
 **Citación requerida / Required citation:**
 Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades verdes: Baile feliz / Búsqueda saludable».
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Baile feliz», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.

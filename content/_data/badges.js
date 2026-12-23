@@ -3729,6 +3729,45 @@ sections: {
   }
 },
 {
+  id: "agsch",
+  name: "Guías y Scouts de Chile",
+  description:
+    "Actividades de los programas de la Asociación de Guías y Scouts de Chile: la huerta de Choyu, el Desafío Migrantes, la vida sana y la paz.",
+  summary:
+    "Actividades de los programas internacionales y especiales de la *Asociación de Guías y Scouts de Chile (AGSCh)*: las fichas de **Choyu** (YUNGA Agricultura, 2020), el **«Desafío Migrantes: una aventura sin fronteras»** (2022), los sets de **vida sana** (2023 a 2025) y el set **«Yo trabajo por la paz»** (2017).\n\n<p>El Desafío Migrantes está pensado para incluir a chicos y familias que llegaron de otro país a través del juego, en tres etapas: «Amigos y Amigas del Mundo», «Consejeros y Consejeras Internacionales» y «Embajadores y Embajadoras VIP», que termina en un proyecto con la comunidad.\n\n<p>Acá cada ficha trae la actividad adaptada a la Argentina (y a reuniones presenciales: buena parte del material se escribió en pandemia), con notas para el educador y el texto original. Las actividades de estos sets que AGSCh tomó de la FAO o de otras organizaciones y que ya estaban en el sitio no se repiten: llevan el set de AGSCh como referencia.\n\n<p>Esta colección no otorga ninguna insignia.\n\n<p>**Sobre las actividades:** ya están adaptadas, pero se mantienen ocultas hasta recibir el permiso de Guías y Scouts de Chile para publicarlas.",
+  logo: "/imagenes/insignias/agsch.png",
+  hero_prompt: "Wide shot of a sunny Andean foothill campsite where several groups are busy at once: young kids sprouting lentils on trays and planting seedlings in recycled bottles, teenagers dancing a folk dance with white handkerchiefs, others drawing country flags on small whiteboards, a group of young adults talking in a circle with two invited guests, snowy mountains in the background. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Biblioteca de Programas Internacionales y Especiales de Guías y Scouts de Chile",
+      url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
+    },
+    {
+      name: "Planeta Sostenible (Guías y Scouts de Chile): fichas YUNGA Agricultura y Océano",
+      url: "https://guiasyscoutsdechile.org/planeta-sostenible/"
+    },
+    {
+      name: "Asociación de Guías y Scouts de Chile",
+      url: "https://guiasyscoutsdechile.org/"
+    }
+  ],
+  license: {
+    type: "© Asociación de Guías y Scouts de Chile – Todos los derechos reservados",
+    url: "https://guiasyscoutsdechile.org/",
+    note: "Pendiente: autorización de Guías y Scouts de Chile para adaptar y publicar estas actividades. El logo de la colección es propio."
+  },
+  attribution: {
+    organization: "Asociación de Guías y Scouts de Chile (AGSCh)",
+    year: "2017–2025"
+  },
+  sections: {
+    A: { title: "Planeta Sostenible: la Huerta de Choyu", description: "Semillas, germinación y cuidado de las plantas, siguiendo a Choyu." },
+    B: { title: "Desafío Migrantes", description: "Culturas, encuentro e inclusión de chicos y familias migrantes, en tres etapas." },
+    C: { title: "Vida Sana y Prosperidad", description: "Alimentación saludable, alimentos de estación y juegos del mundo." },
+    D: { title: "Mensajeros de la Paz", description: "Los 17 ODS y pequeñas acciones diarias por la paz." }
+  }
+},
+{
   id: "todasporelplaneta",
       oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Todas por el Planeta", url: "https://guiasyscoutsdechile.org/equipo-tierra/", como: ["Recorrer las etapas que pide el programa (ver más abajo)","La insignia la entrega la organización guía o scout nacional miembro de la AMGS que implementa el programa: consultá con la tuya"] },
   name: "Todas por el Planeta",

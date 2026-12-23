@@ -64,6 +64,10 @@ references:
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
     url: ""
+  - title: "Mes de la Prosperidad y la Vida Sana: set de actividades: «Aventura en línea» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2023
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
@@ -162,3 +166,4 @@ Para la próxima salida o reunión al aire libre del grupo, hablen con su dirige
 
 **Citación requerida / Required citation:**
 Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Aventura en línea / Investiga y planifica».
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título «Aventura en línea», en «Mes de la Prosperidad y la Vida Sana: set de actividades» (2023); enlace en las referencias.

@@ -78,6 +78,10 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5039/"
+  - title: "Set de actividades Día Mundial de la Alimentación: «NutriQuiz» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2024
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
@@ -234,3 +238,4 @@ Rebecca se sienta, rodeada de todos esos alimentos. —Bueno, mamá. El lunes vo
 
 **Citación requerida / Required citation:**
 Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad «Actividades turquesa: Detectives de alimentos / NutriQuiz».
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «NutriQuiz», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.

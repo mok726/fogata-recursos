@@ -75,6 +75,10 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
+  - title: "Set de actividades Personas y Vida Sana: «Un dólar al día» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2020
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 
 # ========== LICENCIA ==========
 license:
@@ -195,6 +199,10 @@ Averiguá cuánto es 1 USD en tu moneda y creá una lista de compras para un dí
 - ¿Qué compromiso adquieres para ser más consciente del valor de los alimentos?
 
 ---
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Un dólar al día», en «Set de actividades Personas y Vida Sana» (2020); enlace en las referencias.
+
 ## Texto original completo de la actividad
 
 **A.06 UN DÓLAR AL DÍA** Averigua cuánto es 1 EUA dólar en tu moneda. Imagina que ganas este valor cada día; ¿qué puedes comprar con él? Escribe una lista de supermercado con ingredientes que te permitirían preparar comidas saludables y balanceadas para una persona para un día completo - así que son por lo menos tres comidas (más dos refrigerios opcionales). Visita el supermercado o el mercado y revisa los precios; ¿es posible comprar todo lo de tu lista con sólo un dólar? ¿Qué elementos deberás sacrificar? Solo imagina qué pasaría si tuvieras que proveer alimentos para toda una familia si tú todavía continuases ganando sólo un dólar cada día. Escribe una lista de aquello que te gustaría comprar. ¿Cuánto dinero más necesitarías para comprar todos los elementos de tu lista? ¿Cómo podrías conseguir este dinero? ¿O existen otras formas de obtener los alimentos? Piensa en estas preguntas y discute sobre tus observaciones e ideas con tu grupo. También puedes usar este video como un punto de discusión: www.endinghunger.org/es/educate/food_budget_challenge.html. (BUENA IDEA)

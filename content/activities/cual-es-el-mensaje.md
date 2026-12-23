@@ -64,6 +64,10 @@ references:
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
     url: ""
+  - title: "Set de actividades Prosperidad y Vida Sana: «¿Cuál es el mensaje?» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2024
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
@@ -150,3 +154,4 @@ Una variante del teléfono descompuesto en la que el mensaje pasa de boca en boc
 
 **Citación requerida / Required citation:**
 Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Cuál es el mensaje?».
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título «¿Cuál es el mensaje?», en «Set de actividades Prosperidad y Vida Sana» (2024); enlace en las referencias.

@@ -72,6 +72,10 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
+  - title: "Set de actividades Día Mundial de la Alimentación: «Pista de obstáculos del hambre» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2024
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 
 # ========== LICENCIA ==========
 license:
@@ -181,6 +185,10 @@ Creá estaciones con diferentes problemas de hambre y buscá soluciones en grupo
 - ¿Qué compromiso adquieres para ayudar a resolver problemas de hambre?
 
 ---
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Pista de obstáculos del hambre», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.
+
 ## Texto original completo de la actividad
 
 **D.06 PISTA DE OBSTÁCULOS DEL HAMBRE** Divide tu grupo en cuatro o cinco grupos más pequeños. Crea cuatro o cinco estaciones diferentes en tu clase, cada una debe describir un problema diferente del hambre (por ej. una sequía en una región, los alimentos son muy costosos como para alimentar a una familia grande, una pareja de ancianos que no puede viajar hasta el mercado para comprar alimentos, etc.). Cada grupo debe rotar alrededor de la clase y tiene 5 minutos para tratar el problema que se ha colocado en un cartel en cada estación. Cada grupo debe hacer una lluvia de ideas sobre posibles soluciones. Una vez que todas las estaciones hayan sido visitadas por todos los grupos, discutan juntos sobre las soluciones. IDEA
