@@ -8,8 +8,11 @@ module.exports = {
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/",
     logo: SHOP + "2127WTDB_detail_845397.jpg"
   },
+  todasporelplaneta: {
+    logo: "https://s3.eu-west-2.amazonaws.com/wagggs.prod/images/GLACC_badge.width-294.png"
+  },
   libredeseryo: {
-    url: "https://free-being-me.com/",
+    url: "https://campfire.wagggs.org/freebeingme",
     logo: "https://free-being-me.com/wp-content/themes/freebeingme/assets/img/new-logo-2.png"
   },
   surfsmart: {
