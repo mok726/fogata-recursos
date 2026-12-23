@@ -16,7 +16,9 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
+permiso_opcional:
+  - wagggs
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -72,6 +74,11 @@ references:
     author: "ASDE - Scouts de España"
     year: 2001
     url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
+  - title: "Session EM4: Preparing for and attending an interview"
+    author: "Asociación Mundial de las Guías Scouts (WAGGGS)"
+    year: 2014
+    series: "Fit for Work, Fit for Life"
+    url: "https://www.wagggs.org/"
 
 # ========== LICENCIA ==========
 license:
@@ -148,6 +155,8 @@ Una simulación de entrevistas de trabajo: el clan inventa puestos, se reparte l
 4. Simulen las entrevistas: uno es responsable de recursos humanos y otro, postulante. El entrevistador usa las preguntas de ejemplo del anexo.
 5. Un grupo de «expertos» observa la comunicación verbal y no verbal con las recomendaciones del anexo.
 6. Después de cada entrevista, devolución entre todos.
+
+> **Nota para el educador:** una variante, con la idea de la sesión «Preparing for and attending an interview» del programa «Fit for Work, Fit for Life» de la AMGS (2014): en vez de inventar solo los puestos, cada equipo hace de empleador (un restaurante chico, un hotel, una empresa de informática), decide a quién necesita contratar y escribe el perfil del puesto (experiencia, capacidades, habilidades y tareas), para que se postulen solo quienes encajan y sepan qué se espera de ellos. Los postulantes eligen dos entrevistas según el puesto que más les interese, y el equipo decide si contrata o no. Para reírse y aprender lo que NO hay que hacer, un voluntario puede hacer a propósito la peor entrevista posible. Si podés, invitá a algún comerciante o empresario del barrio a sumar su experiencia.
 
 > **Nota para el educador:** el anexo es de 2001. Algunas preguntas sobre estado civil, hijos o trabajo del cónyuge hoy son discriminatorias y en muchos países no se pueden hacer (en Argentina, por ejemplo, las prohíbe la normativa antidiscriminatoria). Usalas para practicar cómo responder, o no responder, a una pregunta improcedente. Sumá también las entrevistas por videollamada, hoy muy comunes.
 

@@ -4097,6 +4097,67 @@ sections: {
 },
 
 {
+  id: "preparadosparalavida",
+  name: "Preparados para el Trabajo y la Vida",
+  description:
+    "Educación financiera, emprendimiento, fondos y microcrédito, generar ingresos y búsqueda de trabajo, para caminantes, rovers y jóvenes de 14 años en adelante.",
+  summary:
+    "Actividades traducidas del inglés del programa **«Fit for Work, Fit for Life»** (2014) de la **Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)**. Enseña habilidades básicas para manejar la plata y emprender que no son solo cosas de empresarios: sirven para juntar fondos para un objetivo, llevar adelante un proyecto de la comunidad, buscar trabajo o tomar el control de la propia vida.\n\n<p>El programa tiene cinco módulos de cuatro sesiones de una hora y media: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Cada sesión funciona sola, así que el grupo puede elegir por dónde empezar; para eso está la actividad de apertura «Trazamos Nuestro Camino». No hace falta luz, internet ni saber del tema de antemano. Los montos de los ejemplos están en dólares, como en el original: conviene pasarlos a pesos y a precios de hoy.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/preparadosparalavida.png",
+  hero_image: "/imagenes/insignias/preparadosparalavida-hero.jpg",
+  hero_prompt: "Wide shot of teenagers and young adults aged 14 to 22 in a sunny community hall: one group around a table with a hand-ruled ledger, a calculator and a jar of coins, another standing in front of a flipchart with a hand-drawn graph of arrows and sticky notes, two others role-playing a job interview across a small desk, a small ice cream trolley model and painted T-shirts for sale in the background. No written words.",
+  sources: [
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades (pedido de noviembre de 2026). Traducción y adaptación de Fogata de Recursos."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2014"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según lo que el grupo necesite aprender. El original no daba una insignia.",
+    rules: [
+      "Empezá por «Trazamos Nuestro Camino» para que el grupo elija qué sesiones hacer",
+      "Dentro de cada sección, las actividades van de la más introductoria a la más práctica"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Para Empezar",
+      description: "La actividad de apertura: cada uno ve lo que sabe y lo que quiere aprender, y el grupo elige su camino."
+    },
+    B: {
+      title: "Educación Financiera",
+      description: "Ganar, ahorrar, gastar, invertir y donar; costos, presupuesto y precios."
+    },
+    C: {
+      title: "Emprendimiento",
+      description: "Qué es emprender, qué ofrecen los emprendedores, del pasatiempo al negocio y emprendimiento social."
+    },
+    D: {
+      title: "Fondos y Microcrédito",
+      description: "Cuánta plata hace falta, de dónde sale, cómo funciona el microcrédito y cómo tratar con un donante."
+    },
+    E: {
+      title: "Generar Ingresos",
+      description: "Ingresos sostenibles, fuentes para empezar, qué hacer con la ganancia y cómo llevar las cuentas."
+    },
+    F: {
+      title: "Empleabilidad",
+      description: "Conocer las propias habilidades, armar el CV, hacer contactos y escribir una carta de presentación."
+    }
+  }
+},
+
+{
   id: "cienideas",
   name: "100 Ideas para la Manada",
   description:
