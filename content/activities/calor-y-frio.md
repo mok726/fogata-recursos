@@ -21,6 +21,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +72,10 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Calambres y agotamiento por calor. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Calambres_y_agotamiento_por_calor"
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Emergencias causadas por el frío. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Emergencias_causadas_por_el_fr%C3%ADo"
   - title: "Idea de base: «Be an emergency aider: extreme temperatures» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-extreme-temperatures/"
 
