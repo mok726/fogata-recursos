@@ -75,7 +75,7 @@ tiene página. Un id que no está en `titulares.js` da un aviso en el build.
 única: se agrupan solas por programa o campaña, que son las colecciones
 (la primera de `activity_badges`), en orden alfabético, y dentro de cada
 una por sección (la letra de `activity_code`, ej. `agua-B36` → B). Cada
-grupo es colapsable (`<details>`: abierto si tiene 30 fichas o menos), hay
+grupo es colapsable (`<details>`: todos arrancan cerrados), hay
 un índice con conteos arriba, «Abrir todo / Cerrar todo», y un enlace a la
 página pública de la colección (`/colecciones/<id>/`, visible aunque las
 fichas sigan ocultas). Si todas son de una sola colección, las secciones
@@ -189,5 +189,5 @@ afuera) y con `image`. Para frenar una ficha de la cola: `frenar: true` o
 ## Nombre original y logos en las páginas por titular (2026-12-23)
 
 - Cada ficha muestra «Nombre original» (campo opcional `titulo_original` en la ficha; si falta, se toma del «Texto original completo»: línea `**Title:**`/`**Título:**` o código y nombre de FAO) y «Fuente» con los títulos entre «» resaltados.
-- Los titulares con colecciones que son un programa o campaña propia con logo propio llevan `insignias` en `titulares.js`: la página pide permiso para usar esos logos (nunca el de la organización). Con `logosProvisorios: true` avisa que hoy el logo es provisorio y pide permiso para reemplazarlo por el oficial. Hoy: WAGGGS, Región Interamericana y Dinamarca.
+- Los titulares con colecciones que son un programa o campaña propia con logo propio llevan `insignias` en `titulares.js`: la página pide permiso para usar el logo real de cada programa o campaña (nunca el de la organización). Con `logosProvisorios: true` (la colección usa un logo propio inventado) no muestra ese logo ni pide permiso por él: pide permiso para usar el logo real de cada campaña. Hoy: WAGGGS, Región Interamericana y Dinamarca.
 - Nombre en inglés de cada colección en las páginas por titular: `content/_data/nombresColeccionEn.js` (id → nombre); si falta, solo español.

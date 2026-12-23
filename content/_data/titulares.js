@@ -9,11 +9,11 @@
 //   idioma: "en" agrega un párrafo en inglés arriba de la lista.
 //   clave:  pisa la clave del enlace si alguna vez circuló de más.
 //   insignias: ids de colecciones (badges.js) que son un programa o campaña
-//     propia del titular, con logo propio; la página pide también permiso
-//     para usar esas imágenes (los logos reales de cada programa).
-//   logosProvisorios: true si alguna de esas colecciones usa hoy un logo
-//     provisorio propio del sitio; la página lo avisa y pide permiso para
-//     reemplazarlo por el logo oficial.
+//     propia del titular; la página pide permiso para usar el logo real de
+//     cada programa o campaña (nunca el de la organización).
+//   logosProvisorios: true si esas colecciones usan hoy un logo propio del
+//     sitio (inventado, sin parecido al de la campaña): la página no lo
+//     muestra ni pide permiso por él, solo por el logo real de la campaña.
 module.exports = [
   { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en",
     insignias: ["agricultura", "bosques", "genero", "nutricion", "agua", "sacc", "cambioclimatico", "gobernanza", "restauracion", "saludmental", "oceano", "rrd", "biodiversidad", "energia", "desperdicio", "hambre", "suelos", "polinizadores", "ciudadesverdes"] },
