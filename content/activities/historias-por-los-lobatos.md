@@ -58,13 +58,21 @@ tags:
   - "cien-ideas"
 
 # ========== ENLACES Y ARCHIVOS ==========
-link: []
+link:
+  - url: "https://sdgs.scout.org/activity-type/interactive-storytelling-adventure"
+    caption: "Actividad similar en Scouts for SDGs: «Interactive storytelling Adventure» (OMMS, en inglés)"
+    icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
 references:
   - title: "100 Ideas para Reuniones de Manadas y Rondas (folleto mecanografiado, traducción chilena de un original en inglés sin identificar)"
     author: "Autor desconocido"
+  - title: "Interactive storytelling Adventure (actividad similar, referencia alternativa)"
+    author: "Organización Mundial del Movimiento Scout"
+    year: 2025
+    series: "Desafío Mind Builders – Scouts for SDGs (Iniciativa HealthAllies)"
+    url: "https://sdgs.scout.org/activity-type/interactive-storytelling-adventure"
 
 # ========== LICENCIA ==========
 license:
@@ -142,6 +150,7 @@ Cuento encadenado: un lobato empieza una historia y habla un minuto, y el siguie
 
 ## Notas para el educador
 - Si alguien se traba, puede pasar: el siguiente sigue.
+- **Variante:** el desafío Mind Builders de la OMMS propone una actividad similar para chicos de 7 a 14 años: el educador da el comienzo de la historia y, con los más grandes, puede fijar un género (terror, drama, romance). Al final se conversa sobre el «flow»: ¿te sentiste totalmente metido en la historia?, ¿qué parte disfrutaste más?
 - El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
 
 ## Texto original completo de la actividad
