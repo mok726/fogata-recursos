@@ -8,16 +8,21 @@
 //   nombre: cómo se lo nombra en la página.
 //   idioma: "en" agrega un párrafo en inglés arriba de la lista.
 //   clave:  pisa la clave del enlace si alguna vez circuló de más.
-//   insignias: ids de insignias (badges.js) cuyo logo es del titular;
-//     la página pide también permiso para usar esas imágenes.
+//   insignias: ids de colecciones (badges.js) que son un programa o campaña
+//     propia del titular, con logo propio; la página pide también permiso
+//     para usar esas imágenes (los logos reales de cada programa).
+//   logosProvisorios: true si alguna de esas colecciones usa hoy un logo
+//     provisorio propio del sitio; la página lo avisa y pide permiso para
+//     reemplazarlo por el logo oficial.
 module.exports = [
   { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en",
     insignias: ["agricultura", "bosques", "genero", "nutricion", "agua", "sacc", "cambioclimatico", "gobernanza", "restauracion", "saludmental", "oceano", "rrd", "biodiversidad", "energia", "desperdicio", "hambre", "suelos", "polinizadores", "ciudadesverdes"] },
   { id: "saac", nombre: "Scouts de Argentina", insignias: ["mundomejor", "gosolar"] },
   { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en",
     insignias: ["plastics", "cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
-  { id: "region-interamericana", nombre: "Organización Mundial del Movimiento Scout – Región Interamericana", insignias: ["reme"] },
-  { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en" },
+  { id: "region-interamericana", nombre: "Organización Mundial del Movimiento Scout – Región Interamericana", insignias: ["reme"], logosProvisorios: true },
+  { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en", logosProvisorios: true,
+    insignias: ["todasporelplaneta", "diadelpensamiento", "generoyliderazgo", "preparadosparalavida", "surfsmart", "girlpowerednutrition", "libredeseryo", "aineedsher"] },
   { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en", insignias: ["dialogopaz", "interreligioso"] },
   { id: "editorial-ccs", nombre: "Editorial CCS" },
   { id: "junta-andalucia", nombre: "Junta de Andalucía (Consejería de Educación)" },
@@ -42,7 +47,7 @@ module.exports = [
   { id: "gerza", nombre: "Gerza" },
   { id: "msc", nombre: "Movimiento Scout Católico (MSC)" },
   { id: "escuela-animacion-madrid", nombre: "Escuela de Animación y Educación Juvenil (Comunidad de Madrid)" },
-  { id: "dds", nombre: "Guías y Scouts de Dinamarca (Spejderne / The Guides and Scouts of Denmark)", idioma: "en" },
+  { id: "dds", nombre: "Guías y Scouts de Dinamarca (Spejderne / The Guides and Scouts of Denmark)", idioma: "en", insignias: ["construirmundomejor"], logosProvisorios: true },
   { id: "scouts-sudafrica", nombre: "Scouts South Africa", idioma: "en" },
   { id: "revision-islam", nombre: "Revisión de contenido sobre el islam", nota: "Fichas que mencionan el islam y esperan la revisión de alguien que lo conozca, para no cometer errores que puedan malinterpretarse." },
   { id: "revision-primeros-auxilios", nombre: "Revisión de primeros auxilios", nota: "Fichas de primeros auxilios que esperan la revisión de alguien con formación en el tema antes de publicarse." }

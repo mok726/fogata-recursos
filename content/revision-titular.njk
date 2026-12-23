@@ -85,22 +85,28 @@ styles:
 
   {% if titular.insignias.length %}
   <section class="rev-logos">
-    <h2>Logos de insignias</h2>
+    <h2>Logos de programas y campañas</h2>
     <p>
-      También pido permiso para usar {{ "el logo de esta insignia" if titular.insignias.length == 1 else "los logos de estas " + titular.insignias.length + " insignias" }}
+      También pido permiso para usar {{ "el logo de este programa o campaña" if titular.insignias.length == 1 else "los logos de estos " + titular.insignias.length + " programas o campañas" }}
       en sus páginas del sitio para facilitar a los educadores la búsqueda y asociación de actividades. No uso el logo de la organización.
+      {% if titular.logosProvisorios %}
+      Hoy {{ "esa colección usa" if titular.insignias.length == 1 else "esas colecciones usan" }} un logo provisorio propio (el que se ve abajo): si me autoriza, {{ "lo reemplazaría" if titular.insignias.length == 1 else "los reemplazaría" }} por {{ "el logo oficial del programa" if titular.insignias.length == 1 else "los logos oficiales de cada programa o campaña" }}.
+      {% endif %}
     </p>
     {% if titular.idioma == "en" %}
     <p lang="en" class="rev-en">
-      I also ask your permission to use {{ "this badge logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " badge logos" }}
+      I also ask your permission to use {{ "this program logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " program logos" }}
       on their pages of the site, to help leaders find and relate activities. I do not use the organization's logo.
+      {% if titular.logosProvisorios %}
+      Today {{ "this collection uses" if titular.insignias.length == 1 else "these collections use" }} a temporary logo of my own (the one shown below); if you allow it, I would replace {{ "it" if titular.insignias.length == 1 else "them" }} with the official {{ "logo of the program" if titular.insignias.length == 1 else "logos of each program or campaign" }}.
+      {% endif %}
     </p>
     {% endif %}
     <ul class="rev-logos-lista">
       {% for b in titular.insignias %}
       <li>
-        <img src="{{ b.logo | url }}" alt="Logo de la insignia {{ b.name }}" loading="lazy" width="96" height="96">
-        <span>{{ b.name }}</span>
+        <img src="{{ b.logo | url }}" alt="Logo de {{ b.name }}" loading="lazy" width="96" height="96">
+        <span>{{ b.name }}{% if b.nameEn %} <em>({{ b.nameEn }})</em>{% endif %}</span>
       </li>
       {% endfor %}
     </ul>
