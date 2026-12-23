@@ -3677,7 +3677,7 @@ sections: {
     },
     D: {
       title: "Prepárate para Actuar",
-      description: "Emociones, la propia comunidad, metas concretas y cómo compartir lo aprendido para que otros también actúen."
+      description: "Emociones, la propia comunidad y metas concretas para actuar."
     }
   }
 },
@@ -3730,6 +3730,110 @@ sections: {
     C: {
       title: "Actuar",
       description: "Compromisos personales, locales y globales para una IA más segura y justa."
+    }
+  }
+},
+
+{
+  id: "diadelpensamiento",
+      oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Día Mundial del Pensamiento", url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/", como: ["Cada año la AMGS publica un paquete con su propio tema y sus pasos para ganar la insignia del año (en cada sección de abajo se resume el del paquete)","La insignia de cada año se compra en la tienda de la AMGS o a través de la organización guía o scout nacional: consultá con la tuya"] },
+  name: "Día Mundial del Pensamiento",
+  description:
+    "Paz, diversidad, liderazgo, igualdad y ambiente: las actividades de los paquetes del Día Mundial del Pensamiento de la AMGS, de 2018 a 2024.",
+  summary:
+    "El **Día Mundial del Pensamiento** (*World Thinking Day*) se celebra cada 22 de febrero, el cumpleaños de Robert y Olave Baden-Powell, desde 1926. Es el día de la amistad internacional de las Guías y Guías Scouts. Cada año la *Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)* publica un paquete de actividades con un tema distinto, para trabajar en una reunión de unos 90 minutos y ganar la insignia de ese año.\n\n<p>Esta colección junta, traducidas del inglés, las actividades de los paquetes de 2018 a 2024, con una sección por año. Las adapté a grupos mixtos, con el lenguaje y las costumbres de la Argentina y notas para el educador. Dejé afuera lo que no es actividad: los pasos de la colecta del Fondo del Día Mundial del Pensamiento y las ceremonias.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/diadelpensamiento.png",
+  hero_image: "/imagenes/insignias/diadelpensamiento-hero.jpg",
+  hero_prompt: "Wide shot of a joyful outdoor gathering of children and teenagers aged 7 to 17 in a park at sunset, sitting in a big circle around a world map painted on a large cloth, some holding hand-made paper doves, others braiding colourful threads into bracelets, a few holding a long paper chain, flags of many countries strung between the trees. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "World Thinking Day (Día Mundial del Pensamiento) en el sitio de la AMGS / WAGGGS, con los paquetes de cada año (en inglés)",
+      url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
+    },
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    }
+  ],
+  license: {
+    type: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades. Algunas actividades de los paquetes son de terceros (por ejemplo, The PeaceJam Foundation) y lo dice cada ficha."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2017-2023"
+  },
+  requirements: {
+    summary:
+      "Cada paquete anual tiene su propio recorrido para ganar la insignia de ese año; en general, una actividad de cada etapa y un cierre.",
+    rules: [
+      "Elegir el paquete de un año (una sección de esta colección)",
+      "Hacer las actividades que pide ese paquete: casi siempre, al menos una de cada etapa o tema",
+      "Terminar con la actividad de cierre o el compromiso del año"
+    ]
+  },
+  sections: {
+    C: {
+      title: "2020: Hilos Vivos (Diversidad, Equidad e Inclusión)",
+      description: "Un juego en el que cada actividad suma un hilo para la pulsera de la diversidad. Para la insignia: la actividad de apertura, una de cada tema (diversidad, inclusión, equidad) y el cierre «Está en Nuestras Manos»."
+    },
+    D: {
+      title: "2021: Juntos por la Paz",
+      description: "Construcción de paz en tres etapas: Firmes (qué es la paz), De Pie (conflictos y puntos de vista) y Juntos (acciones por la paz). Para la insignia: crear un espacio valiente, hacer una actividad de cada etapa y cerrar con un compromiso."
+    }
+  }
+},
+
+{
+  id: "generoyliderazgo",
+  name: "Género, Derechos y Liderazgo",
+  description:
+    "Estereotipos, derechos de las chicas, educación, violencia de género y liderazgo, con los paquetes de fechas especiales de la AMGS.",
+  summary:
+    "Actividades traducidas del inglés de los paquetes que la **Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)** publica para fechas especiales: el **Día Internacional de la Mujer** (8 de marzo), el **Día Internacional de la Niña** (11 de octubre: #TeamGirl 2016 y 2017, #GirlsSpeakUp 2022) y los **16 Días de Activismo contra la Violencia de Género** (25 de noviembre al 10 de diciembre, campaña «Stop the Violence», 2018 a 2021), más los diez retos de la **Patrulla Positiva** (2020).\n\n<p>Los paquetes están escritos para grupos de Guías, que en muchos países son solo de chicas. Los adapté a grupos mixtos, sin perder el foco en la igualdad de género, con el lenguaje y las costumbres de la Argentina y notas para el educador. Las actividades de los 16 Días tratan violencia de género y protección infantil: traen las notas de cuidado del original y no se hacen sin conocer el procedimiento de protección de tu organización.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas. Se van a sumar en cuanto llegue la autorización.",
+  logo: "/imagenes/insignias/generoyliderazgo.png",
+  hero_image: "/imagenes/insignias/generoyliderazgo-hero.jpg",
+  hero_prompt: "Wide shot of children and teenagers aged 8 to 17 in a sunny community hall: one group knocking down tin cans with paper cards taped on them, another painting a large banner with a drawn group of girls holding hands, another sitting in a circle connected by a web of red wool, a female leader laughing with them, orange ribbons tied to the windows. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades (pedido de noviembre de 2026). Traducción y adaptación de Fogata de Recursos."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2016–2022"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según la fecha, la edad y lo que el grupo quiera trabajar. Cada paquete original daba una insignia de la AMGS en su año; hoy ya no se entregan.",
+    rules: [
+      "Para el 8 de marzo, el 11 de octubre o los 16 Días, elegí una o varias actividades de la sección que corresponde",
+      "Las actividades de «16 Días de Activismo» se hacen solo con el procedimiento de protección de tu organización a mano"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Día Internacional de la Mujer",
+      description: "Estereotipos de género, derechos de las chicas, mujeres que inspiran y cómo el cambio climático las afecta más."
+    },
+    B: {
+      title: "Día Internacional de la Niña",
+      description: "Objetivos Globales y trabajo en equipo (#TeamGirl 2016), el derecho de las chicas a la educación (#TeamGirl 2017) y una consulta para escuchar a los protagonistas (2022)."
+    },
+    C: {
+      title: "16 Días de Activismo contra la Violencia de Género",
+      description: "Acoso callejero, culpar a la víctima, espacio personal y consentimiento, y cómo ayudar a un amigo."
+    },
+    D: {
+      title: "Patrulla Positiva",
+      description: "Diez retos de bienestar, empatía y liderazgo."
     }
   }
 },
