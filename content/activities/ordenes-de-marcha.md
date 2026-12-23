@@ -17,7 +17,9 @@ source:
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/ordenes-de-marcha.jpg"
-version: "1.00"
+version: "1.01"
+permiso_opcional:
+  - rrhh-coyoacan
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -77,6 +79,8 @@ references:
     url: "https://classic.csunplugged.org/activities/programming-languages/"
   - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
+  - title: "Actividad parecida: «Veo a través de los ojos de otro», ficha REME de Claudia Ramírez Muñoz (Comisión de Recursos Humanos de Coyoacán, México, 2009). Sólo se menciona: no se reproduce."
+    url: "https://rhprovcoy.wordpress.com/wp-content/uploads/2009/12/veo-a-traves-de-los-ojos-de-otro.pdf"
 
 # ========== LICENCIA ==========
 license:
