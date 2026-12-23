@@ -76,6 +76,8 @@ references:
     url: "https://www.argentina.gob.ar/salud/primerosauxilios"
   - title: "Ministerio de Salud de la Nación: Reanimación cardiopulmonar (RCP)"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP"
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+    url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
 license:

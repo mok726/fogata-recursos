@@ -71,6 +71,8 @@ files: []
 references:
   - title: "Idea de base: «Be an emergency aider: choking» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-choking/"
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+    url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
 license:
