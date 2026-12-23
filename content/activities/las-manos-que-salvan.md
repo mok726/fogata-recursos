@@ -195,7 +195,7 @@ Se aprende a reconocer un paro (no responde y no respira normalmente), a pedir a
 
 ## Notas para el educador
 - El operador del 107 puede guiar la RCP por teléfono: conviene poner el altavoz y seguir sus instrucciones.
-- **Chicos y bebés:** en chicos de 1 a 12 años las compresiones se hacen con una o dos manos y en bebés con dos pulgares o dos dedos; esa técnica se aprende en un curso con maniquí pediátrico, no con esta ficha.
+- **Chicos y bebés:** en chicos de 1 a 12 años las compresiones se hacen con una o dos manos y en bebés con dos pulgares o dos dedos; hay una orientación en **[«RCP en Chicos y Bebés»](/activities/rcp-en-chicos-y-bebes/)**, pero la técnica se aprende en un curso con maniquí pediátrico.
 - La Ley 26.835 promueve la capacitación en RCP básica de los estudiantes del secundario: es un buen argumento para pedirle una capacitación al municipio o a la escuela.
 - Repetir la práctica una vez al año: la técnica se olvida si no se entrena.
 - Si los participantes sienten miedo de «hacerlo mal», recordales que una persona en paro, sin ayuda, no tiene casi ninguna posibilidad. Cualquier compresión ayuda.
