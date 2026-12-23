@@ -160,6 +160,12 @@ eleventyConfig.addCollection("titularesPendientes", api => {
     .filter(t => t.fichas.length || t.opcionales.length || t.insignias.length);
 });
 
+// Cita de una fuente con los títulos entre «» resaltados (páginas de revisión).
+eleventyConfig.addFilter("resaltarTitulos", texto =>
+  String(texto == null ? "" : texto)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/«[^»]+»/g, m => `<strong>${m}</strong>`));
+
 eleventyConfig.addPassthroughCopy("js");
 
 

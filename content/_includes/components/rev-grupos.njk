@@ -3,14 +3,20 @@
    de lib/grupos-titular.js; ver licencias/fichas-ocultas.md.
      g: { total, coleccionUnica, coleccionUrl, nodos }
      pref: prefijo de los anclajes (para no repetir ids en la misma página)
-     imprimir: true agrega «versión imprimible» a cada ficha #}
+     imprimir: true agrega «versión imprimible» a cada ficha
+   Cada ficha muestra su nombre original (lib/grupos-titular.js: campo
+   `titulo_original` o encabezado del texto original) y la cita de la fuente,
+   con los títulos entre «» resaltados, para que quien autoriza identifique
+   de qué obra se trata. #}
 {% macro lista(fichas, imprimir) %}
 <ol class="rev-lista">
   {% for a in fichas %}
   <li>
     <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
+    {% if a.original.titulo %}<span class="rev-original">Nombre original: <strong>{{ a.original.titulo }}</strong></span>{% endif %}
     {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
-    {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
+    {% if a.original.fuentes.length %}<span class="rev-origen">Fuente: {{ a.original.fuentes | join(" · ") | resaltarTitulos | safe }}</span>
+    {% elif a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
     {% if imprimir %}<a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>{% endif %}
   </li>
   {% endfor %}

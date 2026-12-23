@@ -75,3 +75,4 @@ ol.pend-list { list-style: decimal; }
 .rev-subgrupo { margin: 0 .75rem .5rem; border-top: 1px solid #0001; scroll-margin-top: 1rem; }
 .rev-grupo .rev-lista { margin: 0 0 .75rem; padding: 0 1rem 0 2.25rem; }
 .rev-col-link a, .rev-col-unica a { text-decoration: underline; }
+.rev-original { display: block; font-size: .9rem; color: #23402a; }
