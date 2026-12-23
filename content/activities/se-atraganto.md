@@ -21,6 +21,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -69,6 +71,8 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: La respiración. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:La_respiraci%C3%B3n"
   - title: "Idea de base: «Be an emergency aider: choking» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-choking/"
   - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."

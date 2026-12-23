@@ -22,6 +22,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -76,6 +78,8 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: No tiene pulso. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:No_tiene_pulso"
   - title: "Ministerio de Salud de la Nación: Reanimación cardiopulmonar (RCP)"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP"
   - title: "Ministerio de Salud de la Nación: Preguntas frecuentes sobre RCP"

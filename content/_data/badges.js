@@ -3461,6 +3461,61 @@ sections: {
   }
 },
 {
+  id: "economiajusta",
+  name: "Por una Economía Más Justa",
+  description:
+    "Juegos de simulación y debates sobre comercio internacional, deuda externa, responsabilidad social de las empresas, banca ética, uso del dinero y consumo responsable, para adolescentes.",
+  summary:
+    "Actividades de la guía didáctica **«Por una economía más justa»** de **Economistas sin Fronteras** (EsF), una ONG española de profesionales de la economía. La guía (Granada, 2013, a partir de la edición de Madrid de 2009) fue pensada para escuelas secundarias y propone dinámicas de unos 50 minutos que no necesitan saber de economía.\n\n<p>De sus 15 actividades se tomaron 11. Quedaron afuera las que consisten en leer y comentar textos de otros autores (un artículo de Sami Naïr, una entrevista a Noam Chomsky y los principios de un banco español) y la de los Objetivos del Milenio, que depende de datos de 2009.\n\n<p>Cada ficha trae la actividad pasada al castellano rioplatense, con notas para el educador donde algo cambió (montos, aparatos, sitios que ya no existen) y el texto original completo.\n\n<p>**Sobre las actividades:** están adaptadas, pero se mantienen ocultas hasta recibir el permiso de Economistas sin Fronteras para publicarlas.",
+  logo: "/imagenes/insignias/economiajusta.png",
+  hero_prompt: "Wide shot of teenagers aged 13 to 18 in a sunny community hall: one group building cardboard cubes with rulers and scissors at a table, another group crowded onto two chairs while a few others lounge across a long row of empty chairs, a blackboard behind them with a big chalk drawing of a house and five hand-drawn bananas, small paper cards and envelopes on the tables. No written words.",
+  sources: [
+    {
+      name: "Economistas sin Fronteras – «Por una economía más justa», guía didáctica de educación para el desarrollo (Granada, 2013)",
+      url: "https://ecosfron.org/"
+    }
+  ],
+  license: {
+    type: "© Economistas sin Fronteras – Todos los derechos reservados",
+    url: "https://ecosfron.org/",
+    note: "Pendiente: autorización de Economistas sin Fronteras para adaptar y publicar estas actividades. La guía dice que sus actividades fueron «recopiladas de diversas fuentes». Adaptación de Fogata de Recursos."
+  },
+  attribution: {
+    organization: "Economistas sin Fronteras",
+    year: "2013"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según el tema que el grupo quiera trabajar. El original no daba una insignia.",
+    rules: [
+      "Elegí la actividad según el tema y el tiempo que tengas: cada una dura unos 50 minutos",
+      "No te saltees la reflexión final: es donde el juego se vuelve aprendizaje"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Desigualdades Norte-Sur",
+      description: "El comercio internacional y el reparto de la riqueza en el mundo."
+    },
+    B: {
+      title: "Deuda Externa",
+      description: "De dónde viene la deuda de los países empobrecidos y qué consecuencias tiene."
+    },
+    C: {
+      title: "Responsabilidad Social de las Empresas",
+      description: "Qué es la responsabilidad social, aplicada a la propia escuela o grupo y a una empresa que se muda."
+    },
+    D: {
+      title: "Banca Ética y Uso del Dinero",
+      description: "Cómo funciona un banco, qué hacer con los ahorros y con qué criterios invertir."
+    },
+    E: {
+      title: "Consumo Responsable y Comercio Justo",
+      description: "El precio oculto de lo que consumimos, la cadena del comercio y la publicidad."
+    }
+  }
+},
+{
   id: "general",
   name: "Actividades Generales",
   description:
@@ -3504,6 +3559,10 @@ sections: {
     P: {
       title: "Consumos y Cuidados",
       description: "Publicidad, ultraprocesados, alcohol y consumos problemáticos: mirar críticamente lo que nos venden, cuidarnos entre pares y saber a quién pedir ayuda (de «Tomá la voz», Ministerio de Educación y SEDRONAR, CC BY-NC-SA)."
+    },
+    R: {
+      title: "Derechos y Paz",
+      description: "Derechos del Niño, derecho a la educación y la vida de las personas refugiadas: juegos y juegos de roles para ponerse en el lugar del otro (de «Scouts por la Paz», Federación de Escultismo en España y ASDE, CC BY-NC-SA 4.0)."
     },
   }  
 },
