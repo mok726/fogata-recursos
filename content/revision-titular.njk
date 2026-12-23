@@ -90,7 +90,7 @@ styles:
       También pido permiso para usar {{ "el logo de este programa o campaña" if titular.insignias.length == 1 else "los logos de estos " + titular.insignias.length + " programas o campañas" }}
       en sus páginas del sitio para facilitar a los educadores la búsqueda y asociación de actividades. No uso el logo de la organización.
       {% if titular.logosProvisorios %}
-      Hoy {{ "esa colección usa" if titular.insignias.length == 1 else "esas colecciones usan" }} un logo provisorio propio (el que se ve abajo): si me autoriza, {{ "lo reemplazaría" if titular.insignias.length == 1 else "los reemplazaría" }} por {{ "el logo oficial del programa" if titular.insignias.length == 1 else "los logos oficiales de cada programa o campaña" }}.
+      Hoy {{ "esa colección usa" if titular.insignias.length == 1 else "esas colecciones usan" }} un logo propio que no imita al suyo, y no necesita autorización; lo que pido es poder usar {{ "el logo real de la campaña" if titular.insignias.length == 1 else "los logos reales de cada campaña" }}.
       {% endif %}
     </p>
     {% if titular.idioma == "en" %}
@@ -98,14 +98,14 @@ styles:
       I also ask your permission to use {{ "this program logo" if titular.insignias.length == 1 else "these " + titular.insignias.length + " program logos" }}
       on their pages of the site, to help leaders find and relate activities. I do not use the organization's logo.
       {% if titular.logosProvisorios %}
-      Today {{ "this collection uses" if titular.insignias.length == 1 else "these collections use" }} a temporary logo of my own (the one shown below); if you allow it, I would replace {{ "it" if titular.insignias.length == 1 else "them" }} with the official {{ "logo of the program" if titular.insignias.length == 1 else "logos of each program or campaign" }}.
+      Today {{ "this collection uses" if titular.insignias.length == 1 else "these collections use" }} a logo of my own that does not imitate yours and needs no authorization; what I ask is to be able to use the real {{ "campaign logo" if titular.insignias.length == 1 else "campaign logos" }}.
       {% endif %}
     </p>
     {% endif %}
     <ul class="rev-logos-lista">
       {% for b in titular.insignias %}
       <li>
-        <img src="{{ b.logo | url }}" alt="Logo de {{ b.name }}" loading="lazy" width="96" height="96">
+        {% if not titular.logosProvisorios %}<img src="{{ b.logo | url }}" alt="Logo de {{ b.name }}" loading="lazy" width="96" height="96">{% endif %}
         <span>{{ b.name }}{% if b.nameEn %} <em>({{ b.nameEn }})</em>{% endif %}</span>
       </li>
       {% endfor %}

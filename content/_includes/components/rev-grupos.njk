@@ -50,12 +50,12 @@
     {{ lista(g.nodos[0].fichas, imprimir) }}
   {% else %}
   {% for n in g.nodos %}
-  <details class="rev-grupo" id="{{ pref }}-{{ n.id }}"{% if n.total <= 30 %} open{% endif %}>
+  <details class="rev-grupo" id="{{ pref }}-{{ n.id }}">
     <summary><h3>{{ n.titulo }}{% if n.tituloEn %} <span class="rev-en">/ {{ n.tituloEn }}</span>{% endif %} <span class="pend-count">{{ n.total }}</span></h3></summary>
     {{ enlaceColeccion(n.titulo, n.url, n.tituloEn) }}
     {% if n.hijos %}
       {% for h in n.hijos %}
-      <details class="rev-subgrupo" id="{{ pref }}-{{ h.id }}"{% if h.total <= 30 %} open{% endif %}>
+      <details class="rev-subgrupo" id="{{ pref }}-{{ h.id }}">
         <summary><h4>{{ h.titulo }} <span class="pend-count">{{ h.total }}</span></h4></summary>
         {{ lista(h.fichas, imprimir) }}
       </details>
