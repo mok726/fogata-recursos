@@ -149,9 +149,9 @@ publicadas. Aplicarlos al publicar:
   campamento de la patrulla, en fichas propias: banco, silla, mesa comedor
   con bancos, fogón altar, escurridor, despensa, lavamanos de pie, estante
   para mochilas, tendedero, mástil y puesto de residuos.»
-- Técnica Scout, sección I (primeros auxilios, `tecnicascout-I01`…`I14`; I10–I14 = RCP, DEA, RCP y atragantamiento en bebés, 23/12/2026):
+- Técnica Scout, sección I (primeros auxilios, `tecnicascout-I01`…`I22`; I10–I14 = RCP, DEA, RCP y atragantamiento en bebés, 23/12/2026; I15–I22 = basadas en «Donde no hay doctor» de Hesperian, esperan además el permiso de Hesperian, 23/12/2026):
   agregar la sección:
-  `I: { title: "Primeros Auxilios: Qué Hacer", description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas, RCP solo con las manos, RCP en chicos y bebés, atragantamiento en bebés, uso del DEA y un mapa de los DEA del barrio. Se practican con un instructor con formación reconocida; no reemplazan un curso." }`
+  `I: { title: "Primeros Auxilios: Qué Hacer", description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas, RCP solo con las manos, RCP en chicos y bebés, atragantamiento en bebés, uso del DEA, un mapa de los DEA del barrio, revisión de la cabeza a los pies, heridas, picaduras y mordeduras, alergia grave, shock y convulsiones, lesiones de los ojos, intoxicaciones y descargas eléctricas. Se practican con un instructor con formación reconocida; no reemplazan un curso." }`
 - Material «El Llanto de la Pachamama» (`content/material/el-llanto-de-la-pachamama.md`):
   al publicar «No Llores, Pachamama», volver a enlazarla en `educator_note`
   (`<a href=\"../../activities/no-llores-pachamama/\">No Llores, Pachamama</a>`)

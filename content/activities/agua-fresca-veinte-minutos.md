@@ -21,6 +21,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +72,8 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Quemaduras. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Quemaduras"
   - title: "Idea de base: «Be an emergency aider: burns» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-burns/"
 

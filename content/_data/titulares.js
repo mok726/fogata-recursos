@@ -51,5 +51,6 @@ module.exports = [
   { id: "dds", nombre: "Guías y Scouts de Dinamarca (Spejderne / The Guides and Scouts of Denmark)", idioma: "en", insignias: ["construirmundomejor"], logosProvisorios: true },
   { id: "scouts-sudafrica", nombre: "Scouts South Africa", idioma: "en" },
   { id: "revision-islam", nombre: "Revisión de contenido sobre el islam", nota: "Fichas que mencionan el islam y esperan la revisión de alguien que lo conozca, para no cometer errores que puedan malinterpretarse." },
+  { id: "hesperian", nombre: "Hesperian Health Guides («Donde no hay doctor»)", idioma: "en" },
   { id: "revision-primeros-auxilios", nombre: "Revisión de primeros auxilios", nota: "Fichas de primeros auxilios que esperan la revisión de alguien con formación en el tema antes de publicarse." }
 ];
