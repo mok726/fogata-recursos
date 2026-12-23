@@ -17,6 +17,8 @@ source:
 original: true
 Origin: "Actividad original"
 version: "DRAFT"
+permiso_opcional:
+  - wagggs
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -49,6 +51,7 @@ sdgs:
 # ========== INSIGNIAS / CÓDIGO ==========
 activity_badges:
   - general
+  - surfsmart
 activity_code: "general-D02"
 required: false
 required_for: []
@@ -70,6 +73,8 @@ files: []
 references:
   - title: "Idea de base: «Scam stoppers» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/scam-stoppers/"
+  - title: "Actividad parecida: «Detectives cibernéticos», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 110-112. Sólo se menciona: no se reproduce."
+    url: ""
 
 # ========== LICENCIA ==========
 license:
