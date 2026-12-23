@@ -73,6 +73,10 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
+  - title: "Mes de la Prosperidad y la Vida Sana: set de actividades: «Prepara un picnic verde» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2023
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 
 # ========== LICENCIA ==========
 license:
@@ -186,6 +190,10 @@ Organizá un picnic saludable y sostenible con envases reutilizables, ingredient
 - ¿Qué compromiso adquieres para disfrutar de la naturaleza de forma responsable?
 
 ---
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Prepara un picnic verde», en «Mes de la Prosperidad y la Vida Sana: set de actividades» (2023); enlace en las referencias.
+
 ## Texto original completo de la actividad
 
 **D.16 PREPARA UN PICNIC VERDE.** Organicen en grupo un picnic verde y sano. Pueden cocinar al aire libre o cada uno puede traer un plato de su casa. Sigan los consejos de la sección de Dietas Sostenibles de esta Insignia para hacer que el picnic sea lo más respetuoso con el medio ambiente como sea posible. Por ejemplo, pongan la comida en envases reutilizables en lugar de en papel de aluminio o en film de plástico. No utilicen cubiertos ni platos de plástico: utilicen recipientes, platos y cubiertos reutilizables, o hagan comida para la que no hagan falta cubiertos. Escojan ingredientes sanos y respetuosos con el medio ambiente o cultívenlos ustedes mismos. Incluyan algunas actividades físicas en el programa del picnic. Jueguen a juegos y hagan deporte (como el fútbol, el bádminton, bailar, yoga, etc.).

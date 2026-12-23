@@ -84,6 +84,10 @@ references:
     year: 2020
     series: "Earth Tribe"
     url: "https://learn.scout.org/node/8523"
+  - title: "Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible): «Reciclando maceteros» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2020
+    url: "https://guiasyscoutsdechile.org/planeta-sostenible/"
 
 # ========== LICENCIA ==========
 license:
@@ -192,6 +196,9 @@ Las botellas PET de gaseosa vienen en diferentes formas y tamaños. Estas botell
 1. ¿Qué aprendiste sobre la reutilización del plástico?
 2. ¿Qué otras ideas se te ocurren para reutilizar botellas de plástico?
 3. ¿Cómo creés que el cultivo de plantas puede ayudar al medio ambiente?
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó una versión parecida, para trasplantar los brotes de la serie de Choyu, con el título «Reciclando maceteros», en «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

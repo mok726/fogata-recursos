@@ -75,6 +75,10 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «El árbol del hambre» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2025
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 
 # ========== LICENCIA ==========
 license:
@@ -183,6 +187,10 @@ Creá un árbol donde las raíces representan las causas del hambre, el tronco l
 - ¿Qué compromiso adquieres para ayudar a combatir el hambre?
 
 ---
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «El árbol del hambre», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.
+
 ## Texto original completo de la actividad
 
 **D.01 EL ÁRBOL DEL HAMBRE** Divídanse en grupos de 3-4 personas y den a cada grupo un modelo de un dibujo de árbol. En primer lugar, los grupos deben discutir sobre los efectos del hambre y escribirlos en el tronco del árbol (por ej. los niños no pueden concentrarse en la escuela, etc.). En segundo lugar, discutan sobre las causas del hambre y escríbanlas en las raíces del árbol. Finalmente, discutan sobre las acciones que pueden tomar para combatir el hambre (por ej. actividades de concientización, apoyar la microfinanciación, organizar una colecta de alimentos, etc.) y escríbanlas en las hojas y en las ramas del árbol. ¡Exhiban el árbol en su clase o en su centro comunitario para que otros lo vean y pasen la voz!

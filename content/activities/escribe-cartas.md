@@ -72,6 +72,10 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
+  - title: "Set de actividades Prosperidad y Vida Sana: «¡Escribamos una misiva!» (referencia alternativa)"
+    author: "Asociación de Guías y Scouts de Chile (AGSCh)"
+    year: 2024
+    url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
 
 # ========== LICENCIA ==========
 license:
@@ -181,6 +185,10 @@ Escribí cartas a líderes gubernamentales para presionar sobre temas de nutrici
 - ¿Qué compromiso adquieres para involucrarte en temas políticos?
 
 ---
+
+## Notas para el educador
+- Guías y Scouts de Chile publicó una versión ampliada de esta actividad de la FAO: la carta puede ir a una autoridad o a los miembros del propio grupo scout, suma preguntas como «¿son los medios los culpables o cada uno tiene que informarse?» y, para Manada, preguntas más simples como «¿el tomate es fruta o verdura?», con el título «¡Escribamos una misiva!», en «Set de actividades Prosperidad y Vida Sana» (2024); enlace en las referencias.
+
 ## Texto original completo de la actividad
 
 **E.12 ESCRIBE CARTAS.** Escribe una carta para presionar a los responsables de tomar decisiones (políticos, diputados). Expresa tu preocupación sobre la desnutrición e infórmate sobre los siguientes temas: • ¿Qué está haciendo tu país para alcanzar el segundo Objetivo de Desarrollo Sostenible (erradicar el hambre y la pobreza) y qué proporción del dinero público se invierte en nutrición y necesidades sociales? • Solicitar normas y campañas para luchar contra la obesidad infantil. ¿Qué está haciendo el gobierno para restringir el marketing de alimentos y bebidas no saludables a los niños? • ¿Tienen algún programa para promover una alimentación saludable en las escuelas? Intenta que más personas también firmen tu carta.
