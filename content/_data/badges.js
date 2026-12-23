@@ -4313,6 +4313,43 @@ sections: {
     }
   }
 },
+{
+  id: "cuerpodepaz",
+  name: "Plata, Trabajo y Habilidades para la Vida (Cuerpo de Paz)",
+  description:
+    "Educación financiera (presupuesto, ahorro, préstamos, negociar), habilidades para la vida (comunicación, decisiones, conflictos, metas, liderazgo) y empleabilidad, para la Unidad Scout, Caminantes y Rovers.",
+  summary:
+    "Actividades de tres manuales del **Cuerpo de Paz de los Estados Unidos (Peace Corps)** pensados para trabajar con jóvenes en cualquier país, sin luz ni internet: **«Youth Livelihoods: Financial Literacy»** (2012), **«Life Skills and Leadership Manual»** (2013) y **«Medios de vida juveniles: Empleabilidad»** (2013, edición en español). Son obras del Gobierno de los Estados Unidos y, según la política del Cuerpo de Paz, de **dominio público**.\n\n<p>Cada ficha es una sesión del manual, traducida fiel y adaptada al lenguaje y a la realidad de la Argentina (moneda, instituciones, ejemplos), con el texto original al final. Las sesiones de evaluación de los manuales no se incluyen.\n\n<p>Esta colección no otorga ninguna insignia y no tiene actividades obligatorias.",
+  logo: "/imagenes/insignias/general.png",
+  hero_prompt: "Wide shot of teenagers and young adults aged 13 to 22 in a bright community hall: one group around a table with a hand-drawn budget table, coins and a calculator, another pair role-playing a calm conversation while others listen in a circle, a third group pinning sticky notes on a big hand-drawn project timeline on the wall, a leader standing nearby. No written words.",
+  sources: [
+    { name: "Peace Corps – Youth Livelihoods: Financial Literacy (M0092, 2012)", url: "https://files.peacecorps.gov/library/M0092.pdf" },
+    { name: "Peace Corps – Life Skills and Leadership Manual (M0098, 2013)", url: "https://files.peacecorps.gov/library/M0098.pdf" },
+    { name: "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, 2013)", url: "https://files.peacecorps.gov/documents/M0102_Youth-Livelihoods-Employability-SPANISH.pdf" },
+    { name: "Peace Corps – política de información (dominio público)", url: "https://www.peacecorps.gov/about-the-agency/policies-and-publications/information-management/" }
+  ],
+  license: {
+    type: "Dominio público (obra del Gobierno de los Estados Unidos)",
+    url: "https://www.peacecorps.gov/about-the-agency/policies-and-publications/information-management/",
+    note: "«Unless otherwise indicated, information on the Peace Corps website is in the public domain.» Se excluye el material de terceros que los manuales marcan como tal (por ejemplo, los «40 fundamentos del desarrollo» de Search Institute). Traducción y adaptación de Fogata de Recursos. El logo de la colección es provisorio."
+  },
+  attribution: {
+    organization: "Cuerpo de Paz de los Estados Unidos (Peace Corps)",
+    year: "2012–2013"
+  },
+  requirements: {
+    summary: "No hay actividades obligatorias: es una colección para elegir según lo que el grupo necesite aprender.",
+    rules: [
+      "Dentro de cada sección, las actividades siguen el orden del manual: de la más introductoria a la más práctica",
+      "Cada sesión funciona sola, aunque algunas retoman lo visto en la anterior"
+    ]
+  },
+  sections: {
+    A: { title: "Educación Financiera", description: "Para qué sirve la plata, ingresos, necesidades y deseos, metas, presupuesto, ahorro, préstamos, registros, instituciones y negociar." },
+    B: { title: "Habilidades para la Vida y Liderazgo", description: "Autoconocimiento, emociones, comunicación, decisiones, resolver problemas y conflictos, metas, tiempo, liderazgo y proyectos." },
+    C: { title: "Empleabilidad", description: "Qué aporto al mundo del trabajo, metas laborales, presentarse, CV, entrevista y desafíos en el trabajo." }
+  }
+},
 
 {
   id: "cienideas",
