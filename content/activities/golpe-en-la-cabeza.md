@@ -21,6 +21,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +72,8 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Lesiones de la cabeza. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Lesiones_de_la_cabeza"
   - title: "Idea de base: «Be an emergency aider: head injuries» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-head-injuries/"
 

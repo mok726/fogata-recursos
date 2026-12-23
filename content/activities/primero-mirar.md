@@ -21,6 +21,8 @@ estado: oculta
 motivo_estado: "Falta la revisión de alguien con formación en primeros auxilios"
 titular_pendiente:
   - revision-primeros-auxilios
+permiso_opcional:
+  - hesperian
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -70,6 +72,10 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Pérdida del conocimiento. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:P%C3%A9rdida_del_conocimiento"
+  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Mantenga la calma y el control. Solo se cita, no se reproduce."
+    url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Cap%C3%ADtulo_3:_Primeros_auxilios"
   - title: "Idea de base: «Be an emergency aider: primary survey» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-primary-survey/"
   - title: "Ministerio de Salud de la Nación: Primeros auxilios"
