@@ -3677,7 +3677,7 @@ sections: {
     },
     D: {
       title: "Prepárate para Actuar",
-      description: "Emociones, la propia comunidad y metas concretas para actuar."
+      description: "Emociones, la propia comunidad, metas concretas y cómo compartir lo aprendido para que otros también actúen."
     }
   }
 },
