@@ -44,5 +44,6 @@ module.exports = {
   girlpowerednutrition: "Girl Powered Nutrition",
   preparadosparalavida: "Fit for Work, Fit for Life",
   sensaction: "Sens'Action",
-  desenchufada: "Computer Science Unplugged"
+  desenchufada: "Computer Science Unplugged",
+  sociedadesjustas: "Empowering Students for Just Societies"
 };

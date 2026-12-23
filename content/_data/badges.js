@@ -3516,6 +3516,61 @@ sections: {
   }
 },
 {
+  id: "sociedadesjustas",
+  name: "Sociedades Justas",
+  description:
+    "Juegos, dramatizaciones y debates sobre convivencia, conflictos y mediación, normas justas, juego limpio, transparencia y decisiones éticas, para chicos y adolescentes.",
+  summary:
+    "Actividades de los manuales **«Empoderar a los alumnos para crear sociedades justas»** de la **UNESCO** y la **Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC)**, uno para docentes de primaria y otro de secundaria (2019, en español). Los manuales reúnen actividades de muchas organizaciones (Consejo de Europa, Oxfam, Fundación Arigatou, Instituto Promundo, OCDE y otras) y las resumen en una página cada una.\n\n<p>De las casi 70 actividades se tomaron 18, las que se pueden hacer con un grupo scout sin el material de otro: convivencia, conflictos, normas, juego limpio y decisiones éticas. Quedaron afuera las que solo remiten a videos, cómics o juegos en línea de terceros, y los proyectos que requieren a toda una escuela.\n\n<p>Cada ficha trae la actividad pasada al castellano rioplatense y a la vida scout, con notas donde algo se agregó o cambió, el texto original completo y el enlace al material en que se basa.",
+  logo: "/imagenes/insignias/sociedadesjustas.png",
+  hero_prompt: "Wide shot of children and teenagers in a sunny grassy field: in front, a small group balancing together on a few sheets of newspaper while others laugh around them; behind, two teenagers acting out a disagreement while a third stands between them with open hands; a long rope stretched across the grass with kids standing at different points along it. No written words.",
+  sources: [
+    {
+      name: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019, CC BY-SA 3.0 IGO)",
+      url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
+    },
+    {
+      name: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019, CC BY-SA 3.0 IGO)",
+      url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Secondary_School_Teachers_Spanish.pdf"
+    }
+  ],
+  license: {
+    type: "CC BY-SA 3.0 IGO",
+    url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es",
+    note: "Los dos manuales se publican con licencia CC BY-SA 3.0 IGO. Las fichas son adaptaciones de Fogata de Recursos y se comparten con la misma licencia, que permite también el uso comercial. Cada actividad del manual está basada en material de otra organización: esos autores se citan en cada ficha, pero el texto que se adapta es el de la UNESCO y la UNODC. La UNESCO y la UNODC no revisaron ni respaldan estas adaptaciones."
+  },
+  attribution: {
+    organization: "UNESCO y UNODC",
+    year: "2019"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según lo que el grupo necesite trabajar. Los manuales no dan una insignia.",
+    rules: [
+      "Elegí la actividad según la edad y el tema",
+      "No te saltees la charla final: es donde el juego se vuelve aprendizaje"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Conflictos y Negociación",
+      description: "Por qué aparecen los conflictos, cómo mediar, negociar, pedir disculpas y entender la violencia sin justificarla."
+    },
+    B: {
+      title: "Normas y Convivencia",
+      description: "Para qué sirven las normas, cómo se acuerdan entre todos y cuándo hay que cambiarlas."
+    },
+    C: {
+      title: "Juego Limpio",
+      description: "Deportividad, valores del deporte, desigualdad e inclusión jugando."
+    },
+    D: {
+      title: "Opinar, Decidir y Actuar",
+      description: "Escuchar otras opiniones, decidir con ética y transparencia y planear acciones por un mundo mejor."
+    }
+  }
+},
+{
   id: "general",
   name: "Actividades Generales",
   description:
