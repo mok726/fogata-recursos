@@ -3735,6 +3735,80 @@ sections: {
 },
 
 {
+  id: "surfsmart",
+  oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Surf Smart 2.0 (Navegación Inteligente 2.0)", url: "https://www.wagggs.org/es/", como: ["Hacer al menos una actividad de cada sección de «Presioná Enter» (Descubrí, Conectate, Protegete, Respetá e Imaginá) y todos los pasos de «Tomar Acción»","Para el parche de incidencia, completar las cuatro sesiones de «Superhéroes Digitales» y llevar adelante el proyecto","El parche lo entrega la organización guía o scout nacional miembro de la AMGS: consultá con la tuya"] },
+  name: "Surf Smart 2.0: Generación Digital",
+  description:
+    "Seguridad en internet, ciudadanía digital e inteligencia artificial: descubrir la web, conectarse bien, protegerse de los riesgos, cuidar la huella digital, imaginar una internet mejor y hacer incidencia para cambiarla.",
+  summary:
+    "Programa **«Surf Smart 2.0: Generación Digital»** (en español, «Navegación Inteligente 2.0») de la *Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)*, en su cuarta edición (octubre de 2025), que suma actividades sobre inteligencia artificial. Es para chicas, chicos y jóvenes desde los 5 años y se organiza en actividades de inicio, cinco secciones («Presioná Enter») y un cierre para pasar a la acción.\n\n<p>También incluye las actividades de **«Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales»**, el programa complementario de 2025 para armar, en cuatro sesiones, un proyecto de incidencia por una internet más segura (sección H).\n\n<p>El original está escrito pensando sobre todo en grupos de chicas; lo adapté a grupos mixtos sin perder el foco de género, con el lenguaje y las costumbres de la Argentina, notas para el educador y alternativas en español para los recursos en inglés. Algunas actividades del original no tienen ficha propia porque ya había una muy parecida: quedan como referencia en «Contraseña Fuerte, Contraseña Débil», «Cazadores de Estafas» y «Destapá el Sesgo».\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas.",
+  logo: "/imagenes/insignias/surfsmart.png",
+  hero_prompt: "Wide shot of kids and teenagers aged 7 to 17 in a bright community hall: a group gathered around a tablet checking privacy settings, another group laughing while acting out a mime of connected household devices, a pair drawing a big fingerprint full of small icons on a sheet of paper, posters with padlocks and wifi symbols on the wall, a leader smiling among them. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Surf Smart (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    },
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/es/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades. El logo de la colección es un diseño propio."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2025"
+  },
+  requirements: {
+    summary:
+      "Para el parche de Surf Smart 2.0, la AMGS pide al menos una actividad de cada sección de «Presioná Enter» (B a F) y todos los pasos de «Tomar Acción». Las actividades de inicio no son obligatorias, pero se recomiendan. El parche de incidencia se obtiene completando las cuatro sesiones de la sección H y el proyecto.",
+    rules: [
+      "Una actividad de «Descubrí», una de «Conectate», una de «Protegete», una de «Respetá» y una de «Imaginá»",
+      "Todos los pasos de «Ciudadanos Digitales en Acción»",
+      "Opcional: el proyecto de incidencia de «Superhéroes Digitales», en orden"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Actividades de Inicio",
+      description: "Para arrancar: qué es la generación digital y cómo reconocer a la IA."
+    },
+    B: {
+      title: "Descubrí la Web",
+      description: "Explorar la web, sus aplicaciones y lo mejor que ofrece, también de la mano de la IA."
+    },
+    C: {
+      title: "Conectate de Manera Positiva",
+      description: "Mensajes, redes sociales, videollamadas, tiempo de pantalla y compañeros de IA."
+    },
+    D: {
+      title: "Protegete de los Riesgos en Línea",
+      description: "Estafas, datos personales, desconocidos, ciberacoso, acoso sexual, publicidad y contenido falso."
+    },
+    E: {
+      title: "Respetá tu Huella y tus Derechos Digitales",
+      description: "Brechas digitales, hechos y opiniones, noticias falsas, teorías conspirativas, huella digital y cookies."
+    },
+    F: {
+      title: "Imaginá una Mejor Internet",
+      description: "A quién pedir ayuda, comunidades positivas, acuerdos familiares, internet de las cosas y filtros de belleza."
+    },
+    G: {
+      title: "Tomar Acción",
+      description: "Convertir lo aprendido en acciones concretas."
+    },
+    H: {
+      title: "Superhéroes Digitales: Incidencia",
+      description: "Un proyecto de incidencia en cuatro sesiones: ver, planificar, liderar y compartir el cambio."
+    }
+  }
+},
+
+{
   id: "cienideas",
   name: "100 Ideas para la Manada",
   description:
