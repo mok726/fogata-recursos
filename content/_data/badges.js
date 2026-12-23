@@ -3816,6 +3816,14 @@ sections: {
     ]
   },
   sections: {
+    A: {
+      title: "2018: Impacto",
+      description: "El impacto personal y en la comunidad, con las cuatro partes del trébol mundial: la Llama (qué es el impacto), las Dos Estrellas (las habilidades), la Brújula (planear el cambio) y las Hojas del Trébol (el mural final). Para la insignia: una actividad de cada parte, al aire libre, y el mural."
+    },
+    B: {
+      title: "2019: Liderazgo, 110 Años de Aventura",
+      description: "Un juego de viaje en el tiempo por el pasado, el presente y el futuro del guidismo para practicar el liderazgo. Para la insignia: prepararse para viajar, jugar con los desafíos y cerrar armando a su líder inspirador."
+    },
     C: {
       title: "2020: Hilos Vivos (Diversidad, Equidad e Inclusión)",
       description: "Un juego en el que cada actividad suma un hilo para la pulsera de la diversidad. Para la insignia: la actividad de apertura, una de cada tema (diversidad, inclusión, equidad) y el cierre «Está en Nuestras Manos»."

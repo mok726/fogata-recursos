@@ -17,6 +17,8 @@ source:
 original: false
 Origin: "Gilcraft's Book of Games - Gilcraft (1928)"
 version: "DRAFT"
+permiso_opcional:
+  - wagggs
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -69,6 +71,11 @@ references:
   - title: "Gilcraft's Book of Games: edición digital (versión alternativa en línea)"
     author: "The Canadian Sea Scouts Homeport"
     url: "http://www.seascouts.ca/"
+  - title: "Collaboration brings Impact (juego similar con la moneda pasada en fila, referencia alternativa)"
+    author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
+    year: 2017
+    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
 license:
@@ -156,6 +163,7 @@ Un juego de mesa entre dos equipos: hay que descubrir quién esconde la moneda.
 
 ## Notas para el educador
 - Un clásico para tardes de lluvia en campamento.
+- **Variante en fila (AMGS, Día Mundial del Pensamiento 2018):** dos equipos sentados en filas enfrentadas, a un metro. Cada fila pasa (o hace como que pasa) una moneda de mano en mano, con las manos adelante, las dos al mismo tiempo; cada equipo mira la fila contraria. Al llegar al final, cada equipo se junta y elige quién del otro equipo tiene la moneda. Después el primero de la fila pasa al final, hasta que todos hayan encabezado la fila. Para charlar: ¿cómo descubrieron quién la tenía? ¿Qué podrían haber hecho mejor? ¿Cómo influye comunicarse y trabajar juntos en el resultado?
 
 
 ## Texto original completo de la actividad

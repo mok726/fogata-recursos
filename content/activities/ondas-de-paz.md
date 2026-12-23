@@ -67,6 +67,11 @@ references:
     year: 2020
     series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
+  - title: "Impact in Others (actividad similar, referencia alternativa)"
+    author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
+    year: 2017
+    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
@@ -146,6 +151,7 @@ Una piedra cae en el agua y las ondas llegan hasta el borde. Así se expanden lo
 - En la reunión siguiente, pregunten quién cumplió su acción y cómo le fue.
 
 ## Notas para el educador
+- **Versión del paquete 2018** («Impact in Others», para los más chicos): primero se tiran al agua objetos chicos, grandes, livianos y pesados para ver que cada uno hace ondas distintas. Cada uno escribe su nombre en una piedra, que lo representa; el agua es el grupo, la escuela, la familia o la comunidad. Al tirar su piedra, cada uno cuenta un acto de bondad (un «buen día» puede hacer que otro sonría y lo repita), y al final, en grupos chicos, piensan qué puede hacer el grupo para que sus piedras hagan una ola más grande en la comunidad.
 - **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - En el original, el dato de los diez millones se refiere a las Guías y Guías Scouts de la AMGS. En grupos scouts, podés sumar que el Movimiento Scout tiene más de 50 millones de integrantes en el mundo.
 
