@@ -159,7 +159,9 @@ Un pedazo de comida que se va por mal camino puede ser una emergencia. En esta a
 5. Si la persona **pierde el conocimiento**, acostala, llamá al 107 si nadie lo hizo y empezá RCP quien sepa.
 6. Después de las compresiones abdominales, la persona tiene que ver a un médico aunque se sienta bien.
 
-> En bebés y embarazadas la técnica es distinta: se aprende en un curso.
+> **Bebés (menores de 1 año):** la técnica es distinta y nunca se aprieta la panza; hay una orientación en **[«Atragantamiento en Bebés»](/activities/atragantamiento-en-bebes/)**.
+>
+> **Embarazadas o personas a las que no se puede rodear la cintura con los brazos (también en silla de ruedas):** las manos se ponen en la misma posición pero sobre el centro del pecho (esternón), y se hacen compresiones en el pecho en lugar de abdominales.
 
 ## Desarrollo
 1. El instructor muestra la diferencia entre leve y grave con mímica.
