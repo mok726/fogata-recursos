@@ -20,6 +20,7 @@ styles:
    publicadas que sólo enlazan su material (`permiso_opcional`).
    No está en el menú, el sitemap ni el buscador; sólo se llega
    desde /pendientes/ o con el enlace. Ver licencias/fichas-ocultas.md. #}
+{% from "components/rev-grupos.njk" import bloque %}
 {% set fichas = titular.fichas %}
 
 <article class="pend rev-titular">
@@ -55,16 +56,7 @@ styles:
 
   {% if fichas.length %}
   <h2 class="rev-fichas-titulo">Fichas</h2>
-  <ol class="rev-lista">
-    {% for a in fichas %}
-    <li>
-      <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
-      {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
-      {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
-      <a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>
-    </li>
-    {% endfor %}
-  </ol>
+  {{ bloque(titular.grupos, "f", true) }}
   {% endif %}
 
   {% set opc = titular.opcionales %}
@@ -87,15 +79,7 @@ styles:
       so that leaders have them at hand for the activities.
     </p>
     {% endif %}
-    <ol class="rev-lista">
-      {% for a in opc %}
-      <li>
-        <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
-        {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
-        {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
-      </li>
-      {% endfor %}
-    </ol>
+    {{ bloque(titular.gruposOpc, "o", false) }}
   </section>
   {% endif %}
 
@@ -122,5 +106,28 @@ styles:
     </ul>
   </section>
   {% endif %}
+
+  <script>
+  (function () {
+    var todos = function (abrir) {
+      document.querySelectorAll(".rev-titular details").forEach(function (d) { d.open = abrir; });
+    };
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-rev-abrir], [data-rev-cerrar]");
+      if (b) todos(b.hasAttribute("data-rev-abrir"));
+    });
+    // Un enlace con #grupo abre ese grupo (y el que lo contiene).
+    var abrirAncla = function () {
+      var el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      for (; el; el = el.parentElement) if (el.tagName === "DETAILS") el.open = true;
+      var destino = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (destino) destino.scrollIntoView();
+    };
+    window.addEventListener("hashchange", abrirAncla);
+    abrirAncla();
+    // Al imprimir, todo abierto.
+    window.addEventListener("beforeprint", function () { todos(true); });
+  })();
+  </script>
 
 </article>

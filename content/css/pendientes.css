@@ -55,3 +55,23 @@
 /* Cola de publicación semanal */
 .pend-tanda { margin: .75rem 1rem .25rem; font-size: 1rem; display: flex; gap: .5rem; align-items: center; }
 ol.pend-list { list-style: decimal; }
+
+/* Fichas agrupadas por programa o campaña en /revision/titular/... */
+.rev-col-unica { margin: .5rem 0 1rem; }
+.rev-col-ayuda { color: #777; font-size: .85rem; }
+.rev-col-link { margin: 0 1rem .5rem; font-size: .9rem; }
+.rev-nav { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: 0 0 1rem; }
+.rev-nav .pend-chip { background: #eceae4; color: #333; border-color: #0002; }
+.rev-nav .pend-chip:hover { background: #e3efe5; }
+.rev-nav-botones { margin-left: auto; display: inline-flex; gap: .4rem; }
+.rev-nav-botones button { font-size: .8rem; padding: .25rem .6rem; border-radius: 6px; border: 1px solid #0003; background: #fff; cursor: pointer; }
+.rev-grupo { margin-bottom: .75rem; background: #fffdf8; border: 1px solid #0001; border-radius: 10px; scroll-margin-top: 1rem; }
+.rev-grupo > summary, .rev-subgrupo > summary { cursor: pointer; list-style: none; padding: .6rem 1rem; }
+.rev-grupo > summary::-webkit-details-marker, .rev-subgrupo > summary::-webkit-details-marker { display: none; }
+.rev-grupo > summary h3, .rev-subgrupo > summary h4 { display: flex; align-items: center; gap: .6rem; margin: 0; font-size: 1.1rem; }
+.rev-subgrupo > summary h4 { font-size: 1rem; }
+.rev-grupo > summary h3::before, .rev-subgrupo > summary h4::before { content: "▸"; transition: transform .15s; }
+.rev-grupo[open] > summary h3::before, .rev-subgrupo[open] > summary h4::before { transform: rotate(90deg); }
+.rev-subgrupo { margin: 0 .75rem .5rem; border-top: 1px solid #0001; scroll-margin-top: 1rem; }
+.rev-grupo .rev-lista { margin: 0 0 .75rem; padding: 0 1rem 0 2.25rem; }
+.rev-col-link a, .rev-col-unica a { text-decoration: underline; }
