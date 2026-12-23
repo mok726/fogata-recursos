@@ -21,6 +21,7 @@ module.exports = [
   { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en",
     insignias: ["plastics", "cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
   { id: "region-interamericana", nombre: "Organización Mundial del Movimiento Scout – Región Interamericana", insignias: ["reme"], logosProvisorios: true },
+  { id: "rrhh-coyoacan", nombre: "Comisión de Recursos Humanos de Coyoacán (fichas REME)" },
   { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en", logosProvisorios: true,
     insignias: ["todasporelplaneta", "diadelpensamiento", "generoyliderazgo", "preparadosparalavida", "surfsmart", "girlpowerednutrition", "libredeseryo", "aineedsher"] },
   { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en", insignias: ["dialogopaz", "interreligioso"] },
