@@ -106,7 +106,8 @@ styles:
       {% for b in titular.insignias %}
       <li>
         {% if not titular.logosProvisorios %}<img src="{{ b.logo | url }}" alt="Logo de {{ b.name }}" loading="lazy" width="96" height="96">{% endif %}
-        <span>{{ b.name }}{% if b.nameEn %} <em>({{ b.nameEn }})</em>{% endif %}</span>
+        <span>{{ b.name }}{% if b.nameEn %} <em>({{ b.nameEn }})</em>{% endif %}
+          {% if b.url %}<br><a href="{{ b.url }}" rel="noopener">Página del programa (donde está el logo real)</a>{% endif %}</span>
       </li>
       {% endfor %}
     </ul>
