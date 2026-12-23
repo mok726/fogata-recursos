@@ -136,9 +136,9 @@ publicadas. Aplicarlos al publicar:
   campamento de la patrulla, en fichas propias: banco, silla, mesa comedor
   con bancos, fogón altar, escurridor, despensa, lavamanos de pie, estante
   para mochilas, tendedero, mástil y puesto de residuos.»
-- Técnica Scout, sección I (primeros auxilios, `tecnicascout-I01`…`I09`):
+- Técnica Scout, sección I (primeros auxilios, `tecnicascout-I01`…`I12`; I10–I12 = RCP y DEA, 23/12/2026):
   agregar la sección:
-  `I: { title: "Primeros Auxilios: Qué Hacer", description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas. Se practican con un instructor con formación reconocida; no reemplazan un curso." }`
+  `I: { title: "Primeros Auxilios: Qué Hacer", description: "Evaluación inicial, hemorragias, calor y frío, atragantamiento, quemaduras, infarto y ACV, golpes en la cabeza, columna, esguinces y fracturas, RCP solo con las manos, uso del DEA y un mapa de los DEA del barrio. Se practican con un instructor con formación reconocida; no reemplazan un curso." }`
 - Material «El Llanto de la Pachamama» (`content/material/el-llanto-de-la-pachamama.md`):
   al publicar «No Llores, Pachamama», volver a enlazarla en `educator_note`
   (`<a href=\"../../activities/no-llores-pachamama/\">No Llores, Pachamama</a>`)
