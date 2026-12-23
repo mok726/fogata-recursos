@@ -24,6 +24,7 @@ module.exports = [
   { id: "rrhh-coyoacan", nombre: "Comisión de Recursos Humanos de Coyoacán (fichas REME)" },
   { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en", logosProvisorios: true,
     insignias: ["todasporelplaneta", "diadelpensamiento", "generoyliderazgo", "preparadosparalavida", "surfsmart", "girlpowerednutrition", "libredeseryo", "aineedsher"] },
+  { id: "economistas-sin-fronteras", nombre: "Economistas sin Fronteras (EsF)" },
   { id: "kaiciid", nombre: "KAICIID (Centro Internacional para el Diálogo)", idioma: "en", insignias: ["dialogopaz", "interreligioso"] },
   { id: "editorial-ccs", nombre: "Editorial CCS" },
   { id: "junta-andalucia", nombre: "Junta de Andalucía (Consejería de Educación)" },
