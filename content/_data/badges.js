@@ -3627,15 +3627,19 @@ sections: {
   id: "reme",
   name: "Actividades Educativas REME (Región Interamericana)",
   description:
-    "Actividades y proyectos de la Región Interamericana de la OMMS para Manada, Caminantes y Rovers, ordenados por áreas de crecimiento: cuerpo, creatividad, carácter, afectividad, sociabilidad y espiritualidad.",
+    "Actividades y proyectos de la Región Interamericana de la OMMS para Manada, Unidad Scout, Caminantes y Rovers, ordenados por áreas de crecimiento: cuerpo, creatividad, carácter, afectividad, sociabilidad y espiritualidad.",
   summary:
-    "Actividades de los libros de la **Red de Elaboración de Material Educativo (REME)** de la *Oficina Scout Mundial – Región Interamericana*: **«Actividades educativas para niños y niñas de 7 a 11 años»** (2001) y **«Proyectos y actividades educativas para jóvenes de 15 a 21 años»** (2007). Las escribieron equipos REME de toda América, y cada una está pensada para un área de crecimiento de la propuesta educativa scout.\n\n<p>Acá cada ficha trae la actividad adaptada al lenguaje y las costumbres de la Argentina, con notas para el educador donde algo cambió desde que se escribió (datos de salud, derechos del niño, seguridad), y el texto original del libro. Las actividades que ya existían en el sitio con otra fuente llevan el libro como referencia.\n\n<p>Esta colección no otorga ninguna insignia.\n\n<p>**Sobre las actividades:** ya están adaptadas, pero se mantienen ocultas hasta recibir el permiso de la Región Interamericana para publicarlas.",
+    "Actividades de los libros de la **Red de Elaboración de Material Educativo (REME)** de la *Oficina Scout Mundial – Región Interamericana*: **«Actividades educativas para niños y niñas de 7 a 11 años»** (2001), **«Actividades educativas para jóvenes de 11 a 15 años»** (2003) y **«Proyectos y actividades educativas para jóvenes de 15 a 21 años»** (2007). Las escribieron equipos REME de toda América, y cada una está pensada para un área de crecimiento de la propuesta educativa scout.\n\n<p>Acá cada ficha trae la actividad adaptada al lenguaje y las costumbres de la Argentina, con notas para el educador donde algo cambió desde que se escribió (datos de salud, derechos del niño, seguridad), y el texto original del libro. Las actividades que ya existían en el sitio con otra fuente llevan el libro como referencia.\n\n<p>Esta colección no otorga ninguna insignia.\n\n<p>**Sobre las actividades:** ya están adaptadas, pero se mantienen ocultas hasta recibir el permiso de la Región Interamericana para publicarlas.",
   logo: "/imagenes/insignias/reme.png",
   hero_prompt: "Wide shot of a sunny campsite in the hills of the Americas where several groups are busy at once: young kids painting a big handmade map of the Americas on the grass, teenagers building a wooden seesaw, others rehearsing with glove puppets behind a small cardboard theater, a group sitting in a circle around a small campfire talking, mountains and trees in the background. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
   sources: [
     {
       name: "Actividades educativas para niños y niñas de 7 a 11 años (REME, 2001), PDF en el sitio de la Asociación Scouts de Panamá",
       url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
+    },
+    {
+      name: "Actividades educativas para jóvenes de 11 a 15 años (REME, 2003), PDF en el sitio de la Asociación Scouts de Panamá",
+      url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
     },
     {
       name: "Proyectos y actividades educativas para jóvenes de 15 a 21 años (REME, 2007), PDF en el sitio de la Asociación Scouts de Panamá",

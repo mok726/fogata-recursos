@@ -153,6 +153,7 @@ Los equipos recorren y observan durante un buen rato una calle u otro lugar inte
 ## Notas para el educador
 - **Personas:** pedí permiso antes de fotografiar a alguien de cerca, y más para exponer o publicar la foto. Con chicos, nunca sin el permiso de sus adultos.
 - Que los equipos vayan con un adulto o con un plan de horarios y puntos de encuentro.
+- Para la Unidad Scout, la colección tiene una versión centrada en el barrio y en la investigación: «Reportaje Fotográfico del Barrio».
 
 ---
 
