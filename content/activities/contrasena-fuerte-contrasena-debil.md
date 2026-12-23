@@ -17,6 +17,8 @@ source:
 original: true
 Origin: "Actividad original"
 version: "DRAFT"
+permiso_opcional:
+  - wagggs
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -48,6 +50,7 @@ sdgs:
 # ========== INSIGNIAS / CÓDIGO ==========
 activity_badges:
   - general
+  - surfsmart
 activity_code: "general-D01"
 required: false
 required_for: []
@@ -68,6 +71,8 @@ files: []
 references:
   - title: "Idea de base: «Strong password, weak password» (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/strong-password-weak-password/"
+  - title: "Actividad parecida: «Contraseña perfecta» y «Crea la más fuerte», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 84-85. Sólo se menciona: no se reproduce."
+    url: ""
 
 # ========== LICENCIA ==========
 license:

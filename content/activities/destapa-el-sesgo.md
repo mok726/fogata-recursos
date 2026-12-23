@@ -44,6 +44,7 @@ sdgs:
   - 9
 activity_badges:
   - "aineedsher"
+  - "surfsmart"
 activity_code: "aineedsher-B01"
 required: false
 required_for: []
@@ -72,6 +73,11 @@ references:
     year: 2026
     series: "AMGS – Alto a la Violencia, 16 Días de Activismo"
     url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
+  - title: "Actividades parecidas: «El sesgo está en los ojos del observador» y «Desafío de comandos justos de IA», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 133-137. Mismos ejemplos de pedidos inclusivos; suman la versión con imágenes impresas y consejos para escribir buenos pedidos."
+    author: "Asociación Mundial de las Guías Scouts"
+    year: 2025
+    series: "Surf Smart 2.0 – Generación Digital"
+    url: ""
 license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
