@@ -3823,6 +3823,18 @@ sections: {
     D: {
       title: "2021: Juntos por la Paz",
       description: "Construcción de paz en tres etapas: Firmes (qué es la paz), De Pie (conflictos y puntos de vista) y Juntos (acciones por la paz). Para la insignia: crear un espacio valiente, hacer una actividad de cada etapa y cerrar con un compromiso."
+    },
+    E: {
+      title: "2022: Nuestro Mundo, Nuestro Futuro Igualitario",
+      description: "Ambiente e igualdad de género con siete agentes de cambio (Isatou Ceesay, Tessa Khan, Leydy Pech, Hindou Oumarou Ibrahim, Greta Thunberg, Rachel Carson y Malaika Vaz), en tres etapas: entender el problema, practicar la igualdad de género y actuar."
+    },
+    F: {
+      title: "2023: Nuestro Mundo, Nuestro Futuro en Paz",
+      description: "Paz y naturaleza siguiendo el cuento «La búsqueda de Miku»: conectarse con la naturaleza o rearmar la trama de la vida, equilibrar los recursos de una comunidad y crear un jardín."
+    },
+    G: {
+      title: "2024: Nuestro Mundo, Nuestro Futuro Próspero",
+      description: "El diario de Miku guía dos partes, conocimientos ambientales (energía, tecnología, reciclaje) y habilidades ambientales (manejar la ecoansiedad, orientarse sin tecnología), y un mural final del futuro que queremos."
     }
   }
 },

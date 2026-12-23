@@ -74,6 +74,11 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/i3479s/i3479s.pdf"
+  - title: "Music All Around Us (actividad similar, referencia alternativa)"
+    author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
+    year: 2022
+    series: "World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»"
+    url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
 license:
