@@ -32,6 +32,7 @@ const path = require("path");
 // Fichas ocultas (front matter `estado: oculta`): ver lib/estado.js.
 const { esOculta, urlTitular } = require("./lib/estado.js");
 const { agruparFichas } = require("./lib/grupos-titular.js");
+const nombresEn = require("./content/_data/nombresColeccionEn.js");
 const fichasPublicadas = api =>
   api.getFilteredByGlob("content/activities/*.md")
     .filter(item => !esOculta(item.data));
@@ -155,7 +156,7 @@ eleventyConfig.addCollection("titularesPendientes", api => {
       insignias: (t.insignias || [])
         .map(id => badges.find(b => b.id === id))
         .filter(Boolean)
-        .map(b => ({ id: b.id, name: b.name, logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
+        .map(b => ({ id: b.id, name: b.name, nameEn: nombresEn[b.id] || "", logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
     }))
     .filter(t => t.fichas.length || t.opcionales.length || t.insignias.length);
 });

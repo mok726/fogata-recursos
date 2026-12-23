@@ -76,3 +76,4 @@ ol.pend-list { list-style: decimal; }
 .rev-grupo .rev-lista { margin: 0 0 .75rem; padding: 0 1rem 0 2.25rem; }
 .rev-col-link a, .rev-col-unica a { text-decoration: underline; }
 .rev-original { display: block; font-size: .9rem; color: #23402a; }
+.rev-en { font-weight: 400; font-size: .85em; color: #23402a; }

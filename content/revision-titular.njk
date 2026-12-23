@@ -106,7 +106,7 @@ styles:
       {% for b in titular.insignias %}
       <li>
         <img src="{{ b.logo | url }}" alt="Logo de {{ b.name }}" loading="lazy" width="96" height="96">
-        <span>{{ b.name }}</span>
+        <span>{{ b.name }}{% if b.nameEn %} <em>({{ b.nameEn }})</em>{% endif %}</span>
       </li>
       {% endfor %}
     </ul>

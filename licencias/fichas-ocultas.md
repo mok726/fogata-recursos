@@ -190,3 +190,4 @@ afuera) y con `image`. Para frenar una ficha de la cola: `frenar: true` o
 
 - Cada ficha muestra «Nombre original» (campo opcional `titulo_original` en la ficha; si falta, se toma del «Texto original completo»: línea `**Title:**`/`**Título:**` o código y nombre de FAO) y «Fuente» con los títulos entre «» resaltados.
 - Los titulares con colecciones que son un programa o campaña propia con logo propio llevan `insignias` en `titulares.js`: la página pide permiso para usar esos logos (nunca el de la organización). Con `logosProvisorios: true` avisa que hoy el logo es provisorio y pide permiso para reemplazarlo por el oficial. Hoy: WAGGGS, Región Interamericana y Dinamarca.
+- Nombre en inglés de cada colección en las páginas por titular: `content/_data/nombresColeccionEn.js` (id → nombre); si falta, solo español.
