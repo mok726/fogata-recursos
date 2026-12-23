@@ -3891,6 +3891,76 @@ sections: {
   }
 },
 {
+  id: "girlpowerednutrition",
+      oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Girl Powered Nutrition", url: "https://www.wagggs.org/en/what-we-do/girl-powered-nutrition/", como: ["Hacer las seis etapas de color en orden (una actividad por etapa) y la acción final para ayudar a al menos dos personas", "El parche se compra en la tienda de la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS"] },
+  name: "Girl Powered Nutrition",
+  description:
+    "Alimentación sana para chicas y chicos: qué necesitamos para estar sanos, el plato equilibrado, por qué las chicas necesitan más hierro, cómo leer la publicidad y los envases, cocinar rico y barato, y actuar en la comunidad.",
+  summary:
+    "Parche **«Girl Powered Nutrition»** (GPN) de la *Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)*, co-creado con Guías y Scouts de Madagascar, Sri Lanka, Filipinas y Tanzania, con la información nutricional verificada por Nutrition International. Más de 100.000 Guías y Scouts ya lo obtuvieron.\n\n<p>Tiene tres cartillas, una por edad, y cada una sigue una historia: la de **Rebecca**, una Guía de Tanzania (6 a 10 años), el **Concurso de Talentos** de cuatro amigos (11 a 15) y los programas de la radio **SNT** (16 o más). Las seis etapas de color se hacen en orden y en cada una se elige una de dos actividades. Acá hay una ficha por etapa y por edad, con las dos opciones, la historia o el guion y la reflexión. Es para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas. La adapté al lenguaje de la Argentina y a nuestras Guías Alimentarias, con notas para el educador.\n\n<p>**Sobre las actividades:** ya están adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas.",
+  logo: "/imagenes/insignias/girlpowerednutrition.png",
+  hero_prompt: "Wide shot of a bright community hall turned into a healthy food fair: a table with fresh vegetables, fruit, lentils and bread, a large colorful circular food guide poster on the wall, children cutting fruit for skewers, teenagers recording a radio show with a microphone, a paper snakes and ladders board on the floor. No written words. The kids wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, held by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Girl Powered Nutrition: recursos de la AMGS (cartillas, ficha técnica y capacitación)",
+      url: "https://www.wagggs.org/en/what-we-do/girl-powered-nutrition/girl-powered-nutrition-resources/"
+    },
+    {
+      name: "Guías Alimentarias para la Población Argentina (Ministerio de Salud)",
+      url: "https://www.argentina.gob.ar/salud/alimentacion-saludable/grafico"
+    },
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/es/",
+    note: "Pendiente: autorización de la AMGS para adaptar y publicar estas actividades. El logo de la colección es un diseño propio."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2021"
+  },
+  requirements: {
+    summary:
+      "La AMGS pide completar seis actividades, una por etapa de color, en orden, y llevar adelante la acción final.",
+    rules: [
+      "Empezar por la etapa verde y seguir en orden: amarilla, naranja, turquesa y azul, eligiendo una de las dos actividades de cada etapa",
+      "Terminar con la etapa roja y que cada participante ayude a al menos dos personas (que no sean guías ni scouts) a comer mejor",
+      "Usar la ficha de la edad del grupo: 6 a 10, 11 a 15 o 16 años o más"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Etapa Verde: Felices y Saludables",
+      description: "Dieta, entorno y estilo de vida saludables: las ocho cosas que necesitamos."
+    },
+    B: {
+      title: "Etapa Amarilla: Comer Sano",
+      description: "Los grupos de alimentos, el plato arcoíris, menos procesados y qué es la malnutrición."
+    },
+    C: {
+      title: "Etapa Naranja: Lo que Necesitan las Chicas",
+      description: "El derecho a comer bien de chicas y chicos, el hierro y la anemia."
+    },
+    D: {
+      title: "Etapa Turquesa: Verificar la Información",
+      description: "Publicidad, mitos y cómo leer los envases de los alimentos."
+    },
+    E: {
+      title: "Etapa Azul: Cocinar Rico, Sano y Barato",
+      description: "Comidas y colaciones sanas, higiene en la cocina y cocinar entre todos."
+    },
+    F: {
+      title: "Etapa Roja: Tomen Acción",
+      description: "Planificar y llevar adelante una acción para mejorar la alimentación de otras personas."
+    }
+  }
+},
+
+{
   id: "cienideas",
   name: "100 Ideas para la Manada",
   description:
