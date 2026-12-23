@@ -1,0 +1,64 @@
+{# Fichas de la página de revisión de un titular, agrupadas por programa o
+   campaña (colección) y, dentro de cada una, por sección. Los grupos salen
+   de lib/grupos-titular.js; ver licencias/fichas-ocultas.md.
+     g: { total, coleccionUnica, coleccionUrl, nodos }
+     pref: prefijo de los anclajes (para no repetir ids en la misma página)
+     imprimir: true agrega «versión imprimible» a cada ficha #}
+{% macro lista(fichas, imprimir) %}
+<ol class="rev-lista">
+  {% for a in fichas %}
+  <li>
+    <a class="rev-titulo" href="{{ a.url | url }}">{{ a.data.title }}</a>
+    {% if a.data.summary %}<span class="rev-resumen">{{ a.data.summary }}</span>{% endif %}
+    {% if a.data.Origin %}<span class="rev-origen">{{ a.data.Origin }}</span>{% endif %}
+    {% if imprimir %}<a class="rev-print" href="{{ (a.url + 'print/') | url }}">versión imprimible</a>{% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro enlaceColeccion(titulo, url) %}
+{% if url %}<p class="rev-col-link">Colección en el sitio: <a href="{{ url | url }}">{{ titulo }}</a></p>{% endif %}
+{% endmacro %}
+
+{% macro bloque(g, pref, imprimir) %}
+<div class="rev-grupos">
+  {% if g.coleccionUnica %}
+  <p class="rev-col-unica">Colección: <strong>{% if g.coleccionUrl %}<a href="{{ g.coleccionUrl | url }}">{{ g.coleccionUnica }}</a>{% else %}{{ g.coleccionUnica }}{% endif %}</strong>
+    <span class="rev-col-ayuda">(la página de la colección está visible en el sitio)</span></p>
+  {% endif %}
+
+  {% if g.nodos.length > 1 %}
+  <nav class="rev-nav" aria-label="Ir a un grupo">
+    {% for n in g.nodos %}
+    <a class="pend-chip" href="#{{ pref }}-{{ n.id }}">{{ n.titulo }} <b>{{ n.total }}</b></a>
+    {% endfor %}
+    <span class="rev-nav-botones">
+      <button type="button" data-rev-abrir>Abrir todo</button>
+      <button type="button" data-rev-cerrar>Cerrar todo</button>
+    </span>
+  </nav>
+  {% endif %}
+
+  {% if g.nodos.length == 1 and g.nodos[0].fichas %}
+    {{ lista(g.nodos[0].fichas, imprimir) }}
+  {% else %}
+  {% for n in g.nodos %}
+  <details class="rev-grupo" id="{{ pref }}-{{ n.id }}"{% if n.total <= 30 %} open{% endif %}>
+    <summary><h3>{{ n.titulo }} <span class="pend-count">{{ n.total }}</span></h3></summary>
+    {{ enlaceColeccion(n.titulo, n.url) }}
+    {% if n.hijos %}
+      {% for h in n.hijos %}
+      <details class="rev-subgrupo" id="{{ pref }}-{{ h.id }}"{% if h.total <= 30 %} open{% endif %}>
+        <summary><h4>{{ h.titulo }} <span class="pend-count">{{ h.total }}</span></h4></summary>
+        {{ lista(h.fichas, imprimir) }}
+      </details>
+      {% endfor %}
+    {% else %}
+      {{ lista(n.fichas, imprimir) }}
+    {% endif %}
+  </details>
+  {% endfor %}
+  {% endif %}
+</div>
+{% endmacro %}

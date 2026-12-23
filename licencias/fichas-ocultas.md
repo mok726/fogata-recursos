@@ -71,6 +71,19 @@ sitemap, el buscador ni los menús, y sólo se enlazan desde /pendientes/
 (sección «Páginas de revisión por titular»). Un titular sin fichas (ocultas u opcionales) no
 tiene página. Un id que no está en `titulares.js` da un aviso en el build.
 
+**Orden dentro de la página (2026-12-23).** Las fichas no van en una lista
+única: se agrupan solas por programa o campaña, que son las colecciones
+(la primera de `activity_badges`), en orden alfabético, y dentro de cada
+una por sección (la letra de `activity_code`, ej. `agua-B36` → B). Cada
+grupo es colapsable (`<details>`: abierto si tiene 30 fichas o menos), hay
+un índice con conteos arriba, «Abrir todo / Cerrar todo», y un enlace a la
+página pública de la colección (`/colecciones/<id>/`, visible aunque las
+fichas sigan ocultas). Si todas son de una sola colección, las secciones
+pasan a ser el primer nivel. No hay nada que configurar: una colección o
+sección nueva aparece sola. La lógica está en `lib/grupos-titular.js`. Las
+direcciones `/revision/titular/<id>-<clave>/` no cambian (ya se mandaron
+por mail).
+
 Al publicar una ficha, borrar también `titular_pendiente`.
 
 ## Material auxiliar y adaptaciones (no se ocultan)
