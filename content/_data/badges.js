@@ -3505,6 +3505,10 @@ sections: {
       title: "Consumos y Cuidados",
       description: "Publicidad, ultraprocesados, alcohol y consumos problemáticos: mirar críticamente lo que nos venden, cuidarnos entre pares y saber a quién pedir ayuda (de «Tomá la voz», Ministerio de Educación y SEDRONAR, CC BY-NC-SA)."
     },
+    R: {
+      title: "Derechos y Paz",
+      description: "Derechos del Niño, derecho a la educación y la vida de las personas refugiadas: juegos y juegos de roles para ponerse en el lugar del otro (de «Scouts por la Paz», Federación de Escultismo en España y ASDE, CC BY-NC-SA 4.0)."
+    },
   }  
 },
 

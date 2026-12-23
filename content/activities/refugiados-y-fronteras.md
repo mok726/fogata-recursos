@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -66,6 +66,9 @@ link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
+  - url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
+    caption: "«Refugiados y refugiadas por un día», en «Scouts por la Paz» (Federación de Escultismo en España, 2022): la misma actividad, versión más reciente (PDF)"
+    icon: "pdf"
 files: []
 
 # ========== REFERENCIAS ==========
@@ -74,6 +77,10 @@ references:
     author: "ASDE - Scouts de España"
     year: 2001
     url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
+  - title: "Scouts por la Paz («Refugiados y refugiadas por un día», actividad para Tropa)"
+    author: "Federación de Escultismo en España (FEE) y ASDE - Scouts de España"
+    year: 2022
+    url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
 
 # ========== LICENCIA ==========
 license:
@@ -179,6 +186,8 @@ Para crear clima, llevá al grupo sin explicación a un lugar incómodo (poca lu
 ¿Cómo se sintieron? ¿Qué aprendieron? ¿Sirve lo aprendido para los conflictos de todos los días, en la patrulla, en casa o en la escuela? ¿Se sienten más cerca de estas situaciones?
 
 > **Inspiración:** la ficha de ASDE se inspira en una actividad de Christian Aid (Londres).
+
+> **Otra versión:** el manual «Scouts por la Paz» (Federación de Escultismo en España, 2022) trae la misma actividad como «Refugiados y refugiadas por un día», casi sin cambios. Agrega una lista de recursos de ACNUR para preparar la introducción (datos de personas refugiadas, cómo es un campo de refugiados, historias de vida).
 
 ## Texto original completo de la actividad
 
