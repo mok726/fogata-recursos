@@ -111,6 +111,11 @@ references:
     year: 2022
     series: "Traducción: Martin Wanner y Abelardo Castillo Rosas. Se permite utilizar y adaptar para usos no comerciales"
     url: "https://solafrica.ch/en/projects/scouts-go-solar-international/downloads/"
+  - title: "Actividades educativas para niños y niñas de 7 a 11 años: ¿Qué hora es? (actividad similar)"
+    author: "Oficina Scout Mundial – Región Interamericana (REME)"
+    year: 2001
+    series: "Área Creatividad, p. 80. Variante parecida para Manada; no se reproduce su texto"
+    url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
 
 # ========== LICENCIA ==========
 license:
