@@ -13,8 +13,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/fuego-sagrado.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Naturaleza"
 age: "12-18 años"
