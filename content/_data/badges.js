@@ -3839,6 +3839,58 @@ sections: {
 },
 
 {
+  id: "libredeseryo",
+  oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Libre de Ser Yo (Free Being Me)", url: "https://free-being-me.com/", como: ["Hacer las cinco sesiones de tu rama, en orden, y el proyecto de acción de la sesión 5", "La insignia la entrega la organización guía o scout nacional que implementa el programa: consultá en la tuya"] },
+  name: "Libre de Ser Yo",
+  description:
+    "Confianza en la apariencia física: desafiar los estándares de belleza de los medios, la familia y los amigos, y ayudar a otros a sentirse libres de ser como son.",
+  summary:
+    "Programa **«Libre de Ser Yo»** (*Free Being Me*) de la *Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)*, en su versión actualizada (2021), desarrollado junto con especialistas en imagen corporal. Hay un paquete por edad (7 a 10, 11 a 14 y 15 en adelante), de cinco sesiones cada uno, que se hacen en orden y terminan con un proyecto de acción.\n\n<p>Cada ficha es una sesión. Para Caminantes y Rovers, las sesiones 4 y 5 son las mismas que las de la Unidad Scout (cambian sólo algunas tarjetas), así que están juntas en una sola ficha. El original está escrito para grupos de chicas; lo adapté a grupos mixtos sin perder el foco de género, con el lenguaje de la Argentina y sin nombrar marcas.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas.",
+  logo: "/imagenes/insignias/libredeseryo.png",
+  hero_prompt: "Wide shot of children and teenagers aged 8 to 17 in a bright community hall: a group standing in a circle doing confident power poses with arms raised, another group sitting around large sheets of paper writing and drawing, a teenager smiling at her reflection in a full-length mirror with colorful sticky notes on it, a leader laughing among them. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Libre de Ser Yo / Free Being Me: descargas oficiales (AMGS)",
+      url: "https://free-being-me.com/downloads/"
+    },
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/es/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades. El logo de la colección es un diseño propio."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2021"
+  },
+  requirements: {
+    summary:
+      "La insignia de la AMGS se obtiene haciendo las cinco sesiones del paquete de tu edad, en orden, incluido el proyecto de acción.",
+    rules: [
+      "Hacer las sesiones 1 a 5 de tu rama, en orden (una por reunión)",
+      "Llevar adelante el proyecto de acción de la sesión 5 y contarle a la AMGS cuántas personas alcanzó"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Manada (7 a 10 años)",
+      description: "Las aventuras de Hana: estándares de belleza, medios, presión de los amigos y planificar un cambio."
+    },
+    B: {
+      title: "Unidad Scout (11 a 14 años)",
+      description: "Carrera de belleza, medios, presión de los pares y charla sobre la imagen. Las sesiones 4 y 5 sirven también para Caminantes y Rovers."
+    },
+    C: {
+      title: "Caminantes y Rovers (15 años en adelante)",
+      description: "Sesiones 1 a 3 propias: el efecto dominó de los estándares, quién gana con ellos y cómo responder a la presión. Siguen con las sesiones 4 y 5 de la Unidad Scout."
+    }
+  }
+},
+{
   id: "surfsmart",
   oficial: { sigla: "AMGS", org: "AMGS (WAGGGS)", programa: "Surf Smart 2.0 (Navegación Inteligente 2.0)", url: "https://www.wagggs.org/es/", como: ["Hacer al menos una actividad de cada sección de «Presioná Enter» (Descubrí, Conectate, Protegete, Respetá e Imaginá) y todos los pasos de «Tomar Acción»","Para el parche de incidencia, completar las cuatro sesiones de «Superhéroes Digitales» y llevar adelante el proyecto","El parche lo entrega la organización guía o scout nacional miembro de la AMGS: consultá con la tuya"] },
   name: "Surf Smart 2.0: Generación Digital",
