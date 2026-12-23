@@ -157,7 +157,7 @@ eleventyConfig.addCollection("titularesPendientes", api => {
       insignias: (t.insignias || [])
         .map(id => badges.find(b => b.id === id))
         .filter(Boolean)
-        .map(b => ({ id: b.id, name: b.name, nameEn: nombresEn[b.id] || "", url: paginasProgramas[b.id] || (b.oficial && b.oficial.url) || "", logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
+        .map(b => ({ id: b.id, name: b.name, nameEn: nombresEn[b.id] || "", url: (paginasProgramas[b.id] || {}).url || (b.oficial && b.oficial.url) || "", logoReal: (paginasProgramas[b.id] || {}).logo || "", logo: b.logo || `/imagenes/insignias/${b.id}.png` }))
     }))
     .filter(t => t.fichas.length || t.opcionales.length || t.insignias.length);
 });
