@@ -64,6 +64,10 @@ references:
     author: "The Guides and Scouts of Denmark"
     year: 2018
     url: "https://spejderne.dk/better-world/"
+  - title: "Versión alternativa: «El Titanic», en Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria, p. 30 (basada en RFK Human Rights, 2017)"
+    author: "UNESCO y UNODC"
+    year: 2019
+    url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Secondary_School_Teachers_Spanish.pdf"
 license:
   name: "© The Guides and Scouts of Denmark – Todos los derechos reservados"
   url: "https://spejderne.dk/better-world/"
@@ -138,6 +142,7 @@ La política tiene mucho que ver con querer vivir juntos y seguros. Por eso en t
 
 **Citación requerida / Required citation:**
 The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #16: «The human rights game». Traducción y adaptación de Fogata de Recursos.
+- Una actividad muy parecida está en el manual de secundaria de la UNESCO y la UNODC («El Titanic», con licencia CC BY-SA 3.0 IGO): cada equipo naufraga en una isla desierta y dibuja «a vista de pájaro» lo que construiría para cubrir las necesidades básicas y hacer crecer la comunidad; después todos visitan las islas de los demás y descubren que las normas que pusieron nacen de esas necesidades. Al final se identifican en la Declaración Universal de Derechos Humanos los derechos que representa cada institución de la isla.
 
 ## Texto original completo de la actividad
 
