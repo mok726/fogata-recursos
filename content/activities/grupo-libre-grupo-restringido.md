@@ -18,6 +18,7 @@ estado: "oculta"
 motivo_estado: "Kit de Acción HeForShe © World Scout Bureau 2018, sin licencia abierta declarada: espera el permiso de la OMMS (pedido incluido en el mail a la OMMS). Al llegar el permiso, rehacer fiel al original y sumar el texto original completo."
 titular_pendiente:
 - "omms"
+- "wagggs"
 branch:
 - "Comunidad"
 age: "11-22 años"
@@ -69,6 +70,10 @@ references:
   author: "Organización Mundial del Movimiento Scout y ONU Mujeres"
   year: 2018
   series: "Programa de Jóvenes, World Scout Bureau"
+- title: "Nothing about me, without me (variante con el «lugar para hablar»)"
+  author: "Asociación Mundial de las Guías Scouts (WAGGGS)"
+  year: 2016
+  series: "#TeamGirl: International Day of the Girl 2016 activity pack"
 license:
   name: "© World Scout Bureau Inc. 2018 – permiso pendiente"
   url: ""
@@ -162,6 +167,7 @@ Dos grupos hacen el mismo desafío, pero con reglas distintas: uno es «libre» 
 - Elegí al azar quién queda en cada grupo, para que nadie sienta que lo pusieron en el restringido por algo personal.
 - Vigilá que los «castigos» que decide el grupo libre sean cortos e inofensivos.
 - La lista de acciones del cierre puede quedar como compromiso del Grupo, de la Unidad o de la patrulla, y revisarse más adelante.
+- **Variante de la AMGS: «Nada sobre nosotros sin nosotros».** El paquete #TeamGirl 2016 de la AMGS trae un juego muy parecido, con un giro que suma la incidencia. Equipos de 4 a 6 tienen 15 minutos para construir la torre más alta con bolsas de materiales iguales (papel, palitos, cinta, alambre, hilo). En la primera ronda (5 minutos), cada minuto paralizás el juego y cambiás las reglas para algunos equipos, no para todos: solo pueden usar una mano, reciben materiales extra, les sacás materiales, no pueden hablar, trabajan con los ojos vendados o tienen que quedarse quietos un minuto. En una pausa de 5 minutos preguntás cómo se sienten: ¿todos tienen la misma oportunidad? ¿Cómo se siente que el desafío se vuelva más difícil sin poder hacer nada? Entonces ponés en el medio un **«lugar para hablar»** (un cajón firme para subirse o un círculo marcado en el piso): en la segunda ronda, cuando alguien siente que una regla es injusta para su equipo o para otro, puede subirse, decir lo que siente y tratar de cambiar las cosas; los demás pueden alentar a quien los inspira. Seguís inventando reglas injustas, pero cuando alguien habla con fuerza, dejás que su opinión cambie tus próximas reglas para que sean más justas. Para cerrar: ¿se sintieron distinto en las dos rondas? ¿Fue fácil hablar? ¿Ayudó el lugar para hablar? ¿Qué ejemplos de cosas injustas conocen en la vida real? ¿Qué podemos hacer para alzar la voz, y para ayudar a otros a alzarla? (Esta variante también espera el permiso de la AMGS.)
 - Esta es la primera actividad del Kit de Acción HeForShe. Siguen [Rompecabezas de la Igualdad](/activities/rompecabezas-de-la-igualdad/) y [Conceptos de la Igualdad](/activities/conceptos-de-la-igualdad/).
 
 
