@@ -16,10 +16,10 @@
 //     muestra ni pide permiso por él, solo por el logo real de la campaña.
 module.exports = [
   { id: "fao", nombre: "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)", idioma: "en",
-    insignias: ["agricultura", "bosques", "genero", "nutricion", "agua", "sacc", "cambioclimatico", "gobernanza", "restauracion", "saludmental", "oceano", "rrd", "biodiversidad", "energia", "desperdicio", "hambre", "suelos", "polinizadores", "ciudadesverdes"] },
+    insignias: ["agricultura", "bosques", "genero", "nutricion", "agua", "sacc", "cambioclimatico", "gobernanza", "restauracion", "saludmental", "oceano", "rrd", "biodiversidad", "energia", "desperdicio", "hambre", "suelos", "polinizadores", "ciudadesverdes", "plastics"] },
   { id: "saac", nombre: "Scouts de Argentina", insignias: ["mundomejor", "gosolar"] },
   { id: "omms", nombre: "Organización Mundial del Movimiento Scout (OMMS)", idioma: "en",
-    insignias: ["plastics", "cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
+    insignias: ["cfn", "dialogopaz", "interreligioso", "mensajerospaz", "impactinnovators", "mindbuilders", "eqaccion"] },
   { id: "region-interamericana", nombre: "Organización Mundial del Movimiento Scout – Región Interamericana", insignias: ["reme"], logosProvisorios: true },
   { id: "rrhh-coyoacan", nombre: "Comisión de Recursos Humanos de Coyoacán (fichas REME)" },
   { id: "wagggs", nombre: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)", idioma: "en", logosProvisorios: true,
