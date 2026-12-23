@@ -18,7 +18,9 @@ source:
 image: "/imagenes/actividades/auditoria-de-plastico-en-casa.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
+permiso_opcional:
+  - wagggs
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,6 +82,11 @@ references:
     year: 2024
     series: "Serie 'Aprender y actuar' de la YUNGA, No. 13"
     url: "https://doi.org/10.4060/cd0922en"
+  - title: "Single use plastic in our lives (actividad similar, referencia alternativa)"
+    author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
+    year: 2021
+    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
 license:
