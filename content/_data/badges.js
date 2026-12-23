@@ -3683,6 +3683,58 @@ sections: {
 },
 
 {
+  id: "aineedsher",
+  name: "La IA, Género y Violencia (#AINeedsHer)",
+  description:
+    "Qué es la inteligencia artificial, cómo puede reforzar los sesgos y la violencia contra mujeres y chicas, y qué podemos hacer para una IA más segura y justa.",
+  summary:
+    "Paquete **«La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer»** de la *Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)*, de 2026, para la campaña «Alto a la Violencia» de los 16 Días de Activismo contra la Violencia de Género. Se basa en una consulta a 685 chicas y jóvenes de 65 países sobre lo que viven con la IA.\n\n<p>Son siete actividades para cualquier rama, con notas para simplificarlas o ampliarlas según la edad: entender dónde está la IA, descubrir sus sesgos, analizar casos reales de mal uso, reconocer señales de alerta en línea y comprometerse a actuar. El original está escrito para grupos de chicas; lo adapté a grupos mixtos sin perder el foco de género, con el lenguaje de la Argentina y notas para el educador.\n\n<p>**Sobre las actividades:** ya están traducidas y adaptadas, pero se mantienen ocultas hasta recibir el permiso de la AMGS para publicarlas.",
+  logo: "/imagenes/insignias/aineedsher.png",
+  hero_prompt: "Wide shot of teenagers aged 12 to 17 in a bright community hall: a group gathered around a laptop looking at the screen with curiosity, another group running a relay race placing cards into three colored zones taped on the floor, a pair drawing a friendly robot on a large sheet of paper, a leader smiling among them. No written words. They all wear plain sand-beige short-sleeved shirts with rolled triangular neckerchiefs worn around the neck over the shirt collar, the two ends hanging down the chest and held together by a small braided leather ring slide (woggle), each neckerchief one solid bright color with a contrasting border.",
+  sources: [
+    {
+      name: "Campaña «Alto a la Violencia» y 16 Días de Activismo (AMGS)",
+      url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
+    },
+    {
+      name: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)",
+      url: "https://www.wagggs.org/es/"
+    }
+  ],
+  license: {
+    type: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados",
+    url: "https://www.wagggs.org/es/",
+    note: "Pendiente: autorización de la AMGS para traducir, adaptar y publicar estas actividades. El logo de la colección es un diseño propio."
+  },
+  attribution: {
+    organization: "AMGS (WAGGGS)",
+    year: "2026"
+  },
+  requirements: {
+    summary:
+      "No es una insignia: es un paquete de campaña. La AMGS propone hacerlo en una reunión larga (unas 3 horas) o repartido en varias, en este orden.",
+    rules: [
+      "Hacer las actividades de «¿Qué Es la IA?» y de «La IA y la Violencia de Género»",
+      "Terminar con «¡Es Momento de Actuar!» y llevar adelante la acción local"
+    ]
+  },
+  sections: {
+    A: {
+      title: "¿Qué Es la IA?",
+      description: "Dónde aparece la IA en la vida diaria, sus beneficios y riesgos, y cómo los filtros y las redes influyen en cómo nos vemos."
+    },
+    B: {
+      title: "La IA y la Violencia de Género",
+      description: "Sesgos en las imágenes generadas por IA, casos reales de mal uso y señales de alerta en línea."
+    },
+    C: {
+      title: "Actuar",
+      description: "Compromisos personales, locales y globales para una IA más segura y justa."
+    }
+  }
+},
+
+{
   id: "cienideas",
   name: "100 Ideas para la Manada",
   description:
