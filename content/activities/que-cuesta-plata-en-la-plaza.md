@@ -130,7 +130,7 @@ Muchas cosas cuestan plata: un libro en la librería, una vuelta en la calesita.
 - Entender que lo que es gratis para nosotros lo paga alguien, muchas veces toda la comunidad.
 
 ## Preparación
-Prepará un dibujo de una plaza o parque con cosas pagas y gratis. El original muestra un parque con: alquiler de botes ($5 la hora) y de cañas de pescar ($10 la hora), barriletes ($1 cada uno), globos, pochoclo, helado, y cosas gratis como un sendero, el lago, árboles, bancos y juegos. Podés usar la hoja de trabajo original (ver enlaces) o dibujar tu propia plaza con carteles de precios en pesos.
+Prepará un dibujo de una plaza o parque con cosas pagas y gratis. El original muestra un parque con: alquiler de botes ($5 la hora) y de cañas de pescar ($10 la hora), barriletes ($1 cada uno), globos, pochoclo, helado, y cosas gratis como un sendero, el lago, árboles, bancos y juegos. Podés usar la hoja de trabajo original (ver enlaces) o dibujar tu propia plaza con carteles de precios en dólares a valores de acá (por ejemplo, bote US$ 5 la hora, barrilete US$ 3, helado US$ 3).
 
 ## Desarrollo
 1. **Introducción.** Leé el resumen de arriba. Pediles ejemplos de cosas o actividades que le cuestan plata a su familia (comprar ropa, ir al cine, tomar un helado) y de cosas que no (jugar en el barrio, salir a caminar, leer libros que ya tienen en casa). Palabras clave:

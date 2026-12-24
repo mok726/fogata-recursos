@@ -131,30 +131,30 @@ Un **presupuesto** es un plan de cómo gastar y ahorrar la plata. Un presupuesto
 ## Preparación
 Prepará la hoja de trabajo para cada uno.
 
-**La situación.** Imaginá que ya sos adulto, empezaste un trabajo de tiempo completo y te vas a vivir solo por primera vez. Cobrás **$2.000.000 por mes** en mano: es todo lo que podés gastar entre lo que necesitás y lo que querés.
+**La situación.** Imaginá que ya sos adulto, empezaste un trabajo de tiempo completo y te vas a vivir solo por primera vez. Cobrás **US$ 1.200 por mes** en mano: es todo lo que podés gastar entre lo que necesitás y lo que querés.
 
 **Paso 1. Elegí dónde vivir** (los precios son ejemplos):
-- *Departamento de un dormitorio:* alquiler $750.000; luz $80.000; recolección y expensas $20.000; comida $200.000; lavandería $35.000; gas y agua $80.000.
-- *Monoambiente:* alquiler $500.000; luz $60.000; recolección y expensas $20.000; comida $200.000; lavandería $35.000; gas y agua $60.000.
-- *Pieza en una casa compartida:* alquiler $300.000; luz $30.000, recolección $5.000 y gas y agua $25.000 (compartidos); comida $200.000; lavandería $35.000.
+- *Departamento de un dormitorio:* alquiler US$ 500; luz US$ 40; recolección y expensas US$ 80; comida US$ 250; lavandería US$ 20; gas y agua US$ 30.
+- *Monoambiente:* alquiler US$ 370; luz US$ 30; recolección y expensas US$ 60; comida US$ 250; lavandería US$ 20; gas y agua US$ 25.
+- *Pieza en una casa compartida:* alquiler US$ 200; luz US$ 15, recolección US$ 10 y gas y agua US$ 15 (compartidos); comida US$ 250; lavandería US$ 20.
 
 Sumá el total del mes de tu opción.
 
-**Paso 2. Lo que necesitás.** Presupuesto $2.000.000 – vivienda $___ = te queda $___. Mucha gente considera que ahorrar para emergencias es una necesidad y no un deseo: ¿cuánto vas a ahorrar por mes? Lo que queda después de ahorrar es lo que podés gastar en deseos.
+**Paso 2. Lo que necesitás.** Presupuesto US$ 1.200 – vivienda US$ ___ = te queda US$ ___. Mucha gente considera que ahorrar para emergencias es una necesidad y no un deseo: ¿cuánto vas a ahorrar por mes? Lo que queda después de ahorrar es lo que podés gastar en deseos.
 
 **Paso 3. Lo que querés.** Sin pasarte, marcá en qué vas a gastar cada mes:
-- Cable o TV satelital: $80.000
-- Internet: $50.000
-- Celular: $85.000
-- Plataforma de series y películas: $15.000
-- Plataforma de música: $10.000
-- Perro o gato (alimento, veterinario): $100.000
-- Salir a comer ($20.000 cada vez) × ___ veces por mes
-- Ir al cine ($12.000 cada vez) × ___ veces por mes
-- Tomar un café afuera ($2.500 cada vez) × ___ veces por mes
+- Cable o TV satelital: US$ 20
+- Internet: US$ 25
+- Celular: US$ 20
+- Plataforma de series y películas: US$ 10
+- Plataforma de música: US$ 5
+- Perro o gato (alimento, veterinario): US$ 50
+- Salir a comer (US$ 20 cada vez) × ___ veces por mes
+- Ir al cine (US$ 8 cada vez) × ___ veces por mes
+- Tomar un café afuera (US$ 3 cada vez) × ___ veces por mes
 - Otro: ___
 
-**Paso 4. Equilibrá.** Lo que te queda para deseos – lo que cuestan tus deseos = te sobra $___.
+**Paso 4. Equilibrá.** Lo que te queda para deseos – lo que cuestan tus deseos = te sobra US$ ___.
 
 **Preguntas para pensar:** ¿Cómo decidiste qué elegir? ¿Te sobró plata? Si te sobró, ¿qué harías con ella? ¿Por qué?
 
@@ -162,7 +162,7 @@ Sumá el total del mes de tu opción.
 1. **Introducción.** Charlen qué cuentas hay que pagar cuando se alquila o se tiene una casa. Pediles que cuenten qué les gustaría tener cuando vivan solos. Contá que van a armar el presupuesto de su primer hogar. Palabras clave:
    - **Necesidades:** lo básico para vivir (comida, ropa, techo), lo que hace falta para trabajar (un transporte confiable, las herramientas del oficio) y lo que ayuda a cuidar tu plata y tus cosas para el futuro (un fondo de emergencia, seguros).
    - **Deseos:** mejoras y otras cosas lindas de tener pero que no hacen falta para vivir, trabajar ni cuidar lo que tenés.
-2. Cada uno trabaja solo. Pediles que se imaginen alquilando su primer lugar. Recalcá que el presupuesto es de $2.000.000 y que no se pueden pasar; los costos son solo ejemplos. Asegurate de que entiendan la tarea.
+2. Cada uno trabaja solo. Pediles que se imaginen alquilando su primer lugar. Recalcá que el presupuesto es de US$ 1.200 y que no se pueden pasar; los costos son solo ejemplos. Asegurate de que entiendan la tarea.
 3. Eligen una vivienda, calculan cuánto les cuestan las necesidades y cuánto les queda, deciden cuánto ahorrar y eligen sus deseos con lo que sobra. Dejá tiempo para las preguntas para pensar.
 
 ## Cierre
@@ -171,8 +171,8 @@ Sumá el total del mes de tu opción.
 - Pedí voluntarios que compartan sus respuestas a las preguntas para pensar.
 
 ## Notas para el educador
-- Totales de cada vivienda (para corregir): departamento $1.165.000; monoambiente $875.000; pieza en casa compartida $595.000.
-- Los montos se pasaron de dólares a miles de pesos y algunos rubros a los de acá (expensas, gas). Los precios relativos no son los argentinos actuales: si el grupo es de Rovers, pueden buscar alquileres reales de su ciudad y rehacer las cuentas.
+- Totales de cada vivienda (para corregir): departamento US$ 920; monoambiente US$ 755; pieza en casa compartida US$ 510.
+- Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Algunos rubros se pasaron a los de acá (expensas, gas). El alquiler pesa mucho más que en el original (un monoambiente en CABA rondaba los US$ 370 en 2026): eso también es parte de la lección. Si el grupo es de Rovers, pueden buscar alquileres reales de su ciudad y rehacer las cuentas.
 - Para Caminantes y Rovers, la casa compartida da pie a charlar sobre cómo se reparten los gastos y las tareas en una convivencia, como en un campamento largo.
 
 ## Texto original completo de la actividad

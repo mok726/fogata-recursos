@@ -151,35 +151,35 @@ Prepará la hoja de prestamistas y deudores y dos hojas de registro.
 - *Tabla:* nombre del prestamista, ¿te ofreció un préstamo? (sí/no), monto, tasa anual, plazo, intereses a pagar, total a devolver (capital + intereses).
 - Al final elegí una sola oferta.
 
-**Fórmula simplificada:** Intereses = Capital × Tasa × Tiempo (en años). Ejemplo: $1.000.000 al 10 % anual durante 2 años = 1.000.000 × 0,10 × 2 = $200.000 de intereses; total a devolver, $1.200.000.
+**Fórmula simplificada:** Intereses = Capital × Tasa × Tiempo (en años). Ejemplo: US$ 1.000 al 50 % anual durante 2 años = 1.000 × 0,50 × 2 = US$ 1.000 de intereses; total a devolver, US$ 2.000.
 
 **Prestamistas (ficticios)**
 
 | N.º | Prestamista | Se especializa en | Condiciones | Tasa anual | Plazo | ¿Multa por cancelar antes? |
 |---|---|---|---|---|---|---|
-| 1 | Financiera del Oeste | Autos y viviendas | Prefiere que pongan anticipo | 8 a 12 % | 1 a 5 años | Sí |
-| 2 | Banco del Sur | Personas sin historial | | 3 a 6 % | 6 meses a 30 años | No |
-| 3 | Banco del Norte | Préstamos personales de más de $10.000.000 | Exige anticipo | 3 a 6 % | Hasta 40 años | No |
-| 4 | Cooperativa del Este | Préstamos personales a quienes tienen muy buen historial | | 6 a 8 % | Hasta 20 años | No |
-| 5 | Cooperativa del Centro | Préstamos personales para todos | Exige anticipo en todos | 4 a 10 %, hoy con 6 meses sin interés | Hasta 20 años | No |
-| 6 | Financiera del Litoral | Autos, viviendas y estudios para todos | Prefiere que pongan anticipo | 4 a 10 %, hoy con 6 meses sin interés | Hasta 20 años | Sí |
+| 1 | Financiera del Oeste | Autos y viviendas | Prefiere que pongan anticipo | 30 a 45 % | 1 a 5 años | Sí |
+| 2 | Banco del Sur | Personas sin historial | | 75 a 90 % | 6 meses a 30 años | No |
+| 3 | Banco del Norte | Préstamos personales de más de US$ 7.000 | Exige anticipo | 40 a 55 % | Hasta 40 años | No |
+| 4 | Cooperativa del Este | Préstamos personales a quienes tienen muy buen historial | | 45 a 55 % | Hasta 20 años | No |
+| 5 | Cooperativa del Centro | Préstamos personales para todos | Exige anticipo en todos | 55 a 70 %, hoy con 6 meses sin interés | Hasta 20 años | No |
+| 6 | Financiera del Litoral | Autos, viviendas y estudios para todos | Prefiere que pongan anticipo | 55 a 70 %, hoy con 6 meses sin interés | Hasta 20 años | Sí |
 
 **Deudores (ficticios)**
 
 | N.º | Pide | Para | Anticipo | Plazo | Trabajo e ingreso mensual | Historial |
 |---|---|---|---|---|---|---|
-| 1 | $10.000.000 | Estudiar | No | 10 años | Estudiante, trabaja los fines de semana en un restaurante; $1.000.000 | Sin historial; los padres salen de garantes |
-| 2 | $15.000.000 | Un auto | $2.000.000 | 6 años | Asistente en un estudio jurídico; $2.869.000 | Excelente: suele cancelar antes y nunca se atrasó |
-| 3 | $30.000.000 | Arreglar la casa | No | 10 años | Obrero de una papelera hace 20 años; $2.854.000 | Bueno, aunque se atrasó una o dos veces |
-| 4 | $8.000.000 | Vacaciones en el Caribe | No | 10 años | Docente; $3.445.000 | Bueno, aunque se atrasó una o dos veces |
-| 5 | $3.000.000 | Ir a la reunión de egresados | No | 5 años | Primer trabajo, atención al cliente en un banco; $1.375.000 | Regular: un solo préstamo anterior, que todavía paga |
-| 6 | $5.000.000 | Una cirugía programada | $100.000 | 5 años | Vendedora a tiempo completo; $1.175.000 | Bueno, con uno o dos atrasos por año |
-| 7 | $125.000.000 | Una casa | $12.000.000 | 30 años | Enfermero de guardia; $4.109.000 | Bueno: armó su historial mientras estudiaba |
-| 8 | $3.000.000 | Un perro de raza | $200.000 | No sabe | Ayudante de cocina en una casa de comidas rápidas; $1.317.000 | Muy bueno, pero hoy tiene tres préstamos sin terminar |
-| 9 | $5.000.000 | Arreglar el auto | No | 3 a 5 años | Peón en un depósito, recién empieza; $1.367.000 | Regular: se atrasa seguido |
-| 10 | $2.000.000 | Una notebook | $100.000 | 1 año | Productor de seguros; $3.027.000 | Excelente; paga un préstamo del auto |
-| 11 | $4.500.000 | Un televisor grande | $200.000 | No sabe | Empleado en formación en una rentadora de autos; $2.301.000 | Bueno: sin deudas hoy y pagó a tiempo las anteriores |
-| 12 | $50.000.000 | Abrir una peluquería canina | No | No sabe | Trabaja en una veterinaria; $1.204.000 | Bueno, aunque paga un préstamo del auto |
+| 1 | US$ 7.000 | Estudiar | No | 10 años | Estudiante, trabaja los fines de semana en un restaurante; US$ 500 | Sin historial; los padres salen de garantes |
+| 2 | US$ 12.000 | Un auto | US$ 2.000 | 6 años | Asistente en un estudio jurídico; US$ 1.000 | Excelente: suele cancelar antes y nunca se atrasó |
+| 3 | US$ 20.000 | Arreglar la casa | No | 10 años | Obrero de una papelera hace 20 años; US$ 1.200 | Bueno, aunque se atrasó una o dos veces |
+| 4 | US$ 4.000 | Vacaciones en el Caribe | No | 10 años | Docente; US$ 800 | Bueno, aunque se atrasó una o dos veces |
+| 5 | US$ 1.500 | Ir a la reunión de egresados | No | 5 años | Primer trabajo, atención al cliente en un banco; US$ 1.300 | Regular: un solo préstamo anterior, que todavía paga |
+| 6 | US$ 3.000 | Una cirugía programada | US$ 100 | 5 años | Vendedora a tiempo completo; US$ 700 | Bueno, con uno o dos atrasos por año |
+| 7 | US$ 90.000 | Una casa | US$ 20.000 | 30 años | Enfermero de guardia; US$ 1.000 | Bueno: armó su historial mientras estudiaba |
+| 8 | US$ 1.500 | Un perro de raza | US$ 200 | No sabe | Ayudante de cocina en una casa de comidas rápidas; US$ 600 | Muy bueno, pero hoy tiene tres préstamos sin terminar |
+| 9 | US$ 2.500 | Arreglar el auto | No | 3 a 5 años | Peón en un depósito, recién empieza; US$ 700 | Regular: se atrasa seguido |
+| 10 | US$ 1.200 | Una notebook | US$ 100 | 1 año | Productor de seguros; US$ 1.500 | Excelente; paga un préstamo del auto |
+| 11 | US$ 1.500 | Un televisor grande | US$ 200 | No sabe | Empleado en formación en una rentadora de autos; US$ 800 | Bueno: sin deudas hoy y pagó a tiempo las anteriores |
+| 12 | US$ 30.000 | Abrir una peluquería canina | No | No sabe | Trabaja en una veterinaria; US$ 700 | Bueno, aunque paga un préstamo del auto |
 
 ## Desarrollo
 1. **Introducción.** Lluvia de ideas: ¿qué conviene tener en cuenta al buscar un préstamo? ¿Qué le interesa más a quien presta? ¿Qué le preocupa? ¿Y a quien pide? Leé el resumen. Palabras clave:
@@ -203,8 +203,8 @@ Vuelvan a juntarse y compartan algunas reflexiones. Preguntales a los deudores c
 
 ## Notas para el educador
 - El original usa el APR y los puntajes crediticios de EE. UU. (FICO, VantageScore). Se reemplazaron por el costo financiero total y por una descripción del historial, que en la Argentina se consulta en la Central de Deudores del BCRA. Los nombres de bancos se cambiaron por otros igual de ficticios.
-- Las tasas (3 a 12 % anual) son las del original y sirven para que las cuentas sean fáciles. En la Argentina las tasas suelen ser mucho más altas y cambian rápido: si el grupo es grande, comparen con lo que hoy cobra un banco real (el CFT está obligado a figurar en toda publicidad de préstamos).
-- Los montos y sueldos se multiplicaron por mil para pasarlos a pesos. Actualizalos si querés más realismo.
+- Las tasas son de referencia de los préstamos en pesos en la Argentina a fines de 2026 (en el Banco Nación, por ejemplo, un personal de libre destino rondaba el 71 % de TNA y uno con cuenta sueldo, el 54 %; los prendarios, entre 19 y 46 %). El original de EE. UU. usaba del 3 al 12 %. Cambian rápido: si el grupo es grande, comparen con lo que hoy cobra un banco real (el CFT tiene que figurar en toda publicidad de préstamos). En pesos hay inflación, así que parte de esa tasa solo compensa la suba de precios; en dólares casi no se prestan a personas, salvo algunos hipotecarios.
+- Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Los sueldos son en mano y aproximados para cada trabajo.
 - La «multa por cancelar antes» existe acá como comisión por precancelación.
 
 ## Texto original completo de la actividad

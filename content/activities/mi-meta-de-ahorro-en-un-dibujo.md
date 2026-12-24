@@ -129,16 +129,16 @@ Cada persona o familia tiene una idea distinta de lo que quiere en la vida, y se
 Prepará una hoja por chico. Para los de 5 y 6 años, solo el marco para dibujar. Para los de 7 a 11, además la tabla del plan:
 
 **Mi plan de ahorro**
-1. Quiero ahorrar para: ___ Cuesta: $___
+1. Quiero ahorrar para: ___ Cuesta: US$ ___
 2. Dos maneras de ganar plata por mes (por ejemplo, ayudar con tareas de la casa o cuidar a un hermano):
 
 | Manera de ganar plata | ¿Cuánto gano cada vez? (A) | ¿Cuántas veces por mes? (B) | Ahorro por mes (A × B = C) |
 |---|---|---|---|
-| 1. | $ | | $ |
-| 2. | $ | | $ |
+| 1. | US$ | | US$ |
+| 2. | US$ | | US$ |
 
-3. Sumá los dos montos de la columna C: ahorro $___ por mes.
-4. ¿Cuánto tardo? $___ (lo que cuesta) ÷ $___ (ahorro por mes) = ___ meses.
+3. Sumá los dos montos de la columna C: ahorro US$ ___ por mes.
+4. ¿Cuánto tardo? US$ ___ (lo que cuesta) ÷ US$ ___ (ahorro por mes) = ___ meses.
 
 **Preguntas para pensar:** ¿Por qué conviene acostumbrarse a ahorrar? ¿Cómo te ayuda a ahorrar tener clara la imagen de lo que querés? ¿Cómo te puede ayudar tener un plan?
 

@@ -22,7 +22,7 @@ age_group:
 momento: "día o noche"
 materials:
 - "Un tablero por grupo, dibujado en una cartulina con las casillas de esta ficha (o el original impreso)"
-- "Plata de juguete: siete billetes de $1.000, cinco de $5.000 y tres de $10.000 por jugador"
+- "Plata de juguete: siete billetes de US$ 1, cinco de US$ 5 y tres de US$ 10 por jugador"
 - "Un dado por grupo"
 - "Una ficha por jugador (tapitas, botones)"
 - "Las instrucciones del juego, una por grupo"
@@ -131,37 +131,37 @@ Ahorrar hace que sea más fácil cumplir nuestras ganas y sueños para el futuro
 
 **Casillas del tablero**
 - Te olvidaste la billetera: volvé a la SALIDA.
-- Le comprás un regalo de cumpleaños a un amigo: gastá $2.000.
-- Te comprás una porción de pizza: gastá $2.000.
-- Te comprás un helado: gastá $2.000.
-- Le devolvés a un amigo $5.000 que te había prestado.
-- ¡Ganaste un concurso de cuentos! Cobrá el premio de $10.000.
-- Visitás el refugio de animales: donás $2.000 o das tu tiempo como voluntario. Volvé a tirar.
-- Te comprás un libro: gastá $4.000.
-- ¡Noche de película! Gastá $5.000 en algo para comer en casa o $10.000 en una entrada al cine.
-- Se te rompió el lápiz: pedile uno prestado a un amigo o gastá $1.000 en uno nuevo.
-- Encontraste un perro perdido: devolvelo y cobrá $5.000 de recompensa, o andá directo al final.
-- Gastá $5.000 en el almuerzo para vos o $10.000 si invitás también a un amigo.
+- Le comprás un regalo de cumpleaños a un amigo: gastá US$ 2.
+- Te comprás una porción de pizza: gastá US$ 2.
+- Te comprás un helado: gastá US$ 2.
+- Le devolvés a un amigo US$ 5 que te había prestado.
+- ¡Ganaste un concurso de cuentos! Cobrá el premio de US$ 10.
+- Visitás el refugio de animales: donás US$ 2 o das tu tiempo como voluntario. Volvé a tirar.
+- Te comprás un libro: gastá US$ 4.
+- ¡Noche de película! Gastá US$ 5 en algo para comer en casa o US$ 10 en una entrada al cine.
+- Se te rompió el lápiz: pedile uno prestado a un amigo o gastá US$ 1 en uno nuevo.
+- Encontraste un perro perdido: devolvelo y cobrá US$ 5 de recompensa, o andá directo al final.
+- Gastá US$ 5 en el almuerzo para vos o US$ 10 si invitás también a un amigo.
 - Saltá tres casillas adelante.
 - Volvé dos casillas.
-- Pagá $3.000 de remís.
-- Gastá $5.000 en un pasaje de tren rápido: podés ir vos o mandar a otro jugador. Andá directo al final.
-- Se te cayó plata del bolsillo: perdés $7.000.
+- Pagá US$ 3 de remís.
+- Gastá US$ 5 en un pasaje de tren rápido: podés ir vos o mandar a otro jugador. Andá directo al final.
+- Se te cayó plata del bolsillo: perdés US$ 7.
 
 ## Desarrollo
 1. **Introducción.** Preguntá si ellos o algún adulto alguna vez ahorraron para algo especial (unas zapatillas, clases de música, unas vacaciones). Preguntá si ahorran en casa y si conocen a algún adulto que ahorre en un banco o una cooperativa: una caja de ahorro es un lugar seguro para guardar plata. Leé el resumen. Palabras clave: pedir prestado, ganar, meta, ahorros, caja de ahorro, meta de ahorro, gastar.
 2. Armá grupos de tres o cuatro y dales tablero, dado, fichas, plata e instrucciones.
-3. Cada jugador empieza con cinco billetes de $1.000 y dos de $5.000 ($15.000). El resto de la plata se pone en tres pilas, una por billete, al lado del tablero: de ahí se cobra y ahí se paga.
+3. Cada jugador empieza con cinco billetes de US$ 1 y dos de US$ 5 (US$ 15). El resto de la plata se pone en tres pilas, una por billete, al lado del tablero: de ahí se cobra y ahí se paga.
 4. **Instrucciones del juego:**
    1. Van camino a depositar plata en su caja de ahorro. Ganan y gastan según lo que sacan con el dado.
    2. Tiran para ver quién empieza: el número más alto arranca.
    3. En cada turno, el número del dado dice cuánto ganan y cuántas casillas avanzan:
       - **1:** ¡Es tu cumpleaños! Volvé a tirar: ese número, en miles, es lo que te regalan. Avanzá una casilla.
-      - **2:** Pasó el Ratón Pérez. Cobrá $2.000 y avanzá dos.
-      - **3:** Un amigo te devuelve plata que le prestaste. Cobrá $3.000 y avanzá tres.
-      - **4:** Paseás al perro de un amigo. Cobrá $4.000 y avanzá cuatro.
-      - **5:** Un vecino te paga por cuidarle a los chicos. Cobrá $5.000 y avanzá cinco.
-      - **6:** Ayudás a un adulto a cocinar una comida grande. Cobrá $6.000 y avanzá seis.
+      - **2:** Pasó el Ratón Pérez. Cobrá US$ 2 y avanzá dos.
+      - **3:** Un amigo te devuelve plata que le prestaste. Cobrá US$ 3 y avanzá tres.
+      - **4:** Paseás al perro de un amigo. Cobrá US$ 4 y avanzá cuatro.
+      - **5:** Un vecino te paga por cuidarle a los chicos. Cobrá US$ 5 y avanzá cinco.
+      - **6:** Ayudás a un adulto a cocinar una comida grande. Cobrá US$ 6 y avanzá seis.
    4. Después de moverse, hacen lo que dice la casilla. Si tienen que gastar, ponen los billetes en las pilas.
    5. El juego termina cuando todos llegan a su caja de ahorro (no hace falta sacar el número justo). Gana quien llega con más plata para depositar.
 
@@ -172,7 +172,7 @@ Vuelvan a juntarse. Pedí voluntarios que respondan:
 - ¿De qué manera podés cuidar tu plata?
 
 ## Notas para el educador
-- El hada de los dientes del original pasó a ser el Ratón Pérez, y el taxi, un remís. Los montos se pasaron de dólares a miles de pesos: ajustalos si querés.
+- El hada de los dientes del original pasó a ser el Ratón Pérez, y el taxi, un remís. Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Son chicos, así que se dejaron los montos chicos del original.
 - La casilla del refugio de animales y la del perro perdido dan para charlar: a veces lo que más vale no es quedarse con más plata.
 
 ## Texto original completo de la actividad

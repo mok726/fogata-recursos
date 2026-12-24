@@ -132,17 +132,17 @@ Cuando comprás algo que te va a costar plata con el tiempo, como una mascota, c
 ## Preparación
 Prepará para cada uno la situación y la tabla (los costos son ejemplos; los reales pueden ser más altos o más bajos).
 
-**La situación.** Caleb siempre quiso una mascota. Por fin su mamá le dio permiso para tener una de la tabla, pero le dijo que tiene que pagar todo lo del primer año. Además va a ser quien la cuide, así que tiene que hacerle lugar a esa responsabilidad entre la tarea, las actividades de después de la escuela y las tareas de la casa. Caleb consiguió un trabajo ayudando a un vecino y gana **$20.000 por semana**. Ya tiene **$500.000** ahorrados entre ese trabajo y regalos. Necesita tu ayuda para averiguar cuánto cuesta cada mascota y cuál le conviene.
+**La situación.** Caleb siempre quiso una mascota. Por fin su mamá le dio permiso para tener una de la tabla, pero le dijo que tiene que pagar todo lo del primer año. Además va a ser quien la cuide, así que tiene que hacerle lugar a esa responsabilidad entre la tarea, las actividades de después de la escuela y las tareas de la casa. Caleb consiguió un trabajo ayudando a un vecino y gana **US$ 15 por semana**. Ya tiene **US$ 400** ahorrados entre ese trabajo y regalos. Necesita tu ayuda para averiguar cuánto cuesta cada mascota y cuál le conviene.
 
 **Tener y cuidar una mascota**
 
 | Mascota | Para tenerla | Cuidados por año | Qué necesita |
 |---|---|---|---|
-| Pez | Pez $30.000 + pecera completa de 40 litros $50.000 = **$80.000** | Alimento $5.000/mes + acondicionador de agua $2.000/mes = **$84.000** | Comida todos los días; limpiar la pecera una vez por mes |
-| Hámster | Hámster $10.000 + jaula completa $50.000 = **$60.000** | Viruta $8.000/mes + alimento $6.000/mes + golosinas $2.000/mes = **$192.000** | Comida y agua todos los días; limpiar la jaula una vez por semana |
-| Periquito | Periquito $24.000 + jaula $50.000 + bañera $10.000 = **$84.000** | Alimento $5.000/mes + piedritas $10.000/mes + golosinas $5.000/mes + juguetes $3.000/mes = **$276.000** | Comida y agua todos los días; limpiar la jaula una vez por semana |
-| Gato | Gato $150.000 + bandeja sanitaria $20.000 = **$170.000** | Piedritas $10.000/mes + alimento $2.000/día + golosinas $8.000/mes + juguetes $5.000/mes + control y vacunas $130.000/año = **$1.136.000** | Limpiar la bandeja todos los días; ir al veterinario una vez por año |
-| Perro mediano | Perro $250.000 + collar $10.000 + correa $15.000 + clases de adiestramiento $75.000 = **$350.000** | Alimento $4.000/día + golosinas $15.000/mes + juguetes $10.000/mes + control y vacunas $235.000/año = **$1.995.000** | Hasta cuatro paseos por día, según el perro y si hay patio; adiestramiento diario los primeros seis meses |
+| Pez | Pez US$ 5 + pecera completa de 40 litros US$ 60 = **US$ 65** | Alimento US$ 4/mes + acondicionador de agua US$ 3/mes = **US$ 84** | Comida todos los días; limpiar la pecera una vez por mes |
+| Hámster | Hámster US$ 10 + jaula completa US$ 50 = **US$ 60** | Viruta US$ 5/mes + alimento US$ 4/mes + golosinas US$ 2/mes = **US$ 132** | Comida y agua todos los días; limpiar la jaula una vez por semana |
+| Periquito | Periquito US$ 20 + jaula US$ 50 + bañera US$ 8 = **US$ 78** | Alimento US$ 4/mes + piedritas US$ 5/mes + golosinas US$ 3/mes + juguetes US$ 2/mes = **US$ 168** | Comida y agua todos los días; limpiar la jaula una vez por semana |
+| Gato | Gato adoptado, con castración, US$ 50 + bandeja sanitaria US$ 15 = **US$ 65** | Piedritas US$ 8/mes + alimento US$ 1/día + golosinas US$ 4/mes + juguetes US$ 3/mes + control y vacunas US$ 80/año = **US$ 625** | Limpiar la bandeja todos los días; ir al veterinario una vez por año |
+| Perro mediano | Perro adoptado, con vacunas, US$ 60 + collar US$ 8 + correa US$ 10 + clases de adiestramiento US$ 100 = **US$ 178** | Alimento US$ 2/día + golosinas US$ 8/mes + juguetes US$ 5/mes + control y vacunas US$ 150/año = **US$ 1.036** | Hasta cuatro paseos por día, según el perro y si hay patio; adiestramiento diario los primeros seis meses |
 
 **Tabla para completar** (una fila por mascota): costo total del primer año (para tenerla + cuidados por año); ¿Caleb lo puede pagar ya?; ¿el cuidado que necesita es bajo, medio o alto?; ¿es una buena mascota para Caleb?
 
@@ -161,8 +161,8 @@ Prepará para cada uno la situación y la tabla (los costos son ejemplos; los re
 Vuelvan a juntarse. Pedí voluntarios que cuenten qué eligieron y que compartan sus respuestas.
 
 ## Notas para el educador
-- Totales del primer año (para corregir): pez $164.000; hámster $252.000; periquito $360.000; gato $1.306.000; perro $2.345.000. Con $500.000, Caleb puede pagar ya el pez, el hámster o el periquito; para el gato o el perro tiene que ahorrar más.
-- Los montos se pasaron de dólares a miles de pesos y los galones a litros. Las proporciones son del original; si querés precios reales, que los averigüen en una veterinaria del barrio.
+- Totales del primer año (para corregir): pez US$ 149; hámster US$ 192; periquito US$ 246; gato US$ 690; perro US$ 1.214. Con US$ 400, Caleb puede pagar ya el pez, el hámster o el periquito; para el gato o el perro tiene que ahorrar más.
+- Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Los galones se pasaron a litros, y el gato y el perro, a adoptados, como es común acá. Si querés precios reales, que los averigüen en una veterinaria del barrio.
 - Muy buena oportunidad para hablar de **adoptar en vez de comprar**: en la Argentina hay muchos refugios y adopciones responsables, donde el costo para tener la mascota baja mucho, aunque el de cuidarla sigue igual. Y para hablar de las aves silvestres, que no son mascotas: el periquito australiano se cría en cautiverio, pero las aves nativas no se compran.
 
 ## Texto original completo de la actividad

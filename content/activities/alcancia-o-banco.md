@@ -139,15 +139,15 @@ Podemos guardar la plata en muchos lugares. En casa, en una alcancía. Pero la o
    - **Caja de ahorro:** una cuenta en el banco para guardar plata, que a veces paga intereses.
 4. **Las historias.** Pedí voluntarios para actuar cada historia. Leela en voz alta y dales las consignas. Los más chicos tienen 2 minutos para actuarla; los de 8 a 11 años, de 5 a 7 minutos.
 
-**Historia 1** (dos actores: Bruno y su mamá o su papá). Bruno hace tareas de la casa todas las semanas y le dan $1.000 por cada una. La semana pasada juntó $6.000. Decide gastar una parte y ahorrar otra.
+**Historia 1** (dos actores: Bruno y su mamá o su papá). Bruno hace tareas de la casa todas las semanas y le dan US$ 1 por cada una. La semana pasada juntó US$ 6. Decide gastar una parte y ahorrar otra.
 - *Todos:* actúen las tareas (barrer, lavar los platos), cobrar y la decisión de Bruno: ¿en qué gasta? ¿Dónde guarda lo que ahorra?
-- *De 9 a 11 años:* pueden sumar detalles: ahorra la mitad y gasta la mitad ($3.000 y $3.000), o ahorra un tercio y gasta el resto ($2.000 y $4.000).
+- *De 9 a 11 años:* pueden sumar detalles: ahorra la mitad y gasta la mitad (US$ 3 y US$ 3), o ahorra un tercio y gasta el resto (US$ 2 y US$ 4).
 
-**Historia 2** (cuatro actores: Melina, Tiago y dos clientes). Melina y su hermano Tiago arman un puesto de bebidas (eligen si es limonada o chocolatada). Se reparten las tareas para prepararla y venderla. Su meta es ahorrar $10.000 cada vez que abren el puesto. Venden el vaso a $1.000 y el primer día juntan $16.000.
+**Historia 2** (cuatro actores: Melina, Tiago y dos clientes). Melina y su hermano Tiago arman un puesto de bebidas (eligen si es limonada o chocolatada). Se reparten las tareas para prepararla y venderla. Su meta es ahorrar US$ 10 cada vez que abren el puesto. Venden el vaso a US$ 1 y el primer día juntan US$ 16.
 - *Todos:* actúen lo que hay que hacer para preparar y vender, cobrar y decidir cuánto ahorrar y dónde.
-- *De 9 a 11 años:* pueden decidir ahorrar los $10.000 de la meta y gastar el resto, o ahorrar el 75 % y gastar el resto ($12.000 y $4.000).
+- *De 9 a 11 años:* pueden decidir ahorrar los US$ 10 de la meta y gastar el resto, o ahorrar el 75 % y gastar el resto (US$ 12 y US$ 4).
 
-**Historia 3** (tres actores: Tomás, Joaquín y su abuela o abuelo). Tomás y Joaquín son mellizos. Para su cumpleaños, la abuela les regala $20.000 a cada uno. Tomás decide ahorrarlo todo para algo especial. Joaquín decide gastar casi todo.
+**Historia 3** (tres actores: Tomás, Joaquín y su abuela o abuelo). Tomás y Joaquín son mellizos. Para su cumpleaños, la abuela les regala US$ 15 a cada uno. Tomás decide ahorrarlo todo para algo especial. Joaquín decide gastar casi todo.
 - *Todos:* actúen recibir el regalo y decidir dónde ahorrar, para qué ahorrar o en qué gastar.
 - *De 9 a 11 años:* Joaquín se pone la regla de gastar el 80 % y ahorrar el 20 %, y Tomás ahorra todo para una meta concreta.
 
@@ -160,7 +160,7 @@ Podemos guardar la plata en muchos lugares. En casa, en una alcancía. Pero la o
 ## Notas para el educador
 - El original explica que en EE. UU. el gobierno asegura los depósitos hasta 250.000 dólares. En la Argentina también existe una garantía de los depósitos en bancos (SEDESA), con un tope que cambia: si los chicos preguntan, buscalo actualizado. No hace falta entrar en detalles con chicos de esta edad.
 - En la Argentina, muchas familias ahorran en efectivo o en billeteras virtuales y no en el banco, y hay buenas razones históricas para la desconfianza. No juzgues ninguna opción: la idea es pensar ventajas y riesgos de cada una (que se pierda, que la roben, que se gaste de a poco, que pierda valor).
-- Los montos se multiplicaron por mil para que suenen a pesos: ajustalos a precios actuales. Los nombres se cambiaron por nombres comunes acá.
+- Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Los nombres se cambiaron por nombres comunes acá.
 
 ## Texto original completo de la actividad
 
