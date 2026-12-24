@@ -3478,7 +3478,7 @@ sections: {
   license: {
     type: "© Economistas sin Fronteras – Todos los derechos reservados",
     url: "https://ecosfron.org/",
-    note: "Pendiente: autorización de Economistas sin Fronteras para adaptar y publicar estas actividades. La guía dice que sus actividades fueron «recopiladas de diversas fuentes». Adaptación de Fogata de Recursos."
+    note: "Pendiente: autorización de Economistas sin Fronteras para adaptar y publicar estas actividades (pedida el 23/12/2026). La guía dice que sus actividades fueron «recopiladas de diversas fuentes». Adaptación de Fogata de Recursos."
   },
   attribution: {
     organization: "Economistas sin Fronteras",
