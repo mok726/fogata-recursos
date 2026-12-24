@@ -3571,6 +3571,62 @@ sections: {
   }
 },
 {
+  id: "cfpb",
+  name: "Bloques de Educación Financiera",
+  description:
+    "Juegos, simulaciones y reflexiones para aprender a ganar, ahorrar, gastar, pedir prestado y protegerse, desde la Manada hasta los Rovers.",
+  summary:
+    "Actividades de los **«Building Blocks»** de educación financiera para chicos y jóvenes del **Consumer Financial Protection Bureau** (CFPB), la agencia de protección financiera del consumidor de los Estados Unidos. El CFPB publica más de 130 actividades para docentes, de jardín a fin de la secundaria, organizadas en cinco temas: ganar, ahorrar e invertir, gastar, pedir prestado y protegerse.\n\n<p>Se eligieron 34 que funcionan fuera de los Estados Unidos y que se pueden jugar o charlar en un grupo scout. Quedaron afuera las que dependen del sistema de ese país (préstamos universitarios, impuestos y formularios federales, puntajes crediticios, seguro social) y las que solo consisten en leer un libro con derechos de autor.\n\n<p>Cada ficha trae la actividad traducida al castellano rioplatense, con los montos pasados a pesos y los ejemplos adaptados a la Argentina, notas para el educador donde algo cambió y el texto original completo en inglés. Las obras del CFPB son de dominio público.",
+  logo: "/imagenes/insignias/cfpb.png",
+  hero_prompt: "Wide shot of children and teenagers aged 8 to 18 in a sunny community hall: a group of younger children standing and sitting in a circle around a big numbered beach ball, teenagers at tables with play money, colorful paper cards and calculators, a hand-drawn pie chart and a piggy bank drawing on a board behind them. No written words.",
+  sources: [
+    {
+      name: "Consumer Financial Protection Bureau (EE. UU.) – Youth financial education, «Building blocks» activities",
+      url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/"
+    }
+  ],
+  license: {
+    type: "Creative Commons BY-NC-SA 4.0 (traducción y adaptación); original de dominio público",
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    note: "«La información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso (aviso legal del sitio del CFPB). La traducción y la adaptación son de Fogata de Recursos. El CFPB no revisó ni respalda esta adaptación."
+  },
+  attribution: {
+    organization: "Consumer Financial Protection Bureau (CFPB)",
+    year: "2022"
+  },
+  requirements: {
+    summary:
+      "No hay actividades obligatorias: es una colección para elegir según la edad y el tema. El original no daba una insignia.",
+    rules: [
+      "Elegí por edad: las de la Manada son juegos cortos; las de Caminantes y Rovers, simulaciones con cuentas",
+      "Los montos están en pesos de fines de 2026: actualizalos si hace falta",
+      "Ninguna ficha pide contar cuánta plata hay en casa: cuidá que nadie se sienta expuesto"
+    ]
+  },
+  sections: {
+    A: {
+      title: "Ganar y Aportar",
+      description: "El trabajo, los pasatiempos y los impuestos que pagamos entre todos."
+    },
+    B: {
+      title: "Ahorrar e Invertir",
+      description: "Metas de ahorro, el fondo de emergencia, dónde guardar la plata y la diferencia entre ahorrar e invertir."
+    },
+    C: {
+      title: "Gastar y Presupuestar",
+      description: "Necesidades y deseos, decisiones de gasto, dar a otros y armar un presupuesto."
+    },
+    D: {
+      title: "Pedir Prestado",
+      description: "Préstamos, deudas, intereses, tarjetas de crédito y la reputación como deudor."
+    },
+    E: {
+      title: "Protegerse",
+      description: "Riesgos, seguros, estafas y robo de identidad."
+    }
+  }
+},
+{
   id: "general",
   name: "Actividades Generales",
   description:
