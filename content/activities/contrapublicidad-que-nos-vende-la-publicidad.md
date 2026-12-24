@@ -72,7 +72,7 @@ license:
   url: "https://ecosfron.org/"
   image: ""
   note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
-  pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: todavía no se pidió."
+  pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
 - entity: "© Economistas sin Fronteras (EsF)"
