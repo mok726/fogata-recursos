@@ -130,30 +130,30 @@ Todos tomamos decisiones sobre ahorrar, gastar y ganar plata, y conviene pensar 
 ## Preparación
 Escribí un juego de tarjetas por grupo y mezclalas:
 
-1. Tus amigos arman una salida a un buen restaurante. No lo tenías en el presupuesto, pero suena divertido. Sale unos $35.000 por persona. ¿Vas?
-2. Volviendo del trabajo en bici, se te cruza un perro y terminás en un cantero. La bici, que usás para ir a la escuela y al trabajo, necesita $75.000 de arreglo. Opción 1: la arreglás por $75.000. Opción 2: vas en colectivo y restás $20.000 en cada turno. ¿Qué elegís?
-3. Mientras hacías las compras, alguien te chocó el auto marcha atrás y te abolló la puerta. Arreglarla cuesta $140.000. Si no la arreglás, se puede oxidar y traer problemas más caros. ¿La arreglás?
-4. Se te cayó el celular y se rajó tanto la pantalla que casi no se puede usar. Lo necesitás para los mensajes de tus amigos, tu familia y el trabajo. El arreglo cuesta $100.000. ¿Lo arreglás?
-5. Querés regalar unos auriculares para un cumpleaños. Investigando, encontrás dos opciones. Opción 1: unos con reseñas que dicen que se rompen fácil, $25.000. Opción 2: unos que tienen fama de durar, $60.000. ¿Cuáles comprás?
-6. Te vas de viaje con amigos a otra provincia. Opción 1: en auto; tu parte de nafta y peajes es $30.000, pero vas a faltar unos días al trabajo (este turno no sumás tu ingreso). Opción 2: en avión; cuesta $180.000, pero no faltás al trabajo. ¿Qué elegís?
-7. Estudiando en un café, volcás la bebida sobre la notebook. La necesitás para la escuela y el trabajo, y justo estás terminando un trabajo importante que está guardado ahí. Opción 1: pagás $150.000 para arreglarla. Opción 2: pagás $50.000 para recuperar el archivo y la arreglás más adelante. ¿Qué elegís?
-8. Son las vacaciones de invierno. Opción 1: cuidás la casa de unos vecinos (dar de comer a las mascotas, regar, juntar la correspondencia) y ganás $200.000. Opción 2: te vas de vacaciones con la familia de un amigo; gastás $150.000 y esa semana no trabajás (no sumás tu ingreso). ¿Qué elegís?
-9. Jugando a la pelota, rompiste la ventana de un vecino. Te pide $250.000 para cubrir la franquicia de su seguro. ¿Le pagás la ventana?
-10. Salís de compras con tus amigos y todos quieren las mismas zapatillas, de $85.000. ¿Te las comprás?
-11. Ordenando tu cuarto, encontrás $40.000 en una tarjeta de cumpleaños de hace un par de meses. Opción 1: lo gastás en algo que tenés muchas ganas de tener. Opción 2: lo ponés en tu fondo de emergencia. ¿Qué elegís?
-12. Te invitaron a presentarte con la escuela en un encuentro nacional. Casi todo está cubierto, pero tenés que pagar $50.000 de transporte. ¿Vas?
+1. Tus amigos arman una salida a un buen restaurante. No lo tenías en el presupuesto, pero suena divertido. Sale unos US$ 25 por persona. ¿Vas?
+2. Volviendo del trabajo en bici, se te cruza un perro y terminás en un cantero. La bici, que usás para ir a la escuela y al trabajo, necesita US$ 50 de arreglo. Opción 1: la arreglás por US$ 50. Opción 2: vas en colectivo y restás US$ 15 en cada turno. ¿Qué elegís?
+3. Mientras hacías las compras, alguien te chocó el auto marcha atrás y te abolló la puerta. Arreglarla cuesta US$ 300. Si no la arreglás, se puede oxidar y traer problemas más caros. ¿La arreglás?
+4. Se te cayó el celular y se rajó tanto la pantalla que casi no se puede usar. Lo necesitás para los mensajes de tus amigos, tu familia y el trabajo. El arreglo cuesta US$ 120. ¿Lo arreglás?
+5. Querés regalar unos auriculares para un cumpleaños. Investigando, encontrás dos opciones. Opción 1: unos con reseñas que dicen que se rompen fácil, US$ 20. Opción 2: unos que tienen fama de durar, US$ 50. ¿Cuáles comprás?
+6. Te vas de viaje con amigos a otra provincia. Opción 1: en auto; tu parte de nafta y peajes es US$ 30, pero vas a faltar unos días al trabajo (este turno no sumás tu ingreso). Opción 2: en avión; cuesta US$ 150, pero no faltás al trabajo. ¿Qué elegís?
+7. Estudiando en un café, volcás la bebida sobre la notebook. La necesitás para la escuela y el trabajo, y justo estás terminando un trabajo importante que está guardado ahí. Opción 1: pagás US$ 200 para arreglarla. Opción 2: pagás US$ 50 para recuperar el archivo y la arreglás más adelante. ¿Qué elegís?
+8. Son las vacaciones de invierno. Opción 1: cuidás la casa de unos vecinos (dar de comer a las mascotas, regar, juntar la correspondencia) y ganás US$ 150. Opción 2: te vas de vacaciones con la familia de un amigo; gastás US$ 120 y esa semana no trabajás (no sumás tu ingreso). ¿Qué elegís?
+9. Jugando a la pelota, rompiste la ventana de un vecino. Te pide US$ 150 para cubrir la franquicia de su seguro. ¿Le pagás la ventana?
+10. Salís de compras con tus amigos y todos quieren las mismas zapatillas, de US$ 120. ¿Te las comprás?
+11. Ordenando tu cuarto, encontrás US$ 30 en una tarjeta de cumpleaños de hace un par de meses. Opción 1: lo gastás en algo que tenés muchas ganas de tener. Opción 2: lo ponés en tu fondo de emergencia. ¿Qué elegís?
+12. Te invitaron a presentarte con la escuela en un encuentro nacional. Casi todo está cubierto, pero tenés que pagar US$ 50 de transporte. ¿Vas?
 
-**Planilla de ahorro** (una por persona): columnas Turno (1 a 4), Ahorro común (saldo, +/–, nuevo saldo), Fondo de emergencia (saldo, +/–, nuevo saldo) y Ahorro total. Saldo inicial: $150.000 en cada cuenta.
+**Planilla de ahorro** (una por persona): columnas Turno (1 a 4), Ahorro común (saldo, +/–, nuevo saldo), Fondo de emergencia (saldo, +/–, nuevo saldo) y Ahorro total. Saldo inicial: US$ 150 en cada cuenta.
 
 ## Desarrollo
 1. **Introducción.** Pediles ejemplos de algo inesperado que le costó plata a alguien (una pandemia, un celular roto, el auto que se rompe). Explicá que cada uno decide si ahorra o gasta, pero que conviene tener algo guardado para emergencias. Cuánto, depende de cada situación: si alguien vive al día o no cobra siempre lo mismo, apartar plata puede costar mucho, pero hasta un poquito da algo de seguridad y crece con el tiempo. El fondo de emergencia es distinto del ahorro común: es plata apartada solo para gastos no planeados y urgencias; el ahorro común suele ser para metas, compras concretas que pensás hacer. Palabras clave:
    - **Fondo de emergencia:** una reserva de plata apartada solo para gastos no planeados o emergencias, como arreglos del auto o de la casa, gastos médicos o quedarse sin ingresos.
    - **Emergencias financieras:** gastos que aparecen de golpe, son muy importantes y hay que atender ya.
 2. **El juego.** Armá grupos de tres o cuatro, dales un mazo de tarjetas boca abajo y una planilla a cada uno. Las tarjetas son situaciones comunes de adolescentes y jóvenes: cada uno imagina qué haría.
-3. Cada uno empieza con **$300.000**: $150.000 en el ahorro común y $150.000 en el fondo de emergencia.
+3. Cada uno empieza con **US$ 300**: US$ 150 en el ahorro común y US$ 150 en el fondo de emergencia.
 4. Por turno, cada uno saca una tarjeta, la lee en voz alta, elige qué hacer, lo explica al grupo y anota en su planilla:
    - suma o resta plata del ahorro común, del fondo de emergencia o de los dos;
-   - suma **$50.000 de ingreso** en cada turno y decide cómo repartirlo entre las cuentas (salvo que su elección le haga perder el ingreso de ese turno);
+   - suma **US$ 50 de ingreso** en cada turno y decide cómo repartirlo entre las cuentas (salvo que su elección le haga perder el ingreso de ese turno);
    - puede pasar plata de una cuenta a otra cuando quiera;
    - calcula los saldos nuevos.
 5. El juego termina cuando cada uno jugó cuatro turnos o se terminan las tarjetas. **No hay ganadores ni perdedores**: cada uno decide según sus valores y las reglas que se pone.
@@ -166,7 +166,7 @@ Escribí un juego de tarjetas por grupo y mezclalas:
 Si hay tiempo, pedí voluntarios que compartan sus respuestas.
 
 ## Notas para el educador
-- Los montos se pasaron de dólares a miles de pesos, la ardilla a un perro, el «spring break» a las vacaciones de invierno y el viaje a otro estado, a otra provincia.
+- Los montos quedaron en dólares, con valores de referencia de la Argentina a fines de 2026 (los arreglos y las zapatillas salen más que en EE. UU.); la ardilla a un perro, el «spring break» a las vacaciones de invierno y el viaje a otro estado, a otra provincia.
 - Muy bueno para charlar el fondo común de la patrulla o del equipo: ¿tienen algo guardado para cuando se rompe una carpa o se pierde un equipo?
 
 ## Texto original completo de la actividad

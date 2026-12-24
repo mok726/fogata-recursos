@@ -137,9 +137,9 @@ Hay gente que prefiere ahorrar y gente que prefiere gastar. Algunos piensan much
 | N.º | Pregunta | Para ampliar |
 |---|---|---|
 | 1 | Cuando compramos algo, ¿es importante pensarlo bien antes de gastar? ¿Por qué? | Pensar bien lo que gastás te ayuda a tomar la mejor decisión para vos y a practicar para manejar tu plata en el futuro. |
-| 2 | Imaginá que te regalan $20.000 para tu cumpleaños. ¿Los gastarías todos o ahorrarías una parte? ¿Por qué? | A algunos les gusta ahorrar y a otros gastar. Conviene hacer las dos cosas para poder pagar lo que querés en la vida. |
+| 2 | Imaginá que te regalan US$ 15 para tu cumpleaños. ¿Los gastarías todos o ahorrarías una parte? ¿Por qué? | A algunos les gusta ahorrar y a otros gastar. Conviene hacer las dos cosas para poder pagar lo que querés en la vida. |
 | 3 | Imaginá que muchos de tus amigos tienen la misma mochila. ¿Querrías tener esa mochila también? ¿Por qué? | A veces queremos lo que tienen los demás. Pero antes de gastar es importante pensar qué es lo mejor para vos. |
-| 4 | Imaginá que te regalan una tarjeta de regalo de $20.000 para tu negocio favorito. ¿La gastarías toda en vos o le comprarías algo a otra persona? | Tenemos muchas opciones para gastar. Lo importante es elegir lo mejor para vos. |
+| 4 | Imaginá que te regalan una tarjeta de regalo de US$ 15 para tu negocio favorito. ¿La gastarías toda en vos o le comprarías algo a otra persona? | Tenemos muchas opciones para gastar. Lo importante es elegir lo mejor para vos. |
 | 5 | Hay gente que prefiere ahorrar y gente que prefiere gastar. ¿Vos qué preferís? ¿Por qué? | Cada uno tiene su idea sobre qué es importante. Sirve tener presente qué es importante para vos mientras armás tus hábitos con la plata. |
 | 6 | ¿Quién es alguien de tu vida que influye en cómo pensás sobre gastar plata? | Padres, abuelos, hermanos y amigos influyen en lo que pensamos y sentimos sobre la plata. |
 | 7 | ¿En qué cosa te pueden convencer tus amigos o tu familia de gastar plata? | Familia y amigos pueden cambiar cómo gastamos. A veces nos ayuda y a veces nos desvía. Conviene recordar qué es importante para vos. |
@@ -151,7 +151,7 @@ Hay gente que prefiere ahorrar y gente que prefiere gastar. Algunos piensan much
 Vuelvan a juntarse y pedí voluntarios que compartan lo que pensaron sobre tomar sus propias decisiones con la plata y sobre quién los influye.
 
 ## Notas para el educador
-- Los montos del original (20 dólares) se pasaron a $20.000: ajustalos a lo que hoy sea un regalo de cumpleaños razonable.
+- Los 20 dólares del original quedaron en US$ 15, un regalo de cumpleaños razonable en la Argentina a fines de 2026.
 - Si en el grupo hay realidades económicas muy distintas, cuidá que nadie se sienta expuesto: las preguntas son imaginarias y no hace falta contar cuánta plata hay en casa.
 
 ## Texto original completo de la actividad

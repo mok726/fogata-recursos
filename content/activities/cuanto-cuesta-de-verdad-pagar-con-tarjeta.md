@@ -137,21 +137,21 @@ Cuanto más bajos son esos números, menos intereses pagás: menos capital es me
 - Pensar maneras de reducir lo que se debe en la tarjeta.
 
 ## Preparación
-Prepará seis tarjetas de crédito de muestra, cada una con una tasa anual: **11,09 %, 14,24 %, 15,99 %, 18,75 %, 21,98 % y 25,99 %**. Prepará siete papelitos «En venta»:
-- Calculadora científica: $100.000; pagando el mínimo, tardás 4 meses.
-- Bici: $500.000; pagando el mínimo, tardás 12 meses.
-- Notebook: $450.000; pagando el mínimo, tardás 10 meses.
-- Patineta eléctrica: $250.000; pagando el mínimo, tardás 8 meses.
-- Celular: $400.000; pagando el mínimo, tardás 20 meses.
-- Consola de videojuegos: $225.000; pagando el mínimo, tardás 18 meses.
-- Zapatillas de básquet: $75.000; tardás 2 meses.
+Prepará seis tarjetas de crédito de muestra, cada una con una tasa anual: **55 %, 62 %, 68 %, 74 %, 79 % y 86 %**. Prepará siete papelitos «En venta»:
+- Calculadora científica: US$ 40; pagando el mínimo, tardás 4 meses.
+- Bici: US$ 400; pagando el mínimo, tardás 12 meses.
+- Notebook: US$ 900; pagando el mínimo, tardás 10 meses.
+- Patineta eléctrica: US$ 500; pagando el mínimo, tardás 8 meses.
+- Celular: US$ 600; pagando el mínimo, tardás 20 meses.
+- Consola de videojuegos: US$ 700; pagando el mínimo, tardás 18 meses.
+- Zapatillas de básquet: US$ 120; tardás 2 meses.
 
-**Hoja de cálculo.** Ejemplo: compraste algo de $427.000 con una tarjeta al 18 % anual y querés pagarlo en tres meses.
-1. *Tasa diaria:* 18 % ÷ 365 = 0,0493 % por día. Dividila por 100 para multiplicar: 0,000493.
+**Hoja de cálculo.** Ejemplo: compraste algo de US$ 600 con una tarjeta al 79 % anual y querés pagarlo en tres meses.
+1. *Tasa diaria:* 79 % ÷ 365 = 0,2164 % por día. Dividila por 100 para multiplicar: 0,002164.
 2. *Plazo en días:* 3 meses × 30 = 90 días.
-3. *Intereses:* $427.000 × 0,000493 × 90 = $18.945.
-4. *Total pagado:* $427.000 + $18.945 = $445.945.
-5. *Cuota mensual:* $445.945 ÷ 3 = $148.648.
+3. *Intereses:* US$ 600 × 0,002164 × 90 = US$ 116,86.
+4. *Total pagado:* US$ 600 + US$ 116,86 = US$ 716,86.
+5. *Cuota mensual:* US$ 716,86 ÷ 3 = US$ 238,95.
 
 Tabla para completar: cosa comprada, capital, tasa, plazo, intereses, total pagado, cuota mensual.
 
@@ -173,10 +173,11 @@ Tabla para completar: cosa comprada, capital, tasa, plazo, intereses, total paga
 Compartan resultados: ¿cuánto costaba lo que compraron y cuánto terminaron pagando con intereses? Compartan también las respuestas a las preguntas para pensar.
 
 ## Notas para el educador
-- Las tasas del original (11 % a 26 % anual) son de EE. UU. En la Argentina, la tasa de financiación de las tarjetas suele ser mucho más alta y cambia seguido: para hacer la cuenta real, buscá la tasa nominal anual (TNA) y el costo financiero total (CFT) que figuran en cualquier resumen de tarjeta y repetí el cálculo con esos números. La diferencia impresiona.
+- Las tasas son de referencia de la financiación de tarjetas en pesos en la Argentina a fines de 2026 (BBVA, por ejemplo, publicaba 79 % de TNA en diciembre de 2026). El original de EE. UU. usaba del 11 al 26 %. El costo financiero total (CFT), que suma impuestos y cargos, es todavía más alto: para la cuenta real, buscá la TNA y el CFT en cualquier resumen de tarjeta. En pesos hay inflación, así que parte de esa tasa solo compensa la suba de precios.
+- Los montos están en dólares para que no queden viejos con la inflación. En la realidad, el saldo en dólares de la tarjeta no se puede financiar: hay que pagarlo completo.
 - Acá es muy común comprar en «cuotas sin interés». Vale la pena charlar en qué se diferencia de financiar el saldo pagando el mínimo, y por qué una cuota sin interés no es lo mismo que «plata gratis» (hay que pagarla igual todos los meses).
 - El original propone mostrar un video de la FTC (en inglés) sobre los pagos mínimos; se puede reemplazar por un resumen de tarjeta real con los datos tapados.
-- Los precios se pasaron de dólares a miles de pesos y el *hoverboard* a una patineta eléctrica.
+- Los precios son de referencia de la Argentina a fines de 2026, en dólares, y el *hoverboard* pasó a ser una patineta eléctrica.
 
 ## Texto original completo de la actividad
 

@@ -127,17 +127,17 @@ Ahorrar no tiene que ser difícil ni abrumador: hay muchas cosas fáciles que se
 - Calcular cuánto hay que ahorrar por mes para llegar a una meta en un plazo dado.
 
 ## Preparación
-- Prepará una hoja cuadrada por chico. En las cuatro solapas de afuera van cuatro cosas para comprar: **bici de montaña, videojuego, auriculares y tablet**. Adentro, ocho números de meses: **4, 6, 7, 8, 9, 10, 11 y 12**. Debajo de cada número, un precio: **$50.000, $75.000, $85.000, $90.000, $100.000, $125.000, $150.000 y $175.000**.
+- Prepará una hoja cuadrada por chico. En las cuatro solapas de afuera van cuatro cosas para comprar: **bici de montaña, videojuego, auriculares y tablet**. Adentro, ocho números de meses: **4, 6, 7, 8, 9, 10, 11 y 12**. Debajo de cada número, un precio: **US$ 50, US$ 75, US$ 85, US$ 90, US$ 100, US$ 125, US$ 150 y US$ 175**.
 - Armá uno de muestra para enseñar.
 - Cómo se pliega: con la hoja boca abajo, doblala de punta a punta en triángulo, abrila y doblala en la otra diagonal (queda una X). Llevá las cuatro puntas al centro. Dalo vuelta y volvé a llevar las cuatro puntas al centro. Doblalo por la mitad a lo ancho y a lo largo, y desdoblalo. Dalo vuelta, meté los dedos bajo las solapas y empujá las puntas hacia el centro.
 - Prepará la tabla para cada uno:
 
 | | Cosa | Meses | Precio | Ahorro por mes (precio ÷ meses) |
 |---|---|---|---|---|
-| 1 | | | $ | $ |
-| 2 | | | $ | $ |
-| 3 | | | $ | $ |
-| 4 | | | $ | $ |
+| 1 | | | US$ | $ |
+| 2 | | | US$ | $ |
+| 3 | | | US$ | $ |
+| 4 | | | US$ | $ |
 
 ## Desarrollo
 1. **Introducción.** Preguntá si alguna vez ahorraron para algo especial y pedí voluntarios que cuenten. Explicá que ayuda tener una meta de ahorro y un plan de cuánto guardar por mes. Contá que van a armar un sacapiojos para elegir qué comprar, en cuántos meses y cuánto cuesta, y después van a calcular cuánto ahorrar por mes.
@@ -155,7 +155,7 @@ Vuelvan a juntarse y pedí voluntarios que compartan sus respuestas.
 
 ## Notas para el educador
 - El «origami puzzle» del original es el juego que en la Argentina se conoce como sacapiojos (en otros lugares, comecocos).
-- Los precios del original (de 50 a 175 dólares) se pasaron a miles de pesos para que las cuentas sean fáciles; si querés que se parezcan a los reales, actualizalos. Las divisiones no dan exactas a propósito: es buen momento para hablar de redondear para arriba.
+- Los precios (de US$ 50 a US$ 175) son los del original y dan cuentas fáciles; en la Argentina una bici de montaña o una tablet cuestan bastante más, y vale la pena comentarlo. Las divisiones no dan exactas a propósito: es buen momento para hablar de redondear para arriba.
 
 ## Texto original completo de la actividad
 

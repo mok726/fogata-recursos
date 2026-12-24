@@ -135,16 +135,16 @@ Viajar y salir es muy divertido, pero no si después trae problemas de plata. Un
 ## Preparación
 Prepará una copia de la consigna y de la lista de costos para cada pareja.
 
-**Consigna.** Vos y un amigo quieren ir a un pueblo a 160 km y quedarse una noche. Cada uno ahorró $250.000 para el viaje, una actividad o un evento, el alojamiento y la comida. Acuerdan juntar los ahorros y respetar un presupuesto de **$500.000** en total. Ahora tienen que sentarse a armarlo.
+**Consigna.** Vos y un amigo quieren ir a un pueblo a 160 km y quedarse una noche. Cada uno ahorró US$ 250 para el viaje, una actividad o un evento, el alojamiento y la comida. Acuerdan juntar los ahorros y respetar un presupuesto de **US$ 500** en total. Ahora tienen que sentarse a armarlo.
 
 **Paso 1. Revisen los costos posibles** (son ejemplos; los reales pueden ser más altos o más bajos):
-- *Actividades:* festival de música, $55.000 por persona; salida de pesca o rafting, $60.000 por persona; partido o evento deportivo, $20.000 por persona; parque de diversiones o feria, $50.000 por persona.
-- *Transporte:* ir en auto, $32.000 de nafta (total, los dos días); ir en micro, $45.000 por persona ida y vuelta.
-- *Alojamiento:* una noche en hotel, $90.000; una noche en camping, $15.000.
-- *Comidas:* desayuno al paso, $5.000 por persona; desayuno sentados, $10.000; almuerzo al paso, $10.000; almuerzo sentados, $15.000; cena al paso en un lugar barato, $10.000; cena sentados en un restaurante más caro, $24.000.
-- *Otros:* recuerdos o regalos, $25.000 por persona; bebidas o algo para picar en el evento, $15.000 por persona; plata para emergencias, $20.000 por persona.
+- *Actividades:* festival de música, US$ 55 por persona; salida de pesca o rafting, US$ 60 por persona; partido o evento deportivo, US$ 20 por persona; parque de diversiones o feria, US$ 50 por persona.
+- *Transporte:* ir en auto, US$ 32 de nafta (total, los dos días); ir en micro, US$ 40 por persona ida y vuelta.
+- *Alojamiento:* una noche en hotel, US$ 70; una noche en camping, US$ 15.
+- *Comidas:* desayuno al paso, US$ 5 por persona; desayuno sentados, US$ 10; almuerzo al paso, US$ 10; almuerzo sentados, US$ 15; cena al paso en un lugar barato, US$ 10; cena sentados en un restaurante más caro, US$ 24.
+- *Otros:* recuerdos o regalos, US$ 25 por persona; bebidas o algo para picar en el evento, US$ 15 por persona; plata para emergencias, US$ 20 por persona.
 
-**Paso 2. Armen el presupuesto.** Repartan los $500.000. Es su viaje: el presupuesto tiene que mostrar lo que más les importa. En cada línea, escriban qué eligieron, cuánto cuesta y por qué.
+**Paso 2. Armen el presupuesto.** Repartan los US$ 500. Es su viaje: el presupuesto tiene que mostrar lo que más les importa. En cada línea, escriban qué eligieron, cuánto cuesta y por qué.
 
 | Ítem | Elección | Precio | Por qué |
 |---|---|---|---|
@@ -171,7 +171,7 @@ Prepará una copia de la consigna y de la lista de costos para cada pareja.
    - **Metas a largo plazo:** las que pueden llevar más de cinco años.
    - **Ahorros:** la plata que guardaste en un lugar seguro, como una cuenta en el banco, para emergencias o para comprar algo.
    - **Metas a corto plazo:** las que se pueden alcanzar en poco tiempo, hasta cinco años.
-2. Armá parejas y repartí la consigna. Pediles que se pongan en el papel de los dos amigos. Recalcá que el presupuesto es fijo: **$500.000**. Asegurate de que entiendan la tarea antes de que hagan los pasos 1 y 2. Las preguntas para pensar las responden solos al final.
+2. Armá parejas y repartí la consigna. Pediles que se pongan en el papel de los dos amigos. Recalcá que el presupuesto es fijo: **US$ 500**. Asegurate de que entiendan la tarea antes de que hagan los pasos 1 y 2. Las preguntas para pensar las responden solos al final.
 
 ## Cierre
 Vuelvan a juntarse y charlen las decisiones:
@@ -184,7 +184,7 @@ Vuelvan a juntarse y charlen las decisiones:
 Dejá unos cinco minutos al final para que cada uno responda las preguntas para pensar.
 
 ## Notas para el educador
-- Las millas se pasaron a kilómetros y los dólares a miles de pesos: actualizá los precios con los de tu zona si querés que se parezca a la realidad.
+- Las millas se pasaron a kilómetros. Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Si querés más realismo, que averigüen los precios de un destino concreto.
 - Es el paso previo perfecto para que la patrulla o el equipo arme el presupuesto real de su próxima salida o campamento. En Fogata hay una ficha relacionada, «Ahorrar, Gastar y Planificar: el Presupuesto del Campamento» (Preparados para la Vida, WAGGGS).
 - El camping como opción barata da pie a hablar de por qué los scouts acampan: además de lindo, es una forma austera de viajar.
 

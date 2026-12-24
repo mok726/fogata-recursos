@@ -130,23 +130,23 @@ Las **acciones** son una inversión que te hace dueño de una parte de una empre
 - Reflexionar sobre los riesgos y las ganancias de invertir en acciones.
 
 ## Preparación
-Recortá las tarjetas. La empresa imaginaria se llama **«Hacemos Tecnología Copada S. A.»** y fabrica aparatos y programas. Cada grupo arranca con una acción que pagó **$100.000**.
+Recortá las tarjetas. La empresa imaginaria se llama **«Hacemos Tecnología Copada S. A.»** y fabrica aparatos y programas. Cada grupo arranca con una acción que pagó **US$ 100**.
 
 **Tarjetas de noticias** (y la explicación, para vos):
-1. La empresa retira 100.000 aparatos para arreglar una falla. **Baja $10.000.** *Arreglarlos sube los costos y algunos compradores pueden no querer el aparato aunque lo arreglen.*
-2. Las ventas son más altas de lo esperado. **Sube $10.000.** *Más ventas suelen dar más ganancias.*
-3. Un competidor lanza un aparato parecido. **Baja $20.000.** *Le puede sacar ventas.*
-4. Una tormenta daña la fábrica más grande: tarda dos meses en volver a producir. **Baja $30.000.** *Va a fabricar y vender menos.*
-5. La empresa encuentra la manera de fabricar más barato. **Sube $20.000.** *Gana más con cada aparato.*
-6. Empieza a vender en dos países nuevos. **Sube $30.000.** *Más mercados, más ventas.*
-7. Ven a una celebridad usando el aparato nuevo. **Sube $35.000.** *Mucha gente quiere imitar a los famosos.*
-8. El gerente general está metido en un escándalo. **Baja $40.000.** *Los inversores no quieren apoyar empresas dirigidas por gente poco ética, y los cambios de conducción pueden desordenar la empresa.*
-9. Saca la aplicación más popular del año. **Sube $60.000.** *Muchas ventas y mucha atención.*
-10. Explotan baterías de los aparatos y le hacen un juicio enorme. **Baja $80.000.** *La empresa puede perder el juicio y tener que pagar mucho.*
+1. La empresa retira 100.000 aparatos para arreglar una falla. **Baja US$ 10.** *Arreglarlos sube los costos y algunos compradores pueden no querer el aparato aunque lo arreglen.*
+2. Las ventas son más altas de lo esperado. **Sube US$ 10.** *Más ventas suelen dar más ganancias.*
+3. Un competidor lanza un aparato parecido. **Baja US$ 20.** *Le puede sacar ventas.*
+4. Una tormenta daña la fábrica más grande: tarda dos meses en volver a producir. **Baja US$ 30.** *Va a fabricar y vender menos.*
+5. La empresa encuentra la manera de fabricar más barato. **Sube US$ 20.** *Gana más con cada aparato.*
+6. Empieza a vender en dos países nuevos. **Sube US$ 30.** *Más mercados, más ventas.*
+7. Ven a una celebridad usando el aparato nuevo. **Sube US$ 35.** *Mucha gente quiere imitar a los famosos.*
+8. El gerente general está metido en un escándalo. **Baja US$ 40.** *Los inversores no quieren apoyar empresas dirigidas por gente poco ética, y los cambios de conducción pueden desordenar la empresa.*
+9. Saca la aplicación más popular del año. **Sube US$ 60.** *Muchas ventas y mucha atención.*
+10. Explotan baterías de los aparatos y le hacen un juicio enorme. **Baja US$ 80.** *La empresa puede perder el juicio y tener que pagar mucho.*
 11. La compra la empresa de tecnología más grande del país. **El precio se duplica.** *Las acciones suelen subir cuando otra empresa compra a la tuya.*
-12. Cierra la cadena de negocios que más le compraba, con 1.000 locales en todo el país. **Baja $30.000.** *Se va a vender en menos lugares.*
-13. Tiene una fábrica en otro país, y un país vecino lo invade: tiene que cerrarla. **Baja $40.000.** *Los conflictos entre países también afectan a las empresas.*
-14. En un país donde tiene dos fábricas hay una revolución y se expropia toda la propiedad privada, incluidas las fábricas. **Baja $50.000.** *La inestabilidad política también mueve los precios.*
+12. Cierra la cadena de negocios que más le compraba, con 1.000 locales en todo el país. **Baja US$ 30.** *Se va a vender en menos lugares.*
+13. Tiene una fábrica en otro país, y un país vecino lo invade: tiene que cerrarla. **Baja US$ 40.** *Los conflictos entre países también afectan a las empresas.*
+14. En un país donde tiene dos fábricas hay una revolución y se expropia toda la propiedad privada, incluidas las fábricas. **Baja US$ 50.** *La inestabilidad política también mueve los precios.*
 
 **Hoja de juego:** precio inicial; noticia 1 (qué pasó, cuánto cambió, por qué creen que subió o bajó, precio después); noticia 2 (ídem); precio final. Pregunta para pensar: con los riesgos y las ganancias que tienen las acciones, ¿pensarías invertir en ellas en el futuro? ¿Por qué?
 
@@ -167,10 +167,10 @@ Recortá las tarjetas. La empresa imaginaria se llama **«Hacemos Tecnología Co
 - Fíjense qué grupo terminó con el precio más alto y comparen su experiencia con la de otros. Pensá con ellos qué tan impredecibles fueron las noticias y qué tiene que ver eso con el riesgo de las acciones: una acción que hoy «gana» no necesariamente gana mañana.
 - Si hay tiempo, compartan las respuestas a la pregunta para pensar.
 
-**Opcional: el gráfico del subibaja.** Dibujá un gráfico con el precio en el eje vertical (de $0 a $300.000) y siete meses en el horizontal, uno por grupo, empezando en $100.000. Un voluntario de cada grupo marca su precio final en su mes, en cualquier orden, y unís los puntos para ver cómo anduvo la acción en siete meses.
+**Opcional: el gráfico del subibaja.** Dibujá un gráfico con el precio en el eje vertical (de US$ 0 a US$ 300) y siete meses en el horizontal, uno por grupo, empezando en US$ 100. Un voluntario de cada grupo marca su precio final en su mes, en cualquier orden, y unís los puntos para ver cómo anduvo la acción en siete meses.
 
 ## Notas para el educador
-- Los montos se pasaron de dólares a miles de pesos, el huracán a una tormenta y el nombre de la empresa al castellano.
+- Los montos quedaron en dólares, como en el original (las acciones de empresas grandes se cotizan así); el huracán a una tormenta y el nombre de la empresa al castellano.
 - La tarjeta 14 habla de una expropiación por una revolución: si sale el tema, conversalo como ejemplo de riesgo político, sin abrir un debate partidario.
 - Es una actividad sobre entender el riesgo, no una invitación a invertir. Con menores de edad, aclarales que para invertir hace falta ser mayor y conviene informarse bien.
 

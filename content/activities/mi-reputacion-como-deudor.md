@@ -140,11 +140,11 @@ A veces, cuando la gente quiere o necesita comprar algo y no tiene toda la plata
    - **Préstamo:** plata que el deudor tiene que devolver, en general con intereses.
 3. **Los casos.** Solos o en grupos chicos, leen los tres casos y responden las preguntas.
 
-**José.** Tiene 23 años. Se recibió hace un año y tiene su primer trabajo en un estudio de abogados. Tiene una sola tarjeta de crédito que usa solo para emergencias (¡nada de pedir pizza a la madrugada!) y la paga completa todos los meses. Paga a tiempo las cuotas del préstamo que sacó para estudiar. Quiere comprar un auto usado de $12.000.000. Ahorró $3.000.000 para el anticipo y quiere pedir un préstamo por los $9.000.000 restantes.
+**José.** Tiene 23 años. Se recibió hace un año y tiene su primer trabajo en un estudio de abogados. Tiene una sola tarjeta de crédito que usa solo para emergencias (¡nada de pedir pizza a la madrugada!) y la paga completa todos los meses. Paga a tiempo las cuotas del préstamo que sacó para estudiar. Quiere comprar un auto usado de US$ 10.000. Ahorró US$ 3.000 para el anticipo y quiere pedir un préstamo por los US$ 7.000 restantes.
 - ¿José tiene buena o mala reputación como deudor?
 - Si trabajaras en un banco o una cooperativa, ¿le darías el préstamo? ¿Por qué?
 
-**Prema.** Tiene 16 años. Hace poco le pidió prestada la compu a su amiga Tara. Sin querer, se le cayó y se rompió la pantalla. Prema la llamó enseguida, le contó lo que había pasado y le pidió disculpas de corazón. Tenía $50.000 ahorrados y se los dio a Tara para pagar la mitad del arreglo. Durante las cinco semanas siguientes le dio $10.000 por semana para pagar el resto.
+**Prema.** Tiene 16 años. Hace poco le pidió prestada la compu a su amiga Tara. Sin querer, se le cayó y se rompió la pantalla. Prema la llamó enseguida, le contó lo que había pasado y le pidió disculpas de corazón. Tenía US$ 60 ahorrados y se los dio a Tara para pagar la mitad del arreglo. Durante las cinco semanas siguientes le dio US$ 12 por semana para pagar el resto.
 - ¿Prema tiene buena o mala reputación como deudora?
 - ¿Le volverías a prestar algo si te lo pidiera? ¿Por qué?
 
