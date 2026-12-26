@@ -170,7 +170,7 @@ Si la idea está pensada para un grupo concreto (vecinos, chicos de una escuela,
 ## Notas para el educador
 - **Nota de seguridad:** las salidas se hacen con la cantidad de adultos que pida tu organización scout nacional. Los más chicos encuestan siempre acompañados.
 - La duración depende del proyecto y del lugar.
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

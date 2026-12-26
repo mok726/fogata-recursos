@@ -155,7 +155,7 @@ Un gran juego en bicicleta, con cuatro patrullas: un grupo de saqueadores trata 
 
 El nombre viene de una guerra en Sudáfrica (1899-1902): De Wet era un general bóer famoso por sus ataques rápidos y sorpresivos, y Kitchener el general británico que lo perseguía.
 
-1. Se juega con cuatro patrullas, o se divide la tropa en cuatro partes iguales. Una hace de «De Wet» (los atacantes), otra de guarnición (los guardias de los pueblos) y las otras dos forman la columna de auxilio de Kitchener.
+1. Se juega con cuatro patrullas, o se divide la tropa en cuatro partes iguales. Una hace de "De Wet" (los atacantes), otra de guarnición (los guardias de los pueblos) y las otras dos forman la columna de auxilio de Kitchener.
 2. En el mapa se marca una zona con muchos caminos y senderos para andar en bicicleta. Tiene que tener unos 2,5 km² por cada dos scouts de la columna de auxilio.
 3. Se eligen tres lugares, mejor si son pueblos (más si juegan más de cuatro patrullas). La guarnición pone dos scouts en cada uno.
 4. La columna de auxilio se ubica en el centro de la zona y está atenta a las señales de las guarniciones.
@@ -185,10 +185,10 @@ FOUR patrols can take part in this game, or the force must be divided into four 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VI (Cyclists' Games), juego 1: «De Wet». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VI (Cyclists' Games), juego 1: "De Wet". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

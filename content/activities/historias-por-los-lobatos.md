@@ -11,7 +11,7 @@ summary: "Una historia que cuentan entre todos."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -60,7 +60,7 @@ tags:
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://sdgs.scout.org/activity-type/interactive-storytelling-adventure"
-    caption: "Actividad similar en Scouts for SDGs: «Interactive storytelling Adventure» (OMMS, en inglés)"
+    caption: "Actividad similar en Scouts for SDGs: \"Interactive storytelling Adventure\" (OMMS, en inglés)"
     icon: "link"
 files: []
 
@@ -84,7 +84,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -150,8 +150,8 @@ Cuento encadenado: un lobato empieza una historia y habla un minuto, y el siguie
 
 ## Notas para el educador
 - Si alguien se traba, puede pasar: el siguiente sigue.
-- **Variante:** el desafío Mind Builders de la OMMS propone una actividad similar para chicos de 7 a 14 años: el educador da el comienzo de la historia y, con los más grandes, puede fijar un género (terror, drama, romance). Al final se conversa sobre el «flow»: ¿te sentiste totalmente metido en la historia?, ¿qué parte disfrutaste más?
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- **Variante:** el desafío Mind Builders de la OMMS propone una actividad similar para chicos de 7 a 14 años: el educador da el comienzo de la historia y, con los más grandes, puede fijar un género (terror, drama, romance). Al final se conversa sobre el "flow": ¿te sentiste totalmente metido en la historia?, ¿qué parte disfrutaste más?
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -160,6 +160,6 @@ Cuento encadenado: un lobato empieza una historia y habla un minuto, y el siguie
 Akela debe estimular a los Lobatos a contar historietas ellos mismos por el método continuo. Uno de los Lobatos puede comenzar una historieta cualquiera hablando por un minuto cuando el próximo Lobato debe continuar sin ninguna pausa. Si es posible grabarla tanto mejor porque les encantará a los Lobatos después escuchar sus propias voces.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 74.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 74.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

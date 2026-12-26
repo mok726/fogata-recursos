@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,7 +143,7 @@ rama_rovers:
 2. Tendé la red entre dos árboles o estacas, con un ballestrinque en cada punta. Marcá las líneas del fondo.
 
 ## Resumen
-Un juego parecido al tenis o al vóley, pero en vez de pelota se usa un aro de soga (un anillo de soga gruesa) que se tira y se ataja con las manos. En los barcos se jugaba en la cubierta, por eso en inglés se llama «tenis de cubierta».
+Un juego parecido al tenis o al vóley, pero en vez de pelota se usa un aro de soga (un anillo de soga gruesa) que se tira y se ataja con las manos. En los barcos se jugaba en la cubierta, por eso en inglés se llama "tenis de cubierta".
 
 ## Desarrollo
 1. Se cuelga o se tiende una red, o una soga, a 1,50 m de alto, cruzando el lugar. Se marca una línea de fondo en cada lado, que es el límite de la cancha.
@@ -176,7 +176,7 @@ Se juega uno contra uno o dos contra dos, contando puntos como en el tenis.
 Played over a net about 5 feet high by throwing a rope ring from side to side. One team each side of net, any player dropping the ring falls out. Team lasting longest wins. Thrower of a shot falling outside a marked base line falls out. Also played as singles or pairs. For full details see Teni-Quoil, on sale at most sports stores.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 26, «Deck Tennis». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 26, "Deck Tennis". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

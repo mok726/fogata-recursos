@@ -72,7 +72,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Go on a mindfulness walk» (The Scout Association)"
+  - title: "Idea de base: \"Go on a mindfulness walk\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/go-on-a-mindfulness-walk/"
 
 # ========== LICENCIA ==========
@@ -167,7 +167,7 @@ Una caminata distinta: despacio, en silencio y con los cinco sentidos. En cada p
 4. **Ronda.** Cada uno cuenta, si quiere, algo que notó y cómo se siente ahora.
 
 ### Variantes
-- **Para la Manada:** paradas más cortas y con desafíos («encontrá algo suave», «algo que haga ruido»).
+- **Para la Manada:** paradas más cortas y con desafíos ("encontrá algo suave", "algo que haga ruido").
 - **Para Caminantes y Rovers:** una parada de diez minutos solos, cada uno en su lugar elegido, para escribir lo que piensan o sienten.
 
 ## Cierre

@@ -173,18 +173,18 @@ En la primera parte, cada patrulla recibe tarjetas con situaciones y decide si c
 ## Preparación
 - Elegí un lugar habilitado para hacer fuego, despejado y lejos de árboles y pastizales. Si no hay uno, hacé solo la primera y la tercera parte.
 - Prepará las tarjetas. Cada una describe una situación; algunas ideas (la respuesta va entre paréntesis, solo para vos):
-  - «Armamos el fogón debajo de un sauce, así tenemos sombra.» (Roja: nunca hagas fuego debajo de los árboles.)
-  - «Prendimos el fogón en el lugar habilitado del camping y fuimos todos a bañarnos al río.» (Roja: nunca lo pierdas de vista.)
-  - «Hicimos el fogón en el lugar habilitado, con dos baldes de agua al lado.» (Verde.)
-  - «Nos falta leña: cortamos unas ramas verdes del árbol de al lado.» (Roja: solo leña seca y caída que se pueda cortar con la mano.)
-  - «Juntamos ramitas secas del suelo, finitas como un dedo.» (Verde.)
-  - «Limpiamos el pasto alrededor y armamos un círculo de piedras, pero no tenemos agua cerca.» (Amarilla: falta tener agua o tierra para apagarlo.)
-  - «Sopla viento fuerte hacia el pastizal y queremos prender el fogón igual.» (Roja: controlá que el viento no lleve chispas a árboles y pastizales.)
-  - «Nos vamos del campamento y dejamos las latas y los frascos de vidrio en el monte.» (Roja: llevate tu basura; las latas y vidrios pueden hacer de lupa.)
-  - «Un adulto tira la colilla del cigarrillo al costado del camino rural.» (Roja.)
-  - «Apagamos el fogón con agua, removimos las cenizas, les volvimos a echar agua y quedaron frías.» (Verde.)
-  - «Le tiramos un poco de agua al fogón; ya no sale humo, así que nos vamos.» (Amarilla: hay que remover las cenizas y asegurarse de que queden frías.)
-  - «Vivimos al lado de un bosque y dejamos ramas secas y basura amontonadas contra la casa.» (Roja: mantené los alrededores despejados de arbustos y desechos.)
+  - "Armamos el fogón debajo de un sauce, así tenemos sombra." (Roja: nunca hagas fuego debajo de los árboles.)
+  - "Prendimos el fogón en el lugar habilitado del camping y fuimos todos a bañarnos al río." (Roja: nunca lo pierdas de vista.)
+  - "Hicimos el fogón en el lugar habilitado, con dos baldes de agua al lado." (Verde.)
+  - "Nos falta leña: cortamos unas ramas verdes del árbol de al lado." (Roja: solo leña seca y caída que se pueda cortar con la mano.)
+  - "Juntamos ramitas secas del suelo, finitas como un dedo." (Verde.)
+  - "Limpiamos el pasto alrededor y armamos un círculo de piedras, pero no tenemos agua cerca." (Amarilla: falta tener agua o tierra para apagarlo.)
+  - "Sopla viento fuerte hacia el pastizal y queremos prender el fogón igual." (Roja: controlá que el viento no lleve chispas a árboles y pastizales.)
+  - "Nos vamos del campamento y dejamos las latas y los frascos de vidrio en el monte." (Roja: llevate tu basura; las latas y vidrios pueden hacer de lupa.)
+  - "Un adulto tira la colilla del cigarrillo al costado del camino rural." (Roja.)
+  - "Apagamos el fogón con agua, removimos las cenizas, les volvimos a echar agua y quedaron frías." (Verde.)
+  - "Le tiramos un poco de agua al fogón; ya no sale humo, así que nos vamos." (Amarilla: hay que remover las cenizas y asegurarse de que queden frías.)
+  - "Vivimos al lado de un bosque y dejamos ramas secas y basura amontonadas contra la casa." (Roja: mantené los alrededores despejados de arbustos y desechos.)
 - Llená los baldes de agua y tierra para la segunda parte.
 - Averiguá el número de emergencias y de bomberos de tu zona (en Argentina, por ejemplo, el 911 y el 100) y si hay prohibición de hacer fuego en esa época.
 
@@ -203,12 +203,12 @@ En la primera parte, cada patrulla recibe tarjetas con situaciones y decide si c
 4. Juntan solo leña seca y caída que se pueda cortar con la mano.
 5. Prenden el fogón con supervisión de un adulto, miran hacia dónde sopla el viento y nunca lo dejan solo.
 6. Para apagarlo siguen los cuatro pasos: echar abundante agua, remover las cenizas buscando brasas encendidas, volver a echar agua sobre la fogata y sus alrededores, y asegurarse de que los restos queden fríos.
-7. Otra patrulla hace de «inspectora» y controla con la lista del afiche que se cumplió cada paso.
+7. Otra patrulla hace de "inspectora" y controla con la lista del afiche que se cumplió cada paso.
 
 ### Tercera parte: si hay un incendio
 1. Explicá en dos minutos las reglas de qué hacer: evacuar enseguida, taparse boca y nariz con un paño, mirar todo el tiempo qué hace el fuego, ir hacia ríos, lagos o lagunas de poca profundidad, hacer caso a la autoridad y no volver nunca a un área quemada.
-2. Hacé sonar una señal convenida (un silbato largo, por ejemplo) e indicá de qué lado está el «incendio».
-3. Las patrullas evacúan caminando, sin correr, con el pañuelo sobre boca y nariz, hacia el punto de reunión que elijan, alejándose del «fuego» y del lado contrario a donde sopla el viento.
+2. Hacé sonar una señal convenida (un silbato largo, por ejemplo) e indicá de qué lado está el "incendio".
+3. Las patrullas evacúan caminando, sin correr, con el pañuelo sobre boca y nariz, hacia el punto de reunión que elijan, alejándose del "fuego" y del lado contrario a donde sopla el viento.
 4. En el punto de reunión, cada guía cuenta a su patrulla y avisa al adulto.
 5. Comenten qué salió bien y qué cambiarían: ¿eligieron bien el camino? ¿Alguien quiso volver a buscar algo?
 

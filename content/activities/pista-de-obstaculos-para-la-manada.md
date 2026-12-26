@@ -76,11 +76,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Obstacle Course» (2005)"
+  - title: "Ropes and Poles, \"Obstacle Course\" (2005)"
     url: "https://ropesandpoles.blogspot.com/2005/11/obstacle-course.html"
-  - title: "Ropes and Poles, «Obstacle course explanatory drawings» (2006)"
+  - title: "Ropes and Poles, \"Obstacle course explanatory drawings\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/12/obstacle-course-explanatory-drawings.html"
-  - title: "Ropes and Poles, «Obstacle course» (2012)"
+  - title: "Ropes and Poles, \"Obstacle course\" (2012)"
     url: "https://ropesandpoles.blogspot.com/2012/09/obstacle-course.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -96,7 +96,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de las entradas «Obstacle Course» y «Obstacle course» (CC BY-NC-SA 2.5)"
+    role: "autor de las entradas \"Obstacle Course\" y \"Obstacle course\" (CC BY-NC-SA 2.5)"
     year: 2005
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -154,7 +154,7 @@ rama_rovers:
 # Pista de Obstáculos para la Manada
 
 ## Resumen
-La Tropa construye una pista de obstáculos con pionerismo y se la regala a la Manada. Cada patrulla se encarga de un obstáculo, lo que da para una buena reunión de Tropa. En la experiencia del blog, a los lobatos les gustó tanto que pidieron dejarla armada una semana más. Una pista parecida, más «mansa», la usaron en una feria del grupo chicos que no eran scouts.
+La Tropa construye una pista de obstáculos con pionerismo y se la regala a la Manada. Cada patrulla se encarga de un obstáculo, lo que da para una buena reunión de Tropa. En la experiencia del blog, a los lobatos les gustó tanto que pidieron dejarla armada una semana más. Una pista parecida, más "mansa", la usaron en una feria del grupo chicos que no eran scouts.
 
 ## Preparación
 1. Elegí los obstáculos según el material, el lugar y la edad de los lobatos, y asigná uno a cada patrulla.
@@ -194,4 +194,4 @@ La Tropa construye una pista de obstáculos con pionerismo y se la regala a la M
 - Si querés hacerlo más divertido, mojá el suelo debajo de la lona.
 
 ---
-**Fuente:** adaptada de las entradas [«Obstacle Course»](https://ropesandpoles.blogspot.com/2005/11/obstacle-course.html); [«Obstacle course»](https://ropesandpoles.blogspot.com/2012/09/obstacle-course.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de las entradas ["Obstacle Course"](https://ropesandpoles.blogspot.com/2005/11/obstacle-course.html); ["Obstacle course"](https://ropesandpoles.blogspot.com/2012/09/obstacle-course.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

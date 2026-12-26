@@ -4,12 +4,12 @@ duration: "45 minutos"
 duration_detail: "30 a 45 minutos."
 layout: "layouts/activity.njk"
 permalink: "/activities/todo-tipo-de-incidencia/"
-description: "Recorrido por cuatro estaciones para probar formas de incidencia: cabildeo (convencer al «gobierno local» con datos), campaña (borrador de carta y afiche), alianzas (juego de armar grupos de afinidad) y campaña digital (un video de 30 segundos). Al final votan cuál les sirve más."
+description: "Recorrido por cuatro estaciones para probar formas de incidencia: cabildeo (convencer al \"gobierno local\" con datos), campaña (borrador de carta y afiche), alianzas (juego de armar grupos de afinidad) y campaña digital (un video de 30 segundos). Al final votan cuál les sirve más."
 summary: "Probar en estaciones las distintas formas de hacer incidencia."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «10. Todo tipo de propugnación» (p. 68-73)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"10. Todo tipo de propugnación\" (p. 68-73)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -140,7 +140,7 @@ Hay muchas formas de pedir un cambio: desde convencer directamente a las autorid
 
 ## Desarrollo
 **Estación 1: Cabildeo (convencer a quien decide).** Es intentar influir directamente en quienes toman decisiones, muchas veces gobiernos, para cambiar políticas, leyes o prácticas. Se trata de elegir el momento, llegar a las personas indicadas, persuadir y pedir que los líderes rindan cuentas, a nivel local, nacional o internacional.
-- *Actividad:* con lo que investigaron sobre leyes y políticas, hacen de grupo que intenta convencer al «gobierno local» (los educadores) de hacer los cambios que proponen, con argumentos basados en hechos.
+- *Actividad:* con lo que investigaron sobre leyes y políticas, hacen de grupo que intenta convencer al "gobierno local" (los educadores) de hacer los cambios que proponen, con argumentos basados en hechos.
 - *Para charlar:* ¿fue fácil convencerlos? ¿Qué herramientas usaron? ¿Qué tal usar datos? ¿La investigación respalda sus argumentos o falta averiguar algo?
 
 **Estación 2: Campaña.** Busca convencer a la gente para que presione a quienes deciden: si ven mucho apoyo, es más probable que hagan el cambio. Necesita un mensaje claro y acciones simples para sumarse. Puede ser: debates y reuniones públicas; marchas (con permiso de las autoridades, evaluación de riesgos y primeros auxilios); peticiones con muchas firmas; cartas de mucha gente; recitales, festivales de cine u obras de teatro (el arte es un espacio seguro para temas delicados y sirve para juntar fondos); reuniones comunitarias; afiches, folletos y carteles en la calle, con un plan para repartirlos.
@@ -149,7 +149,7 @@ Hay muchas formas de pedir un cambio: desde convencer directamente a las autorid
 
 **Estación 3: Alianzas.** La incidencia suele funcionar mejor junto a otras organizaciones o redes con las mismas preocupaciones.
 - *Actividad:* cada uno escribe en un papelito tres cosas de sí (comida, animal y canción favoritos). Circulan y forman **grupos de afinidad** (por ejemplo, todos los que eligieron el león). Quien no encuentra coincidencias tiene que ser convencido por algún grupo (¡quizás su canción favorita cambia con un buen argumento!). La idea es decidir cómo trabajar juntos y ver por qué conviene colaborar con grupos diversos.
-- *Para charlar:* ¿cómo les resultó «hacer contactos»? ¿Fue fácil colaborar? ¿Por qué es importante sumar a grupos distintos?
+- *Para charlar:* ¿cómo les resultó "hacer contactos"? ¿Fue fácil colaborar? ¿Por qué es importante sumar a grupos distintos?
 
 **Estación 4: Campaña digital.** Movilizar al público con redes sociales, videos, peticiones en línea, transmisiones en vivo o mensajería. Un ejemplo es #MeToo, que en pocos días se volvió un grito contra el acoso sexual de millones de mujeres.
 - *Actividad:* graben un video de 20 a 30 segundos, apto para redes, que presente su problema. No hace falta publicarlo (si lo hacen, sigan las normas de protección de su organización).
@@ -165,11 +165,11 @@ No hace falta hacer todas las estaciones: elegí las más adecuadas para la edad
 Hagan una **maratón de incidencia** (*hackatón*): en grupos chicos, con su problema, armen un plan que combine cabildeo, campaña, alianzas y campaña digital.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «10. Todo tipo de propugnación», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "10. Todo tipo de propugnación", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «10. Todo tipo de propugnación».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "10. Todo tipo de propugnación".

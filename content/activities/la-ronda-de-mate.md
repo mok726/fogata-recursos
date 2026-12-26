@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -145,7 +145,7 @@ El mate es la costumbre más compartida de la Argentina, el Uruguay, el Paraguay
 - Usar la ronda como espacio de diálogo en el grupo.
 
 ## Preparación
-1. Calentá el agua sin que hierva (70-80 °C): el agua hirviendo «quema» la yerba.
+1. Calentá el agua sin que hierva (70-80 °C): el agua hirviendo "quema" la yerba.
 2. Prepará 3 o 4 preguntas para conversar en la ronda (ver el paso 3).
 
 ## Desarrollo
@@ -156,13 +156,13 @@ El mate es la costumbre más compartida de la Argentina, el Uruguay, el Paraguay
 ### Paso 2: Preparar el mate
 2. Llenar el mate con yerba hasta las tres cuartas partes.
 3. Tapar con la mano, darlo vuelta y sacudirlo para que el polvo quede arriba.
-4. Inclinarlo para que la yerba quede de costado y formar una «montañita».
+4. Inclinarlo para que la yerba quede de costado y formar una "montañita".
 5. Echar un chorrito de agua tibia en el hueco y esperar a que la absorba.
 6. Meter la bombilla en el hueco, tapándola con el dedo, hasta el fondo. Desde ahí no se mueve más.
 7. Cebar: echar el agua siempre en el mismo lugar, junto a la bombilla.
 
 ### Paso 3: La ronda
-8. Repasar los códigos: el cebador toma el primero (es el más amargo), el mate va y vuelve siempre al cebador y se pasa en orden. Decir «gracias» significa «no quiero más».
+8. Repasar los códigos: el cebador toma el primero (es el más amargo), el mate va y vuelve siempre al cebador y se pasa en orden. Decir "gracias" significa "no quiero más".
 9. Mientras gira, el cebador lanza una pregunta y la ronda conversa. Por ejemplo: ¿con quién tomás mate en tu casa? ¿Qué costumbre de tu familia te gustaría que no se pierda? ¿Qué otras costumbres se comparten así, en ronda?
 
 ## Cierre

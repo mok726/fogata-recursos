@@ -184,7 +184,7 @@ Creá un móvil sobre una cadena alimentaria marina con fotografías de animales
 ## Cierre
 - ¿Cómo funciona una cadena alimentaria marina?
 - ¿Qué pasa si una especie desaparece?
-- ¿Qué compromiso adquieres para proteger la vida marina?
+- ¿Qué compromiso asumís para proteger la vida marina?
 
 ---
 ## Texto original completo de la actividad

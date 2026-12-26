@@ -3,14 +3,14 @@ title: "La Torre de Papel"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-torre-de-papel/"
-description: "Con varillas de papel de diario enrollado, cada seisena diseña y construye una torre alta, linda y estable; cada cinco minutos cambia el «arquitecto» que dirige la obra y los demás siguen sus instrucciones."
+description: "Con varillas de papel de diario enrollado, cada seisena diseña y construye una torre alta, linda y estable; cada cinco minutos cambia el \"arquitecto\" que dirige la obra y los demás siguen sus instrucciones."
 summary: "Torres de papel enrollado donde todos, por turno, son el arquitecto que dirige."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «La torre de papel», área Afectividad, p. 118. Idea original: Héctor Carrer, Oficina Scout Interamericana"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"La torre de papel\", área Afectividad, p. 118. Idea original: Héctor Carrer, Oficina Scout Interamericana"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "conflictos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -129,8 +129,8 @@ Con varillas de papel enrollado, cada seisena construye una torre alta, linda y 
 - Hacé muchas varillas: una hoja (de diario sirve) enrollada desde una punta y sujeta con cinta. Para que sean más firmes, se puede untar la hoja con plasticola diluida antes de enrollarla. Hacelas de distintos largos, porque después no se pueden cortar.
 
 ## Desarrollo
-1. Cada seisena decide su «proyecto de construcción» y dibuja la torre que quiere hacer.
-2. Empieza la obra. Cada integrante dirige unos cinco minutos: mientras es el «arquitecto», los demás siguen sus instrucciones.
+1. Cada seisena decide su "proyecto de construcción" y dibuja la torre que quiere hacer.
+2. Empieza la obra. Cada integrante dirige unos cinco minutos: mientras es el "arquitecto", los demás siguen sus instrucciones.
 3. Los dirigentes están cerca pero no intervienen.
 
 ## Cierre
@@ -138,11 +138,11 @@ Se exponen las torres junto a sus dibujos y la Manada recorre la muestra. Despu�
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «La torre de papel». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "La torre de papel". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «La torre de papel» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "La torre de papel" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LA TORRE DE PAPEL
 

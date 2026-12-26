@@ -170,7 +170,7 @@ Nuestro mundo tiene una cantidad limitada de agua, ¡y la cantidad de agua que t
 ## Preparación
 1. Colocá el frasco en el centro del recipiente grande.
 2. Añadí agua al recipiente, asegurándote de que el frasco no flote.
-3. Añadí unas gotas de tinta al agua para colorearla y mézclala suavemente.
+3. Añadí unas gotas de tinta al agua para colorearla y mezclala suavemente.
 4. Cubrí la parte superior del recipiente con el film plástico de forma segura pero ligeramente suelta.
 5. Colocá la piedra directamente sobre el frasco (el peso de la piedra debe hacer una pequeña depresión en el film plástico) centrado sobre la boca abierta del frasco.
 6. Colocá todo al sol, espera y observá.

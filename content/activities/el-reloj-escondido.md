@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -164,7 +164,7 @@ Un juego para encontrar un objeto guiándose solo por su sonido.
 A fairly loud ticking clock is placed where it can be touched. One player from each team enters the room blindfold, all try to touch the clock and on doing so remove bandage arid keep quiet till all have done so. Clock is moved and another from each team comes in, and so on.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 38, «Clock Tick». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 38, "Clock Tick". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

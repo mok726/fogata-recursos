@@ -159,10 +159,10 @@ Una patrulla recibe la orden de ir hasta un campamento y actuar como le parezca 
 ## Desarrollo
 Una simulación de emergencia: la patrulla llega a un campamento donde pasó algo grave y tiene que actuar bien y rápido.
 
-1. El dirigente prepara antes la escena: un campamento con todo revuelto y tres «víctimas» (scouts que actúan). La primera está tirada en la carpa, con un cartel que dice «No responde». La segunda está cerca, con un cartel: «Pierna lastimada, no puede caminar». La tercera se fue arrastrando y está desmayada un poco más lejos, fuera de la vista, y deja un rastro. Junto al fuego hay tres tazas, una por cada persona.
+1. El dirigente prepara antes la escena: un campamento con todo revuelto y tres "víctimas" (scouts que actúan). La primera está tirada en la carpa, con un cartel que dice "No responde". La segunda está cerca, con un cartel: "Pierna lastimada, no puede caminar". La tercera se fue arrastrando y está desmayada un poco más lejos, fuera de la vista, y deja un rastro. Junto al fuego hay tres tazas, una por cada persona.
 2. A la patrulla se le da una sola orden: marchar en cierta dirección hasta encontrar un campamento y, al llegar, actuar como le parezca mejor.
 3. Lo que se espera de una patrulla con experiencia es esto: el guía se fija primero que no haya peligro para ellos y pone a alguien a vigilar.
-4. A la víctima que «no responde» no la mueven: alguien se queda con ella.
+4. A la víctima que "no responde" no la mueven: alguien se queda con ella.
 5. Manda enseguida a dos scouts a pedir ayuda (o a llamar al número de emergencias), diciendo dónde están, qué pasó, cuántas víctimas hay y que una de ellas no responde.
 6. A la persona de la pierna lastimada tampoco la mueven: la abrigan y la acompañan.
 7. Alguien nota las tres tazas y se da cuenta de que falta una persona. Buscan alrededor, siguen el rastro y encuentran a la tercera víctima, y se quedan con ella hasta que llega la ayuda.
@@ -188,10 +188,10 @@ Orders are given to a patrol to march in a certain direction until they find a c
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XI (First-Aid Games), juego 3: «The Ill-fated Camp. by Percy Hill». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XI (First-Aid Games), juego 3: "The Ill-fated Camp. by Percy Hill". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). En la escena, la pelea con heridas de bala y los tratamientos (torniquete, respiración artificial) se cambiaron por un accidente y por lo que tiene que hacer cualquier scout: cuidar la escena, pedir ayuda y no mover a los heridos.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). En la escena, la pelea con heridas de bala y los tratamientos (torniquete, respiración artificial) se cambiaron por un accidente y por lo que tiene que hacer cualquier scout: cuidar la escena, pedir ayuda y no mover a los heridos.
 
 ---

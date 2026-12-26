@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "Distrito Querétaro 16, Guías de México"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Calm Sphere»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Calm Sphere\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Calm Sphere"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # El Frasco de la Calma
 
 ## Resumen
-Un frasco con agua y arena de dos colores muestra cómo los pensamientos negativos sobre los demás, cuando estamos nerviosos o enojados, no nos dejan ver claro. Mientras la arena se asienta, el grupo piensa cómo calmarse antes de decidir y cómo entender a quien es distinto. Es una actividad de la etapa «Firmes».
+Un frasco con agua y arena de dos colores muestra cómo los pensamientos negativos sobre los demás, cuando estamos nerviosos o enojados, no nos dejan ver claro. Mientras la arena se asienta, el grupo piensa cómo calmarse antes de decidir y cómo entender a quien es distinto. Es una actividad de la etapa "Firmes".
 
 ## Objetivos
 - Reconocer el efecto de los pensamientos negativos en las decisiones que tomamos.
@@ -151,23 +151,23 @@ Un frasco con agua y arena de dos colores muestra cómo los pensamientos negativ
 
 ## Cierre
 Leé en voz alta, según la edad:
-- **Manada:** «No siempre podemos frenar lo que nos sacude, pero es mucho más fácil manejar los pensamientos de nuestra cabeza. El cambio empieza por nosotros, así que tratemos siempre con cariño a los demás y a nosotros mismos.»
-- **Unidad Scout:** «No sabemos cuándo va a cambiar lo que nos rodea: puede ser un virus en todo el mundo o un hecho de violencia y odio. Es muy difícil controlar el ambiente y la sociedad, pero es mucho más fácil controlarnos a nosotros mismos y lo que dejamos entrar en la cabeza. Antes de querer cambiar la sociedad, revisemos los pensamientos negativos y los prejuicios que tenemos adentro, porque pueden volverse una herramienta peligrosa cuando todo se sacude.»
+- **Manada:** "No siempre podemos frenar lo que nos sacude, pero es mucho más fácil manejar los pensamientos de nuestra cabeza. El cambio empieza por nosotros, así que tratemos siempre con cariño a los demás y a nosotros mismos."
+- **Unidad Scout:** "No sabemos cuándo va a cambiar lo que nos rodea: puede ser un virus en todo el mundo o un hecho de violencia y odio. Es muy difícil controlar el ambiente y la sociedad, pero es mucho más fácil controlarnos a nosotros mismos y lo que dejamos entrar en la cabeza. Antes de querer cambiar la sociedad, revisemos los pensamientos negativos y los prejuicios que tenemos adentro, porque pueden volverse una herramienta peligrosa cuando todo se sacude."
 
 Cada uno se lleva su frasco: cuando esté nervioso, puede sacudirlo y respirar mientras la arena baja.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Si no conseguís purpurina biodegradable, usá arena de colores o mostacillas de vidrio: la purpurina común es microplástico.
 - Un chorrito de detergente o de glicerina hace que la arena baje más despacio.
 
 ## Texto original completo de la actividad
 
-Actividad «Calm Sphere» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Calm Sphere" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 CALM SPHERE Recognise the impact negative thoughts can have on your decision making. YOUNGER YEARS & MIDDLE YEARS BE PREPARED This activity works best in small groups. YOU WILL NEED A clear jar or bottle with a lid for each participant, water, sand/glitter that are two different colours. IDEA PROVIDED BY Querétaro 16 from Guias de Mexico ACTIVITY STEPS 1. Fill 80% of your jar with water. 2. Choose one colour and add a little bit of sand or glitter. This represents your positive thoughts about other people. 3. Shake your jar for five to ten seconds. 4. Now add a different colour of sand or glitter. This represents your negative thoughts about other people. 5. When you see the materials spinning around your jar, what emotion does it remind you of? 6. When we feel anxious, frustrated, angry or stressed it is harder to see through our negative thoughts and perceptions of others. Especially people that we see as being different to us. 7. What types of decisions and choices do you think we make during these times? 8. Now wait for the sand or glitter to settle. It may take some time. As you watch the materials settle think of things you can do to calm your mind when you are feeling like this so that you do not make permanent decisions based on temporary feelings. 9. Make a list as a group of some simple ways you can calm your mind. Such as counting to 50, exercising, listening to calm music, sitting quietly, taking deep breaths, hugging. 10. Now make a list as a group of some ways you can understand people who are different to you. Younger years Middle years+ Read aloud: We don’t know when our environment will change, it could be a global virus or a violence incident of hate. It is very difficult to control our environment and society, but much easier to control ourselves and what we allow into our heads. Before trying to change our society, let’s unpack the negative thoughts and prejudices in our heads because this may turn into a dangerous tool when our environments are shaken up! Read aloud: We cannot always stop things that ‘shake us’ but it is much easier to control the thoughts in our mind. Change starts with us, so we must always try to treat other people and ourselves kindly. If you cannot find biodegradable glitter, try using coloured sand or small glass beads.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Calm Sphere». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Calm Sphere". London: WAGGGS.

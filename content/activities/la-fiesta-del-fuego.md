@@ -4,14 +4,14 @@ duration: "2 horas"
 duration_detail: "Dos horas en una reunión de Unidad y parte de las actividades del campamento de fin de año."
 layout: "layouts/activity.njk"
 permalink: "/activities/la-fiesta-del-fuego/"
-description: "Inspiradas en las Fallas de Valencia, las patrullas eligen una «falla» (un defecto de la patrulla, la Unidad o la sociedad), la representan con una figura de papel maché o cartón, la presentan en comparsa en el fogón de fin de año y la queman como compromiso de superarla; después, todos comparten una paella."
-summary: "Quemar en el fogón las «fallas» que queremos superar, y celebrar con paella."
+description: "Inspiradas en las Fallas de Valencia, las patrullas eligen una \"falla\" (un defecto de la patrulla, la Unidad o la sociedad), la representan con una figura de papel maché o cartón, la presentan en comparsa en el fogón de fin de año y la queman como compromiso de superarla; después, todos comparten una paella."
+summary: "Quemar en el fogón las \"fallas\" que queremos superar, y celebrar con paella."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «La fiesta del fuego», área Carácter, p. 111. Idea original: Central de Coordinación REME, con propuestas del Equipo REME Costa Rica y de Gabriel Ciappesoni y José Maradei, Equipo REME Uruguay"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"La fiesta del fuego\", área Carácter, p. 111. Idea original: Central de Coordinación REME, con propuestas del Equipo REME Costa Rica y de Gabriel Ciappesoni y José Maradei, Equipo REME Uruguay"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "fin-de-ano"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -124,7 +124,7 @@ rama_rovers: []
 # La Fiesta del Fuego
 
 ## Resumen
-En el campamento de fin de año, cada patrulla analiza las dificultades que enfrentan como grupo (la patrulla, la Unidad) o como personas en la sociedad. Esas «fallas» se representan con figuras de cartón que se queman en el fuego de campamento, mientras todos se comprometen a dar lo mejor para corregirlas. Para festejar el compromiso, una comida muy especial.
+En el campamento de fin de año, cada patrulla analiza las dificultades que enfrentan como grupo (la patrulla, la Unidad) o como personas en la sociedad. Esas "fallas" se representan con figuras de cartón que se queman en el fuego de campamento, mientras todos se comprometen a dar lo mejor para corregirlas. Para festejar el compromiso, una comida muy especial.
 
 ## Objetivos
 - Expresar su punto de vista de manera creativa.
@@ -156,11 +156,11 @@ Algunas observaciones salen durante la actividad y en la charla del fogón; al o
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «La fiesta del fuego». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "La fiesta del fuego". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «La fiesta del fuego» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "La fiesta del fuego" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LA FIESTA DEL FUEGO**
 

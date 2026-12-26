@@ -8,7 +8,7 @@ summary: "Entender jugando cómo nos protege un antivirus actualizado y por qué
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Alguien que me guíe» (p. 86)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Alguien que me guíe\" (p. 86)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -146,12 +146,12 @@ Contales el sentido del juego:
 - Ser lo más atento posible, más un buen programa de seguridad, es lo que nos mantiene seguros en línea.
 
 ## Seguridad
-- Obstáculos bajos y blandos, nada con filo ni en altura. El guía tiene que frenar a su compañero antes de cualquier peligro real, aun en la vuelta de «mentiras».
+- Obstáculos bajos y blandos, nada con filo ni en altura. El guía tiene que frenar a su compañero antes de cualquier peligro real, aun en la vuelta de "mentiras".
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Alguien que me guíe», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Alguien que me guíe", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Alguien que me guíe».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Alguien que me guíe".

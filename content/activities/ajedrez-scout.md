@@ -158,10 +158,10 @@ Un juego de mesa scout: sobre un mapa grande de la zona se mueven fichas que rep
 
 1. Primero se dibuja un mapa o plano a mano alzada de los alrededores del local, a una escala muy grande. Se puede hacer con tiza en el piso, en una mesa o en la pared, y conviene dejarlo fijo para usarlo muchas veces.
 2. En el mapa se marcan todos los senderos y caminos. Si la zona es de campo, se marcan también los potreros y, con cuidado, los huecos de los alambrados y los lugares por donde se puede pasar.
-3. Cada «scout» se representa con una ficha: sirven piezas comunes de ajedrez o, si el mapa está en la pared, banderitas para clavar.
+3. Cada "scout" se representa con una ficha: sirven piezas comunes de ajedrez o, si el mapa está en la pared, banderitas para clavar.
 4. En cada turno, cada ficha avanza unos 2 o 3 cm (u otra distancia, según la escala del mapa). Las fichas solo se pueden mover por los senderos y caminos marcados.
 5. El mejor juego es este: un jugador mueve a un mensajero, que tiene que ir de un lugar a otro del mapa. Otro jugador mueve a la patrulla enemiga, que trata de alcanzarlo.
-6. Los enemigos solo pueden «caminar»: en cada turno avanzan la mitad de lo que avanza el mensajero.
+6. Los enemigos solo pueden "caminar": en cada turno avanzan la mitad de lo que avanza el mensajero.
 7. Para capturar al mensajero, dos scouts enemigos tienen que llegar a quedar a dos turnos de distancia de él, arrinconándolo.
 
 **Cómo se gana:** el mensajero gana si llega a destino; la patrulla, si lo captura antes.
@@ -182,10 +182,10 @@ The first thing needed is a rough map or plan of the surrounding country, on a v
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. IV (Indoor Games), juego 3: «Scout's Chess». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. IV (Indoor Games), juego 3: "Scout's Chess". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

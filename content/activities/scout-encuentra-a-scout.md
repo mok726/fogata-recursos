@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ references:
     year: 1908
     series: "Project Gutenberg, eBook #65993"
     url: "https://www.gutenberg.org/ebooks/65993"
-  - title: "Juegos de Stalking, juego 7: «Duelo stalker» (referencia alternativa)"
+  - title: "Juegos de Stalking, juego 7: \"Duelo stalker\" (referencia alternativa)"
     author: "Autor desconocido"
     series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
     url: "https://boyscouts.cl/download/juegos-de-stalking/"
@@ -179,7 +179,7 @@ Un juego de observación y sigilo, en la ciudad o en el campo: dos grupos avanza
 > **Nota para el educador:** el original de 1908 está escrito para varones ("boy", "he"). Se adaptó a un lenguaje para todas y todos.
 
 ## Notas para el educador
-- En «Juegos de Stalking» (juego 7, enlace en las referencias) se juega de a dos, en un duelo. En la variante silenciosa, cada uno lleva dos detalles secretos (manga, pañuelo, gorra) y gana quien anota primero los del otro, como en [Combinaciones](/activities/combinaciones/).
+- En "Juegos de Stalking" (juego 7, enlace en las referencias) se juega de a dos, en un duelo. En la variante silenciosa, cada uno lleva dos detalles secretos (manga, pañuelo, gorra) y gana quien anota primero los del otro, como en [Combinaciones](/activities/combinaciones/).
 
 ## Texto original completo de la actividad
 

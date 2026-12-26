@@ -4,7 +4,7 @@ title: "Twister del Reciclaje"
 duration: "1-2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/twister-del-reciclaje/"
-description: "Un Twister en el que los círculos son contenedores de reciclaje: «con la mano derecha tirás una lata». Después, un collage con materiales usados."
+description: "Un Twister en el que los círculos son contenedores de reciclaje: \"con la mano derecha tirás una lata\". Después, un collage con materiales usados."
 summary: "Twister con contenedores de reciclaje y collage con materiales usados."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -147,12 +147,12 @@ rama_rovers:
 # Twister del Reciclaje
 
 ## Resumen
-Un Twister donde, en lugar de círculos de colores, hay contenedores de reciclaje. Los dirigentes dicen, por ejemplo, «con la mano derecha tirás una lata» o «con el pie izquierdo tirás una cáscara de banana», y cada uno tiene que llevar la mano o el pie al contenedor que corresponde. Después hacen un collage con materiales usados.
+Un Twister donde, en lugar de círculos de colores, hay contenedores de reciclaje. Los dirigentes dicen, por ejemplo, "con la mano derecha tirás una lata" o "con el pie izquierdo tirás una cáscara de banana", y cada uno tiene que llevar la mano o el pie al contenedor que corresponde. Después hacen un collage con materiales usados.
 
 ## Desarrollo
 1. **Ronda inicial:** pregunten qué es reciclar, qué colores tienen los contenedores y qué va en cada uno.
 2. **El juego:** dibujen en cartulina los contenedores con su color y su símbolo. En parejas: uno juega y el otro cuenta los errores; después cambian. Gana el que menos errores tiene.
-3. **Collage:** con materiales usados (cartón, latas, retazos, diarios, pintura que sobró de otras actividades), cada uno hace un collage sobre «lugares que no me gustaría ver llenos de basura».
+3. **Collage:** con materiales usados (cartón, latas, retazos, diarios, pintura que sobró de otras actividades), cada uno hace un collage sobre "lugares que no me gustaría ver llenos de basura".
 4. **Orden final:** al levantar, separan lo que sobró en bolsas de colores.
 
 ## Cierre

@@ -160,14 +160,14 @@ Una forma de convertir una salida al campo en una gran aventura imaginaria, y de
 2. Acordá las señales de silbato y de brazos (alerta: un toque largo; reunión; dispersarse; alto) y una señal de "como estaban" (dos toques cortos).
 
 ## Desarrollo
-**La expedición.** Un picnic o una salida se puede vivir como un gran juego de «como si»: la Manada se convierte, por ejemplo, en un grupo de marineros náufragos, en una expedición de exploradores o en una patrulla que cruza un territorio desconocido. Durante toda la aventura, las órdenes al grupo se dan con banderas de señales o con el silbato, como si fuera una expedición de verdad.
+**La expedición.** Un picnic o una salida se puede vivir como un gran juego de "como si": la Manada se convierte, por ejemplo, en un grupo de marineros náufragos, en una expedición de exploradores o en una patrulla que cruza un territorio desconocido. Durante toda la aventura, las órdenes al grupo se dan con banderas de señales o con el silbato, como si fuera una expedición de verdad.
 
 **Práctica de señales:**
 
 1. Los lobatos se dispersan por un campo.
 2. El Jefe de Manada da una señal con el silbato o con un movimiento (por ejemplo, con el brazo), y todos tienen que obedecerla enseguida.
 3. El Jefe mira con atención y puede decir en voz alta el nombre del último que obedeció. Eso ayuda a que todos estén atentos.
-4. Conviene acordar una señal de «como estaban» (por ejemplo, dos toques cortos) para dar después de cada orden, y que todos vuelvan a lo que hacían.
+4. Conviene acordar una señal de "como estaban" (por ejemplo, dos toques cortos) para dar después de cada orden, y que todos vuelvan a lo que hacían.
 
 **Las señales con silbato** las da el Jefe de Manada o el seisenero (el chico que guía una seisena, el pequeño grupo dentro de la Manada). Los lobatos no tocan el silbato cuando se les ocurre: en un juego al aire libre eso provoca confusiones y hasta peleas. Pero todos tienen que saber qué quiere decir cada señal.
 

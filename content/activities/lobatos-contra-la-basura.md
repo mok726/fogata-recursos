@@ -70,7 +70,7 @@ tags:
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17859/concurso-actividades-medio-ambiente-y-espiritualidad_2018_cmp.pdf"
-    caption: "Actividad similar: «Lobatos en Orgegia», en Fichas de actividades. Concurso de Medio Ambiente y Espiritualidad (ASDE - Scouts de España, 2018)"
+    caption: "Actividad similar: \"Lobatos en Orgegia\", en Fichas de actividades. Concurso de Medio Ambiente y Espiritualidad (ASDE - Scouts de España, 2018)"
     icon: "pdf"
 files: []
 
@@ -176,7 +176,7 @@ B-P cuenta, en broma, de un lobato al que no se le ocurría ninguna buena acció
 3. En el campo, arrancar los cardos y otras malezas que crecen al costado de los caminos, con una azadita o aunque sea con un palo. Así los caminos quedan más prolijos y se ayuda a los chacareros, porque el viento lleva las semillas de esas malezas a los campos y huertas. Cada planta que se arranca evita que nazcan miles.
 4. Estar orgullosos del local de la Manada y que cada uno haga su parte para mantenerlo limpio y ordenado, así cualquier visita se da cuenta, por el orden, de lo buena que es la Manada.
 
-B-P cita también un cartel en verso que había en las rejas de un parque de Escocia: enumeraba todo lo que la gente deja tirado (cáscaras, restos de comida, papeles de chocolate, botellas rotas, bolsas, latas, colillas) y decía que esa basura en los lugares lindos les «cierra la puerta del parque en la cara» a los demás.
+B-P cita también un cartel en verso que había en las rejas de un parque de Escocia: enumeraba todo lo que la gente deja tirado (cáscaras, restos de comida, papeles de chocolate, botellas rotas, bolsas, latas, colillas) y decía que esa basura en los lugares lindos les "cierra la puerta del parque en la cara" a los demás.
 
 ## Cierre
 - ¿Qué encontraron más? ¿Por qué creen que la gente lo tira ahí?

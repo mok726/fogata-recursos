@@ -12,12 +12,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Educación intercultural. Análisis y resolución de conflictos», Colectivo Amani (Editorial Popular, 1994)"
+  - "Basada en \"Educación intercultural. Análisis y resolución de conflictos\", Colectivo Amani (Editorial Popular, 1994)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - editorial-popular
 
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Educación intercultural. Análisis y resolución de conflictos», Colectivo Amani (Editorial Popular, 1994); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Fichas de actividades para las ramas/secciones educativas\" (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Educación intercultural. Análisis y resolución de conflictos\", Colectivo Amani (Editorial Popular, 1994); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -90,7 +90,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -148,7 +148,7 @@ Una actividad para comprender la importancia del diálogo y la comunicación par
 - Valorar la comunicación en un conflicto de intereses.
 - Aprender a cooperar en situaciones de competencia y darse cuenta de que cooperando ganamos todos.
 
-> **Adaptación:** el título original es «Rojos contra azules, blancos contra negros». Usamos los colores del juego sin el par «blancos contra negros», que se puede leer como racial.
+> **Adaptación:** el título original es "Rojos contra azules, blancos contra negros". Usamos los colores del juego sin el par "blancos contra negros", que se puede leer como racial.
 
 ## Desarrollo
 1. Armá cuatro grupos: rojo, azul, verde y amarillo. Rojos frente a azules (un barrio) y verdes frente a amarillos (otro barrio), todos mirando al centro. Cada grupo elige un observador.
@@ -159,7 +159,7 @@ Una actividad para comprender la importancia del diálogo y la comunicación par
    - Si los dos compiten, los dos pierden las casas.
 4. En cada jugada, cada grupo tiene dos minutos para decidir en secreto y lo escribe en un papel. Las casas que no se reparten se pierden.
 5. **Ronda 1:** tres jugadas así.
-6. **Ronda 2:** «llega una carta»: hay más casas. Tres jugadas, y en las dos últimas se duplican.
+6. **Ronda 2:** "llega una carta": hay más casas. Tres jugadas, y en las dos últimas se duplican.
 7. **Ronda 3:** otra carta: ahora cada grupo elige un **negociador** que puede hablar con el del otro color antes de decidir. En la primera jugada hay seis casas y en las dos últimas, nueve.
 8. Anotá en el pizarrón lo que gana cada color en cada jugada.
 

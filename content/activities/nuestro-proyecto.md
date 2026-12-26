@@ -6,13 +6,13 @@ duration_detail: "Motivación 15 min, información 20 min, práctica 30 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/nuestro-proyecto/"
 description: "Los protagonistas repasan el ciclo del proyecto y lo aplican a un proyecto real: en equipos eligen un tema de todo el programa, planifican con tiras de pasos de acción (quién, con qué ayuda, para cuándo) y preparan una presentación creativa de 10 minutos para el encuentro siguiente."
-summary: "Quinta sesión de la unidad de liderazgo del Cuerpo de Paz: repaso del ciclo del proyecto con tiras de acciones, «Definir un proyecto» eligiendo una unidad del programa, «Planificar un proyecto» con tiras de pasos de acción, «Hacer y revisar» con informe de avance y festejo, y «¿Cómo nos fue?» sobre el trabajo en equipo."
+summary: "Quinta sesión de la unidad de liderazgo del Cuerpo de Paz: repaso del ciclo del proyecto con tiras de acciones, \"Definir un proyecto\" eligiendo una unidad del programa, \"Planificar un proyecto\" con tiras de pasos de acción, \"Hacer y revisar\" con informe de avance y festejo, y \"¿Cómo nos fue?\" sobre el trabajo en equipo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 4, Session 5: Our Project»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 4, Session 5: Our Project\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,8 +32,8 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Los afiches del ciclo del proyecto con preguntas y acciones y los de consejos prácticos (de «El Ciclo del Proyecto»)"
-  - "Papelógrafos de las cuatro unidades, «El ciclo del proyecto» y «¿Qué aprendieron?»"
+  - "Los afiches del ciclo del proyecto con preguntas y acciones y los de consejos prácticos (de \"El Ciclo del Proyecto\")"
+  - "Papelógrafos de las cuatro unidades, \"El ciclo del proyecto\" y \"¿Qué aprendieron?\""
   - "Hoja 1: Acciones del ciclo del proyecto (una por protagonista, cortada en cinco)"
   - "Hoja 2: Descripción del proyecto (una por protagonista)"
   - "Hoja 3: Pasos de planificación (tres copias por grupo, recortadas)"
@@ -151,7 +151,7 @@ image_prompt: "Small groups of teenagers in a community hall arranging paper str
 # Nuestro Proyecto
 
 ## Resumen
-Identificar y desarrollar un proyecto de servicio, o participar en él, es una fortaleza del desarrollo de los jóvenes. Quienes participan en proyectos de servicio tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta quinta sesión de la unidad «Liderazgo», que sigue a [El Ciclo del Proyecto](/activities/el-ciclo-del-proyecto/), los protagonistas usan el ciclo en un proyecto real, de alcance acotado y muy posible para quienes recién empiezan: en equipos eligen un tema de todo el programa y preparan una presentación creativa para compartirlo con el grupo en el encuentro siguiente.
+Identificar y desarrollar un proyecto de servicio, o participar en él, es una fortaleza del desarrollo de los jóvenes. Quienes participan en proyectos de servicio tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta quinta sesión de la unidad "Liderazgo", que sigue a [El Ciclo del Proyecto](/activities/el-ciclo-del-proyecto/), los protagonistas usan el ciclo en un proyecto real, de alcance acotado y muy posible para quienes recién empiezan: en equipos eligen un tema de todo el programa y preparan una presentación creativa para compartirlo con el grupo en el encuentro siguiente.
 
 ## Objetivos
 - Después de trabajar en una tarea en equipo, los protagonistas identifican un proyecto, arman un plan de acción, lo llevan adelante y lo evalúan, y muestran al menos dos conductas de líderes e integrantes de equipo efectivos.
@@ -161,55 +161,55 @@ Identificar y desarrollar un proyecto de servicio, o participar en él, es una f
 1. Imprimí la Hoja 1 para cada protagonista y cortala en cinco.
 2. Imprimí varias copias de la Hoja 3 por equipo y recortalas para que puedan ordenarlas.
 3. Asegurate de tener los afiches del ciclo del proyecto con preguntas y acciones, y los de consejos prácticos, que hicieron en [El Ciclo del Proyecto](/activities/el-ciclo-del-proyecto/).
-4. Juntá los materiales de las unidades anteriores sobre comunicación, trabajo en equipo y liderazgo (hojas y papelógrafos), para recordarles cosas concretas que aprendieron y que les van a servir. Usá el «Resumen de las unidades» de abajo para anticipar qué podrían necesitar.
-5. Prepará los papelógrafos de las cuatro unidades, «El ciclo del proyecto» y «¿Qué aprendieron?» (ver abajo).
+4. Juntá los materiales de las unidades anteriores sobre comunicación, trabajo en equipo y liderazgo (hojas y papelógrafos), para recordarles cosas concretas que aprendieron y que les van a servir. Usá el "Resumen de las unidades" de abajo para anticipar qué podrían necesitar.
+5. Prepará los papelógrafos de las cuatro unidades, "El ciclo del proyecto" y "¿Qué aprendieron?" (ver abajo).
 
 ## Desarrollo
 ### 1. Motivación: Repaso del ciclo del proyecto (15 minutos)
 Los protagonistas repasan los pasos del ciclo del proyecto.
-1. «Se acuerdan de que la vez pasada hablamos del ciclo del proyecto. Aprendieron los cinco pasos, las preguntas que se pueden hacer y el tipo de acciones de cada paso. Hoy vamos a volver a usarlo, así que tomemos unos minutos para repasarlo».
-2. Dale a cada uno una hoja en blanco y su Hoja 1 cortada en cinco: «Le di a cada uno cinco acciones que alguien haría en los distintos pasos del ciclo, cada una en un papelito. Recuerden los pasos y peguen las acciones en la hoja en blanco en el orden correcto, lo mejor que puedan».
-3. Después de una pausa: «Ahora párense, caminen y comparen su orden con el de al menos otras tres personas. Si alguien tiene otro orden, conversen cuál es el mejor y por qué».
-4. A los cinco minutos, pará. Que todo el grupo diga en voz alta el mejor orden; cualquiera puede cambiar su hoja para que coincida. Mostrá el papelógrafo «El ciclo del proyecto» y confirmá con las respuestas de abajo.
-5. Cerrá: «Gracias por repasar estas acciones y los cinco pasos del ciclo. Como vimos la vez pasada, cada paso es importante para que un proyecto salga bien. Los van a necesitar todos en lo que vamos a hacer hoy».
+1. "Se acuerdan de que la vez pasada hablamos del ciclo del proyecto. Aprendieron los cinco pasos, las preguntas que se pueden hacer y el tipo de acciones de cada paso. Hoy vamos a volver a usarlo, así que tomemos unos minutos para repasarlo".
+2. Dale a cada uno una hoja en blanco y su Hoja 1 cortada en cinco: "Le di a cada uno cinco acciones que alguien haría en los distintos pasos del ciclo, cada una en un papelito. Recuerden los pasos y peguen las acciones en la hoja en blanco en el orden correcto, lo mejor que puedan".
+3. Después de una pausa: "Ahora párense, caminen y comparen su orden con el de al menos otras tres personas. Si alguien tiene otro orden, conversen cuál es el mejor y por qué".
+4. A los cinco minutos, pará. Que todo el grupo diga en voz alta el mejor orden; cualquiera puede cambiar su hoja para que coincida. Mostrá el papelógrafo "El ciclo del proyecto" y confirmá con las respuestas de abajo.
+5. Cerrá: "Gracias por repasar estas acciones y los cinco pasos del ciclo. Como vimos la vez pasada, cada paso es importante para que un proyecto salga bien. Los van a necesitar todos en lo que vamos a hacer hoy".
 
 ### 2. Información: Definir un proyecto (20 minutos)
 Los protagonistas juntan la información que necesitan para completar el ciclo de un proyecto simple.
-1. Colgá los papelógrafos de las cuatro unidades en distintos lugares. «La vez pasada, cuando hablamos del ciclo del proyecto, hicieron un dibujo (o un objeto): un proyecto muy chico. Hoy quiero que vivan la experiencia de hacer un proyecto más complejo de principio a fin. Su proyecto va a ser repasar una parte de estos encuentros de habilidades para la vida y liderazgo, y preparar una presentación de 10 minutos para compartirla con todo el grupo en el próximo encuentro. Van a elegir una idea o tema de alguna de las sesiones que ya hicimos, estudiarlo otra vez y hacer una presentación que ayude a todos a recordar de qué se trataba y a pensar cómo usarlo en el futuro. Quiero que sean muy creativos: pueden escribir un rap, inventar una historia corta, hacer una dramatización o cualquier otro tipo de presentación. Pero primero, decidan qué unidad quieren para su proyecto. En el lugar colgué un papelógrafo por cada unidad, con el título y algunos de sus temas. Miren los títulos y vayan al papelógrafo que tenga algo en lo que les gustaría trabajar».
+1. Colgá los papelógrafos de las cuatro unidades en distintos lugares. "La vez pasada, cuando hablamos del ciclo del proyecto, hicieron un dibujo (o un objeto): un proyecto muy chico. Hoy quiero que vivan la experiencia de hacer un proyecto más complejo de principio a fin. Su proyecto va a ser repasar una parte de estos encuentros de habilidades para la vida y liderazgo, y preparar una presentación de 10 minutos para compartirla con todo el grupo en el próximo encuentro. Van a elegir una idea o tema de alguna de las sesiones que ya hicimos, estudiarlo otra vez y hacer una presentación que ayude a todos a recordar de qué se trataba y a pensar cómo usarlo en el futuro. Quiero que sean muy creativos: pueden escribir un rap, inventar una historia corta, hacer una dramatización o cualquier otro tipo de presentación. Pero primero, decidan qué unidad quieren para su proyecto. En el lugar colgué un papelógrafo por cada unidad, con el título y algunos de sus temas. Miren los títulos y vayan al papelógrafo que tenga algo en lo que les gustaría trabajar".
 2. Dales unos momentos para ubicarse. Regulá cuántos hay en cada grupo: al menos dos y no más de cinco o seis. Conviene, aunque no es obligatorio, tener al menos un grupo por unidad, pero es más importante que elijan una unidad y un tema que les interese. Con un grupo muy grande puede haber más de cuatro grupos, pero no más de seis, porque las presentaciones del próximo encuentro se harían muy largas. Calculá el tiempo total de presentaciones y ajustá el máximo por grupo; anotalo en el punto 4 de la Hoja 2 (la sesión siguiente reserva entre 60 y 90 minutos para las presentaciones).
-3. Repartí la Hoja 2: «La Hoja 2 tiene los datos básicos del proyecto. Los puntos 1, 2 y 3 dicen de qué se trata». Leelos y respondé dudas. «Los puntos 4 y 5 dicen cuánto tiene que durar la presentación y qué tiene que incluir. El 6 es un recordatorio de que participen todos en el grupo. Acuérdense también de usar las otras habilidades que aprendieron: comunicación, resolución de problemas, toma de decisiones y creatividad. El 7 es un recordatorio de seguir los pasos del ciclo del proyecto, con algunas preguntas para empezar en cada paso. Seguramente hoy terminen los pasos de identificar, planificar y hacer. Parte de hacer y revisar puede pasar fuera de este encuentro, y también la próxima vez, cuando presenten. La celebración va a ser en el próximo encuentro, después de su presentación».
-4. Respondé dudas. «Para empezar, hagan con su equipo el primer paso del ciclo, identificar: decidan en qué tema se van a enfocar y qué quieren decir sobre él. Los temas del papelógrafo de su unidad son un buen punto de partida».
+3. Repartí la Hoja 2: "La Hoja 2 tiene los datos básicos del proyecto. Los puntos 1, 2 y 3 dicen de qué se trata". Leelos y respondé dudas. "Los puntos 4 y 5 dicen cuánto tiene que durar la presentación y qué tiene que incluir. El 6 es un recordatorio de que participen todos en el grupo. Acuérdense también de usar las otras habilidades que aprendieron: comunicación, resolución de problemas, toma de decisiones y creatividad. El 7 es un recordatorio de seguir los pasos del ciclo del proyecto, con algunas preguntas para empezar en cada paso. Seguramente hoy terminen los pasos de identificar, planificar y hacer. Parte de hacer y revisar puede pasar fuera de este encuentro, y también la próxima vez, cuando presenten. La celebración va a ser en el próximo encuentro, después de su presentación".
+4. Respondé dudas. "Para empezar, hagan con su equipo el primer paso del ciclo, identificar: decidan en qué tema se van a enfocar y qué quieren decir sobre él. Los temas del papelógrafo de su unidad son un buen punto de partida".
 5. Dales unos 10 minutos. Estate listo para responder dudas sobre cada unidad y ayudarlos a recordar los temas. Después, que cada grupo diga qué tema eligió.
-6. Cerrá: «Cada equipo definió el tema de su proyecto. Ahora van a seguir usando el ciclo del proyecto para completar el resto».
+6. Cerrá: "Cada equipo definió el tema de su proyecto. Ahora van a seguir usando el ciclo del proyecto para completar el resto".
 
 ### 3. Práctica: Planificar un proyecto (30 minutos)
 Los protagonistas usan los pasos de identificar y planificar en una situación real.
-1. Mostrá el papelógrafo del ciclo: «En el paso de planificar, van a querer hacer una lista de todo lo que tiene que pasar para que su equipo dé una buena presentación. Traten de pensar todos los pasos para organizar y dar su presentación en el próximo encuentro. Suele ser más fácil anotar las ideas a medida que se les ocurren y, cuando tengan varias, ver en qué orden van».
-2. Repartí a cada grupo varias tiras de la Hoja 3: «Cada tira tiene lugar para el número de paso, el paso de acción, quién lo va a hacer, quién o qué puede ayudar y para cuándo. Por ahora concéntrense solo en el paso de acción. Piensen todos los pasos para preparar la presentación y escriban uno en cada tira. Usen todas las que necesiten; tengo más».
-3. A los 10 minutos: «Quiero ver cómo van. ¿Cada grupo puede leer en voz alta los pasos que escribió hasta ahora?». Pueden leerlos en cualquier orden y no hace falta que la lista esté completa.
-4. «Ahora que tienen varios pasos, pueden hacer dos cosas. Primero, ordenarlos: ¿qué tiene que pasar primero? ¿Qué sigue?, y así hasta que estén en un orden lógico. Mientras lo hacen, quizás se les ocurran otros pasos; si es así, hagan más tiras. Cuando estén conformes con el orden, numérenlos. Después completen los otros espacios: quién hace cada paso, quién o qué puede ayudar y para cuándo puede estar. Avísenme si tienen dudas o si puedo ayudar».
+1. Mostrá el papelógrafo del ciclo: "En el paso de planificar, van a querer hacer una lista de todo lo que tiene que pasar para que su equipo dé una buena presentación. Traten de pensar todos los pasos para organizar y dar su presentación en el próximo encuentro. Suele ser más fácil anotar las ideas a medida que se les ocurren y, cuando tengan varias, ver en qué orden van".
+2. Repartí a cada grupo varias tiras de la Hoja 3: "Cada tira tiene lugar para el número de paso, el paso de acción, quién lo va a hacer, quién o qué puede ayudar y para cuándo. Por ahora concéntrense solo en el paso de acción. Piensen todos los pasos para preparar la presentación y escriban uno en cada tira. Usen todas las que necesiten; tengo más".
+3. A los 10 minutos: "Quiero ver cómo van. ¿Cada grupo puede leer en voz alta los pasos que escribió hasta ahora?". Pueden leerlos en cualquier orden y no hace falta que la lista esté completa.
+4. "Ahora que tienen varios pasos, pueden hacer dos cosas. Primero, ordenarlos: ¿qué tiene que pasar primero? ¿Qué sigue?, y así hasta que estén en un orden lógico. Mientras lo hacen, quizás se les ocurran otros pasos; si es así, hagan más tiras. Cuando estén conformes con el orden, numérenlos. Después completen los otros espacios: quién hace cada paso, quién o qué puede ayudar y para cuándo puede estar. Avísenme si tienen dudas o si puedo ayudar".
 5. A los 10 minutos, que cada equipo comparta brevemente su plan y pedí sugerencias al resto del grupo.
-6. Cerrá: «Completaron con éxito los pasos de identificar y planificar de su presentación y pueden pasar a hacer y revisar, sabiendo que hicieron la mejor preparación posible hasta ahora».
+6. Cerrá: "Completaron con éxito los pasos de identificar y planificar de su presentación y pueden pasar a hacer y revisar, sabiendo que hicieron la mejor preparación posible hasta ahora".
 
 ### 4. Aplicación: Hacer y revisar un proyecto (30 minutos)
 Los protagonistas usan los pasos de hacer y revisar en su proyecto.
-1. «Este es el momento de trabajar para completar los pasos de su plan. Usen el paso de hacer del ciclo para lograr todo lo necesario para estar listos para la presentación. Mientras completan los pasos, usen algunas de las preguntas de revisar para asegurarse de que todos participen, estén incluidos y trabajen hacia la misma meta. Usen los próximos 20 minutos para trabajar en su proyecto. Si quieren usar alguno de los afiches o las hojas de los encuentros anteriores, avísenme: tengo casi todos acá».
-2. Estate disponible para responder preguntas, resolver problemas, compartir hojas y ayudarlos a encontrar la información que necesitan. A los 20 minutos: «Quiero darle a cada equipo la oportunidad de contar lo que logró hasta ahora, ¡y que todos festejemos un poco! Cuando le toque a su equipo, cuéntennos qué lograron hasta ahora en la preparación».
+1. "Este es el momento de trabajar para completar los pasos de su plan. Usen el paso de hacer del ciclo para lograr todo lo necesario para estar listos para la presentación. Mientras completan los pasos, usen algunas de las preguntas de revisar para asegurarse de que todos participen, estén incluidos y trabajen hacia la misma meta. Usen los próximos 20 minutos para trabajar en su proyecto. Si quieren usar alguno de los afiches o las hojas de los encuentros anteriores, avísenme: tengo casi todos acá".
+2. Estate disponible para responder preguntas, resolver problemas, compartir hojas y ayudarlos a encontrar la información que necesitan. A los 20 minutos: "Quiero darle a cada equipo la oportunidad de contar lo que logró hasta ahora, ¡y que todos festejemos un poco! Cuando le toque a su equipo, cuéntennos qué lograron hasta ahora en la preparación".
 3. Después de cada informe breve, sumá estas preguntas para el paso de revisar:
    - ¿Les quedan pasos por completar?
    - ¿Van a hacer algún paso después de este encuentro y antes del próximo, cuando presenten?
    - ¿Tienen claro quién tiene que hacer qué antes del próximo encuentro?
 4. Despedí a cada grupo con un buen aplauso y un agradecimiento por su esfuerzo, y seguí con el siguiente.
-5. Cerrá, señalando el papelógrafo del ciclo: «Ya usaron todos los pasos del ciclo en su proyecto de presentación. Identificaron un tema. Armaron un plan con una lista de pasos de acción y las personas y los recursos para cumplirlos. Dedicaron tiempo a hacer el proyecto y a revisarlo en el camino. Y por último compartieron cómo van, y pudimos agradecerles y festejar su esfuerzo. Algunos vieron que no pueden completar todos los pasos ahora, pero también tienen un plan para hacerlos antes del próximo encuentro».
+5. Cerrá, señalando el papelógrafo del ciclo: "Ya usaron todos los pasos del ciclo en su proyecto de presentación. Identificaron un tema. Armaron un plan con una lista de pasos de acción y las personas y los recursos para cumplirlos. Dedicaron tiempo a hacer el proyecto y a revisarlo en el camino. Y por último compartieron cómo van, y pudimos agradecerles y festejar su esfuerzo. Algunos vieron que no pueden completar todos los pasos ahora, pero también tienen un plan para hacerlos antes del próximo encuentro".
 
 ## Cierre
 ### Evaluación: ¿Cómo nos fue? (20 minutos)
 Los protagonistas evalúan qué tan efectivo fue su equipo para llevar adelante el proyecto.
-1. Colgá el papelógrafo «¿Qué aprendieron?»: «Quiero que piensen qué tan bien trabajó su equipo preparando el proyecto de presentación. Tómense unos 10 minutos para conversar estas preguntas con su grupo y prepárense para compartir lo más importante con todos».
+1. Colgá el papelógrafo "¿Qué aprendieron?": "Quiero que piensen qué tan bien trabajó su equipo preparando el proyecto de presentación. Tómense unos 10 minutos para conversar estas preguntas con su grupo y prepárense para compartir lo más importante con todos".
 2. Tomá las preguntas de a una y que cada equipo responda brevemente antes de pasar a la siguiente.
-3. Cerrá: «Usaron el ciclo del proyecto para hacer un proyecto real. Identificaron qué presentación hacer, planificaron cómo prepararla, hicieron y revisaron para avanzar, y festejamos lo que lograron hasta ahora. También conversaron sobre qué tan bien trabajaron en equipo. ¡Estoy seguro de que esas buenas cualidades de trabajo en equipo van a hacer que la presentación de la próxima vez sea un éxito!».
+3. Cerrá: "Usaron el ciclo del proyecto para hacer un proyecto real. Identificaron qué presentación hacer, planificaron cómo prepararla, hicieron y revisaron para avanzar, y festejamos lo que lograron hasta ahora. También conversaron sobre qué tan bien trabajaron en equipo. ¡Estoy seguro de que esas buenas cualidades de trabajo en equipo van a hacer que la presentación de la próxima vez sea un éxito!".
 
-Los pasos 3 y 4 de «Hacer y revisar» evalúan en parte el primer objetivo; «¿Cómo nos fue?», el primero en parte y el segundo.
+Los pasos 3 y 4 de "Hacer y revisar" evalúan en parte el primer objetivo; "¿Cómo nos fue?", el primero en parte y el segundo.
 
 ### Papelógrafos 1 a 4: Las unidades
 - **Unidad 1: Desarrollo personal.** Identidad y autoestima. Valores positivos. Manejo del estrés y las emociones.
@@ -218,7 +218,7 @@ Los pasos 3 y 4 de «Hacer y revisar» evalúan en parte el primer objetivo; «�
 - **Unidad 4: Trabajo en equipo y liderazgo.** Habilidades de liderazgo. Habilidades de integrante de un grupo. El ciclo del proyecto.
 
 ### Papelógrafo 5: El ciclo del proyecto
-Un círculo con cinco pasos, cada uno con lugar para «Preguntas» y «Acciones»: **Identificar → Planificar → Hacer → Revisar → Celebrar →** (y de nuevo a Identificar).
+Un círculo con cinco pasos, cada uno con lugar para "Preguntas" y "Acciones": **Identificar → Planificar → Hacer → Revisar → Celebrar →** (y de nuevo a Identificar).
 
 ### Papelógrafo 6: ¿Qué aprendieron?
 - ¿Qué habilidades de liderazgo y de trabajo en equipo mostró su equipo?
@@ -257,7 +257,7 @@ Imprimí tres copias por grupo y recortalas. Cada tira tiene:
 ### Para el educador: Resumen de las unidades
 Usá esta lista para prepararte y tener a mano las hojas o los papelógrafos que puedan necesitar como recordatorio.
 - **Unidad 1.** Identidad y autoestima: fortalezas internas y externas, ganar confianza ([Yo y mis Fortalezas](/activities/yo-y-mis-fortalezas/), [Confiar en Uno Mismo](/activities/confiar-en-uno-mismo/)). Valores positivos: valores personales y culturales, visión personal ([Elegir Valores Positivos](/activities/elegir-valores-positivos/)). Manejo del estrés y las emociones: etapas del desarrollo adolescente, técnicas para manejar el estrés, convertir una situación negativa en positiva ([Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/), [Estrés y Emociones](/activities/estres-y-emociones/), [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/)).
-- **Unidad 2.** Comunicación: escuchar, dar y recibir devoluciones, formas de decir «no» ([Escucha Activa](/activities/escucha-activa/), [Comunicación Positiva](/activities/comunicacion-positiva/)). Pensamiento creativo: ampliar una idea, combinar ideas, considerar varias miradas, preguntarse «¿Y si…?», dar vuelta una idea ([Ideas Creativas](/activities/ideas-creativas/), [De lo Negativo a lo Positivo](/activities/de-lo-negativo-a-lo-positivo/)). Toma de decisiones: PENSÁ para decidir mejor; cabeza, corazón, manos y esperanza ([Tomar Decisiones](/activities/tomar-decisiones/)). Resolución de problemas: niveles de acuerdo, usar «Sí, y…» ([Resolver Problemas](/activities/resolver-problemas/), [Mirar el Conflicto](/activities/mirar-el-conflicto/), [Colaboración](/activities/colaboracion/)).
+- **Unidad 2.** Comunicación: escuchar, dar y recibir devoluciones, formas de decir "no" ([Escucha Activa](/activities/escucha-activa/), [Comunicación Positiva](/activities/comunicacion-positiva/)). Pensamiento creativo: ampliar una idea, combinar ideas, considerar varias miradas, preguntarse "¿Y si…?", dar vuelta una idea ([Ideas Creativas](/activities/ideas-creativas/), [De lo Negativo a lo Positivo](/activities/de-lo-negativo-a-lo-positivo/)). Toma de decisiones: PENSÁ para decidir mejor; cabeza, corazón, manos y esperanza ([Tomar Decisiones](/activities/tomar-decisiones/)). Resolución de problemas: niveles de acuerdo, usar "Sí, y…" ([Resolver Problemas](/activities/resolver-problemas/), [Mirar el Conflicto](/activities/mirar-el-conflicto/), [Colaboración](/activities/colaboracion/)).
 - **Unidad 3.** Ponerse metas: de largo y corto plazo, metas SMART ([Ponerse Metas: lo Básico](/activities/metas-lo-basico/), [Metas SMART](/activities/metas-smart/)). Plan de acción: pensar el futuro como si ya hubiera pasado, mapa de ruta para el futuro ([Pasos para la Acción](/activities/pasos-para-la-accion/)). Manejo del tiempo: necesito, tengo que, quiero ([Prioridades y Manejo del Tiempo](/activities/prioridades-y-manejo-del-tiempo/)).
 - **Unidad 4.** Habilidades de liderazgo: cualidades de liderazgo, liderazgo más y menos directo ([¿Qué Es un Líder?](/activities/que-es-un-lider/)). Habilidades de integrante de un grupo: acciones de liderazgo ([Liderazgo en Equipo](/activities/liderazgo-en-equipo/), [Mi Rol de Liderazgo](/activities/mi-rol-de-liderazgo/)). El ciclo del proyecto: identificar, planificar, hacer, revisar, celebrar ([El Ciclo del Proyecto](/activities/el-ciclo-del-proyecto/)).
 

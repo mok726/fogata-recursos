@@ -153,7 +153,7 @@ Una charla de B-P para lobatos sobre el hábito de observar, con varios ejercici
 ## Desarrollo
 **La idea.** Antes de ser un buen rastreador, un scout tiene que aprender a notar cada detalle que le sirva para llegar a su objetivo. Y no solo con los ojos: también con los oídos, la nariz y las manos. Sobre todo, tiene que usar la cabeza para deducir qué significa lo que nota. B-P propone practicarlo todo el día, no solo en la Manada, hasta que observar se vuelva una costumbre.
 
-**Lo que cuenta B-P de chico.** Se fijaba en el número de la placa de cada policía que se cruzaba y recordaba dónde lo había visto, sobre todo los que estaban siempre en la misma esquina dirigiendo el tránsito. Después llevaba a un amigo hasta ahí, y desde lejos, haciéndose visera con la mano, «leía» el número del policía. Cuando pasaban al lado, el amigo creía que tenía una vista maravillosa.
+**Lo que cuenta B-P de chico.** Se fijaba en el número de la placa de cada policía que se cruzaba y recordaba dónde lo había visto, sobre todo los que estaban siempre en la misma esquina dirigiendo el tránsito. Después llevaba a un amigo hasta ahí, y desde lejos, haciéndose visera con la mano, "leía" el número del policía. Cuando pasaban al lado, el amigo creía que tenía una vista maravillosa.
 
 **Ejercicios para practicar:**
 1. **La vidriera de Houdini.** Houdini, el gran mago, hacía muchos trucos recordando de un solo vistazo un montón de objetos chiquitos. Lo aprendió de chico: miraba una vidriera unos segundos, se daba vuelta y les decía a sus amigos todo lo que había. Pruébenlo: cada lobato mira una vidriera (o una mesa con objetos) unos segundos, se da vuelta y dice todo lo que recuerda.

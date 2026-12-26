@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -165,7 +165,7 @@ Las etiquetas traen fechas distintas, y no todas significan lo mismo:
 - **Fecha de vencimiento / Consumir antes de** (*use by*): tiene que ver con la **seguridad**. Pasada esa fecha, el producto no se debe consumir.
 - **Vender antes de** (*sell by*): es para los comercios, para saber hasta cuándo exhibirlo. No quiere decir que después no se pueda comer.
 
-> **Nota para el educador:** en Argentina, por ejemplo, las etiquetas suelen decir «Fecha de vencimiento» o «Consumir antes de» (equivalen al *use by*: después de esa fecha no se consume) y «Consumir preferentemente antes de» (equivale al *best before*: después puede perder calidad, pero no necesariamente es peligroso). Las fechas para comercios (*sell by*) casi no se ven en los envases. Revisá cómo se llaman en tu país.
+> **Nota para el educador:** en Argentina, por ejemplo, las etiquetas suelen decir "Fecha de vencimiento" o "Consumir antes de" (equivalen al *use by*: después de esa fecha no se consume) y "Consumir preferentemente antes de" (equivale al *best before*: después puede perder calidad, pero no necesariamente es peligroso). Las fechas para comercios (*sell by*) casi no se ven en los envases. Revisá cómo se llaman en tu país.
 
 ## Desarrollo
 1. Revisá las etiquetas de los alimentos de la heladera y la alacena. ¿Están claras? ¿Se entienden?

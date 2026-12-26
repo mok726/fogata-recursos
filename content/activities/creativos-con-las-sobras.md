@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========

@@ -80,7 +80,7 @@ license:
   name: "© Editorial CEPE – Sin autorización todavía"
   url: "https://www.editorialcepe.es/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Confiar en uno mismo: programa de autoestima», de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el libro \"Confiar en uno mismo: programa de autoestima\", de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Editorial CEPE y las autoras (Haeussler y Milicic): autorización pendiente de solicitar (borrador de mail preparado el 10/11/2026)."
   status: "permiso-pendiente"
@@ -91,7 +91,7 @@ attributions:
     role: "autoras de la actividad original"
     year: 1996
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -148,10 +148,10 @@ rama_rovers:
 # Equivocarse Es de Humanos
 
 ## Resumen
-Un juego para reconocer que todos nos equivocamos y aprender a cambiar de actitud cuando hace falta. En la publicación se llama «Es una errata pensar que no meto la pata».
+Un juego para reconocer que todos nos equivocamos y aprender a cambiar de actitud cuando hace falta. En la publicación se llama "Es una errata pensar que no meto la pata".
 
 ## Desarrollo
-1. Enséñenles dos o tres trabalenguas divertidos. La publicación propone algunos (están en el texto original, al pie); también sirven los clásicos, como «Tres tristes tigres tragaban trigo en un trigal» o «Pablito clavó un clavito».
+1. Enséñenles dos o tres trabalenguas divertidos. La publicación propone algunos (están en el texto original, al pie); también sirven los clásicos, como "Tres tristes tigres tragaban trigo en un trigal" o "Pablito clavó un clavito".
 2. Hagan una ronda en la que todos los dicen a distintas velocidades: primero muy despacio, después un poco más rápido y al final lo más rápido que puedan.
 
 > **Nota para el educador:** seguro se van a equivocar mucho. Aprovechen para mostrar que equivocarse es normal, no es grave y hasta puede ser gracioso. Cuiden que nadie se burle del que se traba.

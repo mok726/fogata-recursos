@@ -5,8 +5,8 @@ duration: "3 h"
 duration_detail: "3 horas (140 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-suenos-de-libertad/"
-description: "Cine-debate con «Sueños de libertad» (en España, «Cadena perpetua») para ponerse en el lugar de quien perdió la libertad."
-summary: "Ver «Sueños de libertad» y charlar sobre perder la libertad y la esperanza."
+description: "Cine-debate con \"Sueños de libertad\" (en España, \"Cadena perpetua\") para ponerse en el lugar de quien perdió la libertad."
+summary: "Ver \"Sueños de libertad\" y charlar sobre perder la libertad y la esperanza."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «Sueños de libertad (The Shawshank Redemption, 1994; en España, «Cadena perpetua»)» (cada Grupo la consigue por su cuenta)
+  - "La película \"Sueños de libertad (The Shawshank Redemption, 1994; en España, 'Cadena perpetua')\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Guía de observación para cada protagonista
   - Hojas y lápices
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -148,7 +148,7 @@ rama_rovers:
 ## Resumen
 Andy Dufresne, un banquero joven, es condenado injustamente a cadena perpetua por el asesinato de su esposa. En la cárcel se hace amigo de Red, un preso muy respetado, descubre la corrupción del lugar y termina trabajando como contador del director. Sirve para ponerse en el lugar de quien perdió la libertad.
 
-> **Película:** «Sueños de libertad (The Shawshank Redemption, 1994; en España, «Cadena perpetua»)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
+> **Película:** "Sueños de libertad (The Shawshank Redemption, 1994; en España, 'Cadena perpetua')". Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
 ## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.

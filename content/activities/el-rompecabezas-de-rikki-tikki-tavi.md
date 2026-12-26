@@ -8,9 +8,9 @@ summary: "Cada pieza del rompecabezas de Rikki junta las cualidades que la seise
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Rikki-tikki-tavi», área Afectividad, p. 105. Idea original: UEB-Paraná, Brasil. Redacción: Patricia Dupont"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Rikki-tikki-tavi\", área Afectividad, p. 105. Idea original: UEB-Paraná, Brasil. Redacción: Patricia Dupont"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "amistad"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -131,7 +131,7 @@ Rikki-tikki-tavi, la mangosta valiente de *El libro de las tierras vírgenes*, a
 ## Desarrollo
 1. Motivá la actividad y aclará dudas. Cada seisena se junta por separado y el dirigente da a cada uno una pieza del Rikki de su seisena.
 2. Cada uno escribe su nombre arriba de su pieza y se la pasa al compañero de la derecha.
-3. Quien la recibe escribe una cualidad que cree que tiene el «dueño» de la pieza y la pasa a su derecha, que escribe otra. Así hasta que la pieza vuelve a su dueño.
+3. Quien la recibe escribe una cualidad que cree que tiene el "dueño" de la pieza y la pasa a su derecha, que escribe otra. Así hasta que la pieza vuelve a su dueño.
 4. Con su pieza de vuelta, cada uno: lee en voz alta las cualidades que le escribieron, cuenta qué le pareció, agrega una cualidad que cree que tiene y apoya su pieza en el pliego donde cree que va en la figura de Rikki.
 5. Cuando está todo armado, se pegan las piezas.
 
@@ -144,11 +144,11 @@ Los dirigentes acompañan una charla sobre cómo nos ven los demás y cómo nos 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Rikki-tikki-tavi». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Rikki-tikki-tavi". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Rikki-tikki-tavi» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Rikki-tikki-tavi" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **RIKKI-TIKKI-TAVI**
 

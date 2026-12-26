@@ -176,7 +176,7 @@ Explicá a tu grupo que van a hacer un pequeño experimento que les permitirá v
 5. Colocá la tapa de la olla sobre la olla. Cuando el vapor de agua entre en contacto con la tapa, que está más fría que la olla, se forman gotas de agua. Esto es condensación.
 
 ### Parte III - Reflexión
-Has visto el agua cambiar de sólido a líquido, a gas y de vuelta a líquido.
+Viste el agua cambiar de sólido a líquido, a gas y de vuelta a líquido.
 
 ## Cierre
 - ¿Cuál es tu estado favorito del agua? ¿Por qué?

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -144,11 +144,11 @@ rama_rovers:
 Un juego de puntería entre dos patrullas: cada blanco que cae deja afuera a un jugador del equipo contrario.
 
 ## Desarrollo
-En el original se llama *Shoot Out* («tiroteo»), porque los blancos hacen de los jugadores del otro equipo.
+En el original se llama *Shoot Out* ("tiroteo"), porque los blancos hacen de los jugadores del otro equipo.
 
 1. **Se arman los blancos.** Cada patrulla para en el suelo, en fila, tantas botellas o ladrillos como jugadores tenga la patrulla contraria. Cada blanco representa a un jugador del otro equipo. Hoy conviene usar botellas de plástico o latas en vez de botellas de vidrio.
 2. **Se forman las patrullas.** Las dos patrullas se ponen en fila, una al lado de la otra, a unos 20 metros de los blancos.
-3. **Se tira.** Cuando el árbitro dice «¡Fuego!», todos tiran piedritas (o pelotitas) contra los blancos del otro equipo.
+3. **Se tira.** Cuando el árbitro dice "¡Fuego!", todos tiran piedritas (o pelotitas) contra los blancos del otro equipo.
 4. **Cuando cae un blanco,** el árbitro le indica al jugador que ese blanco representa que se siente: quedó eliminado y ya no tira.
 5. **El juego sigue** hasta que todos los jugadores de una patrulla quedan eliminados, si hay suficientes piedras.
 

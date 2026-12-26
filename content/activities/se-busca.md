@@ -4,8 +4,8 @@ title: "Se Busca"
 duration: "45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/se-busca/"
-description: "Dos equipos escriben un cartel de «Se busca» con lo mejor de un compañero del otro equipo. Al leerlo, el otro equipo adivina de quién se trata."
-summary: "Carteles de «Se busca» con lo mejor de cada uno."
+description: "Dos equipos escriben un cartel de \"Se busca\" con lo mejor de un compañero del otro equipo. Al leerlo, el otro equipo adivina de quién se trata."
+summary: "Carteles de \"Se busca\" con lo mejor de cada uno."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -81,7 +81,7 @@ license:
   name: "© Editorial CEPE – Sin autorización todavía"
   url: "https://www.editorialcepe.es/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Confiar en uno mismo: programa de autoestima», de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el libro \"Confiar en uno mismo: programa de autoestima\", de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Editorial CEPE y las autoras (Haeussler y Milicic): autorización pendiente de solicitar (borrador de mail preparado el 10/11/2026)."
   status: "permiso-pendiente"
@@ -92,7 +92,7 @@ attributions:
     role: "autoras de la actividad original"
     year: 1996
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -153,13 +153,13 @@ Un juego para pensar en uno mismo, valorar las propias habilidades y reconocer l
 
 ## Desarrollo
 1. El dirigente divide al grupo en dos y le asigna a cada protagonista un compañero del otro equipo.
-2. Cada equipo describe a sus «buscados» por sus características más positivas. Uno anota lo que dicen los demás.
+2. Cada equipo describe a sus "buscados" por sus características más positivas. Uno anota lo que dicen los demás.
 3. El dirigente revisa las descripciones, suma cosas buenas y borra cualquier cosa que descalifique.
 4. Se leen al otro equipo, que adivina de quién se trata. Por ejemplo:
 
    *Se busca una persona que se ríe mucho, tiene el pelo negro, es buena en matemáticas y es valiente. ¿Quién es?*
 
-Se puede hacer en varias reuniones, hasta que todos (o casi todos) hayan sido «buscados».
+Se puede hacer en varias reuniones, hasta que todos (o casi todos) hayan sido "buscados".
 
 ## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Participaron?

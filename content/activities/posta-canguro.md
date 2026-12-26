@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -137,7 +137,7 @@ rama_rovers:
 Una carrera de postas en la que se salta como un canguro por encima de las piernas de los compañeros.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Cada equipo se sienta en el piso en una fila, uno detrás del otro, con las piernas estiradas hacia adelante y unos 60 cm de distancia entre jugador y jugador.
 2. A la señal, el primero de cada equipo se para y salta con los pies juntos por encima de las piernas de todos sus compañeros, hasta el final de la fila. Después vuelve corriendo por afuera hasta su lugar y se sienta.
@@ -161,7 +161,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 Teams in line sitting on floor with legs straight out in front of them, players about 2 feet apart. First player of each team jumps with feet together over the legs of his team and then runs round the back of his team to his place. As soon as he sits down the next player hops down the row, runs to the other end, and hops over the first players legs to his place, and so on. First team to finish wins. Players should either jump or hop or alternate players do different things.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, «Kangaroo Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, "Kangaroo Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

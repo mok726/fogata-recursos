@@ -9,9 +9,9 @@ summary: "Concurso de presentaciones con datos curiosos de tres países."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Datos curiosos challenge»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Datos curiosos challenge\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -137,17 +137,17 @@ Hagan un concurso de datos curiosos de tres países elegidos. Inviten a otro gru
 Cuando sepan qué equipo ganó, discutan entre todos cuál será el premio. Y repasen: ¿algún dato les cambió la idea que tenían de un país?
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Encuentro», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Encuentro", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Datos curiosos challenge». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Datos curiosos challenge". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Datos curiosos challenge» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Datos curiosos challenge" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 3 DATOS
 

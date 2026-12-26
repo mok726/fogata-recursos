@@ -8,9 +8,9 @@ summary: "Qué heredamos de nuestra familia y qué nos hace únicos: una charla 
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «De tal palo tal astilla», área Afectividad, p. 133. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"De tal palo tal astilla\", área Afectividad, p. 133. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -52,7 +52,7 @@ tags:
   - "reflexion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -141,15 +141,15 @@ En un momento tranquilo e íntimo al atardecer de un campamento, cada integrante
 Invitá a cada uno a charlar el tema con su familia al volver. Esa charla es parte central de la actividad: la familia puede descubrirse en sus hijos y ver que pueden mirarlos con espíritu crítico sin dejar de quererlos. Reunite después con los coordinadores de equipo para compartir impresiones. En una reunión posterior, quien quiera cuenta cómo le fue, y se evalúa la actividad.
 
 ## Notas para el educador
-- El original habla de «línea paterna» y «línea materna». Hoy las familias son muy diversas: monoparentales, ensambladas, adoptivas, con abuelos o tíos a cargo, con dos papás o dos mamás. Que cada uno arme sus columnas con las personas que lo criaron, y estate atento a quien tiene una historia de pérdida o conflicto familiar.
+- El original habla de "línea paterna" y "línea materna". Hoy las familias son muy diversas: monoparentales, ensambladas, adoptivas, con abuelos o tíos a cargo, con dos papás o dos mamás. Que cada uno arme sus columnas con las personas que lo criaron, y estate atento a quien tiene una historia de pérdida o conflicto familiar.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «De tal palo tal astilla». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "De tal palo tal astilla". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «De tal palo tal astilla» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "De tal palo tal astilla" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **DE TAL PALO TAL ASTILLA**
 

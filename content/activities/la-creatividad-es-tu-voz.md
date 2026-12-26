@@ -8,7 +8,7 @@ summary: "Una obra creativa con uno mismo como protagonista del cambio por el am
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Creativity is your voice»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Creativity is your voice\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Creativity is your voice"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 # La Creatividad Es tu Voz
 
 ## Resumen
-**Rachel Carson** era una gran escritora de naturaleza. Ahora les toca a ustedes usar su creatividad para generar un impacto. Es una actividad de la etapa «Actuar».
+**Rachel Carson** era una gran escritora de naturaleza. Ahora les toca a ustedes usar su creatividad para generar un impacto. Es una actividad de la etapa "Actuar".
 
 ## Objetivos
 - Expresarse de forma creativa para mostrar que las chicas y los jóvenes pueden ser agentes de cambio por un futuro más amigable con el ambiente.
@@ -143,17 +143,17 @@ rama_rovers:
 - Aprovechen para comprometerse a construir un futuro mejor y más amigable con el ambiente.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - El original propone también vender las obras; si lo hacen, que sea con un fin solidario acordado por el grupo.
 
 ## Texto original completo de la actividad
 
-Actividad «Creativity is your voice» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Creativity is your voice" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Creativity is your voice In this activity, learners will express themselves in a creative way to demonstrate how girls can be changemakers and act for a more environmentally friendly future. Mins Preparation & Materials Creative materials of your choice Middle years Like Rachel Carson, you can write a story, or you can create a song, paint a picture or write a play. Younger years As a group, decide what you could do with your creations to mobilise other people to take action with you. You could create an exhibit or a show for people in the community, you could sell your creations, post them online, etc. Take this as an opportunity to take a pledge that you will be creating a better, more environmentally-friendly, future. Use your creative skills to demonstrate how you feel about the environment and climate change. Once you have created your creative piece, share it with others if you feel comfortable doing so. Rachel was a talented nature writer. It’s time for you to use your creativity to make an impact! Tell a story of what the world is like now, what needs to change for a sustainable future and what role girls and young women can play in that future. Include yourself in the piece, showing how you are the changemaker in your story and how you can have a role in
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Creativity is your voice». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Creativity is your voice". London: WAGGGS.

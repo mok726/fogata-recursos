@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ Un juego de rastreo: hay que reconocer, entre varias personas, a la que dejó un
 
 ## Desarrollo
 1. Se busca un terreno blando, con tierra, arena o barro, donde las pisadas queden marcadas.
-2. Se le pide a una persona que los scouts no conozcan (el «ladrón») que camine por ahí y deje sus huellas, sin que los scouts lo vean.
+2. Se le pide a una persona que los scouts no conozcan (el "ladrón") que camine por ahí y deje sus huellas, sin que los scouts lo vean.
 3. Los scouts estudian bien esas huellas: el tamaño, la forma de la suela, el largo del paso, para poder reconocerlas después.
 4. Después, el ladrón se mezcla con otras ocho o diez personas. Una por una, todas caminan por el terreno a la vista de los chicos, dejando sus huellas. Cada una tiene un número según el orden en que pasa.
 5. Por turno, cada scout se acerca al árbitro y le dice en secreto el número de la persona que, según él, dejó la huella original.

@@ -74,7 +74,7 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
-  - title: "Set de actividades Personas y Vida Sana: «Prepara una infusión» (referencia alternativa)"
+  - title: "Set de actividades Personas y Vida Sana: \"Prepara una infusión\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2020
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -184,12 +184,12 @@ Experimentá creando bebidas saludables bajas en azúcar usando hierbas, raíces
 ## Cierre
 - ¿Qué hierbas utilizaste y para qué sirven?
 - ¿Qué combinaciones te gustaron más?
-- ¿Qué compromiso adquieres para consumir menos bebidas azucaradas?
+- ¿Qué compromiso asumís para consumir menos bebidas azucaradas?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Prepara una infusión», en «Set de actividades Personas y Vida Sana» (2020); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Prepara una infusión", en "Set de actividades Personas y Vida Sana" (2020); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

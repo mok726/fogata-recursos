@@ -9,7 +9,7 @@ summary: "Nueve postas para pensar qué importa en la vida, armando un dodecaedr
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Parcours introspectif_Conseil d'unité_Fiche 1» (Adultes)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Parcours introspectif_Conseil d'unité_Fiche 1\" (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/recorrido-introspectivo.jpg"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/977-parcours_introspectif_conseil_unite_fiche_1"
-    caption: "Ficha original: «Parcours introspectif_Conseil d'unité_Fiche 1» – Adultes (Les Scouts, en francés)"
+    caption: "Ficha original: \"Parcours introspectif_Conseil d'unité_Fiche 1\" – Adultes (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -137,7 +137,7 @@ Cada uno recibe su molde de dodecaedro, que lo va a acompañar en toda la activi
 - **Posta 1. Lo que importa para mí:** ubicar las prioridades de la propia vida en una escala.
 - **Posta 2. El cóctel de la felicidad:** elegir tres frases, tres ingredientes clave, para preparar el propio cóctel de la felicidad.
 - **Posta 3. Pedí un deseo:** con una varita mágica, hacer desaparecer un concepto del mundo.
-- **Posta 4A. Cuestionario:** completar un cuestionario que se usa en la posta «Libertad».
+- **Posta 4A. Cuestionario:** completar un cuestionario que se usa en la posta "Libertad".
 - **Posta 4B. Libertad:** reflexionar, solo y en trío, sobre la libertad, a partir de experiencias, fragmentos de artículos y el cuestionario anterior.
 - **Posta 5A. Un mundo mejor:** identificar un valor esencial para crear un mundo mejor y señalar momentos en que los valores scouts orientaron las propias decisiones.
 - **Posta 5B. ¡Feliz año nuevo!:** a partir del valor elegido en la 5A, tomar una buena resolución de acción.
@@ -162,9 +162,9 @@ Los faroles voladores con llama son un riesgo serio de incendio y están prohibi
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes: «Parcours introspectif_Conseil d'unité_Fiche 1»
+### Adultes: "Parcours introspectif_Conseil d'unité_Fiche 1"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/977-parcours_introspectif_conseil_unite_fiche_1>
 
@@ -196,7 +196,7 @@ Choisir trois phrases, trois ingrédients-clés pour réaliser son cocktail du b
 
 - Poste 4A : Questionnaire
 
-Compléter un questionnaire qui servira au poste « Liberté »
+Compléter un questionnaire qui servira au poste "Liberté"
 
 (Annexe 1.4.)
 

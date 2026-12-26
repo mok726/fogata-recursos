@@ -165,7 +165,7 @@ Asegurá contenedores separados para reciclaje en tu casa y escuela, y hacé let
 - ¿Qué aprendiste?
 
 ## Notas para el educador
-- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #04 «Fighting resource waste», propone armar el sistema de separación para el local scout: una biblioteca vieja con cajas de colores para vidrio, metal, papel, cartón, pilas, plástico blando y plástico duro; símbolos claros en cada caja; ubicarlo en un lugar central, y poner cajas extra donde hacen falta (papel junto a la impresora, plástico en la cocina). Suma ideas: juntar celulares viejos para reciclar, hacer compost, visitar la planta de reciclaje y acordar quién saca la basura.
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #04 "Fighting resource waste", propone armar el sistema de separación para el local scout: una biblioteca vieja con cajas de colores para vidrio, metal, papel, cartón, pilas, plástico blando y plástico duro; símbolos claros en cada caja; ubicarlo en un lugar central, y poner cajas extra donde hacen falta (papel junto a la impresora, plástico en la cocina). Suma ideas: juntar celulares viejos para reciclar, hacer compost, visitar la planta de reciclaje y acordar quién saca la basura.
 
 ---
 ## Texto original completo de la actividad

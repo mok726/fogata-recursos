@@ -5,7 +5,7 @@ duration: "2 reuniones"
 duration_detail: "Una reunión para armar y sembrar, y otra dos semanas después para observar"
 layout: "layouts/activity.njk"
 permalink: "/activities/deforestando/"
-description: "En una pecera, la comunidad arma una ladera de tierra, siembra lentejas en una mitad y, cuando creció el «bosque», hace llover: la mitad sin plantas se lava y la otra aguanta."
+description: "En una pecera, la comunidad arma una ladera de tierra, siembra lentejas en una mitad y, cuando creció el \"bosque\", hace llover: la mitad sin plantas se lava y la otra aguanta."
 summary: "Un experimento para ver cómo las plantas frenan la erosión."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ Una actividad vivencial: los caminantes arman una parcela de tierra en pendiente
 
 ## Desarrollo
 1. **La parcela.** En el fondo de la pecera pongan tierra un poco apisonada. Encima, piedritas, tierra gruesa y tierra fina, formando una ladera de 20 a 30 grados desde un extremo hasta pasar un poco la mitad. Con un plástico duro, dividan la pecera a lo largo en dos mitades. Para que no se encharque, pongan una buena base de tierra que absorba.
-2. **El bosque.** Siembren lentejas u otra semilla rápida en **una sola** mitad. Esperen unas dos semanas hasta tener un «bosque» tupido.
+2. **El bosque.** Siembren lentejas u otra semilla rápida en **una sola** mitad. Esperen unas dos semanas hasta tener un "bosque" tupido.
 3. **La lluvia.** Hagan llover igual sobre las dos mitades. Al pie de la ladera, un plástico blanco ayuda a ver la tierra que arrastra el agua. Las plantas sostienen el suelo; la mitad pelada lo pierde.
 4. **El debate.** Conversen sobre el uso de la madera, la deforestación, los incendios intencionales y los aludes de barro. En la Argentina, por ejemplo, el desmonte en el norte del país y su relación con las inundaciones.
 

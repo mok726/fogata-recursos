@@ -168,7 +168,7 @@ La Hora del Planeta es un evento mundial de concientización sobre el cambio cli
 3. Prepará actividades sin electricidad.
 
 ## Desarrollo
-1. Únete al evento de la Hora del Planeta en tu comunidad.
+1. Sumate al evento de la Hora del Planeta en tu comunidad.
 2. Si elegís planificar tu propio evento, podés elegir el día que se celebra la Hora del Planeta o un día que vos elijas.
 3. Participá en actividades sin electricidad durante una hora.
 

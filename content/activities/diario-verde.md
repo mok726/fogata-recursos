@@ -155,8 +155,8 @@ Comenzá un diario para registrar todos tus esfuerzos por una vida más amigable
 4. **Revisión** (10 min): Revisá tu progreso regularmente.
 
 ## Cierre
-- ¿Qué esfuerzos has registrado?
-- ¿Qué has logrado?
+- ¿Qué esfuerzos registraste?
+- ¿Qué lograste?
 - ¿Cómo te sentís al llevar un diario verde?
 
 ---

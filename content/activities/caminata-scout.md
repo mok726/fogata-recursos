@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -90,7 +90,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -153,7 +153,7 @@ rama_rovers:
 # Orden de Marcha y Paso Scout
 
 ## Resumen
-Consejos prácticos para salir de caminata con la patrulla: cómo marchar por el camino, cómo usar el «paso scout» para cansarse menos y qué conviene llevar.
+Consejos prácticos para salir de caminata con la patrulla: cómo marchar por el camino, cómo usar el "paso scout" para cansarse menos y qué conviene llevar.
 
 ## Preparación
 1. Elegí un recorrido corto y seguro. El manual recomienda no planificar demasiada distancia para el tiempo disponible, y para la Manada conviene ir por senderos o veredas.
@@ -172,7 +172,7 @@ Consejos prácticos para salir de caminata con la patrulla: cómo marchar por el
 4. Sirve sobre todo a la vuelta, cuando ya están cansadas: hace que el camino parezca más corto.
 
 **Otros consejos del original:**
-1. Empezar despacio y llevar el ritmo de la más lenta del grupo: «despacio y tranquilo se llega lejos».
+1. Empezar despacio y llevar el ritmo de la más lenta del grupo: "despacio y tranquilo se llega lejos".
 2. Practicar la respiración profunda: inspirar durante cinco pasos, retener el aire contando cinco y soltarlo contando otros cinco.
 3. En las subidas, pasos cortos. En las bajadas, no correr: después duelen las piernas.
 4. La comida se reparte entre todas, y cada una la lleva en la mochila, en la espalda, para tener las manos libres. Es un error salir con los brazos cargados.

@@ -8,7 +8,7 @@ summary: "Caramelos, estudios de caso y un debate sobre la desigualdad."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les inégalités dans le monde» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les inégalités dans le monde\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/las-desigualdades-en-el-mundo-caminantes.jpg"
@@ -24,7 +24,7 @@ momento: "día o noche"
 materials:
   - "Una cantidad par de caramelos (por ejemplo, 20)"
   - "Estudios de caso sobre desigualdad (anexo de Les Scouts, basado en Oxfam)"
-  - "Un objeto que haga de «micrófono»"
+  - "Un objeto que haga de \"micrófono\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/922-inegalites_dans_monde"
-    caption: "Ficha original: «Les inégalités dans le monde» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les inégalités dans le monde\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, se basa en «À égalité», una herramienta pedagógica de Oxfam sobre las desigualdades extremas; los estudios de caso de Oxfam no se reproducen."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, se basa en \"À égalité\", una herramienta pedagógica de Oxfam sobre las desigualdades extremas; los estudios de caso de Oxfam no se reproducen."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -124,7 +124,7 @@ rama_rovers:
 # Las Desigualdades en el Mundo (Caminantes)
 
 ## Resumen
-Reflexión y debate sobre las desigualdades en el mundo. Un reparto de caramelos muestra cuánto concentran los más ricos; después, en grupos, los caminantes analizan casos reales de desigualdad y debaten tres afirmaciones polémicas, con reglas claras de moderación. Al final, piensan qué pueden hacer. Es la ficha 6 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes), hecha a partir de la herramienta «À égalité» de Oxfam.
+Reflexión y debate sobre las desigualdades en el mundo. Un reparto de caramelos muestra cuánto concentran los más ricos; después, en grupos, los caminantes analizan casos reales de desigualdad y debaten tres afirmaciones polémicas, con reglas claras de moderación. Al final, piensan qué pueden hacer. Es la ficha 6 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes), hecha a partir de la herramienta "À égalité" de Oxfam.
 
 ## Objetivos
 - Reflexionar y debatir sobre las desigualdades en el mundo y sus causas.
@@ -146,7 +146,7 @@ Reflexión y debate sobre las desigualdades en el mundo. Un reparto de caramelos
    - Los ricos son ricos porque trabajaron duro para lograrlo.
    - Las medidas para reducir las desigualdades frenan el crecimiento económico.
 
-   **Regla del debate:** la mejor forma de conocer la opinión de todos es dejar hablar a quien quiera. Los moderadores pasan el «micrófono» por turnos y cuidan el equilibrio. Nadie interrumpe ni habla más fuerte que el otro; quien quiere hablar levanta la mano y espera el micrófono.
+   **Regla del debate:** la mejor forma de conocer la opinión de todos es dejar hablar a quien quiera. Los moderadores pasan el "micrófono" por turnos y cuidan el equilibrio. Nadie interrumpe ni habla más fuerte que el otro; quien quiere hablar levanta la mano y espera el micrófono.
 
    **Para el moderador:** no tomar el rol de participante ni de relator; no intervenir, salvo para reavivar el debate cuando decae; hablar solo para explicar, aclarar o subrayar algo; no dar su opinión ni juzgar la de los demás; controlar el tiempo (10 minutos por afirmación). Les Scouts trae en un anexo información sobre cada afirmación para el dirigente.
 
@@ -156,13 +156,13 @@ Reflexión y debate sobre las desigualdades en el mundo. Un reparto de caramelos
 ## Notas para el educador
 - **Las cifras:** son las que usa la ficha original (alrededor de 2016–2020). Busquen datos actualizados (por ejemplo, en los informes anuales de Oxfam sobre la desigualdad); el orden de magnitud no cambió mucho.
 - **Anexos:** los estudios de caso y la información sobre las afirmaciones están en los anexos de la ficha original (en francés, en la página de Les Scouts), basados en material de Oxfam.
-- **Para actuar:** los chicos no pueden hacer mucho para cambiar esta situación por sí solos, pero sí algunas acciones; el grupo, reunido en consejo, elige las más oportunas según sus posibilidades. La ficha original sugiere apoyar organizaciones internacionales (Oxfam, Amnistía Internacional, UNICEF, o la campaña belga 11.11.11 del CNCD) o locales, como la «Operación Arco Iris» que Les Scouts apoya cada año: una colecta de alimentos no perecederos (latas, harina, arroz, fideos, galletitas, chocolate, bebidas) que llega a más de 200 organizaciones y unos 15.000 chicos de familias con pocos recursos, para que esas organizaciones ahorren en comida y puedan gastar en recreación durante las vacaciones. En su país seguro hay campañas parecidas: un banco de alimentos, una colecta para colonias de vacaciones, una organización del barrio.
+- **Para actuar:** los chicos no pueden hacer mucho para cambiar esta situación por sí solos, pero sí algunas acciones; el grupo, reunido en consejo, elige las más oportunas según sus posibilidades. La ficha original sugiere apoyar organizaciones internacionales (Oxfam, Amnistía Internacional, UNICEF, o la campaña belga 11.11.11 del CNCD) o locales, como la "Operación Arco Iris" que Les Scouts apoya cada año: una colecta de alimentos no perecederos (latas, harina, arroz, fideos, galletitas, chocolate, bebidas) que llega a más de 200 organizaciones y unos 15.000 chicos de familias con pocos recursos, para que esas organizaciones ahorren en comida y puedan gastar en recreación durante las vacaciones. En su país seguro hay campañas parecidas: un banco de alimentos, una colecta para colonias de vacaciones, una organización del barrio.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Les inégalités dans le monde»
+### Pionniers: "Les inégalités dans le monde"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/922-inegalites_dans_monde>
 
@@ -216,7 +216,7 @@ Annonce le sujet aux participants et prévois environ 10 minutes de débat par a
 
 Règle du débat :
 
-Le meilleur moyen de connaître les avis de chacun, c'est de laisser parler tous ceux qui ont envie de s'exprimer. A cet effet, le « micro » sera donné à chacun tour à tour, par les modérateurs, qui veilleront à l'équilibre des débats. Il est demandé à chacun de ne pas couper la parole de ceux qui sont en train de s’exprimer ou de chercher à parler plus fort qu’eux. Celui qui veut s’exprimer, lève la main et attend que les modérateurs lui donnent le « micro » pour parler.
+Le meilleur moyen de connaître les avis de chacun, c'est de laisser parler tous ceux qui ont envie de s'exprimer. A cet effet, le "micro" sera donné à chacun tour à tour, par les modérateurs, qui veilleront à l'équilibre des débats. Il est demandé à chacun de ne pas couper la parole de ceux qui sont en train de s’exprimer ou de chercher à parler plus fort qu’eux. Celui qui veut s’exprimer, lève la main et attend que les modérateurs lui donnent le "micro" pour parler.
 
 Instructions pour le modérateur :
 
@@ -254,7 +254,7 @@ Au-delà des tonnes de nourriture récoltées, l’opération Arc-en-Ciel est su
 
 Infos pour l’animateur
 
-Pour réaliser une activité spécifiquement sur l’action de service, consulte la Fiche 6 « C’est gratuit ma p’tite dame ».
+Pour réaliser une activité spécifiquement sur l’action de service, consulte la Fiche 6 "C’est gratuit ma p’tite dame".
 
 - Matériel
 - Un nombre pair de bonbons (ex : 20).
@@ -268,4 +268,4 @@ Pour réaliser une activité spécifiquement sur l’action de service, consulte
 - Créée le : 12/06/2020
 - Mise à jour le : 05/10/2022
 - Auteur : Les Scouts
-- Source : Cette fiche a été réalisée à partir d’un outil pédagogique proposé par Oxfam « A égalité – Outil d’animation sur l’importance de mettre fin aux inégalités extrêmes dans le monde ».
+- Source : Cette fiche a été réalisée à partir d’un outil pédagogique proposé par Oxfam "A égalité – Outil d’animation sur l’importance de mettre fin aux inégalités extrêmes dans le monde".

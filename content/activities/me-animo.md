@@ -9,7 +9,7 @@ summary: "Juegos para confiar en los demás."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Je me lance!» (Baladins); «Je me lance !» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Je me lance!\" (Baladins); \"Je me lance !\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/me-animo.jpg"
@@ -52,10 +52,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/900-je_me_lance_baladins_fiche_4"
-    caption: "Ficha original: «Je me lance!» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Je me lance!\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/933-je_me_lance_"
-    caption: "Ficha original: «Je me lance !» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Je me lance !\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -74,7 +74,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -143,7 +143,7 @@ Elijan los juegos según la rama:
 
 **El trompo (todas).** Grupos de seis: cinco forman un pentágono, hombro con hombro, y el sexto se para en el centro, pies juntos, brazos cruzados sobre el pecho, cuerpo bien derecho y ojos cerrados. Despacito, los demás lo empujan suavemente hacia todos lados, sin dejarlo caer. Cada dirigente acompaña de cerca a un grupo.
 
-**El trampolín humano (Manada).** Dos filas enfrentadas y en zigzag. Cada uno cruza los brazos y da la mano firmemente a las dos personas que tiene enfrente. Algunos, sin zapatillas para no lastimar a nadie, se tiran sobre este trampolín humano; los dirigentes los reciben del otro lado. Cuidá que la fuerza esté bien repartida en la cadena: alternen a los más fuertes con los menos fuertes. En Manada, justo antes de que alguien se tire, todos juntos pueden cantar o gritar la máxima de Thuu: «Más allá de las apariencias, merecés mi confianza».
+**El trampolín humano (Manada).** Dos filas enfrentadas y en zigzag. Cada uno cruza los brazos y da la mano firmemente a las dos personas que tiene enfrente. Algunos, sin zapatillas para no lastimar a nadie, se tiran sobre este trampolín humano; los dirigentes los reciben del otro lado. Cuidá que la fuerza esté bien repartida en la cadena: alternen a los más fuertes con los menos fuertes. En Manada, justo antes de que alguien se tire, todos juntos pueden cantar o gritar la máxima de Thuu: "Más allá de las apariencias, merecés mi confianza".
 
 **La caída (Manada).** En parejas. Uno, brazos cruzados, ojos cerrados y pies juntos, se deja caer hacia atrás. El otro, detrás, acompaña el movimiento sin tocarlo y lo ataja suavemente, ni muy rápido ni muy tarde. Que las parejas sean de contextura y peso parecidos, para que nadie tenga que atajar a alguien que no puede sostener.
 
@@ -159,7 +159,7 @@ En grupos chicos:
 - Para ustedes, ¿qué es la confianza?
 
 ## Cierre
-**Alguien de confianza (15 min).** Cada uno piensa en alguien del grupo en quien confía de verdad: «Cerrá los ojos y pensá fuerte en esa persona. ¿Cuánto confiás en ella? ¿Le contarías un secreto? ¿Le prestarías algo que querés mucho, como tu juego preferido o tu peluche? ¿Qué hace que confíes en ella? ¿Cómo es con vos? ¿Qué hace?». En grupo, cuentan por qué confían en esa persona, sin decir nombres.
+**Alguien de confianza (15 min).** Cada uno piensa en alguien del grupo en quien confía de verdad: "Cerrá los ojos y pensá fuerte en esa persona. ¿Cuánto confiás en ella? ¿Le contarías un secreto? ¿Le prestarías algo que querés mucho, como tu juego preferido o tu peluche? ¿Qué hace que confíes en ella? ¿Cómo es con vos? ¿Qué hace?". En grupo, cuentan por qué confían en esa persona, sin decir nombres.
 
 ## Seguridad
 - En cada juego, cuiden la seguridad: no se trata solo de confianza, sino de la capacidad real de atajar y sostener a otro.
@@ -172,9 +172,9 @@ En grupos chicos:
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Je me lance!»
+### Baladins: "Je me lance!"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/900-je_me_lance_baladins_fiche_4>
 
@@ -243,7 +243,7 @@ En groupe, les participants partagent les raisons pour lesquelles ils ont confia
 - Mise à jour le : 28/08/2020
 - Auteur : Les Scouts
 
-### Louveteaux: «Je me lance !»
+### Louveteaux: "Je me lance !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/933-je_me_lance_>
 
@@ -251,7 +251,7 @@ A l’aide de petits jeux, développer un sentiment de confiance dans la relatio
 
 - Maitre-mot de Thuu
 
-« Au-delà des apparences, tu mérites ma confiance ».
+"Au-delà des apparences, tu mérites ma confiance".
 
 Étape 1 Tester la confiance (35 min)
 
@@ -266,7 +266,7 @@ Quelques participants, après avoir enlevé leurs chaussures pour éviter de ble
 
 Maître-mot de Thuu
 
-Tu peux faire un lien avec le maître-mot de Thuu. Juste avant qu’un enfant se lance dans les bras des autres participants, tous ensemble, chantez, criez : « Au-delà des apparences, tu mérites ma confiance ».
+Tu peux faire un lien avec le maître-mot de Thuu. Juste avant qu’un enfant se lance dans les bras des autres participants, tous ensemble, chantez, criez : "Au-delà des apparences, tu mérites ma confiance".
 
 La toupie (Annexe 4.2)
 
@@ -282,7 +282,7 @@ Attention à la sécurité des enfants : demande aux enfants de se rassembler se
 
 Étape 2 L’ultime jeu (5 min)
 
-Les participants se repositionnent comme pour le jeu du « jump ». Cette fois-ci, ils tendent leurs bras horizontalement. Tour à tour, ils vont courir à travers ce mur de bras, chaque participant levant les bras juste devant celui qui court.
+Les participants se repositionnent comme pour le jeu du "jump". Cette fois-ci, ils tendent leurs bras horizontalement. Tour à tour, ils vont courir à travers ce mur de bras, chaque participant levant les bras juste devant celui qui court.
 
 Dès qu’un participant a traversé la ola, il se place au bout de la file.
 

@@ -8,7 +8,7 @@ summary: "Gestos gratuitos en notas, un bingo de los ODS y una acción de servic
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «C'est cadeau» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"C'est cadeau\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/es-un-regalo-scouts.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/914-est_cadeau"
-    caption: "Ficha original: «C'est cadeau» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"C'est cadeau\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -135,7 +135,7 @@ Tomar conciencia de los gestos gratuitos y pensar en ellos. Cada scout anota el 
    Cada uno, por turno, pega la nota en la columna que le parece. Al terminar, concluyan juntos que hasta los gestos más simples importan: todos pueden hacer una acción gratuita, sea para un desconocido o para alguien cercano, preparada o espontánea. ¡Lo importante es hacerla y vivirla!
 3. **Los Objetivos de Desarrollo Sostenible.** Una acción de servicio a veces surge espontáneamente ante una urgencia, pero lo ideal es elegirla y construirla de forma más pensada, en grupo si se puede. Siempre tiene que ser útil, consciente y sostenida en el tiempo. En 2015, los líderes del mundo adoptaron 17 ODS: un llamado mundial a actuar para terminar con la pobreza, proteger el planeta y lograr que todos los seres humanos vivan iguales, en paz y prosperidad, sin dejar a nadie atrás. Para alcanzarlos, todos estamos invitados a hacer acciones de servicio.
 4. **El bingo de los ODS.** Equipos de 3 o 4, cada uno con una grilla de 20 casillas (los 17 ODS y tres comodines). Leé al azar una acción concreta que hace avanzar los ODS y anotá en un papel, solo para vos, el número de ODS que le corresponde. Cada equipo marca en su grilla el ODS que relaciona con esa acción. Cuando todos marcaron, anunciá el ODS y los equipos se corrigen si hace falta. Seguí con otra acción. Los comodines van en la casilla que quieran. Gana el primer equipo que completa una línea, horizontal o vertical. Para jugar varias rondas, cambian de color de lapicera en cada una.
-5. **En busca de una acción de servicio.** Inspirándose o no en el bingo, cada equipo acuerda dos acciones de servicio que quiere hacer con el grupo para que el mundo sea mejor. Después, todos juntos, se presentan las ideas de a una y se mide su popularidad con el «aplausómetro»; si no alcanza, voten. Si solo se pueden hacer en grupos chicos, elijan varias.
+5. **En busca de una acción de servicio.** Inspirándose o no en el bingo, cada equipo acuerda dos acciones de servicio que quiere hacer con el grupo para que el mundo sea mejor. Después, todos juntos, se presentan las ideas de a una y se mide su popularidad con el "aplausómetro"; si no alcanza, voten. Si solo se pueden hacer en grupos chicos, elijan varias.
 
    Algunas ideas: juntar tapitas para una organización, preparar una actividad scout con los chicos del barrio, sumarse a una maratón de cartas de Amnistía Internacional, tocar el timbre a los vecinos para ofrecerles una ayuda…
 
@@ -148,9 +148,9 @@ Acompañá a los scouts a llevar adelante su acción de servicio.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «C'est cadeau»
+### Éclaireurs: "C'est cadeau"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/914-est_cadeau>
 

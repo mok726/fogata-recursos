@@ -163,7 +163,7 @@ Una charla de B-P para los lobatos sobre cómo evitar los incendios de campo y c
 1. Todo scout se asegura de que su fuego de cocina quede bien apagado antes de irse: le echa agua a las cenizas calientes hasta que no quede ni una chispa que pueda prender el pasto. En verano es muy peligroso, porque una vez que empieza un incendio de pastizal, nadie sabe dónde va a terminar.
 2. Antes de prender un fogón, los scouts con experiencia limpian el pasto alrededor del lugar, para que el fuego no se pueda extender.
 3. Cuando terminan de cocinar, desarman el fuego, lo pisan todo y le echan agua a las cenizas que todavía humean.
-4. Los incendios de campo y de bosque nunca los empiezan los verdaderos scouts, sino los «pies tiernos» (los novatos) tontos y descuidados.
+4. Los incendios de campo y de bosque nunca los empiezan los verdaderos scouts, sino los "pies tiernos" (los novatos) tontos y descuidados.
 5. Un incendio de campo avanza rapidísimo: en pocos minutos es demasiado grande para que una persona lo pare, y quema cultivos, bosques, animales, casas y hasta pueblos enteros.
 6. Por eso el que sabe de vida al aire libre tiene el cuidado como costumbre: aun cuando quema yuyos en el fondo de una casa, primero saca todo lo que se pueda prender, y al terminar pisa hasta la última chispa.
 7. La tierra o la arena muchas veces sirven tanto como el agua para apagar un fuego.

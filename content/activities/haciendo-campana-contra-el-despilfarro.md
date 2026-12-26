@@ -167,7 +167,7 @@ Después de investigar el desperdicio, los grupos piensan acciones concretas par
 - ¿Qué acciones concretas nos comprometemos a hacer para no desperdiciar comida?
 
 ## Notas para el educador
-- La actividad se conecta con «Desperdicio de alimentos» y «Despilfarro casero», cuyos resultados le sirven de punto de partida.
+- La actividad se conecta con "Desperdicio de alimentos" y "Despilfarro casero", cuyos resultados le sirven de punto de partida.
 
 
 ## Texto original completo de la actividad
@@ -229,6 +229,6 @@ Desperdicio de alimentos: este punto es clave, ya que los consumidores desperdic
 #### Haciendo Campaña 2
 
 ---
-**Fuente:** *Haciendo campaña 1*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Haciendo campaña 1*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

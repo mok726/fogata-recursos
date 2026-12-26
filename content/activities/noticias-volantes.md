@@ -16,8 +16,8 @@ source:
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
-Origin: "Manos Unidas, en «Repensar el mundo» de ASDE - Scouts de España"
-version: "1.02"
+Origin: "Manos Unidas, en \"Repensar el mundo\" de ASDE - Scouts de España"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -32,7 +32,7 @@ materials:
   - Diarios o noticias seleccionadas
   - Rotafolio o papel madera
   - Fibras
-  - Un ejemplar del relato «Un pequeño país», de Natalie Kuperman
+  - "Un ejemplar del relato \"Un pequeño país\", de Natalie Kuperman"
 tools: []
 responsible:
   - Docente o Scouter
@@ -85,7 +85,7 @@ license:
   name: "© Manos Unidas – Publicación autorizada por Manos Unidas"
   url: "https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos"
   image: ""
-  note: "Actividad tomada de «Repensar el mundo. Educación para la Paz y el Desarrollo» (ASDE - Scouts de España, 2003), que indica como fuente los materiales educativos de Manos Unidas (Secundaria, Ciencias Sociales). Manos Unidas autorizó el uso de su material educativo. El relato «Un pequeño país», de Natalie Kuperman, no forma parte de ese permiso: se cita, no se copia."
+  note: "Actividad tomada de \"Repensar el mundo. Educación para la Paz y el Desarrollo\" (ASDE - Scouts de España, 2003), que indica como fuente los materiales educativos de Manos Unidas (Secundaria, Ciencias Sociales). Manos Unidas autorizó el uso de su material educativo. El relato \"Un pequeño país\", de Natalie Kuperman, no forma parte de ese permiso: se cita, no se copia."
   allowed: "Manos Unidas (18/11/2026). ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0)."
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2003
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Repensar el mundo. Educación para la Paz y el Desarrollo»"
+    role: "adaptación y edición en \"Repensar el mundo. Educación para la Paz y el Desarrollo\""
     year: 2003
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -183,7 +183,7 @@ A través de la lectura de un relato, y tomando como referencia las noticias de 
 ## Materiales
 Un planisferio, diarios, rotafolios y fotocopias del texto para todos los participantes.
 
-> **Sobre el texto:** el relato «Un pequeño país», de Natalie Kuperman, no es de Manos Unidas ni de ASDE y tiene derechos de autor, así que acá no lo copiamos. Está en el PDF de [Repensar el mundo (ASDE, 2003)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf), con las señales (1), (2) y (3) que usa el desarrollo. Si no lo conseguís, podés contar con tus palabras la idea: un país chiquito en el centro del mundo, donde viven juntas personas muy distintas sin odio, que no sabe que existen otros países hasta que un viento enorme le trae los diarios del mundo, llenos de guerras.
+> **Sobre el texto:** el relato "Un pequeño país", de Natalie Kuperman, no es de Manos Unidas ni de ASDE y tiene derechos de autor, así que acá no lo copiamos. Está en el PDF de [Repensar el mundo (ASDE, 2003)](https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/13444/repensar_el_mundo2003_cmp.pdf), con las señales (1), (2) y (3) que usa el desarrollo. Si no lo conseguís, podés contar con tus palabras la idea: un país chiquito en el centro del mundo, donde viven juntas personas muy distintas sin odio, que no sabe que existen otros países hasta que un viento enorme le trae los diarios del mundo, llenos de guerras.
 
 > **Nota de actualización:** la ficha es de 2003. Sus datos, campañas y sitios web pueden haber cambiado. Buscá información reciente en fuentes confiables antes de la actividad.
 
@@ -194,7 +194,7 @@ Unos días antes, los dirigentes van seleccionando noticias de los diarios sobre
 
 ## Desarrollo
 1. Explicales a los chicos que van a conocer la historia de un territorio desconocido para ellos. Preguntá: ¿se imaginan algún territorio desconocido para todos? ¿Dónde podría estar? Dejá que den su opinión.
-2. Empezá la lectura del relato «Un pequeño país» hasta la señal (1) indicada en el texto.
+2. Empezá la lectura del relato "Un pequeño país" hasta la señal (1) indicada en el texto.
 3. Presentales algunos diarios, o noticias ya seleccionadas, y pediles que elijan las que creen que más pudieron sorprender a los habitantes del pequeño país (pueden elegir una cada uno, o varias si trabajan por patrullas).
 4. Seguí la lectura hasta la señal (2).
 5. Pediles que lean con atención cada noticia y la expongan al resto de la unidad:
@@ -358,7 +358,7 @@ grupo?, ¿se pueden mejorar o modificar?.
 
 Adaptado de Materiales educativos de Manos Unidas. Secundaria. Ciencias Sociales.
 
-*[El relato «Un pequeño país», de Natalie Kuperman, se omite: no está cubierto por el permiso de Manos Unidas. Está en el PDF de ASDE.]*
+*[El relato "Un pequeño país", de Natalie Kuperman, se omite: no está cubierto por el permiso de Manos Unidas. Está en el PDF de ASDE.]*
 
 ---
 **Citación requerida:**

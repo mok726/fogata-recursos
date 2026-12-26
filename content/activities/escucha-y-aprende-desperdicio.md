@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -148,7 +148,7 @@ translation_notice:
 # Escuchá y Aprendé
 
 ## Resumen
-Inviten a una persona experta en pérdidas y desperdicio de alimentos de su zona a hablar con la escuela o el grupo. Dejen tiempo para preguntas y conversación. ¿Qué desafíos hay en su país? ¿Qué ideas tiene para enfrentarlos? Si se puede, terminen con un refrigerio hecho con sobras y alimentos «feos», con tarjetas que expliquen cómo se hizo cada cosa.
+Inviten a una persona experta en pérdidas y desperdicio de alimentos de su zona a hablar con la escuela o el grupo. Dejen tiempo para preguntas y conversación. ¿Qué desafíos hay en su país? ¿Qué ideas tiene para enfrentarlos? Si se puede, terminen con un refrigerio hecho con sobras y alimentos "feos", con tarjetas que expliquen cómo se hizo cada cosa.
 
 ## Desarrollo
 1. Busquen el sinodal: alguien de un banco de alimentos, una cooperativa, el INTA, la universidad, un municipio o un comedor.

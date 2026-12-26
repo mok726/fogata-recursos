@@ -2,12 +2,12 @@
 title: "Cómo Preparar Juegos Nocturnos"
 summary: "Consejos de un recopilador de juegos nocturnos: la luna, el terreno visto de día, la historia del juego, cómo explicarlo y las cinco señales que no pueden faltar."
 category: guia
-origin: "Introducción de la Hoja de Campo N.º 1: Juegos Nocturnos (2.ª recopilación), de Juan Manuel «Gaviota Graciosa» Lourenço, 1997"
+origin: "Introducción de la Hoja de Campo N.º 1: Juegos Nocturnos (2.ª recopilación), de Juan Manuel \"Gaviota Graciosa\" Lourenço, 1997"
 region: "Argentina"
 age: "Para dirigentes y educadores"
-educator_note: "<p>Es la introducción del folleto de juegos nocturnos de Lourenço, que el autor presenta como un «extracto recopilado y adaptado de material bibliográfico diverso». Se reproduce tal como lo publicó, ordenado en el orden de lectura (en el folleto está repartido entre las páginas de juegos) y con tildes y signos corregidos.</p><p>Los juegos del folleto están en la sección H «Juegos Nocturnos» de la colección Juegos Scouts Clásicos.</p>"
+educator_note: "<p>Es la introducción del folleto de juegos nocturnos de Lourenço, que el autor presenta como un \"extracto recopilado y adaptado de material bibliográfico diverso\". Se reproduce tal como lo publicó, ordenado en el orden de lectura (en el folleto está repartido entre las páginas de juegos) y con tildes y signos corregidos.</p><p>Los juegos del folleto están en la sección H \"Juegos Nocturnos\" de la colección Juegos Scouts Clásicos.</p>"
 source:
-  author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
   title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997)"
   year: 1997
   url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
@@ -47,11 +47,11 @@ Pasar la noche tendido bajo un arbusto sin saber qué hacer y sin que nadie lo r
 
 El argumento o historia que utilices como estímulo puede darle vida o hacerlo fracasar. Si es muy larga o complicada, nadie la entenderá y fracasará la atención; pero si no existe argumento no tendrá sabor de aventura. En todo caso, ese argumento deberá tener pizcas de ser posible-real, tanto en lo referente a las consignas escritas como a las acciones de juego.
 
-Por ejemplo: «Es muy útil que alguien sepa que es el Gran Rescatador de las Montañas Amigas, y que guarda los secretos milenarios de mil tribus esperando a la Nueva Aldea para contárselos...», pero es un poquito más útil que primero sepa «qué tiene que hacer... si debe correr, esconderse, gritar, buscar o esperar, en dónde, a quién...».
+Por ejemplo: "Es muy útil que alguien sepa que es el Gran Rescatador de las Montañas Amigas, y que guarda los secretos milenarios de mil tribus esperando a la Nueva Aldea para contárselos...", pero es un poquito más útil que primero sepa "qué tiene que hacer... si debe correr, esconderse, gritar, buscar o esperar, en dónde, a quién...".
 
 Muchas veces, antes de comenzar, solíamos olvidarnos de preparar adecuadamente las consignas importantes para el desarrollo del juego, y una vez largado, resultaba sumamente pesado para todos tener que parar, reunirnos y re-explicar las normas omitidas en la explicación inicial.
 
-Te recomiendo explicar el juego, y todas sus consignas, reuniendo estas tres variables de «clima» que me parece sirven también para otras cosas:
+Te recomiendo explicar el juego, y todas sus consignas, reuniendo estas tres variables de "clima" que me parece sirven también para otras cosas:
 
 - en el lugar apropiado,
 - a las personas indicadas, y
@@ -61,12 +61,12 @@ Te recomiendo explicar el juego, y todas sus consignas, reuniendo estas tres var
 
 Algunas cuantas experiencias en juegos nocturnos también confirman que es bueno establecer siempre, sea cual fuere tu juego, las siguientes consignas y señales que ayudan, inclusive, a cubrir aspectos de seguridad:
 
-1. Señal de «Falta tanto tiempo para iniciar el juego».
-2. Señal de «Comenzó el juego».
-3. Señal de «Final del juego: nos reunimos en...».
-4. Señal de «Pausa: paramos de jugar, nos reunimos todos en...».
-5. Señal de «Falta tanto tiempo para finalizar el juego».
+1. Señal de "Falta tanto tiempo para iniciar el juego".
+2. Señal de "Comenzó el juego".
+3. Señal de "Final del juego: nos reunimos en...".
+4. Señal de "Pausa: paramos de jugar, nos reunimos todos en...".
+5. Señal de "Falta tanto tiempo para finalizar el juego".
 
 ---
 
-*Recopilación parcial efectuada por «Gaviota Graciosa», Prof. Juan Manuel Lourenço, para el Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997.*
+*Recopilación parcial efectuada por "Gaviota Graciosa", Prof. Juan Manuel Lourenço, para el Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997.*

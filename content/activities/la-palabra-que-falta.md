@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,8 +140,8 @@ rama_rovers:
 Un juego de palabras: hay que completar frases.
 
 ## Desarrollo
-1. El que dirige lee frases a las que les falta una palabra. Por ejemplo: «El scout se lastimó el pie y se fue…».
-2. Cada jugador escribe una palabra que entre en el hueco, o varias: «sonriendo», «silbando», «rengueando», «al botiquín».
+1. El que dirige lee frases a las que les falta una palabra. Por ejemplo: "El scout se lastimó el pie y se fue…".
+2. Cada jugador escribe una palabra que entre en el hueco, o varias: "sonriendo", "silbando", "rengueando", "al botiquín".
 
 **Cómo se gana:** cada palabra que tenga sentido vale un punto. Gana el que tiene más.
 
@@ -158,7 +158,7 @@ Un juego de palabras: hay que completar frases.
 Leader reads out a series of sentences, each with a word missing. Players write down a word that will fit in the blank, or even several alternative words. E.g. “The Scout hurt his foot and ......” Smiled, whistled, limped, died, etc. etc.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 100, «Missing Words». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 100, "Missing Words". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

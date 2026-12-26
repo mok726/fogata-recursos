@@ -72,9 +72,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Lesiones de la cabeza. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Lesiones de la cabeza. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Lesiones_de_la_cabeza"
-  - title: "Idea de base: «Be an emergency aider: head injuries» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: head injuries\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-head-injuries/"
 
 # ========== LICENCIA ==========
@@ -151,10 +151,10 @@ En juegos, caídas o deportes, los golpes en la cabeza son comunes. La mayoría 
 - Entender por qué después de un golpe fuerte no se sigue jugando.
 
 ## Qué hacer en el momento
-1. Si la persona **no responde**, seguí la evaluación inicial (ver «Primero, Mirar») y llamá al 107. Si pudo haber golpe en el cuello, no la muevas.
+1. Si la persona **no responde**, seguí la evaluación inicial (ver "Primero, Mirar") y llamá al 107. Si pudo haber golpe en el cuello, no la muevas.
 2. Si responde, que se siente o se acueste y **descanse**.
 3. Poné **frío** en el golpe (hielo envuelto en un trapo, nunca directo sobre la piel), unos 10 minutos.
-4. Si hay una herida que sangra, apretá con una gasa (ver «Apretá Fuerte»).
+4. Si hay una herida que sangra, apretá con una gasa (ver "Apretá Fuerte").
 5. **No sigue jugando ese día**, aunque diga que está bien.
 6. Avisá a la familia.
 
@@ -172,8 +172,8 @@ Si aparece alguna, **llamá al 107 o andá a la guardia**:
 
 ## Desarrollo
 1. El instructor cuenta qué hacer y las señales de alarma.
-2. **Tarjetas de alarma.** En equipos, separan tarjetas con síntomas en «normal después de un golpe» (un chichón, un poco de dolor) y «señal de alarma».
-3. **Escenas.** Un choque de cabezas en un juego, una caída de un árbol, un pelotazo. Practican qué preguntar («¿Dónde estamos? ¿Qué pasó?») y qué hacer.
+2. **Tarjetas de alarma.** En equipos, separan tarjetas con síntomas en "normal después de un golpe" (un chichón, un poco de dolor) y "señal de alarma".
+3. **Escenas.** Un choque de cabezas en un juego, una caída de un árbol, un pelotazo. Practican qué preguntar ("¿Dónde estamos? ¿Qué pasó?") y qué hacer.
 4. Arman entre todos una tarjeta de señales de alarma para el botiquín.
 
 ## Cierre

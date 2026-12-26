@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Repensar el mundo. Educación para la Paz y el Desarrollo» de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Repensar el mundo. Educación para la Paz y el Desarrollo\" de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -362,7 +362,7 @@ Adaptación de actividad Participa-Acción del Grupo de
 Educación para el Desarrollo de ASDE - Exploradores de
 Castilla y León.
 
-*[Se omite el Anexo I: es un artículo de Alfredo Ramos y Pepo Rubio publicado en «El Viejo Topo» (febrero de 2003), con derechos de autor. Ver la ficha original en el PDF de ASDE.]*
+*[Se omite el Anexo I: es un artículo de Alfredo Ramos y Pepo Rubio publicado en "El Viejo Topo" (febrero de 2003), con derechos de autor. Ver la ficha original en el PDF de ASDE.]*
 
 ---
 **Citación requerida:**

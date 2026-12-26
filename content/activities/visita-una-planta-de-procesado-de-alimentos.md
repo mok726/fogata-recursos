@@ -184,7 +184,7 @@ Visitá una granja o planta de procesado de alimentos para aprender sobre la pro
 ## Cierre
 - ¿Qué alimentos se producen en tu zona?
 - ¿Qué nutrientes contienen?
-- ¿Qué compromiso adquieres para valorar la producción local?
+- ¿Qué compromiso asumís para valorar la producción local?
 
 ---
 ## Texto original completo de la actividad

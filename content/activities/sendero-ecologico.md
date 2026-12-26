@@ -9,9 +9,9 @@ summary: "Diseñar, construir, señalizar y guiar un sendero interpretativo en u
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Sendero ecológico», área Proyectos, p. 37. Idea original: Central de Coordinación REME, a partir de ideas del Equipo REME de Costa Rica y de Rodrigo Iturra, Equipo REME de Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Sendero ecológico\", área Proyectos, p. 37. Idea original: Central de Coordinación REME, a partir de ideas del Equipo REME de Costa Rica y de Rodrigo Iturra, Equipo REME de Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "carteleria"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -156,7 +156,7 @@ Cuatro **actividades centrales**:
 - **Prevención de incendios:** casi todos los incendios forestales los causan personas. Un grupo puede capacitarse y hacer de promotor de conductas seguras, incluso con talleres a lo largo del año.
 - **Pionerismo:** torres y refugios de observación, plataformas de vigilancia, puentes, pasarelas, portales.
 - **Observación de aves:** observatorios en el sendero, con apoyo de asociaciones ornitológicas.
-- **Juegos y talleres de educación ambiental** para los visitantes o para escuelas (inventar animales mezclando partes, origami, adivinar animales, juegos de tablero con las especies del sendero): el sendero como «aula verde».
+- **Juegos y talleres de educación ambiental** para los visitantes o para escuelas (inventar animales mezclando partes, origami, adivinar animales, juegos de tablero con las especies del sendero): el sendero como "aula verde".
 - **Fotografía y video** de especies en su hábitat, para un diaporama, una muestra o un documental.
 
 ## Cierre
@@ -172,11 +172,11 @@ Evaluación del proyecto con la organización socia y entrega formal del sendero
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Sendero ecológico». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Sendero ecológico". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Sendero ecológico» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Sendero ecológico" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 SENDERO ECOLÓGICO
 

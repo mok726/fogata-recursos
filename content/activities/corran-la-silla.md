@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -141,7 +141,7 @@ Un juego de ronda con asientos: todos se van corriendo de lugar mientras uno tra
 ## Desarrollo
 1. Se arma una ronda grande de asientos: sillas, bancos, troncos, cajones, lo que haya, aunque sean de distintas alturas.
 2. Cada jugador se sienta en un asiento, menos uno, que se para en el centro. Así queda siempre un asiento vacío.
-3. Los jugadores sentados tienen que ir corriéndose al asiento de al lado apenas queda libre, siempre en el mismo sentido. Así el asiento vacío va «viajando» por la ronda.
+3. Los jugadores sentados tienen que ir corriéndose al asiento de al lado apenas queda libre, siempre en el mismo sentido. Así el asiento vacío va "viajando" por la ronda.
 4. El del centro trata de sentarse en el asiento vacío antes de que lo ocupe alguno de la ronda.
 5. Cuando lo logra, el jugador que se quedó sin lugar (el que tenía que ocupar ese asiento y no llegó) pasa al centro, y el juego sigue.
 
@@ -161,7 +161,7 @@ Un juego de ronda con asientos: todos se van corriendo de lugar mientras uno tra
 Players seated round a large circle of seats of various heights, one player in the centre and one vacant seat. Players move round the circle to occupy the next seat as it falls vacant. Player in centre tries to occupy the vacant seat first. When he succeeds the player ousted takes his place.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 12, «Pass Along the Car». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 12, "Pass Along the Car". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/auditoria-de-plastico-en-casa.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.02"
+version: "1.03"
 permiso_opcional:
   - wagggs
 
@@ -85,7 +85,7 @@ references:
   - title: "Single use plastic in our lives (actividad similar, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
@@ -193,8 +193,8 @@ Durante una semana, separa los plásticos en las bolsas etiquetadas: Reutilizar,
 ### Parte II
 Evaluá tus hábitos con el plástico. Creá una serie de dibujos o un infográfico respondiendo:
 
-1. ¿Qué plásticos de un solo uso usás más? ¿Cuántos has usado en los últimos dos meses?
-2. ¿Cuáles usás casi nunca? ¿Cuántos has usado en los últimos dos meses?
+1. ¿Qué plásticos de un solo uso usás más? ¿Cuántos usaste en los últimos dos meses?
+2. ¿Cuáles usás casi nunca? ¿Cuántos usaste en los últimos dos meses?
 
 > **Nota para el educador:** el original pregunta por "los últimos dos meses", aunque la auditoría dura una semana. Pueden responder con una estimación o usar directamente los datos de la semana registrada.
 3. ¿Cuántas bolsas de plástico tiraste a la basura en una semana?
@@ -208,7 +208,7 @@ Evaluá tus hábitos con el plástico. Creá una serie de dibujos o un infográf
 Compartan sus hallazgos con el grupo. ¿Cuáles fueron los plásticos de un solo uso más comunes? ¿Qué artículos se reutilizaron más y cuáles se reciclaron o tiraron más?
 
 ### Parte IV
-Cada miembro del grupo se compromete a eliminar un plástico de un solo uso durante 21 días. Después de 21 días, ve si podés seguir sin usar ese artículo.
+Cada miembro del grupo se compromete a eliminar un plástico de un solo uso durante 21 días. Después de 21 días, fijate si podés seguir sin usar ese artículo.
 
 ## Cierre
 1. ¿Qué fue lo que más te sorprendió de tu consumo de plásticos?

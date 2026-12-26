@@ -25,7 +25,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Música y parlante"
-  - "Cuatro afiches con «Sesión 1» a «Sesión 4»"
+  - "Cuatro afiches con \"Sesión 1\" a \"Sesión 4\""
   - "Tarjetas de acciones inspiradoras escondidas por el salón (en la ficha)"
   - "Afiche y marcadores"
   - "Notas adhesivas"
@@ -71,7 +71,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -136,12 +136,12 @@ Construyamos un mundo sin estándares de belleza, donde todos se sientan libres 
 ## Preparación
 - Recordá que traigan el diario con el desafío para casa hecho.
 - Elegí una canción alegre.
-- Escribí «Sesión 1», «Sesión 2», «Sesión 3» y «Sesión 4» arriba de cuatro afiches y pegalos por el salón.
+- Escribí "Sesión 1", "Sesión 2", "Sesión 3" y "Sesión 4" arriba de cuatro afiches y pegalos por el salón.
 - Copiá y recortá las tarjetas de acciones inspiradoras (abajo) y escondelas por el salón. Cada uno tiene que tener un plan de proyecto en su diario.
 
 ## Desarrollo
 ### Calentamiento (10 min)
-1. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta «¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?».
+1. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta "¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?".
 2. Con música, todos bailan por el salón. Cuando frenás, cada uno busca una pareja y le cuenta su promesa del desafío para casa y cómo le fue. Repitan dos veces.
 3. Compartí el mensaje clave de esta sesión (ver Resumen).
 
@@ -153,7 +153,7 @@ Construyamos un mundo sin estándares de belleza, donde todos se sientan libres 
    - **Sesión 3:** Hana y sus amigos estaban atrapados en la trampa de la comparación, y les recordamos que lo importante es quiénes somos, no cómo nos vemos.
    - **Sesión 4:** frenamos las burlas con nuestros consejos y hablamos de lo que hace un gran Aliado.
 3. Formen dos rondas, una adentro de la otra, mirándose. Pediles que imaginen qué pasaría si todos los chicos que conocen (¡o del mundo!) entendieran que es imposible alcanzar los estándares de belleza y se sintieran seguros con su aspecto todos los días. Con la pareja de enfrente charlan: ¿qué significaría para todos los chicos del mundo? ¿Qué les dirían sobre los estándares de belleza?
-4. Juntos alrededor de un afiche, escriben los mensajes que charlaron. Por ejemplo: «No hay una sola forma de ser lindo: ¡sé vos!», «La gente te quiere por quién sos, no por tu aspecto», «Todos merecemos disfrutar sin sentirnos mal», «Fijate en las cosas increíbles que puede hacer tu cuerpo, no en cómo se ve».
+4. Juntos alrededor de un afiche, escriben los mensajes que charlaron. Por ejemplo: "No hay una sola forma de ser lindo: ¡sé vos!", "La gente te quiere por quién sos, no por tu aspecto", "Todos merecemos disfrutar sin sentirnos mal", "Fijate en las cosas increíbles que puede hacer tu cuerpo, no en cómo se ve".
 
 ### Actividad 2: Planificar el cambio (15 min)
 1. Tienen 30 segundos para encontrar todas las tarjetas de acciones inspiradoras escondidas. Las pegan en un afiche y arman una **lista de acciones**. ¡Mostrá que son ejemplos reales de grupos guías y scouts del mundo!
@@ -165,16 +165,16 @@ Construyamos un mundo sin estándares de belleza, donde todos se sientan libres 
    - la fecha.
 
 **Tarjetas de acciones inspiradoras**
-- **Hablar del tema con la familia:** «Los estándares de belleza son las imágenes y mensajes que vemos en todos lados y nos dicen que tenemos que tener cierta figura, tamaño o color. ¡Es imposible y hace muy infeliz a la gente! ¡Decile no a los estándares de belleza!».
-- **Cambiar los comentarios entre amigos:** animar a decir cosas buenas de los demás y frenar las cargadas: «No me importa cómo se ve: soy su amiga porque es buena, generosa y divertida. ¡Mejor hablemos de qué hacemos después de la escuela!».
-- **Hacer elogios que no sean del aspecto:** «Me encanta cómo se te ilumina la cara cuando hablás de…», «Lo que me contaste de… me abrió la cabeza», «Estoy orgulloso de lo fuerte que sos».
+- **Hablar del tema con la familia:** "Los estándares de belleza son las imágenes y mensajes que vemos en todos lados y nos dicen que tenemos que tener cierta figura, tamaño o color. ¡Es imposible y hace muy infeliz a la gente! ¡Decile no a los estándares de belleza!".
+- **Cambiar los comentarios entre amigos:** animar a decir cosas buenas de los demás y frenar las cargadas: "No me importa cómo se ve: soy su amiga porque es buena, generosa y divertida. ¡Mejor hablemos de qué hacemos después de la escuela!".
+- **Hacer elogios que no sean del aspecto:** "Me encanta cómo se te ilumina la cara cuando hablás de…", "Lo que me contaste de… me abrió la cabeza", "Estoy orgulloso de lo fuerte que sos".
 - **Remeras o carteles** para que la gente se entere (un grupo de Brownies de Inglaterra diseñó sus propias remeras).
-- **Hablar en la escuela:** un discurso en un acto: «¡Lo que tenemos adentro es lo más importante, no la apariencia!».
+- **Hablar en la escuela:** un discurso en un acto: "¡Lo que tenemos adentro es lo más importante, no la apariencia!".
 - **Mandarle un mensaje a un amigo** contándole lo dañinos que pueden ser los estándares de belleza y cómo cuidarse.
-- **Escribir y compartir poemas:** «Soy especial / estoy orgullosa de mí / nadie es como yo / me gusto a mí misma…» (Synodia, guía de Malawi).
+- **Escribir y compartir poemas:** "Soy especial / estoy orgullosa de mí / nadie es como yo / me gusto a mí misma…" (Synodia, guía de Malawi).
 - **Pegar mensajes de confianza en los espejos** (por ejemplo, en los baños de la escuela).
 
-*Ejemplo de plan:* «Mi acción para mí: ponerme pantalones cortos cuando haga calor. Mi acción para otros: pegar mensajes positivos en los espejos de los baños de la escuela. Mi mensaje: ¡sos más que tu apariencia! Fecha: ¡mañana!».
+*Ejemplo de plan:* "Mi acción para mí: ponerme pantalones cortos cuando haga calor. Mi acción para otros: pegar mensajes positivos en los espejos de los baños de la escuela. Mi mensaje: ¡sos más que tu apariencia! Fecha: ¡mañana!".
 
 ### Reflexión (15 min)
 1. Felicitá a todos por comprometerse a actuar y sumarse al movimiento mundial por la confianza en la apariencia.
@@ -186,16 +186,16 @@ Construyamos un mundo sin estándares de belleza, donde todos se sientan libres 
 **Celebración y entrega de insignias.** Cuando todos hayan hecho su acción, organicen una celebración: inviten a familias, amigos u otras ramas; preparen una canción o un baile; y elijan un tema, por ejemplo un **desfile** donde cada uno se pone ropa que normalmente no usaría por los estándares de belleza, una **galería** de mensajes de confianza en las paredes o una **lista de canciones** que den ganas de bailar. Si hicieron la encuesta inicial, repítanla para ver cuánto cambiaron.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
 - Si alguien comparte un desafío que le salió mal, destacá lo valiente que fue por intentarlo y ayudalo a pensar otras acciones, como dar el ejemplo y no hablar del aspecto de los demás.
-- Si alguien dice «el mundo está tan lleno de estándares de belleza que es imposible cambiar algo», preguntá qué es lo que más le molesta, y usalo de punto de partida: cada acción, grande o chica, ayuda. Si cada scout y guía que hace Libre de Ser Yo hace una acción, ¡son millones!
+- Si alguien dice "el mundo está tan lleno de estándares de belleza que es imposible cambiar algo", preguntá qué es lo que más le molesta, y usalo de punto de partida: cada acción, grande o chica, ayuda. Si cada scout y guía que hace Libre de Ser Yo hace una acción, ¡son millones!
 - Las insignias de Libre de Ser Yo se piden a la AMGS o a la organización guía o scout nacional.
-- Para quienes terminan y quieren hacer algo más grande, la AMGS tiene otro programa, «Acción por la Confianza en la Imagen».
+- Para quienes terminan y quieren hacer algo más grande, la AMGS tiene otro programa, "Acción por la Confianza en la Imagen".
 - Antes de compartir fotos del grupo en redes, seguí las reglas de tu organización sobre imágenes de menores.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), «Sesión 5: Ver el Cambio / Planificar el Cambio».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), "Sesión 5: Ver el Cambio / Planificar el Cambio".

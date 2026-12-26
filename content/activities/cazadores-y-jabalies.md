@@ -4,12 +4,12 @@ title: "Cazadores y Jabalíes"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cazadores-y-jabalies/"
-description: "Juego nocturno de acecho: los jabalíes tienen que meter sus «huellas» en el campamento de los cazadores, que vigilan junto a una fogata chica y eliminan nombrando el número de la vincha."
+description: "Juego nocturno de acecho: los jabalíes tienen que meter sus \"huellas\" en el campamento de los cazadores, que vigilan junto a una fogata chica y eliminan nombrando el número de la vincha."
 summary: "Meter tus huellas en el campamento sin que te nombren."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -31,7 +31,7 @@ momento: "noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Una vincha con un número o clave grande por jugador"
-  - "Señales de papel o palitos para las «huellas»"
+  - "Señales de papel o palitos para las \"huellas\""
   - "Lo necesario para una fogata chica (o una lámpara)"
 tools: []
 responsible:
@@ -68,7 +68,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -81,7 +81,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -139,34 +139,34 @@ rama_rovers:
 # Cazadores y Jabalíes
 
 ## Resumen
-Juego nocturno de acecho: los jabalíes tienen que meter sus «huellas» en el campamento de los cazadores, que vigilan junto a una fogata chica y eliminan nombrando el número de la vincha.
+Juego nocturno de acecho: los jabalíes tienen que meter sus "huellas" en el campamento de los cazadores, que vigilan junto a una fogata chica y eliminan nombrando el número de la vincha.
 
 ## Preparación
-- Junten el material: una vincha con un número o clave grande por jugador; señales de papel o palitos para las «huellas»; lo necesario para una fogata chica (o una lámpara).
+- Junten el material: una vincha con un número o clave grande por jugador; señales de papel o palitos para las "huellas"; lo necesario para una fogata chica (o una lámpara).
 
 ## Desarrollo
 1. En un lugar despejado se marcan límites precisos. Cada jugador se pone al empezar una vincha con un número o clave secreta, bien visible.
 2. Se dividen en dos bandos. Los **cazadores** están en la entrada de un sector marcado donde se prendió una fogata chica, que hace de campamento. No pueden alejarse de ella más de unos metros acordados.
-3. Tienen que vigilar para que los **jabalíes** no dejen sus «huellas» (señales de papel, palitos autorizados, etc.) en su campamento. Los cazadores no saben cómo son esas señales.
+3. Tienen que vigilar para que los **jabalíes** no dejen sus "huellas" (señales de papel, palitos autorizados, etc.) en su campamento. Los cazadores no saben cómo son esas señales.
 4. Cuando un jabalí es visto y lo nombran (por su número), queda eliminado.
 5. Después se cambian los roles. Gana el equipo que, como jabalíes, logró meter más huellas en el campamento de los cazadores.
 
 ### Variante: Bombardeo
-Se basa en Cazadores y Jabalíes, pero cada bando puede atacar y defender al mismo tiempo. Cada bando tiene su campamento (con límites bien marcados) y tiene que evitar que el enemigo ponga sus «bombas» adentro. Como los dos defienden y atacan, hay que acordar un buen sistema de vidas para jugarlo sin problemas.
+Se basa en Cazadores y Jabalíes, pero cada bando puede atacar y defender al mismo tiempo. Cada bando tiene su campamento (con límites bien marcados) y tiene que evitar que el enemigo ponga sus "bombas" adentro. Como los dos defienden y atacan, hay que acordar un buen sistema de vidas para jugarlo sin problemas.
 
 ## Cierre
 - ¿Cómo se acercaron sin que los vieran? ¿Qué hicieron los cazadores para no dejarse sorprender?
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - La fogata va en un fogón seguro y con un adulto al lado; si no se puede hacer fuego, usen un farol.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -189,6 +189,6 @@ Cada bando posee su campamento (Limitado y señalizado precisamente), y debe evi
 Ambos defienden y atacan por lo que será necesario establecer un adecuado Sistema de Vidas de manera de poder jugarlo saludablemente.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Cazadores & Jabalíes». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Cazadores & Jabalíes". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

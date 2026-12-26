@@ -8,7 +8,7 @@ summary: "Practicar cómo convencer a quien decide, con debates sobre casos digi
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «9b. Comunicación efectiva (Los del medio y los mayores)» (p. 66-68)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"9b. Comunicación efectiva (Los del medio y los mayores)\" (p. 66-68)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -163,12 +163,12 @@ Comunicar bien es clave para la incidencia. Con debates breves sobre casos del m
 En grupos, hagan un video de 1 a 2 minutos sobre su problema que pida un cambio: explicación clara del problema, por qué importa, la meta y los objetivos del proyecto y un llamado a la acción. Muéstrenlo al grupo o publíquenlo como parte de la campaña.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «9b. Comunicación efectiva (Los del medio y los mayores)», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "9b. Comunicación efectiva (Los del medio y los mayores)", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - El caso de la foto falsa puede tocar de cerca a alguien. Si pasa, pausá y acompañá en privado.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «9b. Comunicación efectiva (Los del medio y los mayores)».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "9b. Comunicación efectiva (Los del medio y los mayores)".

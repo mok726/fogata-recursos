@@ -182,7 +182,7 @@ Después de la semana, reunilos y pedí que cada uno cuente un acto de amabilida
 Remarcá que la amabilidad construye buenos vínculos y una comunidad que se apoya.
 
 ## Notas para el educador
-- **Nota para el educador:** en el Movimiento Scout esto se parece mucho a la «buena acción diaria». Podés conectarla con la Ley y la Promesa de tu organización.
+- **Nota para el educador:** en el Movimiento Scout esto se parece mucho a la "buena acción diaria". Podés conectarla con la Ley y la Promesa de tu organización.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ## Texto original completo de la actividad

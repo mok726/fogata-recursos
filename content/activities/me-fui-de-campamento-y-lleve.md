@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,15 +139,15 @@ Un juego de memoria en ronda.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. El primero dice: «Tim el Novato se fue de campamento y llevó…» y nombra un objeto: «una carpa».
-3. El segundo repite la frase completa y agrega otro objeto: «Tim el Novato se fue de campamento y llevó una carpa y una linterna».
+2. El primero dice: "Tim el Novato se fue de campamento y llevó…" y nombra un objeto: "una carpa".
+3. El segundo repite la frase completa y agrega otro objeto: "Tim el Novato se fue de campamento y llevó una carpa y una linterna".
 4. El tercero repite todo y agrega un objeto más, y así sigue la ronda, con la lista cada vez más larga.
 5. El que se olvida un objeto o los dice en otro orden, sale. El que dirige va anotando la lista en un papel para controlar.
 
 **Cómo se gana:** gana el último que queda.
 
 ### Variante: Solo cosas útiles
-Solo valen cosas que de verdad hay que llevar al campamento. Si alguien dice «una heladera», el grupo decide si se acepta.
+Solo valen cosas que de verdad hay que llevar al campamento. Si alguien dice "una heladera", el grupo decide si se acepta.
 
 ### Variante: Con gestos
 Cada cosa se dice con un gesto. Ayuda mucho a recordar.
@@ -168,7 +168,7 @@ Cada cosa se dice con un gesto. Ayuda mucho a recordar.
 Players in circle. One starts by saying “Tenderfoot Tim went to camp and took ...,” mentioning some object. No. 2 repeats No. 1’s statement and adds another object, and so on. Each falls out as he fails to repeat the list. Last in wins; a list should be kept by the leader on paper.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, «Tenderfoot Tim». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, "Tenderfoot Tim". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

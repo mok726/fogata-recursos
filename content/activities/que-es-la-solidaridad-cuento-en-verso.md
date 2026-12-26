@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Las ilustraciones del cuento «¿Qué es la solidaridad?» impresas (en el material original)"
+  - "Las ilustraciones del cuento \"¿Qué es la solidaridad?\" impresas (en el material original)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -152,7 +152,7 @@ rama_rovers:
 Primero se plantean situaciones cotidianas con tres respuestas posibles (ignorar, ayudar, burlarse) para que los protagonistas decidan cómo actuarían. Después se lee un cuento en versos que responde, escena por escena, qué es la solidaridad: apoyar, cuidar, pensar en los demás, escuchar, dar cariño y compartir.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«¿Qué Es la Solidaridad?»](../../material/cuento-que-es-la-solidaridad/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["¿Qué Es la Solidaridad?"](../../material/cuento-que-es-la-solidaridad/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Qué haríamos
 1. En ronda, planteá situaciones y pedí que elijan cómo actuarían:
@@ -164,7 +164,7 @@ Primero se plantean situaciones cotidianas con tres respuestas posibles (ignorar
 2. Dejá que se expresen y planteá en una primera ronda qué sería un comportamiento solidario.
 
 ### Leemos el cuento
-1. Imprimí las ilustraciones y colgalas a la vista. Leé el cuento «¿Qué es la solidaridad?» y repasá cada escena comentando lo que aparece.
+1. Imprimí las ilustraciones y colgalas a la vista. Leé el cuento "¿Qué es la solidaridad?" y repasá cada escena comentando lo que aparece.
 2. Conversen: ¿ayudaron alguna vez a alguien que lo necesitaba? ¿Comparten el material? ¿Cuidan lo de la sala? ¿Ayudan a mantenerla limpia? Si ven llorar a un compañero, ¿le preguntan qué le pasa? ¿Qué nos dice el cuento? ¿Cómo resumirían qué es la solidaridad?
 3. Dejá que se expresen para ver con qué mensaje se quedaron y mantené las ilustraciones colgadas para recordar que hay que ser solidarios.
 
@@ -172,7 +172,7 @@ Primero se plantean situaciones cotidianas con tres respuestas posibles (ignorar
 - ¿Cómo podemos ser solidarios en la sala, en el patio y en casa?
 
 ## Notas para el educador
-- Este cuento forma parte de la «Academia de Superhéroes de Verdad» (actividades de solidaridad), pero se puede usar solo.
+- Este cuento forma parte de la "Academia de Superhéroes de Verdad" (actividades de solidaridad), pero se puede usar solo.
 
 
 ## Texto original completo de la actividad
@@ -240,6 +240,6 @@ Es compartir y disfrutar Ahora ya sabes qué es la SOLIDARIDAD,
 recuerda actuar así para ayudar a los demás.
 
 ---
-**Fuente:** *¿Qué es la solidaridad?*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *¿Qué es la solidaridad?*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

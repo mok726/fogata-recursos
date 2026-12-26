@@ -146,14 +146,14 @@ Un scout conocido por todos es el "escurridizo". Sale a una hora fija desde un p
 ## Desarrollo
 Un juego nocturno por las calles del barrio: un scout disfrazado tiene que llegar a la sede sin que nadie lo reconozca, y el resto de la tropa lo busca.
 
-1. Se elige como «escurridizo» (la presa) a un scout que todos conozcan bien. Antes del juego, se lo presenta a los demás para que lo tengan presente.
+1. Se elige como "escurridizo" (la presa) a un scout que todos conozcan bien. Antes del juego, se lo presenta a los demás para que lo tengan presente.
 2. Se elige un punto de partida a unos 3 km de la sede scout. Conviene que sea un lugar desde donde salgan muchas calles o caminos distintos hacia la sede.
 3. El escurridizo puede disfrazarse como quiera para no levantar sospechas. Puede, por ejemplo, llevar sobre la cabeza una bolsa grande llena de papel o de algo blando, para taparse en parte la cara.
 4. Los demás scouts se reparten por toda la zona por donde probablemente pase, vigilando con cuidado calles, pasajes y callejones. Ningún scout puede acercarse a menos de unos 230 metros del punto de salida ni de la sede.
 5. El escurridizo sale a una hora exacta, por ejemplo a las 7 u 8 de la noche. Tiene que hacer todo el recorrido a pie, sin subirse a colectivos ni a ningún vehículo. Puede ir por la vereda o por el medio de la calle, para esquivar a algún scout que vea.
 6. Si ve que se acerca un scout, puede meterse en un negocio y preguntar el precio de algo hasta que pase el peligro, como haría cualquier ladrón para escaparse.
 7. Los que buscan también pueden esconderse si ven venir al escurridizo de lejos, y aparecer recién cuando está cerca.
-8. Si un scout lo reconoce, tiene que acercarse lo suficiente como para decirle «¡Buenas noches!» de modo que lo oiga bien (o, mejor, tocarlo). Entonces el escurridizo se entrega tranquilo y el que lo atrapó lo lleva a la sede, solo, sin que se sume ningún otro.
+8. Si un scout lo reconoce, tiene que acercarse lo suficiente como para decirle "¡Buenas noches!" de modo que lo oiga bien (o, mejor, tocarlo). Entonces el escurridizo se entrega tranquilo y el que lo atrapó lo lleva a la sede, solo, sin que se sume ningún otro.
 9. Si un scout ve que otro ya persigue al escurridizo, puede ayudar a atraparlo.
 10. Una hora después de la salida, todos vuelven a la sede: para entonces el escurridizo ya tiene que haber llegado o haber sido atrapado.
 
@@ -177,10 +177,10 @@ One Scout, who is well known to the rest, is chosen as the dodger. A spot is sel
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VII (Town Games), juego 3: «Catching the Dodger». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VII (Town Games), juego 3: "Catching the Dodger". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). Se sacó la prohibición de «disfrazarse de mujer», que hoy no tiene sentido.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). Se sacó la prohibición de "disfrazarse de mujer", que hoy no tiene sentido.
 
 ---

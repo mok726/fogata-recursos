@@ -4,7 +4,7 @@ title: "El Cuento del Té"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-cuento-del-te/"
-description: "Con una taza de té en la mano, la comunidad conversa sobre un cuento sufí: los que discuten qué es el té sin probarlo y el sabio que dice «el que prueba, conoce»."
+description: "Con una taza de té en la mano, la comunidad conversa sobre un cuento sufí: los que discuten qué es el té sin probarlo y el sabio que dice \"el que prueba, conoce\"."
 summary: "Una ronda de té para hablar de prejuicios y de la experiencia propia."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El «Cuento del té», de Idries Shah (ver nota)
+  - "El \"Cuento del té\", de Idries Shah (ver nota)"
   - Té, agua caliente y tazas
   - Almohadones y velas (opcional)
 tools: []
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -136,9 +136,9 @@ rama_rovers:
 # El Cuento del Té
 
 ## Resumen
-Un cuento de la tradición sufí: fuera de China nadie conoce el té y todos discuten qué es, lo veneran o lo desprecian sin probarlo. Hasta que alguien dice: «El que prueba, conoce». Sirve para hablar de la presión de grupo y de juzgar sin conocer.
+Un cuento de la tradición sufí: fuera de China nadie conoce el té y todos discuten qué es, lo veneran o lo desprecian sin probarlo. Hasta que alguien dice: "El que prueba, conoce". Sirve para hablar de la presión de grupo y de juzgar sin conocer.
 
-> **Sobre el texto:** «La historia del té», de «Cuentos de los derviches» de Idries Shah, tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo. ASDE lo publicó como de origen desconocido.
+> **Sobre el texto:** "La historia del té", de "Cuentos de los derviches" de Idries Shah, tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo. ASDE lo publicó como de origen desconocido.
 
 ## Objetivos
 - Analizar cómo influyen la presión de grupo y la ignorancia cuando juzgamos.
@@ -149,7 +149,7 @@ Un cuento de la tradición sufí: fuera de China nadie conoce el té y todos dis
 3. Conversen:
    - ¿Qué enseñanza quería transmitir el autor?
    - ¿Nos sentimos identificados en algo?
-   - Si cambiáramos «té» por otra cosa, ¿el cuento seguiría teniendo sentido? ¿Por qué?
+   - Si cambiáramos "té" por otra cosa, ¿el cuento seguiría teniendo sentido? ¿Por qué?
    - ¿Por qué al primer sabio lo colgaron y al hombre de conocimiento lo escucharon?
    - ¿Qué les sugiere el párrafo final?
 
@@ -164,7 +164,7 @@ ESCULTAS/PIONEROS
 “CUENTO DEL TE”
 Destinatarios/as: jóvenes de 14 a 17 años
 
-*[Texto del cuento omitido: es «La historia del té», de Idries Shah, con derechos de autor]*
+*[Texto del cuento omitido: es "La historia del té", de Idries Shah, con derechos de autor]*
 
 **OBJETIVOS**
 

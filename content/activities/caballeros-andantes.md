@@ -4,7 +4,7 @@ title: "Caballeros Andantes"
 duration: "60-120 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/caballeros-andantes/"
-description: "Juego de servicio de Baden-Powell: los scouts salen a buscar a quién ayudar y vuelven a contar, por su honor, qué hicieron. También como «carrera de buenas acciones»."
+description: "Juego de servicio de Baden-Powell: los scouts salen a buscar a quién ayudar y vuelven a contar, por su honor, qué hicieron. También como \"carrera de buenas acciones\"."
 summary: "Salir a hacer buenas acciones y volver a contarlas por honor."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:

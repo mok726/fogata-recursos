@@ -9,7 +9,7 @@ summary: "Aprender a reconocer la publicidad en internet, aunque venga disfrazad
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Detecta el anuncio / Influencers» (p. 102-106)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Detecta el anuncio / Influencers\" (p. 102-106)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -136,7 +136,7 @@ La publicidad aparece en todos lados: tele, YouTube, aplicaciones, radio, cartel
 - Pensar qué mensajes transmiten los anuncios sobre la belleza, el género y la vida.
 
 ## Preparación
-- Juntá recortes: noticias reales, publicidades, notas patrocinadas y desinformación. Buscá ejemplos en tu idioma y en medios locales (busquen en internet «publicidad nativa», «marketing de influencers» o anuncios en sitios de noticias).
+- Juntá recortes: noticias reales, publicidades, notas patrocinadas y desinformación. Buscá ejemplos en tu idioma y en medios locales (busquen en internet "publicidad nativa", "marketing de influencers" o anuncios en sitios de noticias).
 - Escondelos por todo el lugar de reunión.
 
 ## Desarrollo
@@ -150,7 +150,7 @@ La publicidad aparece en todos lados: tele, YouTube, aplicaciones, radio, cartel
    A veces los anuncios apuntan a nuestras inseguridades para vendernos: nos hacen sentir que nos falta algo o que tenemos que ser o tener algo que no tenemos. Por ejemplo, insinúan que las mujeres tienen que ser flacas, lindas u obedientes, y los varones agresivos, fuertes o inteligentes. Miren qué mensajes dan sobre la belleza y el cuerpo, lo que comemos, el estilo de vida, el género, las familias, la diversidad cultural, la riqueza y la equidad. La publicidad puede estar a la vista o metida en notas, posteos, videoclips o películas; y a veces los productos mismos son publicidad: cuando sale una película nueva, suele venir con juguetes, comida rápida y ropa.
 
 **Tipos de anuncios en línea**
-- **En redes:** Instagram, TikTok, YouTube, Facebook, X y otras tienen contenido patrocinado. Ahí está también el **marketing de influencers**: famosos o usuarios con muchos seguidores a quienes a veces se les paga por promocionar productos. Esas publicaciones tendrían que estar marcadas como «patrocinadas».
+- **En redes:** Instagram, TikTok, YouTube, Facebook, X y otras tienen contenido patrocinado. Ahí está también el **marketing de influencers**: famosos o usuarios con muchos seguidores a quienes a veces se les paga por promocionar productos. Esas publicaciones tendrían que estar marcadas como "patrocinadas".
 - **Publicidad nativa:** las marcas les pagan a sitios de noticias para que hagan notas y videos que se viralicen, y para que los muestren a su público en redes y en su página.
 - **Publicidad gráfica:** banners y ventanas emergentes, muchas veces pensados para engañarte y que hagas clic.
 
@@ -158,14 +158,14 @@ La publicidad aparece en todos lados: tele, YouTube, aplicaciones, radio, cartel
 Visiten los canales de YouTube de famosos que les gusten (si tienen más de 13 y redes, los perfiles de sus figuras favoritas). En marketing, todos ellos son *influencers* y a veces cobran por promocionar productos. Revisen los posteos y marquen todo lo que sea publicidad. Busquen etiquetas como #publicidad, #ad, #patrocinado o #sponsored, y traten de detectar contenido pagado. ¿Es fácil? ¿Sabían que si promocionan un producto tienen que decirlo claramente?
 
 ## Cierre
-- **¿Sabías que?** En una página o aplicación, a veces los anuncios están tan mezclados que no se distinguen. Buscá palabritas como «Publicidad», «Patrocinado», «Pagado por» o el nombre de marcas dentro de las notas.
+- **¿Sabías que?** En una página o aplicación, a veces los anuncios están tan mezclados que no se distinguen. Buscá palabritas como "Publicidad", "Patrocinado", "Pagado por" o el nombre de marcas dentro de las notas.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Detecta el anuncio / Influencers», traducida al rioplatense y adaptada.
-- El original sugiere dos videos en inglés: «How ads on the internet work» y «Social Star – Ads in Disguise», y cita el informe de UNICEF *Los niños y el marketing digital* (2018).
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Detecta el anuncio / Influencers", traducida al rioplatense y adaptada.
+- El original sugiere dos videos en inglés: "How ads on the internet work" y "Social Star – Ads in Disguise", y cita el informe de UNICEF *Los niños y el marketing digital* (2018).
 - Para seguir con publicidad y estereotipos, podés hacer [¿Qué Nos Venden las Publicidades?](/activities/que-nos-venden-las-publicidades/).
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Detecta el anuncio / Influencers».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Detecta el anuncio / Influencers".

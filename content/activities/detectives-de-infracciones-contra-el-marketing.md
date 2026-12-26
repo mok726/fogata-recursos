@@ -188,7 +188,7 @@ Investigá si se violan las recomendaciones de marketing de alimentos no saludab
 ## Cierre
 - ¿Qué violaciones de marketing encontraste?
 - ¿Cómo afectan estos anuncios a los niños?
-- ¿Qué compromiso adquieres para proteger a los niños de la publicidad no saludable?
+- ¿Qué compromiso asumís para proteger a los niños de la publicidad no saludable?
 
 ---
 ## Texto original completo de la actividad

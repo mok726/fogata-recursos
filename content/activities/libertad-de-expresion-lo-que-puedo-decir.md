@@ -8,7 +8,7 @@ summary: "Expresarse sin palabras, el Tabú y los límites de lo que decimos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Liberté d'expression» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Liberté d'expression\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1145-liberte_expression"
-    caption: "Ficha original: «Liberté d'expression» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Liberté d'expression\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -159,7 +159,7 @@ Al final, preguntales qué encuentro les gustó más y en cuál se sintieron peo
 
 Para lo que sigue, dividí el grupo en dos: de 8 a 10 años (parte A) y de 10 a 12 (parte B). Si el grupo de los más grandes no está listo, todos pueden hacer la parte A.
 
-**Parte A.** En grupos de 4 o 5, reciben tiras de papel con frases (anexo de Les Scouts) y las clasifican, pensando en lo que vivieron, en dos columnas: «puedo expresarlo» y «no puedo expresarlo». Después comparten qué se llevan y piensan juntos qué es la libertad de expresión y qué implica: ¿tenemos derecho a decir todo? ¿Qué límites tiene la libertad de expresión? ¿Por qué es importante? ¿Qué pasaría si nos sacaran ese derecho?
+**Parte A.** En grupos de 4 o 5, reciben tiras de papel con frases (anexo de Les Scouts) y las clasifican, pensando en lo que vivieron, en dos columnas: "puedo expresarlo" y "no puedo expresarlo". Después comparten qué se llevan y piensan juntos qué es la libertad de expresión y qué implica: ¿tenemos derecho a decir todo? ¿Qué límites tiene la libertad de expresión? ¿Por qué es importante? ¿Qué pasaría si nos sacaran ese derecho?
 
 **Parte B.** Para mostrar concretamente lo que significa, leen juntos el testimonio para Amnistía Internacional de Chekib El Khiari, ex preso de opinión (está en la página de Amnistía Bélgica). Asegurate de que todos entiendan y reexplicá si hace falta. Dejalos expresar lo que sintieron y charlen: ¿tenemos derecho a decir todo? ¿Se respetó la libertad de expresión de Chekib? ¿Por qué es importante? ¿Por qué hay que luchar para conservarla? ¿Qué pasaría si nos la sacaran? Todos tenemos este derecho, pero en la realidad, ¿qué pasa?
 
@@ -178,9 +178,9 @@ Cada uno piensa qué es para él la libertad de expresión y lo representa con u
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Liberté d'expression»
+### Louveteaux: "Liberté d'expression"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1145-liberte_expression>
 
@@ -249,7 +249,7 @@ Partie A :
 
 Répartis les participants en groupe de 4-5 personnes. Distribue-leur des bandelettes avec des phrases écrites dessus issues de l’annexe_13.3_phrases.
 
-Ensuite, demande-leur de les classer, en réfléchissant au début de l’animation, en deux colonnes : « je peux exprimer » et « je ne peux pas exprimer ».
+Ensuite, demande-leur de les classer, en réfléchissant au début de l’animation, en deux colonnes : "je peux exprimer" et "je ne peux pas exprimer".
 
 Puis, invite les participants à s’exprimer sur ce qu’ils retiennent de cette activité. Réfléchissez ensemble sur qu’est-ce que la liberté d’expression et qu’est-ce que cela implique :
 

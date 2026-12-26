@@ -183,7 +183,7 @@ Proponé tus propios Objetivos de Desarrollo Sostenible para abordar el hambre d
 ## Cierre
 - ¿Qué objetivos propondrías para combatir el hambre?
 - ¿Cómo se relacionan tus propuestas con los ODM?
-- ¿Qué compromiso adquieres para involucrarte en el desarrollo sostenible?
+- ¿Qué compromiso asumís para involucrarte en el desarrollo sostenible?
 
 ---
 ## Texto original completo de la actividad

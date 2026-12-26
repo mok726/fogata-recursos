@@ -184,7 +184,7 @@ Investigá la expedición del HMS Challenger y escribí cartas desde la perspect
 ## Cierre
 - ¿Qué aprendiste sobre la expedición HMS Challenger?
 - ¿Cómo habría sido la vida en el barco?
-- ¿Qué compromiso adquieres para aprender más sobre la exploración oceánica?
+- ¿Qué compromiso asumís para aprender más sobre la exploración oceánica?
 
 ---
 ## Texto original completo de la actividad

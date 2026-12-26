@@ -9,9 +9,9 @@ summary: "Un teatro ambulante en carreta que lleva su función de pueblo en pueb
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «¡Que empiece la función!», área Proyectos, p. 61. Idea original: Dominique Bénard, Oficina Scout Mundial"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"¡Que empiece la función!\", área Proyectos, p. 61. Idea original: Dominique Bénard, Oficina Scout Mundial"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "itinerante"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -172,11 +172,11 @@ Evaluación de la gira y devolución a los pueblos visitados.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «¡Que empiece la función!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "¡Que empiece la función!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «¡Que empiece la función!» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "¡Que empiece la función!" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¡QUE EMPIECE LA FUNCIÓN!
 

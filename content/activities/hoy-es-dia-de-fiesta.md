@@ -9,9 +9,9 @@ summary: "Celebrar cada cumpleaños con algo pensado para esa persona."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «¡Hoy es día de fiesta!», área Afectividad, p. 139. Idea original: Pablo Llamoca, Equipo REME Perú"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"¡Hoy es día de fiesta!\", área Afectividad, p. 139. Idea original: Pablo Llamoca, Equipo REME Perú"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "tradicion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -150,11 +150,11 @@ El cumpleañero cuenta cómo se sintió y los demás le cuentan anécdotas de la
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «¡Hoy es día de fiesta!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "¡Hoy es día de fiesta!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «¡Hoy es día de fiesta!» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "¡Hoy es día de fiesta!" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **¡HOY ES DÍA DE FIESTA!**
 

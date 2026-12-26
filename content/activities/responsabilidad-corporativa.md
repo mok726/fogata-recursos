@@ -185,7 +185,7 @@ Las empresas también tienen un papel que desempeñar en la protección de nuest
 5. Escribí la carta con la ayuda de todo el grupo y asegúrense de que todos la firmen.
 
 ## Cierre
-- ¿Has oído hablar de otras iniciativas que empresas locales hayan tomado a favor del agua y el saneamiento?
+- ¿Escuchaste hablar de otras iniciativas que empresas locales hayan tomado a favor del agua y el saneamiento?
 - ¿Cuál creés que es el papel de las empresas en tu comunidad?
 - ¿Por qué es importante que cada empresa integre los valores de ciudadanía corporativa en sus modelos de negocio?
 

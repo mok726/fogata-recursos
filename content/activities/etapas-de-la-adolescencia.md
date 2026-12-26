@@ -6,13 +6,13 @@ duration_detail: "Motivación 15 min, información 30 min, práctica 30 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/etapas-de-la-adolescencia/"
 description: "Los protagonistas reconocen los cambios físicos, mentales, emocionales y sociales de la adolescencia con un juego, un cuadro, ocho historias breves y un afiche sobre sí mismos."
-summary: "Sesión del Cuerpo de Paz sobre los cambios de la adolescencia: el juego «¡Ese soy yo!», un cuadro con los cuatro tipos de cambios, el análisis de «dramas personales» en grupos, un objeto que simboliza a cada uno y un afiche personal que se sigue completando en otras sesiones."
+summary: "Sesión del Cuerpo de Paz sobre los cambios de la adolescencia: el juego \"¡Ese soy yo!\", un cuadro con los cuatro tipos de cambios, el análisis de \"dramas personales\" en grupos, un objeto que simboliza a cada uno y un afiche personal que se sigue completando en otras sesiones."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 2: Stages of Adolescence»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 2: Stages of Adolescence\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,8 +34,8 @@ momento: "día o noche"
 materials:
   - "Afiches o papel grueso grande (uno por protagonista)"
   - "Fibras, lápices de colores, témperas y pinceles, pegamento o cinta, revistas viejas"
-  - "Hoja «El desarrollo en la adolescencia» (una por protagonista)"
-  - "Hoja «Dramas personales» (una por protagonista)"
+  - "Hoja \"El desarrollo en la adolescencia\" (una por protagonista)"
+  - "Hoja \"Dramas personales\" (una por protagonista)"
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -162,30 +162,30 @@ Reconocer y valorar las etapas de la adolescencia es parte de una identidad posi
 ## Desarrollo
 ### 1. Motivación: ¡Ese soy yo! (15 minutos)
 Los protagonistas reconocen qué cambió en ellos en los últimos años, en sus intereses y en su cuerpo.
-1. Hacé un breve ejercicio de imaginación. Decí despacio, con pausas para que armen la imagen: «Piensen en hace unos pocos años, cuando eran más chicos, todavía no adolescentes. Si quieren, cierren los ojos. (pausa) Piensen cómo eran, cómo se peinaban, a qué jugaban, quiénes eran sus mejores amigos, qué cuentos leían o les contaban sus padres, abuelos o mayores, qué música escuchaban, qué películas o programas miraban. (pausa) ¿En qué pasaban la mayor parte del tiempo? (pausa) ¿Quién era su maestra? ¿Qué hacían y aprendían en la escuela?». Elegí los ejemplos que mejor reflejen la vida del grupo; también podés usar solo categorías amplias («¿Cómo eran?», «¿En qué pasaban el tiempo?»).
-2. Con todos sentados, explicá: «Imaginen que ese yo más chico está parado al lado de ustedes. Voy a decir frases de a una; si la frase describe un cambio que tuvieron, se paran de un salto y gritan "¡Ese soy yo!". Se quedan parados un momento para que todos los vean y se vuelven a sentar».
-3. Prueben: «¡Párense y griten "¡Ese soy yo!" si ahora son más grandes que entonces!». Tendrían que pararse todos; si no, repetí la consigna.
+1. Hacé un breve ejercicio de imaginación. Decí despacio, con pausas para que armen la imagen: "Piensen en hace unos pocos años, cuando eran más chicos, todavía no adolescentes. Si quieren, cierren los ojos. (pausa) Piensen cómo eran, cómo se peinaban, a qué jugaban, quiénes eran sus mejores amigos, qué cuentos leían o les contaban sus padres, abuelos o mayores, qué música escuchaban, qué películas o programas miraban. (pausa) ¿En qué pasaban la mayor parte del tiempo? (pausa) ¿Quién era su maestra? ¿Qué hacían y aprendían en la escuela?". Elegí los ejemplos que mejor reflejen la vida del grupo; también podés usar solo categorías amplias ("¿Cómo eran?", "¿En qué pasaban el tiempo?").
+2. Con todos sentados, explicá: "Imaginen que ese yo más chico está parado al lado de ustedes. Voy a decir frases de a una; si la frase describe un cambio que tuvieron, se paran de un salto y gritan '¡Ese soy yo!'. Se quedan parados un momento para que todos los vean y se vuelven a sentar".
+3. Prueben: "¡Párense y griten '¡Ese soy yo!' si ahora son más grandes que entonces!". Tendrían que pararse todos; si no, repetí la consigna.
 4. Leé de a una, al menos cuatro frases de esta lista, elegidas según la cultura y la sensibilidad del grupo, de modo que todos tengan al menos una oportunidad de pararse. Cuando alguien se para, podés pedir detalles (por ejemplo, qué música escuchaba antes y cuál ahora):
-   - «Sos más alto». «Tenés otros amigos». «Tenés el pelo más largo» (o «más corto»).
-   - «Te gusta otra música» (o libros, películas, series…). «Jugás a otras cosas».
-   - «Pasás más tiempo en la escuela». «Tenés más tarea». «Pesás más que antes».
-   - «Tu cuerpo cambió de forma». «Tenés la voz más grave». «Parecés más un adulto».
-   - «Trabajás más y jugás menos». «Tenés otras tareas o responsabilidades en casa».
-   - «Cambió lo que querés ser de grande». «Te gusta hacer otras cosas en tu tiempo libre».
-   - «La escuela es más difícil». «La vida se siente más importante, más seria». «En general, ves la vida distinto».
-5. Terminá con una última frase en la que se paren todos: «¡Estoy en el curso de habilidades para la vida y liderazgo!». Para sumar entusiasmo, griten juntos «¡Esos somos nosotros!».
-6. Cerrá: «Antes eran chicos y se comportaban distinto; ahora seguramente su vida cambió. Se están convirtiendo, o pronto se van a convertir, cada vez más en adultos. A algunos les pasa antes que a otros, y está bien: cada persona cambia de forma distinta y en momentos distintos. Quizás sientan que están entre dos etapas de su vida: esa etapa se llama adolescencia. El cuerpo cambia, y también cambia cómo usan el tiempo; quizás ya piensan en serio cómo quieren que sea su vida de grandes. Las fortalezas de las que hablamos la vez anterior ayudan mucho a atravesar la adolescencia. Puede ser una etapa sensible, en la que se ponen tristes o se enojan más rápido o cambian mucho de humor. Vamos a hablar de eso. No se preocupen: estamos todos en lo mismo».
+   - "Sos más alto". "Tenés otros amigos". "Tenés el pelo más largo" (o "más corto").
+   - "Te gusta otra música" (o libros, películas, series…). "Jugás a otras cosas".
+   - "Pasás más tiempo en la escuela". "Tenés más tarea". "Pesás más que antes".
+   - "Tu cuerpo cambió de forma". "Tenés la voz más grave". "Parecés más un adulto".
+   - "Trabajás más y jugás menos". "Tenés otras tareas o responsabilidades en casa".
+   - "Cambió lo que querés ser de grande". "Te gusta hacer otras cosas en tu tiempo libre".
+   - "La escuela es más difícil". "La vida se siente más importante, más seria". "En general, ves la vida distinto".
+5. Terminá con una última frase en la que se paren todos: "¡Estoy en el curso de habilidades para la vida y liderazgo!". Para sumar entusiasmo, griten juntos "¡Esos somos nosotros!".
+6. Cerrá: "Antes eran chicos y se comportaban distinto; ahora seguramente su vida cambió. Se están convirtiendo, o pronto se van a convertir, cada vez más en adultos. A algunos les pasa antes que a otros, y está bien: cada persona cambia de forma distinta y en momentos distintos. Quizás sientan que están entre dos etapas de su vida: esa etapa se llama adolescencia. El cuerpo cambia, y también cambia cómo usan el tiempo; quizás ya piensan en serio cómo quieren que sea su vida de grandes. Las fortalezas de las que hablamos la vez anterior ayudan mucho a atravesar la adolescencia. Puede ser una etapa sensible, en la que se ponen tristes o se enojan más rápido o cambian mucho de humor. Vamos a hablar de eso. No se preocupen: estamos todos en lo mismo".
 
 ### 2. Información: Soy adolescente (30 minutos)
-1. Relacioná los cambios con las fortalezas: «La adolescencia es la transición de la niñez a la adultez. Más o menos entre los 10 y los 21 años todos vivimos cambios: 1) físicos, en el cuerpo; 2) mentales, en la forma de pensar; 3) emocionales, en lo que sentimos y en el humor; 4) sociales, en cómo nos relacionamos con los demás, la familia y la comunidad. Cada uno los vive a su tiempo y a su ritmo, algunos con más intensidad, pero todos tenemos dificultades y desafíos en el camino. Vamos a ver algunas situaciones y qué fortalezas ayudarían».
-2. Repartí la hoja «El desarrollo en la adolescencia»: «A la izquierda están las cuatro áreas que cambian; a la derecha, los cambios posibles. Son un continuo: los cambios pasan de a poco. Algunos llegan al principio de la adolescencia y otros más tarde, y cada uno los vive en momentos un poco distintos. Una persona puede tener cambios físicos muy temprano y mentales muy tarde, y otra al revés. No hay una forma fija: es distinto para cada uno».
+1. Relacioná los cambios con las fortalezas: "La adolescencia es la transición de la niñez a la adultez. Más o menos entre los 10 y los 21 años todos vivimos cambios: 1) físicos, en el cuerpo; 2) mentales, en la forma de pensar; 3) emocionales, en lo que sentimos y en el humor; 4) sociales, en cómo nos relacionamos con los demás, la familia y la comunidad. Cada uno los vive a su tiempo y a su ritmo, algunos con más intensidad, pero todos tenemos dificultades y desafíos en el camino. Vamos a ver algunas situaciones y qué fortalezas ayudarían".
+2. Repartí la hoja "El desarrollo en la adolescencia": "A la izquierda están las cuatro áreas que cambian; a la derecha, los cambios posibles. Son un continuo: los cambios pasan de a poco. Algunos llegan al principio de la adolescencia y otros más tarde, y cada uno los vive en momentos un poco distintos. Una persona puede tener cambios físicos muy temprano y mentales muy tarde, y otra al revés. No hay una forma fija: es distinto para cada uno".
 3. Recorran cada área o cada línea, aclarando y dando ejemplos.
-4. Cerrá: «La adolescencia es un tiempo de cambios. Son normales y nos pasan a todos. Es una buena idea encontrar personas de confianza con quienes hablar de lo que les pasa: alguien de la familia, un amigo o yo».
+4. Cerrá: "La adolescencia es un tiempo de cambios. Son normales y nos pasan a todos. Es una buena idea encontrar personas de confianza con quienes hablar de lo que les pasa: alguien de la familia, un amigo o yo".
 
 ### 3. Práctica: Dramas personales (30 minutos)
-1. Formá grupos de tres o cuatro y repartí la hoja «Dramas personales».
-2. Explicá: «Hay ocho historias cortas de chicos y chicas que están viviendo cambios en la adolescencia. Uno del grupo lee la primera en voz alta y, entre todos, deciden qué cambios está viviendo esa persona. Cada historia es el principio de una más larga: pueden imaginar los detalles que faltan. Traten de hablar de todas las que puedan y vayan turnándose para leer».
-3. Dales unos 15 minutos. Si un grupo se traba en una historia, ayudalos con el tiempo («a esta altura ya tendrían que haber encontrado al menos un cambio»). También podés analizar una historia entre todos como ejemplo y después reducir la cantidad o dar más tiempo.
+1. Formá grupos de tres o cuatro y repartí la hoja "Dramas personales".
+2. Explicá: "Hay ocho historias cortas de chicos y chicas que están viviendo cambios en la adolescencia. Uno del grupo lee la primera en voz alta y, entre todos, deciden qué cambios está viviendo esa persona. Cada historia es el principio de una más larga: pueden imaginar los detalles que faltan. Traten de hablar de todas las que puedan y vayan turnándose para leer".
+3. Dales unos 15 minutos. Si un grupo se traba en una historia, ayudalos con el tiempo ("a esta altura ya tendrían que haber encontrado al menos un cambio"). También podés analizar una historia entre todos como ejemplo y después reducir la cantidad o dar más tiempo.
 4. Recorré los grupos escuchando para elegir las preguntas más pertinentes. Cuando la mayoría haya terminado, formen una ronda y elegí entre estas preguntas:
    - ¿Alguna historia se parece a la de gente que conocen? ¿Cuál? ¿Qué vivió algún personaje que se parezca a algo que vivieron ustedes?
    - ¿Quiénes manejan bien los cambios que están viviendo?
@@ -193,19 +193,19 @@ Los protagonistas reconocen qué cambió en ellos en los últimos años, en sus 
    - ¿Hasta qué punto se dan cuenta los personajes de los cambios de la adolescencia?
    - Elijan la historia de la que más hablaron: ¿qué fortalezas le servirían a esa persona?
    - De todos los cambios de la adolescencia, ¿cuáles creen que cuestan más y por qué?
-5. Cerrá: «Puede que no nos demos cuenta de todos los cambios que pasan adentro nuestro, como no sabemos qué pasa en cada habitación de una casa en cada momento. Darnos más cuenta nos ayuda a anticiparnos y a mantener nuestra "casa" en orden. Para eso podemos usar nuestras fortalezas y desarrollar otras».
+5. Cerrá: "Puede que no nos demos cuenta de todos los cambios que pasan adentro nuestro, como no sabemos qué pasa en cada habitación de una casa en cada momento. Darnos más cuenta nos ayuda a anticiparnos y a mantener nuestra 'casa' en orden. Para eso podemos usar nuestras fortalezas y desarrollar otras".
 
 ### 4. Aplicación: Mi símbolo (15 minutos)
-1. Decí: «Aprendimos que nuestras fortalezas nos ayudan con los cambios de la vida, incluidos los de la adolescencia. Tómense unos minutos para pensar dónde están hoy en su crecimiento físico, mental, emocional y social. Cuando estén listos, miren alrededor, entre sus cosas o afuera, y busquen un objeto que los represente tal como están ahora en su vida». A quien no encuentre nada, sugerile pensar en un personaje de un libro o una película que se le parezca.
+1. Decí: "Aprendimos que nuestras fortalezas nos ayudan con los cambios de la vida, incluidos los de la adolescencia. Tómense unos minutos para pensar dónde están hoy en su crecimiento físico, mental, emocional y social. Cuando estén listos, miren alrededor, entre sus cosas o afuera, y busquen un objeto que los represente tal como están ahora en su vida". A quien no encuentre nada, sugerile pensar en un personaje de un libro o una película que se le parezca.
    - Algunos objetos posibles: hojas nuevas, blanditas y verde claro; una flor; una piedra de arroyo que el agua va puliendo; una semilla lista para plantar; un caracol vacío que fue la casa de un cangrejo ermitaño que se mudó a otro; un capullo.
 2. A los cinco minutos, en ronda, cada uno muestra su objeto y cuenta algo de sí mismo, en unos 30 segundos para que todos tengan su turno. Agradecé a todos.
-3. Cerrá: «Cómo nos definimos hoy puede ser distinto de cómo nos veamos más adelante, sobre todo en la adolescencia. Guarden su objeto y, en las próximas horas, días y semanas, fíjense si los sigue describiendo o si otro objeto les quedaría mejor».
+3. Cerrá: "Cómo nos definimos hoy puede ser distinto de cómo nos veamos más adelante, sobre todo en la adolescencia. Guarden su objeto y, en las próximas horas, días y semanas, fíjense si los sigue describiendo o si otro objeto les quedaría mejor".
 
 ## Cierre
 ### Mi vida en un afiche (30 minutos)
-1. Repartí papel y materiales: «Hagan un afiche sobre ustedes: quiénes son, qué valoran de sí mismos, qué los hace únicos y algunas de sus fortalezas. Pueden dividir el papel en cuatro partes (lo físico, lo mental, lo emocional y lo social), usar la forma de una casa con distintas habitaciones y sus fortalezas sosteniendo la estructura, otra forma o ninguna. Pueden dibujar, recortar revistas o agregar lo que quieran. Lo importante es mostrar cómo están en este momento de su vida y algunas de sus fortalezas, y no se olviden de incluir un dibujo o un recuerdo del objeto que compartieron».
+1. Repartí papel y materiales: "Hagan un afiche sobre ustedes: quiénes son, qué valoran de sí mismos, qué los hace únicos y algunas de sus fortalezas. Pueden dividir el papel en cuatro partes (lo físico, lo mental, lo emocional y lo social), usar la forma de una casa con distintas habitaciones y sus fortalezas sosteniendo la estructura, otra forma o ninguna. Pueden dibujar, recortar revistas o agregar lo que quieran. Lo importante es mostrar cómo están en este momento de su vida y algunas de sus fortalezas, y no se olviden de incluir un dibujo o un recuerdo del objeto que compartieron".
 2. Cada uno trabaja solo; después, quienes quieran muestran su afiche.
-3. Cerrá: «Hoy hablamos de las etapas de la adolescencia: todos cambiamos física, mental, emocional y socialmente al crecer, cada uno a su tiempo y en su orden, pero todos llegamos a ser adultos. Las fortalezas que tenemos y las que desarrollamos nos ayudan. Me encanta ver todos los talentos y fortalezas que tiene cada uno. Hasta la próxima, piensen qué fortalezas quieren desarrollar y a qué adultos pueden recurrir. Dejen sus afiches acá, que los vamos a seguir usando».
+3. Cerrá: "Hoy hablamos de las etapas de la adolescencia: todos cambiamos física, mental, emocional y socialmente al crecer, cada uno a su tiempo y en su orden, pero todos llegamos a ser adultos. Las fortalezas que tenemos y las que desarrollamos nos ayudan. Me encanta ver todos los talentos y fortalezas que tiene cada uno. Hasta la próxima, piensen qué fortalezas quieren desarrollar y a qué adultos pueden recurrir. Dejen sus afiches acá, que los vamos a seguir usando".
 
 ## Hoja: El desarrollo en la adolescencia
 Cambios que vivimos al crecer de la niñez a la adultez (de los 11 a los 21 años, aproximadamente). Cada columna va de los primeros cambios a los últimos.
@@ -214,7 +214,7 @@ Cambios que vivimos al crecer de la niñez a la adultez (de los 11 a los 21 año
 |---|---|---|---|
 | **Física**: el tamaño y las características del cuerpo | Comienzo de la pubertad. Crecimiento rápido. | Aparecen los caracteres sexuales secundarios (desarrollo de los senos y los genitales, vello púbico, corporal y facial). | El crecimiento se hace más lento. La mayoría de las mujeres completa su desarrollo. Muchos varones siguen ganando vello y masa muscular. |
 | **Mental**: la capacidad de pensar | Empieza el pensamiento abstracto. Se amplían los intereses. Atención puesta en el presente. | Se entiende mejor la relación de causa y efecto. Más capacidad para ponerse metas. Se empieza a pensar en el sentido de la vida. | Más atención en el futuro. Capacidad de pensar una idea hasta el final. Hábitos de trabajo más definidos. |
-| **Emocional**: cómo se sienten y se expresan los sentimientos | Sensación de torpeza. Preocupación por ser «normal». Cambios de humor. | Extremos entre exigirse mucho y tener mala imagen de uno mismo. Más sentimientos de amor y pasión. | Identidad más fuerte. Más estabilidad emocional. Se va definiendo la identidad sexual. |
+| **Emocional**: cómo se sienten y se expresan los sentimientos | Sensación de torpeza. Preocupación por ser "normal". Cambios de humor. | Extremos entre exigirse mucho y tener mala imagen de uno mismo. Más sentimientos de amor y pasión. | Identidad más fuerte. Más estabilidad emocional. Se va definiendo la identidad sexual. |
 | **Social**: la relación con las personas | Se descubre que los adultos no son perfectos. Ganas de más independencia. La influencia de los pares se vuelve más importante. | Se depende más de la aprobación de los pares. Distancia con los padres. | Más independencia y confianza en uno mismo. Capacidad de tener relaciones complejas. Se empieza a tratar a la familia de igual a igual, como adulto. |
 
 ## Hoja: Dramas personales
@@ -224,7 +224,7 @@ Cambios que vivimos al crecer de la niñez a la adultez (de los 11 a los 21 año
 
 **Nahuel** tiene a sus padres encima últimamente. Todo el tiempo le reprochan la ropa que usa, con quién anda y lo tarde que vuelve a la noche. La semana pasada se pelearon fuerte y no lo dejaron salir de la casa en toda la noche. ¿Por qué quieren manejarle la vida? ¡Si ellos apenas pueden con la suya! Su papá casi pierde el trabajo la semana pasada. Por lo menos Nahuel tiene buenos amigos.
 
-**Ayelén** recibió de su abuela un pañuelo hermoso. «Quizás lo uses en tu casamiento», le dijo la abuela sonriendo. Ayelén se puso contenta, pero también confundida. ¿Quién puede pensar en casarse? ¡Si no puede pensar ni en la semana que viene! Quizás se case algún día, pero ¿y la facultad, o una carrera? No sabe. Está demasiado lejos. Ahora tiene que ayudar en casa y cuidar a sus hermanas menores.
+**Ayelén** recibió de su abuela un pañuelo hermoso. "Quizás lo uses en tu casamiento", le dijo la abuela sonriendo. Ayelén se puso contenta, pero también confundida. ¿Quién puede pensar en casarse? ¡Si no puede pensar ni en la semana que viene! Quizás se case algún día, pero ¿y la facultad, o una carrera? No sabe. Está demasiado lejos. Ahora tiene que ayudar en casa y cuidar a sus hermanas menores.
 
 **Sofía** vive con su mamá, su tía, su abuelo y dos hermanos menores. Antes le costaba que sus hermanos hicieran sus tareas de la casa o de la escuela, pero ahora le hacen caso cuando les dice qué hacer. Mientras ellos están en la escuela, Sofía ayuda a su mamá y a su tía a lavar la ropa que les traen para su lavandería. Después de ayudar con la cena, a veces visita a sus amigas. Los fines de semana sale con su novio nuevo.
 
@@ -244,9 +244,9 @@ Cambios que vivimos al crecer de la niñez a la adultez (de los 11 a los 21 año
   - *Adolfo*: mentalmente maduro, piensa una idea hasta el final, tiene hábitos de trabajo definidos y mira al futuro; su relación con Luisa también parece madura. Fortalezas: tomar decisiones y sostenerlas; sentirse bien con uno mismo y con su futuro.
   - *Ramiro*: adolescencia intermedia a tardía; siente emociones extremas hacia Samanta y empieza a pensar en metas futuras y en el sentido de su vida. Fortalezas: conocer adultos que puedan ayudar; relacionarse bien con los demás.
   - *Lara*: adolescencia intermedia a tardía; socialmente se distancia de su padre mientras busca más independencia y se apoya en sus pares para confirmar su relación; emocionalmente siente más amor por su novio. Fortalezas: conocer adultos que puedan ayudar; conocer los límites y lo que se espera de uno.
-- Las preguntas de la puesta en común sirven para evaluar el primer objetivo, pero no pongas a nadie en evidencia obligando a responder todo. Mantené la conversación en los personajes o en «lo que haría la mayoría» en la adolescencia; para algunas preguntas, alcanza con pedir que piensen un momento en silencio cómo se relaciona con ellos. El afiche sirve para evaluar el segundo objetivo.
+- Las preguntas de la puesta en común sirven para evaluar el primer objetivo, pero no pongas a nadie en evidencia obligando a responder todo. Mantené la conversación en los personajes o en "lo que haría la mayoría" en la adolescencia; para algunas preguntas, alcanza con pedir que piensen un momento en silencio cómo se relaciona con ellos. El afiche sirve para evaluar el segundo objetivo.
 - Hablar de sexualidad puede requerir especial sensibilidad: puede haber risas o vergüenza. Reconocé que a veces estos temas incomodan y que está bien, y que estos cambios son normales y les pasan a todos. Si vos tratás los cambios de la adolescencia, sobre todo la sexualidad, como partes normales y sanas del desarrollo, le das a la conversación un tono serio y maduro.
-- Los adolescentes tienden a compararse con los demás, con la esperanza de encajar y de que los vean «normales» o más maduros. Por eso no conviene asignar edades precisas a las tres columnas del cuadro: animalos a ver cómo cambiaron y a anticipar los cambios que vienen. Es común estar en la adolescencia temprana en lo físico, tardía en lo mental e intermedia en lo emocional, todo a la vez. Recordales que donde estén ahora está bien y que todos llegan a la adultez a su ritmo.
+- Los adolescentes tienden a compararse con los demás, con la esperanza de encajar y de que los vean "normales" o más maduros. Por eso no conviene asignar edades precisas a las tres columnas del cuadro: animalos a ver cómo cambiaron y a anticipar los cambios que vienen. Es común estar en la adolescencia temprana en lo físico, tardía en lo mental e intermedia en lo emocional, todo a la vez. Recordales que donde estén ahora está bien y que todos llegan a la adultez a su ritmo.
 - Cambiamos los nombres de los personajes por nombres comunes en la Argentina, como sugiere el propio manual cuando los originales distraen.
 
 ## Seguridad

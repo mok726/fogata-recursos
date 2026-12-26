@@ -9,9 +9,9 @@ summary: "Organizar un foro sobre los problemas de las personas migrantes y busc
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Migra-help foro»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Migra-help foro\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -134,20 +134,20 @@ rama_rovers:
 4. Registren en afiches los problemas que aparecen y las soluciones que se proponen.
 
 ## Cierre
-Elijan una o dos de las soluciones que la Comunidad podría llevar a cabo: pueden ser el punto de partida del proyecto de la etapa «Embajadores VIP» ([Migrantes VIP: Proyecto con la Comunidad](/activities/migrantes-vip-proyecto-con-la-comunidad/)).
+Elijan una o dos de las soluciones que la Comunidad podría llevar a cabo: pueden ser el punto de partida del proyecto de la etapa "Embajadores VIP" ([Migrantes VIP: Proyecto con la Comunidad](/activities/migrantes-vip-proyecto-con-la-comunidad/)).
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Encuentro», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Encuentro", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Migra-help foro». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Migra-help foro". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Migra-help foro» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Migra-help foro" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 3 MIGRA-HELP
 

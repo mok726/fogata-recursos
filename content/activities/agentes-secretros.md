@@ -3,14 +3,14 @@ title: "Agentes SecreTROs"
 duration: "90 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/agentes-secretros/"
-description: "Un juego de equipos al aire libre en el que los «agentes TRO» tienen que esquivar a los «agentes patógenos» para juntar agua, azúcar y sal en la proporción justa de la Solución de Rehidratación Oral, y así aprenden qué es la diarrea, la deshidratación y cómo prevenirlas."
+description: "Un juego de equipos al aire libre en el que los \"agentes TRO\" tienen que esquivar a los \"agentes patógenos\" para juntar agua, azúcar y sal en la proporción justa de la Solución de Rehidratación Oral, y así aprenden qué es la diarrea, la deshidratación y cómo prevenirlas."
 summary: "Juego de equipos para descubrir la receta de la rehidratación oral y aprender a prevenir la diarrea."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Agentes secreTROs», área Corporalidad, p. 13. Idea original: Central de Coordinación REME, en convenio con UNICEF. Redacción: Carolina Carrasco y Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Agentes secreTROs\", área Corporalidad, p. 13. Idea original: Central de Coordinación REME, en convenio con UNICEF. Redacción: Carolina Carrasco y Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -25,9 +25,9 @@ age_group:
 momento: "día"
 materials:
   - "Recipientes de distintos tamaños con agua, azúcar y sal (o tarjetas de colores que indiquen cantidades)"
-  - "Pañuelos o tizas para «atrapar»"
+  - "Pañuelos o tizas para \"atrapar\""
   - "Lápiz y papel para anotar lo conseguido"
-  - "Las preguntas del anexo «TRO, preguntas y respuestas»"
+  - "Las preguntas del anexo \"TRO, preguntas y respuestas\""
 tools: []
 responsible:
   - "Dirigente de Manada"
@@ -56,7 +56,7 @@ tags:
   - "primeros-auxilios"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -151,21 +151,21 @@ Un juego de persecución con un objetivo secreto: descubrir cuánta agua, azúca
 Charlá con los chicos para ordenar lo aprendido. No hace falta que memoricen todo: alcanza con que entiendan qué es la diarrea, qué es la deshidratación, que se repone tomando líquido con sales y que la mejor prevención es la higiene (lavarse las manos, agua segura, alimentos limpios y tapados). Invitalos a contarlo en sus casas. Preguntá también qué les pareció el juego.
 
 ## Seguridad
-- Elegí formas de «atrapar» que no lastimen y un terreno sin pozos.
+- Elegí formas de "atrapar" que no lastimen y un terreno sin pozos.
 - Si usan ingredientes reales, que nadie los pruebe: son solo para el juego.
 
 ## Notas para el educador
-- **Receta actualizada.** El libro (2001) usa la receta casera de entonces (1 litro de agua, 4 cucharadas soperas colmadas de azúcar, 1 cucharadita de sal y zanahorias). La OMS y UNICEF difunden hoy como solución casera **1 litro de agua segura, 6 cucharaditas rasas de azúcar y ½ cucharadita rasa de sal**, y recomiendan usar los sobres de sales de rehidratación oral que entregan gratis los centros de salud. En el juego, usá como receta «correcta» la que indique hoy el Ministerio de Salud y explicá que ante una diarrea en un chico chico siempre hay que consultar al centro de salud.
+- **Receta actualizada.** El libro (2001) usa la receta casera de entonces (1 litro de agua, 4 cucharadas soperas colmadas de azúcar, 1 cucharadita de sal y zanahorias). La OMS y UNICEF difunden hoy como solución casera **1 litro de agua segura, 6 cucharaditas rasas de azúcar y ½ cucharadita rasa de sal**, y recomiendan usar los sobres de sales de rehidratación oral que entregan gratis los centros de salud. En el juego, usá como receta "correcta" la que indique hoy el Ministerio de Salud y explicá que ante una diarrea en un chico chico siempre hay que consultar al centro de salud.
 - Las cifras del anexo (5 millones de muertes por año) son de fines de los 90: hoy son bastante menores gracias, entre otras cosas, a la rehidratación oral, pero la diarrea sigue siendo una causa importante de muerte infantil en el mundo.
-- Las preguntas del anexo «TRO, preguntas y respuestas» sirven como base; algunas tienen datos viejos (por ejemplo, las cantidades), revisalas antes.
+- Las preguntas del anexo "TRO, preguntas y respuestas" sirven como base; algunas tienen datos viejos (por ejemplo, las cantidades), revisalas antes.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Agentes secreTROs». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Agentes secreTROs". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Agentes secreTROs» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Agentes secreTROs" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **AGENTES SECRETROS**
 
@@ -500,7 +500,7 @@ En el tratamiento de la diarrea es fundamental evitar el déficit nutricional po
 
 Por esta razón, el principio de mantenimiento de la alimentación busca reanudar rápidamente la lactancia materna u otros tipos de alimentación. Apenas el niño recobre el apetito debe tomar sus alimentos, no existiendo motivos para esperar que la diarrea pase.
 
-Los niños que «comen de todo» seguirán, sin embargo, un régimen blando sin residuos.
+Los niños que "comen de todo" seguirán, sin embargo, un régimen blando sin residuos.
 
 Pueden comer • • • • • • • • • • • •
 
@@ -622,13 +622,13 @@ TRO, PREGUNTAS Y RESPUESTAS
 
 ANEXO TÉCNICO
 
-Este anexo técnico complementa la actividad Agentes SecreTROs, y pretende facilitar el trabajo del dirigente de Unidad entregándole algunas preguntas para ser contestadas por los participantes en el espacio que se ha denominado «Zona TRO», del juego que en dicha actividad se propone.
+Este anexo técnico complementa la actividad Agentes SecreTROs, y pretende facilitar el trabajo del dirigente de Unidad entregándole algunas preguntas para ser contestadas por los participantes en el espacio que se ha denominado "Zona TRO", del juego que en dicha actividad se propone.
 
 Con la ayuda del material que el dirigente pueda obtener, además de sus propios conocimientos, le será posible crear otras preguntas similares a las que aquí se presentan o bien adaptarlas a la realidad particular de su Unidad, enriqueciendo el trabajo con los niños.
 
 La mayoría de las preguntas que aparecen en este anexo están directamente relacionadas con TRO. Las que los propios dirigentes formulen pueden indagar en el conocimiento que los participantes tengan sobre la importancia del agua en nuestro cuerpo y en el medio ambiente, incluir temáticas propias del Movimiento Scout o muchas otras alternativas.
 
-No son necesarias respuestas «al pie de la letra» y el dirigente será el encargado de entregar la información que permita complementar los conocimientos de los participantes.
+No son necesarias respuestas "al pie de la letra" y el dirigente será el encargado de entregar la información que permita complementar los conocimientos de los participantes.
 
 PREGUNTA
 
@@ -718,7 +718,7 @@ RESPUESTA
 
 51. No, la solución de SRO debe preparase para un día. Si se necesita al día siguiente es mejor botar lo que sobró del día anterior y preparar una nueva.
 
-52. Verdadero o Falso: Mientras el niño esté con diarrea debe comer alimentos «blandos».
+52. Verdadero o Falso: Mientras el niño esté con diarrea debe comer alimentos "blandos".
 
 52. Verdadero. Mientras tenga diarrea debe comer alimentos poco condimentados, cocidos y sin grasa.
 

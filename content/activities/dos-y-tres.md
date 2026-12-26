@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,12 +138,12 @@ rama_rovers:
 Un juego de persecución en ronda, en el que el perseguido se salva parándose delante de una pareja.
 
 ## Desarrollo
-1. Los jugadores forman una ronda de parejas, mirando hacia adentro: uno adelante y su compañero parado justo detrás. Así la ronda queda de «dos en fondo».
+1. Los jugadores forman una ronda de parejas, mirando hacia adentro: uno adelante y su compañero parado justo detrás. Así la ronda queda de "dos en fondo".
 2. Se eligen dos jugadores más: uno persigue y el otro escapa. Corren por afuera y por entre las parejas.
 3. Cuando el perseguido quiere salvarse, se para delante de una pareja. En ese momento quedan tres en fila, y sobra uno: el de más atrás de esa fila pasa a ser el nuevo perseguido y tiene que salir corriendo.
 4. Si el perseguidor toca al perseguido, se cambian los papeles: el que fue tocado pasa a perseguir al que lo tocó.
 
-**Jaulas (variante del original):** las parejas se ponen frente a frente, tomadas de las dos manos, formando una «jaula». El perseguido se refugia metiéndose adentro de una jaula, y el jugador de esa pareja que está del lado de afuera de la ronda pasa a ser el nuevo perseguido.
+**Jaulas (variante del original):** las parejas se ponen frente a frente, tomadas de las dos manos, formando una "jaula". El perseguido se refugia metiéndose adentro de una jaula, y el jugador de esa pareja que está del lado de afuera de la ronda pasa a ser el nuevo perseguido.
 
 **Silbato (variante del original):** cada vez que el que dirige toca el silbato, se cambian los papeles: el perseguido pasa a perseguir y el perseguidor a escapar.
 
@@ -171,7 +171,7 @@ Variation.-Whenever the whistle blows fugitive becomes pursuer and vice versa.
 Variations.-Walking, hopping, etc., for running.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, «Twos and Threes». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, "Twos and Threes". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

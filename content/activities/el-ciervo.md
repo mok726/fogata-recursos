@@ -5,7 +5,7 @@ duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-ciervo/"
 description: "Juego de acecho de Baden-Powell: acercarse sin ser visto (o sin ser oído) al educador, que hace de ciervo."
-summary: "Acercarse al «ciervo» sin ser visto ni oído."
+summary: "Acercarse al \"ciervo\" sin ser visto ni oído."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -151,13 +151,13 @@ Una práctica de *Scouting for Boys* para aprender a acechar, es decir, a acerca
 **Demostración del camuflaje.** Mandá a un participante a unos 100 a 300 m y pedile que se pare contra distintos fondos, hasta encontrar uno parecido al color de su ropa. El resto observa cómo se vuelve casi invisible con el fondo justo: alguien de gris se ve contra arbustos oscuros, pero no contra una piedra o una pared gris; alguien de ropa oscura se ve en un campo verde, pero no en el hueco de una puerta en sombra.
 
 ## Desarrollo
-**Primero, el color del fondo.** Para mostrar por qué importa que el color de la ropa se parezca al del fondo, se manda a un chico a unos 450 metros. Desde ahí, se va parando delante de distintos fondos, uno por vez, hasta encontrar uno parecido al color de su ropa. El resto de la patrulla mira y se da cuenta de cuánto «desaparece» cuando el fondo es el adecuado. Por ejemplo, un chico con ropa gris se ve bastante delante de arbustos oscuros, pero mucho menos delante de una roca o una pared gris; uno con ropa oscura se ve muchísimo en un campo verde, pero casi nada si se para en una puerta abierta, contra la sombra oscura de adentro.
+**Primero, el color del fondo.** Para mostrar por qué importa que el color de la ropa se parezca al del fondo, se manda a un chico a unos 450 metros. Desde ahí, se va parando delante de distintos fondos, uno por vez, hasta encontrar uno parecido al color de su ropa. El resto de la patrulla mira y se da cuenta de cuánto "desaparece" cuando el fondo es el adecuado. Por ejemplo, un chico con ropa gris se ve bastante delante de arbustos oscuros, pero mucho menos delante de una roca o una pared gris; uno con ropa oscura se ve muchísimo en un campo verde, pero casi nada si se para en una puerta abierta, contra la sombra oscura de adentro.
 
 **El juego del ciervo.**
 1. El instructor hace de ciervo: no se esconde, se queda parado, y si quiere se mueve un poco de vez en cuando.
 2. Los scouts salen a buscarlo y cada uno, a su manera, trata de acercarse sin ser visto, aprovechando arbustos, pozos, sombras y el color del terreno.
 3. Apenas el instructor ve a un scout, se lo señala y le indica que se ponga de pie: ese scout falló y queda donde está.
-4. Pasado un tiempo, el instructor grita «¡Tiempo!». Todos se paran en el lugar al que llegaron.
+4. Pasado un tiempo, el instructor grita "¡Tiempo!". Todos se paran en el lugar al que llegaron.
 
 **Cómo se gana:** gana el que quedó más cerca del ciervo.
 

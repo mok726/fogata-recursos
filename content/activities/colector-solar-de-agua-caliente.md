@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -164,7 +164,7 @@ rama_rovers:
 Con agua caliente se lava mejor, y eso ayuda a la higiene. En esta actividad el equipo instala un colector solar de agua caliente en el campamento para lavar los platos o la ropa, sin gastar leña ni gas.
 
 ## Preparación
-1. Consigan un colector solar o armen uno casero. La forma más simple es un tanque o una manguera negra al sol, como en «Ducha Solar».
+1. Consigan un colector solar o armen uno casero. La forma más simple es un tanque o una manguera negra al sol, como en "Ducha Solar".
 2. Elijan un lugar con sol directo muchas horas, cerca de la zona de lavado.
 
 ## Desarrollo
@@ -181,7 +181,7 @@ Con agua caliente se lava mejor, y eso ayuda a la higiene. En esta actividad el 
 
 > **Nota de seguridad:** al sol el agua puede calentarse mucho. Midan la temperatura antes de usarla y mezclen con agua fría si hace falta.
 
-> **Nota para el educador:** el original solo dice «para lavar los platos o la ropa» y no trae instrucciones de construcción. Los pasos de esta ficha son una propuesta de uso en campamento.
+> **Nota para el educador:** el original solo dice "para lavar los platos o la ropa" y no trae instrucciones de construcción. Los pasos de esta ficha son una propuesta de uso en campamento.
 
 ## Texto original completo de la actividad
 

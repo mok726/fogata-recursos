@@ -4,12 +4,12 @@ duration: "1 h 10"
 duration_detail: "55 min, más 15 min de la ronda de parecidos."
 layout: "layouts/activity.njk"
 permalink: "/activities/bienvenido-un-perfil-nuevo/"
-description: "Cada uno se apropia del perfil de un adolescente «nuevo» imaginario, inventa su vida y el grupo piensa cómo recibirlo."
+description: "Cada uno se apropia del perfil de un adolescente \"nuevo\" imaginario, inventa su vida y el grupo piensa cómo recibirlo."
 summary: "Apropiarse de un perfil nuevo y pensar cómo recibirlo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Welcome !» (Éclaireurs); «Welcome» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Welcome !\" (Éclaireurs); \"Welcome\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -53,10 +53,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/916-welcome_"
-    caption: "Ficha original: «Welcome !» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Welcome !\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/923-welcome"
-    caption: "Ficha original: «Welcome» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Welcome\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -75,7 +75,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -126,7 +126,7 @@ rama_rovers:
 # Bienvenido: un Perfil Nuevo
 
 ## Resumen
-Cada protagonista se apropia del perfil de un adolescente «nuevo» imaginario, inventa cómo es su vida y, entre todos, piensan cómo recibirlo en el grupo y qué tienen en común más allá de las diferencias. Es la ficha 7 de Sens'Action, de Les Scouts (Bélgica), para Éclaireurs (Scouts) y Pionniers (Caminantes).
+Cada protagonista se apropia del perfil de un adolescente "nuevo" imaginario, inventa cómo es su vida y, entre todos, piensan cómo recibirlo en el grupo y qué tienen en común más allá de las diferencias. Es la ficha 7 de Sens'Action, de Les Scouts (Bélgica), para Éclaireurs (Scouts) y Pionniers (Caminantes).
 
 ## Objetivos
 - Darse cuenta de lo importante que es recibir bien a alguien nuevo en el grupo.
@@ -165,13 +165,13 @@ Si en el grupo hay chicos nuevos, o van a llegar, aprovechen para poner en prác
 
 ## Notas para el educador
 - **Diversidad de verdad:** la riqueza de la actividad está en que los perfiles sean variados. Cuiden que ningún perfil sea una caricatura ni se use para burlarse de nadie.
-- **Para profundizar:** Les Scouts sugiere sus herramientas de bienvenida para cada rama (en el manual «Balises pour l'animation scoute»). Si su organización tiene un ritual de bienvenida para los nuevos, este es un buen momento para revisarlo con los chicos.
+- **Para profundizar:** Les Scouts sugiere sus herramientas de bienvenida para cada rama (en el manual "Balises pour l'animation scoute"). Si su organización tiene un ritual de bienvenida para los nuevos, este es un buen momento para revisarlo con los chicos.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Welcome !»
+### Éclaireurs: "Welcome !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/916-welcome_>
 
@@ -234,9 +234,9 @@ Un participant se place au centre du cercle et énonce un de ses loisirs ou trai
 - Créée le : 11/06/2020
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
-- Source : Cette activité – dont l’inventeur est Joan Simpson- se trouve dans le concept « Je m’exprime » du livre Jeux coopératifs pour bâtir la paix de l’Université de Paix paru aux éditions Chroniqu
+- Source : Cette activité – dont l’inventeur est Joan Simpson- se trouve dans le concept "Je m’exprime" du livre Jeux coopératifs pour bâtir la paix de l’Université de Paix paru aux éditions Chroniqu
 
-### Pionniers: «Welcome»
+### Pionniers: "Welcome"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/923-welcome>
 
@@ -292,7 +292,7 @@ Un participant se place au centre du cercle et énonce un de ses loisirs ou trai
 
 Informations pour l’animateur
 
-L’outil « l’expédition », disponible dans « Balises pour l’animation scoute » propose des idées pour l’accueil des nouveaux pionniers.
+L’outil "l’expédition", disponible dans "Balises pour l’animation scoute" propose des idées pour l’accueil des nouveaux pionniers.
 
 - Matériel
 - Annexe 7.1 : les photos
@@ -303,4 +303,4 @@ L’outil « l’expédition », disponible dans « Balises pour l’animatio
 - Créée le : 12/06/2020
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
-- Source : Cette activité – dont l’inventeur est Joan Simpson- se trouve dans le concept « Je m’exprime » du livre de l’Université de Paix (2004), Jeux coopératifs pour bâtir la paix paru aux éditions
+- Source : Cette activité – dont l’inventeur est Joan Simpson- se trouve dans le concept "Je m’exprime" du livre de l’Université de Paix (2004), Jeux coopératifs pour bâtir la paix paru aux éditions

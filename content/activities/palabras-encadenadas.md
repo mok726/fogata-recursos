@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,8 +139,8 @@ Un juego de palabras en ronda: cada palabra empieza con el final de la anterior.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. El primero dice una palabra de dos sílabas, por ejemplo «me-sa».
-3. El siguiente tiene que decir otra palabra de dos sílabas que empiece con la última sílaba de la anterior: «sa-po». El siguiente, «po-zo», después «zo-rro», y así.
+2. El primero dice una palabra de dos sílabas, por ejemplo "me-sa".
+3. El siguiente tiene que decir otra palabra de dos sílabas que empiece con la última sílaba de la anterior: "sa-po". El siguiente, "po-zo", después "zo-rro", y así.
 4. El que no encuentra una palabra o se equivoca pierde una vida. Con tres vidas perdidas, sale.
 
 **Cómo se gana:** gana el último que queda.
@@ -164,7 +164,7 @@ Para los más chicos, en vez de la última sílaba, se usa la última letra: LOB
 Players in circle; first player mentions a two-syllable word (say) “England,” second player mentions a word, also of two syllables, of which the first must be the second of the previous word (say) “landlord,” third player (say) “lordship,” and so on till a player fails and loses a life. Three lives lost player falls out.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 88, «Tops and Tails». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 88, "Tops and Tails". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

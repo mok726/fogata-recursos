@@ -179,7 +179,7 @@ Investigá datos clave sobre el océano o mar más cercano a tu lugar de residen
 ## Cierre
 - ¿Qué aprendiste sobre el océano o mar más cercano?
 - ¿Cómo influye en tu vida?
-- ¿Qué compromiso adquieres para cuidar el océano?
+- ¿Qué compromiso asumís para cuidar el océano?
 
 ---
 ## Texto original completo de la actividad

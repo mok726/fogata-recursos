@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -147,7 +147,7 @@ rama_rovers:
 Se juega como el rounders, pero sin bate ni pelota: en vez de pegarle a la pelota, hay que hacer un nudo.
 
 ## Desarrollo
-El rounders es el juego inglés del que viene el béisbol. Se juega en una cancha con cuatro bases (postes o marcas) dispuestas en ronda, más un lugar para batear. Un equipo batea y el otro está en el campo. Cada bateador, después de batear, corre de base en base. El que da la vuelta completa y llega a la cuarta base anota un punto, que se llama «rounder». El que llegó a una base se queda ahí, y cuando batea el siguiente compañero puede seguir corriendo a las bases siguientes. Cuando todos los del equipo que batea quedaron afuera, los equipos cambian de papel.
+El rounders es el juego inglés del que viene el béisbol. Se juega en una cancha con cuatro bases (postes o marcas) dispuestas en ronda, más un lugar para batear. Un equipo batea y el otro está en el campo. Cada bateador, después de batear, corre de base en base. El que da la vuelta completa y llega a la cuarta base anota un punto, que se llama "rounder". El que llegó a una base se queda ahí, y cuando batea el siguiente compañero puede seguir corriendo a las bases siguientes. Cuando todos los del equipo que batea quedaron afuera, los equipos cambian de papel.
 
 1. Se arma la cancha. Hay un lanzador (del equipo del campo) y un bateador (del equipo que batea), y los dos tienen una soga.
 2. El lanzador dice el nombre de un nudo y le tira una soga a cualquier jugador del campo.
@@ -177,7 +177,7 @@ El rounders es el juego inglés del que viene el béisbol. Se juega en una canch
 Rounders, but no bat or ball. Pitcher and batter have ropes. Pitcher calls name of a knot and throws rope to any fielder. If batter reaches 1st base with knot right, he stays there; if fielder’s rope, tied right, gets there first, batter out; if batter cannot tie knot, out; if fielder cannot tie it, one rounder to batting side, whatever else happens. A correctly knotted rope may run out a player on 2nd or 3rd base, as in rounders, if fielders wish. The fielders must get the rope in turn, not only the best knotter.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, «Knotting Rounders». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, "Knotting Rounders". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

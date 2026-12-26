@@ -183,7 +183,7 @@ Visitá un bosque local en al menos dos estaciones diferentes. Registrá tus obs
 ## Cierre
 - ¿Qué cambios observaste entre estaciones?
 - ¿Cómo se adaptan los animales y plantas a las estaciones?
-- ¿Qué compromiso adquieres para observar la naturaleza?
+- ¿Qué compromiso asumís para observar la naturaleza?
 
 ---
 ## Texto original completo de la actividad

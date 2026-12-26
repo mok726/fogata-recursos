@@ -11,7 +11,7 @@ summary: "Pintar mapas con la menor cantidad de colores."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «The Poor Cartographer (Graph Coloring)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"The Poor Cartographer (Graph Coloring)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -73,11 +73,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «The Poor Cartographer (Graph Coloring)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"The Poor Cartographer (Graph Coloring)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/graph-colouring/unplugged-13-graph_colouring_0.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Graph Colouring»"
+  - title: "Classic CS Unplugged, página de la actividad \"Graph Colouring\""
     url: "https://classic.csunplugged.org/activities/graph-colouring/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -158,7 +158,7 @@ Un cartógrafo (alguien que hace mapas) tiene que pintar los países de un mapa.
 ## Desarrollo
 1. Explicá el problema con un ejemplo en el pizarrón: cuatro países, Norte, Oeste, Este y Sur. Si Norte es rojo, Oeste y Este no pueden ser rojos. Oeste puede ser verde, y Este también, porque no tocan entre sí. Sur puede ser rojo. ¡Alcanzan dos colores! Dos países que se tocan en un solo punto no cuentan como vecinos.
 2. Repartí el mapa que se puede pintar con dos colores. Que intenten hacerlo con solo dos.
-3. Mientras pintan, muchos descubren la regla del «tiene que ser»: en cuanto se pinta un país, todos sus vecinos tienen que ser del otro color. Es mejor que la descubran solos.
+3. Mientras pintan, muchos descubren la regla del "tiene que ser": en cuanto se pinta un país, todos sus vecinos tienen que ser del otro color. Es mejor que la descubran solos.
 4. Sugerí usar fichas de colores en lugar de pintar directamente, así pueden cambiar de idea.
 5. A medida que terminan, pasan al siguiente mapa: uno de tres colores y otro que necesita cuatro.
 6. Los que terminan todo: que intenten dibujar un mapa que necesite cinco colores.
@@ -174,7 +174,7 @@ Dos chicos pintan el mismo mapa por turnos. Uno trata de hacerlo bien; el otro p
 ## Notas para el educador
 - Está demostrado que cualquier mapa dibujado en un papel o en un globo se puede pintar con cuatro colores. La idea se planteó en 1852 y se demostró recién en 1976. Los chicos suelen creer que encontraron un mapa que necesita cinco, pero siempre hay una forma de pintarlo con cuatro.
 - En un mapa dibujado sobre una dona (un toro) pueden hacer falta cinco colores, y siempre alcanza con cinco.
-- Este es un ejemplo de «coloreo de grafos». Con mapas chicos es fácil, pero cuando hay muchos países el tiempo para encontrar la mejor solución crece de forma explosiva: cada país que se agrega multiplica por cuatro las combinaciones posibles. Por eso, en problemas reales como los horarios de una escuela grande, las computadoras buscan soluciones muy buenas aunque no sean perfectas.
+- Este es un ejemplo de "coloreo de grafos". Con mapas chicos es fácil, pero cuando hay muchos países el tiempo para encontrar la mejor solución crece de forma explosiva: cada país que se agrega multiplica por cuatro las combinaciones posibles. Por eso, en problemas reales como los horarios de una escuela grande, las computadoras buscan soluciones muy buenas aunque no sean perfectas.
 
 ---
-**Fuente:** traducción y adaptación de «The Poor Cartographer (Graph Coloring)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/graph-colouring/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/graph-colouring/unplugged-13-graph_colouring_0.pdf).
+**Fuente:** traducción y adaptación de "The Poor Cartographer (Graph Coloring)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/graph-colouring/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/graph-colouring/unplugged-13-graph_colouring_0.pdf).

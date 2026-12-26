@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ rama_rovers:
 Una carrera de postas en la que se avanza llevando un objeto apretado entre las rodillas.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Se marca un recorrido, por ejemplo hasta un punto y de vuelta.
 2. Cada equipo tiene un objeto que se pueda sostener entre las rodillas, por ejemplo una bolsita de tela llena de porotos.
@@ -162,7 +162,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 Teams in file, each player in turn goes round a given course carrying some suitable object between his knees (e.g. bean bag) but without touching it with his hands. First team to finish wins. If a player drops the bag he starts again.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 81, «Grasshopper Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 81, "Grasshopper Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

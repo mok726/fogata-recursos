@@ -3,12 +3,12 @@ title: "Súper Difusión"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/super-difusion/"
-description: "Cada papelito es un «celular» con dos contactos anotados; uno tiene marcada una flor y «manda» una foto a sus contactos, que se paran y la reenvían a los suyos, hasta que casi todo el grupo está de pie. Una forma de ver lo rápido que se esparce algo en internet y cómo frenar lo falso."
+description: "Cada papelito es un \"celular\" con dos contactos anotados; uno tiene marcada una flor y \"manda\" una foto a sus contactos, que se paran y la reenvían a los suyos, hasta que casi todo el grupo está de pie. Una forma de ver lo rápido que se esparce algo en internet y cómo frenar lo falso."
 summary: "Ver con el cuerpo lo rápido que se difunde algo en internet."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Súper difusión» (p. 59-60)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Súper difusión\" (p. 59-60)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -133,7 +133,7 @@ Un juego para ver cuánto tarda un mensaje en llegar a casi todos cuando cada un
 
 ## Desarrollo
 1. Dale a cada uno un papelito y un lápiz. El papelito es su celular: está conectado a internet, pero todavía no tiene contactos.
-2. Se mueven por el lugar y consiguen que otras **dos** personas escriban su nombre en su «celular», cuidando de escribir el propio en al menos otro celular. Al terminar, cada uno tiene dos nombres anotados.
+2. Se mueven por el lugar y consiguen que otras **dos** personas escriban su nombre en su "celular", cuidando de escribir el propio en al menos otro celular. Al terminar, cada uno tiene dos nombres anotados.
 3. Ya sentados, dan vuelta los papelitos. Quien tiene la flor decidió mandar una foto o una noticia a sus dos contactos (podés inventar qué es, según el grupo). Lee los dos nombres y esas personas se paran: recibieron el mensaje.
 4. Cada uno que se para lo reenvía a sus dos contactos, que también se paran.
 5. Sigan hasta que casi todos estén parados. Si un nombre se repite, muestra cómo el mismo contenido puede llegar más de una vez.
@@ -152,10 +152,10 @@ Charlen:
 - Podés ayudar a frenar la difusión no compartiendo lo inapropiado, falso o engañoso, y denunciándolo. Cada reacción, comentario o compartido le da más alcance.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Súper difusión», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Súper difusión", traducida al rioplatense y adaptada.
 - Para seguir con el tema de las noticias falsas, hacé después [¿Verdadero o Falso?](/activities/verdadero-o-falso-noticias/).
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Súper difusión».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Súper difusión".

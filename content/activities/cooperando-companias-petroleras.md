@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Cooperando"
 image: "/imagenes/actividades/cooperando-companias-petroleras.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ rama_rovers:
 # Cooperando: las Compañías Petroleras
 
 ## Resumen
-Cada grupo de seis tiene cinco «compañías petroleras» (A a E) y una persona observadora. Durante seis rondas negocian y votan en secreto si suben el precio del combustible. Si todas votan SÍ ganan 5 millones cada una; si unas votan SÍ y otras NO, las del SÍ ganan 1 millón y las del NO 10 millones; si todas votan NO, pierden 5 millones. El planteo es ambiguo a propósito: ¿hay que ganar cada una o ganar todas juntas? La reflexión final habla de confianza, acuerdos y cooperación.
+Cada grupo de seis tiene cinco "compañías petroleras" (A a E) y una persona observadora. Durante seis rondas negocian y votan en secreto si suben el precio del combustible. Si todas votan SÍ ganan 5 millones cada una; si unas votan SÍ y otras NO, las del SÍ ganan 1 millón y las del NO 10 millones; si todas votan NO, pierden 5 millones. El planteo es ambiguo a propósito: ¿hay que ganar cada una o ganar todas juntas? La reflexión final habla de confianza, acuerdos y cooperación.
 
 ## Preparación
 1. Prepará una copia por grupo del cuadro de ganancias mensuales y del cuadro de ganancias y pérdidas.
@@ -155,7 +155,7 @@ Cada grupo de seis tiene cinco «compañías petroleras» (A a E) y una persona 
 
 ## Desarrollo
 1. Dividí al grupo en grupos de seis. Pedí voluntarios para observar y explicales su tarea aparte.
-2. Explicá a todos: «Son representantes de compañías petroleras y se reunieron para discutir si conviene subir el precio del petróleo. Su objetivo como compañías es ganar el máximo de dinero posible. Tengan eso en cuenta al negociar y al hacer las seis votaciones, que representan sus ganancias de los próximos seis meses».
+2. Explicá a todos: "Son representantes de compañías petroleras y se reunieron para discutir si conviene subir el precio del petróleo. Su objetivo como compañías es ganar el máximo de dinero posible. Tengan eso en cuenta al negociar y al hacer las seis votaciones, que representan sus ganancias de los próximos seis meses".
 3. En cada ronda: la persona observadora muestra el cuadro de ganancias; las compañías negocian lo que van a votar; cada representante escribe SÍ o NO en un papel con la letra de su compañía y se lo da a quien observa, que revela los votos y anota las ganancias o pérdidas de cada compañía.
 4. Después de cada votación, las compañías pueden volver a hablar y negociar antes de la siguiente, hasta llegar a la sexta.
 5. Cuando todos los grupos votaron seis veces, pasen a la reflexión en grupo grande.
@@ -249,6 +249,6 @@ Tabla 1 cuadro de ganancias mensuales Votación: ¿Subida de precios de los carb
 - Desacuerdo total: Todas votan NO. Pierden 5M. NO: -5M.
 Tabla 2 Cuadro de ganancias y pérdidas Columnas: Compañías A, B, C, D y E. Filas: cada votación (ganancias/pérdidas en cada votación) y Total.
 ---
-**Fuente:** *Cooperando*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Cooperando*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

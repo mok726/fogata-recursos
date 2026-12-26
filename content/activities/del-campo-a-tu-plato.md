@@ -177,7 +177,7 @@ Investigá el ciclo de vida de un alimento desde su producción hasta tu plato, 
 ## Cierre
 - ¿Cómo afecta este alimento al medio ambiente?
 - ¿Podés sustituirlo por una alternativa más sostenible?
-- ¿Qué compromiso adquieres para elegir alimentos más sostenibles?
+- ¿Qué compromiso asumís para elegir alimentos más sostenibles?
 
 ---
 ## Texto original completo de la actividad

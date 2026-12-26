@@ -8,7 +8,7 @@ summary: "Colgar las actividades del grupo en los ODS para ver a qué objetivos 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Impact with the Sustainable Development Goals»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Impact with the Sustainable Development Goals\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Impact with the Sustainable Development Goals"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -138,7 +138,7 @@ Más del 40 % de la población mundial tiene entre 10 y 24 años: la mayor gener
 - Papelitos autoadhesivos y marcadores.
 
 ## Desarrollo
-1. **Si el grupo no conoce los ODS**, empiecen por ahí: el original recomienda los materiales de «La Lección Más Grande del Mundo» (en español) y los recursos de la AMGS sobre los ODS.
+1. **Si el grupo no conoce los ODS**, empiecen por ahí: el original recomienda los materiales de "La Lección Más Grande del Mundo" (en español) y los recursos de la AMGS sobre los ODS.
 2. **Si ya los conocen:** repasen las actividades del grupo de los últimos seis a nueve meses y escriban cada una en un papelito.
 3. En cinco minutos, todos en fila y por turnos, cuelguen cada actividad en el ODS con el que creen que se relaciona. Algunas pueden ir en más de uno. ¿Cuántas logran ubicar?
 4. Fíjense qué ODS tiene más papelitos y charlen si representa un tema en el que les gustaría trabajar más. Por ejemplo, si es el ODS 2, Hambre Cero, piensen qué más podrían hacer.
@@ -150,18 +150,18 @@ Más del 40 % de la población mundial tiene entre 10 y 24 años: la mayor gener
 - ¿Qué ODS quedaron vacíos? ¿Por qué creen que pasa?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
-- **Para seguir:** lleven la idea a la acción y mejoren su comunidad. El original recomienda el material de la AMGS «Be the Change» sobre proyectos comunitarios.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Para seguir:** lleven la idea a la acción y mejoren su comunidad. El original recomienda el material de la AMGS "Be the Change" sobre proyectos comunitarios.
 - Funciona bien también como evaluación de mitad de año.
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Impact with the Sustainable Development Goals» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Impact with the Sustainable Development Goals" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 2. IMPACT WITH THE SUSTAINABLE DEVELOPMENT GOALS Learning outcome: Discover the United Nations’ Sustainable Development Goals (SDGs) and see how your group’s activities are connected to them. Preparations: Smartphone, tablet or computer with internet connection (for option 1). Your yearly plan including the activities your group did in the past six to nine months, string, pegs, the 17 SDG goals cut out (you can download the squares here: http://bit.ly/SDGtemplates), post-it notes and markers (for option two) More than 40 per cent of the global population are between the ages of 10 and 24 – the largest youth population ever2. To solve the world’s problems, the next generation needs to know what those problems are. Hundreds of millions of people don’t have enough food to eat; women still earn less than men and have fewer rights; plant and animal species are rapidly vanishing; and the gap between rich and poor is indeed getting wider. The United Nations’ Sustainable Development Goals (SDGs) form a useful lens through which to look at the most pressing global issues. 2 http://www.globalgoals.org/ 30 Option 1. If you don’t know what the SDGs are, here are some useful links and resources with activities you can do with your group: • The World’s Largest Lesson with activities on SDGs: http://worldslargestlesson.globalgoals.org/ • A free global education and learning portal on sustainable development solutions www.thegoals.org • WAGGGS’ work on SDGs: http://bit.ly/SDGsWAGGGS • International Day of the Girl WAGGGS’ activity packs focusing on the SDGs: http://bit.ly/IDG2017TeamGirl Option 2. If the SDGs aren’t new to your group, find out how much you have contributed to the goals • Put a string across the room, like a laundry line, high enough for the youth members to reach it. Hang the 17 goals across the line. • Review your group’s activities from the past six to nine months and match each activity with the SDG that you think was related, using sticking notes. • The group has five minutes to match their activities to the Goals on the string. Everyone stands in one line and they each take turns. Some activities might match to more than one goal. How many can they get? • See which goal has the most notes. Discuss with your group whether this goal represents an issue you would like to work more on. For example, if you have chosen SDG 2: Zero hunger, brainstorm ideas of what more you can do. Ask your group: • Who else can you involve in this initiative: your friends, your family, your school? • What is your local community or even regional and national authorities doing to tackle this issue? • Is there anything you can do to raise awareness or speak out for this issue? Take it further: Put your idea into action and make your community a better place! Use our toolkit on community action projects: Be the Change (http://bit.ly/BTCResource), to help you! 31
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Impact with the Sustainable Development Goals». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Impact with the Sustainable Development Goals". London: WAGGGS.

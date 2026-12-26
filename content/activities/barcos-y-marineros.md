@@ -182,7 +182,7 @@ Construí un barco que flote y que no se voltee, y compite para ver quién carga
 ## Cierre
 - ¿Qué diseño funcionó mejor y por qué?
 - ¿Cómo se mantiene un barco equilibrado?
-- ¿Qué compromiso adquieres para aprender sobre navegación?
+- ¿Qué compromiso asumís para aprender sobre navegación?
 
 ---
 ## Texto original completo de la actividad

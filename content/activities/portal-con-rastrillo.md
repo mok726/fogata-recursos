@@ -74,7 +74,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Portcullis Gateway» (2006)"
+  - title: "Ropes and Poles, \"Portcullis Gateway\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/01/portcullis-gateway.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -90,7 +90,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Portcullis Gateway» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Portcullis Gateway\" (CC BY-NC-SA 2.5)"
     year: 2006
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -176,7 +176,7 @@ Un portal sencillo para la entrada del rincón de patrulla, con algo especial: l
 ## Notas para el educador
 - Calculá unas tres horas para una patrulla sin experiencia.
 - Las roldanas de ventana son lo mejor; si no hay, mosquetones; y si no, argollas de llavero.
-- El mismo autor muestra otro portal de patrulla con puerta corrediza (entrada «Sliding Door Gateway» de 2007).
+- El mismo autor muestra otro portal de patrulla con puerta corrediza (entrada "Sliding Door Gateway" de 2007).
 
 ---
-**Fuente:** adaptada de la entrada [«Portcullis Gateway»](https://ropesandpoles.blogspot.com/2006/01/portcullis-gateway.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Portcullis Gateway"](https://ropesandpoles.blogspot.com/2006/01/portcullis-gateway.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

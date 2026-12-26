@@ -3,12 +3,12 @@ title: "El Hilo que nos Une"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-hilo-que-nos-une/"
-description: "En ronda, quien tiene el ovillo dice algo verdadero de sí mismo («me gusta nadar») y se lo tira a alguien a quien también le pasa, sin soltar la punta. Al final, todo el grupo queda unido en una telaraña de lana."
+description: "En ronda, quien tiene el ovillo dice algo verdadero de sí mismo (\"me gusta nadar\") y se lo tira a alguien a quien también le pasa, sin soltar la punta. Al final, todo el grupo queda unido en una telaraña de lana."
 summary: "Una telaraña de lana para descubrir lo que el grupo tiene en común."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «A thread that ties you and I»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"A thread that ties you and I\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "A thread that ties you and I"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -135,7 +135,7 @@ En ronda, quien tiene el ovillo dice algo verdadero de sí mismo y se lo tira a 
 ## Desarrollo
 El objetivo del juego es que toda la ronda quede conectada por una telaraña de hilo.
 1. El grupo se para en ronda y alguien sostiene la punta del ovillo.
-2. Quien tiene el ovillo dice algo verdadero de sí mismo, por ejemplo: «me gusta nadar», «tengo ojos celestes», «tengo un hermano».
+2. Quien tiene el ovillo dice algo verdadero de sí mismo, por ejemplo: "me gusta nadar", "tengo ojos celestes", "tengo un hermano".
 3. Los que también cumplen con esa frase levantan la mano y avisan.
 4. Quien tiene el ovillo se lo tira a uno de ellos, sin soltar su parte del hilo.
 5. La nueva persona repite: dice algo nuevo de sí misma y tira el ovillo, sin soltar su parte. No se puede repetir una frase.
@@ -149,15 +149,15 @@ El objetivo del juego es que toda la ronda quede conectada por una telaraña de 
 - Lo que tiene en común el grupo, ¿lo tendrá también mucha otra gente?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 
 ## Texto original completo de la actividad
 
-Actividad «A thread that ties you and I» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "A thread that ties you and I" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
-Onerd Onl Ccy yor ond • Recognise the similarities between you and your peers • See how your group is connected to each other • Abig ball of string or yarn x 415 minutes WHAT HAPPENS The aim of this game is to have everyone in your circle connected to each other by a web of string 1. The group stands in a circle, with one participant holding the end of the ball of string. 2. The person holding the ball makes a statement that is true about themselves, e.g | like swimming, | have blue eyes, | have a brother 3. The participants in the circle who that statement applies to raise their hands and call out 4. The person with the ball then throws the string to one of the participants the statement applies to while keeping hold of the end of the string 5. The new person then repeats this process with a new statement about themself and throws the ball on while still keeping a hold of a part of it. No statement can be repeated. 6. By the end of the game everyone should be included in the web ideally several times. 7. The facilitator leads a debrief discussion with the questions below e« What have you learnt about someone that surprised you? • Did you have anything in common with someone what you didn’t expect? • What do you think the string could be in real life? • In life, when do we love and appreciate our own uniqueness and difference and when do you feel it’s better to be like others? • Would things common to the group be common to many other people?
+Onerd Onl Ccy yor ond • Recognise the similarities between you and your peers • See how your group is connected to each other • Abig ball of string or yarn x 415 minutes WHAT HAPPENS The aim of this game is to have everyone in your circle connected to each other by a web of string 1. The group stands in a circle, with one participant holding the end of the ball of string. 2. The person holding the ball makes a statement that is true about themselves, e.g | like swimming, | have blue eyes, | have a brother 3. The participants in the circle who that statement applies to raise their hands and call out 4. The person with the ball then throws the string to one of the participants the statement applies to while keeping hold of the end of the string 5. The new person then repeats this process with a new statement about themself and throws the ball on while still keeping a hold of a part of it. No statement can be repeated. 6. By the end of the game everyone should be included in the web ideally several times. 7. The facilitator leads a debrief discussion with the questions below e"What have you learnt about someone that surprised you? • Did you have anything in common with someone what you didn’t expect? • What do you think the string could be in real life? • In life, when do we love and appreciate our own uniqueness and difference and when do you feel it’s better to be like others? • Would things common to the group be common to many other people?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «A thread that ties you and I». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "A thread that ties you and I". London: WAGGGS.

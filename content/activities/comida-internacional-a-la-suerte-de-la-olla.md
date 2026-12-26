@@ -194,7 +194,7 @@ Organizá una cena internacional donde cada invitado trae un plato de un país d
 ## Cierre
 - ¿Qué plato internacional te gustó más?
 - ¿Cómo te hizo sentir compartir este evento?
-- ¿Qué compromiso adquieres para seguir difundiendo el mensaje contra el hambre?
+- ¿Qué compromiso asumís para seguir difundiendo el mensaje contra el hambre?
 
 ---
 ## Texto original completo de la actividad

@@ -31,7 +31,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Infografía «La Gran Industria Alimentaria» de Manos Unidas (enlace)"
+  - "Infografía \"La Gran Industria Alimentaria\" de Manos Unidas (enlace)"
   - "Proyector o pantalla"
   - "El cuadro de trabajo del anexo, uno por grupo"
   - "Celulares o computadoras con internet para investigar"
@@ -78,7 +78,7 @@ link:
     caption: "Material original de Manos Unidas, en castellano (PDF)"
     icon: "pdf"
   - url: "https://view.genially.com/6a71f87d8f96b9adcc69b910"
-    caption: "Infografía «La Gran Industria Alimentaria» de Manos Unidas (Genially)"
+    caption: "Infografía \"La Gran Industria Alimentaria\" de Manos Unidas (Genially)"
     icon: "link"
   - url: "https://www.unccd.int/land-and-life"
     caption: "Suelos: Land & life (UNCCD)"
@@ -99,7 +99,7 @@ link:
     caption: "Propiedad de la tierra (UNCCD)"
     icon: "link"
   - url: "https://viacampesina.org/es/pertenecemos-a-la-tierra/"
-    caption: "Propiedad de la tierra: «Pertenecemos a la tierra» (Vía Campesina)"
+    caption: "Propiedad de la tierra: \"Pertenecemos a la tierra\" (Vía Campesina)"
     icon: "link"
   - url: "https://natureduca.com/blog/la-agricultura-ecologica-y-sostenible-y-los-fertilizantes-organicos/"
     caption: "Fertilizantes orgánicos (Natureduca)"
@@ -189,7 +189,7 @@ rama_rovers:
 # La Gran Industria Alimentaria
 
 ## Resumen
-Se proyecta la infografía «La Gran Industria Alimentaria», que muestra los cuatro factores con que la gran industria produce alimentos en masa (mucha tierra, fertilizantes y pesticidas, maquinaria y mucha agua) y sus consecuencias humanas y ambientales. Cuatro grupos buscan explicaciones razonadas para esas consecuencias, investigando en internet con preguntas guía, y después cada grupo expone al resto.
+Se proyecta la infografía "La Gran Industria Alimentaria", que muestra los cuatro factores con que la gran industria produce alimentos en masa (mucha tierra, fertilizantes y pesticidas, maquinaria y mucha agua) y sus consecuencias humanas y ambientales. Cuatro grupos buscan explicaciones razonadas para esas consecuencias, investigando en internet con preguntas guía, y después cada grupo expone al resto.
 
 ## Preparación
 1. Revisá la infografía y tené listo el enlace para proyectarla.
@@ -197,7 +197,7 @@ Se proyecta la infografía «La Gran Industria Alimentaria», que muestra los cu
 3. Decidí si todos los grupos investigan todos los elementos (agua, tierras, contaminación…) o si repartís un elemento por grupo.
 
 ## Desarrollo
-1. Proyectá la infografía. Si hace falta, explicá qué es la «gran industria alimentaria»: parte de los alimentos que consumimos los producen grandes empresas que controlan los mercados. ¿Cómo producen? La infografía muestra los cuatro factores principales: necesidad de mucha tierra, fertilizantes y pesticidas asociados a las semillas, maquinaria y tecnificación, y mucho uso de agua.
+1. Proyectá la infografía. Si hace falta, explicá qué es la "gran industria alimentaria": parte de los alimentos que consumimos los producen grandes empresas que controlan los mercados. ¿Cómo producen? La infografía muestra los cuatro factores principales: necesidad de mucha tierra, fertilizantes y pesticidas asociados a las semillas, maquinaria y tecnificación, y mucho uso de agua.
 2. Dividí en cuatro grupos y entregá a cada uno su cuadro de trabajo.
 3. En grupo grande, guiá la lectura del primer círculo de la infografía (colores e íconos blancos), que muestra lo que caracteriza a las grandes industrias agroalimentarias. Después explicá que los íconos grises son las consecuencias humanas y ambientales de esos elementos.
 4. Cada grupo busca explicaciones razonadas para esas consecuencias, con ayuda de las preguntas del cuadro y de información en internet. Algunas preguntas:
@@ -294,6 +294,6 @@ Páginas web con recursos interesantes para investigar:
 - http://www.cieau.com/les-ressources-en-eau/dans-le-monde/ressources-en-eau-monde
 - https://www.unccd.int/sites/default/files/2018-06/GLO%20Spanish_Ch8.pdf
 ---
-**Fuente:** *La gran industria alimentaria*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *La gran industria alimentaria*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

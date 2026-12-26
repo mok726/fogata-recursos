@@ -82,7 +82,7 @@ license:
   name: "© Editorial CCS – Sin autorización todavía"
   url: "https://www.editorialccs.com/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Educar en la autoestima: propuestas para la escuela y el tiempo libre», de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el libro \"Educar en la autoestima: propuestas para la escuela y el tiempo libre\", de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Editorial CCS y los autores (Quiles y Espada): autorización solicitada el 19/11/2026, esperando respuesta."
   status: "permiso-pendiente"
@@ -93,7 +93,7 @@ attributions:
     role: "autores de la actividad original"
     year: 2010
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -153,19 +153,19 @@ rama_rovers:
 Una actividad para reconocer los cambios positivos que vemos en los demás y en nosotros, felicitarnos por los logros y motivarnos a seguir cambiando.
 
 ## Preparación
-Armen una ficha con la lista de nombres del grupo y dos columnas al lado: «Antes» y «Ahora».
+Armen una ficha con la lista de nombres del grupo y dos columnas al lado: "Antes" y "Ahora".
 
 ## Desarrollo
 1. Cada uno piensa en sus compañeros y en cómo eran tiempo atrás, por ejemplo, cuando se conocieron.
 2. Para cada persona, elige un aspecto (una conducta, una actitud, una habilidad) en el que notó un cambio positivo.
-3. En «Antes» anota cómo era, con algún ejemplo, y en «Ahora», cómo es hoy.
+3. En "Antes" anota cómo era, con algún ejemplo, y en "Ahora", cómo es hoy.
 
-   *Ejemplo:* Luis casi no hablaba cuando se armó el grupo; hoy siempre dice lo que piensa. Antes: «reservado, tímido». Ahora: «abierto, comunicativo».
+   *Ejemplo:* Luis casi no hablaba cuando se armó el grupo; hoy siempre dice lo que piensa. Antes: "reservado, tímido". Ahora: "abierto, comunicativo".
 4. Pongan en común.
 
-**Variante:** si hay mucha confianza, sumen una tercera columna, «Te pediría...», para sugerirle un cambio a cada uno.
+**Variante:** si hay mucha confianza, sumen una tercera columna, "Te pediría...", para sugerirle un cambio a cada uno.
 
-> **Nota para el educador:** funciona en grupos con cierta historia juntos. Cuidado con herir a alguien: puede darle demasiado peso a lo que se dijo del «antes». Háganla en un clima de confianza, donde se pueda charlar en forma personal y sincera.
+> **Nota para el educador:** funciona en grupos con cierta historia juntos. Cuidado con herir a alguien: puede darle demasiado peso a lo que se dijo del "antes". Háganla en un clima de confianza, donde se pueda charlar en forma personal y sincera.
 
 ## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó? ¿Les resultó fácil completar las fichas? ¿Participaron?

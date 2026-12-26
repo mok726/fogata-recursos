@@ -177,7 +177,7 @@ Invitá a un geólogo para hablar sobre las rocas del bosque. Creá una exhibici
 ## Cierre
 - ¿Qué aprendiste sobre el rol de las rocas en el bosque?
 - ¿Cómo contribuyen las rocas al ecosistema forestal?
-- ¿Qué compromiso adquieres para seguir aprendiendo sobre geología?
+- ¿Qué compromiso asumís para seguir aprendiendo sobre geología?
 
 ---
 ## Texto original completo de la actividad

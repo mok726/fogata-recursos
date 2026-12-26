@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de la «Recopilación de experiencias de la campaña 2012 Jugando juntos/as» de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de la \"Recopilación de experiencias de la campaña 2012 Jugando juntos/as\" de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -165,13 +165,13 @@ Los cuentos tradicionales transmiten una idea de cómo tienen que ser los varone
 4. Debatan con preguntas como estas:
    - ¿Cómo son los varones de los cuentos? ¿Y las mujeres?
    - ¿Cómo se comportan unos y otros?
-   - ¿A quién hay que salvar? ¿Quién hace la «acción heroica»?
+   - ¿A quién hay que salvar? ¿Quién hace la "acción heroica"?
    - ¿Quién toma las decisiones?
 5. Cierren con la idea central: las cualidades, las habilidades y los gustos de cada uno no vienen determinados por ser nena o varón.
 
 ### Variantes
 - En lugar de cuentos, usen chistes que conozcan los protagonistas.
-- La publicación propone seguir con «Rehaciendo cuentos»: reescribir el cuento cambiando los roles.
+- La publicación propone seguir con "Rehaciendo cuentos": reescribir el cuento cambiando los roles.
 
 ## Cierre
 - ¿Reconocen los estereotipos de género?

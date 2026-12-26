@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Salud y TIC» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Salud y TIC\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -159,7 +159,7 @@ Surgió de ver, acampada tras acampada, lobatos sin neceser o con la mitad de la
 3. ¿Encontraron todas las palabras?
 4. En la próxima acampada, ¿todos llevaron su neceser completo?
 
-> **Nota para el educador:** la publicación de Scouts de España trae también un «Taller de mochila» (tercer premio del concurso), con una lista de todo lo que hay que llevar y una carrera por seisenas para armar la mochila. No lo sumamos como ficha aparte porque ya está [Preparar la Mochila](/activities/preparar-la-mochila/), de Baden-Powell. El texto original se puede consultar en la publicación (ver enlace de la fuente).
+> **Nota para el educador:** la publicación de Scouts de España trae también un "Taller de mochila" (tercer premio del concurso), con una lista de todo lo que hay que llevar y una carrera por seisenas para armar la mochila. No lo sumamos como ficha aparte porque ya está [Preparar la Mochila](/activities/preparar-la-mochila/), de Baden-Powell. El texto original se puede consultar en la publicación (ver enlace de la fuente).
 
 > **Nota de adaptación:** agregamos a la lista el protector solar y el repelente, que en un campamento de verano en Argentina no pueden faltar.
 
@@ -195,7 +195,7 @@ Un neceser. Tantas copias como educandos tengamos de la sopa de letras.
 3. Han sabido sacar todas las palabras de la sopa de letras.
 4. Hemos logrado un orden en los educandos.
 
-**De la ficha «Taller de mochila» de la misma publicación (Anexo, apartado Neceser):** cepillo de dientes, pasta de dientes, cepillo del pelo, desodorante, toallitas húmedas, toalla de mano, cacao, crema hidratante, colonia fresca, jabón de manos.
+**De la ficha "Taller de mochila" de la misma publicación (Anexo, apartado Neceser):** cepillo de dientes, pasta de dientes, cepillo del pelo, desodorante, toallitas húmedas, toalla de mano, cacao, crema hidratante, colonia fresca, jabón de manos.
 
 ---
 **Citación requerida:**

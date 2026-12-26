@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,8 +155,8 @@ El aire pesa y empuja, y ese empuje (la presión atmosférica) sube y baja con e
 ## Desarrollo
 1. **La tapa:** corten el cuello del globo y estiren el resto sobre la boca del frasco, bien tenso, como un parche de tambor. Sujétenlo con la banda elástica. El aire de adentro queda encerrado.
 2. **La aguja:** peguen una punta del sorbete en el centro del globo con una gotita de plasticola o cinta. La otra punta queda libre, apuntando hacia afuera.
-3. **La escala:** pongan el frasco junto a una cartulina apoyada en la pared. Marquen dónde apunta el sorbete y escriban la fecha. Arriba escriban «buen tiempo» y abajo «mal tiempo».
-4. **El lugar:** tiene que estar siempre en el mismo lugar, a la sombra y lejos de la estufa. Si se calienta o se enfría, el aire de adentro cambia y el barómetro «miente».
+3. **La escala:** pongan el frasco junto a una cartulina apoyada en la pared. Marquen dónde apunta el sorbete y escriban la fecha. Arriba escriban "buen tiempo" y abajo "mal tiempo".
+4. **El lugar:** tiene que estar siempre en el mismo lugar, a la sombra y lejos de la estufa. Si se calienta o se enfría, el aire de adentro cambia y el barómetro "miente".
 5. **Las lecturas:** dos veces por día marquen la posición del sorbete y anoten cómo está el cielo.
 6. **Cómo funciona:** si la presión de afuera **sube**, empuja el globo hacia adentro y la punta libre del sorbete **sube**. Si la presión **baja**, el aire del frasco infla un poco el globo y la punta **baja**.
 
@@ -169,4 +169,4 @@ El aire pesa y empuja, y ese empuje (la presión atmosférica) sube y baja con e
 
 > **Nota para el educador:** los cambios son chiquitos y lentos; tené paciencia y pedí que marquen con una línea fina. Con Caminantes podés agregar los datos de presión del servicio meteorológico (en hectopascales) y armar un gráfico de las dos curvas.
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie "Estación meteorológica de patrulla":** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

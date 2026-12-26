@@ -9,7 +9,7 @@ summary: "El ciclo de la vida con semillas y un museo interactivo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La mort» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La mort\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1144-mort"
-    caption: "Ficha original: «La mort» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"La mort\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -149,7 +149,7 @@ La muerte no tiene que ser un tema tabú. Con cabezas germinadoras y un museo de
 ## Desarrollo
 
 **Paso 1: el ciclo de la vida en la naturaleza (15 min).** Este paso se hace una o dos semanas antes del resto. La naturaleza muestra muy bien la vida: crece, se alimenta y termina muriendo, y eso es normal.
-1. Armen con el grupo cabezas germinadoras (una cara dibujada en una maceta o vasito, con semillas que al crecer parecen pelo). Les Scouts usa la ficha «Green hair» de su Wood'kit.
+1. Armen con el grupo cabezas germinadoras (una cara dibujada en una maceta o vasito, con semillas que al crecer parecen pelo). Les Scouts usa la ficha "Green hair" de su Wood'kit.
 2. Pregunten qué necesitan las semillas para germinar, crecer y estar bien: luz, agua y aire.
 3. Cada uno se lleva su cabeza a casa, la cuida dándole lo que necesita y la trae a la reunión siguiente.
 
@@ -165,7 +165,7 @@ Después, repasen por qué etapas pasó la semilla:
 - **Nacer:** los chicos pasan por un túnel que representa el nacimiento. A lo largo del túnel pueden poner imágenes de cómo se desarrolla un bebé en la panza, mes a mes. Al salir, cada uno cuenta algo que recuerde de cuando era chiquito.
 - **Crecer:** armen con el grupo un hilo de Ariadna (una soga larga) decorado con objetos y ropa de la infancia y la adolescencia: pantalones cada vez más grandes, juegos y juguetes cada vez más complejos… Al final del hilo, cada uno cuenta en qué se da cuenta de que creció.
 - **Envejecer:** se disfrazan de personas mayores e imitan cómo se mueve su cuerpo. Ofrezcan accesorios para estimular la creatividad. Después pregunten: ¿qué podés hacer ahora que no vas a poder hacer cuando seas grande? ¿Y qué no podés hacer ahora que vas a poder hacer más adelante?
-- **Morir:** usen un apoyo visual, como un fragmento de «El rey león» o de «Bambi», una canción («Le petit âne gris», de Hugues Aufray, en el original) o un libro infantil (en la biblioteca del barrio seguro hay uno que sirve). Cada uno elige una emoción que represente lo que siente en ese momento, con una rueda de las emociones o cartas de emociones. Siéntense en ronda y hagan una vuelta de palabra, si quieren con un bastón de la palabra: cada uno nombra su emoción y explica por qué la eligió.
+- **Morir:** usen un apoyo visual, como un fragmento de "El rey león" o de "Bambi", una canción ("Le petit âne gris", de Hugues Aufray, en el original) o un libro infantil (en la biblioteca del barrio seguro hay uno que sirve). Cada uno elige una emoción que represente lo que siente en ese momento, con una rueda de las emociones o cartas de emociones. Siéntense en ronda y hagan una vuelta de palabra, si quieren con un bastón de la palabra: cada uno nombra su emoción y explica por qué la eligió.
 
 Para cerrar, repartan una hoja en blanco y propongan escribir una palabra o hacer un dibujo para una persona o un animal que haya muerto. Quien nunca haya perdido a nadie puede dibujar libremente, recordando lo que acaba de vivir.
 
@@ -175,14 +175,14 @@ Terminen con una vuelta de palabra: cada uno cuenta cómo se siente y qué se ll
 ## Notas para el educador
 - **Por qué hablar de la muerte:** con los chicos, la muerte no tiene que ser un tema tabú. No hay que esquivar su curiosidad ni presentarla como algo negativo, sino simplemente como un hecho. Lo que no se dice y las preguntas sin respuesta pueden generarles angustia y culpa.
 - **Cuidado:** como en las versiones de 2006, no conviene hacer esta actividad si alguien del grupo está atravesando una pérdida reciente; si lo hacen, hablen antes con esa persona y su familia. Si alguien se angustia, acompáñenlo aparte y sigan el protocolo de cuidado de su organización. Respeten todas las creencias, también la de quienes no creen en nada después de la muerte.
-- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): «Cet été-là» (Ernest et Célestine), de Gabrielle Vincent; «Grand-père est mort», de Dominique de Saint Mars y Serge Bloch; «Une maman comme le vent», de Agnès Bertron.
+- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): "Cet été-là" (Ernest et Célestine), de Gabrielle Vincent; "Grand-père est mort", de Dominique de Saint Mars y Serge Bloch; "Une maman comme le vent", de Agnès Bertron.
 - **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](/activities/hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](/activities/rincones-sobre-la-muerte/).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «La mort»
+### Baladins: "La mort"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1144-mort>
 
@@ -190,7 +190,7 @@ Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1144-mort>
 
 Cette étape se vit une ou deux semaines avant la suite de l’activité. La nature est une super représentation de la vie. Elle grandit, se nourrit et finit par mourir mais cela est tout à fait normal.
 
-Lors de cette activité, propose à ton groupe de réaliser des têtes à germer. Pour cela, sers-toi de la fiche n°4 « Green hair » du Wood’kit. Ensuite, demande aux participants quels sont, selon eux, les besoins de ces graines pour qu’elles puissent germer, grandir et s’épanouir (lumière, eau et l’oxygène pour respirer). Invite-les à la fin de l’activité à repartir chez eux avec leur tête à germer et à en prendre soin, c’est-à-dire répondre aux besoins (lumière, eau et l’oxygène pour respirer). Demande-leur de la ramener à la prochaine réunion.
+Lors de cette activité, propose à ton groupe de réaliser des têtes à germer. Pour cela, sers-toi de la fiche n°4 "Green hair" du Wood’kit. Ensuite, demande aux participants quels sont, selon eux, les besoins de ces graines pour qu’elles puissent germer, grandir et s’épanouir (lumière, eau et l’oxygène pour respirer). Invite-les à la fin de l’activité à repartir chez eux avec leur tête à germer et à en prendre soin, c’est-à-dire répondre aux besoins (lumière, eau et l’oxygène pour respirer). Demande-leur de la ramener à la prochaine réunion.
 
 Étape 2 : Discussion sur les têtes à germer (10 minutes)
 
@@ -234,7 +234,7 @@ Propose à ton groupe de se déguiser en personne âgée, ils jouent à imiter l
 
 Mourir :
 
-Propose-leur un support visuel comme un extrait de film : « Le roi Lion » ou « Bambi », un support audio comme la chanson « Le petit âne gris » de H. Aufray ou un album jeunesse (fais un tour à la bibliothèque du quartier, tu trouveras sans aucun doute un album qui convient). Demande-leur de choisir une émotion qui correspond à leur ressenti du moment. Pour cela, utilise un support (la roue des émotions : https://kairosgame.com/roues-des-emotions ou les cartes émotions : https://lesscouts.be/no_cache/telecharger/grenier1/-/edition/-/4263.html?L=0).
+Propose-leur un support visuel comme un extrait de film : "Le roi Lion" ou "Bambi", un support audio comme la chanson "Le petit âne gris" de H. Aufray ou un album jeunesse (fais un tour à la bibliothèque du quartier, tu trouveras sans aucun doute un album qui convient). Demande-leur de choisir une émotion qui correspond à leur ressenti du moment. Pour cela, utilise un support (la roue des émotions : https://kairosgame.com/roues-des-emotions ou les cartes émotions : https://lesscouts.be/no_cache/telecharger/grenier1/-/edition/-/4263.html?L=0).
 
 Assieds ton groupe en cercle et propose un tour de parole, éventuellement à l’aide d’un bâton de parole. Chacun nomme son émotion et explique son choix. Avant de faire cette activité, précise que ce qui est dit dans le groupe reste dans le groupe et qu’il n’y aura pas de réaction et de jugement dans ce qui est exprimé.
 
@@ -248,17 +248,17 @@ La mort ne doit pas être un sujet tabou avec les enfants. Il ne faut pas évite
 
 Pour aller plus loin…
 
-« Cet été-là, Ernest et Célestine » Gabrielle, V.
+"Cet été-là, Ernest et Célestine" Gabrielle, V.
 
 Ernest et Célestine ont une grande amie, Gazou qui est gravement malade. L’auteur nous raconte les jours de joie et d’insouciance, puis l’inquiétude d’Ernest et Célestine et finalement la confrontation avec la mort. Le livre aborde également la notion du souvenir : le souvenir qui adoucit la tristesse, le souvenir qui aide à s’adapter à l’absence. Un livre empreint de délicatesse et de tendresse.
 
-« Grand-père est mort » Saint Mars,D. et Bloch, S.
+"Grand-père est mort" Saint Mars,D. et Bloch, S.
 
 Max et Lilli apprennent que leur grand-père est mort suite à un arrêt du cœur. Le dialogue se noue autour de questions liées à la mort.
 
-« Une maman comme le vent » Betron, A.
+"Une maman comme le vent" Betron, A.
 
-Louis aime bien parler avec Lucas, parce qu’il connaît toutes sortes de mots, ceux « pour ne pas se laisser marcher sur les pieds » et ceux « qui font tout oublier, quand on s’est fâché ». Quand la maman de Lucas est morte, Louis a voulu consoler son copain, lui dire « des mots qui font du bien ». Il a longtemps cherché, et sa maman l’a aidé à trouver les mots tendres et malins qui ont adouci son chagrin et celui de Lucas.
+Louis aime bien parler avec Lucas, parce qu’il connaît toutes sortes de mots, ceux "pour ne pas se laisser marcher sur les pieds" et ceux "qui font tout oublier, quand on s’est fâché". Quand la maman de Lucas est morte, Louis a voulu consoler son copain, lui dire "des mots qui font du bien". Il a longtemps cherché, et sa maman l’a aidé à trouver les mots tendres et malins qui ont adouci son chagrin et celui de Lucas.
 
 - Matériel
 - Pots

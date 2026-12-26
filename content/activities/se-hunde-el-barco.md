@@ -4,7 +4,7 @@ title: "Sentadas sin Música"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/se-hunde-el-barco/"
-description: "Todos caminan en ronda; cuando suena el silbato, hay que sentarse en el piso, y el último en sentarse sale. Con «¡Crash!», hay que sentarse en grupos del número que se diga."
+description: "Todos caminan en ronda; cuando suena el silbato, hay que sentarse en el piso, y el último en sentarse sale. Con \"¡Crash!\", hay que sentarse en grupos del número que se diga."
 summary: "Sentarse rápido o formar grupos del número que se diga."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -145,11 +145,11 @@ Un juego de ronda para estar atentos y reaccionar rápido: hay que sentarse en e
 
 **Cómo se gana:** gana el último que queda en el juego.
 
-**Con un cuento (variante del original):** en lugar de usar el silbato, el que dirige cuenta una historia mientras los jugadores caminan. Antes de empezar se acuerda una palabra muy común, como «el», «que» o «y». Cada vez que el que dirige dice esa palabra, todos se sientan. El último en sentarse sale. Se puede combinar con el juego que sigue.
+**Con un cuento (variante del original):** en lugar de usar el silbato, el que dirige cuenta una historia mientras los jugadores caminan. Antes de empezar se acuerda una palabra muy común, como "el", "que" o "y". Cada vez que el que dirige dice esa palabra, todos se sientan. El último en sentarse sale. Se puede combinar con el juego que sigue.
 
-**¡Crash! (otro juego del original, parecido):** los jugadores caminan en ronda y, de golpe, el que dirige grita, por ejemplo: «¡Siéntense de a 5!». Todos tienen que juntarse rápido en grupos de exactamente esa cantidad y sentarse en el piso. Los que no consiguen quedar en un grupo completo, sentados, salen del juego. Se sigue con otros números hasta que quedan pocos.
+**¡Crash! (otro juego del original, parecido):** los jugadores caminan en ronda y, de golpe, el que dirige grita, por ejemplo: "¡Siéntense de a 5!". Todos tienen que juntarse rápido en grupos de exactamente esa cantidad y sentarse en el piso. Los que no consiguen quedar en un grupo completo, sentados, salen del juego. Se sigue con otros números hasta que quedan pocos.
 
-**¡Crash! con un cuento (variante del original):** el que dirige cuenta una historia y, cada vez que nombra un número («tres hermanos», «cinco días»), todos se sientan en grupos de esa cantidad. Se puede combinar con el juego del silbato: unas veces se sientan solos y otras en grupos.
+**¡Crash! con un cuento (variante del original):** el que dirige cuenta una historia y, cada vez que nombra un número ("tres hermanos", "cinco días"), todos se sientan en grupos de esa cantidad. Se puede combinar con el juego del silbato: unas veces se sientan solos y otras en grupos.
 
 ## Cierre
 - ¿Qué hicieron cuando alguien quedaba solo? ¿Lo buscaban o lo dejaban afuera?
@@ -175,7 +175,7 @@ Players move round in a circle, and leader says “Sit down in (say) 5's.” All
 Variation.-Leader tells a yarn, and whenever he mentions a number all sit down in groups of that number. May well be combined with No. 5.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, «Unmusical Bumps» y n.º 6, «Crash». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, "Unmusical Bumps" y n.º 6, "Crash". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

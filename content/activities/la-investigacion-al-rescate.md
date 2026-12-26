@@ -4,12 +4,12 @@ duration: "45 minutos"
 duration_detail: "30 minutos a 1 hora."
 layout: "layouts/activity.njk"
 permalink: "/activities/la-investigacion-al-rescate/"
-description: "Los chicos se convierten en «investigadores» del problema que eligieron: en parejas responden una pregunta (qué es, a quién afecta, por qué importa, a quién hay que convencer, qué nos falta saber) consultando a adultos, libros y videos para chicos, y la presentan en un afiche."
+description: "Los chicos se convierten en \"investigadores\" del problema que eligieron: en parejas responden una pregunta (qué es, a quién afecta, por qué importa, a quién hay que convencer, qué nos falta saber) consultando a adultos, libros y videos para chicos, y la presentan en un afiche."
 summary: "Investigar el problema elegido para hablar con datos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «4a. Think Tank: La investigación al rescate» (p. 42-43)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"4a. Think Tank: La investigación al rescate\" (p. 42-43)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -123,14 +123,14 @@ rama_rovers:
 # La Investigación al Rescate
 
 ## Resumen
-Investigar es una parte muy importante de la incidencia: muchas veces hay que demostrar que el problema elegido es real y que hay que ocuparse. Para eso hay que juntar información. En esta actividad los chicos son «investigadores»: exploran, preguntan y juntan datos para volverse expertos en su problema.
+Investigar es una parte muy importante de la incidencia: muchas veces hay que demostrar que el problema elegido es real y que hay que ocuparse. Para eso hay que juntar información. En esta actividad los chicos son "investigadores": exploran, preguntan y juntan datos para volverse expertos en su problema.
 
 ## Objetivos
 - Entender por qué la investigación es una herramienta de la incidencia.
 - Conocer datos de su comunidad y a quiénes afecta el problema.
 
 ## Desarrollo
-1. Leé en voz alta: «Investigar es una parte muy importante de la incidencia. Para demostrar que el problema que elegimos es real, tenemos que juntar información».
+1. Leé en voz alta: "Investigar es una parte muy importante de la incidencia. Para demostrar que el problema que elegimos es real, tenemos que juntar información".
 2. Contales que van a actuar como investigadores para volverse expertos en el problema y así, como defensores, poder alzar la voz bien informados.
 3. Charlen brevemente sobre el problema elegido con estas preguntas:
    - ¿Cuál es el problema?
@@ -150,12 +150,12 @@ Investigar es una parte muy importante de la incidencia: muchas veces hay que de
 - Para seguir: entrevisten a gente de la comunidad, a personal de la escuela o a otras organizaciones, o hagan una encuesta corta sobre el problema.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «4a. Think Tank: La investigación al rescate», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "4a. Think Tank: La investigación al rescate", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - El original sugiere fuentes en inglés (noticieros y revistas para chicos, el juego Interland de Google). En español hay juegos y guías de seguridad en internet de organismos de educación y de protección de datos de varios países.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «4a. Think Tank: La investigación al rescate».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "4a. Think Tank: La investigación al rescate".

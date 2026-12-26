@@ -191,7 +191,7 @@ Construí un hidrófono para escuchar los sonidos subacuáticos.
 ## Cierre
 - ¿Qué sonidos escuchaste bajo el agua?
 - ¿Cómo funciona el hidrófono?
-- ¿Qué compromiso adquieres para explorar y cuidar el océano?
+- ¿Qué compromiso asumís para explorar y cuidar el océano?
 
 ---
 ## Texto original completo de la actividad

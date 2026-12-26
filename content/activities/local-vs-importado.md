@@ -178,7 +178,7 @@ Compará alimentos locales e importados y su impacto ambiental, y elegí opcione
 ## Cierre
 - ¿Qué alimentos son locales y cuáles importados?
 - ¿Cómo podés elegir mejor la comida en el futuro?
-- ¿Qué compromiso adquieres para consumir productos locales?
+- ¿Qué compromiso asumís para consumir productos locales?
 
 ---
 ## Texto original completo de la actividad

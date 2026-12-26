@@ -8,12 +8,12 @@ summary: "Sentir la fuerza de estar juntos y marcar el lugar de reunión como es
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): «Our Streets Too / I'm Here for Her (16 Days of Activism 2019)»"
+- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): \"Our Streets Too / I'm Here for Her (16 Days of Activism 2019)\""
 original: false
 Origin: "AMGS - 16 Días de Activismo contra la Violencia de Género"
 version: "DRAFT"
 estado: "oculta"
-motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete «16 Days of Activism» 2019 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
+motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete \"16 Days of Activism\" 2019 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
 titular_pendiente:
 - "wagggs"
 branch:
@@ -81,7 +81,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «16 Days of Activism against Gender-based Violence 2019» de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"16 Days of Activism against Gender-based Violence 2019\" de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -150,7 +150,7 @@ rama_rovers:
 # Estoy Acá por Ella
 
 ## Resumen
-Todos los días chicas y mujeres sufren acoso y violencia en la calle. Esta actividad empieza por el cuerpo: cómo se siente caminar solo y cómo se siente caminar acompañado. Desde ahí, el grupo arma una posta en cadena, se queda con una cinta naranja y convierte su lugar de reunión en un espacio seguro para chicas y mujeres, para decirles «estoy acá por ella».
+Todos los días chicas y mujeres sufren acoso y violencia en la calle. Esta actividad empieza por el cuerpo: cómo se siente caminar solo y cómo se siente caminar acompañado. Desde ahí, el grupo arma una posta en cadena, se queda con una cinta naranja y convierte su lugar de reunión en un espacio seguro para chicas y mujeres, para decirles "estoy acá por ella".
 
 ## Objetivos
 - Pensar en la seguridad personal y en la fuerza de estar juntos.
@@ -196,19 +196,19 @@ El naranja es el color oficial de los 16 Días. Decoren el espacio de afuera del
 
 ## Cierre
 - ¿Qué cambió entre caminar solo y caminar en grupo?
-- ¿Qué significa que nuestro lugar de reunión sea un «espacio seguro»? ¿Qué tenemos que hacer para que lo sea de verdad, y no solo por la decoración?
+- ¿Qué significa que nuestro lugar de reunión sea un "espacio seguro"? ¿Qué tenemos que hacer para que lo sea de verdad, y no solo por la decoración?
 
 ## Seguridad
 - En la posta, que el piso esté despejado y que nadie tire de la cadena: si se suelta, vuelven a empezar caminando.
 - Pedí consentimiento antes de sacar o publicar fotos, y cuidá que nadie publique fotos de otros sin permiso.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña «Stop the Violence». En 2019 la campaña siguió con «Our Streets Too» y sumó «I'm Here for Her» («Estoy acá por ella»): solidaridad con las chicas y mujeres que sufren acoso y violencia en la calle, y el pedido a los gobiernos de leyes que penalicen el acoso callejero.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña "Stop the Violence". En 2019 la campaña siguió con "Our Streets Too" y sumó "I'm Here for Her" ("Estoy acá por ella"): solidaridad con las chicas y mujeres que sufren acoso y violencia en la calle, y el pedido a los gobiernos de leyes que penalicen el acoso callejero.
 - La AMGS ofrecía en su sitio un cartel, calcomanías, remeras y un modelo de carta para descargar, y una petición en línea.
-- Con los más chicos, quedate con las actividades 1 a 3 y hablá de «sentirse seguro» sin entrar en detalles de acoso.
+- Con los más chicos, quedate con las actividades 1 a 3 y hablá de "sentirse seguro" sin entrar en detalles de acoso.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2019. *16 Days of Activism against Gender-based Violence 2019 – Our Streets Too / I'm Here for Her*: «Our Streets Too / I'm Here for Her (16 Days of Activism 2019)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2019. *16 Days of Activism against Gender-based Violence 2019 – Our Streets Too / I'm Here for Her*: "Our Streets Too / I'm Here for Her (16 Days of Activism 2019)". Traducción y adaptación: Fogata de Recursos.

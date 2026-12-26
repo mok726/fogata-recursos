@@ -8,7 +8,7 @@ summary: "Descubrir los derechos humanos con un video, una carrera de postas y u
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les droits humains» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les droits humains\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/973-droits_humains_eclaireurs_fiche_12"
-    caption: "Ficha original: «Les droits humains» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les droits humains\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original indica como fuentes al Réseau In-terre-actif y a Amnistía Internacional Bélgica francófona («Fiches d’activités générales pour découvrir la DUDH» y «Focus sur la situation des droits de l’enfant en Belgique», 2019); la versión simplificada de la Declaración Universal y los videos de Amnistía no se reproducen, solo se enlazan."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original indica como fuentes al Réseau In-terre-actif y a Amnistía Internacional Bélgica francófona (\"Fiches d’activités générales pour découvrir la DUDH\" y \"Focus sur la situation des droits de l’enfant en Belgique\", 2019); la versión simplificada de la Declaración Universal y los videos de Amnistía no se reproducen, solo se enlazan."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -136,7 +136,7 @@ Una jornada para que la Tropa conozca los derechos humanos y tome conciencia de 
 - Tomar conciencia de los propios derechos.
 
 ## Preparación
-- Prepará el video de Amnistía Internacional «Los derechos humanos en dos minutos» (o cualquier video corto que explique la Declaración Universal) y el equipo para verlo.
+- Prepará el video de Amnistía Internacional "Los derechos humanos en dos minutos" (o cualquier video corto que explique la Declaración Universal) y el equipo para verlo.
 - Imprimí la Declaración Universal de Derechos Humanos en versión simplificada (una por scout) y las cinco tarjetas de las postas.
 - Marcá el recorrido del juego de pistas y un mapa por patrulla con el orden de sus postas.
 
@@ -165,7 +165,7 @@ Explicá que todos tenemos necesidades básicas: comer, vestirnos, tener un tech
 ### 2. Juego de pistas (90 min)
 Organizá un juego de pistas a pie o en bici, según la costumbre de la Tropa, con cinco postas a igual distancia. Todas las patrullas salen a la vez pero cada una va primero a una posta distinta, para no cruzarse, y sigue el orden que le marca su mapa. Cada patrulla va con un dirigente: hace falta acompañar las charlas de cada posta. Antes de salir, cada scout recibe una copia de la Declaración Universal de Derechos Humanos en versión simplificada, hojas y una birome.
 
-En cada posta hay una tarjeta con una consigna y un «tema para pensar» que la patrulla charla mientras camina hasta la siguiente:
+En cada posta hay una tarjeta con una consigna y un "tema para pensar" que la patrulla charla mientras camina hasta la siguiente:
 1. **Juego de roles.** La patrulla se divide en dos. Cada mitad recibe una situación, tiene cinco minutos para prepararla y la actúa para la otra, que identifica qué derechos están en juego:
    - en un campamento, el guía de patrulla manda a los de primer año a lavar los platos todos los días mientras los demás descansan;
    - en una reunión, los dirigentes cuentan que se va a sumar una persona con discapacidad, y algunos scouts dicen cosas hirientes sobre las personas con discapacidad.
@@ -213,16 +213,16 @@ Según el tamaño del grupo, se puede hacer por escrito. Si es oral, que cada un
 ## Notas para el educador
 - **El papel del Estado:** respetar y hacer respetar los derechos humanos es, ante todo, responsabilidad del Estado, que es su garante. Pero los scouts pueden ayudar a que se respeten más si los conocen y los charlan.
 - **Decidir en grupo:** para elegir las propuestas de la posta 5, usá las técnicas de decisión en grupo de tu organización scout nacional.
-- **Datos de Bélgica:** los «temas para pensar» de cada posta usan datos de Bélgica (pobreza infantil, suicidio juvenil, accesibilidad, acoso escolar, controles policiales por apariencia). Reemplazalos por datos de tu país: en Argentina, por ejemplo, el INDEC publica la pobreza infantil y UNICEF Argentina publica informes sobre la situación de los chicos.
+- **Datos de Bélgica:** los "temas para pensar" de cada posta usan datos de Bélgica (pobreza infantil, suicidio juvenil, accesibilidad, acoso escolar, controles policiales por apariencia). Reemplazalos por datos de tu país: en Argentina, por ejemplo, el INDEC publica la pobreza infantil y UNICEF Argentina publica informes sobre la situación de los chicos.
 - **Tratados regionales:** el original menciona el Convenio Europeo de Derechos Humanos. En América, el equivalente es la Convención Americana sobre Derechos Humanos (Pacto de San José de Costa Rica); en Argentina, además, los tratados de derechos humanos tienen jerarquía constitucional.
-- **Para ir más lejos:** en el campamento, la Tropa puede armar su carta de convivencia incluyendo los derechos humanos. También pueden sumarse a la «Maratón de cartas» de Amnistía Internacional o a sus acciones para jóvenes (tarjetas para apoyar a defensores de derechos humanos en peligro o a presos de opinión).
+- **Para ir más lejos:** en el campamento, la Tropa puede armar su carta de convivencia incluyendo los derechos humanos. También pueden sumarse a la "Maratón de cartas" de Amnistía Internacional o a sus acciones para jóvenes (tarjetas para apoyar a defensores de derechos humanos en peligro o a presos de opinión).
 - **Anexos:** la versión simplificada de la Declaración y las tarjetas de las postas están como adjuntos en la ficha original (ver enlaces). Las tarjetas están resumidas arriba; la Declaración simplificada es de Amnistía Internacional y no se reproduce.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Les droits humains»
+### Éclaireurs: "Les droits humains"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/973-droits_humains_eclaireurs_fiche_12>
 
@@ -236,7 +236,7 @@ Source : Réseau In-terre-actif, Amnesty International Belgique, Belgique franco
 
 Objectif : Sensibiliser les scouts aux droits humains et leur faire prendre conscience de leurs droits.
 
-Pour introduire la thématique de la journée, les animateurs invitent les scouts à regarder la vidéo « Les droits humains en deux minutes » d’Amnesty International. Une fois la vidéo visionnée, le staff s’assure (avec un petit quizz rapide, par exemple) que les notions suivantes abordées dans la vidéo aient été comprises par les scouts.
+Pour introduire la thématique de la journée, les animateurs invitent les scouts à regarder la vidéo "Les droits humains en deux minutes" d’Amnesty International. Une fois la vidéo visionnée, le staff s’assure (avec un petit quizz rapide, par exemple) que les notions suivantes abordées dans la vidéo aient été comprises par les scouts.
 
 2h05 - 2h35
 
@@ -320,7 +320,7 @@ Matériel
 - Des post-it en suffisance
 - De quoi écrire (marqueurs, crayons, bics, etc.)
 - Un ordinateur, un smartphone ou une tablette (tout support permettant de visionner la vidéo)
-- La vidéo d’Amnesty International « Les droits humains en deux minutes » (Amnesty International Switzerland, 2016)
+- La vidéo d’Amnesty International "Les droits humains en deux minutes" (Amnesty International Switzerland, 2016)
 
 Activités pour sensibiliser les éclaireurs aux droits de l’enfant 1h30 - 2h Voici une proposition d’activité pour faire découvrir les droits humains aux scouts au travers de situations de la vie de tous les jours. Tu es bien entendu libre de l’adapter en fonction de tes besoins et de tes réalités. La première étape est l’activité centrale de cette fiche. Si tu le souhaites, tu peux également effectuer la deuxième étape.
 
@@ -328,7 +328,7 @@ Première étape : jeu de piste
 
 90 min
 
-Les animateurs organisent un jeu de piste sur base d’une carte sur les droits humains. En fonction des habitudes des scouts, ils prévoient un itinéraire à pied ou à vélo. Au cours du parcours, cinq balises seront placées à égale distance afin de structurer celui-ci (voir annexe 1 « Jeu de piste »). Toutes les patrouilles partent en même temps, mais se rendent à une balise différente, afin de ne pas se croiser. Le mode de fonctionnement est le suivant : chaque patrouille reçoit un itinéraire et se rend à l’une des balises (un groupe par endroit). Une fois celle-ci réalisée, l’équipe se rend à la balise suivante qui est indiquée sur sa carte. Ainsi de suite, jusqu’à avoir réalisé les cinq balises. Chacune contient donc les cinq fiches se trouvant en annexe. Chaque patrouille est accompagnée d’un animateur, car il est indispensable d’encadrer les différents groupes dans les différents sujets de réflexion proposés aux balises. En effet, à chaque balise, un sujet de réflexion est proposé. Il s’agit de discuter en patrouille de ce dernier, jusqu’à la suivante. Avant de démarrer l’activité, distribue un exemplaire de la Déclaration universelle des droits de l’homme simplifiée (voir annexe 2), des feuilles de papier et un bic aux scouts.
+Les animateurs organisent un jeu de piste sur base d’une carte sur les droits humains. En fonction des habitudes des scouts, ils prévoient un itinéraire à pied ou à vélo. Au cours du parcours, cinq balises seront placées à égale distance afin de structurer celui-ci (voir annexe 1 "Jeu de piste"). Toutes les patrouilles partent en même temps, mais se rendent à une balise différente, afin de ne pas se croiser. Le mode de fonctionnement est le suivant : chaque patrouille reçoit un itinéraire et se rend à l’une des balises (un groupe par endroit). Une fois celle-ci réalisée, l’équipe se rend à la balise suivante qui est indiquée sur sa carte. Ainsi de suite, jusqu’à avoir réalisé les cinq balises. Chacune contient donc les cinq fiches se trouvant en annexe. Chaque patrouille est accompagnée d’un animateur, car il est indispensable d’encadrer les différents groupes dans les différents sujets de réflexion proposés aux balises. En effet, à chaque balise, un sujet de réflexion est proposé. Il s’agit de discuter en patrouille de ce dernier, jusqu’à la suivante. Avant de démarrer l’activité, distribue un exemplaire de la Déclaration universelle des droits de l’homme simplifiée (voir annexe 2), des feuilles de papier et un bic aux scouts.
 
 Note pour les animateurs et les animatrices À la fin de l’annexe reprenant les balises se trouve une liste de questions que tu peux utiliser pour guider les scouts dans les sujets de réflexion.que chaque équipe puisse réaliser celui-ci sans attendre inutilement.
 
@@ -341,8 +341,8 @@ Matériel
 
 - Des feuilles de papier en suffisance
 - De quoi écrire (marqueurs, crayons, bics, etc.)
-- L’annexe 1 « Jeu de piste »
-- L’annexe 2 « La déclaration universelle des droits de l’homme simplifiée »
+- L’annexe 1 "Jeu de piste"
+- L’annexe 2 "La déclaration universelle des droits de l’homme simplifiée"
 
 Deuxième étape : partage en grand groupe
 
@@ -397,10 +397,10 @@ Matériel
 - Des post-it en suffisance
 - De quoi écrire (marqueurs, crayons, bics, etc.)
 - Un ordinateur, un smartphone ou une tablette (tout support permettant de visionner la vidéo)
-- La vidéo d’Amnesty International « Les droits humains en deux minutes » (Amnesty International Switzerland, 2016)
+- La vidéo d’Amnesty International "Les droits humains en deux minutes" (Amnesty International Switzerland, 2016)
 - Des feuilles de papier en suffisance
-- L’annexe « Éclaireurs – Jeu de piste »
-- Un exemplaire de l’annexe « Éclaireurs – Déclaration universelle des droits de l’homme » par éclaireur
+- L’annexe "Éclaireurs – Jeu de piste"
+- Un exemplaire de l’annexe "Éclaireurs – Déclaration universelle des droits de l’homme" par éclaireur
 
 Annexe
 
@@ -442,7 +442,7 @@ BALISE N°1
 
 JEU DE RÔLE
 
-Vous voilà arrivés à la première balise de votre aventure « À la découverte des droits humains ». Divisez-vous en deux groupes. Chaque équipe reçoit une situation parmi celles qui suivent. Vous avez cinq minutes pour vous préparer. Ensuite, chaque groupe joue sa situation devant l’autre et ceux qui observent, identifient les droits qui sont en jeu.
+Vous voilà arrivés à la première balise de votre aventure "À la découverte des droits humains". Divisez-vous en deux groupes. Chaque équipe reçoit une situation parmi celles qui suivent. Vous avez cinq minutes pour vous préparer. Ensuite, chaque groupe joue sa situation devant l’autre et ceux qui observent, identifient les droits qui sont en jeu.
 
 - Situation n°1 : Lors d’un camp scout, le CP demande aux scouts en première année de faire la vaisselle tous les jours, pendant que les autres se reposent.
 - Situation n°2 : Lors d’une réunion de troupe, les animateurs vous expliquent qu’une personne en situation de handicap va rejoindre le groupe à la prochaine réunion. Certains scouts tiennent des propos blessants envers les personnes en situation de handicap.

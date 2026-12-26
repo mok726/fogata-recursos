@@ -11,11 +11,11 @@ summary: "Ubicar rumbos en una rosa de los vientos en blanco."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -63,20 +63,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -142,7 +142,7 @@ Es un juego para aprenderse la rosa de los vientos de memoria. Cada jugador tien
 1. Cada uno se sienta con su rosa adelante y la tapa con la otra cartulina, como si fuera una pared.
 2. Escuchá los seis rumbos que dicta el dirigente. Se dicen una sola vez, despacio.
 3. Detrás de tu pared, poné una ficha sobre cada punta de la rosa que corresponda a cada rumbo.
-4. Cuando el dirigente dice «¡Arriba las paredes!», todos sacan la tapa. Desde ese momento no se pueden tocar las fichas.
+4. Cuando el dirigente dice "¡Arriba las paredes!", todos sacan la tapa. Desde ese momento no se pueden tocar las fichas.
 5. Se corrige entre todos: cada ficha mal puesta es un punto en contra.
 6. Se juega otra tanda con rumbos nuevos. Gana el que junta menos puntos en contra.
 
@@ -159,4 +159,4 @@ Una rosa grande por patrulla dibujada en un afiche: tienen que ponerse de acuerd
 - Para Manada alcanza con 8 puntas (N, NE, E, SE, S, SO, O, NO). Las de 16 son para Scouts en adelante.
 
 ---
-**Fuente:** inspirada en el juego «Dominó - Rosa de los Vientos» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Dominó - Rosa de los Vientos" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

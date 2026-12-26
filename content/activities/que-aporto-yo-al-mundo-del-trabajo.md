@@ -11,7 +11,7 @@ summary: "Descubrir las propias destrezas e intereses y practicar cómo hablar d
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 3 — ¿Qué Aporto Yo al Mundo del Trabajo?»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 3 — ¿Qué Aporto Yo al Mundo del Trabajo?\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -154,28 +154,28 @@ Conocer las propias destrezas y saber hablar de ellas es esencial para cualquier
 ## Desarrollo
 **Motivación (30 minutos)**
 
-*A. «Más sobre mí»: ronda doble*
-1. Que se numeren de a uno y dos. Los «uno» forman una ronda grande; los «dos» se ponen adentro, mirando hacia afuera, cada uno frente a un compañero de la ronda grande. Si son impares, participás vos.
+*A. "Más sobre mí": ronda doble*
+1. Que se numeren de a uno y dos. Los "uno" forman una ronda grande; los "dos" se ponen adentro, mirando hacia afuera, cada uno frente a un compañero de la ronda grande. Si son impares, participás vos.
 2. Explicá: vas a leer una pregunta y cada uno tiene un minuto para responderla (dos minutos por pareja). Cuando aplaudas (o suene la campana o el tambor), la ronda de adentro se corre un lugar a la izquierda y llega una nueva pregunta. Practiquen el cambio una vez.
 3. Preguntas de la primera ronda: ¿Qué es lo que más te gusta hacer para divertirte? ¿A quién admirás y por qué? ¿Por qué decidiste venir a este curso? Seguí unos 10 minutos y que se sienten.
-4. En plenario: «¿Qué se llevan de este ejercicio? ¿Es fácil hablar de uno mismo?». Cerrá: «Hablar de tus destrezas es parte esencial de buscar trabajo: hay que saber cuáles son y practicar cómo contarlas».
+4. En plenario: "¿Qué se llevan de este ejercicio? ¿Es fácil hablar de uno mismo?". Cerrá: "Hablar de tus destrezas es parte esencial de buscar trabajo: hay que saber cuáles son y practicar cómo contarlas".
 
 *B. Repaso del puente*
 1. Pedí a un voluntario que explique el puente; a otro, que cuente lo que hicieron sobre el futuro ideal y dónde encaja; a un tercero, dónde encajaría el juego de hoy (en el extremo de la persona, conocerse mejor, y en un tablón, saber hablar de uno mismo).
 2. Concluí: en todo el curso va a ser importante tener claro lo que aportamos al mundo del trabajo (destrezas, intereses, talentos, habilidades) y poder comunicarlo bien a empleadores, compañeros y clientes.
 
 **Información: el inventario de destrezas (15 a 20 minutos)**
-1. «Hoy van a completar un inventario para pensar qué destrezas tienen y qué les gusta hacer: ¿te gusta trabajar con gente? ¿enseñar? ¿cocinar? ¿el campo? Es amplio e incluye las cosas que hacés todos los días, como cocinar, lavar los platos o trabajar la tierra: todas son destrezas que pueden llevar a un trabajo. No es un examen; si tenés dudas, levantá la mano o preguntale a un compañero».
+1. "Hoy van a completar un inventario para pensar qué destrezas tienen y qué les gusta hacer: ¿te gusta trabajar con gente? ¿enseñar? ¿cocinar? ¿el campo? Es amplio e incluye las cosas que hacés todos los días, como cocinar, lavar los platos o trabajar la tierra: todas son destrezas que pueden llevar a un trabajo. No es un examen; si tenés dudas, levantá la mano o preguntale a un compañero".
 2. Tienen 20 minutos. Recorré el salón y avisá cuando falten 5.
 
 **Práctica: el verdadero vos (20 minutos)**
-1. En plenario: «¿Qué aprendiste de vos? (la idea es que se vean con más talentos de los que creían) ¿Quién marcó más de 10 destrezas? ¿11? ¿15? ¿Qué destrezas faltaban en la lista? (anotalas) ¿Qué es lo más importante para mostrarle a un empleador? ¿Responderían lo mismo para todos los trabajos? ¿Descubriste una destreza para desarrollar? ¿Cuál?».
+1. En plenario: "¿Qué aprendiste de vos? (la idea es que se vean con más talentos de los que creían) ¿Quién marcó más de 10 destrezas? ¿11? ¿15? ¿Qué destrezas faltaban en la lista? (anotalas) ¿Qué es lo más importante para mostrarle a un empleador? ¿Responderían lo mismo para todos los trabajos? ¿Descubriste una destreza para desarrollar? ¿Cuál?".
 2. Que lo anoten en su Plan de acción.
 
 **Aplicación: repetimos la ronda (30 minutos)**
 1. Repetí la ronda doble, ahora con la segunda tanda de preguntas. Antes, pedí que piensen cómo van a armar sus respuestas para enfocarse en **dos destrezas concretas**.
 2. Preguntas: ¿Te sentirías seguro describiendo las destrezas que podés ofrecer a un empleador? ¿Qué destrezas descubriste hoy en las que no habías pensado? ¿Qué destrezas tuyas le interesarían más a un empleador? ¿Qué destreza te gustaría desarrollar?
-3. Comenten: «¿Se sintió igual que la primera vez? ¿Cómo fue su respuesta? ¿Qué tan cómodos se sintieron hablando de sus destrezas?».
+3. Comenten: "¿Se sintió igual que la primera vez? ¿Cómo fue su respuesta? ¿Qué tan cómodos se sintieron hablando de sus destrezas?".
 4. Repasá la idea clave: para ser empleable hay que saber qué aportamos y qué nos distingue, y también poder comunicarlo bien.
 
 ## Cierre
@@ -198,8 +198,8 @@ Conocer las propias destrezas y saber hablar de ellas es esencial para cualquier
   - *Video, televisión, radio, narración:* conducir en radio o televisión; actuar; contar cuentos; filmar o producir video; hacer entrevistas de historia oral.
   - *Seguridad y prevención:* bombero; emergencias y RCP; vigilancia; control de tránsito; guardavidas; primeros auxilios; control de multitudes.
 - Revisá los inventarios después de la sesión para conocer las destrezas del grupo y usá esa información en las sesiones siguientes. Devolvelos siempre.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

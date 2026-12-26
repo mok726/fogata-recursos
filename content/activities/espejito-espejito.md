@@ -8,7 +8,7 @@ summary: "Descubrir cómo los filtros de belleza con IA cambian nuestra cara y c
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Espejito, espejito: mi verdadero reflejo» (p. 152-154)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Espejito, espejito: mi verdadero reflejo\" (p. 152-154)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -125,7 +125,7 @@ rama_rovers:
 # Espejito, Espejito
 
 ## Resumen
-La inteligencia artificial está en casi todo lo que vemos en línea: nos sugiere videos, edita nuestras selfies con filtros y hasta ofrece aplicaciones para la salud y el ánimo. Los **filtros de belleza** suavizan la piel, agrandan los ojos, cambian la nariz y hasta aclaran el tono de piel. Funcionan con una IA entrenada para «creer» que ciertos rasgos son más atractivos que otros, muchas veces con estándares de belleza estrechos y sesgados. Con el tiempo, mucha gente empieza a sentir que su cara real no alcanza.
+La inteligencia artificial está en casi todo lo que vemos en línea: nos sugiere videos, edita nuestras selfies con filtros y hasta ofrece aplicaciones para la salud y el ánimo. Los **filtros de belleza** suavizan la piel, agrandan los ojos, cambian la nariz y hasta aclaran el tono de piel. Funcionan con una IA entrenada para "creer" que ciertos rasgos son más atractivos que otros, muchas veces con estándares de belleza estrechos y sesgados. Con el tiempo, mucha gente empieza a sentir que su cara real no alcanza.
 
 ## Objetivos
 - Descubrir cómo los filtros de belleza con IA cambian la apariencia.
@@ -158,20 +158,20 @@ Algunos datos que cita el original:
 **Para cuidarse en línea** (del original):
 - Tomate descansos: poné un recordatorio para desconectarte; incluso 15 minutos lejos de la pantalla refrescan. Evitá las pantallas antes de dormir. La IA está hecha para mantenerte conectado: alejarte es parte de tener el control.
 - Diversificá lo que ves: seguí cuentas que te inspiren, no que te presionen, y buscá temas nuevos para que la IA te muestre más variedad.
-- Preguntate «¿cómo me hace sentir esto?». Si algo te da ansiedad o tristeza, silencialo, dejá de seguirlo o reiniciá tus recomendaciones.
+- Preguntate "¿cómo me hace sentir esto?". Si algo te da ansiedad o tristeza, silencialo, dejá de seguirlo o reiniciá tus recomendaciones.
 - No uses chatbots para pedir consejo emocional serio: no reemplazan a tus amigos, tu familia ni los adultos de confianza.
 - Mantené viva tu creatividad: escribí, dibujá a mano, hacé lluvias de ideas sin tecnología. Usá la IA para impulsar tus ideas, no para reemplazarlas.
 - Mové el cuerpo y encontrate en persona: caminar, hacer deporte, ver a tus amigos.
 - Si te sentís atrapado comparándote, hablalo con alguien de confianza.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Espejito, espejito: mi verdadero reflejo», traducida al rioplatense y adaptada.
-- Para seguir: que entrevisten a un amigo o hermano sobre los filtros, que hagan un desafío de «un día sin filtros» o que pasen a «Más Allá de los Filtros» para armar una campaña.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Espejito, espejito: mi verdadero reflejo", traducida al rioplatense y adaptada.
+- Para seguir: que entrevisten a un amigo o hermano sobre los filtros, que hagan un desafío de "un día sin filtros" o que pasen a "Más Allá de los Filtros" para armar una campaña.
 - Revisá antes qué aplicación van a usar y que no publique nada: las selfies son solo para la actividad y se borran al terminar.
 - Si alguien no quiere sacarse fotos, que use las fotos impresas. Cuidá que nadie comente la cara de otro.
-- Para trabajar a fondo la autoestima y la confianza en el cuerpo, la AMGS tiene el programa «Libre de Ser Yo», para grupos mixtos desde los 7 años.
+- Para trabajar a fondo la autoestima y la confianza en el cuerpo, la AMGS tiene el programa "Libre de Ser Yo", para grupos mixtos desde los 7 años.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Espejito, espejito: mi verdadero reflejo».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Espejito, espejito: mi verdadero reflejo".

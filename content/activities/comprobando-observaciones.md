@@ -11,7 +11,7 @@ summary: "Responder a oscuras lo que viste en el local."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -140,7 +140,7 @@ Con la luz apagada y los ojos cerrados, Akela pregunta: ¿de qué color es la pa
 
 ## Notas para el educador
 - Se puede anotar por seisenas y comprobar después, con la luz prendida.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -149,6 +149,6 @@ Con la luz apagada y los ojos cerrados, Akela pregunta: ¿de qué color es la pa
 En la oscuridad con los ojos cerrados Akela hace preguntas a la Manada tales como: Qué color tiene la muralla. Cuántas ventanas hay. De qué color son los ojos del Baloo. Cuántas ampolletas hay en la sala. Qué insignias lleva Akela, etc. Si se hace durante la luz del día sólo con los ojos vendados es sólo una prueba de observación sino también de honestidad.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 84.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 84.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

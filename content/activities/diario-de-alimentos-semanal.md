@@ -153,7 +153,7 @@ rama_rovers:
 # ¡Diario de Alimentos!
 
 ## Resumen
-¿Has notado qué tipo de alimentos comen cada día? Bueno, ¡es hora de que vos y tu grupo lleven un diario de sus alimentos! Todos ustedes deberán escribir aquello que comen durante una semana.
+¿Notaste qué tipo de alimentos comen cada día? Bueno, ¡es hora de que vos y tu grupo lleven un diario de sus alimentos! Todos ustedes deberán escribir aquello que comen durante una semana.
 
 ## Preparación
 1. Prepará una tabla o plantilla para el diario de alimentos.

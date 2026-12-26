@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 10 min, información 30 min, práctica 30 min, aplicación 25 min, evaluación 25 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/confiar-en-uno-mismo/"
-description: "Los protagonistas sueltan sus preocupaciones en una «tormenta» de papeles, buscan recursos para enfrentarlas, analizan un sketch lleno de descalificaciones y aprenden a transformarlas en frases que levantan la confianza."
-summary: "Sesión del Cuerpo de Paz sobre la confianza en uno mismo: preocupaciones anónimas que vuelan, recursos (habilidades, organizaciones y personas), el sketch «Sammy y Samanta organizan una fiesta», la hoja «De la descalificación al aliento», un mural de grafitis positivos y el cierre «3-2-1»."
+description: "Los protagonistas sueltan sus preocupaciones en una \"tormenta\" de papeles, buscan recursos para enfrentarlas, analizan un sketch lleno de descalificaciones y aprenden a transformarlas en frases que levantan la confianza."
+summary: "Sesión del Cuerpo de Paz sobre la confianza en uno mismo: preocupaciones anónimas que vuelan, recursos (habilidades, organizaciones y personas), el sketch \"Sammy y Samanta organizan una fiesta\", la hoja \"De la descalificación al aliento\", un mural de grafitis positivos y el cierre \"3-2-1\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 3: Building Self-Confidence»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 3: Building Self-Confidence\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -38,9 +38,9 @@ materials:
   - "Revistas, diarios, pegamento o cinta y tijeras"
   - "Varios papeles grandes para el mural de grafitis; fibras o crayones"
   - "Una tarjeta o ficha por protagonista"
-  - "Hoja «De la descalificación al aliento» (una por protagonista)"
+  - "Hoja \"De la descalificación al aliento\" (una por protagonista)"
   - "Guion del sketch (dos copias)"
-  - "Afiches personales de la sesión «Las Etapas de la Adolescencia»"
+  - "Afiches personales de la sesión \"Las Etapas de la Adolescencia\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -153,7 +153,7 @@ image_prompt: "Teenagers in a community hall throwing crumpled paper balls into 
 # Confiar en Uno Mismo
 
 ## Resumen
-Reconocer y valorar la confianza en uno mismo es parte de una identidad positiva. Los jóvenes con una identidad positiva, que confían en sí mismos y se hablan bien, tienen más probabilidades de elegir conductas positivas y de evitar las negativas o destructivas. En esta sesión los protagonistas sueltan sus preocupaciones, buscan recursos para enfrentarlas, ven cómo las descalificaciones («bajadas de precio») destruyen la confianza y practican cómo darlas vuelta en frases de aliento.
+Reconocer y valorar la confianza en uno mismo es parte de una identidad positiva. Los jóvenes con una identidad positiva, que confían en sí mismos y se hablan bien, tienen más probabilidades de elegir conductas positivas y de evitar las negativas o destructivas. En esta sesión los protagonistas sueltan sus preocupaciones, buscan recursos para enfrentarlas, ven cómo las descalificaciones ("bajadas de precio") destruyen la confianza y practican cómo darlas vuelta en frases de aliento.
 
 ## Objetivos
 - Después de pensar de forma anónima en sus fortalezas, su etapa de desarrollo y sus preocupaciones, cada protagonista identifica al menos dos formas de aprender, desarrollar habilidades o encontrar recursos para enfrentar esas preocupaciones.
@@ -164,24 +164,24 @@ Reconocer y valorar la confianza en uno mismo es parte de una identidad positiva
 1. Cortá papelitos (una hoja en ocho) para cada protagonista.
 2. Averiguá qué organismos y organizaciones pueden ayudar a adolescentes con temas físicos, mentales, emocionales y sociales, para mostrar que tienen recursos. Algunos serán locales y otros solo accesibles por internet.
 3. Si podés, juntá revistas y diarios, tijeras y pegamento o cinta, para el mural.
-4. Prepará el mural (papeles grandes) con estos títulos: «Mis fortalezas…», «Personas a las que puedo pedir ayuda…», «Cosas que logré…», «Ayudo a los demás…», «Cosas que me hacen reír…».
-5. Prepará tres papelógrafos: 1) «El desarrollo en la adolescencia» (abajo); 2) «Recursos», con tres columnas: «Habilidades y fortalezas», «Organismos y organizaciones», «Personas»; 3) el mural.
-6. Tené a mano los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/) y la hoja «Ser resiliente» de [Yo y Mis Fortalezas](/activities/yo-y-mis-fortalezas/).
+4. Prepará el mural (papeles grandes) con estos títulos: "Mis fortalezas…", "Personas a las que puedo pedir ayuda…", "Cosas que logré…", "Ayudo a los demás…", "Cosas que me hacen reír…".
+5. Prepará tres papelógrafos: 1) "El desarrollo en la adolescencia" (abajo); 2) "Recursos", con tres columnas: "Habilidades y fortalezas", "Organismos y organizaciones", "Personas"; 3) el mural.
+6. Tené a mano los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/) y la hoja "Ser resiliente" de [Yo y Mis Fortalezas](/activities/yo-y-mis-fortalezas/).
 
 ## Desarrollo
 ### 1. Motivación: Tormenta (10 minutos)
 Los protagonistas piensan en su propio desarrollo y en sus preocupaciones.
-1. Recordá la sesión anterior y pedí a uno o más voluntarios que lean el papelógrafo «El desarrollo en la adolescencia».
-2. Presentá el tema: «Hoy vamos a ver preocupaciones o problemas típicos que pueden aparecer al crecer, en la escuela, en la familia, con los amigos, y cómo pedir ayuda y mantenernos fuertes. Por ejemplo, sentirse afuera del grupo de amigos o preguntarse si los cambios que uno vive son normales. Algunos chicos dicen que sienten más enojo, y eso les trae problemas en la escuela, en casa y con los amigos. Otros dicen que les gusta mucho alguien y no saben cómo comportarse. Piensen en las preocupaciones que tengan en cualquiera de las cuatro áreas».
-3. Repartí varios papelitos y una lapicera a cada uno, todas del mismo tipo y color para que sean anónimos: «Escriban cada preocupación en un papelito distinto. No importa la ortografía ni que sean oraciones completas. No hace falta usar todos; si quieren más, pidan. Nadie va a saber quién escribió qué, pero escriban de forma que se entienda».
-4. A los tres a cinco minutos: «¿No estaría bueno dejar de preocuparse y que todo eso se fuera volando? Hagan un bollo con cada papelito, aunque esté en blanco. Imaginemos que llega una tormenta de viento: cuando dé la señal, tiren los bollos hacia mí y dejen que el viento se los lleve». Da la señal y miren volar las preocupaciones.
-5. Cerrá: «Una casa tiene que ser fuerte para resistir vientos que traen arena, lluvia y escombros. A nosotros nos pasa lo mismo: necesitamos nuestras fortalezas para resistir las críticas y descalificaciones que a veces nos tiran. Y muchas veces lo que más nos golpea son nuestras propias dudas, preocupaciones y lo negativo que decimos de nosotros. Hoy vamos a trabajar otras fortalezas, como la confianza y la autoestima, para mantener fuerte nuestra "casa" en medio de las tormentas con amigos, padres, otros adultos e incluso con nosotros mismos».
+1. Recordá la sesión anterior y pedí a uno o más voluntarios que lean el papelógrafo "El desarrollo en la adolescencia".
+2. Presentá el tema: "Hoy vamos a ver preocupaciones o problemas típicos que pueden aparecer al crecer, en la escuela, en la familia, con los amigos, y cómo pedir ayuda y mantenernos fuertes. Por ejemplo, sentirse afuera del grupo de amigos o preguntarse si los cambios que uno vive son normales. Algunos chicos dicen que sienten más enojo, y eso les trae problemas en la escuela, en casa y con los amigos. Otros dicen que les gusta mucho alguien y no saben cómo comportarse. Piensen en las preocupaciones que tengan en cualquiera de las cuatro áreas".
+3. Repartí varios papelitos y una lapicera a cada uno, todas del mismo tipo y color para que sean anónimos: "Escriban cada preocupación en un papelito distinto. No importa la ortografía ni que sean oraciones completas. No hace falta usar todos; si quieren más, pidan. Nadie va a saber quién escribió qué, pero escriban de forma que se entienda".
+4. A los tres a cinco minutos: "¿No estaría bueno dejar de preocuparse y que todo eso se fuera volando? Hagan un bollo con cada papelito, aunque esté en blanco. Imaginemos que llega una tormenta de viento: cuando dé la señal, tiren los bollos hacia mí y dejen que el viento se los lleve". Da la señal y miren volar las preocupaciones.
+5. Cerrá: "Una casa tiene que ser fuerte para resistir vientos que traen arena, lluvia y escombros. A nosotros nos pasa lo mismo: necesitamos nuestras fortalezas para resistir las críticas y descalificaciones que a veces nos tiran. Y muchas veces lo que más nos golpea son nuestras propias dudas, preocupaciones y lo negativo que decimos de nosotros. Hoy vamos a trabajar otras fortalezas, como la confianza y la autoestima, para mantener fuerte nuestra 'casa' en medio de las tormentas con amigos, padres, otros adultos e incluso con nosotros mismos".
 
 ### 2. Información: Tormenta, segunda parte (30 minutos)
 Los protagonistas identifican recursos para enfrentar sus preocupaciones.
 1. Formá grupos de tres a seis según el clima que más les gusta. Señalá un lugar para cada uno: el ruido de la lluvia, el ruido del viento, ver relámpagos, el ruido de los truenos, sentir la lluvia en la piel, sentir el viento en el cuerpo. Si un grupo queda muy grande, partilo o pedí que algunos vayan a su segunda opción.
-2. Juntá los bollos y repartilos al azar entre los grupos: «Ahora cada grupo tiene preocupaciones que pudo haber escrito cualquiera: no importa quién. Ordénenlas según las áreas del desarrollo: física, mental, emocional y social».
-3. A los pocos minutos, mostrá el papelógrafo «Recursos»: «Mientras hablamos de estas preocupaciones, busquemos recursos que nos puedan ayudar. Por ejemplo, si la preocupación es manejar el enojo, la persona puede tener la habilidad de resolver conflictos sin violencia. ¿Qué organizaciones podrían ayudar a manejar el enojo? ¿A dónde podrían recurrir?». Anotá en el papelógrafo, sobre todo los recursos que mencionen; escuchá con atención, porque a veces los nombran de forma indirecta.
+2. Juntá los bollos y repartilos al azar entre los grupos: "Ahora cada grupo tiene preocupaciones que pudo haber escrito cualquiera: no importa quién. Ordénenlas según las áreas del desarrollo: física, mental, emocional y social".
+3. A los pocos minutos, mostrá el papelógrafo "Recursos": "Mientras hablamos de estas preocupaciones, busquemos recursos que nos puedan ayudar. Por ejemplo, si la preocupación es manejar el enojo, la persona puede tener la habilidad de resolver conflictos sin violencia. ¿Qué organizaciones podrían ayudar a manejar el enojo? ¿A dónde podrían recurrir?". Anotá en el papelógrafo, sobre todo los recursos que mencionen; escuchá con atención, porque a veces los nombran de forma indirecta.
 4. Conversen con estas preguntas, anotando los recursos que surjan:
    - ¿Qué área tuvo más preocupaciones? ¿Cuáles podrían ir en más de un área?
    - Mientras trabajaban, ¿se les ocurrieron otras preocupaciones que alguien podría tener?
@@ -190,12 +190,12 @@ Los protagonistas identifican recursos para enfrentar sus preocupaciones.
    - ¿Qué organismos u organizaciones de nuestra comunidad ayudan a adolescentes con temas físicos, mentales, emocionales y sociales?
    - ¿Qué personas concretas de su vida los pueden ayudar en cada área?
    - ¿Cómo podemos saber más de estas preocupaciones o de los recursos que tenemos?
-5. Repartí una tarjeta a cada uno: «Arriba escriban "Recursos". Con lo que anotamos entre todos, elijan dos o tres recursos que quieran recordar: nuevos para explorar o conocidos para volver a mirar. Tengan la tarjeta a mano para cuando la necesiten».
-6. Cerrá: «Todas estas son formas de proteger nuestra "casa" de las tormentas de críticas que, con el tiempo, pueden dañar la autoestima y la confianza».
+5. Repartí una tarjeta a cada uno: "Arriba escriban 'Recursos'. Con lo que anotamos entre todos, elijan dos o tres recursos que quieran recordar: nuevos para explorar o conocidos para volver a mirar. Tengan la tarjeta a mano para cuando la necesiten".
+6. Cerrá: "Todas estas son formas de proteger nuestra 'casa' de las tormentas de críticas que, con el tiempo, pueden dañar la autoestima y la confianza".
 
 ### 3. Práctica: ¿Condenados al fracaso… o no? (30 minutos)
 Los protagonistas describen características de la confianza en uno mismo.
-1. Explicá: «Podemos escuchar críticas de otros, o ser nosotros los que decimos cosas negativas de nosotros mismos. La verdad es que nadie es inteligente, bueno o confiable todo el tiempo. Todos tenemos momentos buenos y malos, pero tratamos de ser mejores personas. Eso cuesta cuando nos repetimos las mismas críticas que nos dicen otros: nos cuesta más tener éxito porque pensamos que no somos lo bastante buenos o inteligentes. A eso nos referimos con falta de confianza en uno mismo. Vamos a ver un sketch: estén atentos a lo que hace uno de los actores para bajarle la confianza al otro».
+1. Explicá: "Podemos escuchar críticas de otros, o ser nosotros los que decimos cosas negativas de nosotros mismos. La verdad es que nadie es inteligente, bueno o confiable todo el tiempo. Todos tenemos momentos buenos y malos, pero tratamos de ser mejores personas. Eso cuesta cuando nos repetimos las mismas críticas que nos dicen otros: nos cuesta más tener éxito porque pensamos que no somos lo bastante buenos o inteligentes. A eso nos referimos con falta de confianza en uno mismo. Vamos a ver un sketch: estén atentos a lo que hace uno de los actores para bajarle la confianza al otro".
 2. Pedí dos voluntarios, dales el guion (abajo) y mandalos a ensayar un par de veces a un lugar aparte. Sammy puede ser varón o mujer; Samanta suele ser una chica. Mientras tanto, el resto da ejemplos de lo que alguien podría decir para bajarle la confianza a otro, y los anotás en un papelógrafo (por ejemplo: decirle que es tonto, inmaduro o descuidado; que nadie lo quiere; que se ve ridículo, raro o infantil; que es mala persona, tramposo o mentiroso).
 3. Dales los carteles con el nombre de su personaje y que actúen. Agradeceles, aplaudan y sacales los carteles: aclará que leían un guion y hacían un papel, que en la vida real no son así.
 4. Conversen:
@@ -205,7 +205,7 @@ Los protagonistas describen características de la confianza en uno mismo.
    - ¿Qué efecto tuvieron las descalificaciones en la fiesta que estaban organizando?
    - ¿Qué creen que va a pasar la próxima vez que tengan que hacer algo juntos?
    - ¿Qué descalificaciones podemos sumar a la lista después de ver el sketch?
-   - ¿Qué creencias o mensajes comunes limitan nuestro potencial o nos hacen más difícil confiar en nosotros y tener éxito? (Por ejemplo: «No soy inteligente», «No puedo hacer eso»).
+   - ¿Qué creencias o mensajes comunes limitan nuestro potencial o nos hacen más difícil confiar en nosotros y tener éxito? (Por ejemplo: "No soy inteligente", "No puedo hacer eso").
 5. Repasá algunas frases de Sammy y qué podría pensar Samanta de sí misma:
 
 | Lo que dijo Sammy | Lo que podría pensar Samanta |
@@ -217,28 +217,28 @@ Los protagonistas describen características de la confianza en uno mismo.
 | No estás siendo práctica. | Mis ideas nunca son realistas. |
 | No sé ni para qué te escucho. | Siempre le hago perder el tiempo a los demás. |
 
-6. Cerrá: «Las descalificaciones tienen muchos efectos negativos: debilitan las amistades, bajan la autoestima y la confianza, hacen menos probable el éxito y hacen más difícil llevarse bien después».
+6. Cerrá: "Las descalificaciones tienen muchos efectos negativos: debilitan las amistades, bajan la autoestima y la confianza, hacen menos probable el éxito y hacen más difícil llevarse bien después".
 
 ### 4. Aplicación: De la descalificación al aliento (25 minutos)
-1. Explicá: «Cuando alguien nos descalifica, es como una tormenta que tira basura sobre nuestra casa. Podemos ponernos tristes o enojarnos porque la dañó, o agarrar un martillo y pintura y empezar a arreglarla. ¿Cómo pueden levantar su confianza después de una descalificación?». Tomá algunas ideas.
-2. Repartí la hoja «De la descalificación al aliento» y recorré sus preguntas y consejos: conviene mirar de cerca los pensamientos negativos y comprobar si son ciertos, en un momento de buen humor. Después, armar frases positivas para reemplazarlos cada vez que aparezcan, porque no se pueden pensar dos cosas al mismo tiempo. Usá palabras positivas y evitá las negativas; no digas «No me voy a preocupar más», sino «Me enfoco en lo positivo». Cambiá «debería» por «estaría bueno que». Hablá siempre en presente, como si ya fuera así («Estoy sano, estoy bien, me va bien en la escuela…»), y usá «yo», «me» o tu propio nombre.
-3. Formá tríos: cada uno elige en silencio «lluvia», «viento» o «trueno»; a la cuenta de tres lo dicen en voz alta y se arman grupos con uno de cada uno.
+1. Explicá: "Cuando alguien nos descalifica, es como una tormenta que tira basura sobre nuestra casa. Podemos ponernos tristes o enojarnos porque la dañó, o agarrar un martillo y pintura y empezar a arreglarla. ¿Cómo pueden levantar su confianza después de una descalificación?". Tomá algunas ideas.
+2. Repartí la hoja "De la descalificación al aliento" y recorré sus preguntas y consejos: conviene mirar de cerca los pensamientos negativos y comprobar si son ciertos, en un momento de buen humor. Después, armar frases positivas para reemplazarlos cada vez que aparezcan, porque no se pueden pensar dos cosas al mismo tiempo. Usá palabras positivas y evitá las negativas; no digas "No me voy a preocupar más", sino "Me enfoco en lo positivo". Cambiá "debería" por "estaría bueno que". Hablá siempre en presente, como si ya fuera así ("Estoy sano, estoy bien, me va bien en la escuela…"), y usá "yo", "me" o tu propio nombre.
+3. Formá tríos: cada uno elige en silencio "lluvia", "viento" o "trueno"; a la cuenta de tres lo dicen en voz alta y se arman grupos con uno de cada uno.
 4. Cada trío lee la hoja y la completa dando vuelta las frases negativas de Samanta en frases de aliento. Después comparten algunos ejemplos.
-5. Cerrá: «A veces parece que recibimos muchas descalificaciones, así que es importante cuidarse. Date aliento cada vez que puedas».
+5. Cerrá: "A veces parece que recibimos muchas descalificaciones, así que es importante cuidarse. Date aliento cada vez que puedas".
 
 ## Cierre
 ### A la vista de todos (25 minutos)
-1. Colgá el mural o extendelo en el piso: «Hay muchas otras formas de sentirnos mejor con nosotros mismos. Escriban en cada sección todo lo que puedan sobre ustedes: llenemos el espacio de palabras, frases y dibujos que digan cosas buenas de nosotros». Si hay revistas, pueden recortar imágenes y palabras.
+1. Colgá el mural o extendelo en el piso: "Hay muchas otras formas de sentirnos mejor con nosotros mismos. Escriban en cada sección todo lo que puedan sobre ustedes: llenemos el espacio de palabras, frases y dibujos que digan cosas buenas de nosotros". Si hay revistas, pueden recortar imágenes y palabras.
 2. Repartí fibras. Prestá atención a quienes duden: preguntales si necesitan ayuda y tené listas ideas sobre ellos para una o dos secciones.
-3. Cuando terminen: «Esto muestra las cualidades de todos y muchas personas que nos pueden ayudar. Busquen al menos dos o tres ideas del mural para sumar a su afiche personal, aunque no las hayan escrito ustedes, y elijan al menos tres frases de aliento para agregar. Pueden anotarlas en la tarjeta de recursos o directamente en el afiche».
-4. Cerrá: «Lo que sumaron al afiche o a la tarjeta son cosas buenas de ustedes que vale la pena tener a la vista, en la fachada de su "casa": un recordatorio de la buena persona que son, de sus fortalezas y de la persona todavía mejor en la que se van a convertir». Guardá los afiches.
+3. Cuando terminen: "Esto muestra las cualidades de todos y muchas personas que nos pueden ayudar. Busquen al menos dos o tres ideas del mural para sumar a su afiche personal, aunque no las hayan escrito ustedes, y elijan al menos tres frases de aliento para agregar. Pueden anotarlas en la tarjeta de recursos o directamente en el afiche".
+4. Cerrá: "Lo que sumaron al afiche o a la tarjeta son cosas buenas de ustedes que vale la pena tener a la vista, en la fachada de su 'casa': un recordatorio de la buena persona que son, de sus fortalezas y de la persona todavía mejor en la que se van a convertir". Guardá los afiches.
 
 ### 3-2-1
-1. Levantá tres dedos: «Cuéntenle rápido a alguien que tengan cerca tres frases de aliento que creen que van a usar de acá a la próxima vez».
-2. Dos dedos, con otra persona: «Dos situaciones en las que creen que esas frases les van a servir y cómo las usarían».
-3. Un dedo, con una tercera persona (quizás tengan que moverse): «Una persona con la que van a compartir algo de lo que aprendieron hoy; quizás alguien que los ayude a practicar».
-4. Que caminen en distintas direcciones; a los 30 segundos gritá «¡Estatuas!». Cada uno busca a alguien con quien no haya trabajado en los últimos diez minutos: «¡3-2-1! Cuéntenle sus tres frases, las dos situaciones y la persona. Treinta segundos cada uno. ¡Ya!».
-5. Cerrá: «Sigan practicando. Recuerden que siempre pueden detenerse a pensar si lo que alguien dice de ustedes es cierto. Si no lo es, no hace falta que se lo repitan en su cabeza: trabajen en levantar su propia confianza. La próxima vez vamos a ver otras formas de enfocarnos en lo positivo». Mientras se van, levantá tres dedos, después dos y después uno.
+1. Levantá tres dedos: "Cuéntenle rápido a alguien que tengan cerca tres frases de aliento que creen que van a usar de acá a la próxima vez".
+2. Dos dedos, con otra persona: "Dos situaciones en las que creen que esas frases les van a servir y cómo las usarían".
+3. Un dedo, con una tercera persona (quizás tengan que moverse): "Una persona con la que van a compartir algo de lo que aprendieron hoy; quizás alguien que los ayude a practicar".
+4. Que caminen en distintas direcciones; a los 30 segundos gritá "¡Estatuas!". Cada uno busca a alguien con quien no haya trabajado en los últimos diez minutos: "¡3-2-1! Cuéntenle sus tres frases, las dos situaciones y la persona. Treinta segundos cada uno. ¡Ya!".
+5. Cerrá: "Sigan practicando. Recuerden que siempre pueden detenerse a pensar si lo que alguien dice de ustedes es cierto. Si no lo es, no hace falta que se lo repitan en su cabeza: trabajen en levantar su propia confianza. La próxima vez vamos a ver otras formas de enfocarnos en lo positivo". Mientras se van, levantá tres dedos, después dos y después uno.
 
 ## Papelógrafo: El desarrollo en la adolescencia
 - **Físico**: cambios en el tamaño y la altura del cuerpo, desarrollo de los caracteres sexuales y del vello.
@@ -293,7 +293,7 @@ No podés tener al mismo tiempo un pensamiento negativo y uno positivo sobre vos
 
 ## Notas para el educador
 - La hoja de las descalificaciones y los consejos para armar frases positivas vienen de *Building Self-Esteem: A Self-Help Guide*, de SAMHSA (Centro de Servicios de Salud Mental de EE. UU.). Según su aviso legal, ese material es de dominio público y se puede reproducir sin permiso, citando la fuente, pero no distribuirse por un precio.
-- La hoja completada sirve para evaluar el segundo objetivo; el mural y las afirmaciones en el afiche, el primero y el tercero; el «3-2-1» es una evaluación alternativa de los tres.
+- La hoja completada sirve para evaluar el segundo objetivo; el mural y las afirmaciones en el afiche, el primero y el tercero; el "3-2-1" es una evaluación alternativa de los tres.
 - Los personajes del sketch no se comportan bien: marcá con claridad la diferencia entre actuar y ser. Por eso se sacan los carteles, se agradece y se aclara que hacían un papel.
 - Guardá los afiches personales: se usan en [Elegir Valores Positivos](/activities/elegir-valores-positivos/) y en [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/).
 - Si una preocupación anónima indica un riesgo (violencia, abuso, autolesiones), no la leas en voz alta y seguí el protocolo de protección de tu organización.

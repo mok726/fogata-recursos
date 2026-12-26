@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ Una exhibición de marcha para hacer con muchos chicos a la vez, por ejemplo en 
 
 ## Desarrollo
 1. Los chicos se forman en una fila larga, uno detrás del otro, detrás del líder.
-2. El líder arranca a un trote suave y los demás lo siguen exactamente por donde pasa. De vez en cuando hace «rodillas arriba» (trotar levantando bien las rodillas) y todos lo imitan.
+2. El líder arranca a un trote suave y los demás lo siguen exactamente por donde pasa. De vez en cuando hace "rodillas arriba" (trotar levantando bien las rodillas) y todos lo imitan.
 3. Se acompaña con música.
 4. El líder va armando figuras con la fila. Entre las más vistosas que da el original están: la espiral (la fila se va enrollando hacia el centro y después se desenrolla), los giros en las esquinas y el doble zigzag, y el molino (la fila gira como las aspas de un molino).
 5. También se puede hacer de noche, con cada chico llevando un farol a pilas en la punta de su bastón. Si es adentro de un edificio, se apagan todas las luces y solo se ven los faroles moviéndose.

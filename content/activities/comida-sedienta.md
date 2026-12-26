@@ -177,7 +177,7 @@ Investigá cuánta agua se necesita para producir diferentes alimentos y buscá 
 ## Cierre
 - ¿Qué alimentos necesitan más agua?
 - ¿Cómo podés reducir el impacto del agua en tu dieta?
-- ¿Qué compromiso adquieres para elegir alimentos con menor huella hídrica?
+- ¿Qué compromiso asumís para elegir alimentos con menor huella hídrica?
 
 ---
 ## Texto original completo de la actividad

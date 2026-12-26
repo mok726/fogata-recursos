@@ -4,7 +4,7 @@ duration: "30 a 40 minutos"
 duration_detail: "30 min de acciones más 10 min de cierre; la acción local se hace después, en las semanas siguientes."
 layout: "layouts/activity.njk"
 permalink: "/activities/es-momento-de-actuar-aineedsher/"
-description: "Tres acciones para pasar de entender a actuar frente al uso dañino de la IA: un compromiso personal (Foco, Puedo, Elijo, Desconecto), una actividad para compartir con otros y un «chatbot imaginario» para decirle a quienes hacen la IA lo que necesitan las chicas, con un escudo de acción para llevar la cuenta."
+description: "Tres acciones para pasar de entender a actuar frente al uso dañino de la IA: un compromiso personal (Foco, Puedo, Elijo, Desconecto), una actividad para compartir con otros y un \"chatbot imaginario\" para decirle a quienes hacen la IA lo que necesitan las chicas, con un escudo de acción para llevar la cuenta."
 summary: "Compromisos personales, locales y globales sobre IA y violencia de género."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -60,7 +60,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -76,7 +76,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -146,11 +146,11 @@ rama_rovers:
 |---|---|---|---|
 | Algo de la IA que ahora entiendo distinto. | Algo que puedo hacer para que mi tiempo con la IA o en línea sea más seguro. | Una decisión positiva que quiero tomar cuando uso IA o internet. | Una forma de descansar de las pantallas esta semana (salir, moverme, estar con gente o con la naturaleza). |
 
-Después, en parejas, se dicen en voz alta su compromiso antes de escribirlo: «Cuando uso la IA y paso tiempo en línea, me comprometo a…». Decírselo a alguien hace que quede más que escribirlo solo.
+Después, en parejas, se dicen en voz alta su compromiso antes de escribirlo: "Cuando uso la IA y paso tiempo en línea, me comprometo a…". Decírselo a alguien hace que quede más que escribirlo solo.
 
 **Acción 2. Local: empezá la conversación.** Como grupo, elijan una actividad de este paquete (o una idea propia) para compartir con otras personas: otra rama, las familias, la escuela. Acuerden qué, quién y cuándo, y usen dos minutos para ensayarla juntos en vez de sólo planearla en papel. Después de hacerla, pueden sacar una foto o escribir una publicación corta con el hashtag **#AINeedsHer** (ver Notas).
 
-**Acción 3. Global: sumá tu voz.** En parejas, imaginen el **«chatbot de la AMGS»**, un personaje inventado sólo por hoy (no se manda nada a ningún lado). Decidan: ¿cómo se llama? ¿Qué le importa? ¿Qué haría que las chicas se sintieran seguras al hablar con él? ¿Qué no debería hacer nunca con lo que le cuentan? «Preséntenselo» a otra pareja como si fuera un amigo nuevo, y dibújenlo o descríbanlo en la tarjeta. Después respondan: **«¿Qué quieren que sepan las personas que desarrollan la IA?»** (sobre el sesgo, la seguridad, la privacidad o lo que quieran que la IA haga bien para las chicas). Leerlo en voz alta es opcional.
+**Acción 3. Global: sumá tu voz.** En parejas, imaginen el **"chatbot de la AMGS"**, un personaje inventado sólo por hoy (no se manda nada a ningún lado). Decidan: ¿cómo se llama? ¿Qué le importa? ¿Qué haría que las chicas se sintieran seguras al hablar con él? ¿Qué no debería hacer nunca con lo que le cuentan? "Preséntenselo" a otra pareja como si fuera un amigo nuevo, y dibújenlo o descríbanlo en la tarjeta. Después respondan: **"¿Qué quieren que sepan las personas que desarrollan la IA?"** (sobre el sesgo, la seguridad, la privacidad o lo que quieran que la IA haga bien para las chicas). Leerlo en voz alta es opcional.
 
 Cada acción cumplida se pinta en el escudo.
 
@@ -162,7 +162,7 @@ Cada acción cumplida se pinta en el escudo.
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - Mantené la reflexión personal positiva: la meta es que cada uno sepa qué puede hacer, no limitar su uso de la tecnología.
 - Para la acción local, animalos a elegir algo que puedan hacer en las próximas semanas y que no necesite recursos especiales.
 - Antes de publicar fotos o datos del grupo en redes, seguí las reglas de tu organización sobre protección, consentimiento y fotografías de menores.
@@ -177,9 +177,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 7: ¡Es momento de actuar!».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 7: ¡Es momento de actuar!".

@@ -156,19 +156,19 @@ El Gran Aullido es el saludo con el que la Manada de lobatos recibe a Akela, el 
 ## Desarrollo
 **La Roca del Consejo.** En el lugar de reunión se marca un círculo chico de unos tres pasos de ancho, con piedras, estacas o tiza, con el mástil o el tótem de la Manada en el centro. Ese es el Círculo de la Roca.
 
-**El Círculo de Parada.** Con la Manada en el Círculo de la Roca, el dirigente ordena «¡Formen el círculo de parada!». Cada lobato toma de la mano a los de los costados y todos tiran hacia afuera hasta formar un círculo grande. Este círculo se usa para el Gran Aullido, las danzas de la selva y las reuniones.
+**El Círculo de Parada.** Con la Manada en el Círculo de la Roca, el dirigente ordena "¡Formen el círculo de parada!". Cada lobato toma de la mano a los de los costados y todos tiran hacia afuera hasta formar un círculo grande. Este círculo se usa para el Gran Aullido, las danzas de la selva y las reuniones.
 
-**El llamado.** Cuando el dirigente grita «¡Manada, Manada, Manada!», todos dejan lo que están haciendo, contestan «¡Manada!» y corren a formar el Círculo de Parada a su alrededor. Si grita «¡Manada!» una sola vez, quiere decir «¡Silencio!»: todos se quedan quietos y escuchan. Solo los dirigentes (los Viejos Lobos) pueden llamar así; el seisenero (el chico que guía una seisena, el grupito de seis) puede llamar a la suya por su color.
+**El llamado.** Cuando el dirigente grita "¡Manada, Manada, Manada!", todos dejan lo que están haciendo, contestan "¡Manada!" y corren a formar el Círculo de Parada a su alrededor. Si grita "¡Manada!" una sola vez, quiere decir "¡Silencio!": todos se quedan quietos y escuchan. Solo los dirigentes (los Viejos Lobos) pueden llamar así; el seisenero (el chico que guía una seisena, el grupito de seis) puede llamar a la suya por su color.
 
-**Alerta y descanso.** En «¡Alerta!», el lobato se para derecho, talones juntos, brazos a los costados, pecho adelante, cabeza alta y mirada al frente. En «¡Descanso!», separa los pies, junta las manos atrás y puede mirar alrededor.
+**Alerta y descanso.** En "¡Alerta!", el lobato se para derecho, talones juntos, brazos a los costados, pecho adelante, cabeza alta y mirada al frente. En "¡Descanso!", separa los pies, junta las manos atrás y puede mirar alrededor.
 
 **Cómo se hace el Gran Aullido:**
 1. La Manada forma el círculo corriendo (un lobato nunca camina, corre).
-2. Todos se agachan en cuclillas, con las rodillas abiertas y las dos manos («patas delanteras») apoyadas en el piso entre los pies.
-3. Cuando Akela entra al círculo, todos levantan la cabeza y aúllan, estirando cada palabra: «¡A-ke-la! ¡Haaa-reee-mos lo meee-JOR!». La palabra «mejor» se grita corta, fuerte y todos juntos, y en ese momento se ponen de pie de un salto con dos dedos de cada mano hacia arriba, a los costados de la cabeza, como orejas de lobo. Las dos manos significan que el lobato va a hacer lo mejor con las dos manos, no con una sola.
-4. Con las manos arriba, el lobato que guía grita: «¡Dyb, dyb, dyb, dyb!». Son las iniciales, en inglés, de *Do Your Best*: «Hacé lo mejor», que es el lema del lobato.
-5. Después del cuarto «dyb», todos bajan de golpe la mano izquierda, dejan la derecha haciendo el saludo de lobato y contestan: «¡Haremos! ¡Dob, dob, dob, dob!», iniciales de *We'll Do Our Best*: «Haremos lo mejor».
-6. Después del cuarto «dob», bajan la mano derecha, quedan en posición de Alerta y esperan órdenes.
+2. Todos se agachan en cuclillas, con las rodillas abiertas y las dos manos ("patas delanteras") apoyadas en el piso entre los pies.
+3. Cuando Akela entra al círculo, todos levantan la cabeza y aúllan, estirando cada palabra: "¡A-ke-la! ¡Haaa-reee-mos lo meee-JOR!". La palabra "mejor" se grita corta, fuerte y todos juntos, y en ese momento se ponen de pie de un salto con dos dedos de cada mano hacia arriba, a los costados de la cabeza, como orejas de lobo. Las dos manos significan que el lobato va a hacer lo mejor con las dos manos, no con una sola.
+4. Con las manos arriba, el lobato que guía grita: "¡Dyb, dyb, dyb, dyb!". Son las iniciales, en inglés, de *Do Your Best*: "Hacé lo mejor", que es el lema del lobato.
+5. Después del cuarto "dyb", todos bajan de golpe la mano izquierda, dejan la derecha haciendo el saludo de lobato y contestan: "¡Haremos! ¡Dob, dob, dob, dob!", iniciales de *We'll Do Our Best*: "Haremos lo mejor".
+6. Después del cuarto "dob", bajan la mano derecha, quedan en posición de Alerta y esperan órdenes.
 
 ## Cierre
 - ¿Qué quiere decir hacer lo mejor "con las dos manos", como explica B-P?

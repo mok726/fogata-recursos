@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -88,7 +88,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -159,7 +159,7 @@ Dos recetas clásicas de cocina de campamento: un guiso que se cocina lento y un
 
 ## Preparación
 1. Con la patrulla, calculen cantidades para el grupo y armen la lista de compras.
-2. Repartan los puestos: cocina del guiso, pan, fuego, higiene y lavado (podés usar la ficha «La Patrulla Pino»).
+2. Repartan los puestos: cocina del guiso, pan, fuego, higiene y lavado (podés usar la ficha "La Patrulla Pino").
 
 ## Desarrollo
 **Guiso:**
@@ -193,7 +193,7 @@ Dos recetas clásicas de cocina de campamento: un guiso que se cocina lento y un
 - ¿Qué cambiarían de la receta para la próxima?
 - ¿Cómo se repartieron el trabajo? ¿Funcionó?
 
-> **Nota de seguridad:** el original deja el guiso enterrado en un «horno caliente» dos o tres horas. Si se usa un pozo con brasas, hacelo con supervisión adulta. La carne tiene que quedar bien cocida. En campamento, la carne cruda se mantiene fría y separada de lo demás, y se usa otra tabla para cortarla.
+> **Nota de seguridad:** el original deja el guiso enterrado en un "horno caliente" dos o tres horas. Si se usa un pozo con brasas, hacelo con supervisión adulta. La carne tiene que quedar bien cocida. En campamento, la carne cruda se mantiene fría y separada de lo demás, y se usa otra tabla para cortarla.
 
 > **Opción:** guiso vegetariano con lentejas o porotos en lugar de carne. Para alergias o celiaquía, adaptá las recetas antes de comprar.
 

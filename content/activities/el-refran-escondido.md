@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Un juego para adivinar un refrán letra por letra, parecido al ahorcado.
 
 ## Desarrollo
-1. El que dirige elige un refrán, por ejemplo «Al que madruga Dios lo ayuda», y lo escribe en el pizarrón poniendo una X por cada letra, separadas en palabras: XX XXX XXXXXXX XXXX XX XXXXX.
+1. El que dirige elige un refrán, por ejemplo "Al que madruga Dios lo ayuda", y lo escribe en el pizarrón poniendo una X por cada letra, separadas en palabras: XX XXX XXXXXXX XXXX XX XXXXX.
 2. Cada jugador, por turno, dice una letra. Si está en el refrán, el que dirige la escribe en todos los lugares donde va.
 3. Cada jugador tiene un solo intento de adivinar el refrán completo, y lo puede usar cuando quiera.
 
@@ -166,7 +166,7 @@ En vez de refranes, usá artículos de la Ley Scout, el lema o frases de B-P.
 The leader writes a proverb on the black-board, in the form of a series of X's, one for each letter, grouped in the proper words. Each player in turn suggests a letter, which, if it is right, the leader writes in its correct place. Each player has one guess that he may use when he likes, the first to guess the whole proverb correctly wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 15, «Proverbs». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 15, "Proverbs". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

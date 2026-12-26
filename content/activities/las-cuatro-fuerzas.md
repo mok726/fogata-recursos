@@ -68,7 +68,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Engineering for Scouts 1: Compression, Tension, Bending and Torsion» (2012)"
+  - title: "Ropes and Poles, \"Engineering for Scouts 1: Compression, Tension, Bending and Torsion\" (2012)"
     url: "https://ropesandpoles.blogspot.com/2012/04/engineering-for-scouts-1-compression.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -84,7 +84,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Engineering for Scouts 1: Compression, Tension, Bending and Torsion» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Engineering for Scouts 1: Compression, Tension, Bending and Torsion\" (CC BY-NC-SA 2.5)"
     year: 2012
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -160,8 +160,8 @@ Un puente tiene que aguantar a la gente que lo cruza, y una torre, al viento. Pa
 - ¿Un mástil se dobla? (Sí: el viento lo empuja de costado.)
 
 ## Notas para el educador
-- Esta es la primera de una serie de tres fichas de «ingeniería para scouts»: siguen «Triángulos que No se Caen» y «Detectives de Fuerzas».
+- Esta es la primera de una serie de tres fichas de "ingeniería para scouts": siguen "Triángulos que No se Caen" y "Detectives de Fuerzas".
 - Para profundizar, el blog recomienda un clásico de divulgación: *Por qué las cosas no se caen*, de J. E. Gordon.
 
 ---
-**Fuente:** adaptada de la entrada «Engineering for Scouts 1: Compression, Tension, Bending and Torsion» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/04/engineering-for-scouts-1-compression.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Engineering for Scouts 1: Compression, Tension, Bending and Torsion" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/04/engineering-for-scouts-1-compression.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

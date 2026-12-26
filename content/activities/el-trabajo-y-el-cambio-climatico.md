@@ -9,7 +9,7 @@ summary: "Descubrir cómo el cambio climático afecta los trabajos y qué los ha
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Empleo: La lotería del empleo» (Para niñas de 7 a 10 años); «Empleo: La carrera del empleo» (Para niñas de 11 a 15 años); «Adivina el empleo» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Empleo: La lotería del empleo\" (Para niñas de 7 a 10 años); \"Empleo: La carrera del empleo\" (Para niñas de 11 a 15 años); \"Adivina el empleo\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -98,7 +98,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -154,7 +154,7 @@ rama_rovers:
 # El Trabajo y el Cambio Climático
 
 ## Resumen
-El cambio climático no sólo cambia el tiempo: también cambia el trabajo de la gente. Las inundaciones, las sequías y las tormentas destruyen cosechas, rutas, comercios y casas, y obligan a muchas personas a dejar su empleo o a mudarse. No a todos les pega igual: quien tiene un sueldo fijo, estudios o la posibilidad de mudarse queda mejor parado. Esta actividad lo trabaja con mímica, un juego de roles y canciones. Es parte de la etapa «Explora los problemas».
+El cambio climático no sólo cambia el tiempo: también cambia el trabajo de la gente. Las inundaciones, las sequías y las tormentas destruyen cosechas, rutas, comercios y casas, y obligan a muchas personas a dejar su empleo o a mudarse. No a todos les pega igual: quien tiene un sueldo fijo, estudios o la posibilidad de mudarse queda mejor parado. Esta actividad lo trabaja con mímica, un juego de roles y canciones. Es parte de la etapa "Explora los problemas".
 
 ## Objetivos
 - Ver cómo el cambio climático hace más difícil conseguir y mantener un trabajo.
@@ -170,7 +170,7 @@ El cambio climático no sólo cambia el tiempo: también cambia el trabajo de la
 ## Desarrollo
 
 ### Manada: La lotería del empleo (65 min)
-1. **El cuento de la campesina (20 min) y charla (10 min).** Jueguen el cuento colectivo de la campesina que enfrenta una sequía, con su charla, tal como está en la ficha «Cultivar Frente al Cambio Climático» (Manada, pasos 1 y 2). Si ya lo hicieron, pasen directo al paso 2.
+1. **El cuento de la campesina (20 min) y charla (10 min).** Jueguen el cuento colectivo de la campesina que enfrenta una sequía, con su charla, tal como está en la ficha "Cultivar Frente al Cambio Climático" (Manada, pasos 1 y 2). Si ya lo hicieron, pasen directo al paso 2.
 2. **Trabajos en riesgo (5 min).** ¿De qué les gustaría trabajar cuando sean grandes? Cada uno escribe y dibuja ese trabajo en su hoja. Agreguen una **flor** si el trabajo usa tierra, plantas o animales (cultivar o vender comida, un restaurante, el campo) y un **sol** si lo afectaría el tiempo (tormentas, inundaciones, falta de agua).
 3. **¡A actuar! (20 min).** En ronda, doblen las hojas y pónganlas en el medio. Uno saca una al azar y la actúa con mímica hasta que el resto adivine el trabajo. Después charlen un momento cómo lo podría afectar el cambio climático, ayudándose con las flores y los soles (pueden agregar más). Repitan varias veces.
 4. **Trabajos que ayudan (5 min).** Hay trabajos que nos ayudan a enfrentar el cambio climático: a protegernos de sus efectos o a prepararnos, y otros que cuidan el ambiente o inventan formas de frenar la contaminación. Piensen en los trabajos que actuaron: ¿cómo podrían ayudar?
@@ -179,9 +179,9 @@ El cambio climático no sólo cambia el tiempo: también cambia el trabajo de la
 
 ### Scouts: La carrera del empleo (90 min)
 1. **Juego de roles en Climatitlán (40 min).** En equipos de cinco, cada uno con los cinco personajes (si sobran, sumá aldeanas y pescadores). Cada persona lee su tarjeta en secreto y trata de cumplir su meta sin revelarla.
-   - Anunciá: «Bienvenidos a Climatitlán. Son vecinos de este pueblo; algunos viven acá desde siempre y otros son nuevos. Todos quieren vivir felices y cumplir sus sueños. Preséntense». Cinco minutos para presentarse con un nombre inventado y su rol (la primera línea de la tarjeta).
-   - Anunciá: «Una gran empresa agropecuaria está armando un campo nuevo en la zona, y eso puede afectarlos a todos. Ya pueden intentar cumplir su meta».
-   - A los 15 minutos: «La tierra alrededor de Climatitlán está dañada por el cambio climático. Los temporales y las inundaciones son cada vez más frecuentes y destruyen la vida de la gente y el ambiente. Hay más presión para cumplir su meta cuidando a las personas y a la naturaleza». Otros 15 minutos.
+   - Anunciá: "Bienvenidos a Climatitlán. Son vecinos de este pueblo; algunos viven acá desde siempre y otros son nuevos. Todos quieren vivir felices y cumplir sus sueños. Preséntense". Cinco minutos para presentarse con un nombre inventado y su rol (la primera línea de la tarjeta).
+   - Anunciá: "Una gran empresa agropecuaria está armando un campo nuevo en la zona, y eso puede afectarlos a todos. Ya pueden intentar cumplir su meta".
+   - A los 15 minutos: "La tierra alrededor de Climatitlán está dañada por el cambio climático. Los temporales y las inundaciones son cada vez más frecuentes y destruyen la vida de la gente y el ambiente. Hay más presión para cumplir su meta cuidando a las personas y a la naturaleza". Otros 15 minutos.
 
    **Tarjetas de personajes**
    - **Directora de una gran empresa agropecuaria:** vas a poner un campo enorme de soja para exportar. Necesitás desmontar parte del monte y mucha agua del río. *Tu meta: que la política te dé el permiso antes de que la comunidad se organice.*
@@ -223,12 +223,12 @@ El cambio climático no sólo cambia el tiempo: también cambia el trabajo de la
 - **Para llevar a casa:** Manada, charlar en casa y en la escuela sobre los trabajos que les interesan y aprender más sobre ellos. Scouts: averiguar qué se puede hacer para que los trabajos sean más resilientes y contarlo. Caminantes y Rovers: compartir con alguien lo que pensaron sobre su trabajo futuro.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En Scouts el cuadernillo original remite a unas tarjetas de personajes que no vienen impresas; las de esta ficha las escribimos siguiendo los cinco roles que nombra (directora de una empresa agropecuaria, política local, líder indígena, aldeana, pescador o pescadora). Adaptalas a tu zona.
-- «Climatitlán» es el nombre del pueblo en el original; podés cambiarlo.
+- "Climatitlán" es el nombre del pueblo en el original; podés cambiarlo.
 - La carrera puede tocar situaciones reales del grupo (trabajos de padres y madres, plata). Que cada uno elija un trabajo imaginario y cuidá que nadie quede expuesto.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Empleo: La lotería del empleo» (Para niñas de 7 a 10 años); «Empleo: La carrera del empleo» (Para niñas de 11 a 15 años); «Adivina el empleo» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Empleo: La lotería del empleo" (Para niñas de 7 a 10 años); "Empleo: La carrera del empleo" (Para niñas de 11 a 15 años); "Adivina el empleo" (Para niñas de 16+ años).

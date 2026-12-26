@@ -9,7 +9,7 @@ summary: "Pintar un mural en el barrio que muestre el cambio positivo que genera
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Trefoil Leaves»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Trefoil Leaves\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -68,7 +68,7 @@ references:
   - title: "Trefoil Leaves"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -155,19 +155,19 @@ Al terminar, saquen una foto del grupo delante del mural.
 - ¿Qué otro cambio positivo queremos lograr este año?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - El original propone compartir las fotos con WAGGGS (#ThisIsImpact, #WTD2018) para armar un mosaico mundial de agentes de cambio. Antes de publicar imágenes de menores, pidan permiso a las familias.
 - Para pintar en altura, usen escaleras firmes y con alguien que las sostenga, siempre con supervisión de un adulto.
 - Ideas para el diseño: [Mi Símbolo de Poder](/activities/mi-simbolo-de-poder/).
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Trefoil Leaves» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Trefoil Leaves" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 TREFOIL LEAVES Complete this final activity in the World Thinking Day 2018 challenge, and earn your badge. You can choose one of two options: 36 Option 1. On this World Thinking Day, we want to leave our mark and use a mural to show our communities, creatively and visibly, how Girl Guides and Girl Scouts make a positive impact. Find a space in your neighbourhood and create your change mural that will be added to our global Impact mosaic. Make sure you talk to the appropriate authorities and get permission before painting any walls or public spaces. What does your change mural need to have? □□ Visual representation of the change Girl Guiding and Girl Scouting brings in the community □□ It could highlight a specific issue that your group is focusing on, for example being environmentally friendly. □□ The World Trefoil from page 40 □□ The name of your group or national association Why a mural? Impact needs to be something that remains sustainable throughout time. The mural will help your group demonstrate the positive changes that Girl Guiding and Girl Scouting has had on your community. Once you complete your ‘Impact’ mural, take a group photo in front of it and share it with WAGGGS. 37 Option 2. If you can’t do a wall mural, then take a photo of your group showing another positive change they made in your local community or neighbourhood. We would love to see what you are up to! If you have internet access share the photo and your message on social media using the hashtags #ThisIsImpact and #WTD2018 Check out what other Girl Guides and Girl Scouts groups have been doing. We will collect all your photos and create a global mosaic of change-makers to celebrate World Thinking Day!
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Trefoil Leaves». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Trefoil Leaves". London: WAGGGS.

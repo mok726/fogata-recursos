@@ -4,7 +4,7 @@ title: "Licencia para Cuidar Mascotas"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/licencia-para-cuidar-mascotas/"
-description: "Circuito de cinco bases con información sobre distintas mascotas (perro, gato, pez, ave, hámster): en parejas completan su «licencia» y deciden qué mascota sería la indicada para su casa."
+description: "Circuito de cinco bases con información sobre distintas mascotas (perro, gato, pez, ave, hámster): en parejas completan su \"licencia\" y deciden qué mascota sería la indicada para su casa."
 summary: "Conocer qué necesita cada mascota antes de tenerla."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -29,7 +29,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Cinco carteles de información, uno por base (contenido en la ficha)"
-  - "Una «licencia» para completar por pareja"
+  - "Una \"licencia\" para completar por pareja"
   - "Lápices"
 tools: []
 responsible:
@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Pet care licence» (The Scout Association)"
+  - title: "Idea de base: \"Pet care licence\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/pet-care-licence/"
 
 # ========== LICENCIA ==========
@@ -134,7 +134,7 @@ rama_rovers: []
 # Licencia para Cuidar Mascotas
 
 ## Resumen
-Cinco bases, cada una con información sobre una mascota. En parejas, los chicos recorren las bases y completan su «licencia para cuidar mascotas» con lo que averiguan. Al final, charlan qué mascota sería la indicada para su casa.
+Cinco bases, cada una con información sobre una mascota. En parejas, los chicos recorren las bases y completan su "licencia para cuidar mascotas" con lo que averiguan. Al final, charlan qué mascota sería la indicada para su casa.
 
 ## Objetivos
 - Conocer las necesidades de distintas mascotas.
@@ -143,7 +143,7 @@ Cinco bases, cada una con información sobre una mascota. En parejas, los chicos
 
 ## Preparación
 1. Armá un cartel por base con datos de cada animal: qué come, cuánto espacio necesita, cuánto tiempo y compañía pide, cuántos años vive, qué cuidados de salud necesita (vacunas, veterinario) y cuánto cuesta mantenerlo. Bases sugeridas: **perro, gato, peces, ave, hámster o cobayo**.
-2. Prepará la licencia: para cada animal, preguntas como «¿Qué come?», «¿Cuánto vive?», «¿Necesita salir a pasear?», «¿Se puede quedar solo todo el día?».
+2. Prepará la licencia: para cada animal, preguntas como "¿Qué come?", "¿Cuánto vive?", "¿Necesita salir a pasear?", "¿Se puede quedar solo todo el día?".
 3. Si podés, conseguí un adulto por base.
 
 ## Desarrollo
@@ -159,5 +159,5 @@ Cinco bases, cada una con información sobre una mascota. En parejas, los chicos
 - ¿Qué pasa con los animales que se abandonan? ¿Por qué conviene adoptar?
 
 ## Notas para el educador
-- Ficha hermana: «Mascotas» (Wolf Cub's Handbook), que propone cuidar una mascota durante varias semanas.
+- Ficha hermana: "Mascotas" (Wolf Cub's Handbook), que propone cuidar una mascota durante varias semanas.
 - Buena ocasión para hablar de castración, vacunación y adopción responsable. Invitar a un veterinario o a una protectora de animales del barrio suma mucho.

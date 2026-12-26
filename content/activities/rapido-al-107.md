@@ -71,9 +71,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Ataque al corazón (Infarto). Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Ataque al corazón (Infarto). Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Ataque_al_coraz%C3%B3n_(Infarto)"
-  - title: "Idea de base: «Be an emergency aider: heart attacks and strokes» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: heart attacks and strokes\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-heart-attacks-and-strokes/"
 
 # ========== LICENCIA ==========
@@ -173,7 +173,7 @@ Otras señales: pérdida de fuerza o sensibilidad en un lado del cuerpo, pérdid
 4. **Difusión.** Cada equipo arma un cartel o una tarjeta para la heladera de su casa con las señales.
 
 ## Cierre
-- ¿Por qué es tan importante no esperar «a ver si se le pasa»?
+- ¿Por qué es tan importante no esperar "a ver si se le pasa"?
 - ¿Para qué sirve anotar la hora en un ACV?
 - ¿Dónde está el DEA más cercano al local? (Muchos clubes, escuelas y lugares públicos tienen uno).
 

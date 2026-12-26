@@ -8,9 +8,9 @@ summary: "Distinguir necesidades y deseos con un juego de pararse y sentarse."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Playing a need or want game»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Playing a need or want game\""
 original: false
-Origin: "CFPB - Building Blocks «Playing a need or want game»"
+Origin: "CFPB - Building Blocks \"Playing a need or want game\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -49,14 +49,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-need-or-want-game/"
-  caption: "«Playing a need or want game», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Playing a need or want game\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_playing-need-or-want-game_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Playing a need or want game»"
+- title: "Building Blocks Teacher Guide: \"Playing a need or want game\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -65,7 +65,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -113,7 +113,7 @@ rama_rovers:
 # ¿Lo Necesito o lo Quiero?
 
 ## Resumen
-Hay cosas que necesitamos y cosas que queremos. Las **necesidades** son lo que nos hace falta para vivir: comida, ropa, un lugar donde vivir. Los **deseos** son cosas sin las que podemos vivir: juguetes, videojuegos, golosinas. A veces lo que para una persona es una necesidad, para otra es un deseo: hay quien necesita un auto para ir a trabajar y quien no, pero lo quiere para pasear. Saber qué necesitamos y qué queremos ayuda a decidir en qué gastar. Antes de comprar algo, conviene preguntarse: «¿Esto lo necesito o lo quiero?».
+Hay cosas que necesitamos y cosas que queremos. Las **necesidades** son lo que nos hace falta para vivir: comida, ropa, un lugar donde vivir. Los **deseos** son cosas sin las que podemos vivir: juguetes, videojuegos, golosinas. A veces lo que para una persona es una necesidad, para otra es un deseo: hay quien necesita un auto para ir a trabajar y quien no, pero lo quiere para pasear. Saber qué necesitamos y qué queremos ayuda a decidir en qué gastar. Antes de comprar algo, conviene preguntarse: "¿Esto lo necesito o lo quiero?".
 
 ## Objetivos
 - Diferenciar necesidades de deseos.
@@ -135,7 +135,7 @@ Prepará los dibujos o fotos para mostrarlos (impresos o proyectados).
 Si hay tiempo, vuelvan a juntarse y pedí voluntarios que cuenten si les resultó fácil o difícil decidir si algo era necesidad o deseo.
 
 ## Notas para el educador
-- El CFPB tiene otra actividad parecida para 5 a 11 años, «Exploring needs and wants», en la que se ordenan imágenes en lugar de moverse: queda como referencia.
+- El CFPB tiene otra actividad parecida para 5 a 11 años, "Exploring needs and wants", en la que se ordenan imágenes en lugar de moverse: queda como referencia.
 - El gato, el libro o la mochila generan discusión a propósito: según la situación pueden ser una cosa o la otra.
 
 ## Texto original completo de la actividad
@@ -244,6 +244,6 @@ Television
 Playing a need or want game
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Playing a need or want game»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-need-or-want-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Playing a need or want game"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-need-or-want-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

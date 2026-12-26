@@ -9,9 +9,9 @@ summary: "Una mañana de juegos con chicos de otros países que hoy viven entre 
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Amigos de otras tierras», área Sociabilidad, p. 137. Idea original: Héctor Carrer, Oficina Scout Interamericana, en base a una propuesta de Patricia Castro, REME Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Amigos de otras tierras\", área Sociabilidad, p. 137. Idea original: Héctor Carrer, Oficina Scout Interamericana, en base a una propuesta de Patricia Castro, REME Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "juegos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -134,22 +134,22 @@ Muchas veces jugamos a ser de otro país, investigamos sus comidas típicas, sus
 1. Recibí a los invitados y presentá a todos.
 2. Si se hace, el izamiento de banderas, contando qué significa cada una.
 3. Compartan juegos típicos de cada lugar, canciones, danzas.
-4. Lo central es que se conozcan y jueguen juntos: favorecé el contacto personal entre los chicos más que el «espectáculo».
+4. Lo central es que se conozcan y jueguen juntos: favorecé el contacto personal entre los chicos más que el "espectáculo".
 
 ## Cierre
 Una merienda compartida y, en la reunión siguiente, una charla en la Manada: ¿qué aprendieron?, ¿qué tenían en común con los chicos que conocieron?, ¿qué los sorprendió?
 
 ## Notas para el educador
 - En la Argentina conviven muchas colectividades (bolivianos, paraguayos, peruanos, venezolanos, chilenos, colombianos, sirio-libaneses, chinos, coreanos y tantas otras). Buscá las que estén cerca de tu barrio.
-- Cuidá que nadie quede «exhibido» como lo exótico: es un encuentro entre iguales. Evitá preguntas sobre la situación migratoria de las familias.
+- Cuidá que nadie quede "exhibido" como lo exótico: es un encuentro entre iguales. Evitá preguntas sobre la situación migratoria de las familias.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Amigos de otras tierras». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Amigos de otras tierras". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Amigos de otras tierras» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Amigos de otras tierras" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 AMIGOS DE
 

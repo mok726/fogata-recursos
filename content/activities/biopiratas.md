@@ -178,7 +178,7 @@ Organizá un debate sobre bioprospección versus biopiratería. Un lado represen
 ## Cierre
 - ¿Qué aprendiste sobre la bioprospección y la biopiratería?
 - ¿Cómo podemos proteger el conocimiento tradicional?
-- ¿Qué compromiso adquieres para promover prácticas éticas?
+- ¿Qué compromiso asumís para promover prácticas éticas?
 
 ---
 ## Texto original completo de la actividad

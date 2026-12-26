@@ -3,12 +3,12 @@ title: "La Liga de la IA"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-liga-de-la-ia/"
-description: "Cada equipo recibe tarjetas de «personajes» de inteligencia artificial (Siri, ChatGPT, un auto que se maneja solo, J.A.R.V.I.S. de Iron Man) y los ubica en un afiche: IA débil, que existe hoy y hace una sola tarea, o IA fuerte, que piensa como un humano y todavía es ciencia ficción."
+description: "Cada equipo recibe tarjetas de \"personajes\" de inteligencia artificial (Siri, ChatGPT, un auto que se maneja solo, J.A.R.V.I.S. de Iron Man) y los ubica en un afiche: IA débil, que existe hoy y hace una sola tarea, o IA fuerte, que piensa como un humano y todavía es ciencia ficción."
 summary: "Entender jugando qué puede y qué no puede hacer la inteligencia artificial."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Desafío de la Liga de IA (con «Entendiendo a la IA: conceptos básicos»)» (p. 55-57)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Desafío de la Liga de IA (con 'Entendiendo a la IA: conceptos básicos')\" (p. 55-57)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -27,7 +27,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Tarjetas de personajes de IA (en la ficha)"
-  - "Un afiche grande dividido en «IA débil» e «IA fuerte»"
+  - "Un afiche grande dividido en \"IA débil\" e \"IA fuerte\""
   - "Cinta, autoadhesivos o imanes para pegar las tarjetas"
   - "Opcional: un dispositivo con internet para chequear"
 tools: []
@@ -61,7 +61,7 @@ link:
     icon: "link"
 files: []
 references:
-  - title: "Desafío de la Liga de IA (con «Entendiendo a la IA: conceptos básicos»)"
+  - title: "Desafío de la Liga de IA (con \"Entendiendo a la IA: conceptos básicos\")"
     author: "Asociación Mundial de las Guías Scouts"
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
@@ -125,7 +125,7 @@ rama_rovers:
 # La Liga de la IA
 
 ## Resumen
-La IA es como un aprendiz: igual que nosotros mejoramos cuando practicamos, la IA mejora procesando información, encontrando patrones y haciendo predicciones o tomando decisiones con lo que aprendió. Hay dos grandes tipos: la **IA débil** y la **IA fuerte**. En esta actividad cada equipo es parte de la «Liga de la IA» y tiene que clasificar a distintos personajes.
+La IA es como un aprendiz: igual que nosotros mejoramos cuando practicamos, la IA mejora procesando información, encontrando patrones y haciendo predicciones o tomando decisiones con lo que aprendió. Hay dos grandes tipos: la **IA débil** y la **IA fuerte**. En esta actividad cada equipo es parte de la "Liga de la IA" y tiene que clasificar a distintos personajes.
 
 ## Objetivos
 - Entender lo básico de cómo funciona la IA.
@@ -133,7 +133,7 @@ La IA es como un aprendiz: igual que nosotros mejoramos cuando practicamos, la I
 - Pensar por qué hay que usar la IA con criterio.
 
 ## Preparación
-- Armá el afiche de la Liga dividido en dos columnas: «IA débil» e «IA fuerte».
+- Armá el afiche de la Liga dividido en dos columnas: "IA débil" e "IA fuerte".
 - Prepará las tarjetas de personajes, por ejemplo: Siri · J.A.R.V.I.S., el asistente de Iron Man · ChatGPT · un auto que se maneja solo · Sophia, el robot humanoide · una casa inteligente. Podés sumar otros (Alexa, el traductor del celular, el robot de una película que el grupo conozca).
 
 **Para explicar**
@@ -150,14 +150,14 @@ La IA es como un aprendiz: igual que nosotros mejoramos cuando practicamos, la I
 
 ## Cierre
 - La IA puede ayudar a resolver problemas, simplificar tareas y hacer la vida más cómoda, pero hay que usarla con criterio y no confiar a ciegas: la IA es tan buena como los datos con los que se entrenó.
-- **Más allá:** cada uno inventa su personaje de «IA del futuro» con las características que le gustaría que tenga (o que no tenga) y lo ubica en el afiche.
+- **Más allá:** cada uno inventa su personaje de "IA del futuro" con las características que le gustaría que tenga (o que no tenga) y lo ubica en el afiche.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Desafío de la Liga de IA (con «Entendiendo a la IA: conceptos básicos»)», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Desafío de la Liga de IA (con 'Entendiendo a la IA: conceptos básicos')", traducida al rioplatense y adaptada.
 - Para sumar movimiento, hacé la tabla en el piso con cinta y que caminen para ubicar los personajes.
 - Respuesta esperada: todos los personajes reales (Siri, ChatGPT, el auto, la casa inteligente, Sophia) son IA débil, por más que algunos parezcan muy humanos. J.A.R.V.I.S. es IA fuerte de ficción. Es un buen momento para hablar de por qué ChatGPT parece entender aunque no entienda como nosotros.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Desafío de la Liga de IA (con «Entendiendo a la IA: conceptos básicos»)».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Desafío de la Liga de IA (con 'Entendiendo a la IA: conceptos básicos')".

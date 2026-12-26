@@ -4,7 +4,7 @@ title: "Clandestino: Canción para Pensar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/clandestino-cancion-para-pensar/"
-description: "La unidad escucha «Clandestino», de Manu Chao, y conversa sobre la migración, los papeles y la vida de quien vive sin documentos en otro país."
+description: "La unidad escucha \"Clandestino\", de Manu Chao, y conversa sobre la migración, los papeles y la vida de quien vive sin documentos en otro país."
 summary: "Una canción de Manu Chao para hablar de migración."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La canción «Clandestino» (Manu Chao, 1998) en una plataforma legal
+  - "La canción \"Clandestino\" (Manu Chao, 1998) en una plataforma legal"
   - Equipo de audio
 tools: []
 responsible:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -138,9 +138,9 @@ rama_rovers:
 # Clandestino: Canción para Pensar
 
 ## Resumen
-«Clandestino» es la canción que dio nombre al disco de Manu Chao de 1998, que lo convirtió en una de las voces más conocidas de la cultura global crítica. Habla de quienes viven en otro país sin papeles. Sirve para trabajar el tema de la migración.
+"Clandestino" es la canción que dio nombre al disco de Manu Chao de 1998, que lo convirtió en una de las voces más conocidas de la cultura global crítica. Habla de quienes viven en otro país sin papeles. Sirve para trabajar el tema de la migración.
 
-> **Sobre el texto:** La letra de «Clandestino» (Manu Chao) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
+> **Sobre el texto:** La letra de "Clandestino" (Manu Chao) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
 
 ## Objetivos
 - Pensar y conversar sobre la migración.
@@ -152,7 +152,7 @@ rama_rovers:
    - ¿Qué quería transmitir el autor? ¿Lo logró?
    - La canción es de 1998. ¿Sigue siendo un tema actual?
    - ¿Refleja alguna realidad cercana a ustedes? ¿Cuál?
-   - ¿Qué les sugieren palabras como «clandestino», «papel», «ilegal»?
+   - ¿Qué les sugieren palabras como "clandestino", "papel", "ilegal"?
 
 ### Variantes
 Puede ser el momento de reflexión dentro de una actividad más larga sobre migración.
@@ -170,7 +170,7 @@ SCOUTS
 CLANDESTINO
 Destinatarios/as: Niños/as de 11 a 14 años
 
-*[Letra de «Clandestino», de Manu Chao (1998), omitida por derechos de autor]*
+*[Letra de "Clandestino", de Manu Chao (1998), omitida por derechos de autor]*
 
 **OBJETIVOS**
 

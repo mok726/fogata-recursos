@@ -157,7 +157,7 @@ Un juego de seisenas en el que uno hace de centinela, una tarea aburrida pero ne
 2. Marcá dos recorridos de unos 10 metros, bien visibles, uno para cada centinela.
 
 ## Desarrollo
-**La historia (para contar antes):** B-P cuenta la historia de un joven soldado francés que estaba de guardia en un bosque, de noche, y de pronto se vio rodeado por el enemigo, que le dijo que si hablaba no viviría. Si se quedaba callado se salvaba; pero gritó la alarma con todas sus fuerzas, y así salvó a su regimiento a costa de su vida. B-P usa la historia para explicar que un scout está dispuesto a pasar dificultades por sus compañeros, y que muchas veces lo que le toca es un trabajo aburrido: hacer guardia mientras los otros duermen, lavar las ollas después de la cena, limpiar el local o cambiar una lamparita, sin decir «no es mi trabajo». En este juego el centinela hace la parte aburrida porque es su deber.
+**La historia (para contar antes):** B-P cuenta la historia de un joven soldado francés que estaba de guardia en un bosque, de noche, y de pronto se vio rodeado por el enemigo, que le dijo que si hablaba no viviría. Si se quedaba callado se salvaba; pero gritó la alarma con todas sus fuerzas, y así salvó a su regimiento a costa de su vida. B-P usa la historia para explicar que un scout está dispuesto a pasar dificultades por sus compañeros, y que muchas veces lo que le toca es un trabajo aburrido: hacer guardia mientras los otros duermen, lavar las ollas después de la cena, limpiar el local o cambiar una lamparita, sin decir "no es mi trabajo". En este juego el centinela hace la parte aburrida porque es su deber.
 
 **El juego:**
 1. Juegan dos seisenas (los grupos chicos de la Manada). Una lleva una lana roja atada en el brazo y la otra, una lana azul.
@@ -170,7 +170,7 @@ Un juego de seisenas en el que uno hace de centinela, una tarea aburrida pero ne
 
 **Puntaje:** al final, el árbitro junta todos los informes. Cada dibujo bien anotado vale un punto para el bando. Los lobatos se comprometen por su honor a no copiarse los informes entre ellos.
 
-**Consejo del original:** puede parecer que el centinela la pasa mal, pero es una buena práctica para aprender a hacer su parte por los demás aunque no sea divertida. Él simplemente va a decir: «Es parte del trabajo de todos los días».
+**Consejo del original:** puede parecer que el centinela la pasa mal, pero es una buena práctica para aprender a hacer su parte por los demás aunque no sea divertida. Él simplemente va a decir: "Es parte del trabajo de todos los días".
 
 ## Cierre
 - ¿Cómo se sintieron los centinelas? ¿Estuvo bien que les tocara la parte aburrida?

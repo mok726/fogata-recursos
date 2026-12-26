@@ -152,7 +152,7 @@ rama_rovers:
 # ¡Profesor por un Día!
 
 ## Resumen
-¿Tenés hermanos o hermanas, primos o vecinos más jóvenes? Reunilos para que les dictes una pequeña clase en la cual les enseñes sobre aquello que has aprendido acerca del cambio climático.
+¿Tenés hermanos o hermanas, primos o vecinos más jóvenes? Reunilos para que les dictes una pequeña clase en la cual les enseñes sobre aquello que aprendiste acerca del cambio climático.
 
 ## Preparación
 1. Reuní fotos y datos para hacer la clase interesante.

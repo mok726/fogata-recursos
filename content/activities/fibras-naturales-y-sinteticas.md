@@ -154,7 +154,7 @@ rama_rovers:
 # ¡Fibras Naturales y Sintéticas!
 
 ## Resumen
-Mirá las etiquetas de tu ropa. Hacé una lista de todos los diferentes materiales que has encontrado en tu ropa. Dividilos en dos categorías, natural y sintético. ¿Cuáles son las características de las fibras naturales y las de las fibras sintéticas? ¿Dónde se cultivan las fibras naturales? ¿Cuál dura más, la tela natural o sintética? ¿Por qué los fabricantes de ropa combinan diferentes tipos de fibras?
+Mirá las etiquetas de tu ropa. Hacé una lista de todos los diferentes materiales que encontraste en tu ropa. Dividilos en dos categorías, natural y sintético. ¿Cuáles son las características de las fibras naturales y las de las fibras sintéticas? ¿Dónde se cultivan las fibras naturales? ¿Cuál dura más, la tela natural o sintética? ¿Por qué los fabricantes de ropa combinan diferentes tipos de fibras?
 
 ## Preparación
 1. Reuní diferentes prendas de ropa.

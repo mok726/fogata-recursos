@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -162,7 +162,7 @@ Un juego de puntos en el que los caminantes analizan la diferencia entre elegir 
 
 ### Variantes
 - Dos grupos grandes en lugares separados, o dos jugadores solos y el resto mirando.
-- Se puede usar para pensar situaciones reales: países que producen petróleo y países que lo compran, dos países que negocian bajar sus armas, dos presos a los que les ofrecen delatarse (el clásico «dilema del prisionero»).
+- Se puede usar para pensar situaciones reales: países que producen petróleo y países que lo compran, dos países que negocian bajar sus armas, dos presos a los que les ofrecen delatarse (el clásico "dilema del prisionero").
 
 ## Cierre
 - ¿Qué sentiste hacia el otro equipo?

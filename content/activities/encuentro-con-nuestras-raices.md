@@ -9,9 +9,9 @@ summary: "Una excursión con pistas para descubrir un lugar de nuestra cultura."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Encuentro con nuestras raíces», área Sociabilidad, p. 185. Idea original: Leonardo Cuevas Rodríguez, Equipo REME México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Encuentro con nuestras raíces\", área Sociabilidad, p. 185. Idea original: Leonardo Cuevas Rodríguez, Equipo REME México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "entrevista"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -135,7 +135,7 @@ Con excursiones que el Equipo de Unidad arma a partir de pistas, cada patrulla c
 ## Preparación
 - El Equipo elige para cada patrulla un lugar cercano con valor arqueológico, para una excursión de fin de semana. Si no hay, otros lugares de valor cultural: comunidades indígenas, pueblos de artesanos, lugares de religiosidad popular, fiestas populares (en sus fechas).
 - Que no impliquen riesgos, tengan lugar para acampar y permitan tareas variadas.
-- Prepara sobres con pistas para llegar: mapas cifrados, indicaciones de transporte, señales en el camino, personas «clave» que dan la próxima pista. Y una carta con las tareas para cada lugar.
+- Prepara sobres con pistas para llegar: mapas cifrados, indicaciones de transporte, señales en el camino, personas "clave" que dan la próxima pista. Y una carta con las tareas para cada lugar.
 - Avisa a las familias, como siempre.
 
 ## Desarrollo
@@ -153,16 +153,16 @@ En la reunión siguiente, cada patrulla presenta su informe y sus anécdotas, y 
 
 ## Notas para el educador
 - En sitios arqueológicos no se toca, no se junta ni se lleva nada: están protegidos por la Ley 25.743. Se respetan los senderos y las indicaciones de los guardaparques.
-- Con comunidades indígenas, pidan permiso antes de visitar, de entrevistar y de sacar fotos, y vayan a aprender, no a «mirar». Mejor si el contacto lo hace alguien de confianza de la comunidad.
+- Con comunidades indígenas, pidan permiso antes de visitar, de entrevistar y de sacar fotos, y vayan a aprender, no a "mirar". Mejor si el contacto lo hace alguien de confianza de la comunidad.
 - Cada patrulla viaja con un dirigente, como propone el original.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Encuentro con nuestras raíces». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Encuentro con nuestras raíces". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Encuentro con nuestras raíces» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Encuentro con nuestras raíces" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **ENCUENTRO CON NUESTRAS RAÍCES**
 

@@ -8,7 +8,7 @@ summary: "Encontrar el refugio sin hablar y ver qué pasa con el que no tiene."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Abri antiatomique» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Abri antiatomique\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/refugio-antiatomico.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1228-abri_antiatomique"
-    caption: "Ficha original: «Abri antiatomique» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Abri antiatomique\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -116,7 +116,7 @@ rama_rovers:
 # Refugio Antiatómico
 
 ## Resumen
-Un juego en dos tiempos para vivir la cooperación y hablar del rechazo, la exclusión y la obediencia a la autoridad. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios».
+Un juego en dos tiempos para vivir la cooperación y hablar del rechazo, la exclusión y la obediencia a la autoridad. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios".
 
 ## Objetivos
 - Experimentar la cooperación.
@@ -130,8 +130,8 @@ Un juego en dos tiempos para vivir la cooperación y hablar del rechazo, la excl
 Para esta vuelta usás solo cuatro colores.
 1. Pegá en cada rincón del salón un autoadhesivo de un color distinto.
 2. Pediles que cierren los ojos y pegale a cada uno un autoadhesivo de color en la frente.
-3. Deciles: «Una bomba va a explotar un minuto después de mi “¡Ya!”. Para protegerse, tienen que encontrar el refugio antiatómico que los puede recibir: es del mismo color que el autoadhesivo de su frente. No pueden hablar, ni despegarse el autoadhesivo, ni mirarse en un espejo, una ventana o una pantalla. ¿Entendido? 3, 2, 1, ¡ya!».
-4. Al minuto, gritá «¡BUM!» y pará el juego.
+3. Deciles: "Una bomba va a explotar un minuto después de mi “¡Ya!”. Para protegerse, tienen que encontrar el refugio antiatómico que los puede recibir: es del mismo color que el autoadhesivo de su frente. No pueden hablar, ni despegarse el autoadhesivo, ni mirarse en un espejo, una ventana o una pantalla. ¿Entendido? 3, 2, 1, ¡ya!".
+4. Al minuto, gritá "¡BUM!" y pará el juego.
 5. Charlen:
    - ¿Cómo se organizaron?
    - ¿Primero ayudaron?
@@ -147,19 +147,19 @@ Repetí exactamente el mismo juego cambiando los autoadhesivos, y a uno de los c
 - ¿Cómo reaccionaron los demás?
 - ¿Por qué no salvaron al que tenía el color distinto?
 - ¿Cómo fue tener ese color distinto dentro de nuestra rama?
-- Piensen en personas (en los scouts, en la escuela, en otro grupo) que tienen ese «color distinto»: ¿las salvan o las dejan explotar?
+- Piensen en personas (en los scouts, en la escuela, en otro grupo) que tienen ese "color distinto": ¿las salvan o las dejan explotar?
 - ¿Por qué rechazamos a algunas personas?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Atención:** pegale el color distinto a alguien que, a tu criterio, tenga buena autoestima y un lugar positivo en el grupo. La actividad no debe convertirse en un ajuste de cuentas ni estigmatizar más a nadie.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Abri antiatomique»
+### Tous: "Abri antiatomique"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1228-abri_antiatomique>
 
@@ -208,9 +208,9 @@ Attention : ici tu n’auras besoin de que de 4 couleurs de gommettes.
 
 2. Demande aux scouts de fermer les yeux et colle une gommette de couleur sur leur front.
 
-3 .Quand c’est fait, dis-leur : « Une bombe va exploser une minute après mon « GO ». Pour vous protéger, vous devez trouver l’abri antiatomique qui peut vous accueillir. Votre abri est de la même couleur que la gommette qui se trouve sur votre front. Vous ne pouvez ni vous parler, ni décoller la gommette, ni vous regarder dans un miroir / une fenêtre / un écran. C’est compris ? 3-2-1 GO ! »
+3 .Quand c’est fait, dis-leur : "Une bombe va exploser une minute après mon 'GO'. Pour vous protéger, vous devez trouver l’abri antiatomique qui peut vous accueillir. Votre abri est de la même couleur que la gommette qui se trouve sur votre front. Vous ne pouvez ni vous parler, ni décoller la gommette, ni vous regarder dans un miroir / une fenêtre / un écran. C’est compris ? 3-2-1 GO !"
 
-4. Après une minute, crie « BOUM » et arrête le jeu.
+4. Après une minute, crie "BOUM" et arrête le jeu.
 
 5. Débriefe cette partie à l’aide des questions suivantes :
 

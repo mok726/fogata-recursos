@@ -8,11 +8,11 @@ summary: "Preguntas sobre el sentido de lo que hacemos y una ronda de valores."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Questions innocentes» (Adultes)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Questions innocentes\" (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/preguntas-inocentes.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Comunidad"
 age: "18+ años"
@@ -50,7 +50,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1113-questions_innocentes"
-    caption: "Ficha original: «Questions innocentes» – Adultes (Les Scouts, en francés)"
+    caption: "Ficha original: \"Questions innocentes\" – Adultes (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -65,7 +65,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -115,7 +115,7 @@ rama_rovers:
 # Preguntas Inocentes
 
 ## Resumen
-Una actividad para que dirigentes y jóvenes adultos se pregunten por el sentido de lo que hacen. Preguntas aparentemente «inocentes», repartidas por el lugar, abren la charla en grupos chicos. Se cierra con una ronda en la que cada uno nombra los valores que guían su vida. Es una ficha Sens'Action de Les Scouts (Bélgica) para animadores.
+Una actividad para que dirigentes y jóvenes adultos se pregunten por el sentido de lo que hacen. Preguntas aparentemente "inocentes", repartidas por el lugar, abren la charla en grupos chicos. Se cierra con una ronda en la que cada uno nombra los valores que guían su vida. Es una ficha Sens'Action de Les Scouts (Bélgica) para animadores.
 
 ## Objetivos
 - Tomar distancia y preguntarse por el sentido de los propios actos y elecciones.
@@ -146,7 +146,7 @@ Las preguntas del original:
 - Mientras conversa con unos amigos en el balcón de su habitación de hotel, Martin Luther King recibe en el cuello un disparo de James Earl Ray, un segregacionista blanco con antecedentes penales. Muere poco después, a los 39 años. ¿Tiene sentido defender las propias ideas hasta morir por ellas? ¿Qué huella dejó Martin Luther King? ¿Valió la pena? ¿Y vos, hasta dónde llegarías para defender tus ideas? ¿Cuáles?
 
 ### 2. Expresar los propios valores (10 min)
-Sentados en ronda, cada uno piensa durante un minuto qué valores guían su vida, influyen en sus elecciones y le dan sentido a lo que hace. Una primera persona dice un valor importante para ella; quienes lo comparten levantan la mano y dicen: «¡Yo también!». Sigue otra persona con otro valor, y así hasta que se hayan dicho todos.
+Sentados en ronda, cada uno piensa durante un minuto qué valores guían su vida, influyen en sus elecciones y le dan sentido a lo que hace. Una primera persona dice un valor importante para ella; quienes lo comparten levantan la mano y dicen: "¡Yo también!". Sigue otra persona con otro valor, y así hasta que se hayan dicho todos.
 
 ## Cierre
 **Ronda final (5 min).** Cada uno comparte con qué estado de ánimo se va.
@@ -157,9 +157,9 @@ Sentados en ronda, cada uno piensa durante un minuto qué valores guían su vida
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes: «Questions innocentes»
+### Adultes: "Questions innocentes"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1113-questions_innocentes>
 
@@ -206,7 +206,7 @@ Après ces temps de discussion, l’animateur invite chaque participant à ident
 
 Pour cette étape, les participants sont installés sur des chaises disposées en cercle.
 
-Après une minute de réflexion, l’animateur propose à une première personne d’exprimer une valeur importante à ses yeux, les participants qui partagent cette valeur lèvent la main et disent : « Moi, aussi ! ». Ensuite, proposer à un deuxième animateur de faire de même avec une autre valeur. Continuer l’activité jusqu’à ce que toutes les valeurs soient dites.
+Après une minute de réflexion, l’animateur propose à une première personne d’exprimer une valeur importante à ses yeux, les participants qui partagent cette valeur lèvent la main et disent : "Moi, aussi !". Ensuite, proposer à un deuxième animateur de faire de même avec une autre valeur. Continuer l’activité jusqu’à ce que toutes les valeurs soient dites.
 
 Étape 3 : Retour sur l’activité (5 minutes)
 

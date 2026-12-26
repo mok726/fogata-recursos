@@ -8,7 +8,7 @@ summary: "Juego de ronda sobre lo difícil que es conseguir trabajo."
 author:
   - "Guías y Scouts de Dinamarca (Det Danske Spejderkorps)"
 source:
-  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #09 «Fighting for the good job»"
+  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #09 \"Fighting for the good job\""
 original: false
 Origin: "Guías y Scouts de Dinamarca - Build a Better World (2018)"
 version: "DRAFT"
@@ -132,17 +132,17 @@ Para la gente es importante tener trabajo y sentirse parte de la sociedad. Este 
 ## Notas para el educador
 - Se puede agrandar el juego con más personas adentro y afuera, o profundizar con las preguntas.
 - **Otras opciones del original:**
-  - Investigar qué es el «comercio justo» y la «carrera hacia abajo» (bajar salarios y condiciones para competir).
+  - Investigar qué es el "comercio justo" y la "carrera hacia abajo" (bajar salarios y condiciones para competir).
   - Mirar la propia ropa: ¿dónde se hizo? ¿En qué condiciones? ¿Los trabajadores de otros países tienen los mismos derechos que los de acá? ¿Cómo logramos que más personas tengan un trabajo digno? ¿Qué otros ODS aparecen?
 - Cuidá el contacto físico: que nadie tire ni empuje fuerte.
 
 ---
 
 **Citación requerida / Required citation:**
-The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #09: «Fighting for the good job». Traducción y adaptación de Fogata de Recursos.
+The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #09: "Fighting for the good job". Traducción y adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad #09 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro «Fun facts» de la página vecina.
+Actividad #09 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro "Fun facts" de la página vecina.
 
 Activity #09 Fighting for the good job Global goals: Time: 15 min Introduction: It is important for people to have jobs and feel that they are part of society. That is why you should try this game because it symbolises how difficult it can be to get in and be part of a strong group. Activity: Place yourselves in a circle which symbolises the job market. One person has to be inside the circle to symbolize a job. One person has to be outside the circle to symbolise a person who really wants a job (Job hunter). Now work together and keep the person outside the circle from entering and catching the person inside the circle. You can change roles when the “job” person has been caught or touched by the job hunter. How does it feel to be outside the circle? Reflections: One thing is to have a job, another is working conditions. For example, it is important to get paid a fair wage, to know how many hours you have to work without a break and to know that the working environment is safe. Other options: This activity is an easy little energizer. You can scale up the activity by bringing more people into play or to have a thorough discussion about the reflection questions. Consider what is important if you work at a construction site? In a kindergarten? In a coal mine? At a factory? In a hospital? Continue the list of jobs. Look into and research what “Fair Trade” means and what “Race to the bottom” means. Alternativel suggestions: Have a look at your clothes: · Where in the world are your clothes made? • Under what conditions do you think they were made? • Do workers in other coun- tries have the same rights as workers in your country? • How do we ensure that more people get decent jobs? • Are there any of the other SDGs that are relevant when you look at your clothes and how they were made?  29 More information: ggimpactgames.com/ play/goal-8/ un.org/sustainabledevelopment/economicgrowth/ Fun facts: From 1954 to 2014, Denmark admitted 2450 refugees in average each year. The project “New Danes, New Scouts/Guides” is working on getting local scout and guide groups to invite new Danes – refugees – to become part of their group and become scouts/guides. More information: Read more about refugees in Denmark at: refugees.dk

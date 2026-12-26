@@ -8,7 +8,7 @@ summary: "Una escena de trampa en un gran juego para pensar el perdón."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Allez, j'te pardonne» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Allez, j'te pardonne\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/dale-te-perdono.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/887-allez_te_pardonne"
-    caption: "Ficha original: «Allez, j'te pardonne» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Allez, j'te pardonne\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -136,21 +136,21 @@ Una escena actuada, seguida de una charla, para entender las propias reacciones,
    > Un rato después, Khalil va a buscar a Martín y Miriam y les dice que tienen razón, que Emma y él hicieron trampa y que entonces el resultado no importa. Se disculpa: tenía muchas ganas de ganar ese juego. Martín le dice que se vaya a freír churros y que no le quiere hablar más. Miriam le pasa el brazo por el hombro, le dice que no es grave y, con una sonrisa de costado, le avisa que vaya contando los huesos, porque en el próximo gran juego los Blancos van a aplastar a los Leones. Khalil y Miriam se van discutiendo quién va a aplastar a quién y quién es más fuerte, muertos de risa. *Telón.*
 
    Si adaptan la escena, no usen nombres ni rasgos de lobatos de su Manada: eviten imitar a alguien que pueda ser reconocido.
-2. **Reconocer las emociones (15 min).** Subgrupos de 5 o 6 con un dirigente; cada chico recibe un juego completo de tarjetas de emociones. Primero se ponen en el lugar de Emma y eligen una o dos tarjetas que representen lo que sentirían: «Tratá de ponerte en el lugar de Emma. ¿Cómo te sentirías? ¿Cómo fueron las cosas para ella (hizo trampa y no fue a disculparse)? ¿Cómo se podría explicar su actitud?». No se trata de dar respuestas armadas ni de juzgar a Emma, sino de imaginar las razones de su actitud y lo que sintió. Repitan con todos los personajes (Khalil, Miriam y Martín), para que todos puedan expresar sus emociones. Después preguntá, cuidando que todos hablen: «¿Y vos? ¿Le hubieras perdonado a Khalil si estabas en el lugar de Martín y Miriam? ¿Es fácil perdonar?».
+2. **Reconocer las emociones (15 min).** Subgrupos de 5 o 6 con un dirigente; cada chico recibe un juego completo de tarjetas de emociones. Primero se ponen en el lugar de Emma y eligen una o dos tarjetas que representen lo que sentirían: "Tratá de ponerte en el lugar de Emma. ¿Cómo te sentirías? ¿Cómo fueron las cosas para ella (hizo trampa y no fue a disculparse)? ¿Cómo se podría explicar su actitud?". No se trata de dar respuestas armadas ni de juzgar a Emma, sino de imaginar las razones de su actitud y lo que sintió. Repitan con todos los personajes (Khalil, Miriam y Martín), para que todos puedan expresar sus emociones. Después preguntá, cuidando que todos hablen: "¿Y vos? ¿Le hubieras perdonado a Khalil si estabas en el lugar de Martín y Miriam? ¿Es fácil perdonar?".
 3. **Pensar el perdón (35 min).** Cada uno piensa en una vez que eligió perdonar a alguien: ¿una pelea en el recreo?, ¿cuando tu hermano rompió tu juguete preferido? Lo representa en una hoja como quiera: un dibujo, una frase, una palabra, colores… Juntá las obras y repartilas al azar en rondas de 5 o 6; cada uno se sienta frente a su dibujo, y así se arman los grupos.
 
 ## Cierre
 En cada grupo, quien quiera explica su obra y la situación en la que perdonó.
 
 ## Notas para el educador
-- **La máxima:** la versión original empieza con la máxima de Rama, «Usá tu lengua y no tus cuernos». Si su Manada usa otras máximas, usen la que corresponda.
+- **La máxima:** la versión original empieza con la máxima de Rama, "Usá tu lengua y no tus cuernos". Si su Manada usa otras máximas, usen la que corresponda.
 - **Anexo:** las tarjetas de emociones están en el anexo de la ficha original (en francés, en la página de Les Scouts); sirven caritas o fotos con emociones variadas.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Allez, j'te pardonne»
+### Louveteaux: "Allez, j'te pardonne"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/887-allez_te_pardonne>
 
@@ -180,7 +180,7 @@ Divise le groupe en sous-groupes de 5-6 personnes accompagnés d’un animateur 
 
 Ensuite demande-leur de se mettre à la place d’Emma et de choisir une ou deux cartes émotions pour représenter ce qu’ils ressentent.
 
-« Essaye de te mettre à la place d’Emma. Comment te sentirais-tu à sa place ? Comment les choses se sont passées pour elle (elle a triché et n’est pas venue s’excuser) ? Comment pourrait-on expliquer son attitude ? »
+"Essaye de te mettre à la place d’Emma. Comment te sentirais-tu à sa place ? Comment les choses se sont passées pour elle (elle a triché et n’est pas venue s’excuser) ? Comment pourrait-on expliquer son attitude ?"
 
 Le but n’est pas de donner des réponses toutes faites aux participants, mais de leur proposer de s’imaginer à la place d’Emma pour mieux comprendre ce qui se passe dans ces cas-là. Il ne s’agit donc pas de juger Emma, de dire qu’elle a bien ou mal agi, mais simplement d’essayer de comprendre son comportement, d’imaginer les raisons qui pourraient expliquer son attitude. On essaie aussi d’identifier les sentiments qu’Emma a ressentis.
 

@@ -3,14 +3,14 @@ title: "El Bazar del Cambio"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-bazar-del-cambio/"
-description: "En un «bazar», cada uno deja en un panel una característica propia que no le gusta y se lleva de otro panel un valor que quiere desarrollar (alegría, perseverancia, tolerancia…); después cuenta por qué y escucha la opinión de sus compañeros."
+description: "En un \"bazar\", cada uno deja en un panel una característica propia que no le gusta y se lleva de otro panel un valor que quiere desarrollar (alegría, perseverancia, tolerancia…); después cuenta por qué y escucha la opinión de sus compañeros."
 summary: "Dejar algo de mí que no me gusta y llevarme un valor nuevo."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «El bazar del cambio», área Carácter, p. 129. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"El bazar del cambio\", área Carácter, p. 129. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "progresion-personal"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -118,7 +118,7 @@ rama_rovers: []
 # El Bazar del Cambio
 
 ## Resumen
-El «bazar del cambio» es un lugar donde cada uno puede llevarse un valor que lo ayude a desarrollar una característica de su personalidad y dejar a cambio otra que no le gusta.
+El "bazar del cambio" es un lugar donde cada uno puede llevarse un valor que lo ayude a desarrollar una característica de su personalidad y dejar a cambio otra que no le gusta.
 
 ## Preparación
 - Dos paneles y una mesa. Un panel empieza vacío: ahí cada uno deja lo que no le gusta. El otro tiene tarjetas con valores y se va vaciando.
@@ -140,11 +140,11 @@ Quien conduce invita a que, si quieren, le regalen a algún compañero una carac
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «El bazar del cambio». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "El bazar del cambio". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «El bazar del cambio» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "El bazar del cambio" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EL BAZAR DEL CAMBIO
 

@@ -194,7 +194,7 @@ Tener acceso a agua potable y saneamiento es central para vivir una vida con dig
 
 ## Cierre
 - ¿Por qué es importante que los miembros de la comunidad participen en la mejora y construcción de una sociedad mejor?
-- ¿Alguna vez has estado en un lugar donde no había instalaciones de saneamiento limpias o suficientes? ¿Cómo te sentiste?
+- ¿Alguna vez estuviste en un lugar donde no había instalaciones de saneamiento limpias o suficientes? ¿Cómo te sentiste?
 - ¿Cómo creés que esto afecta la vida de las personas que deben sufrir por esto todos los días?
 - ¿Por qué dirías que el derecho al agua limpia y al saneamiento son esenciales para la realización de todos los derechos humanos?
 

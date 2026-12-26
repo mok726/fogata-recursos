@@ -158,7 +158,7 @@ rama_rovers:
 # Mi Propósito
 
 ## Resumen
-Cada protagonista piensa en sus valores, creencias y sueños, y crea su «declaración de propósito» con palabras, imágenes o las dos cosas. Después la comparte con el grupo.
+Cada protagonista piensa en sus valores, creencias y sueños, y crea su "declaración de propósito" con palabras, imágenes o las dos cosas. Después la comparte con el grupo.
 
 ## Objetivos
 - Reflexionar sobre los propios valores y aspiraciones.

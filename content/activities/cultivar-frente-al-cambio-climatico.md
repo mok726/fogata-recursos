@@ -9,7 +9,7 @@ summary: "Entender cómo el cambio climático golpea a quienes cultivan y aprend
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Agricultura: Cuentos del campo» (Para niñas de 7 a 10 años); «Agricultura: La canción del campo» (Para niñas de 11 a 15 años); «Mi mini compostero» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Agricultura: Cuentos del campo\" (Para niñas de 7 a 10 años); \"Agricultura: La canción del campo\" (Para niñas de 11 a 15 años); \"Mi mini compostero\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -102,7 +102,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -160,7 +160,7 @@ rama_rovers:
 # Cultivar Frente al Cambio Climático
 
 ## Resumen
-Las sequías, las inundaciones y las tormentas más fuertes golpean primero a quienes viven de la tierra, sobre todo a las pequeñas productoras y campesinas. A la vez, la agricultura a gran escala empeora el cambio climático con desmontes y suelos cansados. Esta actividad lo trabaja con un cuento colectivo, canciones sobre prácticas que cuidan el suelo y una mini compostera casera. Pertenece al subtema «Tierra» de la etapa «Explora los problemas».
+Las sequías, las inundaciones y las tormentas más fuertes golpean primero a quienes viven de la tierra, sobre todo a las pequeñas productoras y campesinas. A la vez, la agricultura a gran escala empeora el cambio climático con desmontes y suelos cansados. Esta actividad lo trabaja con un cuento colectivo, canciones sobre prácticas que cuidan el suelo y una mini compostera casera. Pertenece al subtema "Tierra" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender cómo el cambio climático afecta a quienes cultivan y por qué a las mujeres campesinas les pega más fuerte.
@@ -224,11 +224,11 @@ Las sequías, las inundaciones y las tormentas más fuertes golpean primero a qu
 - Lavarse las manos después de tocar tierra y restos orgánicos.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
-- El original usa «composta», como se dice en México; acá usamos «compost» y «compostera».
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- El original usa "composta", como se dice en México; acá usamos "compost" y "compostera".
 - Para seguir con el tema, la insignia de los Suelos de YUNGA (FAO) también está en Fogata.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Agricultura: Cuentos del campo» (Para niñas de 7 a 10 años); «Agricultura: La canción del campo» (Para niñas de 11 a 15 años); «Mi mini compostero» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Agricultura: Cuentos del campo" (Para niñas de 7 a 10 años); "Agricultura: La canción del campo" (Para niñas de 11 a 15 años); "Mi mini compostero" (Para niñas de 16+ años).

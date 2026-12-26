@@ -4,7 +4,7 @@ title: "Taller Creativo de Manualidades"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/taller-creativo/"
-description: "Una mesa con materiales variados para crear libremente, sin consignas, para vivir el «flow» en una actividad creativa; al final se conversa sobre cómo se sintieron y qué actividades les dan esa sensación."
+description: "Una mesa con materiales variados para crear libremente, sin consignas, para vivir el \"flow\" en una actividad creativa; al final se conversa sobre cómo se sintieron y qué actividades les dan esa sensación."
 summary: "Materiales libres, sin instrucciones: crear hasta perder la noción del tiempo."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -159,13 +159,13 @@ rama_rovers:
 Un taller de manualidades libre, sin instrucciones ni modelo a copiar. La idea es meterse tanto en lo que uno hace que se pase el tiempo sin darse cuenta, y después hablar de esa sensación.
 
 ## Objetivos
-- Explorar el compromiso y el «flow» en actividades creativas.
+- Explorar el compromiso y el "flow" en actividades creativas.
 - Desarrollar la motricidad fina y la expresión creativa.
 - Sentir satisfacción y logro con lo que uno crea.
 
 ## Desarrollo
 1. Armá una mesa de trabajo con materiales variados: papeles de colores, plasticola, tijeras, mostacillas, lana, etc.
-2. Presentá la idea de «flow». El «flow» (o «estado de flujo») es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta. Las actividades creativas pueden darnos esa sensación de estar absortos y satisfechos.
+2. Presentá la idea de "flow". El "flow" (o "estado de flujo") es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta. Las actividades creativas pueden darnos esa sensación de estar absortos y satisfechos.
 3. Cada uno elige materiales y empieza a crear libremente, sin instrucciones ni pautas.
 4. Acompañá y ayudá cuando haga falta, pero dejá que ellos guíen su propio proceso creativo.
 5. Cuidá que haya un clima tranquilo y de apoyo, donde todos se sientan cómodos para probar y expresarse.
@@ -173,7 +173,7 @@ Un taller de manualidades libre, sin instrucciones ni modelo a copiar. La idea e
 7. Adaptá a la edad: los más grandes pueden tener proyectos o materiales más complejos.
 
 ## Cierre
-Reunilos y conversen sobre la experiencia de crear y encontrar el «flow»:
+Reunilos y conversen sobre la experiencia de crear y encontrar el "flow":
 - ¿Cómo te sentías mientras hacías tu manualidad?
 - ¿Perdiste la noción del tiempo mientras estabas concentrado?
 - ¿Qué fue lo que más te gustó?

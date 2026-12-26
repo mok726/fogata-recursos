@@ -187,7 +187,7 @@ Investigá sobre el derecho a la alimentación y los derechos humanos. Invitá a
 ## Cierre
 - ¿Qué aprendiste sobre el derecho a la alimentación?
 - ¿Cómo se relaciona con los derechos humanos?
-- ¿Qué compromiso adquieres para defender el derecho a la alimentación?
+- ¿Qué compromiso asumís para defender el derecho a la alimentación?
 
 ---
 ## Texto original completo de la actividad

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El deseo de Jana"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El deseo de Jana» (en Material de apoyo) y sus imágenes"
+  - "El cuento \"El deseo de Jana\" (en Material de apoyo) y sus imágenes"
   - "Un corazón dibujado y recortado en cartulina"
   - "Música para bailar"
   - "Un espacio amplio"
@@ -154,7 +154,7 @@ rama_rovers:
 Jana sueña con ser una gran bailarina. En su primera clase solo se mira al espejo, pone mala cara cuando le toca bailar con Jorge y se ríe cuando Violeta se cae. Su profesora le explica que, para llegar a ser buena bailarina, primero tiene que ser buena persona. Después de leer el cuento se hace una cadena en la que se ve que el trabajo en equipo depende de todos, y se inventa una coreografía entre todos.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«El Deseo de Jana»](../../material/cuento-el-deseo-de-jana/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["El Deseo de Jana"](../../material/cuento-el-deseo-de-jana/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
@@ -176,7 +176,7 @@ Jana sueña con ser una gran bailarina. En su primera clase solo se mira al espe
 5. Reflexionen: con una sola persona que abandone, el corazón no llega. ¿Qué pasa cuando alguien no colabora en una actividad en equipo? ¿Son importantes todas las piezas de la cadena?
 
 ### ¿Bailamos?
-1. Recordá lo que le enseñó la profesora a Jana: «La danza es compartir, es un trabajo de equipo, nos ayudamos para mejorar y avanzar».
+1. Recordá lo que le enseñó la profesora a Jana: "La danza es compartir, es un trabajo de equipo, nos ayudamos para mejorar y avanzar".
 2. Cada uno piensa un paso para incluir en el baile y se lo muestra a los demás, que lo aprenden. Así arman entre todos una coreografía sencilla.
 3. Ensayen con ayuda del educador y, si se puede, muéstrenla a otros grupos.
 
@@ -317,6 +317,6 @@ Al finalizar la actividad, reflexionar:
 - ¿Qué hemos aprendido con esta actividad?
 
 ---
-**Fuente:** *El deseo de Jana*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El deseo de Jana*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

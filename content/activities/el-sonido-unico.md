@@ -8,7 +8,7 @@ summary: "Encontrar a tu pareja con los ojos cerrados sólo por un sonido invent
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «The unique sound»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"The unique sound\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -68,7 +68,7 @@ references:
   - title: "The unique sound"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -148,21 +148,21 @@ Compartí esta reflexión: hay muchas cosas que nos conectan, pero a veces no so
 - ¿Qué características ven fácilmente en el otro y los hacen sentir conectados (el idioma, la edad, etc.)?
 - ¿Qué características no se ven tan fácil pero igual pueden conectarnos?
 - ¿Pueden encontrar fácilmente una conexión con alguien aunque crean que son muy distintos?
-- ¿Cuáles son sus «sonidos únicos» con el mundo? ¿Cuáles son sus conexiones?
+- ¿Cuáles son sus "sonidos únicos" con el mundo? ¿Cuáles son sus conexiones?
 
 ## Seguridad
 - Quien busca camina despacio, con las manos adelante. El facilitador frena a quien vaya hacia un obstáculo.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 
 ## Texto original completo de la actividad
 
-Actividad «The unique sound» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "The unique sound" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 the eneque • Celebrate diversity and reflect on things that we can create with people to help us feel • connected to them. • Understand that we can always find ways to create these connections and be more inclusive. • Large open space • A facilitator, without a partner, is needed to make sure there is no safety hazard x 415 minutes WHAT HAPPENS Participants find a partner. Participants create a unique sound that they share with their partner. It can be any sound from whistling to clapping. The pair is separated, and 1 person in each pair - whoever feels comfortable - closes their eyes. Participants have to find their partner without talking and only by making their unique sound. Share the following reflection with participants: While there are many things connecting us, sometimes they are not so obvious and sometimes we can create them. Which characteristics can you easily spot in each other that help you feel connected (it can be language, age etc.)? Which characteristics are not so obvious to see in each other but yet they can still connect Can you easily find a connection with someone even if you think you are very different? What do you think your “unique sounds” with the world are? What are your connections?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «The unique sound». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "The unique sound". London: WAGGGS.

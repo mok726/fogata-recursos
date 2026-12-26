@@ -9,9 +9,9 @@ summary: "Cuidar un ojo lastimado: lavar, no frotar y protegerlo con un cono."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Emergencias y lesiones de los ojos»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Emergencias y lesiones de los ojos\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -61,24 +61,24 @@ tags:
   - "quimicos"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Emergencias_y_lesiones_de_los_ojos"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Emergencias y lesiones de los ojos"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Emergencias y lesiones de los ojos"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Emergencias y lesiones de los ojos"
+  - title: "\"Donde no hay doctor (Serie)\": Emergencias y lesiones de los ojos"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Emergencias_y_lesiones_de_los_ojos"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -124,7 +124,7 @@ rama_rovers:
 Una chispa del fogón, una rama en una caminata, arena con viento o una salpicadura de lavandina en la limpieza: los ojos son delicados y una lesión mal atendida puede dañar la vista para siempre.
 
 ## Resumen
-Se aprende qué hacer ante un golpe, algo clavado o una salpicadura en el ojo, y cuándo es una urgencia. Cada protagonista arma un **cono protector** de cartulina, como el que propone «Donde no hay doctor», y se practica el lavado del ojo con un muñeco o con mímica.
+Se aprende qué hacer ante un golpe, algo clavado o una salpicadura en el ojo, y cuándo es una urgencia. Cada protagonista arma un **cono protector** de cartulina, como el que propone "Donde no hay doctor", y se practica el lavado del ojo con un muñeco o con mímica.
 
 ## Objetivos
 - Saber que un ojo lastimado no se frota.
@@ -167,14 +167,14 @@ Se aprende qué hacer ante un golpe, algo clavado o una salpicadura en el ojo, y
 - Nunca se saca algo clavado en el ojo ni se ponen gotas o remedios sin indicación médica.
 
 ## Notas para el educador
-- Basada en «Emergencias y lesiones de los ojos» de «Donde no hay doctor (Serie)» de Hesperian. Se dejaron afuera los antibióticos en pomada o gotas, que indica el médico.
+- Basada en "Emergencias y lesiones de los ojos" de "Donde no hay doctor (Serie)" de Hesperian. Se dejaron afuera los antibióticos en pomada o gotas, que indica el médico.
 - El libro dice que si no hay agua se puede usar leche para lavar el ojo salpicado por veneno de cobra; en Argentina no hay cobras y la ficha usa solo agua.
-- Para la Manada, alcanza con el cono, la regla de no frotar y la idea de «mucha agua y avisar a un adulto».
+- Para la Manada, alcanza con el cono, la regla de no frotar y la idea de "mucha agua y avisar a un adulto".
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Emergencias y lesiones de los ojos**
 

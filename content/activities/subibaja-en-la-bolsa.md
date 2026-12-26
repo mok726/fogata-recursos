@@ -8,9 +8,9 @@ summary: "Entender, con un juego de noticias, por qué suben y bajan las accione
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Playing an investment game»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Playing an investment game\""
 original: false
-Origin: "CFPB - Building Blocks «Playing an investment game»"
+Origin: "CFPB - Building Blocks \"Playing an investment game\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -55,7 +55,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-investment-game/"
-  caption: "«Playing an investment game», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Playing an investment game\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_playing-investment-game_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -65,7 +65,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Playing an investment game»"
+- title: "Building Blocks Teacher Guide: \"Playing an investment game\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -74,7 +74,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -130,7 +130,7 @@ Las **acciones** son una inversión que te hace dueño de una parte de una empre
 - Reflexionar sobre los riesgos y las ganancias de invertir en acciones.
 
 ## Preparación
-Recortá las tarjetas. La empresa imaginaria se llama **«Hacemos Tecnología Copada S. A.»** y fabrica aparatos y programas. Cada grupo arranca con una acción que pagó **US$ 100**.
+Recortá las tarjetas. La empresa imaginaria se llama **"Hacemos Tecnología Copada S. A."** y fabrica aparatos y programas. Cada grupo arranca con una acción que pagó **US$ 100**.
 
 **Tarjetas de noticias** (y la explicación, para vos):
 1. La empresa retira 100.000 aparatos para arreglar una falla. **Baja US$ 10.** *Arreglarlos sube los costos y algunos compradores pueden no querer el aparato aunque lo arreglen.*
@@ -164,7 +164,7 @@ Recortá las tarjetas. La empresa imaginaria se llama **«Hacemos Tecnología Co
 
 ## Cierre
 - Cada grupo cuenta su precio final y qué lo hizo cambiar.
-- Fíjense qué grupo terminó con el precio más alto y comparen su experiencia con la de otros. Pensá con ellos qué tan impredecibles fueron las noticias y qué tiene que ver eso con el riesgo de las acciones: una acción que hoy «gana» no necesariamente gana mañana.
+- Fíjense qué grupo terminó con el precio más alto y comparen su experiencia con la de otros. Pensá con ellos qué tan impredecibles fueron las noticias y qué tiene que ver eso con el riesgo de las acciones: una acción que hoy "gana" no necesariamente gana mañana.
 - Si hay tiempo, compartan las respuestas a la pregunta para pensar.
 
 **Opcional: el gráfico del subibaja.** Dibujá un gráfico con el precio en el eje vertical (de US$ 0 a US$ 300) y siete meses en el horizontal, uno por grupo, empezando en US$ 100. Un voluntario de cada grupo marca su precio final en su mes, en cualquier orden, y unís los puntos para ver cómo anduvo la acción en siete meses.
@@ -405,6 +405,6 @@ Given the risks and rewards of stocks, would you consider investing in stocks in
 Playing an investment game
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Playing an investment game»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-investment-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Playing an investment game"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/playing-investment-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

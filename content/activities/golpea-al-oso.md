@@ -4,7 +4,7 @@ title: "Golpeá al Oso"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/golpea-al-oso/"
-description: "Juego de campamento que Baden-Powell toma de Seton: el «oso» lleva un globo en la espalda y los cazadores tratan de reventarlo con garrotes blandos."
+description: "Juego de campamento que Baden-Powell toma de Seton: el \"oso\" lleva un globo en la espalda y los cazadores tratan de reventarlo con garrotes blandos."
 summary: "Reventar el globo del oso con garrotes blandos mientras él les tumba el sombrero."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -145,7 +145,7 @@ rama_rovers:
 Un juego de persecución muy movido, tomado por B-P de un libro de Ernest Thompson Seton. Es ideal para que se conozcan y se suelten los chicos nuevos o tímidos.
 
 ## Desarrollo
-1. Un chico grande hace de «oso». Se marcan tres bases en el terreno: son sus refugios, y mientras está en una de ellas nadie lo puede atacar.
+1. Un chico grande hace de "oso". Se marcan tres bases en el terreno: son sus refugios, y mientras está en una de ellas nadie lo puede atacar.
 2. El oso lleva un globo atado en la espalda.
 3. Los demás son los cazadores. Cada uno tiene puesto un sombrero o una gorra, y lleva un garrote blando hecho de soga de paja retorcida (hoy se puede hacer con un diario enrollado).
 4. Los cazadores tratan de reventarle el globo al oso con sus garrotes mientras él está fuera de las bases.

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -150,9 +150,9 @@ Un juego para acercarse a un tema serio, el de las minas terrestres, y abrir des
 1. Marcá en el piso una cuadrícula de 10 x 10 (las baldosas sirven).
 2. Hay dos equipos: los **detonadores** y los **vecinos**. Después cambian.
 3. Los detonadores dibujan la cuadrícula en un papel y ponen una mina en cada fila (diez minas en total), sin poner dos minas juntas.
-4. Los vecinos tienen que cruzar el campo con la menor cantidad posible de «bajas». Todos dan los pasos a la vez, una casilla por vez: adelante, a la derecha o a la izquierda. Nunca en diagonal ni hacia atrás, y nadie vuelve a una casilla donde ya estuvo (aunque sí puede pisar una por la que pasó un compañero). Cada uno elige su camino y puede haber varios en la misma casilla.
-5. Después de cada paso, los detonadores avisan si alguien pisó una mina. Quien la pisó queda afuera. Quienes estaban en las casillas de al lado quedan «heridos» y siguen saltando en un pie; si los vuelven a herir, siguen sentados.
-6. Gana el equipo que cruce con más jugadores «vivos» y menos heridos.
+4. Los vecinos tienen que cruzar el campo con la menor cantidad posible de "bajas". Todos dan los pasos a la vez, una casilla por vez: adelante, a la derecha o a la izquierda. Nunca en diagonal ni hacia atrás, y nadie vuelve a una casilla donde ya estuvo (aunque sí puede pisar una por la que pasó un compañero). Cada uno elige su camino y puede haber varios en la misma casilla.
+5. Después de cada paso, los detonadores avisan si alguien pisó una mina. Quien la pisó queda afuera. Quienes estaban en las casillas de al lado quedan "heridos" y siguen saltando en un pie; si los vuelven a herir, siguen sentados.
+6. Gana el equipo que cruce con más jugadores "vivos" y menos heridos.
 7. Al final se sientan en ronda: qué les pareció el juego. Después, contá datos sobre las minas y abrí el debate.
 
 > **Nota de cuidado:** es un tema duro. Si en el grupo hay alguien que viene de un país en guerra, que perdió un miembro o que tiene a alguien cercano en esa situación, hablalo antes con esa persona o con su familia. El salto en un pie es corto y sobre piso seguro.

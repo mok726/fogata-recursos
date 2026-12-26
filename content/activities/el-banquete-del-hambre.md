@@ -77,7 +77,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
-  - title: "Set de actividades Día Mundial de la Alimentación: «El banquete del hambre» (referencia alternativa)"
+  - title: "Set de actividades Día Mundial de la Alimentación: \"El banquete del hambre\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -196,7 +196,7 @@ Organizá un 'Banquete del Hambre' donde los participantes reciben comidas segú
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «El banquete del hambre», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "El banquete del hambre", en "Set de actividades Día Mundial de la Alimentación" (2024); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

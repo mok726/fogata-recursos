@@ -69,7 +69,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -142,12 +142,12 @@ Cuatro integrantes de una patrulla se reparten por el salón; los demás se sien
 
 ## Desarrollo
 1. Una patrulla reparte a cuatro de sus integrantes por el salón, lejos entre sí. Los demás se sientan en el centro.
-2. Al primero se le da un mensaje de palabra. Por ejemplo: «Los del otro campamento van a atacar antes de las tres».
+2. Al primero se le da un mensaje de palabra. Por ejemplo: "Los del otro campamento van a atacar antes de las tres".
 3. Ese jugador va hasta el siguiente arrastrándose, como si estuviera acechando o lo estuvieran observando, y le susurra el mensaje.
 4. El siguiente se lo pasa al otro de la misma manera, y así hasta el último.
 5. Por cada ruido que se escuche se descuentan puntos.
 6. El último dice el mensaje en voz alta y se compara con el original.
-7. Después juega la patrulla siguiente, con un mensaje parecido. Por ejemplo: «Los tres del otro campamento van a volver antes de las tres».
+7. Después juega la patrulla siguiente, con un mensaje parecido. Por ejemplo: "Los tres del otro campamento van a volver antes de las tres".
 8. Gana la patrulla que llegó con el mensaje más exacto y menos puntos descontados.
 
 ## Cierre
@@ -168,8 +168,8 @@ Cuatro integrantes de una patrulla se reparten por el salón; los demás se sien
 Post four boys from a Patrol round the hall: the others to sit in centre. A verbal message as follows is given to boy who is to start the race: – "The Cree Indians will attack before three." This boy goes to next boy and whispers message. Next boy passes it on. Boys to crawl along as if stalking or under observation. Points to be deducted for any noise heard. Second Patrol is given a message as follows: – "The three Indians will be back before three." Object – silence and accuracy rather than speed.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Message Race». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Message Race". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

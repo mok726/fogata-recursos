@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -156,7 +156,7 @@ La **cinchada** se juega en todas las fiestas populares, kermeses y campamentos.
 1. Antes de empezar, todos repiten las tres reglas:
    - La soga se agarra con las manos, **nunca** se enrolla en la mano, la muñeca ni el cuerpo.
    - Nadie suelta de golpe: si hay que parar, se avisa y se afloja despacio.
-   - A la voz de «¡alto!» del adulto, todos dejan de tirar.
+   - A la voz de "¡alto!" del adulto, todos dejan de tirar.
 
 ### Paso 2: Jugar
 2. Cada equipo se ubica a un lado de la línea, a 1 metro de ella. A la señal, tiran.
@@ -164,7 +164,7 @@ La **cinchada** se juega en todas las fiestas populares, kermeses y campamentos.
 4. Se juega al mejor de tres, cambiando de lado.
 
 ### Paso 3: El secreto
-5. Antes de la última vuelta, cada equipo tiene un minuto para ponerse de acuerdo: ¿cómo van a tirar? (Por ejemplo, contar «uno, dos, ¡ya!» y tirar todos juntos en el «ya»).
+5. Antes de la última vuelta, cada equipo tiene un minuto para ponerse de acuerdo: ¿cómo van a tirar? (Por ejemplo, contar "uno, dos, ¡ya!" y tirar todos juntos en el "ya").
 
 ## Cierre
 

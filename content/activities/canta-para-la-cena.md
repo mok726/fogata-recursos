@@ -179,7 +179,7 @@ Compón una canción con letra nueva sobre nutrición usando una melodía conoci
 ## Cierre
 - ¿Qué mensaje sobre nutrición incluiste en tu canción?
 - ¿Cómo te sentiste al crear y cantar la canción?
-- ¿Qué compromiso adquieres para seguir usando el arte para educar?
+- ¿Qué compromiso asumís para seguir usando el arte para educar?
 
 ---
 ## Texto original completo de la actividad

@@ -75,7 +75,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Cuaderno de Campo N.º 12: Fuegos (Campo de Desarrollo de la Técnica Básica, 2004) (idea de base; texto propio)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2004
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -92,7 +92,7 @@ attributions:
   - entity: "Mariano S. Cosentino"
     role: "creador original"
     year: 2026
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador del cuaderno de campo que inspiró la actividad"
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -158,7 +158,7 @@ Por postas, la patrulla prueba encender fuego sin fósforos: con pedernal y acer
 - Hagan las postas sobre un piso de tierra limpio, cada una con su balde.
 
 ## Desarrollo
-1. **La yesca (15 min, todos).** Sin yesca seca no hay método que funcione. Armen «nidos» del tamaño de un puño, bien aireados, y guárdenlos en una bolsa.
+1. **La yesca (15 min, todos).** Sin yesca seca no hay método que funcione. Armen "nidos" del tamaño de un puño, bien aireados, y guárdenlos en una bolsa.
 2. **Posta del pedernal (20 min).** Con el pedernal bien cerca de la yesca, raspen con el acero hacia abajo, para que las chispas caigan en el centro del nido. Cuando humea, se sopla suave y se agregan varillas.
 3. **Posta de la lupa (20 min, con sol).** Concentren el sol en un punto chiquito sobre la yesca oscura y quédense quietos. Hablen de dónde más hay lentes: anteojos de mucho aumento, el fondo de una botella, una gota de agua entre dos vidrios.
 4. **Posta del arco (30 min).** Pisen la tabla con un pie, con la rodilla de la otra pierna en el suelo. El cordón del arco da una vuelta al taladro; la punta del taladro va en el hueco y la mano de arriba lo apreta con la piedra. Muevan el arco como un serrucho, parejo. Cuando sale humo espeso, en la ranura se juntó un polvillo negro que es una brasa: pásenla con cuidado a la yesca y soplen de a poco.

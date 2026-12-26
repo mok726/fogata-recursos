@@ -3,12 +3,12 @@ title: "Batalla Intergaláctica"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/batalla-intergalactica/"
-description: "Juego de puntería por equipos: cada «nave espacial» (una alfombra o diarios) defiende cuatro vasos y trata de voltear los de las otras naves con pelotitas, mientras un astronauta recoge las pelotas en el «espacio». Después, lista de lo que hacemos en los videojuegos y cómo nos afecta, para bien y para mal."
+description: "Juego de puntería por equipos: cada \"nave espacial\" (una alfombra o diarios) defiende cuatro vasos y trata de voltear los de las otras naves con pelotitas, mientras un astronauta recoge las pelotas en el \"espacio\". Después, lista de lo que hacemos en los videojuegos y cómo nos afecta, para bien y para mal."
 summary: "Jugar para pensar qué nos dan y qué nos quitan los videojuegos en línea."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Batalla Intergaláctica» (p. 69-70)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Batalla Intergaláctica\" (p. 69-70)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -140,9 +140,9 @@ rama_rovers:
 
 ## Desarrollo
 1. **La batalla (15 min).**
-   1. Arman equipos de hasta 5 astronautas. Cada equipo recibe una «nave espacial» (una alfombra o diarios). Las naves se ponen en ronda.
+   1. Arman equipos de hasta 5 astronautas. Cada equipo recibe una "nave espacial" (una alfombra o diarios). Las naves se ponen en ronda.
    2. Cada equipo pone 4 vasos (o lo que se pueda voltear) en las cuatro esquinas de su nave: son las turbinas.
-   3. Todos menos uno se paran adentro de la nave y no pueden salir al «espacio», porque no hay oxígeno. Cada uno tiene una pelota. Tienen 5 minutos para voltear todas las turbinas que puedan de las otras naves.
+   3. Todos menos uno se paran adentro de la nave y no pueden salir al "espacio", porque no hay oxígeno. Cada uno tiene una pelota. Tienen 5 minutos para voltear todas las turbinas que puedan de las otras naves.
    4. Un astronauta por equipo está afuera: recoge pelotas en el espacio y se las devuelve a su equipo, pero no puede tirar. Si un equipo pierde todas sus turbinas antes de tiempo, queda fuera y se sienta en su nave.
    5. Gana el equipo que termina con más vasos en pie.
 2. **Charla rápida.** ¿Colaboró todo el equipo? ¿Qué hizo cada uno para apuntar mejor? ¿Les hubiera gustado seguir jugando?
@@ -159,17 +159,17 @@ rama_rovers:
 | Motivación y creatividad | Perseverancia, pensamiento creativo, flexibilidad, resolución de problemas | Cambios en la atención visual |
 
 ## Cierre
-- «Docenas de estudios muestran que los videojuegos dan muchos de los mismos beneficios que otras formas de juego» (Peter Gray, 2018). ¿Están de acuerdo? ¿Qué hace la diferencia?
+- "Docenas de estudios muestran que los videojuegos dan muchos de los mismos beneficios que otras formas de juego" (Peter Gray, 2018). ¿Están de acuerdo? ¿Qué hace la diferencia?
 - **Consejo:** cuando jueguen en línea, pónganse un límite de tiempo y una alarma.
 
 ## Seguridad
 - Pelotas blandas y prohibido apuntar a la cabeza.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Batalla Intergaláctica», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Batalla Intergaláctica", traducida al rioplatense y adaptada.
 - Los efectos de la tabla están adaptados por la AMGS de Addiction Blog y Psychology Today; son posibles, no seguros, y dependen del tipo de juego y del tiempo.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Batalla Intergaláctica».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Batalla Intergaláctica".

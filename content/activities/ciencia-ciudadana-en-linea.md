@@ -9,7 +9,7 @@ summary: "Usar internet y la tecnología para colaborar con científicos de verd
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Ciencia ciudadana» (p. 51)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Ciencia ciudadana\" (p. 51)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -154,7 +154,7 @@ rama_rovers:
 - Zooniverse: estudiar material real de investigadores, como fotos de galaxias, documentos históricos o videos de animales.
 - iNaturalist: registrar las especies que ves y ayudar a identificarlas.
 - Conteos de aves, como el Big Garden Birdwatch del Reino Unido o el Gran Conteo de Aves del Patio (eBird); en Argentina, por ejemplo, los relevamientos de Aves Argentinas.
-- SciStarter, o buscar en internet «proyectos de ciencia ciudadana» más el nombre de tu ciudad o país (¡acordate de buscar bien!).
+- SciStarter, o buscar en internet "proyectos de ciencia ciudadana" más el nombre de tu ciudad o país (¡acordate de buscar bien!).
 
 ## Cierre
 - ¿Qué proyecto eligieron? ¿Qué aportaron? ¿Para qué van a servir esos datos?
@@ -163,10 +163,10 @@ rama_rovers:
 - Al registrarse en una plataforma, que lo haga un adulto o con su ayuda, sin datos personales de los chicos. En las salidas, las reglas habituales de seguridad.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Ciencia ciudadana», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Ciencia ciudadana", traducida al rioplatense y adaptada.
 - El original menciona también QuestaGame (juego para el celular que registra avistamientos) y Every Flower Counts (contar flores del pasto en julio, en el Reino Unido). Buscá proyectos de tu país y de la estación del año.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Ciencia ciudadana».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Ciencia ciudadana".

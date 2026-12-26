@@ -175,7 +175,7 @@ Invitá a un arbolista para que hable sobre los árboles. Hacé preguntas sobre 
 ## Cierre
 - ¿Qué aprendiste sobre los árboles?
 - ¿Qué pregunta te pareció más interesante?
-- ¿Qué compromiso adquieres para seguir aprendiendo sobre los árboles?
+- ¿Qué compromiso asumís para seguir aprendiendo sobre los árboles?
 
 ---
 ## Texto original completo de la actividad

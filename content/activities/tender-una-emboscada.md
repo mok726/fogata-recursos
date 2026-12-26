@@ -157,7 +157,7 @@ Una **emboscada** es esconderse en un lugar del camino para sorprender al que pa
 4. Si lo logra, se esconde y ataca al grupo principal cuando llega a ese punto.
 5. En ese mismo momento, la otra patrulla, que venía detrás, ataca por la retaguardia. Para que la emboscada funcione, esta patrulla tiene que ir bien cerca, así puede atacar apenas empieza el ataque de adelante.
 6. Si el grupo principal ve a la patrulla que da el rodeo, la tiene que seguir para descubrir dónde prepara la emboscada.
-7. Igual que en el juego «Seguimiento», para atrapar a alguien de cualquiera de las dos patrullas basta con tocarlo.
+7. Igual que en el juego "Seguimiento", para atrapar a alguien de cualquiera de las dos patrullas basta con tocarlo.
 
 **Cómo se gana:** las patrullas enemigas ganan si logran la emboscada y el ataque por los dos lados; el grupo principal gana si la descubre a tiempo y atrapa a los que lo siguen.
 
@@ -177,10 +177,10 @@ The main body advances along a road, with Scouts thrown out on either side to pr
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 5: «Ambushing». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 5: "Ambushing". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

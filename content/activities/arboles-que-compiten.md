@@ -8,7 +8,7 @@ summary: "Ser un árbol que compite por agua, sol y nutrientes, y ver qué cambi
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Resource Trees»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Resource Trees\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "Resource Trees"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Árboles que Compiten
 
 ## Resumen
-**Hindou Oumarou Ibrahim** empezó a interesarse por el activismo ambiental cuando vio que el lago Chad se secaba por el cambio climático, con un impacto enorme en las comunidades indígenas que viven de los recursos naturales. En este juego, cada participante es un árbol que compite por agua, sol y nutrientes. Es una actividad de la etapa «Entender el problema».
+**Hindou Oumarou Ibrahim** empezó a interesarse por el activismo ambiental cuando vio que el lago Chad se secaba por el cambio climático, con un impacto enorme en las comunidades indígenas que viven de los recursos naturales. En este juego, cada participante es un árbol que compite por agua, sol y nutrientes. Es una actividad de la etapa "Entender el problema".
 
 ## Objetivos
 - Explorar cómo los árboles compiten por nutrientes, luz, espacio y agua.
@@ -157,16 +157,16 @@ rama_rovers:
 - ¿Cómo sería este modelo para las personas? ¿Cómo afectará el cambio climático los recursos de las personas, y qué consecuencias podría traer? Por ejemplo, menos alimentos y nutrientes disponibles pueden causar desnutrición.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 
 ## Texto original completo de la actividad
 
-Actividad «Resource Trees» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Resource Trees" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Resource Trees In this activity, learners will explore how trees compete with each other for nutrients, sunlight, space, and water. Learn how climate change may effect global resource distribution. Mins Preparation & Materials Small squares of paper in 3 colours *At least 3 times as many tokens as participants in each colour. Middle years As a group, spread out about 90 cm apart from each other. Each of you represents a tree whose goal is to get as many resources as possible. Younger years Start the game! You need to reach to gather the resources you need, without moving from your spot. In each round, you need to try and gather three or more of each resource to have a good growth. If you have two of each resource, you are having average growth, and one or fewer of each means poor growth. Spread out the coloured markers on the floor in the area you are playing in. Markers or tokens in 3 colours Hindou Oumarou Ibrahim started being interested in environmental activism when she saw that Lake Chad was drying out because of climate change, which had an enormous impact on indigenous communities who are dependent on natural resources to live. Play a game to understand how climate change is affecting natural resources! Equally distribute the “tree resources” around players so that the resources are about 30–60 cm apart. Each colour represents one of the three things a tree needs: water, sunlight, nutrients. Assign each need a colour (e.g., blue = water, yellow = sunlight, red = nutrients). Play additional rounds, using one or more of the following conditions: Trees stand or sit closer together (representing more competition). Fewer water resources (representing a drought). Fewer sunlight resources (representing overcrowding for young trees). Fewer nutrient resources (representing poor-quality soil). Did you know? Because of climate change, there might be less resources available to human, including foods and nutrients, which can cause malnutrition. We have a badge to help girls tackle malnutrition! Take on the challenge today Adapting for online / face-to-face Create a powerpoint slide showing the resources and share your screen. Players can draw on the screen to claim a resource as theirs. If you have poor growth for two rounds of the game, you are eliminated. Discussion What might happen to a real tree that can’t meet one or more of its needs? Can you name types of trees, which might have different needs to others? How may climate change effect the resources available to trees? What would this model look like for humans? How will climate change effect resources available to humans? And what might be the repercussions of this? See Activities Hindou Oumarou Ibrahim got involved in her community by making sure everyone had their voice heard. Continue exploring her work by doing the “Community mapping” activity on page 38. Natural resources are very important for animals and insects to build adequate shelter. Learn more about how bees can use natural resources by doing the “Build your hive” activity on page 40. Do you want to learn more about the impact climate change is having on people? Learn about how it impacts women by doing the “Speak up for women” activity on page 36.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Resource Trees». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Resource Trees". London: WAGGGS.

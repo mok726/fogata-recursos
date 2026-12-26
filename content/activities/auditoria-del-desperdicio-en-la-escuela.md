@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -171,7 +171,7 @@ Las escuelas tiran mucha comida en todo el mundo: en Estados Unidos, unas 530.00
    - Carteles y etiquetas que muestren los beneficios de cada alimento.
    - Fruta y verdura cortada.
    - Una barra de ensaladas para servirse.
-   - Una «mesa para compartir» donde dejar lo que no querés y tomar lo de otros.
+   - Una "mesa para compartir" donde dejar lo que no querés y tomar lo de otros.
    - Cambiar los horarios de comidas y colaciones.
    - Otro (¿cuál?).
 

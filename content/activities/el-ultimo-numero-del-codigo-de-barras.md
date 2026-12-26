@@ -63,7 +63,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Product code check digits»"
+  - title: "CS Unplugged, \"Product code check digits\""
     url: "https://www.csunplugged.org/en/topics/error-detection-and-correction/product-code-check-digits/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -137,7 +137,7 @@ rama_rovers:
 # El Último Número del Código de Barras
 
 ## Resumen
-Casi nadie revisa el ticket del supermercado porque confiamos en el código de barras. Y tiene razón: el último número del código es un «dígito verificador», que se calcula con los otros doce. Si la máquina lee mal un número, la cuenta no da, y la caja pide que se pase el producto de nuevo. Lo comprobamos con productos de verdad.
+Casi nadie revisa el ticket del supermercado porque confiamos en el código de barras. Y tiene razón: el último número del código es un "dígito verificador", que se calcula con los otros doce. Si la máquina lee mal un número, la cuenta no da, y la caja pide que se pase el producto de nuevo. Lo comprobamos con productos de verdad.
 
 ## Desarrollo
 1. Cada patrulla elige un paquete y copia los 13 números del código de barras.
@@ -161,4 +161,4 @@ Una patrulla copia códigos con un error escondido; la otra tiene que encontrar 
 - Los primeros tres números del código dicen de qué país es la empresa que lo registró: los códigos que empiezan con 778 o con 779 son de Argentina.
 
 ---
-**Fuente:** adaptada de la lección «Product code check digits» de [CS Unplugged](https://www.csunplugged.org/en/topics/error-detection-and-correction/product-code-check-digits/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Product code check digits" de [CS Unplugged](https://www.csunplugged.org/en/topics/error-detection-and-correction/product-code-check-digits/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

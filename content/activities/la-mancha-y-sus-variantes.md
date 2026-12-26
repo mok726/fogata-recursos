@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -131,7 +131,7 @@ rama_rovers:
 # La Mancha y Sus Variantes
 
 ## Resumen
-La **mancha** es el juego de persecución más jugado de la Argentina: uno «mancha» y, al tocar a otro, le pasa la mancha. Con los años los chicos le inventaron muchas variantes con nombres propios. Esta ficha reúne las más conocidas para jugarlas una tras otra.
+La **mancha** es el juego de persecución más jugado de la Argentina: uno "mancha" y, al tocar a otro, le pasa la mancha. Con los años los chicos le inventaron muchas variantes con nombres propios. Esta ficha reúne las más conocidas para jugarlas una tras otra.
 
 ## Objetivos
 - Jugar las variantes tradicionales de un juego de patio que conocen todas las generaciones.
@@ -144,7 +144,7 @@ La **mancha** es el juego de persecución más jugado de la Argentina: uno «man
 ## Desarrollo
 
 ### Paso 1: La mancha común
-1. Uno mancha. Al tocar a otro, le pasa la mancha y dice «¡mancha!». No vale devolverla en el acto a quien te la pasó.
+1. Uno mancha. Al tocar a otro, le pasa la mancha y dice "¡mancha!". No vale devolverla en el acto a quien te la pasó.
 
 ### Paso 2: Las variantes
 2. Jueguen 5 minutos cada una:
@@ -152,7 +152,7 @@ La **mancha** es el juego de persecución más jugado de la Argentina: uno «man
    - **Mancha venenosa:** el tocado sigue jugando, pero con la mano apoyada en el lugar donde lo tocaron.
    - **Mancha agachada:** quien se agacha está a salvo, pero solo por 3 segundos y no dos veces seguidas.
    - **Mancha en cadena:** cada tocado se toma de la mano del que mancha. La cadena crece y solo pueden manchar los de las puntas.
-   - **Mancha con casa:** hay una «casa» (un árbol o un círculo) donde se está a salvo, pero solo mientras se cuenta hasta cinco.
+   - **Mancha con casa:** hay una "casa" (un árbol o un círculo) donde se está a salvo, pero solo mientras se cuenta hasta cinco.
 
 ### Paso 3: La variante propia
 3. Cada patrulla o seisena inventa una variante nueva, le pone nombre y se la enseña al resto.

@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Quick model pioneering - elastic band lashings» (2006)"
+  - title: "Ropes and Poles, \"Quick model pioneering - elastic band lashings\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/06/quick-model-pioneering-elastic-band.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -82,7 +82,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Quick model pioneering - elastic band lashings» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Quick model pioneering - elastic band lashings\" (CC BY-NC-SA 2.5)"
     year: 2006
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -170,7 +170,7 @@ La patrulla elige la maqueta que más le gusta y la construye en grande en el pr
 
 ## Notas para el educador
 - Para Manada es una manualidad en sí misma. Para Scouts y Caminantes, sirve para planificar construcciones reales.
-- Ver también «Maquetas» de la insignia Manada de B-P.
+- Ver también "Maquetas" de la insignia Manada de B-P.
 
 ---
-**Fuente:** adaptada de la entrada «Quick model pioneering - elastic band lashings» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2006/06/quick-model-pioneering-elastic-band.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Quick model pioneering - elastic band lashings" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2006/06/quick-model-pioneering-elastic-band.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

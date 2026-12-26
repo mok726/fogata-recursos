@@ -5,7 +5,7 @@ duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/agua-segura-en-el-campamento/"
 description: "¿El agua cristalina es potable? Investigar de dónde viene el agua del campamento y cómo potabilizarla."
-summary: "Riesgos del agua «limpia» y cómo potabilizarla en el campamento."
+summary: "Riesgos del agua \"limpia\" y cómo potabilizarla en el campamento."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -175,7 +175,7 @@ Un texto de época (una cita de un experto en vida al aire libre que trae *Scout
 - ¿Qué haríamos si llega una crecida al arroyo del campamento?
 - ¿Quién es responsable del agua en nuestra patrulla en el campamento?
 
-> **Nota de seguridad:** el original habla de pozos y de aguas de pantano «buenas para tomar». Hoy no se toma agua de ninguna fuente natural sin potabilizarla, aunque parezca limpia. El texto de Kephart sobre agua alcalina (con ácido clorhídrico) se omite a propósito: no se hace.
+> **Nota de seguridad:** el original habla de pozos y de aguas de pantano "buenas para tomar". Hoy no se toma agua de ninguna fuente natural sin potabilizarla, aunque parezca limpia. El texto de Kephart sobre agua alcalina (con ácido clorhídrico) se omite a propósito: no se hace.
 
 > **Nota para el educador:** las dosis de cloro dependen del producto. Usá las que indique la autoridad sanitaria de tu país o el envase de las pastillas.
 

@@ -9,7 +9,7 @@ summary: "Prender el faro enemigo y que el tuyo quede encendido lo menos posible
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -68,7 +68,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -81,7 +81,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -152,7 +152,7 @@ Es un juego de ataque sorpresa, para jugar de noche en un terreno accidentado de
 3. Se arman dos bandos. Cada uno trata de **prender la linterna del otro** e impedir que prendan la propia.
 4. Conviene que cada bando se divida en defensores y atacantes. Se acuerda un sistema de vidas para los combates.
 5. Los defensores no pueden acercarse a menos de una distancia acordada (bastante larga) de su propia linterna, salvo para apagarla si se la prendieron.
-6. Cuando un atacante logra prender el «faro», tiene que volver y cambiar de lugar con algún defensor de su bando.
+6. Cuando un atacante logra prender el "faro", tiene que volver y cambiar de lugar con algún defensor de su bando.
 7. El juez de cada base repone vidas y controla cuántos segundos queda prendida la linterna hasta que alguien recorre la distancia para apagarla.
 8. Gana el bando cuyo faro quedó prendido menos tiempo. En caso de empate, gana el que perdió menos vidas.
 
@@ -161,15 +161,15 @@ Es un juego de ataque sorpresa, para jugar de noche en un terreno accidentado de
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - Si hay linternas en las ramas, que estén a una altura baja y segura: nadie trepa más de lo acordado.
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -192,6 +192,6 @@ El juez árbitro en cada base, repondrá "vidas" y controlará los segundos que 
 Será ganador aquel bando cuyo Faro haya permanecido encendido la menor cantidad de tiempo. Desempates: El bando que haya perdido menos "vidas".
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Encendiendo el Faro». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Encendiendo el Faro". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

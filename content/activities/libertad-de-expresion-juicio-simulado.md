@@ -8,7 +8,7 @@ summary: "Pensar los límites de la libertad de expresión con un juicio simulad
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Liberté d'expression» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Liberté d'expression\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1151-liberte_expression"
-    caption: "Ficha original: «Liberté d'expression» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Liberté d'expression\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -163,7 +163,7 @@ Este paso permite pensar en los límites de la libertad de expresión. Dividí e
 En subgrupos de 5 a 7, completan una tabla de afirmaciones (anexo de Les Scouts), marcando con una cruz las columnas que corresponden según lo que piensan. Discutan si se cruzaron límites. Las frases pueden generar debate y quizás alguien haga comentarios negativos sobre grupos o comunidades culturales: estate atento y aprovechá para aclarar que la ley castiga con dureza los dichos racistas, de odio, difamatorios y el acoso.
 
 ### 3. Juego de roles: un juicio simulado (40 min)
-La Comunidad se divide en tres grupos con roles distintos: jueces, abogados de la víctima y abogados del Estado. Les Scouts propone un caso real (en un anexo): el caso Jersild contra Dinamarca. Un periodista danés, Jens Olaf Jersild, entrevistó para la televisión a un grupo de jóvenes racistas, los «Camperas Verdes», que hicieron declaraciones racistas al aire; los jóvenes fueron condenados, y también el periodista, por difundirlas. El equipo de dirigentes puede elegir otro caso que le convenga más al grupo. Analicen la decisión del tribunal danés: ¿les parece justa? ¿Creen que no era normal y que los acusados tendrían que haber quedado libres?
+La Comunidad se divide en tres grupos con roles distintos: jueces, abogados de la víctima y abogados del Estado. Les Scouts propone un caso real (en un anexo): el caso Jersild contra Dinamarca. Un periodista danés, Jens Olaf Jersild, entrevistó para la televisión a un grupo de jóvenes racistas, los "Camperas Verdes", que hicieron declaraciones racistas al aire; los jóvenes fueron condenados, y también el periodista, por difundirlas. El equipo de dirigentes puede elegir otro caso que le convenga más al grupo. Analicen la decisión del tribunal danés: ¿les parece justa? ¿Creen que no era normal y que los acusados tendrían que haber quedado libres?
 
 Con un dirigente en cada grupo, los caminantes se informan y preparan durante al menos 15 minutos para defender el punto de vista de su rol, con los documentos (pueden usar el celular para investigar). Después los dirigentes arman mini tribunales con grupos equilibrados (edad, carisma, timidez…). Cada debate dura como máximo 5 minutos: dos para cada parte y uno para el veredicto del juez. Los que miran pueden destacar las cualidades de cada alegato.
 
@@ -171,7 +171,7 @@ Al final, todos juntos; quien quiera habla:
 - ¿Fue fácil ponerse en su rol? ¿Estaban de acuerdo con sus argumentos, o no, pero había que ganar?
 - ¿El fallo les parece justo, normal?
 - ¿Qué fue lo más delicado del caso?
-- ¿El «juez» tomó la decisión correcta? ¿Qué factores pesaron en la decisión final?
+- ¿El "juez" tomó la decisión correcta? ¿Qué factores pesaron en la decisión final?
 
 Para terminar, revelá el veredicto real: en 1994, el Tribunal Europeo de Derechos Humanos falló a favor de Jersild, porque consideró que condenarlo violaba la libertad de expresión de la prensa (el periodista informaba sobre el racismo, no lo promovía). Dejalos opinar: ¿esta vez se hizo justicia, o el tribunal danés tenía razón?
 
@@ -184,9 +184,9 @@ Repasen el marco legal de su país sobre la libertad de expresión y sus límite
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Liberté d'expression»
+### Pionniers: "Liberté d'expression"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1151-liberte_expression>
 
@@ -216,7 +216,7 @@ Cette activité permet de réfléchir aux limites de la liberté d’expression.
 
 Sépare le groupe en deux. Expose aux participants l’affiche reprise dans l’annexe_P_13.2_Affiche. Explique qu’un scout souhaite afficher ça dans le local mais que l’animateur d’unité refuse et lui demande de l’enlever ; ce scout refuse, prétendant avoir le droit d’exprimer ses opinions. Demande à chaque groupe de rédiger un argumentaire pour ou contre l’avis des protagonistes. Débattez sur quel protagoniste a raison. Si certains participants sont convaincus que le scout peut accrocher son affiche, il faudra s’attarder sur la définition du concept de liberté d’expression.
 
-« La liberté d’expression est donc le droit de toute personne d’exprimer ce qu’elle pense, ce qu’elle ressent, quel que soit le moyen utilisé (en écrivant, en dessinant, en parlant, en chantant, en dansant, en communiquant via les réseaux sociaux…), mais c’est aussi le droit à être informé et à pouvoir diffuser des informations. Toute restriction de la liberté d’expression doit poursuivre un objectif légitime : le respect des droits ou de la réputation d’autrui, la sauvegarde de la sécurité nationale, de l’ordre public, de la santé publique ou des bonnes mœurs »
+"La liberté d’expression est donc le droit de toute personne d’exprimer ce qu’elle pense, ce qu’elle ressent, quel que soit le moyen utilisé (en écrivant, en dessinant, en parlant, en chantant, en dansant, en communiquant via les réseaux sociaux…), mais c’est aussi le droit à être informé et à pouvoir diffuser des informations. Toute restriction de la liberté d’expression doit poursuivre un objectif légitime : le respect des droits ou de la réputation d’autrui, la sauvegarde de la sécurité nationale, de l’ordre public, de la santé publique ou des bonnes mœurs"
 
 Répartis ton groupe en sous-groupes de 5 à 7 personnes. Distribue à chaque groupe l’annexe_P_13.3_Affirmations. Demande à chacun des groupes de compléter le tableau selon ce qu’ils pensent. Les participants doivent mettre une croix dans la ou les colonne(s) appropriée(s).
 
@@ -224,7 +224,7 @@ Discutez ensemble si vous pensez que certaines limites ont été franchies. Les 
 
 Étape 3 : jeu de rôle (40 minutes)
 
-Le poste est divisé en trois groupes qui interprèteront des rôles différents lors de la plaidoirie : les juges, les avocats de la victime et les avocats représentant l’état. Une situation réelle est proposée en annexe_P_13.4_procès, mais le staff peut choisir lui-même une situation qui conviendrait mieux au groupe. Prends le temps avec ton poste d’analyser la décision de la Cour danoise : est-ce juste pour eux ? Est-ce qu’ils estiment que ce n’était pas normal et que les prévenus (ici les « Blousons verts ») auraient dû être relachés ?
+Le poste est divisé en trois groupes qui interprèteront des rôles différents lors de la plaidoirie : les juges, les avocats de la victime et les avocats représentant l’état. Une situation réelle est proposée en annexe_P_13.4_procès, mais le staff peut choisir lui-même une situation qui conviendrait mieux au groupe. Prends le temps avec ton poste d’analyser la décision de la Cour danoise : est-ce juste pour eux ? Est-ce qu’ils estiment que ce n’était pas normal et que les prévenus (ici les "Blousons verts") auraient dû être relachés ?
 
 Dans chaque groupe un animateur est présent. Durant minimum 15 minutes, les pionniers s’informent et se préparent à défendre le point de vue de leur rôle. Des documents sont fournis pour qu’ils puissent s’en imprégner. En staff, vous pouvez décider de laisser les pionniers utiliser leur téléphone pour qu’ils puissent se documenter par eux-même.
 
@@ -240,7 +240,7 @@ Enfin, le groupe se réunit et un animateur pose une série de questions sur ce 
 
 -Quels étaient les aspects les plus délicats dans l’affaire que vous avez étudiée ?
 
-- Pensez-vous que le « juge » a pris la bonne décision dans votre affaire ?
+- Pensez-vous que le "juge" a pris la bonne décision dans votre affaire ?
 
 - Quels ont été les facteurs retenus pour la décision finale ?
 

@@ -11,7 +11,7 @@ summary: "Saber de dónde vienen los ingresos y cuánto queda en el bolsillo des
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #3: Sources of Income»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #3: Sources of Income\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -150,44 +150,44 @@ La sesión ayuda a reconocer distintas fuentes y tipos de ingreso y a conocer al
 ## Preparación
 - Repasá los descuentos e impuestos básicos que pagan los trabajadores en relación de dependencia y los cuentapropistas en tu zona, y ajustá la sesión a esa realidad.
 - Revisá el recibo de sueldo de ejemplo (más abajo) y simplificalo si hace falta. También podés contar la diferencia entre bruto y neto con una historia corta, preguntándole al grupo para llegar a las definiciones.
-- Prepará los afiches: **recibo de sueldo**, **«¿Cuál es el ingreso personal mensual?»** (tabla de abajo) y **definición de ingreso**. Tené a mano el afiche de lo que quieren aprender.
+- Prepará los afiches: **recibo de sueldo**, **"¿Cuál es el ingreso personal mensual?"** (tabla de abajo) y **definición de ingreso**. Tené a mano el afiche de lo que quieren aprender.
 
 ## Desarrollo
 **Motivación: fuentes y tipos de ingreso (20 minutos)**
-1. Decí: «En la reunión anterior vimos que la plata, como medio de cambio, nos permite comprar productos y pagar servicios. También nos permite ahorrar y pedir prestado para conseguir cosas que en el momento no podemos pagar. Hoy vamos a definir qué es un ingreso y ver de dónde sale la plata con la que compramos y pagamos las cosas».
-2. «Casi todos necesitamos plata para comprar, pagar servicios o ahorrar para gastos o actividades futuras. Les hago una pregunta y yo anoto lo que digan: ¿De dónde sale la plata que la gente usa para sus gastos?».
-   - *Nota:* casi todos van a nombrar fuentes ligadas al trabajo. Insistí para que salgan otras: alquileres (para quien tiene una propiedad), becas, ganancias de inversiones, intereses de ahorros, jubilaciones, la semanal que dan los padres, etc. Podés decir: «Piensen en gente que no trabaja, como algunos abuelos o algunos adolescentes. ¿De dónde sale su plata?».
-3. Repasá el afiche: «Vimos que hay muchas fuentes de ingreso para nuestros gastos. Ahora pensemos en cosas que nos ayudan a cubrir gastos sin poner plata».
-4. En grupos de cuatro (que se numeren 1 a 4): «Escriban cosas que ayudan a la gente a cubrir algunos gastos sin pagar con plata. Por ejemplo, un pase de colectivo o un vale para algún producto. ¿Qué más se les ocurre?».
+1. Decí: "En la reunión anterior vimos que la plata, como medio de cambio, nos permite comprar productos y pagar servicios. También nos permite ahorrar y pedir prestado para conseguir cosas que en el momento no podemos pagar. Hoy vamos a definir qué es un ingreso y ver de dónde sale la plata con la que compramos y pagamos las cosas".
+2. "Casi todos necesitamos plata para comprar, pagar servicios o ahorrar para gastos o actividades futuras. Les hago una pregunta y yo anoto lo que digan: ¿De dónde sale la plata que la gente usa para sus gastos?".
+   - *Nota:* casi todos van a nombrar fuentes ligadas al trabajo. Insistí para que salgan otras: alquileres (para quien tiene una propiedad), becas, ganancias de inversiones, intereses de ahorros, jubilaciones, la semanal que dan los padres, etc. Podés decir: "Piensen en gente que no trabaja, como algunos abuelos o algunos adolescentes. ¿De dónde sale su plata?".
+3. Repasá el afiche: "Vimos que hay muchas fuentes de ingreso para nuestros gastos. Ahora pensemos en cosas que nos ayudan a cubrir gastos sin poner plata".
+4. En grupos de cuatro (que se numeren 1 a 4): "Escriban cosas que ayudan a la gente a cubrir algunos gastos sin pagar con plata. Por ejemplo, un pase de colectivo o un vale para algún producto. ¿Qué más se les ocurre?".
 5. Cada grupo comparte sus ejemplos y vos los anotás.
-6. «Vemos que, además de la plata, hay cosas que no son plata, como el pase de colectivo o los vales de comida en el comedor de la escuela o del trabajo, que ayudan a cubrir algunos gastos».
+6. "Vemos que, además de la plata, hay cosas que no son plata, como el pase de colectivo o los vales de comida en el comedor de la escuela o del trabajo, que ayudan a cubrir algunos gastos".
 
 **Información (30 minutos)**
 
 *A. Qué es un ingreso*
-1. «Acabamos de escuchar que la gente consigue plata de distintas fuentes para cubrir gastos, ahorrar o invertir. Y que, además de plata, se pueden recibir cosas o acceder a servicios que ayudan a cubrir gastos. Con esto podemos definir qué es un ingreso».
-2. Preguntá: «Cuando escuchan la palabra "ingreso", ¿qué se les viene a la cabeza?».
-3. Después de escuchar, resumí: «Podemos definir el **ingreso** como una cantidad de plata y/o de cosas que no son plata (productos o servicios) que una persona gana como resultado de cualquier tipo de actividad». Mostrá el afiche con la definición.
-4. Preguntá: «Mirando la definición, ¿qué podemos decir de las formas del ingreso?». (Respuesta esperada: el ingreso puede ser en plata o en especie).
-5. Resumí: «La gente puede recibir dos formas de ingreso:
+1. "Acabamos de escuchar que la gente consigue plata de distintas fuentes para cubrir gastos, ahorrar o invertir. Y que, además de plata, se pueden recibir cosas o acceder a servicios que ayudan a cubrir gastos. Con esto podemos definir qué es un ingreso".
+2. Preguntá: "Cuando escuchan la palabra 'ingreso', ¿qué se les viene a la cabeza?".
+3. Después de escuchar, resumí: "Podemos definir el **ingreso** como una cantidad de plata y/o de cosas que no son plata (productos o servicios) que una persona gana como resultado de cualquier tipo de actividad". Mostrá el afiche con la definición.
+4. Preguntá: "Mirando la definición, ¿qué podemos decir de las formas del ingreso?". (Respuesta esperada: el ingreso puede ser en plata o en especie).
+5. Resumí: "La gente puede recibir dos formas de ingreso:
    a) **En plata:** sueldo o salario, propinas, jubilaciones, intereses de ahorros y alquileres (para quien tiene una casa que alquila).
-   b) **En especie:** ayudan a cubrir gastos que de otra forma se pagarían, como el transporte al trabajo que pone la empresa, el almuerzo gratis en la escuela o una vivienda gratuita para personas que lo necesitan».
+   b) **En especie:** ayudan a cubrir gastos que de otra forma se pagarían, como el transporte al trabajo que pone la empresa, el almuerzo gratis en la escuela o una vivienda gratuita para personas que lo necesitan".
    Usá todo lo que puedas de los ejemplos que dieron en la motivación.
-6. «En general, un ingreso tiene un período: por hora, por día, por semana, por mes, por trimestre o por año. Siempre conviene pensar un ingreso con un período concreto. Pero algunos ingresos no lo tienen: son inesperados, una sorpresa. ¿Se les ocurren ejemplos?». (Por ejemplo: una herencia, un regalo que cubre un servicio o un producto que necesitábamos, un premio de la lotería).
-7. «A estos ingresos también se los llama **ingresos irregulares**: no llegan en un momento fijo».
+6. "En general, un ingreso tiene un período: por hora, por día, por semana, por mes, por trimestre o por año. Siempre conviene pensar un ingreso con un período concreto. Pero algunos ingresos no lo tienen: son inesperados, una sorpresa. ¿Se les ocurren ejemplos?". (Por ejemplo: una herencia, un regalo que cubre un servicio o un producto que necesitábamos, un premio de la lotería).
+7. "A estos ingresos también se los llama **ingresos irregulares**: no llegan en un momento fijo".
 
 *B. Fuentes de ingreso*
-1. «Ya vimos las formas del ingreso. Ahora veamos de dónde viene».
+1. "Ya vimos las formas del ingreso. Ahora veamos de dónde viene".
 2. Mostrá el afiche con las respuestas a la pregunta del principio.
-3. «Por lo que dijeron, hay dos grandes grupos de fuentes:
+3. "Por lo que dijeron, hay dos grandes grupos de fuentes:
    - **Del trabajo:** la gente gana un ingreso trabajando, con un trabajo de jornada completa o de medio tiempo, una pasantía paga o trabajando por su cuenta.
-   - **Fuera del trabajo:** también se puede ganar un ingreso con inversiones, jubilaciones, alquileres, intereses de ahorros, lo que se gana en un grupo de ahorro rotativo (una "vaquita", como una bicicleteada o un círculo de ahorro entre conocidos), regalos, etc.».
+   - **Fuera del trabajo:** también se puede ganar un ingreso con inversiones, jubilaciones, alquileres, intereses de ahorros, lo que se gana en un grupo de ahorro rotativo (una "vaquita", como una bicicleteada o un círculo de ahorro entre conocidos), regalos, etc.".
 4. Dibujá una tabla de dos columnas (**fuentes de ingreso del trabajo** | **fuentes de ingreso fuera del trabajo**) y completala con el grupo usando sus respuestas.
-5. «¿Un voluntario resume lo que aprendimos hasta ahora sobre formas y fuentes de ingreso?». (Esperado: formas, en plata y en especie; fuentes, del trabajo y fuera del trabajo, con ejemplos).
+5. "¿Un voluntario resume lo que aprendimos hasta ahora sobre formas y fuentes de ingreso?". (Esperado: formas, en plata y en especie; fuentes, del trabajo y fuera del trabajo, con ejemplos).
 
 *C. Descuentos e impuestos*
-1. Preguntá: «¿Quién escuchó hablar de sueldo bruto y sueldo neto? ¿Cuál es la diferencia?».
-2. Después de escuchar: «El **sueldo bruto** es lo que ganás por un trabajo antes de impuestos y descuentos. El **sueldo neto** es lo que te queda después de los descuentos. Lo mismo vale para el ingreso bruto y el ingreso neto. Según el país, el Estado te descuenta una parte del ingreso bruto para la jubilación, la salud o impuestos con los que hace cosas que benefician a todos. Les muestro un ejemplo de recibo de sueldo:».
+1. Preguntá: "¿Quién escuchó hablar de sueldo bruto y sueldo neto? ¿Cuál es la diferencia?".
+2. Después de escuchar: "El **sueldo bruto** es lo que ganás por un trabajo antes de impuestos y descuentos. El **sueldo neto** es lo que te queda después de los descuentos. Lo mismo vale para el ingreso bruto y el ingreso neto. Según el país, el Estado te descuenta una parte del ingreso bruto para la jubilación, la salud o impuestos con los que hace cosas que benefician a todos. Les muestro un ejemplo de recibo de sueldo:".
 
 | Recibo de sueldo | |
 |---|---|
@@ -202,15 +202,15 @@ La sesión ayuda a reconocer distintas fuentes y tipos de ingreso y a conocer al
 | Fecha de pago: 16 de enero | |
 
 3. Explicá cada renglón y cómo se calcula. Lo importante es que entiendan que **el sueldo bruto no es lo que les queda: lo que les queda es el neto**.
-4. «Los descuentos e impuestos dependen de la fuente del ingreso y de las leyes del país. Por ejemplo, quien vende en la calle puede no pagar impuestos, mientras que en otros casos se paga una cuota fija por mes en vez de un porcentaje (como el monotributo). Para quien trabaja por su cuenta, los descuentos son lo que tiene que pagar para poder seguir con su actividad».
-5. Resumí: «Acuérdense: el ingreso bruto es lo que reciben antes de impuestos y descuentos. El ingreso neto es lo que les queda después: es el ingreso que pueden usar». Escribí en un afiche: **Ingreso neto = Ingreso bruto − Descuentos e impuestos. El ingreso neto es el que se puede usar.**
+4. "Los descuentos e impuestos dependen de la fuente del ingreso y de las leyes del país. Por ejemplo, quien vende en la calle puede no pagar impuestos, mientras que en otros casos se paga una cuota fija por mes en vez de un porcentaje (como el monotributo). Para quien trabaja por su cuenta, los descuentos son lo que tiene que pagar para poder seguir con su actividad".
+5. Resumí: "Acuérdense: el ingreso bruto es lo que reciben antes de impuestos y descuentos. El ingreso neto es lo que les queda después: es el ingreso que pueden usar". Escribí en un afiche: **Ingreso neto = Ingreso bruto − Descuentos e impuestos. El ingreso neto es el que se puede usar.**
    - *Nota:* acá podés hacer un recreo de 10 minutos.
 
 **Práctica (20 minutos)**
 
 *A. Calcular el ingreso personal total*
-1. «Desde el principio hablamos de ingreso, formas y fuentes, descuentos e impuestos. Ahora vamos a encontrar las fuentes de ingreso de alguien y calcular su ingreso».
-2. Mostrá el afiche **«¿Cuál es el ingreso personal mensual?»**:
+1. "Desde el principio hablamos de ingreso, formas y fuentes, descuentos e impuestos. Ahora vamos a encontrar las fuentes de ingreso de alguien y calcular su ingreso".
+2. Mostrá el afiche **"¿Cuál es el ingreso personal mensual?"**:
 
 | Fuentes de ingreso | Ingreso bruto (mensual) |
 |---|---|
@@ -239,7 +239,7 @@ La sesión ayuda a reconocer distintas fuentes y tipos de ingreso y a conocer al
    - *Nota:* recorré el lugar, pero **pedí permiso antes de mirar la hoja de alguien**: a algunos les puede incomodar mostrar cuánto ganan.
 
 ## Cierre
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
 - El caso de Noemí y Manu y la tabla de cada uno muestran si se alcanzaron los objetivos.
 
 ## Notas para el educador

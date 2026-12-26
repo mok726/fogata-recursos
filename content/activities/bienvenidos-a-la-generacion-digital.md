@@ -3,12 +3,12 @@ title: "Bienvenidos a la Generación Digital"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/bienvenidos-a-la-generacion-digital/"
-description: "Presentación de Surf Smart en ronda: qué hace un ciudadano digital responsable. Después, en grupos chicos, el grupo arma sus propias reglas para un «espacio valiente» donde todos se animen a hablar de lo que les pasa en internet."
+description: "Presentación de Surf Smart en ronda: qué hace un ciudadano digital responsable. Después, en grupos chicos, el grupo arma sus propias reglas para un \"espacio valiente\" donde todos se animen a hablar de lo que les pasa en internet."
 summary: "Arrancar Surf Smart armando entre todos las reglas para hablar sin miedo de internet."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace» (p. 33-35)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace\" (p. 33-35)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -126,7 +126,7 @@ rama_rovers:
 # Bienvenidos a la Generación Digital
 
 ## Resumen
-Todos usamos internet casi todos los días, de muchas formas que nos hacen la vida más fácil o más divertida. Esta actividad abre «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0»): primero presentás el programa y la idea de **ciudadano digital**, y después el grupo arma sus propias reglas para que todos se sientan cómodos de hablar de lo que les pasa en línea.
+Todos usamos internet casi todos los días, de muchas formas que nos hacen la vida más fácil o más divertida. Esta actividad abre "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0"): primero presentás el programa y la idea de **ciudadano digital**, y después el grupo arma sus propias reglas para que todos se sientan cómodos de hablar de lo que les pasa en línea.
 
 ## Objetivos
 - Presentar el programa y qué significa ser un ciudadano digital activo y responsable.
@@ -176,11 +176,11 @@ Todos usamos internet casi todos los días, de muchas formas que nos hacen la vi
 - Si hacen el programa en varias reuniones, repasen las reglas al empezar cada una.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace", traducida al rioplatense y adaptada.
 - Es una buena oportunidad para practicar liderazgo negociando entre ellos: animá a que todos hablen.
 - Si el grupo ya tiene acuerdos de convivencia, revísenlos juntos para ver si hay que actualizarlos o sumar algo sobre internet.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Bienvenidos a Navegación Inteligente 2.0 / #espaciovaliente #bravespace".

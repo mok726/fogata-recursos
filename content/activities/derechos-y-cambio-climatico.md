@@ -4,12 +4,12 @@ duration: "45 a 90 minutos"
 duration_detail: "Manada: 45 min. Scouts: 85 min. Caminantes y Rovers: 90 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/derechos-y-cambio-climatico/"
-description: "Una rayuela que lleva al «lugar más feliz» esquivando obstáculos del cambio climático, una pista de 24 casilleros en la que se juega la vida de una chica que quiere estudiar y llegar a ser activista por el planeta, y una telaraña de lana que une el cambio climático con los derechos de la niñez."
+description: "Una rayuela que lleva al \"lugar más feliz\" esquivando obstáculos del cambio climático, una pista de 24 casilleros en la que se juega la vida de una chica que quiere estudiar y llegar a ser activista por el planeta, y una telaraña de lana que une el cambio climático con los derechos de la niñez."
 summary: "Descubrir cómo el cambio climático afecta los derechos de chicas y chicos, sobre todo el de estudiar."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «La rayuela de la educación» (Para niñas de 7 a 10 años); «Conoce tus derechos» (Para niñas de 11 a 15 años); «Educación: Pista de obstáculos» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"La rayuela de la educación\" (Para niñas de 7 a 10 años); \"Conoce tus derechos\" (Para niñas de 11 a 15 años); \"Educación: Pista de obstáculos\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -106,7 +106,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -161,7 +161,7 @@ rama_rovers:
 # Derechos y Cambio Climático
 
 ## Resumen
-Todos tenemos derechos humanos, y casi todos los países del mundo se comprometieron a cuidar los de chicas y chicos firmando la **Convención sobre los Derechos del Niño**. El cambio climático hace más difícil ejercer varios: a la salud, al agua, a una casa segura, a jugar y, sobre todo, a estudiar. Y como chicas y mujeres ya viven desigualdades, a ellas les pega más fuerte. Esta actividad lo trabaja con una rayuela, una pista de obstáculos y una telaraña de lana. Es parte de la etapa «Explora los problemas».
+Todos tenemos derechos humanos, y casi todos los países del mundo se comprometieron a cuidar los de chicas y chicos firmando la **Convención sobre los Derechos del Niño**. El cambio climático hace más difícil ejercer varios: a la salud, al agua, a una casa segura, a jugar y, sobre todo, a estudiar. Y como chicas y mujeres ya viven desigualdades, a ellas les pega más fuerte. Esta actividad lo trabaja con una rayuela, una pista de obstáculos y una telaraña de lana. Es parte de la etapa "Explora los problemas".
 
 ## Objetivos
 - Conocer qué son los derechos humanos y la Convención sobre los Derechos del Niño.
@@ -170,7 +170,7 @@ Todos tenemos derechos humanos, y casi todos los países del mundo se comprometi
 
 ## Preparación
 - Tené a mano un resumen de la Convención (UNICEF tiene uno en lenguaje sencillo, enlazado en la ficha). Si podés, colgá en el lugar de reunión carteles con algunos derechos.
-- Manada: dibujá con tiza una rayuela numerada del 1 al 9; en lugar del 10 escribí «el lugar más feliz». Abajo, la «casa».
+- Manada: dibujá con tiza una rayuela numerada del 1 al 9; en lugar del 10 escribí "el lugar más feliz". Abajo, la "casa".
 - Scouts, Caminantes y Rovers: dibujá en el piso una pista de 24 casilleros numerados y leé antes los obstáculos.
 
 **Derechos humanos:** los derechos y libertades básicos que tiene cada persona del mundo desde que nace hasta que muere, sin importar de dónde sea, en qué crea o cómo viva. Se basan en valores compartidos como la dignidad, la justicia, la igualdad, el respeto y la libertad, y la ley los define y protege. La **Convención sobre los Derechos del Niño** es un tratado entre países que se comprometieron a proteger los derechos de chicas y chicos: dice quiénes son, cuáles son sus derechos y qué tienen que hacer los gobiernos. Todos los derechos están conectados, valen lo mismo y no se pueden quitar.
@@ -179,8 +179,8 @@ Todos tenemos derechos humanos, y casi todos los países del mundo se comprometi
 
 ### Manada: La rayuela del lugar más feliz (45 min)
 1. **Tu lugar feliz (15 min).** Cada uno escribe o dibuja el lugar más feliz para vivir: la ciudad, el barrio o el pueblo más feliz. Para que sea el más feliz, todos los que viven ahí tienen que ser felices: ¿qué hace falta?
-2. **Nuestros derechos (10 min).** Compartan algunos dibujos. ¿Qué tienen en común? Anótenlo en un afiche. Todos tenemos derecho a ser felices, y casi todos los países se comprometieron a cuidar los derechos de chicas y chicos con la Convención. Relacionen lo que dibujaron con sus artículos: «jugar todo el tiempo» con el derecho a jugar (art. 31), «mucha comida rica» con el derecho a la alimentación (art. 27), «nadie se enferma» con el derecho a la salud (art. 24).
-3. **La rayuela (20 min).** El cambio climático puede hacer más difícil ejercer nuestros derechos. Todos alrededor de la rayuela. El primero tira la ficha al casillero 1: si cae adentro sin tocar las líneas, leés un **obstáculo**; si cae afuera o sobre una línea, pierde el turno y pasa la ficha. Se salta en un pie hasta el «lugar más feliz», sin pisar el casillero de la ficha (los pares de casilleros, como 2-3, 5-6 y 8-9, se pisan con los dos pies). Quien pisa una línea o se equivoca de casillero pierde el turno. Al llegar, se da vuelta y vuelve, levantando la ficha en el camino. Ya en casa, el grupo inventa una solución para el obstáculo (¡no tiene que ser realista!). Sigue el próximo, tirando al casillero 2, y así, hasta que todos jugaron o se leyeron todos los obstáculos. Al final elijan las tres mejores soluciones para contar en casa o en la escuela.
+2. **Nuestros derechos (10 min).** Compartan algunos dibujos. ¿Qué tienen en común? Anótenlo en un afiche. Todos tenemos derecho a ser felices, y casi todos los países se comprometieron a cuidar los derechos de chicas y chicos con la Convención. Relacionen lo que dibujaron con sus artículos: "jugar todo el tiempo" con el derecho a jugar (art. 31), "mucha comida rica" con el derecho a la alimentación (art. 27), "nadie se enferma" con el derecho a la salud (art. 24).
+3. **La rayuela (20 min).** El cambio climático puede hacer más difícil ejercer nuestros derechos. Todos alrededor de la rayuela. El primero tira la ficha al casillero 1: si cae adentro sin tocar las líneas, leés un **obstáculo**; si cae afuera o sobre una línea, pierde el turno y pasa la ficha. Se salta en un pie hasta el "lugar más feliz", sin pisar el casillero de la ficha (los pares de casilleros, como 2-3, 5-6 y 8-9, se pisan con los dos pies). Quien pisa una línea o se equivoca de casillero pierde el turno. Al llegar, se da vuelta y vuelve, levantando la ficha en el camino. Ya en casa, el grupo inventa una solución para el obstáculo (¡no tiene que ser realista!). Sigue el próximo, tirando al casillero 2, y así, hasta que todos jugaron o se leyeron todos los obstáculos. Al final elijan las tres mejores soluciones para contar en casa o en la escuela.
 
    **Obstáculos**
    - Las lluvias fuertes rompieron el camino de tu casa: tenés que dar una vuelta más larga para ir a la escuela y llegás agotado.
@@ -203,7 +203,7 @@ Todos tenemos derechos humanos, y casi todos los países del mundo se comprometi
 
 ### Caminantes y Rovers: Pista de obstáculos (90 min)
 1. **Los derechos humanos (10 min).** Definan entre todos qué son los derechos humanos y den ejemplos. ¿Conocen la Convención sobre los Derechos del Niño? Usen el resumen para ver algunos.
-2. **La telaraña de consecuencias (30 min).** En ronda. Quien empieza sostiene la punta de la lana, dice «cambio climático» y tira el ovillo a otra persona. Esa persona dice una consecuencia («inundación»), sostiene el hilo y lo tira a una tercera, que dice una consecuencia de la anterior («se destruyen las casas»); la siguiente, por ejemplo, «la gente pierde su derecho a un hogar seguro». Sigan hasta tejer una telaraña, apuntando a la libertad y los derechos humanos. ¡Busquen la cadena más larga! Cuando ya les salga fácil, agreguen una regla: al terminar, deshagan la telaraña al revés, y cada uno, al devolver el ovillo, dice una acción para el paso que había dicho («para que nadie pierda su casa, que nadie viva en zonas de alto riesgo de inundación», «construir casas que aguanten las inundaciones»…), hasta llegar a quien dijo «cambio climático», que cierra con una acción contra el cambio climático.
+2. **La telaraña de consecuencias (30 min).** En ronda. Quien empieza sostiene la punta de la lana, dice "cambio climático" y tira el ovillo a otra persona. Esa persona dice una consecuencia ("inundación"), sostiene el hilo y lo tira a una tercera, que dice una consecuencia de la anterior ("se destruyen las casas"); la siguiente, por ejemplo, "la gente pierde su derecho a un hogar seguro". Sigan hasta tejer una telaraña, apuntando a la libertad y los derechos humanos. ¡Busquen la cadena más larga! Cuando ya les salga fácil, agreguen una regla: al terminar, deshagan la telaraña al revés, y cada uno, al devolver el ovillo, dice una acción para el paso que había dicho ("para que nadie pierda su casa, que nadie viva en zonas de alto riesgo de inundación", "construir casas que aguanten las inundaciones"…), hasta llegar a quien dijo "cambio climático", que cierra con una acción contra el cambio climático.
 3. **Charla (10 min).** ¿Fue fácil pensar consecuencias? ¿Y deshacer la cadena con soluciones? ¿Apareció el derecho a la educación? ¿Cómo puede dañarlo el cambio climático, sobre todo para las chicas?
 4. **La pista de obstáculos (30 min).** Como en Scouts, en equipos que juegan la vida de una chica que quiere estudiar.
 5. **Charla final (10 min).** ¿Los sorprendió algún obstáculo? ¿Cómo afectan juntos el cambio climático y la desigualdad de género la educación de las chicas? En equipo, escriban un mensaje sencillo que lo explique y súmenle una de las acciones de la telaraña que ayude a proteger el derecho de las chicas a estudiar. Compártanlo con cinco personas y traten de convencerlas de actuar.
@@ -238,7 +238,7 @@ Todos tenemos derechos humanos, y casi todos los países del mundo se comprometi
 - **Para llevar a casa:** ¡Todos tienen que conocer los derechos de la niñez! Contar al menos a dos personas lo aprendido sobre los derechos y cómo los daña el cambio climático. Scouts: mucha gente no sabe que el cambio climático afecta más a mujeres, chicas y chicos; compartir lo aprendido y las ideas para ayudar.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - La pista juega a propósito la vida de una chica, aunque el grupo sea mixto: la idea es ponerse en su lugar y ver cómo se suman el cambio climático y la desigualdad de género. Algunas casillas (matrimonio infantil, menstruación) pueden generar preguntas; tené respuestas sencillas y respetuosas.
 - En la Argentina, la Convención tiene jerarquía constitucional y se complementa con la Ley 26.061 de Protección Integral de los Derechos de Niñas, Niños y Adolescentes.
 - El cuadernillo original incluye un resumen de los artículos de la Convención (de UNICEF); usá la versión de UNICEF enlazada en la ficha.
@@ -246,4 +246,4 @@ Todos tenemos derechos humanos, y casi todos los países del mundo se comprometi
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «La rayuela de la educación» (Para niñas de 7 a 10 años); «Conoce tus derechos» (Para niñas de 11 a 15 años); «Educación: Pista de obstáculos» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "La rayuela de la educación" (Para niñas de 7 a 10 años); "Conoce tus derechos" (Para niñas de 11 a 15 años); "Educación: Pista de obstáculos" (Para niñas de 16+ años).

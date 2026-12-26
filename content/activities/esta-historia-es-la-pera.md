@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Esta historia es la pera» (en el material original)"
+  - "El cuento \"Esta historia es la pera\" (en el material original)"
   - "Ilustraciones del cuento a la vista"
 tools: []
 responsible:
@@ -150,22 +150,22 @@ rama_rovers:
 # Esta Historia Es la Pera
 
 ## Resumen
-Una pera cuenta su vida: la mejor de la huerta, pasa la selección, llega a una tienda exclusiva y luego a la heladera de una casa donde los alimentos se quedan semanas sin comerse y cada «gran compra» manda a los más viejos a la basura. Cuando va a pasarle lo mismo, una niña pregunta si en su casa tiran comida. El cuento termina con un rap.
+Una pera cuenta su vida: la mejor de la huerta, pasa la selección, llega a una tienda exclusiva y luego a la heladera de una casa donde los alimentos se quedan semanas sin comerse y cada "gran compra" manda a los más viejos a la basura. Cuando va a pasarle lo mismo, una niña pregunta si en su casa tiran comida. El cuento termina con un rap.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«Esta Historia Es la Pera»](../../material/cuento-esta-historia-es-la-pera/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["Esta Historia Es la Pera"](../../material/cuento-esta-historia-es-la-pera/). El PDF de Manos Unidas trae además las ilustraciones.
 
 1. Colgá las ilustraciones del cuento y leelo en voz alta.
-2. Opcional según la edad: pedí que respondan verdadero o falso. Por ejemplo: «A nuestra protagonista no le gusta ser un alimento», «El aspecto de las peras no es importante para que las elijan», «En la heladera pasa mucho tiempo», «Los niños la eligen antes que los batidos», «Antes de una gran compra terminan con lo que tienen», «Con una menestra de verduras final, nuestra protagonista cumple su sueño».
+2. Opcional según la edad: pedí que respondan verdadero o falso. Por ejemplo: "A nuestra protagonista no le gusta ser un alimento", "El aspecto de las peras no es importante para que las elijan", "En la heladera pasa mucho tiempo", "Los niños la eligen antes que los batidos", "Antes de una gran compra terminan con lo que tienen", "Con una menestra de verduras final, nuestra protagonista cumple su sueño".
 3. Reflexionen: ¿por qué se descartan algunas peras antes de llegar a las tiendas? ¿Tiene sentido? ¿Cómo se sienten esas frutas y verduras? ¿Qué dos momentos muestran desperdicio de alimentos y cuáles son los motivos? ¿Es barato desperdiciar alimentos? ¿Vieron en casa, en la escuela o en otro lugar que se tiraban alimentos?
-4. Cierren cantando o leyendo el rap «Para el despilfarro frenar».
+4. Cierren cantando o leyendo el rap "Para el despilfarro frenar".
 
 ## Cierre
 - ¿Por qué se tira comida y qué consecuencias tiene?
 - ¿Qué podemos hacer nosotros para no desperdiciar alimentos?
 
 ## Notas para el educador
-- El cuento incluye un rap; la actividad «Rap para el despilfarro frenar» lo retoma. Algunos términos y marcas del texto son de España.
+- El cuento incluye un rap; la actividad "Rap para el despilfarro frenar" lo retoma. Algunos términos y marcas del texto son de España.
 
 
 ## Texto original completo de la actividad
@@ -287,6 +287,6 @@ Antes de la comida tirar,
 piensa en el daño que vas a causar.             Antes de la comida tirar,  
 piensa en el daño que vas a causar.
 ---
-**Fuente:** *Esta historia es la pera*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Esta historia es la pera*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

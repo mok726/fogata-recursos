@@ -3,14 +3,14 @@ title: "Unos Se Quedan, Otros Se Van"
 duration: "2 reuniones"
 layout: "layouts/activity.njk"
 permalink: "/activities/unos-se-quedan-otros-se-van/"
-description: "Cuando llega alguien nuevo a la Manada, los chicos preparan una fiesta de bienvenida y un «Libro de Bienvenida»; cuando alguien se va, una despedida y una «Memoria de la Manada» como recuerdo."
+description: "Cuando llega alguien nuevo a la Manada, los chicos preparan una fiesta de bienvenida y un \"Libro de Bienvenida\"; cuando alguien se va, una despedida y una \"Memoria de la Manada\" como recuerdo."
 summary: "Fiestas y libros para recibir a quien llega y despedir a quien se va."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Unos se quedan, otros se van», área Afectividad, p. 109. Idea original: William Ridge, REME Estados Unidos. Redacción: Carolina Carrasco"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Unos se quedan, otros se van\", área Afectividad, p. 109. Idea original: William Ridge, REME Estados Unidos. Redacción: Carolina Carrasco"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "libro"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -127,9 +127,9 @@ Cuando alguien llega a la Manada o se va, los chicos preparan una celebración y
 
 ## Desarrollo
 **Unos se quedan…**
-1. Cuando sepan que llega alguien nuevo, invitá a la Manada a recordar cómo fue para cada uno: qué miedos tenían, qué los ayudó a integrarse, qué les costó más. Todos recordarán que no es fácil «ser el nuevo».
+1. Cuando sepan que llega alguien nuevo, invitá a la Manada a recordar cómo fue para cada uno: qué miedos tenían, qué los ayudó a integrarse, qué les costó más. Todos recordarán que no es fácil "ser el nuevo".
 2. Propone organizar una bienvenida: canciones, presentación de cada integrante, refrescos y galletitas… y lo más especial, un **Libro de Bienvenida** hecho entre todos: la historia de la Manada y del Grupo, fechas importantes, mensajes de bienvenida, la canción de la Manada, cómo encontrar a cada uno, un dibujo del tótem con su explicación, etc. Si además es nuevo en la ciudad, un plano con los mejores lugares para pasear o hacer deporte y datos para moverse.
-3. Se reparten los «capítulos» del libro, deciden contenidos, materiales y responsables.
+3. Se reparten los "capítulos" del libro, deciden contenidos, materiales y responsables.
 4. En la reunión siguiente arman el libro, le hacen una linda tapa y organizan la merienda.
 5. El día de la llegada, en plena fiesta, presentás al nuevo integrante, alguien le da el regalo y todos le desean una feliz vida en la Manada y se comprometen a ayudarlo.
 
@@ -146,11 +146,11 @@ Mirá cómo reaccionan: qué dicen, cómo acompañan. Es una buena señal de có
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Unos se quedan, otros se van». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Unos se quedan, otros se van". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Unos se quedan, otros se van» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Unos se quedan, otros se van" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **UNOS SE QUEDAN, OTROS SE VAN**
 

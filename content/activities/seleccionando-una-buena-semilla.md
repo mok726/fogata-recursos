@@ -9,9 +9,9 @@ summary: "Probar semillas con tres métodos y calcular su porcentaje de germinac
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020), ficha de actividad «Seleccionando una buena semilla»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020), ficha de actividad \"Seleccionando una buena semilla\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -78,7 +78,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "Las fichas no traen licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "Las fichas no traen licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -162,20 +162,20 @@ Hagan las pruebas que más les llamen la atención:
 Cada patrulla presenta sus resultados: ¿qué semillas tuvieron mejor porcentaje?, ¿coincidió con lo que predecían las pruebas de flotación y selección? Con eso, elijan qué van a sembrar.
 
 ## Notas para el educador
-- La tabla original dice «69 - 59 Regular» y «49 - 0 Mala», lo que deja un hueco entre 50 y 58: acá se corrigió el rango de «Regular» a 50-69.
+- La tabla original dice "69 - 59 Regular" y "49 - 0 Mala", lo que deja un hueco entre 50 y 58: acá se corrigió el rango de "Regular" a 50-69.
 - En la Argentina, el INTA (programa ProHuerta) entrega semillas de estación para huertas familiares, escolares y comunitarias.
-- «Natre», una planta medicinal chilena que nombra el original, se sacó de la lista porque casi no se conoce en la Argentina.
+- "Natre", una planta medicinal chilena que nombra el original, se sacó de la lista porque casi no se conoce en la Argentina.
 
 - Es parte de una serie de fichas que siguen a **Choyu**, una semilla, desde que germina hasta que vuelve a crecer. Si las hacen en orden, contá la historia de Choyu como hilo: funciona muy bien con Castores y Manada.
 - La ficha original invita a inscribirse en el programa YUNGA Agricultura de Guías y Scouts de Chile para obtener la insignia; en Fogata la actividad no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. «Seleccionando una buena semilla». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. "Seleccionando una buena semilla". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Seleccionando una buena semilla» de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Seleccionando una buena semilla" de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 SELECCIONANDO UNA BUENA SEMILLA
 

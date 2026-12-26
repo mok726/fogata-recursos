@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Los decálogos hechos en «Haciendo Campaña» (si los tienen)"
+  - "Los decálogos hechos en \"Haciendo Campaña\" (si los tienen)"
   - "Bases rítmicas para rap (enlaces en la ficha)"
   - "Parlante o celular"
   - "Papel y lápiz"
@@ -168,7 +168,7 @@ rama_rovers:
 Se repasa el decálogo contra el despilfarro de alimentos y cada grupo compone su propio rap con esa inspiración, sobre una base rítmica. Después cada grupo interpreta su rap. Se pueden presentar en otros espacios o eventos para sensibilizar a más gente, o grabarlos para difundirlos en redes.
 
 ## Desarrollo
-1. Repasen el decálogo que hicieron en «Haciendo Campaña».
+1. Repasen el decálogo que hicieron en "Haciendo Campaña".
 2. Dividí en grupos y pedí que cada uno componga su propio rap: una letra inspirada en el decálogo, sobre una base rítmica.
 3. Pongan en común: cada grupo interpreta su rap.
 4. Si pueden, preséntenlos en otros lugares o en algún evento del grupo scout o de la escuela, para sensibilizar a otras personas, o grábenlos para difundirlos en redes como parte de la campaña.
@@ -178,10 +178,10 @@ Se repasa el decálogo contra el despilfarro de alimentos y cada grupo compone s
 - ¿A quién nos gustaría que le llegara? ¿Cómo podemos difundirlo?
 
 ## Notas para el educador
-- Conviene haber hecho antes «Haciendo Campaña en Redes Sociales»: el decálogo es un buen punto de partida para las letras.
+- Conviene haber hecho antes "Haciendo Campaña en Redes Sociales": el decálogo es un buen punto de partida para las letras.
 - Las bases rítmicas que sugiere el original son videos de YouTube de terceros: se enlazan, no se reproducen.
 - Si graban o publican, pedí las autorizaciones necesarias y cuidá que no aparezcan menores identificables sin permiso de sus familias.
-- Hay una versión para chicos más chicos, con la letra del cuento «Esta Historia Es la Pera»: «Rap para el Despilfarro Frenar».
+- Hay una versión para chicos más chicos, con la letra del cuento "Esta Historia Es la Pera": "Rap para el Despilfarro Frenar".
 
 
 ## Texto original completo de la actividad
@@ -223,6 +223,6 @@ Además, sería muy interesante que se interpretasen en diversos lugares centro 
 Otra posibilidad es que estos raps se graben para poder difundirlos a través de las redes sociales en el marco de la actividad “Haciendo Campaña”.
 
 ---
-**Fuente:** *Rap para el despilfarro frenar*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Rap para el despilfarro frenar*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

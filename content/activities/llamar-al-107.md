@@ -69,7 +69,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Practice calling 999 for first aid scenarios» (The Scout Association)"
+  - title: "Idea de base: \"Practice calling 999 for first aid scenarios\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/practice-calling-999-for-first-aid-scenarios/"
 
 # ========== LICENCIA ==========

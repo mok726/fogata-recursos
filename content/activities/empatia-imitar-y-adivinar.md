@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Empatía"
 image: "/imagenes/actividades/empatia-imitar-y-adivinar.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -207,6 +207,6 @@ Al terminar, reflexionar con la clase a través de preguntas como estas:
 - ¿Ha habido sentimientos que hemos confundido con otros? ¿Cuáles?
 Tenemos que ser conscientes de lo importante que es ser capaces de empatizar con otras personas, aunque es complicado. Por eso, debemos esforzarnos y entrenarnos.
 ---
-**Fuente:** *Empatía*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Empatía*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

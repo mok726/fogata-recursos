@@ -4,7 +4,7 @@ title: "Heridos en la Montaña"
 duration: "20 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/heridos-en-la-montana/"
-description: "Cada equipo camina por una montaña imaginaria y, a medida que sus integrantes «se lastiman», tiene que ponerse de acuerdo para llevarlos entre todos."
+description: "Cada equipo camina por una montaña imaginaria y, a medida que sus integrantes \"se lastiman\", tiene que ponerse de acuerdo para llevarlos entre todos."
 summary: "Un juego cooperativo para decidir juntos cómo cuidar a los heridos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -147,7 +147,7 @@ Un juego para buscar entre todos la manera de cooperar y llevar a unos heridos i
 4. Siguen. A la señal, los dos se curan pero caen **tres**. Más adelante, cae un cuarto.
 5. Todos los grupos juegan a la vez y pueden negociar entre ellos: los que no están heridos de un grupo pueden ayudar a otro.
 
-> **Nota de seguridad:** antes de cargar a alguien, mirá el peso de cada castor y que el piso sea blando. Proponé formas seguras: sillita de dos manos, llevar del brazo, hacer «muletas» humanas. Nadie levanta a otro solo. Si un grupo no puede con todos sus heridos, la consigna es pedir ayuda, no forzarse.
+> **Nota de seguridad:** antes de cargar a alguien, mirá el peso de cada castor y que el piso sea blando. Proponé formas seguras: sillita de dos manos, llevar del brazo, hacer "muletas" humanas. Nadie levanta a otro solo. Si un grupo no puede con todos sus heridos, la consigna es pedir ayuda, no forzarse.
 
 ## Cierre
 ¿Participaron todos? ¿Se ayudaron? ¿Respetaron lo que decidió el grupo, teniendo en cuenta lo que podía hacer cada uno? ¿Cómo se sintieron?

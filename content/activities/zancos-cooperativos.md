@@ -9,7 +9,7 @@ summary: "Una carrera con un zanco colectivo en A y objetivos que negociar."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Échasses coopératives» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Échasses coopératives\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/zancos-cooperativos.jpg"
@@ -26,7 +26,7 @@ materials:
   - "Palos o rollizos largos (tres por equipo, más travesaños)"
   - "Sogas para amarres y cinco cuerdas largas por equipo"
   - "Serrucho"
-  - "Pelotas para usar como «bonus»"
+  - "Pelotas para usar como \"bonus\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -55,7 +55,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/928-echasses_cooperatives"
-    caption: "Ficha original: «Échasses coopératives» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Échasses coopératives\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, la actividad está inspirada en una del libro «Faire grandir la paix pour habiter autrement la planète» (Scouts et Guides de France)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, la actividad está inspirada en una del libro \"Faire grandir la paix pour habiter autrement la planète\" (Scouts et Guides de France)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -124,7 +124,7 @@ rama_rovers:
 # Zancos Cooperativos
 
 ## Resumen
-Una carrera de zancos en forma de A, por equipos. Solo el equilibrista va sobre la A; los demás la mueven desde las puntas de las cuerdas. Cada integrante tiene un objetivo personal según su rol, y para ganar hay que lograrlos todos a la vez: hay que negociar velocidad, precisión y equilibrio. Es una ficha Sens'Action de Les Scouts (Bélgica), inspirada en una actividad del libro «Faire grandir la paix pour habiter autrement la planète», de los Scouts et Guides de France.
+Una carrera de zancos en forma de A, por equipos. Solo el equilibrista va sobre la A; los demás la mueven desde las puntas de las cuerdas. Cada integrante tiene un objetivo personal según su rol, y para ganar hay que lograrlos todos a la vez: hay que negociar velocidad, precisión y equilibrio. Es una ficha Sens'Action de Les Scouts (Bélgica), inspirada en una actividad del libro "Faire grandir la paix pour habiter autrement la planète", de los Scouts et Guides de France.
 
 ## Objetivos
 - Vivir una situación de interacción compleja dentro del equipo y entre equipos.
@@ -132,17 +132,17 @@ Una carrera de zancos en forma de A, por equipos. Solo el equilibrista va sobre 
 - Negociar con compañeros que tienen objetivos distintos para lograr los objetivos individuales y colectivos.
 
 ## Preparación
-Marcá un terreno rectangular (el largo del recorrido, según la edad). Distribuí por el recorrido pelotas en el piso: son los «bonus» que hay que juntar durante la carrera.
+Marcá un terreno rectangular (el largo del recorrido, según la edad). Distribuí por el recorrido pelotas en el piso: son los "bonus" que hay que juntar durante la carrera.
 
 ## Desarrollo
-1. **Introducción.** Anunciá que es una carrera por equipos de zancos en forma de A. Solo el equilibrista va sobre la A; los demás la manejan desde la punta de las cuerdas. En el recorrido hay «bonus» (pelotas en el piso) que hay que levantar durante la carrera. Dentro del equipo, cada uno tiene un objetivo personal según su rol:
+1. **Introducción.** Anunciá que es una carrera por equipos de zancos en forma de A. Solo el equilibrista va sobre la A; los demás la manejan desde la punta de las cuerdas. En el recorrido hay "bonus" (pelotas en el piso) que hay que levantar durante la carrera. Dentro del equipo, cada uno tiene un objetivo personal según su rol:
    - **El equilibrista:** va sobre los zancos. Su objetivo: que su cuerpo no se salga del marco por los costados.
    - **El mecánico:** es responsable de que la estructura sea firme.
    - **El velocista:** su objetivo es que la A llegue lo más rápido posible.
    - **El sonidista:** es responsable de que el equipo esté en silencio durante la carrera.
    - **El zancudo:** su objetivo es que la A dé la menor cantidad de pasos posible.
-   - **El recolector:** su objetivo es que el equilibrista junte la mayor cantidad posible de «bonus».
-2. **Construcción.** Cada equipo construye su «zanco colectivo» de madera: tiene, en general, forma de A, con 5 cuerdas que salen del vértice.
+   - **El recolector:** su objetivo es que el equilibrista junte la mayor cantidad posible de "bonus".
+2. **Construcción.** Cada equipo construye su "zanco colectivo" de madera: tiene, en general, forma de A, con 5 cuerdas que salen del vértice.
 3. **Entrenamiento y negociación.** Cada equipo practica: tienen que ponerse de acuerdo sobre cómo equilibrar velocidad, precisión, equilibrio, etc., para que cada uno pueda lograr su objetivo.
 4. **Carrera.** Se corre en paralelo, en recorridos equivalentes, o de a un equipo por vez (contra reloj).
 5. **Clasificación.** Para que un equipo gane:
@@ -160,13 +160,13 @@ La actividad también se puede vivir en el marco de una totemización o de una c
 - El uso del serrucho, con supervisión de un adulto.
 
 ## Notas para el educador
-- **Diseño:** la ficha original no da medidas. Una A de unos 2 m de alto, con un travesaño firme a 40–60 cm del suelo para apoyar los pies, es suficiente. Las cuerdas atadas al vértice permiten a los demás inclinar la A hacia adelante para que «camine».
+- **Diseño:** la ficha original no da medidas. Una A de unos 2 m de alto, con un travesaño firme a 40–60 cm del suelo para apoyar los pies, es suficiente. Las cuerdas atadas al vértice permiten a los demás inclinar la A hacia adelante para que "camine".
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Échasses coopératives»
+### Éclaireurs: "Échasses coopératives"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/928-echasses_cooperatives>
 

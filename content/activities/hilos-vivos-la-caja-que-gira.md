@@ -8,7 +8,7 @@ summary: "Una ronda con una caja y la música para celebrar lo que hace único a
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Get ready to play Living Threads»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Get ready to play Living Threads\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "Get ready to play Living Threads"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -126,7 +126,7 @@ rama_rovers:
 # Hilos Vivos: la Caja que Gira
 
 ## Resumen
-Es la actividad de apertura del juego «Hilos Vivos». Una caja pasa de mano en mano al ritmo de la música; cuando se corta, quien la tiene saca un hilo y cuenta algo que lo hace único. Después, el grupo piensa qué son la diversidad, la equidad y la inclusión.
+Es la actividad de apertura del juego "Hilos Vivos". Una caja pasa de mano en mano al ritmo de la música; cuando se corta, quien la tiene saca un hilo y cuenta algo que lo hace único. Después, el grupo piensa qué son la diversidad, la equidad y la inclusión.
 
 ## Objetivos
 - Crear un clima que valore, respete y celebre las diferencias de cada uno.
@@ -137,7 +137,7 @@ Es la actividad de apertura del juego «Hilos Vivos». Una caja pasa de mano en 
 - Pedí que cada uno traiga un hilo o un pedazo de lana; llevá de más por si alguien se olvida. Los hilos van dentro de la caja.
 - Tené a mano las preguntas para la charla.
 
-**El juego «Hilos Vivos».** El paquete 2020 está armado como un juego: en cada actividad, cada participante gana un hilo de color (un color por tema: diversidad, inclusión y equidad). Al final, con todos los hilos, cada uno teje su **pulsera de la diversidad** (ver «Está en Nuestras Manos»). Si la hacés suelta, podés saltear los hilos.
+**El juego "Hilos Vivos".** El paquete 2020 está armado como un juego: en cada actividad, cada participante gana un hilo de color (un color por tema: diversidad, inclusión y equidad). Al final, con todos los hilos, cada uno teje su **pulsera de la diversidad** (ver "Está en Nuestras Manos"). Si la hacés suelta, podés saltear los hilos.
 
 ## Desarrollo
 **Parte 1: la ronda (10 minutos)**
@@ -150,14 +150,14 @@ Es la actividad de apertura del juego «Hilos Vivos». Una caja pasa de mano en 
 6. Arrancá el sonido de nuevo. Jueguen varias vueltas.
 
 **Parte 2: entender las ideas (15 minutos)**
-7. En la ronda, leé la frase: «Todos deberíamos saber que la diversidad forma un tapiz rico, y entender que todos los hilos del tapiz valen lo mismo, sin importar su color» (Maya Angelou). ¿Qué significa para ustedes?
+7. En la ronda, leé la frase: "Todos deberíamos saber que la diversidad forma un tapiz rico, y entender que todos los hilos del tapiz valen lo mismo, sin importar su color" (Maya Angelou). ¿Qué significa para ustedes?
 8. Pídanle al grupo que haga una lluvia de ideas sobre qué creen que son la diversidad, la equidad y la inclusión. Puede ser en grupos chicos.
 
 **Definiciones del paquete (para leer o tener a mano)**
 - **Diversidad:** lo que nos diferencia a cada uno: una mezcla de muchas dimensiones, como la identidad, las habilidades, la apariencia, las capacidades y otras características de cualquier grupo, incluso cómo pensamos, lo que valoramos y los orígenes y experiencias que forman nuestra mirada. Algunas se ven; muchas no.
-- **Inclusión:** una convicción y una práctica. Valora que las personas de todos los orígenes, identidades, capacidades, miradas y creencias tengan la misma oportunidad de pertenecer, lograr cosas y aportar a su comunidad. Requiere valorar, respetar y aceptar la diversidad. «Diversidad es que te inviten a la fiesta; inclusión es que te saquen a bailar» (Verna Myers).
+- **Inclusión:** una convicción y una práctica. Valora que las personas de todos los orígenes, identidades, capacidades, miradas y creencias tengan la misma oportunidad de pertenecer, lograr cosas y aportar a su comunidad. Requiere valorar, respetar y aceptar la diversidad. "Diversidad es que te inviten a la fiesta; inclusión es que te saquen a bailar" (Verna Myers).
 - **Igualdad:** dar a todos el mismo acceso a derechos y oportunidades. Sólo es justa si todos parten del mismo lugar y necesitan lo mismo. Es un mínimo.
-- **Equidad:** justicia en los resultados, no sólo en el apoyo y las oportunidades. Reconoce que distintos grupos tienen ventajas y barreras, que la historia, las políticas y las instituciones suelen mantener. Es dar a cada uno lo que necesita para salir adelante. «Igualdad es darle a cada uno un zapato; equidad es darle a cada uno un zapato de su talle» (Naheed Dosani).
+- **Equidad:** justicia en los resultados, no sólo en el apoyo y las oportunidades. Reconoce que distintos grupos tienen ventajas y barreras, que la historia, las políticas y las instituciones suelen mantener. Es dar a cada uno lo que necesita para salir adelante. "Igualdad es darle a cada uno un zapato; equidad es darle a cada uno un zapato de su talle" (Naheed Dosani).
 
 ## Cierre
 Algunas preguntas para la charla (podés sumar o cambiar):
@@ -168,15 +168,15 @@ Algunas preguntas para la charla (podés sumar o cambiar):
 Si quieren, anoten en un afiche las ideas del grupo y péguenlo en la pared para el resto del juego.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 
 ## Texto original completo de la actividad
 
-Actividad «Get ready to play Living Threads» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Get ready to play Living Threads" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 Se a OUTCOME Create an atmosphere that values, respects and celebrates individual differences. Develop an understanding of diversity, inclusion and equity. PREPARATION J MATERIALS NEEDED Indoors or outdoors, you will need a space big enough to make a circle with all participants. A box that participants will pass around. The game requires people to be either seated or standing. It is important to consider if they will need something to sit on. Debrief discussion / questions on hand. OPTIONAL MATERIALS Musical instrument or a device to play music A marker A big sheet of paper Tape paalli 20 minutes NUMBER OF PEOPLE WHAT HAPPENS Part 1: Circle game (10 minutes) Ask participants to make a circle either sitting or standing. Make sure there’s enough space between everyone in the circle. You will stand outside the circle. Explain to participants that they will be passing the box quickly around the circle when they hear you making a sound. This can be clapping, singing or playing music. When the sound stops the participant who has the box holds onto it. Hand over the box to the participant who will start the game and turn away from the group. Begin the music/singing/clapping as the participants pass the box around the circle. When the sound stops the group looks to see who has it. This person is invited to grab a thread from inside and share something they want to celebrate about what makes them who they are, or something that makes them unique. If the person is not comfortable sharing something, they can pass. “For older groups, participants might want to celebrate a specific diverse identity they hold (such as age, sex, gender identity, abilities, skin colour, nationality, language, thinking style, personality, etc.). 6. The game will start again when you make the sound again. Continue for several rounds. Part 2: Understanding concepts (15 minutes) 7. With participants standing/sitting in the circle, read the quote: “We all should know that diversity makes for a rich tapestry, and we must understand that all the threads of the tapestry are equal in value no matter what their colour” - Maya Angelou Ask the group what this quote means to them. Ask the group to brainstorm what they think diversity, equity and inclusion mean. This can be discussed in small groups. You can use the reflection questions below: Has anyone ever made an assumption about you based on your physical attributes, for example your gender, age, weight etc.? Think about how different we all are, how is this valuable and what does it bring to our world? Why do you think diversity, equity and inclusion matter? You can add more questions or modify the ones above. This is just designed to help you get started. The group can go deeper into the topics if they want.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Get ready to play Living Threads». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Get ready to play Living Threads". London: WAGGGS.

@@ -153,8 +153,8 @@ Una batalla de bollos de papel entre dos bandos: hay que voltear los platos del 
 2. La munición es una buena cantidad de bollos de papel. Cada jugador tiene, además, un plato.
 3. Los bandos se ubican uno frente al otro, a una distancia desde la que se pueda tirar y llegar. Si el terreno está en pendiente, se sortea qué bando se queda con la parte de arriba, que tiene ventaja.
 4. Cada jugador se acuesta boca abajo y, justo delante de su cara, para su plato clavando el borde en el suelo, como si fuera un escudo.
-5. A la voz de «¡Ya!», todos empiezan a tirarles bollos a los platos de los rivales, sin levantarse.
-6. Cuando a un jugador le voltean el plato, queda «fuera de combate» y deja de tirar.
+5. A la voz de "¡Ya!", todos empiezan a tirarles bollos a los platos de los rivales, sin levantarse.
+6. Cuando a un jugador le voltean el plato, queda "fuera de combate" y deja de tirar.
 
 **Cómo se gana:** el que dirige fija un tiempo. Cuando termina, gana el bando que eliminó a más rivales.
 
@@ -174,10 +174,10 @@ For this game two sides are needed, the numbers being settled among the players.
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 6: «Mimic Battle». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 6: "Mimic Battle". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

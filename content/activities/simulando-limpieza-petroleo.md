@@ -212,7 +212,7 @@ En esta actividad, los participantes simulan la limpieza de un derrame de petró
    - ¿Qué tan limpia está el agua dulce ahora que tiene detergente líquido?
 
 ### Paso 7: Agua de océano
-10. Repetí todos los procedimientos anteriores sustituyendo el agua dulce por agua de océano. Para preparar el agua de océano, sigue los procedimientos de agua dulce, añadí una cucharadita de sal y mézclala con el agua antes de añadir el petróleo crudo.
+10. Repetí todos los procedimientos anteriores sustituyendo el agua dulce por agua de océano. Para preparar el agua de océano, sigue los procedimientos de agua dulce, añadí una cucharadita de sal y mezclala con el agua antes de añadir el petróleo crudo.
 
 ## Cierre
 - ¿Qué le pasó al petróleo cuando lo dejaste caer en el agua dulce/agua de océano? ¿Se hundió? ¿Flotó? ¿Se mezcló?

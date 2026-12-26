@@ -8,7 +8,7 @@ summary: "Un mural-rompecabezas con lo que la paz significa para cada uno."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Peace Puzzle»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Peace Puzzle\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Peace Puzzle"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 # El Rompecabezas de la Paz
 
 ## Resumen
-Cada uno escribe y dibuja en una pieza de un rompecabezas gigante lo que para él significa la paz. Al juntar las piezas queda un mural con la definición de paz del grupo. Es una actividad de la etapa «Firmes» del paquete «Juntos por la Paz».
+Cada uno escribe y dibuja en una pieza de un rompecabezas gigante lo que para él significa la paz. Al juntar las piezas queda un mural con la definición de paz del grupo. Es una actividad de la etapa "Firmes" del paquete "Juntos por la Paz".
 
 ## Objetivos
 - Pensar qué significa la paz para cada uno y para el grupo.
@@ -137,7 +137,7 @@ Cada uno escribe y dibuja en una pieza de un rompecabezas gigante lo que para é
 
 ## Desarrollo
 1. En grupos chicos, charlen unos minutos sobre qué significa la paz para ustedes: ¿qué sentimientos, expresiones, ideas, lugares o personas asocian con la paz?
-2. Leé en voz alta: «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo.»
+2. Leé en voz alta: "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo."
 3. Cada uno agarra una pieza del rompecabezas. Van a armar un mural, como una pared de grafitis, que junte todas las ideas del grupo sobre la paz.
 4. Cada uno, por su cuenta, decora su pieza con palabras y frases que cuenten su propia definición de paz: sentimientos, expresiones e ideas. ¡Que se lea bien grande, como para leerlo de lejos!
 5. Si sobra tiempo, sumen dibujitos que refuercen las ideas o decoren la pieza.
@@ -150,17 +150,17 @@ Cada uno escribe y dibuja en una pieza de un rompecabezas gigante lo que para é
 - ¿Cómo puede el grupo hacer realidad este mural en lo que hace en las reuniones scouts?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Un espacio valiente.** Algunas actividades de este paquete hacen aflorar suposiciones, prejuicios y experiencias personales. Antes de empezar, el original propone acordar con el grupo pautas de respeto y confidencialidad, dejar claro que el espacio es seguro para todos, estar atento a lo que pasa en la comunidad y en el mundo que pueda estar afectando a alguien, evitar generalizaciones, cuidar que todas las voces tengan lugar y avisar a quién pueden recurrir si algo los hace sentir mal. Si el grupo se mete en una charla profunda, está bien cambiar el plan para darle tiempo.
 - Pueden dejar el mural colgado en el local como recordatorio de los acuerdos del grupo.
 
 ## Texto original completo de la actividad
 
-Actividad «Peace Puzzle» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Peace Puzzle" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 PEACE PUZZLE Explore what peace means to you as an individual and as a group. BE PREPARED YOU WILL NEED Start the activity sitting in small groups. For a younger group, encourage them to express their ideas through pictures and support them to add a few words. A blank giant puzzle: this can be a large sheet of cardboard, heavy weight cloth or thick paper, cut into enough randomly shaped pieces for one per participant. Coloured pens, markers, crayons, paints etc. Ask the group to choose whether they want to listen to some inspiring music while they create the puzzle. ACTIVITY STEPS 1. Working in small groups, spend a few minutes discussing what peace means to you. What feelings, expressions, ideas, places, people etc. do you associate with peace? 2. Read aloud: “Peace is not just the absence of war, it means dignity, safety, and well-being for all. How peace is defined is different for everyone and it can range from being happy in ourselves and seeing the smiling faces of our loved ones, to conflict resolution within a community and ending violence and harmful practices around the world.” 3. Each take a piece of the puzzle. You are going to create a mural, or graffiti wall, that brings together all the ideas the group has about peace. 4. On your own, decorate your puzzle piece with words and phrases that capture your personal definition of peace through words, feelings, expressions, and ideas that mean peace to you. Try to make it bold, so somebody could read your ideas from a distance! 5. If you have time, add doodles that emphasise your ideas, or decorate your puzzle piece. 6. Fit your puzzle pieces together and take some time to read everyone’s ideas. This represents your group’s definition of peace. 7. Let’s reflect: How different were everyone’s ideas? What were the common ideas you could see? Could you relate to ideas that were different to yours? Which definition means more to you – the definition about, or your personal definition? Why? How could your group bring this mural to life through what you do in Girl Guides / Girl Scouts?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Peace Puzzle». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Peace Puzzle". London: WAGGGS.

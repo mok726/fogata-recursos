@@ -187,7 +187,7 @@ Diseñá estrategias de comunicación creativas para difundir el mensaje de acab
 ## Cierre
 - ¿Qué estrategia de comunicación te pareció más efectiva?
 - ¿Cómo reaccionó la gente a tu mensaje?
-- ¿Qué compromiso adquieres para seguir comunicando este mensaje?
+- ¿Qué compromiso asumís para seguir comunicando este mensaje?
 
 ---
 ## Texto original completo de la actividad

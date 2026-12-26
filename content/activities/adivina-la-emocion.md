@@ -64,7 +64,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Guess the feelings» (The Scout Association)"
+  - title: "Idea de base: \"Guess the feelings\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/guess-the-feelings/"
 
 # ========== LICENCIA ==========
@@ -163,7 +163,7 @@ Escribí tarjetas con una emoción y una situación, por ejemplo:
 
 ## Cierre
 - ¿Qué emoción fue la más difícil de actuar? ¿Y de adivinar?
-- ¿Hay emociones «malas»? (No: todas nos dicen algo; lo que importa es qué hacemos con ellas).
+- ¿Hay emociones "malas"? (No: todas nos dicen algo; lo que importa es qué hacemos con ellas).
 - ¿A quién le podemos contar cuando nos sentimos mal?
 
 ## Notas para el educador

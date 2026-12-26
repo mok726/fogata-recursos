@@ -3,12 +3,12 @@ title: "Pececito Rojo"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pececito-rojo/"
-description: "Juego de Burundi: para cruzar el «mar Rojo», el pececito rojo deja pasar tranquilos sólo a quienes cumplen una condición («los que tienen zapatillas blancas»); el resto tiene que cruzar sin que lo toquen. Para sentir lo injusto de quedar afuera por algo que no elegiste."
+description: "Juego de Burundi: para cruzar el \"mar Rojo\", el pececito rojo deja pasar tranquilos sólo a quienes cumplen una condición (\"los que tienen zapatillas blancas\"); el resto tiene que cruzar sin que lo toquen. Para sentir lo injusto de quedar afuera por algo que no elegiste."
 summary: "Un juego de cruzar el mar donde sólo algunos pasan gratis, para sentir qué es la discriminación."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Petit poisson rouge (Little red fish in French)»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Petit poisson rouge (Little red fish in French)\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "Petit poisson rouge (Little red fish in French)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Pececito Rojo
 
 ## Resumen
-Un juego de corridas que en Burundi juegan los chicos en la escuela primaria. El «pececito rojo» deja cruzar el «mar Rojo» tranquilos sólo a quienes cumplen una condición; el resto tiene que cruzar sin que lo toquen. Sirve para sentir lo injusto que es quedar afuera por algo que uno no eligió.
+Un juego de corridas que en Burundi juegan los chicos en la escuela primaria. El "pececito rojo" deja cruzar el "mar Rojo" tranquilos sólo a quienes cumplen una condición; el resto tiene que cruzar sin que lo toquen. Sirve para sentir lo injusto que es quedar afuera por algo que uno no eligió.
 
 ## Objetivos
 - Vivir lo injusto que es que te excluyan (te discriminen) por algo que no depende de vos.
@@ -139,12 +139,12 @@ Un juego de corridas que en Burundi juegan los chicos en la escuela primaria. El
 ## Desarrollo
 1. Elijan (o que el grupo elija) a alguien que será el **pececito rojo**.
 2. El espacio de juego es el **mar Rojo**. El pececito rojo se para de un lado, frente a los demás, que son los **peces** y se ponen hombro con hombro del lado opuesto. La meta de los peces es llegar a la línea de llegada, detrás del pececito rojo.
-3. El juego empieza cuando los peces preguntan: «Pececito rojo, ¿podemos cruzar el mar Rojo?»
-4. El pececito rojo contesta con una condición que deja pasar sólo a algunos: «Sí, pero sólo si…
-   - …tienen algo de color ___»;
-   - …nacieron en el mes de ___»;
-   - …tienen las orejas perforadas»;
-   - …hablan más de un idioma».
+3. El juego empieza cuando los peces preguntan: "Pececito rojo, ¿podemos cruzar el mar Rojo?"
+4. El pececito rojo contesta con una condición que deja pasar sólo a algunos: "Sí, pero sólo si…
+   - …tienen algo de color ___";
+   - …nacieron en el mes de ___";
+   - …tienen las orejas perforadas";
+   - …hablan más de un idioma".
 5. Cuando termina de hablar, el pececito rojo puede moverse por todo el espacio. Los que cumplen la condición cruzan el mar tranquilos, sin que los toquen. Todos los demás tienen que llegar al otro lado sin que el pececito rojo los toque.
 6. Los que son tocados se suman al equipo del pececito rojo y ayudan a tocar en las vueltas siguientes.
 7. Gana el último que queda sin ser tocado.
@@ -155,24 +155,24 @@ Un juego de corridas que en Burundi juegan los chicos en la escuela primaria. El
 - ¿Lo pueden relacionar con alguna situación de la vida real?
 
 Con los más grandes:
-- ¿Qué podría ser el «mar Rojo» en la vida real? (el trabajo, la universidad, un grupo de amigos)
+- ¿Qué podría ser el "mar Rojo" en la vida real? (el trabajo, la universidad, un grupo de amigos)
 - ¿Qué características suyas podrían usarse como excusa para no dejarlos cruzar tranquilos? (género, sexo, edad, orientación sexual, religión o creencias)
-- ¿Quién podría ser el «pececito rojo»?
-- ¿Cuál sería la mejor forma de defender que todos tengan derecho a cruzar el «mar Rojo»?
+- ¿Quién podría ser el "pececito rojo"?
+- ¿Cuál sería la mejor forma de defender que todos tengan derecho a cruzar el "mar Rojo"?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - En Burundi hay tres idiomas oficiales (kirundi, inglés y francés), y mucha gente habla francés como segunda lengua: por eso el juego tiene nombre francés, *Petit poisson rouge*.
 - Elegí condiciones neutras (ropa, mes de nacimiento): nunca algo que deje expuesto a alguien por su cuerpo, su familia o su situación.
 - Para seguir: si el grupo se queda con ganas de cambiar algo, la AMGS tiene una guía de incidencia para armar una campaña (enlace en la ficha).
 
 ## Texto original completo de la actividad
 
-Actividad «Petit poisson rouge (Little red fish in French)» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Petit poisson rouge (Little red fish in French)" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 • Experience how unfair it can be to be excluded (discriminated against) for something out of discrimination. ~Y your control. • Find a creative way to showcase your strengths and reach your goal despite facing A large space (indoors or outdoors) where participants can run/move around easily. L“ =) x 20 minutes Minimum 8, maximum 30. In Burundi, where elementary school children often play this game there are 3 official languages: Kirundi, English, and French. Many people in Burundi speak French as a second language. Feeling inspired to make a change? Create your own advocacy campaign! WAGGGS has launched an advocacy toolkit, which can be used as a guide to start your own advocacy campaign so you can make a positive change on the issues you care about. Read or download it here: https://goo.g|/NmymWp WHAT HAPPENS Choose (or encourage the group to choose) a participant who will be the little red fish. The playing area should be a big area known as the Red Sea. The little red fish will be one side, facing the other participants who will be the fishes. The fishes should stand on the opposite side of the playing area, side-by-side. The goal is for the fishes to reach the designated end line behind the little red fish. The game starts when the other fishes ask the little red fish if they may cross the Red Sea, saying: ‘little red fish, could we please cross the Red Sea?’ The little red fish responds with a statement that only allows certain participants to cross. For example, the little red fish could say: ‘Yes. But only if... ..you are wearing the colour. ..you were born in the month of ____ ..you have your ears pierced.” ..you can speak more than 1 language.” Once they finish their statement, the little red fish can move freely in the entire playing area. The participants for whom the statement is true can cross the Red Sea in peace, without being tagged. All other participants must try to reach the other side of the Red Sea without being tagged by the little red fish. Any participants tagged by the little red fish join the Red Fish team and help to tag other participants in the following rounds. The last person who is not tagged is the winner. Lead a discussion with participants about the game. Some possible questions are: Did you manage to cross the Red Sea? How or why/why not? How did you feel about the game? Can you relate this game to a situation in real life? For older ages, you can go deeper with the questions. For example: What could be the “Red Sea’ in real life? (work, university, group of friends) Which of your characteristics could be used as a reason to prevent you from crossing the “Red Sea’ freely? (Gender, sex, age, sexual orientation, religion or belief) Who could be the “red fish”? What would be the best way to advocate for everyone to have the right to cross the “Red Sea’?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Petit poisson rouge (Little red fish in French)». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Petit poisson rouge (Little red fish in French)". London: WAGGGS.

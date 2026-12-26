@@ -9,11 +9,11 @@ summary: "Cuento, juegos y un librito para pensar cómo vivimos los cambios."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Ce qui change autour de moi» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Ce qui change autour de moi\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-castores.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Salud"
 age: "5-7 años"
@@ -22,7 +22,7 @@ age_group:
   - "manada"
 momento: "día"
 materials:
-  - "Un cuento sobre un cambio en la vida de un chico (Les Scouts usa «Les lunettes», de su «Légende des Baladins») e imágenes para ordenar"
+  - "Un cuento sobre un cambio en la vida de un chico (Les Scouts usa \"Les lunettes\", de su \"Légende des Baladins\") e imágenes para ordenar"
   - "Dibujos de anteojos para colorear"
   - "Tarjetas de emociones"
   - "Sillas"
@@ -55,7 +55,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/967-ce_qui_change_autour_moi"
-    caption: "Ficha original: «Ce qui change autour de moi» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Ce qui change autour de moi\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -136,7 +136,7 @@ Según el ánimo de la Colonia o la actividad que prefieras, elegí una de estas
 ## Desarrollo
 
 ### 1. Los anteojos (10 min)
-Leé o contá el cuento «Los anteojos» (en el original, la historia 19 de la «Légende des Baladins» de Les Scouts, con imágenes en un anexo; pueden usar cualquier cuento infantil sobre un cambio que no se elige). Sirve para hablar del cambio: un castor vive muchos cambios, pero no siempre puede hacer algo sobre ellos.
+Leé o contá el cuento "Los anteojos" (en el original, la historia 19 de la "Légende des Baladins" de Les Scouts, con imágenes en un anexo; pueden usar cualquier cuento infantil sobre un cambio que no se elige). Sirve para hablar del cambio: un castor vive muchos cambios, pero no siempre puede hacer algo sobre ellos.
 
 En el cuento, Gribou tiene que empezar a usar anteojos. Al principio no quiere, porque son feos, incómodos y tiene miedo de que sus amigos no lo reconozcan y no quieran jugar más con él. Busca entonces cómo esconder su cambio: se disfraza, y sus amigos de verdad no lo reconocen… Por suerte, al final lo reconocen y les encantan sus anteojos nuevos: ¡quisieran tener unos iguales!
 
@@ -153,15 +153,15 @@ En el cuento, Gribou tiene que empezar a usar anteojos. Al principio no quiere, 
 - **Mis propios anteojos:** cada castor decora unos anteojos de papel pensando antes qué superpoder le darían y qué podrían cambiar en su vida de todos los días.
 
 ### 3. Las sillas musicales y sus variantes (30 min)
-**La silla musical clásica.** Uno maneja la música. Las sillas van en ronda, respaldo contra respaldo, con lugar para circular y sentarse cómodos, y siempre una silla menos que jugadores (9 sillas para 10, por ejemplo). Arrancan todos parados, sin música. Cuando suena, caminan alrededor de las sillas; cuando se corta, se sientan lo más rápido posible. El que queda parado sale del juego y se saca una silla. Se sigue hasta la «final», con dos jugadores y una silla: gana el que se sienta cuando para la música.
+**La silla musical clásica.** Uno maneja la música. Las sillas van en ronda, respaldo contra respaldo, con lugar para circular y sentarse cómodos, y siempre una silla menos que jugadores (9 sillas para 10, por ejemplo). Arrancan todos parados, sin música. Cuando suena, caminan alrededor de las sillas; cuando se corta, se sientan lo más rápido posible. El que queda parado sale del juego y se saca una silla. Se sigue hasta la "final", con dos jugadores y una silla: gana el que se sienta cuando para la música.
 
-**Variante 1: la bomba escondida.** Tantas sillas como jugadores. Todos son aventureros y caminan alrededor de las sillas. Antes, pegá con cinta debajo de una silla un papel que diga «La bomba escondida» o el dibujo de una bomba. Cuando para la música, todos buscan silla: pierde la vuelta el que encuentra la bomba debajo de su asiento. Antes de seguir, todos cierran los ojos y cambiás la bomba de silla.
+**Variante 1: la bomba escondida.** Tantas sillas como jugadores. Todos son aventureros y caminan alrededor de las sillas. Antes, pegá con cinta debajo de una silla un papel que diga "La bomba escondida" o el dibujo de una bomba. Cuando para la música, todos buscan silla: pierde la vuelta el que encuentra la bomba debajo de su asiento. Antes de seguir, todos cierran los ojos y cambiás la bomba de silla.
 
 **Variante 2: sin eliminación.** Como la clásica, pero cuando para la música todos tienen que estar sentados: a medida que se sacan sillas, se sientan en las rodillas de sus compañeros, porque acá lo que cuenta es colaborar. Corten antes de que se vuelva peligroso: evaluá vos el momento o fijen un máximo de chicos por silla (7, por ejemplo).
 
 Pueden usar otro juego como punto de partida: lo importante es ir cambiándole las reglas varias veces.
 
-**Mostranos tu mejor sonrisa (20 min).** Es la puesta en común de los juegos. Distribuí por el lugar tarjetas de emociones (Les Scouts usa sus «Cartes Émotions»; sirven caritas o fotos que muestren alegría, enojo, miedo, tristeza, sorpresa…). El dirigente dice una frase y cada uno se ubica junto a la imagen que mejor expresa lo que siente:
+**Mostranos tu mejor sonrisa (20 min).** Es la puesta en común de los juegos. Distribuí por el lugar tarjetas de emociones (Les Scouts usa sus "Cartes Émotions"; sirven caritas o fotos que muestren alegría, enojo, miedo, tristeza, sorpresa…). El dirigente dice una frase y cada uno se ubica junto a la imagen que mejor expresa lo que siente:
 - Durante los juegos me sentí…
 - Con las reglas nuevas me sentí…
 - Me sentí … de cambiar todo el tiempo.
@@ -206,9 +206,9 @@ En la variante sin eliminación de las sillas musicales, corten el juego antes d
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Ce qui change autour de moi»
+### Baladins: "Ce qui change autour de moi"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/967-ce_qui_change_autour_moi>
 
@@ -266,7 +266,7 @@ Les chaises doivent être installées en rond, dossier contre dossier. Veille à
 
 À chaque début de séquence, les joueurs sont debout autour des chaises, musique éteinte. Lorsque le meneur de jeu lance la musique, les baladins doivent se mettre en marche et tourner autour des chaises. Lorsque la musique s’arrête, les joueurs doivent s’assoir au plus vite. Le joueur restant debout est éliminé du jeu et une chaise est retirée du cercle.
 
-La partie continue, ainsi de suite jusqu’à ce qu’il ne reste plus que deux participants. C’est la « finale » : il ne reste plus qu’une chaise en jeu. Le joueur qui arrive à s’assoir sur la chaise à la fin de la musique remporte la partie et le jeu des chaises musicales est terminé.
+La partie continue, ainsi de suite jusqu’à ce qu’il ne reste plus que deux participants. C’est la "finale" : il ne reste plus qu’une chaise en jeu. Le joueur qui arrive à s’assoir sur la chaise à la fin de la musique remporte la partie et le jeu des chaises musicales est terminé.
 
 Variante 1 : la bombe cachée
 
@@ -353,7 +353,7 @@ Après, demande-leur d’expliquer leur choix à la ribambelle, pose-leur une s�
 - De quoi colorier
 - Chaises
 - Baffle
-- Feuille « Bombe »
+- Feuille "Bombe"
 - Feuilles blanches (cartonnées c’est mieux) + colle + de quoi dessiner et colorier et le matériel en fonction de votre projet d’écriture (annexe)
 - But :
 - Réfléchir individuellement à son rapport au changement

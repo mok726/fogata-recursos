@@ -9,9 +9,9 @@ summary: "Talleres de manualidades por interés para hacer regalos o preparar un
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Festival de manualidades», área Creatividad, p. 53. Idea original: Lidia Rodríguez, REME Panamá; Isabel Ottada, REME Uruguay; Comisión de Programa, México; y Equipo REME Guatemala. Redacción: Carolina Carrasco y Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Festival de manualidades\", área Creatividad, p. 53. Idea original: Lidia Rodríguez, REME Panamá; Isabel Ottada, REME Uruguay; Comisión de Programa, México; y Equipo REME Guatemala. Redacción: Carolina Carrasco y Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "trabajo-manual"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -130,9 +130,9 @@ Antes de una ocasión especial (Día de la Madre o del Padre, una visita a un ho
 - **En la reunión anterior,** cuando la Manada decidió hacer la actividad, cada uno elige una manualidad. Podés sugerir las de los anexos (abajo). Ayudalos a armar la lista de materiales que tienen que traer.
 - Anotá qué eligió cada uno, repartí entre los dirigentes quién acompaña cada manualidad y **practicalas antes**. Prepará copias de las instrucciones y algunos materiales de repuesto por si alguien se olvida.
 - Opciones de los anexos técnicos:
-  - **Artesanía con desechos:** animales de corcho (rinoceronte, avestruz, gato, mariposa) y una cabeza de vaca con un envase de cartón que «da» hilo.
+  - **Artesanía con desechos:** animales de corcho (rinoceronte, avestruz, gato, mariposa) y una cabeza de vaca con un envase de cartón que "da" hilo.
   - **Creaciones naturales:** muñecos de chala de choclo, animales de hojas, dibujos con semillas y un molino de caña y paja.
-  - **Manualidades con papel:** individuales, cuentas de papel para collares, molinete, mariposa de viento, rompecabezas y «la metamorfosis» (figura que cambia de cabeza, torso y piernas).
+  - **Manualidades con papel:** individuales, cuentas de papel para collares, molinete, mariposa de viento, rompecabezas y "la metamorfosis" (figura que cambia de cabeza, torso y piernas).
   - **Manualidades de tela y lana:** muñeco de trapo, remeras pintadas, conejo y oruga de pompones, muñeco de lana.
   - **Manos creativas:** globos divertidos, móviles, cuentas de fideos y un calidoscopio.
 
@@ -140,8 +140,8 @@ Antes de una ocasión especial (Día de la Madre o del Padre, una visita a un ho
 1. Reforzá la motivación y explicá cómo se va a trabajar.
 2. Se arman los grupos, idealmente según la manualidad elegida, cada uno con un dirigente.
 3. Cada uno recibe ayuda personal y la copia de las instrucciones. Conviene que entienda bien los pasos antes de empezar.
-4. Al terminar, la Manada se junta y cada uno muestra su «creación». Surgen comentarios espontáneos: es una primera evaluación.
-5. **Durante la semana,** los «artistas» entregan sus obras. Si van a una institución, los dirigentes organizan la entrega.
+4. Al terminar, la Manada se junta y cada uno muestra su "creación". Surgen comentarios espontáneos: es una primera evaluación.
+5. **Durante la semana,** los "artistas" entregan sus obras. Si van a una institución, los dirigentes organizan la entrega.
 
 ## Cierre
 En la reunión siguiente, con más calma, compartan cómo reaccionaron quienes recibieron los regalos y pediles que opinen sobre su propio trabajo.
@@ -155,11 +155,11 @@ En la reunión siguiente, con más calma, compartan cómo reaccionaron quienes r
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Festival de manualidades». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Festival de manualidades". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Festival de manualidades» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Festival de manualidades" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **FESTIVAL DE MANUALIDADES**
 
@@ -290,7 +290,7 @@ fig. 5
 
 alas
 
-2. Cortar de la cartulina la cola y las alas. Puede seguirse el modelo de la fig. 5, para luego agregarlas al «cuerpo» en el lugar que corresponda (fig. 6).
+2. Cortar de la cartulina la cola y las alas. Puede seguirse el modelo de la fig. 5, para luego agregarlas al "cuerpo" en el lugar que corresponda (fig. 6).
 
 3. Para formar las patas: cortar dos rodajas no muy finas del segundo corcho y enterrar en un extremo de cada una de ellas un palito o un alambre no muy delgado (fig. 7). fig. 7 a
 
@@ -466,7 +466,7 @@ hojas de maíz tiras de lana cinta de tela de color rojo 1 rodaja delgada de cor
 
 2 varillas de madera tijeras de punta redondeada hilo pegamento
 
-Instrucciones 1. Para formar el cuerpo, seguir las instrucciones 1, 2 y 3 de «La Segadora». 3. Cortar las hojas del cuerpo que corresponden a las piernas en dos partes iguales. Ajustar cada una de las pantorrillas con cinta de tela (fig. 7).
+Instrucciones 1. Para formar el cuerpo, seguir las instrucciones 1, 2 y 3 de "La Segadora". 3. Cortar las hojas del cuerpo que corresponden a las piernas en dos partes iguales. Ajustar cada una de las pantorrillas con cinta de tela (fig. 7).
 
 2. Luego de haber puesto los brazos entre las hojas, entrecruzar una hoja de maíz sobre el pecho, apretar la cintura y anudarla en la espalda (fig. 6).
 
@@ -704,7 +704,7 @@ fig. 22
 
 Recomendaciones •
 
-Con esta misma técnica pueden hacerse muchas otras figuras de viento, sólo se necesita dejar «volar» la imaginación.
+Con esta misma técnica pueden hacerse muchas otras figuras de viento, sólo se necesita dejar "volar" la imaginación.
 
 •
 

@@ -3,14 +3,14 @@ title: "Rosco Típico"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/rosco-tipico/"
-description: "Los protagonistas arman un «pasapalabra» de 25 palabras típicas de su país de origen o del país donde viven, una por letra, con su definición, y lo juegan con la Comunidad marcando los aciertos en verde y los errores en rojo."
+description: "Los protagonistas arman un \"pasapalabra\" de 25 palabras típicas de su país de origen o del país donde viven, una por letra, con su definición, y lo juegan con la Comunidad marcando los aciertos en verde y los errores en rojo."
 summary: "Crear y jugar un pasapalabra de palabras típicas de un país."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Rosco típico»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Rosco típico\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -131,25 +131,25 @@ rama_rovers:
 
 ## Desarrollo
 1. En equipos, elijan 25 palabras típicas, una por letra: comidas, objetos, expresiones, lugares, costumbres. Si hay compañeros de distintos países, mezclen.
-2. Escriban la definición de cada una: «Con la A: bebida caliente que se toma en mate…».
+2. Escriban la definición de cada una: "Con la A: bebida caliente que se toma en mate…".
 3. Dibujen el rosco en una cartulina (o en una presentación).
-4. Un equipo hace de animador y lee las definiciones; el otro responde. Si no sabe, dice «¡pasapalabra!» y pasa a la siguiente letra. Acierto: verde. Error: rojo.
+4. Un equipo hace de animador y lee las definiciones; el otro responde. Si no sabe, dice "¡pasapalabra!" y pasa a la siguiente letra. Acierto: verde. Error: rojo.
 
 ## Cierre
 ¿Qué palabras no conocían?, ¿cuáles se dicen distinto en otros países? Una variante con comidas típicas es la ficha [Rosco Culinario](/activities/rosco-culinario/).
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Culturales», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Culturales", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Rosco típico». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Rosco típico". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Rosco típico» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Rosco típico" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ROSCO B TÍPICO
 

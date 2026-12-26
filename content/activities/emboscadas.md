@@ -75,8 +75,8 @@ references:
     year: 1944
     series: "Internet Archive, 2015.206592"
     url: "https://archive.org/details/in.ernet.dli.2015.206592"
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Emboscada (o La Diligencia)» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"Emboscada (o La Diligencia)\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 

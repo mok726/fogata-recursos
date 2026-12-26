@@ -5,7 +5,7 @@ duration: "105 min"
 duration_detail: "1 hora y 45 minutos: 75 minutos de juego y 30 de debate"
 layout: "layouts/activity.njk"
 permalink: "/activities/en-busca-del-desarrollo/"
-description: "Un juego de tablero con reglas desiguales a propósito: el equipo amarillo (el «Norte») avanza casi siempre y los demás (el «Sur») casi nunca. Al final, la patrulla debate si el reparto se parece a la realidad."
+description: "Un juego de tablero con reglas desiguales a propósito: el equipo amarillo (el \"Norte\") avanza casi siempre y los demás (el \"Sur\") casi nunca. Al final, la patrulla debate si el reparto se parece a la realidad."
 summary: "Un juego de tablero injusto para entender las diferencias entre países ricos y pobres."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -32,7 +32,7 @@ materials:
   - Cuatro fichas: una amarilla, una blanca y dos de otros colores
   - Un dado
   - Las tarjetas de las casillas especiales
-  - 70 porotos, garbanzos o fideos secos como «recursos»
+  - "70 porotos, garbanzos o fideos secos como \"recursos\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -164,7 +164,7 @@ Dibujá un recorrido de 54 casillas numeradas (salida en la 1, meta en la 54). M
 - Los pagos se hacen siempre. Si un equipo no tiene porotos, se los pide prestados al que más tiene y le devuelve **el doble** en cuanto pueda.
 - Las reglas solo se cambian si están todos de acuerdo o si una tarjeta lo dice.
 
-Antes de empezar, leé en voz alta: *«En este juego las reglas no son iguales para todos. Puede parecer injusto, pero no las inventamos: las copiamos de la realidad. Acá el azar decide con qué ficha juega cada uno; en la vida real lo deciden la historia, la geografía, la economía y la cultura.»*
+Antes de empezar, leé en voz alta: *"En este juego las reglas no son iguales para todos. Puede parecer injusto, pero no las inventamos: las copiamos de la realidad. Acá el azar decide con qué ficha juega cada uno; en la vida real lo deciden la historia, la geografía, la economía y la cultura."*
 
 ## Tarjetas (resumen)
 | Casilla | Amarillo | Resto de los equipos |
@@ -191,7 +191,7 @@ Antes de empezar, leé en voz alta: *«En este juego las reglas no son iguales p
 
 El texto completo de cada tarjeta está en el original, más abajo.
 
-> **Nota para el educador:** en la casilla 49 el amarillo puede cambiar las reglas a su favor. Si propone reglas más justas, decile que «políticamente» le costaría mucho, porque perdería sus privilegios y sus votantes.
+> **Nota para el educador:** en la casilla 49 el amarillo puede cambiar las reglas a su favor. Si propone reglas más justas, decile que "políticamente" le costaría mucho, porque perdería sus privilegios y sus votantes.
 
 ## Debate
 Al terminar, leé las tarjetas de las casillas donde no cayó nadie. Después: ¿cómo se sintió cada equipo? ¿Pasa esto en la realidad? ¿Qué países representa cada color? ¿Quién gana con este modelo? ¿Cómo afectan al Norte los problemas del Sur? ¿Y a tu vida diaria? ¿Qué podés hacer para que sea más justo? ¿Y dónde ubicarían a la Argentina en este tablero?

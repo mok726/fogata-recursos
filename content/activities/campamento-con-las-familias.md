@@ -9,9 +9,9 @@ summary: "Las familias se suman al campamento para vivirlo junto a sus hijos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Campamento padres-hijos», área Afectividad, p. 135. Idea original: Grupo Scout Rucamanqui, Chile; Ángel Vásquez, México; Marcelo Lamas, Brasil, y Equipo REME Argentina"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Campamento padres-hijos\", área Afectividad, p. 135. Idea original: Grupo Scout Rucamanqui, Chile; Ángel Vásquez, México; Marcelo Lamas, Brasil, y Equipo REME Argentina"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "vida-en-la-naturaleza"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -147,22 +147,22 @@ Sabemos cuánto puede marcar la vida en la naturaleza. Las tareas cotidianas hac
    - una celebración religiosa,
    - equipos mixtos para un juego de pistas,
    - mirar las estrellas.
-4. **Lo que no es:** que los padres formen patrullas para «jugar a los scouts», una charla sobre la relación padres e hijos, o que las patrullas monten una reunión «ideal» para mostrar. Se trata de un ambiente flexible y alegre donde pasen cosas: ni tan estructurado que impida lo natural, ni tan improvisado que el desorden lo arruine.
+4. **Lo que no es:** que los padres formen patrullas para "jugar a los scouts", una charla sobre la relación padres e hijos, o que las patrullas monten una reunión "ideal" para mostrar. Se trata de un ambiente flexible y alegre donde pasen cosas: ni tan estructurado que impida lo natural, ni tan improvisado que el desorden lo arruine.
 
 ## Cierre
 Si sale bien, puede ser una actividad fija: cada año, en la misma fecha, adultos y jóvenes se encuentran para conversar, jugar y crecer juntos.
 
 ## Notas para el educador
-- No todos los chicos tienen una familia que pueda venir, o tienen otras configuraciones familiares. Invitá a «la familia» en sentido amplio (abuelos, tíos, un adulto referente) y cuidá que nadie quede solo: los dirigentes acompañan a quien no tenga visita.
+- No todos los chicos tienen una familia que pueda venir, o tienen otras configuraciones familiares. Invitá a "la familia" en sentido amplio (abuelos, tíos, un adulto referente) y cuidá que nadie quede solo: los dirigentes acompañan a quien no tenga visita.
 - Revisá las normas de tu asociación sobre adultos que pernoctan en campamentos con menores.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Campamento padres-hijos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Campamento padres-hijos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Campamento padres-hijos» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Campamento padres-hijos" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CAMPAMENTO PADRES-HIJOS**
 

@@ -5,7 +5,7 @@ duration: "30 minutos (y una semana de práctica)"
 layout: "layouts/activity.njk"
 permalink: "/activities/tarjetas-de-frases-positivas/"
 description: "Los protagonistas escriben frases positivas sobre sí mismos en tarjetas, las ponen donde las vean todos los días y, una semana después, conversan sobre cómo les hizo sentir leerlas."
-summary: "«Soy valiente», «soy buena compañera»: frases para leer todos los días."
+summary: "\"Soy valiente\", \"soy buena compañera\": frases para leer todos los días."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -164,11 +164,11 @@ Cada protagonista escribe frases positivas sobre sí mismo en tarjetas y las pon
 ## Desarrollo
 1. Repartí tarjetas o cartulina y marcadores.
 2. Explicá qué son las frases positivas (afirmaciones) y cómo pueden influir en la autoestima y la confianza.
-3. Cada uno escribe frases sobre sí mismo. Por ejemplo: «Soy valiente», «Soy amable», «Me quieren».
+3. Cada uno escribe frases sobre sí mismo. Por ejemplo: "Soy valiente", "Soy amable", "Me quieren".
 4. Animalos a escribirlas con sus propias palabras, de forma creativa y auténtica.
 5. Pediles que las pongan en un lugar donde las vean todos los días, como la pared del cuarto o el escritorio.
 6. Recordales leerlas en voz alta todos los días.
-7. **Para 15 años en adelante:** que cada uno piense una inseguridad y escriba lo contrario como afirmación (por ejemplo, «Tengo confianza y hablo bien en público») y la repase todos los días. Explicá que todos tenemos inseguridades y que replantearlas puede hacerlas más manejables.
+7. **Para 15 años en adelante:** que cada uno piense una inseguridad y escriba lo contrario como afirmación (por ejemplo, "Tengo confianza y hablo bien en público") y la repase todos los días. Explicá que todos tenemos inseguridades y que replantearlas puede hacerlas más manejables.
 
 ## Cierre
 *Una semana después.*

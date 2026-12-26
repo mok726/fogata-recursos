@@ -8,7 +8,7 @@ summary: "Aprender qué información podemos compartir en internet y cuál es me
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Compartirla o no?» (p. 90-91)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Compartirla o no?\" (p. 90-91)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -133,7 +133,7 @@ Hay muchas cosas que nos describen y le dicen a otro quiénes somos. A casi todo
 
 ## Desarrollo
 1. **La lista.** Entre todos, piensen qué información es personal y anótenla en el papel grande. La información personal forma nuestra identidad: nombre, cara, edad, familia, color favorito, dirección, escuela, hobbies, creencias, equipo de fútbol, actor favorito, grupo scout, el camino que hacemos para volver a casa, juego en línea favorito, teléfono, dónde trabajan nuestros padres, contraseña, cuánto ganan…
-2. **¿Está bien compartir todo?** Explicá que parte de esa información sirve para identificarnos personalmente: eso es la **información privada**, lo que es sólo nuestro y no compartimos con mucha gente (la escuela, el grupo scout, el camino a casa, el teléfono, la contraseña, el trabajo de los padres, el sueldo). ¿Cómo darse cuenta? Con una pregunta simple: **«¿Hay muchas otras personas que podrían dar la misma información que yo?»**. ¿Hay mucha gente que vive en tu misma calle y número, en tu mismo departamento? No. ¿Hay muchos chicos que aman a Elsa de *Frozen*? Sí. Puedo hablar de la Reina de las Nieves en internet; mi dirección, mejor no.
+2. **¿Está bien compartir todo?** Explicá que parte de esa información sirve para identificarnos personalmente: eso es la **información privada**, lo que es sólo nuestro y no compartimos con mucha gente (la escuela, el grupo scout, el camino a casa, el teléfono, la contraseña, el trabajo de los padres, el sueldo). ¿Cómo darse cuenta? Con una pregunta simple: **"¿Hay muchas otras personas que podrían dar la misma información que yo?"**. ¿Hay mucha gente que vive en tu misma calle y número, en tu mismo departamento? No. ¿Hay muchos chicos que aman a Elsa de *Frozen*? Sí. Puedo hablar de la Reina de las Nieves en internet; mi dirección, mejor no.
 3. **El juego.**
    1. El grupo se para en fila.
    2. Con la soga o la tiza marcás una línea recta a lo largo de la fila.
@@ -146,16 +146,16 @@ Hay muchas cosas que nos describen y le dicen a otro quiénes somos. A casi todo
    - Para mayores de 13 que usan redes: compartir intereses nos hace sentir parte de una comunidad. Pero ¿qué diferencia a la comunidad de una red social de los grupos donde compartimos en la vida real, como el grupo scout? ¿Qué cosas compartidas en redes se pueden usar en nuestra contra?
 
 ## Cierre
-- **Pensá dos veces antes de tocar «publicar».** Lo que publicás se puede usar en tu contra: avisarle al mundo que te vas de vacaciones o publicar tu dirección le da la oportunidad a un ladrón. Evitá publicar dónde va a ser una fiesta o un evento, y tu número de teléfono.
+- **Pensá dos veces antes de tocar "publicar".** Lo que publicás se puede usar en tu contra: avisarle al mundo que te vas de vacaciones o publicar tu dirección le da la oportunidad a un ladrón. Evitá publicar dónde va a ser una fiesta o un evento, y tu número de teléfono.
 - Compartir información privada en internet significa que cualquiera la puede ver, sobre todo si es público. Hay personas que quieren aprovecharse, como estafadores o adultos que buscan engañar a chicos (*grooming*): cuidá tu privacidad.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Compartirla o no?», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Compartirla o no?", traducida al rioplatense y adaptada.
 - Con los más chicos, armá equipos pequeños para que la charla sea más fácil.
 - Para seguir, hacé [¿Quién Es?](/activities/quien-esta-detras-de-la-pantalla/), que muestra quién puede esconderse detrás de una pantalla.
-- El original sugiere dos videos en inglés: «Private and Personal Information» y «Think before you share» de UNICEF.
+- El original sugiere dos videos en inglés: "Private and Personal Information" y "Think before you share" de UNICEF.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Compartirla o no?».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Compartirla o no?".

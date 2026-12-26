@@ -8,9 +8,9 @@ summary: "Funciones de marionetas sobre los derechos del niño, hechas por la Co
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Marionetas para todos», área Sociabilidad, p. 77. Idea original: Luis Felipe Fantini, Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Marionetas para todos\", área Sociabilidad, p. 77. Idea original: Luis Felipe Fantini, Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "teatro"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -150,16 +150,16 @@ Después de la función, una charla libre con los chicos para escuchar qué les 
 
 ## Notas para el educador
 - El original usa la Declaración de 1959 (diez principios). Hoy rige la **Convención sobre los Derechos del Niño** (1989), con jerarquía constitucional en la Argentina; UNICEF tiene versiones para chicos.
-- Para el guion sirve también el anexo «Nociones básicas de dramaturgia» de la ficha [Agua de Vida](/activities/agua-de-vida/).
+- Para el guion sirve también el anexo "Nociones básicas de dramaturgia" de la ficha [Agua de Vida](/activities/agua-de-vida/).
 - Funciones en instituciones: con autorización y respetando sus normas de cuidado de los chicos.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Marionetas para todos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Marionetas para todos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Marionetas para todos» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Marionetas para todos" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **MARIONETAS PARA TODOS**
 
@@ -350,7 +350,7 @@ ANEXO TÉCNICO
 
 Introducción
 
-Como toda representación artística, los títeres necesitan un espacio especial: un escenario, por ello es necesario construir un «teatro» donde sean representadas las historias sin que pueda verse a los manipuladores o el trabajo que se desarrolla tras bambalinas.
+Como toda representación artística, los títeres necesitan un espacio especial: un escenario, por ello es necesario construir un "teatro" donde sean representadas las historias sin que pueda verse a los manipuladores o el trabajo que se desarrolla tras bambalinas.
 
 Los teatros más recomendables para este tipo de casos son los de sobremesa pues, además de disponer de un escenario bastante amplio con espacio para bastidores y decorados, pueden colocarse sobre cualquier mesa rectangular a la que se sostienen con sencillas prensas de tornillo o gatos.
 

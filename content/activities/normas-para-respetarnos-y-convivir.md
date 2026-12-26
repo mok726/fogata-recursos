@@ -8,7 +8,7 @@ summary: "Crear por consenso normas de convivencia que beneficien a todos."
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 54, «Normas para respetar y convivir en el centro escolar»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 54, \"Normas para respetar y convivir en el centro escolar\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -68,7 +68,7 @@ license:
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Normas para respetar y convivir en el centro escolar», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en B. Derbaix, École Citoyenne (2018); sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Normas para respetar y convivir en el centro escolar\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en B. Derbaix, École Citoyenne (2018); sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -139,7 +139,7 @@ Terminen reflexionando sobre en qué se parecen y en qué se diferencian las nor
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria», 2019, p. 54):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria", 2019, p. 54):**
 
 **Normas para respetar y convivir en el centro escolar**
 

@@ -6,13 +6,13 @@ duration_detail: "Motivación 20 min, información 60 a 90 min (según la cantid
 layout: "layouts/activity.njk"
 permalink: "/activities/celebracion-y-reflexion/"
 description: "En el cierre del programa, los protagonistas se escriben agradecimientos, presentan los proyectos que prepararon, reflexionan en parejas sobre cómo cambiaron como integrantes de un equipo, proponen cómo seguir y reciben su certificado de participación."
-summary: "Sexta y última sesión de la unidad de liderazgo del Cuerpo de Paz: «¡Te valoramos!» (hojas de agradecimientos que circulan entre grupos), presentaciones de los proyectos de «Nuestro Proyecto» con devoluciones, «Yo como integrante de un equipo» en parejas, «Nuestro próximo paso» y «Cómo cambié», con entrega de certificados."
+summary: "Sexta y última sesión de la unidad de liderazgo del Cuerpo de Paz: \"¡Te valoramos!\" (hojas de agradecimientos que circulan entre grupos), presentaciones de los proyectos de \"Nuestro Proyecto\" con devoluciones, \"Yo como integrante de un equipo\" en parejas, \"Nuestro próximo paso\" y \"Cómo cambié\", con entrega de certificados."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 4, Session 6: Celebration and Reflection»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 4, Session 6: Celebration and Reflection\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,7 +34,7 @@ momento: "día o noche"
 materials:
   - "Lapiceras o lápices, fibras o crayones"
   - "Papel de papelógrafo"
-  - "Papelógrafo «Ser integrante de un equipo»"
+  - "Papelógrafo \"Ser integrante de un equipo\""
   - "Hoja 1: Te valoramos… (una por protagonista)"
   - "Hoja 2: Certificado de participación (uno por protagonista, completo y firmado)"
   - "Opcional: fruta o algo para compartir"
@@ -155,7 +155,7 @@ Celebrar y reflexionar sobre las habilidades aprendidas construye fortalezas del
 - Después de varias presentaciones cortas, cada protagonista reflexiona sobre el programa y sobre el proyecto de su equipo, e identifica al menos tres habilidades para la vida que mejoró y que probablemente use en el futuro.
 
 ## Preparación
-1. Prepará el papelógrafo «Ser integrante de un equipo» y la Hoja 1 (ver abajo).
+1. Prepará el papelógrafo "Ser integrante de un equipo" y la Hoja 1 (ver abajo).
 2. Adaptá y copiá el certificado de participación para cada protagonista. Completalos con sus nombres y firmalos. Pensá cómo hacer que se vean lindos.
 3. Pensá algunas cosas que aprendiste vos del grupo durante el programa, para compartirlas en el cierre.
 4. Si es posible, sumá comida para festejar: servir fruta o algo para picar durante la evaluación, mientras comparten lo que aprendieron, es una forma de honrar sus logros. Según el lugar, podés pedir que cada uno traiga algo, si puede.
@@ -163,53 +163,53 @@ Celebrar y reflexionar sobre las habilidades aprendidas construye fortalezas del
 ## Desarrollo
 ### 1. Motivación: ¡Te valoramos! (20 minutos)
 Los protagonistas destacan lo que sus compañeros aportaron al programa.
-1. Armá grupos de cuatro o cinco y dale a cada uno una Hoja 1 y lapiceras o fibras: «Terminamos una larga serie de encuentros que duró varias semanas. En ese tiempo aprendieron mucho de mí, pero también aprendieron mucho unos de otros. Cuando trabajaban en grupos y equipos, aprendían de sus amigos cosas que yo no les podría haber enseñado. Quiero darles la oportunidad de pensar cómo sus compañeros los ayudaron a aprender y crecer. Empiecen escribiendo su nombre en el recuadro de arriba de su hoja».
-2. Juntá las hojas de un grupo y dáselas a otro: «Repártanse las hojas entre los integrantes del grupo. Piensen en la persona cuya hoja tienen. ¿Qué valoran de lo que aportó o de cómo participó en los encuentros? Puede ser algo que dijo y los hizo pensar, su sentido del humor, su capacidad de tener ideas nuevas, una cualidad de liderazgo o una habilidad para comunicarse. Piensen algo positivo y sincero que puedan decir de esa persona y escriban una frase corta o unas palabras de agradecimiento. Pueden firmar o dejarlo anónimo. Cuando terminen, cambien la hoja con alguien de su grupo y escriban otro agradecimiento. Sigan hasta escribir en todas las hojas que tiene su grupo».
+1. Armá grupos de cuatro o cinco y dale a cada uno una Hoja 1 y lapiceras o fibras: "Terminamos una larga serie de encuentros que duró varias semanas. En ese tiempo aprendieron mucho de mí, pero también aprendieron mucho unos de otros. Cuando trabajaban en grupos y equipos, aprendían de sus amigos cosas que yo no les podría haber enseñado. Quiero darles la oportunidad de pensar cómo sus compañeros los ayudaron a aprender y crecer. Empiecen escribiendo su nombre en el recuadro de arriba de su hoja".
+2. Juntá las hojas de un grupo y dáselas a otro: "Repártanse las hojas entre los integrantes del grupo. Piensen en la persona cuya hoja tienen. ¿Qué valoran de lo que aportó o de cómo participó en los encuentros? Puede ser algo que dijo y los hizo pensar, su sentido del humor, su capacidad de tener ideas nuevas, una cualidad de liderazgo o una habilidad para comunicarse. Piensen algo positivo y sincero que puedan decir de esa persona y escriban una frase corta o unas palabras de agradecimiento. Pueden firmar o dejarlo anónimo. Cuando terminen, cambien la hoja con alguien de su grupo y escriban otro agradecimiento. Sigan hasta escribir en todas las hojas que tiene su grupo".
 3. Recordales que los agradecimientos tienen que ser sinceros: está bien si no se les ocurre algo para cada persona. Pero vos asegurate de escribir un agradecimiento para cada uno, para que todos reciban algo positivo. Cuando un grupo termine, pasale las hojas a otro grupo y repitan. Se puede repetir las veces que haga falta, pero con más de cuatro grupos puede llevar demasiado tiempo: alcanza con que cada uno reciba de 8 a 12 comentarios. Con pocos protagonistas (dos grupos), devolvé las hojas a su grupo original para que se escriban entre ellos.
 4. Juntá las hojas y guardalas: las vas a devolver al final de la sesión.
-5. Cerrá: «Seguramente cada uno puede identificar cosas que aprendió y formas en que creció y cambió en este programa. La mirada de otras personas puede darnos ideas nuevas sobre nosotros mismos y mostrarnos cualidades que no sabíamos que teníamos. Voy a guardar su hoja hasta el final, cuando van a poder mirarla y pensar en ella».
+5. Cerrá: "Seguramente cada uno puede identificar cosas que aprendió y formas en que creció y cambió en este programa. La mirada de otras personas puede darnos ideas nuevas sobre nosotros mismos y mostrarnos cualidades que no sabíamos que teníamos. Voy a guardar su hoja hasta el final, cuando van a poder mirarla y pensar en ella".
 
 ### 2. Información: Presentaciones de los proyectos (60 a 90 minutos)
 Los protagonistas comparten las presentaciones que prepararon en la sesión anterior.
-1. «La última vez trabajaron en grupos chicos para preparar una presentación de 10 minutos sobre uno de los temas que estudiamos en estos encuentros. Llegó el momento de que cada grupo comparta su tema, nos cuente por qué es importante y nos dé consejos para usarlo en el futuro».
+1. "La última vez trabajaron en grupos chicos para preparar una presentación de 10 minutos sobre uno de los temas que estudiamos en estos encuentros. Llegó el momento de que cada grupo comparta su tema, nos cuente por qué es importante y nos dé consejos para usarlo en el futuro".
 2. Dale 10 minutos a cada grupo y despedí cada presentación con un buen aplauso. Después tomá de tres a cinco minutos para que el grupo reflexione y reciba una devolución:
    - Al grupo que presentó: ¿Qué es lo que más les gustó de su presentación? ¿Por qué creen que este tema es importante para los jóvenes?
    - A todos: ¿Qué les gustó de esta presentación? ¿Qué les ayudó a recordar? ¿Por qué creen que este tema es importante para los jóvenes?
 3. Repetí hasta que presenten todos los grupos.
-4. «Acuérdense de que empezaron este proyecto en el último encuentro no solo para repasar las habilidades que aprendimos, sino también para practicar los pasos del ciclo del proyecto. ¿Los repetimos todos juntos? Identificar, planificar, hacer, revisar y celebrar».
-5. Cerrá: «No solo fueron presentaciones muy buenas: fueron un gran repaso de todo lo que aprendimos juntos. Espero que todos se sientan orgullosos y entusiasmados con su trabajo, porque no solo trabajaron bien juntos, sino que también le dieron un repaso importante al resto del grupo».
+4. "Acuérdense de que empezaron este proyecto en el último encuentro no solo para repasar las habilidades que aprendimos, sino también para practicar los pasos del ciclo del proyecto. ¿Los repetimos todos juntos? Identificar, planificar, hacer, revisar y celebrar".
+5. Cerrá: "No solo fueron presentaciones muy buenas: fueron un gran repaso de todo lo que aprendimos juntos. Espero que todos se sientan orgullosos y entusiasmados con su trabajo, porque no solo trabajaron bien juntos, sino que también le dieron un repaso importante al resto del grupo".
 
 > **Nota para el educador:** la duración de esta parte depende de la cantidad de grupos. Con más de cuatro, podés pedir presentaciones más cortas (de 7 u 8 minutos), pero avisalo en la sesión anterior, mientras planifican.
 
 ### 3. Práctica: Yo como integrante de un equipo (10 minutos)
 Los protagonistas usan sus habilidades para relacionarse con otros y evaluar qué tan efectivo fue su trabajo en equipo en el proyecto.
-1. Que cada uno elija una pareja con la que se sienta cómodo para hablar: «Es importante que evalúen cómo se desempeñaron como integrantes de su equipo. Piensen cómo crecieron y cambiaron en su capacidad de trabajar bien en grupo. Piensen un momento cómo era para ustedes estar en un grupo antes de empezar este programa, y qué hacen ahora, después de aprender algunas cosas y de practicar más ser parte de un equipo».
-2. Dejá un minuto de silencio. Señalá el papelógrafo «Ser integrante de un equipo»: «Cuéntenle a su pareja durante unos minutos cómo es su experiencia como integrante de un equipo que aprendió a hacer cosas nuevas. Usen las frases del papelógrafo para arrancar».
+1. Que cada uno elija una pareja con la que se sienta cómodo para hablar: "Es importante que evalúen cómo se desempeñaron como integrantes de su equipo. Piensen cómo crecieron y cambiaron en su capacidad de trabajar bien en grupo. Piensen un momento cómo era para ustedes estar en un grupo antes de empezar este programa, y qué hacen ahora, después de aprender algunas cosas y de practicar más ser parte de un equipo".
+2. Dejá un minuto de silencio. Señalá el papelógrafo "Ser integrante de un equipo": "Cuéntenle a su pareja durante unos minutos cómo es su experiencia como integrante de un equipo que aprendió a hacer cosas nuevas. Usen las frases del papelógrafo para arrancar".
 3. A los tres minutos, que hable la otra persona durante los tres minutos siguientes, si todavía no empezó.
 4. Al terminar, invitá a quien quiera a compartir un ejemplo de cómo cambió y creció como integrante de un equipo.
-5. Cerrá: «Es muy emocionante escuchar cómo cambiaron y crecieron como integrantes de un equipo. ¡Veo que todos van a ser más efectivos, sean el líder de un equipo o un integrante más!».
+5. Cerrá: "Es muy emocionante escuchar cómo cambiaron y crecieron como integrantes de un equipo. ¡Veo que todos van a ser más efectivos, sean el líder de un equipo o un integrante más!".
 
 ### 4. Aplicación: Nuestro próximo paso (10 minutos)
 Los protagonistas comparten ideas sobre qué les gustaría hacer como grupo al terminar el programa.
-1. En ronda, para que sea más fácil conversar: «Este es el último encuentro que teníamos planificado en esta serie sobre habilidades para la vida y liderazgo. Me pregunto si tienen ideas sobre qué les gustaría hacer o que pase en las próximas semanas y meses. Quizás pensaron en un proyecto que les gustaría hacer juntos, o hay algo más que les gustaría aprender. Quizás les gustaría enseñarles las habilidades que aprendieron a otros jóvenes de nuestra comunidad. Quiero escuchar sus ideas».
+1. En ronda, para que sea más fácil conversar: "Este es el último encuentro que teníamos planificado en esta serie sobre habilidades para la vida y liderazgo. Me pregunto si tienen ideas sobre qué les gustaría hacer o que pase en las próximas semanas y meses. Quizás pensaron en un proyecto que les gustaría hacer juntos, o hay algo más que les gustaría aprender. Quizás les gustaría enseñarles las habilidades que aprendieron a otros jóvenes de nuestra comunidad. Quiero escuchar sus ideas".
 2. Anotá las ideas en un papelógrafo en blanco. Tratá de que las ideas salgan primero de ellos. Animalos a usar las estrategias de pensamiento creativo que aprendieron para ampliar las ideas que surjan. Si podés dar otro curso sobre otro tema, contalo cuando sea oportuno.
 3. Si el grupo llega a poder decidir qué hacer, usá los niveles de acuerdo de [Colaboración](/activities/colaboracion/) para medir el apoyo del grupo. Sé realista sobre tus compromisos y cuánto podés ayudar según tu situación.
-4. Cerrá: «¡Muchas gracias por compartir sus ideas! Hay pensamientos muy buenos acá y tengo ganas de dar el próximo paso con ustedes».
+4. Cerrá: "¡Muchas gracias por compartir sus ideas! Hay pensamientos muy buenos acá y tengo ganas de dar el próximo paso con ustedes".
 
 ## Cierre
 ### Evaluación: Cómo cambié (10 minutos)
 Los protagonistas piensan sus próximos pasos personales al terminar el programa.
-1. Devolvé a cada uno su hoja de agradecimientos: «Además de sus presentaciones geniales de hoy, ya pensaron en su crecimiento como integrantes de un grupo. Ahora quiero que piensen cómo cambiaron personalmente desde el primer encuentro. Acá está su hoja de agradecimientos de la actividad del principio, con lo que pensaron y observaron sus compañeros, amigos y equipos durante estos encuentros. Tómense un momento para leerla».
+1. Devolvé a cada uno su hoja de agradecimientos: "Además de sus presentaciones geniales de hoy, ya pensaron en su crecimiento como integrantes de un grupo. Ahora quiero que piensen cómo cambiaron personalmente desde el primer encuentro. Acá está su hoja de agradecimientos de la actividad del principio, con lo que pensaron y observaron sus compañeros, amigos y equipos durante estos encuentros. Tómense un momento para leerla".
 2. Después de unos momentos, con una pausa entre cada consigna:
-   - «Rodeen con un círculo algo que los haga sentir felices u orgullosos».
-   - «Pongan una estrella al lado de algo que alguien escribió y que los sorprende».
-   - «Escriban tres o cuatro habilidades que aprendieron o mejoraron en cualquiera de los encuentros y que probablemente usen en el futuro».
+   - "Rodeen con un círculo algo que los haga sentir felices u orgullosos".
+   - "Pongan una estrella al lado de algo que alguien escribió y que los sorprende".
+   - "Escriban tres o cuatro habilidades que aprendieron o mejoraron en cualquiera de los encuentros y que probablemente usen en el futuro".
 3. Que cada uno le cuente a una pareja las dos cosas que marcó y por qué. También pueden hablar de las habilidades que esperan usar.
 4. A los 5 a 7 minutos, invitá a quien quiera a compartir algo de su hoja. También pueden compartir pensamientos, comentarios o agradecimientos sobre todo el programa.
-5. Cerrá contando algunas cosas que aprendiste del grupo: «Fue un placer trabajar y aprender con ustedes desde el principio de este programa. Yo también aprendí de ustedes. Espero que hayan aprendido muchas formas útiles de comunicarse, resolver problemas y trabajar en equipo que los ayuden a seguir entrando en el mundo adulto. ¡Y espero que sigan aprendiendo sobre ustedes mismos mucho después de que termine este programa!».
+5. Cerrá contando algunas cosas que aprendiste del grupo: "Fue un placer trabajar y aprender con ustedes desde el principio de este programa. Yo también aprendí de ustedes. Espero que hayan aprendido muchas formas útiles de comunicarse, resolver problemas y trabajar en equipo que los ayuden a seguir entrando en el mundo adulto. ¡Y espero que sigan aprendiendo sobre ustedes mismos mucho después de que termine este programa!".
 6. Agradecé y felicitá a cada uno mientras le entregás su certificado.
 
-Las presentaciones, «Yo como integrante de un equipo» y los pasos 2 y 3 de «Cómo cambié» evalúan el objetivo.
+Las presentaciones, "Yo como integrante de un equipo" y los pasos 2 y 3 de "Cómo cambié" evalúan el objetivo.
 
 ### Papelógrafo: Ser integrante de un equipo
 - Antes de este programa, cuando estaba en un grupo o un equipo, solía…
@@ -223,7 +223,7 @@ Arriba, un recuadro con el nombre: **Te valoramos, ____________, porque…** y e
 **Certificado de participación.** Se certifica que **(nombre)** participó del programa de habilidades para la vida y liderazgo de **(tu grupo u organización)**. A los ___ días del mes de ______. Firma: educador o educadora.
 
 ## Notas para el educador
-- En el original, el certificado es del «Programa de Habilidades para la Vida y Liderazgo del Cuerpo de Paz». Acá se dejó en blanco el nombre del grupo u organización que lo dicta; no uses el nombre ni el logo del Cuerpo de Paz si no sos parte de él.
+- En el original, el certificado es del "Programa de Habilidades para la Vida y Liderazgo del Cuerpo de Paz". Acá se dejó en blanco el nombre del grupo u organización que lo dicta; no uses el nombre ni el logo del Cuerpo de Paz si no sos parte de él.
 - En el movimiento scout, esta sesión se puede unir a una ceremonia o a un fogón de cierre de ciclo del grupo, y el certificado puede reemplazarse por un reconocimiento propio de la rama.
 
 ## Texto original completo de la actividad

@@ -178,7 +178,7 @@ Identificá los cinco océanos principales y los mares en un mapa del mundo.
 ## Cierre
 - ¿Cuáles son los cinco océanos principales?
 - ¿Qué mar está más cerca de donde vivís?
-- ¿Qué compromiso adquieres para aprender más sobre los océanos?
+- ¿Qué compromiso asumís para aprender más sobre los océanos?
 
 ---
 ## Texto original completo de la actividad

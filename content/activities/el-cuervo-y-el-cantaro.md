@@ -8,9 +8,9 @@ summary: "Ver con un experimento cómo los pasos chiquitos, como ahorrar de a po
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Experimenting with saving»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Experimenting with saving\""
 original: false
-Origin: "CFPB - Building Blocks «Experimenting with saving»"
+Origin: "CFPB - Building Blocks \"Experimenting with saving\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,14 +53,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/experimenting-with-saving/"
-  caption: "«Experimenting with saving», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Experimenting with saving\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_experimenting-with-saving_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Experimenting with saving»"
+- title: "Building Blocks Teacher Guide: \"Experimenting with saving\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -129,7 +129,7 @@ Guardar plata para el futuro o para una meta se llama **ahorrar**. Ahorrar de a 
 - Juntá una piedrita para cada chico.
 
 ## Desarrollo
-1. **Introducción.** Preguntá qué creen que quiere decir «ahorrar». Explicá que es guardar algo, como plata, para usarlo más adelante, y que conviene acostumbrarse a ahorrar para poder tener lo que queremos y necesitamos. Palabras clave: meta, plata, ahorrar, gastar.
+1. **Introducción.** Preguntá qué creen que quiere decir "ahorrar". Explicá que es guardar algo, como plata, para usarlo más adelante, y que conviene acostumbrarse a ahorrar para poder tener lo que queremos y necesitamos. Palabras clave: meta, plata, ahorrar, gastar.
 2. **La fábula.** Contá que van a escuchar una fábula, un cuento corto que deja una enseñanza, sobre cómo una acción chiquita hace una gran diferencia si se repite muchas veces. Leela:
 
 > **El cuervo y el cántaro** (fábula de Esopo)
@@ -139,7 +139,7 @@ Guardar plata para el futuro o para una meta se llama **ahorrar**. Ahorrar de a 
 > Entonces se le ocurrió una idea. Juntó piedritas y las fue echando en el cántaro, una por una. Con cada piedrita el agua subía un poco más, hasta que por fin llegó tan arriba que pudo tomar.
 
 3. Preguntá cómo lo ayudó al cuervo echar una piedrita por vez.
-4. **El experimento.** Mostrá el recipiente con agua hasta la mitad y preguntá: ¿cómo podemos hacer que el agua llegue hasta arriba sin inclinar el recipiente ni agregar agua? Cuando alguien diga que se puede meter algo adentro, mostrá las piedras y echá una. Preguntá: «¿Qué pasó?». Asegurate de que vean que el nivel del agua subió.
+4. **El experimento.** Mostrá el recipiente con agua hasta la mitad y preguntá: ¿cómo podemos hacer que el agua llegue hasta arriba sin inclinar el recipiente ni agregar agua? Cuando alguien diga que se puede meter algo adentro, mostrá las piedras y echá una. Preguntá: "¿Qué pasó?". Asegurate de que vean que el nivel del agua subió.
 5. Junten todos alrededor del recipiente y que los voluntarios vayan echando sus piedras. Pediles que expliquen qué pasa. Contales que esto se llama **desplazamiento**: cuando un objeto entra al agua, la empuja y la corre de lugar.
 
 ## Cierre
@@ -236,6 +236,6 @@ Taking small steps — like saving small amounts of money — can help you reach
 Experimenting with saving
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Experimenting with saving»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/experimenting-with-saving/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Experimenting with saving"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/experimenting-with-saving/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

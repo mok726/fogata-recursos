@@ -163,7 +163,7 @@ Un clásico de los campamentos. Cada patrulla recibe los mismos ingredientes, o 
 - Todos en la patrulla tienen una tarea.
 
 ### Variante: Tema obligatorio
-Por ejemplo: «plato de nuestra región», «sin carne» o «con lo que sobró de ayer».
+Por ejemplo: "plato de nuestra región", "sin carne" o "con lo que sobró de ayer".
 
 ### Variante: Jurado de familias
 En un día de visita, las familias son el jurado.

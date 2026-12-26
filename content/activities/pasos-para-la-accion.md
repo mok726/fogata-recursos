@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 10 min, información 30 min, práctica 30 min, aplicación 30 min, evaluación 20 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/pasos-para-la-accion/"
-description: "Los protagonistas comparan dos mapas de ruta, dibujan el mapa de su propio viaje hacia una meta con obstáculos y ayudas, completan la «diana» de una meta de cuatro meses y de un año, y la pasan a un plan de acción que prueban con sus compañeros."
-summary: "Tercera sesión de la unidad de metas del Cuerpo de Paz: «Un mapa mejor», «De acá hasta allá» (mapa personal con desafíos y ayudas), «Mi diana» de corto y largo plazo (qué sé, qué sé hacer, qué aprender, qué practicar, quién ayuda), «Mi plan de acción» en rondas de intercambio y un rap de cierre de la unidad."
+description: "Los protagonistas comparan dos mapas de ruta, dibujan el mapa de su propio viaje hacia una meta con obstáculos y ayudas, completan la \"diana\" de una meta de cuatro meses y de un año, y la pasan a un plan de acción que prueban con sus compañeros."
+summary: "Tercera sesión de la unidad de metas del Cuerpo de Paz: \"Un mapa mejor\", \"De acá hasta allá\" (mapa personal con desafíos y ayudas), \"Mi diana\" de corto y largo plazo (qué sé, qué sé hacer, qué aprender, qué practicar, quién ayuda), \"Mi plan de acción\" en rondas de intercambio y un rap de cierre de la unidad."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 3, Session 3: Steps for Action»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 3, Session 3: Steps for Action\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,9 +34,9 @@ momento: "día o noche"
 materials:
   - "Papel de papelógrafo, fibras o crayones"
   - "Hojas y lapiceras o lápices"
-  - "Papelógrafos «Mapa de ruta 1» y «Mapa de ruta 2»"
-  - "Papelógrafo «Mi sueño» (de «Ponerse Metas: lo Básico»)"
-  - "Papelógrafo «Pasos para resolver problemas» (de «Resolver Problemas»)"
+  - "Papelógrafos \"Mapa de ruta 1\" y \"Mapa de ruta 2\""
+  - "Papelógrafo \"Mi sueño\" (de \"Ponerse Metas: lo Básico\")"
+  - "Papelógrafo \"Pasos para resolver problemas\" (de \"Resolver Problemas\")"
   - "Hoja 1: Mi diana (dos por protagonista)"
   - "Hoja 2: Mi plan de acción (una por protagonista)"
 tools: []
@@ -151,91 +151,91 @@ image_prompt: "A teenager drawing a colorful hand-made road map on a large sheet
 # Pasos para la Acción
 
 ## Resumen
-Armar y usar pasos para la acción para alcanzar una meta es una fortaleza en el desarrollo de los jóvenes. Quienes saben planificar y tomar decisiones tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta tercera sesión de la unidad «Metas», que sigue a [Metas SMART](/activities/metas-smart/), los protagonistas descubren con dos mapas por qué un plan necesita detalle, dibujan el mapa de su viaje hacia una meta, identifican qué ya tienen y qué les falta para lograr una meta de cuatro meses y otra de un año, y lo convierten en un plan de acción.
+Armar y usar pasos para la acción para alcanzar una meta es una fortaleza en el desarrollo de los jóvenes. Quienes saben planificar y tomar decisiones tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta tercera sesión de la unidad "Metas", que sigue a [Metas SMART](/activities/metas-smart/), los protagonistas descubren con dos mapas por qué un plan necesita detalle, dibujan el mapa de su viaje hacia una meta, identifican qué ya tienen y qué les falta para lograr una meta de cuatro meses y otra de un año, y lo convierten en un plan de acción.
 
 ## Objetivos
 - Con una pareja, cada protagonista define al menos una meta de corto plazo y una de largo plazo relacionadas con sus sueños, y conversa sobre las ventajas y desventajas de ponerse metas en la vida.
 - En forma individual, cada protagonista usa una plantilla para armar un plan de acción que describe (a) sus metas, (b) las fortalezas que tiene para lograrlas, (c) las que necesita, (d) cómo las va a conseguir y (e) cómo va a medir si alcanzó cada meta.
 
 ## Preparación
-1. Prepará los papelógrafos «Mapa de ruta 1» (poco detalle) y «Mapa de ruta 2» (mucho detalle; podés agregar tanto como quieras). Ver abajo.
-2. Tené a mano el papelógrafo «Mi sueño» de [Ponerse Metas: lo Básico](/activities/metas-lo-basico/) y el de los pasos de [Resolver Problemas](/activities/resolver-problemas/).
+1. Prepará los papelógrafos "Mapa de ruta 1" (poco detalle) y "Mapa de ruta 2" (mucho detalle; podés agregar tanto como quieras). Ver abajo.
+2. Tené a mano el papelógrafo "Mi sueño" de [Ponerse Metas: lo Básico](/activities/metas-lo-basico/) y el de los pasos de [Resolver Problemas](/activities/resolver-problemas/).
 3. Copiá dos Hojas 1 y una Hoja 2 por protagonista.
 
 ## Desarrollo
 ### 1. Motivación: Un mapa mejor (10 minutos)
 Los protagonistas descubren la importancia de que un plan de acción tenga cierto nivel de detalle.
-1. Colgá los dos mapas, que muestran dos versiones de lo mismo: «Acá tengo dos dibujos que muestran básicamente lo mismo. ¿Qué notan en cada uno? ¿Qué diferencias y parecidos ven?» (Son dos versiones del mismo mapa; uno tiene más detalle; uno da más información). «Si tuvieran que viajar hasta este destino, ¿qué mapa preferirían y por qué?» (El 2, porque da mejores indicaciones; el 2, porque muestra dónde hay peligro; el 2, porque no tendría tantas dudas; el 2, porque podría planificar mejor).
+1. Colgá los dos mapas, que muestran dos versiones de lo mismo: "Acá tengo dos dibujos que muestran básicamente lo mismo. ¿Qué notan en cada uno? ¿Qué diferencias y parecidos ven?" (Son dos versiones del mismo mapa; uno tiene más detalle; uno da más información). "Si tuvieran que viajar hasta este destino, ¿qué mapa preferirían y por qué?" (El 2, porque da mejores indicaciones; el 2, porque muestra dónde hay peligro; el 2, porque no tendría tantas dudas; el 2, porque podría planificar mejor).
 2. Profundizá con algunas de estas preguntas:
    - ¿Qué mapa les daría más confianza?
    - ¿Cuál los ayudaría a planificar mejor?
    - ¿Cuál los ayudaría a decidir qué provisiones necesitan (comida, ropa, remedios, combustible, etc.) y cuánto podrían costar?
    - ¿Cuándo podría convenir el mapa 1? (Para hacer un cálculo muy aproximado de costos y provisiones; para planear rápido varias rutas posibles sin preocuparse todavía por los detalles).
-3. Cerrá: «Tener cierto detalle en un mapa ayuda a ver el panorama completo. Pueden empezar a entender qué hace falta para llegar al destino, y planificar, juntar provisiones, ahorrar, buscar quién los ayude, etcétera. Hoy vamos a aplicar estas ideas a nosotros mismos, armando un plan de acción para lograr algunas de nuestras metas personales».
+3. Cerrá: "Tener cierto detalle en un mapa ayuda a ver el panorama completo. Pueden empezar a entender qué hace falta para llegar al destino, y planificar, juntar provisiones, ahorrar, buscar quién los ayude, etcétera. Hoy vamos a aplicar estas ideas a nosotros mismos, armando un plan de acción para lograr algunas de nuestras metas personales".
 
 ### 2. Información: De acá hasta allá (30 minutos)
 Los protagonistas hacen un primer plan de acción para lograr una meta de largo plazo.
-1. Repartí papel de papelógrafo y fibras o crayones. Que cada uno haga un «mapa» para lograr una parte de su sueño: «En las sesiones anteriores identificaron varias cosas que les gustaría tener en el futuro. Por ahora, elijan solo una que realmente quieran. Puede ser algo intelectual, emocional, social, físico o espiritual, pero que los haría muy felices y que se imaginen logrando en uno o dos años». Si hace falta, mostrá el papelógrafo «Mi sueño».
-2. «Imaginen que se van de viaje para lograr eso que eligieron, que va a estar en el destino final. ¿Cómo sería su mapa? En un borde de la hoja escriban una palabra o dibujen un símbolo que represente eso que quieren lograr. En el borde opuesto escriban "Hoy". Después piensen en todo lo que tendría que pasar para "viajar" hasta su meta. ¿Cuáles serían los desafíos? (Por ejemplo, no tener el estudio, no tener el apoyo de los padres, no tener plata). ¿Cómo podrían mostrarlos en el mapa? ¿Como ríos, pasos de montaña difíciles o caminos peligrosos? Piensen también qué haría más fácil el viaje (por ejemplo, tener conocimientos, saber tomar decisiones, amigos que ayuden). ¿Cómo mostrarían lo que los puede ayudar? ¿Como carteles, compañeros de viaje o un puente sobre un río? Hagan un mapa parecido al "Mapa de ruta 2", con sus propios obstáculos y su propio camino. Lo más importante es mostrar los desafíos y las oportunidades para llegar a la meta».
-3. A los 10 minutos, señalá el papelógrafo de los pasos para resolver problemas: «Estos son los pasos que vimos en una sesión anterior para encontrar las soluciones mejores y más creativas. Ahora los pueden usar para dibujar el mapa; los pasos 1, 2 y 3 van a ser los más útiles. Por ejemplo, traten de adivinar o anticipar qué problemas podrían encontrar (paso 1) o a quién podrían sumar para que los ayude (paso 2) en el camino hacia su meta. Busquen la forma de mostrarlo en el mapa».
+1. Repartí papel de papelógrafo y fibras o crayones. Que cada uno haga un "mapa" para lograr una parte de su sueño: "En las sesiones anteriores identificaron varias cosas que les gustaría tener en el futuro. Por ahora, elijan solo una que realmente quieran. Puede ser algo intelectual, emocional, social, físico o espiritual, pero que los haría muy felices y que se imaginen logrando en uno o dos años". Si hace falta, mostrá el papelógrafo "Mi sueño".
+2. "Imaginen que se van de viaje para lograr eso que eligieron, que va a estar en el destino final. ¿Cómo sería su mapa? En un borde de la hoja escriban una palabra o dibujen un símbolo que represente eso que quieren lograr. En el borde opuesto escriban 'Hoy'. Después piensen en todo lo que tendría que pasar para 'viajar' hasta su meta. ¿Cuáles serían los desafíos? (Por ejemplo, no tener el estudio, no tener el apoyo de los padres, no tener plata). ¿Cómo podrían mostrarlos en el mapa? ¿Como ríos, pasos de montaña difíciles o caminos peligrosos? Piensen también qué haría más fácil el viaje (por ejemplo, tener conocimientos, saber tomar decisiones, amigos que ayuden). ¿Cómo mostrarían lo que los puede ayudar? ¿Como carteles, compañeros de viaje o un puente sobre un río? Hagan un mapa parecido al 'Mapa de ruta 2', con sus propios obstáculos y su propio camino. Lo más importante es mostrar los desafíos y las oportunidades para llegar a la meta".
+3. A los 10 minutos, señalá el papelógrafo de los pasos para resolver problemas: "Estos son los pasos que vimos en una sesión anterior para encontrar las soluciones mejores y más creativas. Ahora los pueden usar para dibujar el mapa; los pasos 1, 2 y 3 van a ser los más útiles. Por ejemplo, traten de adivinar o anticipar qué problemas podrían encontrar (paso 1) o a quién podrían sumar para que los ayude (paso 2) en el camino hacia su meta. Busquen la forma de mostrarlo en el mapa".
 4. Según el tamaño del grupo, que muestren sus mapas: con un grupo muy grande, tres o cuatro voluntarios; con 10 o menos, probablemente todos. Pero lo más importante es la conversación:
    - ¿Qué ventajas tiene tener un plan para el futuro? (Poder anticipar desafíos; tener cierto control; poder juntar recursos; conocer algunos de los pasos más chicos para llegar a la meta).
-   - ¿Qué limitaciones tiene? (Quedar «encerrado» en un camino fijo; estar menos abierto a posibilidades imprevistas). Prestá atención a las diferencias culturales, por ejemplo si en el grupo sienten que no tienen mucho control sobre su futuro.
+   - ¿Qué limitaciones tiene? (Quedar "encerrado" en un camino fijo; estar menos abierto a posibilidades imprevistas). Prestá atención a las diferencias culturales, por ejemplo si en el grupo sienten que no tienen mucho control sobre su futuro.
    - ¿Cuáles de los desafíos que van a enfrentar se parecen a los que podrían enfrentar otras personas?
    - ¿Cómo podrían usar los pasos para resolver problemas para superar desafíos y obstáculos?
-5. Cerrá: «Por supuesto, nadie sabe qué traerá el futuro ni qué desafíos van a enfrentar en realidad al tratar de llegar a su meta. Pero si lo pensaron de antemano, puede ser que estén más preparados cuando aparezca un contratiempo o un desafío».
+5. Cerrá: "Por supuesto, nadie sabe qué traerá el futuro ni qué desafíos van a enfrentar en realidad al tratar de llegar a su meta. Pero si lo pensaron de antemano, puede ser que estén más preparados cuando aparezca un contratiempo o un desafío".
 
 ### 3. Práctica: Mi diana (30 minutos)
 Los protagonistas escriben metas e identifican los conocimientos, las habilidades y el apoyo concretos que necesitan para una meta de corto plazo.
-1. «Hay varias cosas para tener en cuenta al armar un plan de acción. Aprendimos a escribir metas SMART: específicas, medibles, alcanzables, realistas y con plazo. Ese es el primer requisito. Además de una buena meta, es importante saber qué necesitan para el viaje y qué ya tienen».
-2. Repartí la Hoja 1 y que miren el mapa que hicieron: «Piensen en una meta concreta para los próximos cuatro meses: algo que de verdad quieran lograr pero que se pueda cumplir en poco tiempo. Puede ser entrar a un equipo deportivo, hacer o construir algo para su casa, o sacar una nota alta en una materia. Después piensen qué necesitarían para lograrla en cuatro meses y cómo aumentar las chances de llegar: qué pueden aprender, qué habilidades necesitan y quién los puede ayudar».
-3. Mostrá un ejemplo, dibujándolo en un papelógrafo o pizarrón si podés: «Por ejemplo, si tu meta es entrar al equipo de fútbol (escribila en el centro)…
+1. "Hay varias cosas para tener en cuenta al armar un plan de acción. Aprendimos a escribir metas SMART: específicas, medibles, alcanzables, realistas y con plazo. Ese es el primer requisito. Además de una buena meta, es importante saber qué necesitan para el viaje y qué ya tienen".
+2. Repartí la Hoja 1 y que miren el mapa que hicieron: "Piensen en una meta concreta para los próximos cuatro meses: algo que de verdad quieran lograr pero que se pueda cumplir en poco tiempo. Puede ser entrar a un equipo deportivo, hacer o construir algo para su casa, o sacar una nota alta en una materia. Después piensen qué necesitarían para lograrla en cuatro meses y cómo aumentar las chances de llegar: qué pueden aprender, qué habilidades necesitan y quién los puede ayudar".
+3. Mostrá un ejemplo, dibujándolo en un papelógrafo o pizarrón si podés: "Por ejemplo, si tu meta es entrar al equipo de fútbol (escribila en el centro)…
    - **Cosas que sé:** las reglas. **Habilidades que tengo:** sé manejar la pelota.
    - **Cosas para aprender:** las reglas del juego, los nombres de las jugadas o estrategias del equipo.
    - **Habilidades para practicar:** el manejo de la pelota, los pases, los tiros al arco.
-   - **Personas que me pueden ayudar:** el entrenador, mis amigos, mi tío que jugaba».
+   - **Personas que me pueden ayudar:** el entrenador, mis amigos, mi tío que jugaba".
 4. Sumá más ejemplos:
    - Para hacer o construir algo para tu casa: *aprender* a calcular los materiales y dónde conseguirlos; *practicar* el uso de herramientas y medir con precisión; *ayudan* mi papá, que es carpintero, y mi abuelo.
    - Para sacar una nota alta en una materia: *aprender* el uso correcto del pasado en un idioma extranjero o las tablas de multiplicar; *practicar* la conjugación de verbos o multiplicar en situaciones de todos los días; *ayudan* alguien que hable ese idioma y mi hermana mayor, que es buena en matemática.
-5. «Usen la Hoja 1 para pensar qué necesitan para lograr una meta de corto plazo. Marquen la casilla "En cuatro meses" cuando tengan la meta y complétenla lo mejor que puedan». Acompañá la elección: que sea algo que se pueda lograr en ese plazo (otros ejemplos: aprender una canción nueva para cantar, o a tocarla en un instrumento). Recorré el lugar dando ideas y haciendo preguntas sobre cada parte de la diana.
+5. "Usen la Hoja 1 para pensar qué necesitan para lograr una meta de corto plazo. Marquen la casilla 'En cuatro meses' cuando tengan la meta y complétenla lo mejor que puedan". Acompañá la elección: que sea algo que se pueda lograr en ese plazo (otros ejemplos: aprender una canción nueva para cantar, o a tocarla en un instrumento). Recorré el lugar dando ideas y haciendo preguntas sobre cada parte de la diana.
 6. A los 10 minutos, que algunos compartan su meta, qué van a aprender, qué van a practicar y quién los puede ayudar. Conversen:
    - ¿Qué parte de la diana les costó más completar? ¿Cuál fue la más fácil?
    - ¿Qué escribieron que no se les había ocurrido al principio?
    - ¿Qué escribieron que más los entusiasma para lograr su meta?
-7. Cerrá: «Lo que ya saben y lo que ya tienen son sus fortalezas y recursos. El mejor lugar para empezar a alcanzar una meta es conocer sus fortalezas. Una vez que las conocen, pueden ver qué más necesitan para tener éxito y quién los puede ayudar en el camino».
+7. Cerrá: "Lo que ya saben y lo que ya tienen son sus fortalezas y recursos. El mejor lugar para empezar a alcanzar una meta es conocer sus fortalezas. Una vez que las conocen, pueden ver qué más necesitan para tener éxito y quién los puede ayudar en el camino".
 
 ### 4. Aplicación: Mi diana (continuación) y Mi plan de acción (30 minutos)
 Los protagonistas escriben metas e identifican los conocimientos, las habilidades y el apoyo concretos que necesitan para una meta de largo plazo.
-1. «Ahora quiero que usen su capacidad de planificar de forma más amplia. Piensen en una meta que razonablemente podrían lograr en más o menos un año. No una de sus metas grandes de adultos, pero tampoco algo como la anterior, que se logra en un par de meses. Esta meta debería necesitar más planificación y trabajo constante».
-2. Repartí otra Hoja 1 (o que dibujen una diana en blanco) y que marquen «En el próximo año». Sugerí metas posibles: conseguir un trabajo pago, entrar a la universidad o a un instituto, ocupar un cargo de liderazgo en su comunidad o terminar un proyecto en un club o una organización social o de servicio. Que usen el mismo proceso. Si hace falta, usá el ejemplo de largo plazo de abajo.
-3. Que algunos voluntarios compartan su meta y lo que harán para lograrla. Preguntá: «Después de escuchar algunas metas, ¿qué ideas nuevas tienen para la suya? ¿Cuál creen que va a ser su fortaleza más importante (algo que saben o una habilidad que tienen)?».
-4. Repartí la Hoja 2: «Resuman el trabajo sobre su meta en un plan de acción. Es un documento al que pueden volver en el futuro para pensar si la meta sigue siendo importante, revisar cómo van y saber si la alcanzaron. Empiecen escribiendo la meta arriba y marquen las casillas para comprobar que sea SMART. Después pasen lo que pusieron en "Mi diana" a las partes "Mis fortalezas", "Lo que necesito" y "Personas que me pueden ayudar"». Mostrá el ejemplo de plan de acción de abajo.
-5. Después de unos momentos: «Para que el plan sea realmente útil, tienen que saber CÓMO van a conseguir lo que necesitan, y también cuándo lo lograron. En el casillero 5, "Pasos a dar", escriban ideas sobre cómo aprender lo que necesitan para saber y practicar las habilidades que les sirven. Y en "¿Llegué a mi meta?", completen la frase con una forma de medir su éxito».
-6. Dales un rato para escribir. Después, que todos se paren: «Quiero que prueben las ideas que escribieron. Lleven su hoja y caminen por el lugar sin mostrársela a nadie y sin hablar».
-7. Cuando se hayan mezclado: «¡Alto! Formen un grupo con una o dos personas que tengan cerca. Compartan una necesidad (casillero 4) y un paso que darían (casillero 5) para cubrirla. Que todos hablen en los próximos dos o tres minutos».
-8. A los tres minutos, que anoten las ideas nuevas que les dieron sus compañeros. Que vuelvan a mezclarse en silencio: «¡Alto! Busquen a alguien cerca con quien no hayan hablado. Esta vez compartan otra necesidad y pidan ideas sobre pasos para cubrirla. Igual que antes, dejen que su compañero también comparta».
-9. A los tres minutos, que anoten las ideas y se mezclen otra vez: «¡Alto! Busquen a alguien con quien todavía no se hayan juntado. Esta vez hablen de cómo van a saber que tuvieron éxito (casillero 7). Escuchen las ideas de su compañero y anótenlas en su plan».
+1. "Ahora quiero que usen su capacidad de planificar de forma más amplia. Piensen en una meta que razonablemente podrían lograr en más o menos un año. No una de sus metas grandes de adultos, pero tampoco algo como la anterior, que se logra en un par de meses. Esta meta debería necesitar más planificación y trabajo constante".
+2. Repartí otra Hoja 1 (o que dibujen una diana en blanco) y que marquen "En el próximo año". Sugerí metas posibles: conseguir un trabajo pago, entrar a la universidad o a un instituto, ocupar un cargo de liderazgo en su comunidad o terminar un proyecto en un club o una organización social o de servicio. Que usen el mismo proceso. Si hace falta, usá el ejemplo de largo plazo de abajo.
+3. Que algunos voluntarios compartan su meta y lo que harán para lograrla. Preguntá: "Después de escuchar algunas metas, ¿qué ideas nuevas tienen para la suya? ¿Cuál creen que va a ser su fortaleza más importante (algo que saben o una habilidad que tienen)?".
+4. Repartí la Hoja 2: "Resuman el trabajo sobre su meta en un plan de acción. Es un documento al que pueden volver en el futuro para pensar si la meta sigue siendo importante, revisar cómo van y saber si la alcanzaron. Empiecen escribiendo la meta arriba y marquen las casillas para comprobar que sea SMART. Después pasen lo que pusieron en 'Mi diana' a las partes 'Mis fortalezas', 'Lo que necesito' y 'Personas que me pueden ayudar'". Mostrá el ejemplo de plan de acción de abajo.
+5. Después de unos momentos: "Para que el plan sea realmente útil, tienen que saber CÓMO van a conseguir lo que necesitan, y también cuándo lo lograron. En el casillero 5, 'Pasos a dar', escriban ideas sobre cómo aprender lo que necesitan para saber y practicar las habilidades que les sirven. Y en '¿Llegué a mi meta?', completen la frase con una forma de medir su éxito".
+6. Dales un rato para escribir. Después, que todos se paren: "Quiero que prueben las ideas que escribieron. Lleven su hoja y caminen por el lugar sin mostrársela a nadie y sin hablar".
+7. Cuando se hayan mezclado: "¡Alto! Formen un grupo con una o dos personas que tengan cerca. Compartan una necesidad (casillero 4) y un paso que darían (casillero 5) para cubrirla. Que todos hablen en los próximos dos o tres minutos".
+8. A los tres minutos, que anoten las ideas nuevas que les dieron sus compañeros. Que vuelvan a mezclarse en silencio: "¡Alto! Busquen a alguien cerca con quien no hayan hablado. Esta vez compartan otra necesidad y pidan ideas sobre pasos para cubrirla. Igual que antes, dejen que su compañero también comparta".
+9. A los tres minutos, que anoten las ideas y se mezclen otra vez: "¡Alto! Busquen a alguien con quien todavía no se hayan juntado. Esta vez hablen de cómo van a saber que tuvieron éxito (casillero 7). Escuchen las ideas de su compañero y anótenlas en su plan".
 10. Que se sienten y conversen:
     - Con todo lo que hacen hoy y todo lo que lograron antes, ¿qué los hizo tener éxito? ¿Qué les permitió mantenerse fuertes?
     - ¿Con qué fortalezas o estrategias pueden contar en el futuro?
     - ¿Qué les da más esperanza de poder llegar a su meta?
     - ¿De qué formas van a saber que lograron su meta?
-11. Cerrá: «Algunas metas, de corto o de largo plazo, pueden parecer difíciles. Pero si nos enfocamos en unos pocos cambios concretos, como qué aprender o quién nos puede ayudar, podemos avanzar. Anotar todo esto en un plan de acción nos da un recordatorio práctico de qué queríamos lograr y cómo llegar».
+11. Cerrá: "Algunas metas, de corto o de largo plazo, pueden parecer difíciles. Pero si nos enfocamos en unos pocos cambios concretos, como qué aprender o quién nos puede ayudar, podemos avanzar. Anotar todo esto en un plan de acción nos da un recordatorio práctico de qué queríamos lograr y cómo llegar".
 
 > **Nota para el educador:** estas preguntas buscan una mirada desde las fortalezas, que reconoce las habilidades y los recursos (propios y del entorno) que los protagonistas ya usaron. Señalarlos ahora refuerza estrategias de resiliencia y productividad que quizás no saben que ya están usando.
 
 ## Cierre
 ### Evaluación: ¡Rapeala! (20 minutos)
 Los protagonistas resumen lo que aprendieron sobre ponerse metas y planificar la acción.
-1. Armá grupos de cuatro a seis y recordá lo aprendido en la unidad: «Aprendimos lo básico de ponerse metas empezando por un sueño. También aprendimos formas concretas de cumplir metas haciéndolas SMART. Y aprendimos a usar un plan de acción para asegurarnos de conseguir los conocimientos y las habilidades que necesitamos en el viaje. En su grupo, conversen sobre todo esto. Después, escriban juntos un rap que resuma lo importante. Que todos participen, escribiendo o actuando. Si prefieren, pueden escribir otro tipo de canción, hacer una dramatización corta o leer una poesía propia».
+1. Armá grupos de cuatro a seis y recordá lo aprendido en la unidad: "Aprendimos lo básico de ponerse metas empezando por un sueño. También aprendimos formas concretas de cumplir metas haciéndolas SMART. Y aprendimos a usar un plan de acción para asegurarnos de conseguir los conocimientos y las habilidades que necesitamos en el viaje. En su grupo, conversen sobre todo esto. Después, escriban juntos un rap que resuma lo importante. Que todos participen, escribiendo o actuando. Si prefieren, pueden escribir otro tipo de canción, hacer una dramatización corta o leer una poesía propia".
 2. Dales unos 10 minutos para escribir y ensayar, y dos minutos por grupo para presentar. ¡Aplauso entusiasta después de cada uno!
-3. Cerrá: «Sus raps muestran que dominan los conceptos importantes para escribir y usar metas. Todo empieza por conocer la meta y definirla con claridad. Una forma es asegurarse de que sea SMART: específica, medible, alcanzable, realista y con plazo. Después es importante ver qué recursos tienen y cuáles necesitan para empezar el viaje. Si definen cómo van a conseguir esos recursos y una forma de medir su éxito, van a tener un plan de acción, su propio mapa de ruta, que los guíe hasta la meta».
+3. Cerrá: "Sus raps muestran que dominan los conceptos importantes para escribir y usar metas. Todo empieza por conocer la meta y definirla con claridad. Una forma es asegurarse de que sea SMART: específica, medible, alcanzable, realista y con plazo. Después es importante ver qué recursos tienen y cuáles necesitan para empezar el viaje. Si definen cómo van a conseguir esos recursos y una forma de medir su éxito, van a tener un plan de acción, su propio mapa de ruta, que los guíe hasta la meta".
 
-«De acá hasta allá» y la diana de corto y largo plazo evalúan el primer objetivo; el plan de acción y las rondas de intercambio, el segundo. «¡Rapeala!» evalúa los objetivos de las tres primeras sesiones de la unidad.
+"De acá hasta allá" y la diana de corto y largo plazo evalúan el primer objetivo; el plan de acción y las rondas de intercambio, el segundo. "¡Rapeala!" evalúa los objetivos de las tres primeras sesiones de la unidad.
 
 ### Papelógrafos: Mapas de ruta
-- **Mapa de ruta 1:** solo dos puntos unidos por una línea: «Mi casa» y «La gran ciudad».
-- **Mapa de ruta 2:** el mismo viaje de «Mi casa» a «La gran ciudad», pero con detalles: Curva Movida, Laguna del Problema, Balsa Fantasiosa, Sierras del Misterio, Puente con Peaje, Rulo de Cuatro Kilómetros y Río Correntoso.
+- **Mapa de ruta 1:** solo dos puntos unidos por una línea: "Mi casa" y "La gran ciudad".
+- **Mapa de ruta 2:** el mismo viaje de "Mi casa" a "La gran ciudad", pero con detalles: Curva Movida, Laguna del Problema, Balsa Fantasiosa, Sierras del Misterio, Puente con Peaje, Rulo de Cuatro Kilómetros y Río Correntoso.
 
 ### Papelógrafo: Pasos para resolver problemas
 1. Definir el problema.
@@ -246,7 +246,7 @@ Los protagonistas resumen lo que aprendieron sobre ponerse metas y planificar la
 6. Decidir qué opción tomar.
 
 ### Hoja 1: Mi diana
-Una diana de círculos concéntricos, con lugar para el nombre y casillas para marcar «En cuatro meses» o «En el próximo año».
+Una diana de círculos concéntricos, con lugar para el nombre y casillas para marcar "En cuatro meses" o "En el próximo año".
 - **Centro:** Mi meta.
 - **Primer anillo:** Cosas que sé / Habilidades que tengo.
 - **Segundo anillo:** Cosas para aprender / Habilidades para practicar.
@@ -275,9 +275,9 @@ Una diana de círculos concéntricos, con lugar para el nombre y casillas para m
 7. Cuando reciba la carta de admisión de la universidad.
 
 ## Notas para el educador
-- Los nombres de los lugares del «Mapa de ruta 2» se pueden cambiar por otros inventados o de tu zona; lo importante es que muestre peligros, ayudas y desvíos.
+- Los nombres de los lugares del "Mapa de ruta 2" se pueden cambiar por otros inventados o de tu zona; lo importante es que muestre peligros, ayudas y desvíos.
 - El ejemplo de plan de acción del original usa el 1.º de septiembre, inicio del año lectivo en Estados Unidos; acá se cambió por marzo.
-- Esta sesión es la tercera de la unidad «Metas»; sigue [Prioridades y Manejo del Tiempo](/activities/prioridades-y-manejo-del-tiempo/).
+- Esta sesión es la tercera de la unidad "Metas"; sigue [Prioridades y Manejo del Tiempo](/activities/prioridades-y-manejo-del-tiempo/).
 
 ## Texto original completo de la actividad
 

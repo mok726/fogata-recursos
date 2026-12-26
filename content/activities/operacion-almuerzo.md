@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Videos «Operación almuerzo I» y «Operación almuerzo II» (enlaces en el material original)"
+  - "Videos \"Operación almuerzo I\" y \"Operación almuerzo II\" (enlaces en el material original)"
   - "Proyector o pantalla"
 tools: []
 responsible:
@@ -141,11 +141,11 @@ rama_rovers:
 # Operación Almuerzo
 
 ## Resumen
-Se miran los dos videos del episodio «Operación almuerzo», donde un grupo de superhéroes descubre casos de abuso en la escuela y el significado de la paz. Opcionalmente se hace una prueba de verdadero o falso para comprobar la comprensión. Después se reflexiona sobre la violencia visible e invisible, la paz positiva y qué acciones pueden promover la paz en el entorno.
+Se miran los dos videos del episodio "Operación almuerzo", donde un grupo de superhéroes descubre casos de abuso en la escuela y el significado de la paz. Opcionalmente se hace una prueba de verdadero o falso para comprobar la comprensión. Después se reflexiona sobre la violencia visible e invisible, la paz positiva y qué acciones pueden promover la paz en el entorno.
 
 ## Desarrollo
-1. Miren los videos del episodio «Operación almuerzo» (I y II).
-2. Prueba de atención (opcional, según la edad): pedí que respondan si cada afirmación es verdadera o falsa, por ejemplo: Irene fue quien descubrió los casos de abuso en la escuela; el grupo de superhéroes se llama E.S.I. (Estudiantes Sabios e Intrépidos); Lucía siempre estaba rodeada de amigos en el recreo; el equipo descubrió a un supervillano nuevo llamado Dan Doguerra; el grupo entró en el Archivo de Superhéroes de la Academia; la clave para abrir la puerta del «Finis Vitae» eran tres números; «Tenebris Domina» significa «Tenemos dominó»; los chicos de la escuela se unieron para resolver el problema del robo de almuerzos; un auténtico superhéroe moviliza a todos contra la injusticia.
+1. Miren los videos del episodio "Operación almuerzo" (I y II).
+2. Prueba de atención (opcional, según la edad): pedí que respondan si cada afirmación es verdadera o falsa, por ejemplo: Irene fue quien descubrió los casos de abuso en la escuela; el grupo de superhéroes se llama E.S.I. (Estudiantes Sabios e Intrépidos); Lucía siempre estaba rodeada de amigos en el recreo; el equipo descubrió a un supervillano nuevo llamado Dan Doguerra; el grupo entró en el Archivo de Superhéroes de la Academia; la clave para abrir la puerta del "Finis Vitae" eran tres números; "Tenebris Domina" significa "Tenemos dominó"; los chicos de la escuela se unieron para resolver el problema del robo de almuerzos; un auténtico superhéroe moviliza a todos contra la injusticia.
 3. Reflexionen con las preguntas del cierre y comenten las enseñanzas del cuento que más les llamaron la atención.
 
 ## Cierre
@@ -222,6 +222,6 @@ Reflexionar sobre el contenido del cuento, a partir de preguntas como estas:
 - En vuestra vida cotidiana, ¿qué acciones podéis realizar para promover la paz en vuestro ambiente? ¿Qué se nos ocurre que podemos hacer para dar a conocer este tema?
 Comentad las enseñanzas de este cuento que os hayan llamado más la atención.
 ---
-**Fuente:** *Operación almuerzo*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Operación almuerzo*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

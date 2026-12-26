@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -155,7 +155,7 @@ Un juego de ronda con pelota: uno en el centro trata de cortar los pases de los 
 - ¿Qué pases eran los más difíciles de cortar?
 
 ## Notas para el educador
-- El clásico juego del «loco» o «monito» en sus muchas versiones. Usá una pelota blanda si es en interior.
+- El clásico juego del "loco" o "monito" en sus muchas versiones. Usá una pelota blanda si es en interior.
 
 
 ## Texto original completo de la actividad
@@ -169,7 +169,7 @@ Players in circle, one in centre tries to intercept a ball thrown from one to an
 Variations.-Bouncing or rolling the ball, and having two in the centre.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 13, «Intercept the Ball». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 13, "Intercept the Ball". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

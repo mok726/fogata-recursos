@@ -8,9 +8,9 @@ summary: "Armar el presupuesto de un viaje corto con un monto fijo y negociar la
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Budgeting for fun in a rural setting»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Budgeting for fun in a rural setting\""
 original: false
-Origin: "CFPB - Building Blocks «Budgeting for fun in a rural setting»"
+Origin: "CFPB - Building Blocks \"Budgeting for fun in a rural setting\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -55,7 +55,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/budgeting-fun-rural-setting/"
-  caption: "«Budgeting for fun in a rural setting», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Budgeting for fun in a rural setting\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_budgeting-fun-rural-setting_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -65,7 +65,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Budgeting for fun in a rural setting»"
+- title: "Building Blocks Teacher Guide: \"Budgeting for fun in a rural setting\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -185,7 +185,7 @@ Dejá unos cinco minutos al final para que cada uno responda las preguntas para 
 
 ## Notas para el educador
 - Las millas se pasaron a kilómetros. Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Si querés más realismo, que averigüen los precios de un destino concreto.
-- Es el paso previo perfecto para que la patrulla o el equipo arme el presupuesto real de su próxima salida o campamento. En Fogata hay una ficha relacionada, «Ahorrar, Gastar y Planificar: el Presupuesto del Campamento» (Preparados para la Vida, WAGGGS).
+- Es el paso previo perfecto para que la patrulla o el equipo arme el presupuesto real de su próxima salida o campamento. En Fogata hay una ficha relacionada, "Ahorrar, Gastar y Planificar: el Presupuesto del Campamento" (Preparados para la Vida, WAGGGS).
 - El camping como opción barata da pie a hablar de por qué los scouts acampan: además de lindo, es una forma austera de viajar.
 
 ## Texto original completo de la actividad
@@ -330,6 +330,6 @@ Why or why not?
 Budgeting for fun in a rural setting
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Budgeting for fun in a rural setting»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/budgeting-fun-rural-setting/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Budgeting for fun in a rural setting"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/budgeting-fun-rural-setting/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

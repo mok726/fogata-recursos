@@ -144,7 +144,7 @@ rama_rovers:
 Un juego de preguntas en ronda para repasar lo que se está aprendiendo, por ejemplo nudos o la bandera.
 
 ## Desarrollo
-Se llama así porque cada pregunta que el lobato no sabe contestar es como una flecha que lo «hiere».
+Se llama así porque cada pregunta que el lobato no sabe contestar es como una flecha que lo "hiere".
 
 1. Los lobatos se sientan en ronda y el dirigente se sienta en el medio.
 2. El dirigente va haciendo preguntas, dando la vuelta, a un lobato por vez, sobre los temas que están aprendiendo: nudos, la prueba de la bandera, etc.
@@ -153,7 +153,7 @@ Se llama así porque cada pregunta que el lobato no sabe contestar es como una f
 5. Si falla la tercera, se arrodilla.
 6. Si falla la cuarta, se acuesta en el piso y queda fuera del juego.
 
-El original no dice cómo se gana ni cuándo termina; una opción es hacer una cantidad fija de vueltas de preguntas y que gane el que queda «sano», o el que recibió menos flechas, al terminar.
+El original no dice cómo se gana ni cuándo termina; una opción es hacer una cantidad fija de vueltas de preguntas y que gane el que queda "sano", o el que recibió menos flechas, al terminar.
 
 ## Cierre
 - ¿Qué preguntas costaron más? ¿Las repasamos?

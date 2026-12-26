@@ -4,7 +4,7 @@ duration: "1 hora"
 duration_detail: "Calentamiento 15 min, Personas bajo presión 25 min, Mensaje del espejo 10 min, reflexión 10 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/libre-de-ser-yo-caminantes-rovers-3-personas-bajo-presion/"
-description: "Tercera sesión de Libre de Ser Yo para Caminantes y Rovers: la presión de familia y amigos sobre el aspecto. Leer en un «podio» las cartas del desafío anterior, aconsejar desde «la silla» a diez personas bajo presión y escribir mensajes para el espejo."
+description: "Tercera sesión de Libre de Ser Yo para Caminantes y Rovers: la presión de familia y amigos sobre el aspecto. Leer en un \"podio\" las cartas del desafío anterior, aconsejar desde \"la silla\" a diez personas bajo presión y escribir mensajes para el espejo."
 summary: "Responder a la presión de familia y amigos sobre el aspecto."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -25,7 +25,7 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "Un «podio» (una caja firme)"
+  - "Un \"podio\" (una caja firme)"
   - "Una silla por grupo chico"
   - "Tarjetas de situación boca abajo (en la ficha)"
   - "Notas adhesivas y lapiceras"
@@ -70,7 +70,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -133,13 +133,13 @@ A veces la familia y los amigos nos presionan para cambiar nuestro aspecto, incl
 
 ## Preparación
 - Recordá que traigan el diario con el desafío para casa hecho.
-- Prepará un «podio»: una caja firme donde se puedan parar.
+- Prepará un "podio": una caja firme donde se puedan parar.
 - Poné una silla por grupo chico y una tarjeta de situación boca abajo para cada grupo.
 
 ## Desarrollo
 ### Calentamiento (15 min)
-1. **Promesa Libre de Ser Yo:** el grupo responde «¡Sí!», asiente o saluda con la mano cuando preguntás: «¿Están listos para participar en Libre de Ser Yo, dar su opinión para desafiar los estándares de belleza y ayudarnos a cuidar el espacio seguro?». Al decirla en voz alta se ayudan a sí mismos y a los demás.
-2. De a uno, suben al podio con el diario y leen su carta del desafío «Querida amiga» (o pasan su audio).
+1. **Promesa Libre de Ser Yo:** el grupo responde "¡Sí!", asiente o saluda con la mano cuando preguntás: "¿Están listos para participar en Libre de Ser Yo, dar su opinión para desafiar los estándares de belleza y ayudarnos a cuidar el espacio seguro?". Al decirla en voz alta se ayudan a sí mismos y a los demás.
+2. De a uno, suben al podio con el diario y leen su carta del desafío "Querida amiga" (o pasan su audio).
 
 ### Actividad 1: Personas bajo presión (25 min)
 1. Repasen rápido dónde vieron estándares de belleza en la sesión 2. Hoy se trata de cómo responder a los comentarios y acciones de la gente que conocemos.
@@ -152,30 +152,30 @@ A veces la familia y los amigos nos presionan para cambiar nuestro aspecto, incl
 **Tarjetas de situación**
 - En un casamiento, la tía de **Abena** no para de comparar el tamaño de los pechos de las mujeres y dice que a los hombres les gustan grandes.
 - En la escuela, **Habibah** almuerza con sus amigas. Una no come nada porque está a dieta.
-- **Fernando** juega con sus amigos. Cuando tira la pelota, uno se queja: «Nunca me había fijado lo flaquitos que tenés los brazos, por eso tirás como una nena».
-- **Farrah** escucha a su mamá decirles a sus amigas: «Y bueno, obvio que Farrah no puede ir a la universidad: es la más linda y tiene que concentrarse en casarse».
+- **Fernando** juega con sus amigos. Cuando tira la pelota, uno se queja: "Nunca me había fijado lo flaquitos que tenés los brazos, por eso tirás como una nena".
+- **Farrah** escucha a su mamá decirles a sus amigas: "Y bueno, obvio que Farrah no puede ir a la universidad: es la más linda y tiene que concentrarse en casarse".
 - Cuando **Yuki** se despierta, mira el celular: sus amigas comparten publicaciones sobre los beneficios de operarse los párpados para que los ojos se vean más grandes.
 - **Arek** vuelve a casa orgulloso con la foto de su grupo, y su papá comenta lo altos que son los otros chicos comparados con él.
 - **Alex** mira el tutorial de un influencer sobre cómo posar para verse flaco y con pómulos marcados. Alguien comenta que podría probar con una cirugía.
-- Una de las **guías del grupo** comparte en el chat que la semana que viene se hace depilación láser y pregunta: «¿Alguien se suma?».
-- Las amigas embarazadas de **Zoe** hablan seguido de lo «gordas» que se ven y comparten planes de dieta para después del parto.
+- Una de las **guías del grupo** comparte en el chat que la semana que viene se hace depilación láser y pregunta: "¿Alguien se suma?".
+- Las amigas embarazadas de **Zoe** hablan seguido de lo "gordas" que se ven y comparten planes de dieta para después del parto.
 - La familia de **Issa** cree que para ser linda hay que tener caderas y cola grandes. En el almuerzo, no paran de acercarle platos para que coma más.
 
 **Guía de situaciones** (para quien coordina; usala para dar un ejemplo de lo que podrían decir)
 - **Abena.** *Problema:* la tía difunde que los pechos grandes son más lindos (falso e irreal) y que el aspecto, y tener un hombre, es lo más importante. *Acción:* le hablaría con tacto: esos comentarios nos hacen preocuparnos por el aspecto y sentirnos mal, y hacen parecer que todas tenemos que vernos iguales. Estoy aprendiendo a querer mi cuerpo como es y valgo mucho más que mi aspecto. ¡Y después la invitaría a bailar!
-- **Fernando.** *Problema:* los amigos difunden que los varones no deben ser flacos porque los músculos son más atractivos, y que las chicas son débiles, cosa que tampoco es cierta. *Acción:* les diría que le duele que comenten su cuerpo, que jugar juntos tiene que ser divertido, y que decir que las chicas son «más débiles» es sexismo: ¡las chicas juegan tan bien como los varones!
-- **Yuki.** *Problema:* la gente y las redes difunden que los ojos tienen que ser grandes y abiertos, como los de algunas personas blancas, para ser lindos; considerar superior un rasgo «racial» blanco es racismo. La cirugía puede ser peligrosa, cara e innecesaria. *Acción:* se tomaría un descanso de las redes, revisaría a quién sigue y cómo se siente, dejaría de seguir a algunos y sumaría cuentas más positivas, y sonreiría en su próxima foto orgullosa de su herencia.
+- **Fernando.** *Problema:* los amigos difunden que los varones no deben ser flacos porque los músculos son más atractivos, y que las chicas son débiles, cosa que tampoco es cierta. *Acción:* les diría que le duele que comenten su cuerpo, que jugar juntos tiene que ser divertido, y que decir que las chicas son "más débiles" es sexismo: ¡las chicas juegan tan bien como los varones!
+- **Yuki.** *Problema:* la gente y las redes difunden que los ojos tienen que ser grandes y abiertos, como los de algunas personas blancas, para ser lindos; considerar superior un rasgo "racial" blanco es racismo. La cirugía puede ser peligrosa, cara e innecesaria. *Acción:* se tomaría un descanso de las redes, revisaría a quién sigue y cómo se siente, dejaría de seguir a algunos y sumaría cuentas más positivas, y sonreiría en su próxima foto orgullosa de su herencia.
 - **Habibah.** *Problema:* difunde que ser flaca es ser linda; la amiga restringe la comida y puede dañar su salud (sobre todo en la adolescencia, cuando se crece rápido) y contagiar a las demás. *Acción:* explicaría que el cuerpo necesita la energía y los nutrientes de la comida, que ser flaca no las hace mejores ni más valiosas, y las ayudaría a pensar en lo que les gusta de su cuerpo y lo que hace por ellas.
-- **Arek.** *Problema:* el papá le dice que no es suficiente por ser más bajo; difunde que ser alto es más atractivo. *Acción:* «Me gusta parecerme a mi familia y estoy orgulloso. Mi altura no me hace mejor ni peor persona. ¿La colgamos juntos?».
+- **Arek.** *Problema:* el papá le dice que no es suficiente por ser más bajo; difunde que ser alto es más atractivo. *Acción:* "Me gusta parecerme a mi familia y estoy orgulloso. Mi altura no me hace mejor ni peor persona. ¿La colgamos juntos?".
 - **Alex.** *Problema:* los influencers difunden que la delgadez es superior: es gordofobia. Alex se arriesga a gastar en una cirugía potencialmente peligrosa y a sentirse peor. *Acción:* dejaría de seguir a quienes lo hacen sentir mal y se recordaría que vale mucho más que su aspecto.
-- **Farrah.** *Problema:* la mamá difunde que el aspecto es lo más importante para una mujer, más que su educación. *Acción:* «Entiendo lo importante que es el casamiento para vos, pero para mí lo más importante ahora es estudiar. Me puedo casar más adelante. ¡La pareja indicada me va a querer por cómo soy, no por cómo me veo!».
+- **Farrah.** *Problema:* la mamá difunde que el aspecto es lo más importante para una mujer, más que su educación. *Acción:* "Entiendo lo importante que es el casamiento para vos, pero para mí lo más importante ahora es estudiar. Me puedo casar más adelante. ¡La pareja indicada me va a querer por cómo soy, no por cómo me veo!".
 - **La guía del grupo.** *Problema:* al compartirlo, anima a las demás a hacer lo mismo y difunde que mujeres, chicas y personas no binarias no deben tener vello, algo antinatural; las empuja a gastar tiempo y plata. *Acción:* explicaría que es aburrido y deprimente estar pendientes del aspecto todo el tiempo, y que las empresas de depilación ganan plata con que nos sintamos mal.
-- **Zoe.** *Problema:* sus amigas difunden que el cuerpo tiene que «volver» al estándar después del embarazo. *Acción:* les recordaría que los cuerpos cambian todo el tiempo, y más con un embarazo, y que eso está bien.
-- **Issa.** *Problema:* al empujarle platos, la familia difunde que ser muy flaca no es lindo; si Issa comió suficiente y equilibrado y está satisfecha, puede decidir parar. *Acción:* «Les sonrío y les explico que estoy escuchando a mi cuerpo, que me dice que estoy satisfecha. Mi cuerpo es naturalmente más flaco que el "ideal", pero eso no me hace valer menos. Soy linda así como soy».
+- **Zoe.** *Problema:* sus amigas difunden que el cuerpo tiene que "volver" al estándar después del embarazo. *Acción:* les recordaría que los cuerpos cambian todo el tiempo, y más con un embarazo, y que eso está bien.
+- **Issa.** *Problema:* al empujarle platos, la familia difunde que ser muy flaca no es lindo; si Issa comió suficiente y equilibrado y está satisfecha, puede decidir parar. *Acción:* "Les sonrío y les explico que estoy escuchando a mi cuerpo, que me dice que estoy satisfecha. Mi cuerpo es naturalmente más flaco que el 'ideal', pero eso no me hace valer menos. Soy linda así como soy".
 
 ### Actividad 2: Mensaje del espejo (10 min)
 1. Cada uno, con una nota adhesiva y una lapicera, elige a una de las personas bajo presión.
-2. Escribe un mensaje que la ayude a tener más confianza, lo bastante corto para pegarlo en el espejo y leerlo cada mañana: «¡Valés mucho más que tu aspecto!», «¡Agradecele a tu cuerpo por ayudarte a levantarte hoy!», «¡No tenés que cambiar nada de vos!».
+2. Escribe un mensaje que la ayude a tener más confianza, lo bastante corto para pegarlo en el espejo y leerlo cada mañana: "¡Valés mucho más que tu aspecto!", "¡Agradecele a tu cuerpo por ayudarte a levantarte hoy!", "¡No tenés que cambiar nada de vos!".
 
 ### Reflexión (10 min)
 1. Parados en ronda mirando hacia afuera: a la cuenta de tres, ¡todos se dan vuelta y hacen una pose poderosa!
@@ -185,16 +185,16 @@ A veces la familia y los amigos nos presionan para cambiar nuestro aspecto, incl
 **Desafío para casa: Mi espejo.** Frente a un espejo de cuerpo entero, en un lugar cómodo, mirarse y decir en voz alta tres partes del cuerpo que le gustan por lo que pueden hacer y tres que le gustan por cómo se ven.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
 - **Importante:** las tarjetas quedan boca abajo hasta que empieza la charla y se dan vuelta otra vez antes de cambiar, y nadie las lee en voz alta, para reducir el tiempo de exposición a esos mensajes.
 - Recorré los grupos para que no se vayan del tema. ¡Felicitá los buenos consejos y animá a usarlos en la vida real!
-- Evitá los mensajes superficiales («todos somos perfectos»).
-- Si alguien dice «pero la delgadez se ve mejor y es más sana», preguntá por las consecuencias de perseguir ese estándar y explicá que el peso no define nuestra belleza ni nuestro valor: hay personas gordas sanas y flacas que no lo están.
-- Animalos a ser valientes y elegir partes del cuerpo que la sociedad nos hace difícil querer (panza, pechos, piel), no sólo las «seguras». Que busquen un momento tranquilo para el desafío del espejo: es de lo que más ayuda.
+- Evitá los mensajes superficiales ("todos somos perfectos").
+- Si alguien dice "pero la delgadez se ve mejor y es más sana", preguntá por las consecuencias de perseguir ese estándar y explicá que el peso no define nuestra belleza ni nuestro valor: hay personas gordas sanas y flacas que no lo están.
+- Animalos a ser valientes y elegir partes del cuerpo que la sociedad nos hace difícil querer (panza, pechos, piel), no sólo las "seguras". Que busquen un momento tranquilo para el desafío del espejo: es de lo que más ayuda.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades mayores (15+ años), «Sesión 3: Personas bajo presión / Mensaje del espejo».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades mayores (15+ años), "Sesión 3: Personas bajo presión / Mensaje del espejo".

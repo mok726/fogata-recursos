@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -89,7 +89,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ rama_rovers:
 # Bombas de Semillas (Nendo Dango)
 
 ## Resumen
-«Nendo dango» quiere decir «bolita de arcilla» en japonés. Es una bola de barro con semillas, tierra, nutrientes y un material que retiene el agua. Se usa para reforestar con plantas nativas sin necesidad de cavar: se deja secar y se tira. Fue el tercer premio del concurso. Sirve para todas las ramas.
+"Nendo dango" quiere decir "bolita de arcilla" en japonés. Es una bola de barro con semillas, tierra, nutrientes y un material que retiene el agua. Se usa para reforestar con plantas nativas sin necesidad de cavar: se deja secar y se tira. Fue el tercer premio del concurso. Sirve para todas las ramas.
 
 ## Desarrollo
 1. **Introducción:** según la rama, expliquen qué es reforestar, qué es una planta nativa, qué es la vermiculita y de dónde viene el nombre del taller.

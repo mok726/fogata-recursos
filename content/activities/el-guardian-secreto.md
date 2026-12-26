@@ -9,7 +9,7 @@ summary: "Cuidar en secreto a un compañero durante una reunión o un campamento
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Quand et comment agir ?» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Quand et comment agir ?\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-guardian-secreto.jpg"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1205-quand_et_comment_agir_"
-    caption: "Ficha original: «Quand et comment agir ?» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quand et comment agir ?\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, es una versión de la «journée cacahouète» propuesta por Les Petits Citoyens (lespetitscitoyens.com)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, es una versión de la \"journée cacahouète\" propuesta por Les Petits Citoyens (lespetitscitoyens.com)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # El Guardián Secreto
 
 ## Resumen
-Cada uno saca en secreto el nombre de un compañero y, durante la reunión o el fin de semana, se convierte en su guardián: lo cuida y lo apoya sin que lo descubran. Al final, cada uno trata de adivinar quién fue su guardián. Es una versión de la «jornada maní» (parecida al «amigo invisible», pero sin regalos). Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar», para todas las ramas.
+Cada uno saca en secreto el nombre de un compañero y, durante la reunión o el fin de semana, se convierte en su guardián: lo cuida y lo apoya sin que lo descubran. Al final, cada uno trata de adivinar quién fue su guardián. Es una versión de la "jornada maní" (parecida al "amigo invisible", pero sin regalos). Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar", para todas las ramas.
 
 ## Objetivos
 - Reforzar la coherencia del grupo.
@@ -127,22 +127,22 @@ Cada uno saca en secreto el nombre de un compañero y, durante la reunión o el 
 
 ## Desarrollo
 1. Poné en el recipiente los papelitos con los nombres y que cada uno saque uno. Tiene que mantenerlo en secreto.
-2. Durante la reunión (o el fin de semana), cada uno es el guardián de la persona que le tocó. Su misión: cuidar y apoyar a su «protegido» sin que lo descubran. Busquen juntos ejemplos concretos: jugar con él, servirle un vaso de agua en la mesa, decirle cosas lindas… No se trata de regalos materiales. Para despistar, el guardián puede ayudar también a otros. Recordales seguido que tienen una misión, para que no se olviden.
+2. Durante la reunión (o el fin de semana), cada uno es el guardián de la persona que le tocó. Su misión: cuidar y apoyar a su "protegido" sin que lo descubran. Busquen juntos ejemplos concretos: jugar con él, servirle un vaso de agua en la mesa, decirle cosas lindas… No se trata de regalos materiales. Para despistar, el guardián puede ayudar también a otros. Recordales seguido que tienen una misión, para que no se olviden.
 3. Al final del día (o del fin de semana), hagan una charla en grupo. Cada uno dice quién cree que fue su guardián y por qué, cómo se sintió durante la actividad, si fue distinto de lo habitual. Si no adivinó, el verdadero guardián se da a conocer y cuenta qué hizo para cuidar a su protegido, qué hizo para que no lo descubran y cómo se sintió en su rol. Si a alguien le costó cumplir la misión, puede ser interesante que cuente por qué.
 
 ## Cierre
 Preguntales qué les parecieron todas estas acciones amables y qué efecto tuvieron en la vida del grupo.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Que nadie quede afuera:** revisá antes que todos los nombres estén en el recipiente y que nadie se saque a sí mismo. Si notás que algún guardián se olvida de su protegido, dale una mano discretamente para que nadie se quede sin cuidado.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Quand et comment agir ?»
+### Tous: "Quand et comment agir ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1205-quand_et_comment_agir_>
 
@@ -185,9 +185,9 @@ Ceci est une version légèrement différente de la journée cacahouète.
 
 1. Place les papiers avec les prénoms des scouts dans le récipient et demande à chacun d’en piocher un. Attention, il faut le garder secret.
 
-2. Pendant la réunion (ou le WE), les scouts deviendront le gardien de la personne dont ils ont pioché le prénom. Le gardien a pour mission de prendre soin et de soutenir son « protégé », sans se faire démasquer. Pour faciliter le rôle de gardien, n’hésite pas à trouver quelques exemples concrets avec les scouts : jouer ensemble, lui servir un verre d’eau à table, lui dire des gentilles choses… Il en s’agit donc pas de cadeaux matériels. Pour brouiller les pistes, le gardien peut évidemment aider d’autres scouts que son « protégé ». Rappelle régulièrement aux scouts qu’ils ont un rôle à jouer pendant cette journée afin qu’ils n’oublient pas leur mission.
+2. Pendant la réunion (ou le WE), les scouts deviendront le gardien de la personne dont ils ont pioché le prénom. Le gardien a pour mission de prendre soin et de soutenir son "protégé", sans se faire démasquer. Pour faciliter le rôle de gardien, n’hésite pas à trouver quelques exemples concrets avec les scouts : jouer ensemble, lui servir un verre d’eau à table, lui dire des gentilles choses… Il en s’agit donc pas de cadeaux matériels. Pour brouiller les pistes, le gardien peut évidemment aider d’autres scouts que son "protégé". Rappelle régulièrement aux scouts qu’ils ont un rôle à jouer pendant cette journée afin qu’ils n’oublient pas leur mission.
 
-3. À la fin de la journée (ou du WE), prévois un temps d’échange avec le groupe. Demande à chaque enfant qui était son gardien, pourquoi il pense cela, comment il s’est senti tout au long de l’activité, si c’était différent de d’habitude. S’il n’a pas trouvé le bon gardien, invite le « vrai » gardien à se manifester et demande-lui ce qu’il a mis en place pour veiller sur son protégé, ce qu’il a fait pour ne pas se faire repérer, comment il s’est senti dans son rôle de gardien… Si le gardien a eu du mal à endosser sa mission, cela peut être intéressant qu’il exprime pourquoi cela a été compliqué pour lui.
+3. À la fin de la journée (ou du WE), prévois un temps d’échange avec le groupe. Demande à chaque enfant qui était son gardien, pourquoi il pense cela, comment il s’est senti tout au long de l’activité, si c’était différent de d’habitude. S’il n’a pas trouvé le bon gardien, invite le "vrai" gardien à se manifester et demande-lui ce qu’il a mis en place pour veiller sur son protégé, ce qu’il a fait pour ne pas se faire repérer, comment il s’est senti dans son rôle de gardien… Si le gardien a eu du mal à endosser sa mission, cela peut être intéressant qu’il exprime pourquoi cela a été compliqué pour lui.
 
 4. Clôture en demandant aux scouts ce qu’ils ont pensé de toutes ces actions bienveillantes et de leur impact sur la vie du groupe.
 

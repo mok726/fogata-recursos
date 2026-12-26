@@ -152,7 +152,7 @@ Cómo enseñarles a los lobatos el alfabeto semáforo: un código para mandar me
 ## Desarrollo
 B-P les dice a los lobatos que lo importante no es solo saber cada letra, sino hacerla muy clara y prolija, para que el que mira la pueda leer. El original también trae el código Morse, pero aclara que no hace falta aprender los dos: conviene que el Akela (el jefe de la Manada) elija uno y que toda la Manada use el mismo.
 
-**Los nombres de las letras.** Para no confundir letras que suenan parecido cuando se dicen en voz alta (la B con la D o la V, la M con la N), los señaleros les dan nombres especiales. B-P usaba los de su época («Ack» para la A, «Beer» para la B, «Monkey» para la M…). Hoy se usa el alfabeto internacional: Alfa, Bravo, Charlie, Delta, Eco… Así, «GATO» se deletrea «Golf, Alfa, Tango, Oscar». A los chicos les divierte, porque los que no saben señales no entienden de qué hablan.
+**Los nombres de las letras.** Para no confundir letras que suenan parecido cuando se dicen en voz alta (la B con la D o la V, la M con la N), los señaleros les dan nombres especiales. B-P usaba los de su época ("Ack" para la A, "Beer" para la B, "Monkey" para la M…). Hoy se usa el alfabeto internacional: Alfa, Bravo, Charlie, Delta, Eco… Así, "GATO" se deletrea "Golf, Alfa, Tango, Oscar". A los chicos les divierte, porque los que no saben señales no entienden de qué hablan.
 
 **Cómo pararse, antes de aprender letras:**
 1. Parate firme, con los pies un poco separados y bien de frente al que recibe.
@@ -161,20 +161,20 @@ B-P les dice a los lobatos que lo importante no es solo saber cada letra, sino h
 4. Cada brazo puede ir en siete direcciones distintas (abajo en diagonal, horizontal, arriba en diagonal, derecho arriba…). Aprendé a hacerlas bien y con energía. Cuando un brazo no se usa, queda colgando derecho hacia abajo.
 5. Al practicar, girá siempre como las agujas del reloj, empezando con la mano derecha.
 
-**El alfabeto, por «círculos»:**
+**El alfabeto, por "círculos":**
 1. **Primer círculo, de la A a la G (un solo brazo).** Con el brazo derecho: A abajo en diagonal, B horizontal, C arriba en diagonal, D derecho arriba de la cabeza. Con el brazo izquierdo: E arriba en diagonal, F horizontal, G abajo en diagonal. B-P pide aprender estas siete letras perfectamente antes de seguir. Ya con ellas se arman palabras cortas (por ejemplo DEBE, CEBA, CAFE, BEBA). Que unos lobatos las hagan y otros las lean, así se acostumbran a verlas desde enfrente, donde todo aparece al revés.
 2. **Segundo círculo, de la H a la N.** El brazo derecho se queda fijo en la posición de la A y el izquierdo va girando, cruzando por delante del pecho: H (izquierdo en la dirección de la B), I (en la de la C), K (en la de la D), L (en la de la E), M (en la de la F) y N (en la de la G). La J no está en este círculo: viene después.
 3. **Tercer círculo, de la O a la S.** El brazo derecho se queda en la posición de la B y el izquierdo gira: O (C), P (D), Q (E), R (F), S (G). Así se sigue: el brazo derecho avanza despacio, como la aguja chica del reloj, y el izquierdo rápido, como la grande.
-4. **Cuarto círculo.** El derecho en la C: T (izquierdo en la D), U (en la E). Acá hay que pensar y no seguir de memoria «como una oveja»: después de la U no viene la V sino la Y (izquierdo en la F) y después la señal de «anular» (izquierdo en la G), que quiere decir «tachá eso, está mal».
-5. **Quinto círculo.** El derecho sube derecho arriba de la cabeza: con el izquierdo en la E se hace el «signo numérico» (avisa que vienen números), con el izquierdo en la F se hace la J (que también sirve de «signo alfabético», o sea, vuelven las letras) y con el izquierdo en la G, la V.
+4. **Cuarto círculo.** El derecho en la C: T (izquierdo en la D), U (en la E). Acá hay que pensar y no seguir de memoria "como una oveja": después de la U no viene la V sino la Y (izquierdo en la F) y después la señal de "anular" (izquierdo en la G), que quiere decir "tachá eso, está mal".
+5. **Quinto círculo.** El derecho sube derecho arriba de la cabeza: con el izquierdo en la E se hace el "signo numérico" (avisa que vienen números), con el izquierdo en la F se hace la J (que también sirve de "signo alfabético", o sea, vuelven las letras) y con el izquierdo en la G, la V.
 6. **Sexto y séptimo círculo.** W (izquierdo en la F y derecho en la E) y X (en la G y en la E); y por último la Z (en la G y en la F). B-P no quiere que los lobatos manden números todavía, pero sí que conozcan los signos numérico y alfabético.
 
 **Cómo practicar:**
 1. Una vez sabido el alfabeto, todo es práctica. A un lobato no se le piden frases largas, ni a mucha distancia, ni rápido: solo que sepa bien las letras y que mande y lea palabras simples despacio.
 2. El error más común: mover los brazos para todos lados mientras uno piensa la letra siguiente. Así nadie puede leer el mensaje. Si acabás de hacer la P y no te acordás de la N, quedate quieto en la P hasta acordarte, y después hacé la N con calma pero firme. Al que lee no le molesta esperar, pero no entiende nada si agitás los brazos como un molino.
-3. Entre letra y letra de una misma palabra, no bajes los brazos: quedate un momento quieto en cada letra y pasá a la siguiente. Al terminar cada palabra, bajá las banderas de golpe a la «posición de listo», cruzadas delante tuyo.
+3. Entre letra y letra de una misma palabra, no bajes los brazos: quedate un momento quieto en cada letra y pasá a la siguiente. Al terminar cada palabra, bajá las banderas de golpe a la "posición de listo", cruzadas delante tuyo.
 
-**Consejo del original:** desde el principio, «Hacé lo mejor» por señalar bien. No vale hacer una letra de cualquier manera porque «es solo práctica».
+**Consejo del original:** desde el principio, "Hacé lo mejor" por señalar bien. No vale hacer una letra de cualquier manera porque "es solo práctica".
 
 ## Cierre
 - ¿Qué letras les cuestan más?

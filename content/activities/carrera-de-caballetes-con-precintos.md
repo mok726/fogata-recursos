@@ -70,7 +70,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Cable Tie Pioneering - a trestle» (2006)"
+  - title: "Ropes and Poles, \"Cable Tie Pioneering - a trestle\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/09/cable-tie-pioneering-trestle.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -86,7 +86,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Cable Tie Pioneering - a trestle» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Cable Tie Pioneering - a trestle\" (CC BY-NC-SA 2.5)"
     year: 2006
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -145,21 +145,21 @@ rama_rovers:
 # Carrera de Caballetes con Precintos
 
 ## Resumen
-¿Se puede hacer pionerismo con precintos plásticos en vez de sogas? El autor del blog le dio a cada patrulla 50 precintos y el dibujo de un caballete, y les dijo que se prepararan para una carrera de carros. En pocos minutos descubrieron cómo hacer «amarres» con precintos, armaron los caballetes y corrieron alrededor del salón llevando a un compañero arriba.
+¿Se puede hacer pionerismo con precintos plásticos en vez de sogas? El autor del blog le dio a cada patrulla 50 precintos y el dibujo de un caballete, y les dijo que se prepararan para una carrera de carros. En pocos minutos descubrieron cómo hacer "amarres" con precintos, armaron los caballetes y corrieron alrededor del salón llevando a un compañero arriba.
 
 ## Preparación
-1. Dibujá un caballete simple: dos patas en «A» unidas por un travesaño, o el modelo de caballete que usen en tu grupo. Una copia por patrulla.
+1. Dibujá un caballete simple: dos patas en "A" unidas por un travesaño, o el modelo de caballete que usen en tu grupo. Una copia por patrulla.
 2. Prepará los palos: cuanto más finos, mejor (cañas, listones, bastones).
 3. Marcá el recorrido de la carrera.
 
 ## Desarrollo
 1. Cada patrulla recibe sus palos, sus 50 precintos y el dibujo.
-2. Primero tienen que averiguar cómo «atar» con precintos. Casi siempre hay que unir dos o tres precintos en cadena para que alcancen a dar la vuelta a los palos.
+2. Primero tienen que averiguar cómo "atar" con precintos. Casi siempre hay que unir dos o tres precintos en cadena para que alcancen a dar la vuelta a los palos.
 3. Arman el caballete. Prueben distintas uniones:
    - En diagonal, sin vueltas de ajuste: **no se recomienda** (ver abajo).
    - En diagonal, con un precinto de ajuste alrededor, entre los palos.
    - En cuadrado, con ajuste.
-   - Con muchos precintos de más, «por las dudas».
+   - Con muchos precintos de más, "por las dudas".
 4. Cuando todas las patrullas terminan, corren la carrera: el caballete es el carro, uno de la patrulla va sentado arriba y los demás lo llevan.
 5. Al final, revisen los caballetes: ¿qué uniones aguantaron y cuáles no?
 
@@ -179,4 +179,4 @@ rama_rovers:
 - Para no generar basura plástica, usá precintos reutilizables (los que se abren apretando una traba) y guardalos para la próxima vez.
 
 ---
-**Fuente:** adaptada de la entrada [«Cable Tie Pioneering - a trestle»](https://ropesandpoles.blogspot.com/2006/09/cable-tie-pioneering-trestle.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Cable Tie Pioneering - a trestle"](https://ropesandpoles.blogspot.com/2006/09/cable-tie-pioneering-trestle.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -1,7 +1,7 @@
 ---
 title: "Aventura en Línea"
 duration: "20 minutos"
-duration_detail: "20 minutos, y otros 20 para la versión «Investigá y planificá» (13 años o más)."
+duration_detail: "20 minutos, y otros 20 para la versión \"Investigá y planificá\" (13 años o más)."
 layout: "layouts/activity.njk"
 permalink: "/activities/aventura-en-linea/"
 description: "Cada uno imagina su aventura soñada y la investiga en internet para armar un álbum virtual (adónde ir, qué hacer, qué comer, qué hay que saber), aprendiendo a buscar bien y a chequear la información en tres fuentes. Los más grandes investigan y planifican la próxima salida del grupo."
@@ -9,7 +9,7 @@ summary: "Aprender a buscar en internet y a chequear lo que encontramos, planean
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Aventura en línea / Investiga y planifica» (p. 45-46)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Aventura en línea / Investiga y planifica\" (p. 45-46)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
     url: ""
-  - title: "Mes de la Prosperidad y la Vida Sana: set de actividades: «Aventura en línea» (referencia alternativa)"
+  - title: "Mes de la Prosperidad y la Vida Sana: set de actividades: \"Aventura en línea\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2023
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -141,14 +141,14 @@ Una de las mejores cosas de internet es que te pone en la pantalla oportunidades
 3. **Compartir.** Presentan la aventura al grupo.
 
 **Consejos para buscar bien**
-- Usá más de una palabra para describir lo que buscás. «Música para bailar en Brasil» da resultados más precisos que «Brasil».
+- Usá más de una palabra para describir lo que buscás. "Música para bailar en Brasil" da resultados más precisos que "Brasil".
 - Chequeá la información: no todo lo que hay en línea es confiable, así que fijate en al menos tres sitios distintos. Y no te olvides de los libros y de preguntarle a gente que sepa.
-- Los buscadores muestran dos tipos de resultados: los comunes y los **patrocinados** (publicidad pagada). Suelen estar marcados como «patrocinado»: aprendé a distinguirlos.
-- Hay buscadores para chicos que filtran el contenido inapropiado, y muchos buscadores comunes, como Google, tienen un filtro que se activa en «Configuración» o «Preferencias».
+- Los buscadores muestran dos tipos de resultados: los comunes y los **patrocinados** (publicidad pagada). Suelen estar marcados como "patrocinado": aprendé a distinguirlos.
+- Hay buscadores para chicos que filtran el contenido inapropiado, y muchos buscadores comunes, como Google, tienen un filtro que se activa en "Configuración" o "Preferencias".
 - ¿Querés volver a una página? Guardala en los marcadores.
 - ¡Revisá la ortografía! Un error al escribir puede llevarte a resultados que no querías.
 
-### Versión «Investigá y planificá» (13 años o más, 20 min)
+### Versión "Investigá y planificá" (13 años o más, 20 min)
 Para la próxima salida o reunión al aire libre del grupo, hablen con su dirigente y elijan una responsabilidad que tenga que ver con investigar y planificar: el itinerario, la información de reservas, los mejores precios. Con su apoyo, usen lo aprendido para resolverlo.
 
 ## Cierre
@@ -159,11 +159,11 @@ Para la próxima salida o reunión al aire libre del grupo, hablen con su dirige
 - Para los más chicos, activá el filtro de búsqueda segura del buscador y acompañá la búsqueda.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Aventura en línea / Investiga y planifica», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Aventura en línea / Investiga y planifica", traducida al rioplatense y adaptada.
 - Los consejos de búsqueda están adaptados por la AMGS de una guía de Childnet.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Aventura en línea / Investiga y planifica».
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título «Aventura en línea», en «Mes de la Prosperidad y la Vida Sana: set de actividades» (2023); enlace en las referencias.
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Aventura en línea / Investiga y planifica".
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título "Aventura en línea", en "Mes de la Prosperidad y la Vida Sana: set de actividades" (2023); enlace en las referencias.

@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -147,7 +147,7 @@ rama_rovers:
 Un juego de observación y deducción, como en las películas de detectives.
 
 ## Desarrollo
-1. El que dirige arma en un salón la escena de un «crimen» representado: muebles movidos, objetos tirados, huellas, pistas.
+1. El que dirige arma en un salón la escena de un "crimen" representado: muebles movidos, objetos tirados, huellas, pistas.
 2. Cada patrulla, por turno, entra al salón durante 5 o 10 minutos a mirar todo con atención, sin tocar nada.
 3. Después escribe un informe de lo que cree que pasó.
 4. Al final, el que dirige vuelve a representar lo que pasó de verdad, para que todos comparen.
@@ -172,7 +172,7 @@ Un juego de observación y deducción, como en las películas de detectives.
 Each patrol in turn has 5 or 10 minutes in a room where a crime has been enacted and then makes a report of what they think has taken place. The crime is then re-enacted.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 69, «Scene of the Crime». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 69, "Scene of the Crime". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Simple Friction Lock Bridge» (2008)"
+  - title: "Ropes and Poles, \"Simple Friction Lock Bridge\" (2008)"
     url: "https://ropesandpoles.blogspot.com/2008/09/simple-friction-lock-bridge.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -81,7 +81,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Simple Friction Lock Bridge» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Simple Friction Lock Bridge\" (CC BY-NC-SA 2.5)"
     year: 2008
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -148,7 +148,7 @@ Es un puente chiquito que se arma con nueve bastones y nada más: los palos pasa
 2. Prepará una lámina por patrulla con los pasos dibujados o con las fotos.
 
 ## Desarrollo
-Los nueve bastones se reparten así: cuatro largueros, que son los palos largos que van inclinados de una orilla hacia la otra y hacen de patas; dos travesaños, que van cruzados, de costado a costado del puente; y tres palos para el piso. Elijan una orilla «A» y una orilla «B», separadas más o menos el largo de un bastón y medio.
+Los nueve bastones se reparten así: cuatro largueros, que son los palos largos que van inclinados de una orilla hacia la otra y hacen de patas; dos travesaños, que van cruzados, de costado a costado del puente; y tres palos para el piso. Elijan una orilla "A" y una orilla "B", separadas más o menos el largo de un bastón y medio.
 
 1. Numeren los palos con tiza o cinta: largueros 1, 2, 3 y 4, travesaños A y B, y piso 1, 2 y 3.
 2. Pongan los largueros 1 y 2 en el suelo, paralelos, separados un poco menos que el largo de un travesaño (más o menos 1 metro). Sus pies apoyan en la orilla A y sus puntas apuntan hacia la orilla B.
@@ -172,8 +172,8 @@ Cuando todas las patrullas ya lo armaron una vez, se hace una carrera: gana la q
 - ¿Qué parte fue la más difícil?
 
 ## Notas para el educador
-- Es un buen «rompehielo» para una tarde de pionerismo. Una patrulla con práctica lo arma en dos minutos; la primera vez, calculá diez.
+- Es un buen "rompehielo" para una tarde de pionerismo. Una patrulla con práctica lo arma en dos minutos; la primera vez, calculá diez.
 - Antes de cualquier construcción: revisá sogas y palos (sin rajaduras ni partes podridas), guantes para los que tiran de sogas, y nadie se sube a nada hasta que un dirigente lo revise.
 
 ---
-**Fuente:** adaptada de la entrada «Simple Friction Lock Bridge» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2008/09/simple-friction-lock-bridge.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Simple Friction Lock Bridge" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2008/09/simple-friction-lock-bridge.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

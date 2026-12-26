@@ -3,12 +3,12 @@ title: "Ser o Tener"
 duration: "50 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/ser-o-tener/"
-description: "«Sería la persona más feliz del mundo si…»: cada scout hace su lista y la reparte entre la zona del ser y la del tener. Después, dos cuestionarios personales con figuras muestran a qué le da importancia: tener cosas, los recuerdos, los sueños o la amistad."
+description: "\"Sería la persona más feliz del mundo si…\": cada scout hace su lista y la reparte entre la zona del ser y la del tener. Después, dos cuestionarios personales con figuras muestran a qué le da importancia: tener cosas, los recuerdos, los sueños o la amistad."
 summary: "Clasificar lo que nos haría felices entre ser y tener."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Être ou avoir - Éclaireurs fiche 2» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Être ou avoir - Éclaireurs fiche 2\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/ser-o-tener.jpg"
@@ -49,7 +49,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/888-etre_ou_avoir_-_eclaireurs_fiche_2"
-    caption: "Ficha original: «Être ou avoir - Éclaireurs fiche 2» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Être ou avoir - Éclaireurs fiche 2\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -64,7 +64,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -113,15 +113,15 @@ rama_rovers:
 # Ser o Tener
 
 ## Resumen
-Cada scout se pregunta qué es lo que más le importa. Primero completa la frase «Sería la persona más feliz del mundo si…» y reparte sus respuestas entre la zona del «ser» y la del «tener». Después responde dos cuestionarios personales que muestran a qué le da más importancia. Es la ficha 2 de Sens'Action, de Les Scouts (Bélgica), versión Éclaireurs (Scouts).
+Cada scout se pregunta qué es lo que más le importa. Primero completa la frase "Sería la persona más feliz del mundo si…" y reparte sus respuestas entre la zona del "ser" y la del "tener". Después responde dos cuestionarios personales que muestran a qué le da más importancia. Es la ficha 2 de Sens'Action, de Les Scouts (Bélgica), versión Éclaireurs (Scouts).
 
 ## Objetivos
 - Preguntarse por lo que más nos importa y tomar conciencia de ello.
 
 ## Desarrollo
-1. **¿Ser o tener? (20 min).** Cada uno piensa en lo que importa en su vida y, en una hoja, completa: «Sería la persona más feliz del mundo si…», con todo lo que lo haría feliz. Armá dos zonas en un rotafolio: «ser» y «tener». Cada uno recorta sus respuestas y las pega en la zona que corresponde.
+1. **¿Ser o tener? (20 min).** Cada uno piensa en lo que importa en su vida y, en una hoja, completa: "Sería la persona más feliz del mundo si…", con todo lo que lo haría feliz. Armá dos zonas en un rotafolio: "ser" y "tener". Cada uno recorta sus respuestas y las pega en la zona que corresponde.
 
-   Entre todos, lean cada respuesta y ajusten la clasificación si hace falta. Si algo es difícil de clasificar, charlenlo. Por ejemplo, tener muchos amigos iría en «ser», porque lo que importa es vivir lindos momentos con ellos. Irse de vacaciones iría más en «ser» si lo que importa es descubrir cosas nuevas o pasar tiempo en familia, pero podría ir en «tener» si se asocia a tener plata para viajar. Cada uno negocia y elige según lo que le importa. ¿Qué zona quedó más llena?
+   Entre todos, lean cada respuesta y ajusten la clasificación si hace falta. Si algo es difícil de clasificar, charlenlo. Por ejemplo, tener muchos amigos iría en "ser", porque lo que importa es vivir lindos momentos con ellos. Irse de vacaciones iría más en "ser" si lo que importa es descubrir cosas nuevas o pasar tiempo en familia, pero podría ir en "tener" si se asocia a tener plata para viajar. Cada uno negocia y elige según lo que le importa. ¿Qué zona quedó más llena?
 2. **¿Y yo? (30 min).**
    - **Un cuestionario personal:** cada uno recibe un cuestionario y una grilla (anexos de Les Scouts) y los responde durante 15 minutos, solo y tranquilo, sabiendo que no hay puesta en común.
    - **Otro cuestionario:** reciben un segundo cuestionario y otra grilla, donde tienen que elegir para armar rankings.
@@ -141,9 +141,9 @@ Si tenés ganas, charlá con ellos sobre sus resultados y proponeles intercambia
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Être ou avoir - Éclaireurs fiche 2»
+### Éclaireurs: "Être ou avoir - Éclaireurs fiche 2"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/888-etre_ou_avoir_-_eclaireurs_fiche_2>
 

@@ -3,12 +3,12 @@ title: "Herramientas para la Calma"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/herramientas-para-la-calma/"
-description: "El grupo se ubica junto a la emoción que le despierta cada noticia ambiental, charla cómo pasar de una emoción negativa a una positiva y dibuja su «mano de la calma», con un truco en cada dedo para cuando aparecen la angustia o el enojo."
+description: "El grupo se ubica junto a la emoción que le despierta cada noticia ambiental, charla cómo pasar de una emoción negativa a una positiva y dibuja su \"mano de la calma\", con un truco en cada dedo para cuando aparecen la angustia o el enojo."
 summary: "Reconocer lo que sentimos frente a las noticias ambientales y armar una mano de trucos para calmarnos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future» (2024): «Mindful Toolbox»"
+  - "AMGS – World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\" (2024): \"Mindful Toolbox\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2024"
 version: "DRAFT"
@@ -63,7 +63,7 @@ references:
   - title: "Mindful Toolbox"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2023
-    series: "World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»"
+    series: "World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -123,10 +123,10 @@ rama_rovers:
 # Herramientas para la Calma
 
 ## Introducción
-La segunda parte ayuda a prepararse para los desafíos del futuro: manejar las emociones negativas que traen el cambio climático y los problemas ambientales, o practicar habilidades de orientación y de percepción del espacio que pueden hacer falta en una emergencia. En su diario, Miku cuenta que llegó a un lugar que antes era un bosque y ahora son kilómetros de ramas, barro y silencio. Pero recuerda lo que dijo Leydy Pech: «Estoy lista para pelear». Quizás, si se permite ordenar sus sentimientos, encuentre el camino.
+La segunda parte ayuda a prepararse para los desafíos del futuro: manejar las emociones negativas que traen el cambio climático y los problemas ambientales, o practicar habilidades de orientación y de percepción del espacio que pueden hacer falta en una emergencia. En su diario, Miku cuenta que llegó a un lugar que antes era un bosque y ahora son kilómetros de ramas, barro y silencio. Pero recuerda lo que dijo Leydy Pech: "Estoy lista para pelear". Quizás, si se permite ordenar sus sentimientos, encuentre el camino.
 
 ## Resumen
-A veces, pensar en el futuro rodeados de malas noticias sobre el ambiente puede asustar y angustiar. En esta actividad, el grupo reflexiona sobre lo que siente frente a distintos problemas ambientales y arma su propia «caja de herramientas» para transformar las emociones negativas en positivas.
+A veces, pensar en el futuro rodeados de malas noticias sobre el ambiente puede asustar y angustiar. En esta actividad, el grupo reflexiona sobre lo que siente frente a distintos problemas ambientales y arma su propia "caja de herramientas" para transformar las emociones negativas en positivas.
 
 ## Objetivos
 - Reconocer las emociones que despiertan los problemas ambientales.
@@ -167,19 +167,19 @@ A veces, pensar en el futuro rodeados de malas noticias sobre el ambiente puede 
 - ¿Qué noticias los hicieron sentir mejor? ¿Qué tienen en común?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS («Nuestro Mundo, Nuestro Futuro Próspero»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS ("Nuestro Mundo, Nuestro Futuro Próspero"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - La charla de los grupos es una oportunidad para explorar estrategias, consejos y trucos para las emociones negativas. Aprovechá lo que salió ahí para la mano de la calma.
 - Si alguien muestra una angustia fuerte o persistente, conviene hablarlo después en privado y, si hace falta, con su familia.
 - Para Castores y Manada, el paquete propone [El Guardián del Bosque](/activities/el-guardian-del-bosque/).
-- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió «caminar el mundo» contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
+- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió "caminar el mundo" contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
 
 ## Texto original completo de la actividad
 
-Actividad «Mindful Toolbox» del paquete *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Mindful Toolbox" del paquete *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 MIDDLE/OLDER YEARS Mindful Toolbox ACTIVITY TYPE: Discussion OBJECTIVE: Reflect on how we feel about different environmental issues and create our own ‘Mindful Toolbox’ to turn negative emotions into positive ones. 1 Find a comfortable place to sit together and start by discussing the earth around us. What do we notice is happening, encourage the group to think of good and bad examples and ask how this makes everyone feel. MATERIALS: Environmental Statements, Paper, Pens, 2 3 • How does it make you feel when you hear about environmental issues in the news? • What do you think we can do to help the environment? 4 5 42 6 Paper, enough one sheet per participants + five (5) extra sheets Some prompts that could be used are: • What environmental issues do you see happening in the world or in your community? 20 Mins Ask participants to think of a mixture of positive emotions (eg: happy, excited, joyful) and negative emotions (eg. upset, angry, annoyed, frustrated). Think of at least 10 different emotions. Write these emotions on a piece of paper and stick these around the room. Explain that you will randomly read out a series of environmental statements and ask participants to stand near the emotion that most describes how they feel about the statement. Let participants know that there are no right or wrong answers and that it’s okay to be at a different location from their friends. In their groups participants must choose one positive and negative emotion. Participants should then discuss how they would move from their negative emotion to their positive emotion (eg: If you're feeling upset, what are ways you could make yourself calm). This discussion should take around 5 minutes. Note: This discussion is an opportunity for participants to explore more about strategies, tips, and tricks they could use when feeling these negative emotions. 7 Once participants have completed their discussion, they will move on to creating their “Mindfulness Hand”. To create their “Mindfulness Hand”, participants will first be required to draw an outline of their hand on a piece of paper. 8 Once they have drawn around their hands participants must write down a tip or trick they could use when they feel negative emotions. Each finger of their hand drawn should contain a tip or trick. This activity would be a perfect opportunity for participants to reflect on the conversations they had earlier during the first part of the game. For example: • When I’m feeling sad I can try to go out and take a walk in nature. • When I’m feeling anxious I can talk to a trusted adult or friend. • Painting always helps me feel better when I am upset, angry, or annoyed. • Go for a run. • Listening to my favourite songs makes me happy. Read through each statement following the instructions above. When participants arrive at their chosen emotion, they must discuss with their group why the statement makes them feel that way. Once all statements have been read out, split participants into small groups. 43 ENVIRONMENTAL STATEMENTS Your school launches a campaign to reduce waste and recycle more. This is to encourage students and staff to reduce waste, recycle, and compost. It has been very hot where you have been staying. People aren’t able to go out because of this and many people have been getting ill. There is an increase in the sea level due to the melting of ice caps in Antarctica and Greenland. Your grocery stops providing single-use plastic bags to their customers. Your housing area starts a carpooling service for those who go to the same school. This is to reduce the amount of cars on the road and carbon emissions in the air. You go to your local beach and find it scattered with rubbish. Kids are unable to play as they might have broken glass and other unsafe stuff around them. All the trees in your neighbourhood are being cut down and no trees are being replanted. Houses and businesses where you live have installed solar panels to use more renewable and cleaner energy. A nearby forest is protected from deforestation and logging, to make sure wildlife is being protected. 44 You hear news about the bleaching of coral reefs due to ocean warming, impacting marine biodiversity and tourism. 45
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»*. «Mindful Toolbox». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"*. "Mindful Toolbox". London: WAGGGS.

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -89,7 +89,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -167,7 +167,7 @@ Una técnica de cocina de campamento, tomada de Horace Kephart, para saber armar
 1. Se clava en el suelo una estaca con horqueta. Sobre ella se apoya una rama verde, inclinada desde el suelo hacia arriba, y se le pone una piedra encima en la punta de abajo. Así se puede regular la altura de la olla.
 2. En la punta de arriba la rama tiene una muesca o un muñón de ramita para colgar la olla, que debe quedar a unos 30 centímetros del suelo.
 3. Se junta un atado de ramitas secas, del grosor de un lápiz al de un dedo. No se usan las que están tiradas en el suelo, porque suelen estar húmedas o podridas. Mejor si es madera dura, que dura más.
-4. Con tres de los mejores palitos se hacen «palitos de virutas»: se les sacan virutas finas a lo largo de la mitad del palito, sin cortarlas del todo. Se paran en trípode bajo la olla, con los rulos para abajo.
+4. Con tres de los mejores palitos se hacen "palitos de virutas": se les sacan virutas finas a lo largo de la mitad del palito, sin cortarlas del todo. Se paran en trípode bajo la olla, con los rulos para abajo.
 5. Alrededor se arma una pirámide chica con las otras ramitas, del tamaño de un sombrero, dejando espacio para que pase el aire.
 6. Se encienden los palitos de virutas. Hierve enseguida. Se alimenta con ramitas.
 7. Mientras tanto se consiguen dos troncos de unos 10 o 12 centímetros de grosor, o dos piedras planas. Cuando la olla hirvió, la leña ya es brasa: se sacan los tizones que humean, se ponen los dos troncos a los lados de las brasas, paralelos y nivelados, y se apoya la sartén encima. En veinte minutos está la comida.
@@ -189,7 +189,7 @@ Una técnica de cocina de campamento, tomada de Horace Kephart, para saber armar
 
 > **Nota ambiental:** donde la leña es escasa o está prohibido juntarla, se cocina con calentador. Las ramas verdes para colgar la olla se toman solo donde se permite y de árboles que no se dañan. Si no, se lleva un trípode o una parrilla.
 
-> **Nota para el educador:** esta ficha complementa «Preparar y Encender un Fuego» y «Incendios de Campo», de las colecciones de B-P.
+> **Nota para el educador:** esta ficha complementa "Preparar y Encender un Fuego" y "Incendios de Campo", de las colecciones de B-P.
 
 ## Texto original completo de la actividad
 

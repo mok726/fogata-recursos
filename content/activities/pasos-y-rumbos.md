@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -148,7 +148,7 @@ Un juego a ciegas en el que hay que encontrar a los compañeros y reconocerlos s
 5. Los jugadores se pueden agachar para esquivarlo, pero no pueden mover los pies del lugar donde quedaron.
 6. Cuando el ciego toca a alguien, trata de reconocerlo por el tacto y dice su nombre. Si acierta, cambian de lugar: el que fue reconocido pasa a ser el ciego y se empieza de nuevo. Si se equivoca, sigue buscando hasta acertar.
 
-**Pasos con brújula (variante del original):** se juega igual, pero a cada jugador se le dice, además de la cantidad de pasos, una dirección de la brújula (por ejemplo, «cinco pasos al Este»). Antes de empezar, el que dirige muestra dónde quedan los puntos cardinales. Si un jugador sale para el lado equivocado, pierde una vida. El que pierde tres vidas paga una prenda al final del juego.
+**Pasos con brújula (variante del original):** se juega igual, pero a cada jugador se le dice, además de la cantidad de pasos, una dirección de la brújula (por ejemplo, "cinco pasos al Este"). Antes de empezar, el que dirige muestra dónde quedan los puntos cardinales. Si un jugador sale para el lado equivocado, pierde una vida. El que pierde tres vidas paga una prenda al final del juego.
 
 ## Cierre
 - ¿Cómo saben para dónde queda el Noreste si solo conocen el Norte?
@@ -167,7 +167,7 @@ One player is blindfold, each other player in turn comes up to him and is allott
 Played just as the above except that each player is given a compass direction as well as a number of steps. If he fails to go in the right direction he loses a life, and after three lives is executed by bending down back to the rest about 15 yards away while each player not to be executed has a shot with a soft ball (tennis ball).
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, «Steps» y n.º 4, «Compass Steps». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, "Steps" y n.º 4, "Compass Steps". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

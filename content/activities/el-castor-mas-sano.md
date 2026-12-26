@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Salud y TIC» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Salud y TIC\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -147,7 +147,7 @@ rama_rovers:
 # El Castor Más Sano
 
 ## Resumen
-Es un juego de tablero gigante. Los castores avanzan con un dado y, en cada casilla, les toca una situación de la vida diaria, una adivinanza sobre el cuerpo, una mímica o una pregunta sobre hábitos saludables. El primero en llegar a la meta es «el castor más sano». Fue el segundo premio del concurso de Scouts de España.
+Es un juego de tablero gigante. Los castores avanzan con un dado y, en cada casilla, les toca una situación de la vida diaria, una adivinanza sobre el cuerpo, una mímica o una pregunta sobre hábitos saludables. El primero en llegar a la meta es "el castor más sano". Fue el segundo premio del concurso de Scouts de España.
 
 ## Objetivos
 1. Conocer lo básico sobre la salud y lo que influye en ella.
@@ -162,13 +162,13 @@ Es un juego de tablero gigante. Los castores avanzan con un dado y, en cada casi
 ## Desarrollo
 1. Cada castor tira el dado y avanza. Según la casilla:
 2. **Situaciones** (ejemplos):
-   - «Salí a la calle cuando llovía y me resfrié»: pierde un turno.
-   - «¿Te gusta comer verduras?» Sí: avanza 2. No: retrocede 2, porque las verduras nos ayudan a crecer.
-   - «Me lavo los dientes después de merendar»: avanza 4.
-   - «Me lavo las manos antes de comer»: avanza 2.
-   - «Ayudo a poner o levantar la mesa»: avanza 3.
-   - «No le hice caso a papá cuando me dijo que tomara todo el jugo»: retrocede 1.
-   - «Me lavo la cara a la mañana cuando me lo piden»: avanza 1.
+   - "Salí a la calle cuando llovía y me resfrié": pierde un turno.
+   - "¿Te gusta comer verduras?" Sí: avanza 2. No: retrocede 2, porque las verduras nos ayudan a crecer.
+   - "Me lavo los dientes después de merendar": avanza 4.
+   - "Me lavo las manos antes de comer": avanza 2.
+   - "Ayudo a poner o levantar la mesa": avanza 3.
+   - "No le hice caso a papá cuando me dijo que tomara todo el jugo": retrocede 1.
+   - "Me lavo la cara a la mañana cuando me lo piden": avanza 1.
 3. **Adivinanzas** (avanza 5 si acierta): huesos, orejas, dientes, lágrimas, lengua, corazón, ombligo, dedos, nariz, labios, pie… (están todas en el texto original de abajo).
 4. **Pruebas** (avanza 4): cantar una canción con la Colonia; que adivinen una mímica (lavarse los dientes, acostarse, desayunar); reventar un globo sentándose encima; bailar todos juntos; voltear 2 botellas con menos de 4 tiros; que adivinen un dibujo (ducha, almohada, cama, pijama, ojotas).
 5. **Preguntas** (avanza 3): ¿por qué nos lavamos los dientes?, ¿por qué nos lavamos las manos antes de comer?, ¿cuándo comemos golosinas? (solo a veces), ¿las verduras se comen solo en puré? (no, hay muchas formas), ¿por qué hay que vacunarse?, ¿para qué sirve dormir?, ¿es lo mismo descansar que dormir?
@@ -181,9 +181,9 @@ Es un juego de tablero gigante. Los castores avanzan con un dado y, en cada casi
 ### Evaluación
 La actividad salió bien si los castores participan, aprenden cosas nuevas y corrigen lo que sabían mal.
 
-> **Nota para el educador:** algunas respuestas del original conviene actualizarlas. Para chicos de 5 a 7 años se recomiendan entre 10 y 13 horas de sueño por día, no 7 u 8. Y es mejor comer la fruta entera que tomarla en jugo, aunque sea exprimido. Consultá las guías alimentarias de tu país (en Argentina, por ejemplo, las Guías Alimentarias para la Población Argentina). La casilla «¿Lloraste al vacunarte? Sí: avanzá» puede reemplazarse por una que no premie ni castigue el miedo.
+> **Nota para el educador:** algunas respuestas del original conviene actualizarlas. Para chicos de 5 a 7 años se recomiendan entre 10 y 13 horas de sueño por día, no 7 u 8. Y es mejor comer la fruta entera que tomarla en jugo, aunque sea exprimido. Consultá las guías alimentarias de tu país (en Argentina, por ejemplo, las Guías Alimentarias para la Población Argentina). La casilla "¿Lloraste al vacunarte? Sí: avanzá" puede reemplazarse por una que no premie ni castigue el miedo.
 
-> **Nota de adaptación:** el original propone «dar las buenas noches con un beso a otro castor». Acá lo cambiamos por desearle buenas noches con palabras o un saludo, sin contacto.
+> **Nota de adaptación:** el original propone "dar las buenas noches con un beso a otro castor". Acá lo cambiamos por desearle buenas noches con palabras o un saludo, sin contacto.
 
 ## Texto original completo de la actividad
 

@@ -146,7 +146,7 @@ Cada uno de los más grandes lleva a caballito a uno más chico. Los caballeros 
 ## Desarrollo
 Un juego de caballeros y caballos: los jinetes, montados a caballito, tratan de bajar del caballo a los del otro equipo.
 
-1. Cada uno de los chicos más grandes elige a uno más chico y lo carga a caballito, es decir, en la espalda, con el chico más chico agarrado de sus hombros y las piernas a los costados. El grande es el «caballo» y el chico es el «caballero».
+1. Cada uno de los chicos más grandes elige a uno más chico y lo carga a caballito, es decir, en la espalda, con el chico más chico agarrado de sus hombros y las piernas a los costados. El grande es el "caballo" y el chico es el "caballero".
 2. Las parejas se dividen en dos compañías, que se desafían a combatir. Puede ser en duelos de a una pareja por vez o en una pelea general, todos contra todos.
 3. Los caballeros tratan de tirarse unos a otros al suelo. Los caballos pueden ayudar haciendo fuerza con su peso en el tirón o embistiendo contra los rivales.
 4. Cuando un caballero toca el suelo con un pie, queda eliminado y no sigue jugando.
@@ -170,10 +170,10 @@ Each of the bigger boys chooses a small one and gives him a " pick-a-back." Thes
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XII (Games for Strength), juego 7: «Tournaments». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XII (Games for Strength), juego 7: "Tournaments". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

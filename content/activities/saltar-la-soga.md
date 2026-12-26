@@ -155,7 +155,7 @@ Un ejercicio de la Primera Estrella de los lobatos: saltar la soga girándola ha
 3. Se para bien derecho, con los hombros abajo y las puntas de los pies casi tocando la soga. Cuando la soga le pasa por arriba de la cabeza, salta un poquito hacia afuera.
 4. Entre salto y salto grande hace un saltito chico, mientras la soga está arriba. Eso lo ayuda a mantener el equilibrio y el ritmo.
 5. Después prueba girar la soga solo. Empieza con la soga adelante y mantiene la espalda derecha todo el tiempo.
-6. Tiene que caer en puntas de pie, sin golpe, «ágil como una cabra de montaña», y no sobre los talones «como un elefante».
+6. Tiene que caer en puntas de pie, sin golpe, "ágil como una cabra de montaña", y no sobre los talones "como un elefante".
 
 **La prueba:** para la Primera Estrella hay que saltar treinta veces seguidas, hacia atrás y solo. B-P recomienda practicar en casa.
 

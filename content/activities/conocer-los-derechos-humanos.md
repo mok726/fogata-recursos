@@ -5,7 +5,7 @@ duration: "1 hora"
 duration_detail: "Una o varias sesiones, según la profundidad"
 layout: "layouts/activity.njk"
 permalink: "/activities/conocer-los-derechos-humanos/"
-description: "Los participantes revisan lo que saben de los Derechos Humanos, exploran la «tabla periódica de los derechos» y buscan situaciones cotidianas donde no se cumplen, para pasar de conocerlos a cumplirlos y hacerlos cumplir."
+description: "Los participantes revisan lo que saben de los Derechos Humanos, exploran la \"tabla periódica de los derechos\" y buscan situaciones cotidianas donde no se cumplen, para pasar de conocerlos a cumplirlos y hacerlos cumplir."
 summary: "Descubrir cuánto conocemos los Derechos Humanos y dónde no se cumplen en lo cotidiano."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -146,11 +146,11 @@ rama_rovers:
 # Conocer los Derechos Humanos
 
 ## Resumen
-Se anota lo que el grupo sabe sobre los Derechos Humanos (año, número de artículos, derechos que recuerdan), se presenta la «tabla periódica de los derechos» y las tres generaciones de derechos, y en grupos de 5 o 6 se buscan situaciones cotidianas cercanas donde estos derechos no se cumplen. Se cierra con una reflexión sobre lo que podemos aportar.
+Se anota lo que el grupo sabe sobre los Derechos Humanos (año, número de artículos, derechos que recuerdan), se presenta la "tabla periódica de los derechos" y las tres generaciones de derechos, y en grupos de 5 o 6 se buscan situaciones cotidianas cercanas donde estos derechos no se cumplen. Se cierra con una reflexión sobre lo que podemos aportar.
 
 ## Desarrollo
 1. Pedí que comenten lo que saben sobre los Derechos Humanos: el año de su promulgación, el número de artículos y los derechos que recuerden. Anotá todo lo que aparezca: sirve para darse cuenta del grado de conocimiento (o desconocimiento).
-2. Presentá la «tabla periódica de los Derechos» y explicá brevemente las tres generaciones de derechos, señalando las características de cada una.
+2. Presentá la "tabla periódica de los Derechos" y explicá brevemente las tres generaciones de derechos, señalando las características de cada una.
 3. Dividí a los chicos en grupos de 5 o 6, con una tableta o pantalla por grupo para consultar la tabla, y pedí que busquen situaciones cotidianas, lo más cercanas posible, en las que estos derechos no se cumplan.
 
 ## Cierre
@@ -207,6 +207,6 @@ Reflexionar en el grupo grande a partir de preguntas como estas:
 - A nuestro nivel, ¿Qué significa el artículo 29? ¿Qué podemos aportar personalmente para que se cumplan estos derechos en nuestro entorno?
 Los DDHH no son una teoría que hay que conocer. Debemos conocerlos para cumplirlos y hacerlos cumplir.
 ---
-**Fuente:** *Conocer los derechos humanos*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Conocer los derechos humanos*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

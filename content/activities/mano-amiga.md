@@ -8,7 +8,7 @@ summary: "Saber a quién recurrir cuando algo en internet nos hace sentir mal o 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Mano amiga» (p. 138-139)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Mano amiga\" (p. 138-139)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -157,11 +157,11 @@ Internet sirve para un montón de cosas: buscar información, escuchar música, 
 - Pedir ayuda no es mandar al frente a nadie ni ser débil: es lo que hace alguien que se cuida.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Mano amiga», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Mano amiga", traducida al rioplatense y adaptada.
 - Para los que todavía no leen ni escriben: imprimí los dibujos de cada lugar de ayuda para cada uno y que los peguen en los dedos de su mano amiga.
-- El original propone buscar «línea de ayuda de internet + tu país». En Argentina, por ejemplo, están la Línea 102 (derechos de niñas, niños y adolescentes) y la Línea 137 (violencia familiar y sexual); para grooming y otros delitos en línea se puede denunciar ante el Ministerio Público Fiscal o la policía. Verificá los números vigentes en tu país antes de la actividad.
+- El original propone buscar "línea de ayuda de internet + tu país". En Argentina, por ejemplo, están la Línea 102 (derechos de niñas, niños y adolescentes) y la Línea 137 (violencia familiar y sexual); para grooming y otros delitos en línea se puede denunciar ante el Ministerio Público Fiscal o la policía. Verificá los números vigentes en tu país antes de la actividad.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Mano amiga».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Mano amiga".

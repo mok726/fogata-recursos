@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -136,11 +136,11 @@ rama_rovers:
 # Robar la Huerta
 
 ## Resumen
-Un juego de ronda en el que un «ladrón» tiene que robar una manzana sin saber quién es el que la cuida.
+Un juego de ronda en el que un "ladrón" tiene que robar una manzana sin saber quién es el que la cuida.
 
 ## Desarrollo
-1. Los jugadores forman una ronda. Uno hace de «ladrón» y sale del salón un momento para no ver lo que pasa.
-2. Mientras tanto, se elige en secreto a uno de la ronda para que sea el «granjero», el dueño de la huerta. En el centro de la ronda se pone una «manzana» (puede ser una manzana de verdad, una pelota o cualquier objeto).
+1. Los jugadores forman una ronda. Uno hace de "ladrón" y sale del salón un momento para no ver lo que pasa.
+2. Mientras tanto, se elige en secreto a uno de la ronda para que sea el "granjero", el dueño de la huerta. En el centro de la ronda se pone una "manzana" (puede ser una manzana de verdad, una pelota o cualquier objeto).
 3. Vuelve el ladrón. Elige un lugar de la ronda, entra por ahí, va hasta el centro y trata de agarrar la manzana y escaparse.
 4. El granjero no se puede mover hasta que el ladrón toca la manzana. Apenas la toca, el granjero sale a perseguirlo.
 5. El ladrón tiene que salir de la ronda por el mismo lugar por donde entró. Como no sabe quién es el granjero, le conviene fijarse bien dónde entra y estar atento a quién se mueve.
@@ -160,7 +160,7 @@ Un juego de ronda en el que un «ladrón» tiene que robar una manzana sin saber
 Players in circle, “robber” is sent out of the room, “farmer” is chosen, and an “apple” put in the centre of circle. Robber enters the circle and tries to grab the apple and get out of the circle without being touched by the farmer, whom he does not know. The farmer may not move till the apple is touched. Robber must leave the circle at the same point as he entered.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, «Robbing the Orchard». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, "Robbing the Orchard". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -185,7 +185,7 @@ Reflexioná sobre el concepto de soberanía alimentaria y cómo se relaciona con
 ## Cierre
 - ¿Qué es la soberanía alimentaria y por qué es importante?
 - ¿Cómo se relaciona con el hambre?
-- ¿Qué compromiso adquieres para apoyar la soberanía alimentaria?
+- ¿Qué compromiso asumís para apoyar la soberanía alimentaria?
 
 ---
 ## Texto original completo de la actividad

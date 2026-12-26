@@ -9,9 +9,9 @@ summary: "Una campaña de salud en el barrio contra la deshidratación por diarr
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Agua de vida», área Sociabilidad, p. 103. Idea original: Central de Coordinación REME en convenio con OSI/UNICEF, a partir de una idea de Vania D’Angelo Dohme, Equipo REME Brasil"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Agua de vida\", área Sociabilidad, p. 103. Idea original: Central de Coordinación REME en convenio con OSI/UNICEF, a partir de una idea de Vania D’Angelo Dohme, Equipo REME Brasil"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -59,7 +59,7 @@ tags:
   - "barrio"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -175,11 +175,11 @@ Evalúen la actividad contra los objetivos, con todas las organizaciones y perso
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Agua de vida». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Agua de vida". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Agua de vida» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Agua de vida" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **AGUA DE VIDA**
 
@@ -434,7 +434,7 @@ En el tratamiento de la diarrea es fundamental evitar el déficit nutricional po
 
 Por esta razón, el principio de mantenimiento de la alimentación busca reanudar rápidamente la lactancia materna u otros tipos de alimentación. Apenas el niño recobre el apetito debe tomar sus alimentos, no existiendo motivos para esperar que la diarrea pase.
 
-Los niños que «comen de todo» seguirán , sin embargo, un régimen blando sin residuos.
+Los niños que "comen de todo" seguirán , sin embargo, un régimen blando sin residuos.
 
 Pueden comer • • • • • • • • • • • •
 
@@ -556,7 +556,7 @@ RESPUESTA 27. Falso. La diarrea puede afectarnos a todos, no importa nuestra eda
 
 PREGUNTA 45. Verdadero o Falso: A los niños mayores de un año se les debe dar 1 taza de SRO después de cada deposición. 46. ¿Es importante dar líquidos mientras dura la diarrea? 47. ¿Se puede preparar una solución de SRO en forma casera? 48. ¿Qué ingredientes se necesitan para elaborar una solución de SRO casera? 49. Verdadero o Falso: Es mejor tomar SRO cuando el agua aún está tibia porque entonces no tendrá gérmenes. 50. ¿Puede hervirse la solución de SRO una vez que ha sido preparada? 51. ¿Puede prepararse SRO para que dure una semana?
 
-52. Verdadero o Falso: Mientras el niño esté con diarrea debe comer alimentos «blandos». 53. ¿Se puede prevenir la diarrea? 54. ¿La leche materna evita la diarrea? 55. ¿Qué se puede hacer cuando no tenemos agua potable para nuestro consumo? 56. ¿Por qué es importante lavarse las manos antes de comer? 57. Verdadero o Falso: Debemos lavar cuidadosamente las frutas y verduras antes de comerlas. 58. ¿Por qué es importante mantener la basura tapada? 59. ¿Qué medidas de higiene se deben tomar en un lugar donde se preparan alimentos?
+52. Verdadero o Falso: Mientras el niño esté con diarrea debe comer alimentos "blandos". 53. ¿Se puede prevenir la diarrea? 54. ¿La leche materna evita la diarrea? 55. ¿Qué se puede hacer cuando no tenemos agua potable para nuestro consumo? 56. ¿Por qué es importante lavarse las manos antes de comer? 57. Verdadero o Falso: Debemos lavar cuidadosamente las frutas y verduras antes de comerlas. 58. ¿Por qué es importante mantener la basura tapada? 59. ¿Qué medidas de higiene se deben tomar en un lugar donde se preparan alimentos?
 
 60. Verdadero o Falso: Una alimentación equilibrada nos permite crecer sanos y fuertes. 61. ¿Cuál es la sigla que identifica a la Terapia de Rehidratación Oral?
 
@@ -602,7 +602,7 @@ Cualquier tema es útil; se pueden escribir obras tanto sobre el amor como sobre
 
 Decidido el tema -y conocidos los aspectos técnicos que lo respaldan, en caso que fuera necesario- debe escribirse un breve resumen de lo que se quiere decir sobre el tema escogido en la obra. Esto es importante puesto que se pueden decir muchas cosas sobre un mismo tema y de no estar delimitado con anterioridad será difícil guiar el trabajo de redacción.
 
-Finalmente, es necesario reducir este resumen a una sola frase que se conocerá como premisa. Esta será una especie de «columna vertebral» del trabajo que se desarrollará a continuación. Por ejemplo, si el tema es los beneficios del reciclaje de desperdicios, podemos establecer la siguiente premisa: "Reciclando material orgánico podemos obtener energía de buena calidad".
+Finalmente, es necesario reducir este resumen a una sola frase que se conocerá como premisa. Esta será una especie de "columna vertebral" del trabajo que se desarrollará a continuación. Por ejemplo, si el tema es los beneficios del reciclaje de desperdicios, podemos establecer la siguiente premisa: "Reciclando material orgánico podemos obtener energía de buena calidad".
 
 LA HISTORIA
 
@@ -612,7 +612,7 @@ La presentación es la primera parte de la historia, y en ella se dan a conocer 
 
 El conflicto, por su parte, es el enfrentamiento que se produce en la obra cuando la fuerza antagónica le impide a la fuerza protagónica alcanzar su objetivo.
 
-Ejemplo: «Caperucita Roja»
+Ejemplo: "Caperucita Roja"
 
 PRESENTACIÓN:
 
@@ -634,15 +634,15 @@ Las fuerzas protagónicas y antagónicas pueden estar representadas por un perso
 
 LA ESTRUCTURA
 
-Cuando hablamos de estructura de una obra de teatro, nos referimos a la división de ésta en actos y escenas. Cada acto representa una «unidad dramática» que cuenta con presentación, nudo y desenlace y que, a su vez, se encuentra subdividida en escenas, las que se definen por las entradas y salidas de los personajes.
+Cuando hablamos de estructura de una obra de teatro, nos referimos a la división de ésta en actos y escenas. Cada acto representa una "unidad dramática" que cuenta con presentación, nudo y desenlace y que, a su vez, se encuentra subdividida en escenas, las que se definen por las entradas y salidas de los personajes.
 
 Tanto los actos como las escenas deben tener un objetivo claro y definido, que eviten, como ya hemos dicho, desviarse del tema. Además, puede dárseles un título que ayude a definirlos.
 
-EJEMPLO: «CAPERUCITA ROJA»
+EJEMPLO: "CAPERUCITA ROJA"
 
 PRIMER ACTO:
 
-«El Error de Caperucita»
+"El Error de Caperucita"
 
 OBJETIVO DEL ACTO:
 
@@ -650,7 +650,7 @@ Mostrar que Caperucita desobedece la advertencia de su madre.
 
 PRIMERA ESCENA:
 
-«La Misión Peligrosa»
+"La Misión Peligrosa"
 
 OBJETIVOS DE LA ESCENA:
 
@@ -660,7 +660,7 @@ OBJETIVOS DE LOS PERSONAJES: - Caperucita: obedecer a su madre. - Madre: adverti
 
 SEGUNDA ESCENA:
 
-«Encuentro con el Lobo»
+"Encuentro con el Lobo"
 
 OBJETIVOS DE LA ESCENA:
 
@@ -680,7 +680,7 @@ Como ya hemos dicho, los personajes tienen características físicas y sicológi
 
 Pero además es importante el lenguaje, ya que, entre otros factores, crea el nexo entre el espectador y la obra. Diálogos demasiado extensos, por ejemplo, podrán no ser atractivos para los espectadores. Por ello es importante que el lenguaje sea poco descriptivo; ágil y conciso, utilizando pocas palabras para decir lo que se quiere decir; expresivo del mundo cultural al que pertenecen los espectadores y que posea algo de humor.
 
-La obra se escribe siempre en un lenguaje audiovisual, los textos van acompañados de gestos que los actores realizan sobre el escenario, lo que permite una especial síntesis. Por ejemplo, si queremos demostrar que el lobo está hambriento, no lo haremos decir «tengo hambre», sino que pondremos: «- Lobo (sobándose el vientre): ¡Mmm… un conejito!». De esta forma, es posible mostrar de una manera visual y auditiva que el lobo tiene hambre y además entregar información sobre lo que al personaje le gusta comer.
+La obra se escribe siempre en un lenguaje audiovisual, los textos van acompañados de gestos que los actores realizan sobre el escenario, lo que permite una especial síntesis. Por ejemplo, si queremos demostrar que el lobo está hambriento, no lo haremos decir "tengo hambre", sino que pondremos: "- Lobo (sobándose el vientre): ¡Mmm… un conejito!". De esta forma, es posible mostrar de una manera visual y auditiva que el lobo tiene hambre y además entregar información sobre lo que al personaje le gusta comer.
 
 Siempre es recomendable repetir la información importante, acompañándola de gestos y movimientos que aseguren la comprensión del público.
 
@@ -724,9 +724,9 @@ Una vez que en conjunto se ha creado o seleccionado una obra de teatro (ver anex
 
 DIRECCIÓN
 
-Siempre es bueno buscar la asesoría de una persona con experiencia en dirección de montajes teatrales; si esto no fuera posible, deberá elegirse a uno de los integrantes del grupo para que asuma la responsabilidad de director. En ambos casos, debe quedar claro que el director no es el «dueño» de la obra, sino una persona que asume la responsabilidad de guiar el trabajo de los actores y ordenar la puesta en escena. Por lo anterior, el director deberá escuchar las opiniones de todos sus compañeros y, junto con ellos, buscar la mejor manera de dar a conocer el mensaje que se quiere hacer llegar al público.
+Siempre es bueno buscar la asesoría de una persona con experiencia en dirección de montajes teatrales; si esto no fuera posible, deberá elegirse a uno de los integrantes del grupo para que asuma la responsabilidad de director. En ambos casos, debe quedar claro que el director no es el "dueño" de la obra, sino una persona que asume la responsabilidad de guiar el trabajo de los actores y ordenar la puesta en escena. Por lo anterior, el director deberá escuchar las opiniones de todos sus compañeros y, junto con ellos, buscar la mejor manera de dar a conocer el mensaje que se quiere hacer llegar al público.
 
-Quien asuma la dirección deberá preocuparse principalmente de crear un ambiente de búsqueda creativo, ordenado y constructivo; moderar al grupo en la elección de los «actores» que asumirán los diferentes personajes; analizar junto a ellos los personajes y ayudar en su caracterización; obtener una unidad de estilo; analizar las escenas del texto para buscar lo más importante de resaltar en cada una de ellas; trabajar en conjunto con el productor para mantener una unidad en la propuesta; determinar, junto al grupo, el calendario de ensayos y hacerlo cumplir; y, por último, moderar los debates que surjan durante el trabajo.
+Quien asuma la dirección deberá preocuparse principalmente de crear un ambiente de búsqueda creativo, ordenado y constructivo; moderar al grupo en la elección de los "actores" que asumirán los diferentes personajes; analizar junto a ellos los personajes y ayudar en su caracterización; obtener una unidad de estilo; analizar las escenas del texto para buscar lo más importante de resaltar en cada una de ellas; trabajar en conjunto con el productor para mantener una unidad en la propuesta; determinar, junto al grupo, el calendario de ensayos y hacerlo cumplir; y, por último, moderar los debates que surjan durante el trabajo.
 
 Al momento de revisar el trabajo final, el director debe tener especial cuidado en los siguientes aspectos: • • • •
 
@@ -740,7 +740,7 @@ Una forma simple de acercarse a la construcción del personaje es que el actor s
 
 Para comenzar el trabajo de caracterización puede ser útil recordar la forma de ser de alguien que tenga algún parecido con el personaje, teniendo especial cuidado con no abusar de ello. El camino del análisis con la ayuda del grupo, incorporando la propia emotividad y experiencia del actor, serán siempre la manera más sincera, completa y personal de llegar al personaje.
 
-Para finalizar, algunas recomendaciones respecto a los ensayos: • los actores deben tener asignado su personaje antes del primer ensayo, de modo que puedan aprender sus parlamentos para dicha ocasión; • es recomendable comenzar con un breve juego de precalentamiento corporal y concentración. Esto permitirá «soltar» a los actores e introducirlos en el trabajo; • durante los primeros ensayos se pueden improvisar movimientos y actitudes. Con las sugerencias del grupo y del director, se logrará un trabajo más completo que permitirá llegar a la mejor solución; • la mejor forma de representar una escena será siempre la que narre de forma más clara la historia; • se partirá ensayando las escenas en orden sucesivo, una vez que estén claras, se ensayarán las canciones, coreografías, acrobacias y otro tipo de atractivos que se hayan agregado al montaje.
+Para finalizar, algunas recomendaciones respecto a los ensayos: • los actores deben tener asignado su personaje antes del primer ensayo, de modo que puedan aprender sus parlamentos para dicha ocasión; • es recomendable comenzar con un breve juego de precalentamiento corporal y concentración. Esto permitirá "soltar" a los actores e introducirlos en el trabajo; • durante los primeros ensayos se pueden improvisar movimientos y actitudes. Con las sugerencias del grupo y del director, se logrará un trabajo más completo que permitirá llegar a la mejor solución; • la mejor forma de representar una escena será siempre la que narre de forma más clara la historia; • se partirá ensayando las escenas en orden sucesivo, una vez que estén claras, se ensayarán las canciones, coreografías, acrobacias y otro tipo de atractivos que se hayan agregado al montaje.
 
 PRODUCCIÓN
 
@@ -756,9 +756,9 @@ Un buen equipo de producción debe respetar el diseño general de la puesta en e
 
 DISEÑO DEL ESPACIO
 
-Cuando se habla de diseño del espacio, es conveniente distinguir entre «espacio teatral», «área escénica» y «área de servicios».
+Cuando se habla de diseño del espacio, es conveniente distinguir entre "espacio teatral", "área escénica" y "área de servicios".
 
-El «espacio teatral» corresponde al espacio general donde se va a desarrollar el hecho teatral, es decir, donde se enmarca y transcurre la acción dramática, mucho más allá del puro escenario lo que, evidentemente, incluye al público. El «área escénica» se refiere al espacio o zona específicos en que se desenvuelven los actores. Por último, el «área de servicios» corresponde a las zonas que se utilizan para almacenar, circular, esperar y trabajar. • Para la realización de una obra de teatro callejero, el «espacio teatral» puede disponerse de diferentes formas. Un posibilidad es hacerlo de manera Circular, de modo que los actores sean rodeados por el público; otra forma es utilizando un esquema Semicircular, el que consiste en distribuir al público en un semicírculo frente al escenario; por último, puede disponerse de manera Envolvente, desarrollando la acción en medio de los espectadores. Esta última forma permite involucrar totalmente al público en el espacio, pero exige de cierta experiencia en el manejo con la gente.
+El "espacio teatral" corresponde al espacio general donde se va a desarrollar el hecho teatral, es decir, donde se enmarca y transcurre la acción dramática, mucho más allá del puro escenario lo que, evidentemente, incluye al público. El "área escénica" se refiere al espacio o zona específicos en que se desenvuelven los actores. Por último, el "área de servicios" corresponde a las zonas que se utilizan para almacenar, circular, esperar y trabajar. • Para la realización de una obra de teatro callejero, el "espacio teatral" puede disponerse de diferentes formas. Un posibilidad es hacerlo de manera Circular, de modo que los actores sean rodeados por el público; otra forma es utilizando un esquema Semicircular, el que consiste en distribuir al público en un semicírculo frente al escenario; por último, puede disponerse de manera Envolvente, desarrollando la acción en medio de los espectadores. Esta última forma permite involucrar totalmente al público en el espacio, pero exige de cierta experiencia en el manejo con la gente.
 
 Semicircular
 
@@ -770,7 +770,7 @@ Cualquiera sea la forma utilizada, es conveniente tomar ciertas precauciones: el
 
 El diseñador deberá tener presente estos aspectos y aprovecharlos en una propuesta creativa que esté acorde con los recursos disponibles, siempre teniendo en cuenta que lo principal es colaborar en la entrega del mensaje que se quiere hacer llegar al público.
 
-• El «área escénica» puede ser definida, conformada y transformada por diferentes elementos.
+• El "área escénica" puede ser definida, conformada y transformada por diferentes elementos.
 
 La escenografía
 
@@ -780,7 +780,7 @@ La tarea del escenógrafo no se limita a pintar los telones o recortar cartulina
 
 En el caso específico del teatro callejero, es importante tener en cuenta que la escenografía utilizada no puede interrumpir la visibilidad de la obra y mientras menos elementos se utilicen, mejor. Existen algunas recomendaciones que deben tenerse en cuenta: • utilizar materiales livianos y evitar que la escenografía sea pesada y difícil de transportar; • estudiar la posibilidad de utilizar materiales no convencionales; una tela rústica puede entregar texturas novedosas y sugerentes; • en caso de construir tarimas, debe intentarse que sean modulares, fáciles de mover y almacenar, livianas y que no crujan al caminar sobre ellas; • el diseño de la escenografía debe ser resultado de los ensayos, a los que el escenógrafo debe asistir y participar; • las entradas y salidas del escenario deben ser expeditas, las rampas y escalinatas (si las hubiera) deben ser fáciles de transitar, evitando accidentes de los actores; • las construcciones en altura deben tener barandas o protecciones y los andamios, en caso que se utilicen, deben ser sólidos y estar en buen estado; • evitar efectos que requieran de la utilización del fuego, así como materiales inflamables; • prever, desde el primer momento, un lugar donde almacenar la escenografía.
 
-Existen otros elementos que es importante tener en cuenta al momento de diseñar el «área escénica». El cuerpo de los actores: hay ocasiones en que pueden convertirse en parte de la escenografía, por ejemplo, utilizando la gestualidad y la mímica pueden representar puertas que se abren, árboles, etc. El dispositivo escénico: se designa de esta manera a cualquier elemento -armazón, construcción aislada, objeto, etc.- que sirve para dar una idea general de los espacios, reemplazando la escenografía. Se trata de la utilización de biombos, andamios, tarimas móviles, lienzos, etc., que pueden estar fijos o ser movidos por los mismos actores, permitiendo transformar el espacio en poco tiempo. La utilización de elementos aislados, proyecciones e iluminación son parte de la escenografía, sobre todo ésta última, pero en el teatro callejero -que se realiza a espacio abierto y generalmente de día- su utilización será muy improbable. • El «área de servicios» se refiere al espacio necesario para la circulación, almacenaje, trabajo técnico y espera de los actores. Es importante contar con un espacio que no entorpezca a quienes actúan en el escenario y permita la realización del trabajo que debe efectuarse antes, durante y después de la presentación de la obra. Por ejemplo, es necesario que los actores cuenten con camarines que les brinden un espacio seguro y privado donde cambiarse, maquillarse y dejar sus pertenencias.
+Existen otros elementos que es importante tener en cuenta al momento de diseñar el "área escénica". El cuerpo de los actores: hay ocasiones en que pueden convertirse en parte de la escenografía, por ejemplo, utilizando la gestualidad y la mímica pueden representar puertas que se abren, árboles, etc. El dispositivo escénico: se designa de esta manera a cualquier elemento -armazón, construcción aislada, objeto, etc.- que sirve para dar una idea general de los espacios, reemplazando la escenografía. Se trata de la utilización de biombos, andamios, tarimas móviles, lienzos, etc., que pueden estar fijos o ser movidos por los mismos actores, permitiendo transformar el espacio en poco tiempo. La utilización de elementos aislados, proyecciones e iluminación son parte de la escenografía, sobre todo ésta última, pero en el teatro callejero -que se realiza a espacio abierto y generalmente de día- su utilización será muy improbable. • El "área de servicios" se refiere al espacio necesario para la circulación, almacenaje, trabajo técnico y espera de los actores. Es importante contar con un espacio que no entorpezca a quienes actúan en el escenario y permita la realización del trabajo que debe efectuarse antes, durante y después de la presentación de la obra. Por ejemplo, es necesario que los actores cuenten con camarines que les brinden un espacio seguro y privado donde cambiarse, maquillarse y dejar sus pertenencias.
 
 EL VESTUARIO
 
@@ -808,11 +808,11 @@ Es posible fabricar los instrumentos con materiales simples y de bajo costo. Bot
 
 EL MAQUILLAJE
 
-La ficción empieza con la máscara. Esconde y exhibe. La máscara y el maquillaje, más que ningún otro elemento, nunca cumplen una función puramente decorativa, sino que responden a una necesidad del actor de ser «otro», de ocultarse para poder mostrarse tal como es. Máscaras y maquillaje cumplen una función comunicativa; nos permiten entrar en un mundo poblado de seres imaginarios.
+La ficción empieza con la máscara. Esconde y exhibe. La máscara y el maquillaje, más que ningún otro elemento, nunca cumplen una función puramente decorativa, sino que responden a una necesidad del actor de ser "otro", de ocultarse para poder mostrarse tal como es. Máscaras y maquillaje cumplen una función comunicativa; nos permiten entrar en un mundo poblado de seres imaginarios.
 
 Es importante que la decisión final sobre el tipo de máscaras, su diseño y el maquillaje, la tome el grupo en su conjunto. Si se van a utilizar máscaras, los actores deben comenzar a ensayar con ellas mucho antes del estreno para acostumbrarse y adecuar su volumen de voz.
 
-Recomendaciones finales • Una vez distribuidas las responsabilidades de producción se le entregará una copia de éstas a cada integrante del grupo, destacando sus responsabilidades específicas. Las tareas asignadas deberán controlarse periódicamente. • Todas las responsabilidades señaladas son compatibles. Los actores pueden asumir responsabilidades en los diferentes equipos de producción, los escenógrafos pueden encargarse de la utilería, etc. Lo más importante es hacer una distribución equitativa, de acuerdo a los intereses y capacidades de cada uno, aprovechando al máximo los recursos de que se dispone. • Para atraer al público, pueden realizarse diversas actividades en diferentes momentos, como por ejemplo: • en los días previos a la representación, realizar una pequeña campaña publicitaria dando a conocer el lugar, día y hora del estreno e invitando a los vecinos. Si se cuenta con recursos, pueden dejarse afiches en algunos sectores de mayor flujo. • previo a la representación, puede realizarse un «pasacalles»; un desfile con todos los personajes, acompañado de música. • puede hacerse una atractiva introducción con música, que llame la atención de los vecinos. • Días antes de la representación, puede visitarse el lugar para conocer algunos aspectos de la vida cotidiana de las personas del barrio e incorporarlos a la obra. Por ejemplo, el nombre del almacenero, los problemas de alcantarillado, contaminación, etc. • Los actores deben estar preparados para improvisar y dialogar con el público durante la representación, siempre que la escena lo permita.
+Recomendaciones finales • Una vez distribuidas las responsabilidades de producción se le entregará una copia de éstas a cada integrante del grupo, destacando sus responsabilidades específicas. Las tareas asignadas deberán controlarse periódicamente. • Todas las responsabilidades señaladas son compatibles. Los actores pueden asumir responsabilidades en los diferentes equipos de producción, los escenógrafos pueden encargarse de la utilería, etc. Lo más importante es hacer una distribución equitativa, de acuerdo a los intereses y capacidades de cada uno, aprovechando al máximo los recursos de que se dispone. • Para atraer al público, pueden realizarse diversas actividades en diferentes momentos, como por ejemplo: • en los días previos a la representación, realizar una pequeña campaña publicitaria dando a conocer el lugar, día y hora del estreno e invitando a los vecinos. Si se cuenta con recursos, pueden dejarse afiches en algunos sectores de mayor flujo. • previo a la representación, puede realizarse un "pasacalles"; un desfile con todos los personajes, acompañado de música. • puede hacerse una atractiva introducción con música, que llame la atención de los vecinos. • Días antes de la representación, puede visitarse el lugar para conocer algunos aspectos de la vida cotidiana de las personas del barrio e incorporarlos a la obra. Por ejemplo, el nombre del almacenero, los problemas de alcantarillado, contaminación, etc. • Los actores deben estar preparados para improvisar y dialogar con el público durante la representación, siempre que la escena lo permita.
 
 Fuente
 

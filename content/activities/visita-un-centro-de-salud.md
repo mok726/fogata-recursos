@@ -175,7 +175,7 @@ Visitá un centro de salud o invitá a un profesional sanitario para aprender so
 ## Cierre
 - ¿Qué servicios ofrece el centro de salud?
 - ¿Cómo ayuda a las personas con malnutrición?
-- ¿Qué compromiso adquieres para apoyar la salud en tu comunidad?
+- ¿Qué compromiso asumís para apoyar la salud en tu comunidad?
 
 ---
 ## Texto original completo de la actividad

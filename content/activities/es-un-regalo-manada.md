@@ -3,12 +3,12 @@ title: "Es un Regalo (Manada)"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/es-un-regalo-manada/"
-description: "La historia de un chico que le pasa a su mamá la cuenta por las tareas de la casa, y la cuenta que ella le devuelve: «es un regalo». La Manada recuerda los favores que le hicieron por cariño, los mete en una caja de regalo gigante y elige un regalo para el mundo."
+description: "La historia de un chico que le pasa a su mamá la cuenta por las tareas de la casa, y la cuenta que ella le devuelve: \"es un regalo\". La Manada recuerda los favores que le hicieron por cariño, los mete en una caja de regalo gigante y elige un regalo para el mundo."
 summary: "La cuenta de las tareas, una caja de recuerdos y un regalo para el mundo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «C'est cadeau» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"C'est cadeau\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/es-un-regalo-manada.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/907-est_cadeau"
-    caption: "Ficha original: «C'est cadeau» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"C'est cadeau\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -128,12 +128,12 @@ Tomar conciencia de los gestos gratuitos que otros hacen por nosotros y pensar e
 ## Desarrollo
 1. **Es un regalo.** Un dirigente cuenta la historia con calma, o dos dirigentes y un lobato (que está al tanto) la actúan: uno narra, otro hace de mamá y el lobato de hijo.
 
-   La historia, basada en la canción «No Charge» de Harlan Howard (en francés, «Cadeau»): una noche, mientras la mamá prepara la cena, su hijo le entrega un papel con la cuenta de lo que le debe por las tareas de la semana: hacer la cama, ir a hacer las compras, cuidar al bebé, bajar y subir el cesto de los papeles, regar las plantas… Ella lo mira, se le vienen a la mente un montón de recuerdos, da vuelta la hoja y escribe su propia cuenta: los nueve meses de espera, las noches en vela cuidando su sueño, los juguetes, las vueltas en calesita, la escuela… y al lado de cada cosa, «es un regalo». Porque el total de su amor también es un regalo. Al leerla, el chico se emociona, le dice que la quiere muchísimo, da vuelta su cuenta y escribe en letras bien grandes: «ES UN REGALO».
+   La historia, basada en la canción "No Charge" de Harlan Howard (en francés, "Cadeau"): una noche, mientras la mamá prepara la cena, su hijo le entrega un papel con la cuenta de lo que le debe por las tareas de la semana: hacer la cama, ir a hacer las compras, cuidar al bebé, bajar y subir el cesto de los papeles, regar las plantas… Ella lo mira, se le vienen a la mente un montón de recuerdos, da vuelta la hoja y escribe su propia cuenta: los nueve meses de espera, las noches en vela cuidando su sueño, los juguetes, las vueltas en calesita, la escuela… y al lado de cada cosa, "es un regalo". Porque el total de su amor también es un regalo. Al leerla, el chico se emociona, le dice que la quiere muchísimo, da vuelta su cuenta y escribe en letras bien grandes: "ES UN REGALO".
 
-   Pueden hacer el vínculo con la máxima de Messua: «La amabilidad y la generosidad son tus aliadas».
+   Pueden hacer el vínculo con la máxima de Messua: "La amabilidad y la generosidad son tus aliadas".
 2. **¿Charlamos?** En grupos de hasta diez, por edades, los lobatos reaccionan, intercambian y piensan sobre la historia. Primero, dejen lugar a las reacciones espontáneas.
 3. **El paquete gigante.** Cada uno escribe el recuerdo de un favor, chico o grande, que alguien le hizo por amistad o por amor, directamente sobre una caja grande envuelta en papel de regalo y con moño, o en un papelito que hace un bollo y mete en la caja.
-4. **Un regalo para el mundo.** Proponé hacerle un regalo al mundo para que sea mejor. En 2015, los líderes del mundo adoptaron 17 Objetivos de Desarrollo Sostenible (ODS): un llamado mundial a actuar para terminar con la pobreza, proteger el planeta y lograr que todos los seres humanos vivan iguales, en paz y prosperidad, sin dejar a nadie atrás. Repartí entre los lobatos los 17 regalos posibles (una acción por ODS; Les Scouts los trae en un anexo) y pediles que los lean al grupo. Por ejemplo, para el ODS 1, Fin de la pobreza: reemplazar el regalo de siempre de la velada de Navidad por una caja de regalos para personas en situación de calle. El grupo elige una acción con el «aplausómetro»; si no alcanza para desempatar, voten. Si las acciones solo se pueden hacer en grupos chicos, elijan varias.
+4. **Un regalo para el mundo.** Proponé hacerle un regalo al mundo para que sea mejor. En 2015, los líderes del mundo adoptaron 17 Objetivos de Desarrollo Sostenible (ODS): un llamado mundial a actuar para terminar con la pobreza, proteger el planeta y lograr que todos los seres humanos vivan iguales, en paz y prosperidad, sin dejar a nadie atrás. Repartí entre los lobatos los 17 regalos posibles (una acción por ODS; Les Scouts los trae en un anexo) y pediles que los lean al grupo. Por ejemplo, para el ODS 1, Fin de la pobreza: reemplazar el regalo de siempre de la velada de Navidad por una caja de regalos para personas en situación de calle. El grupo elige una acción con el "aplausómetro"; si no alcanza para desempatar, voten. Si las acciones solo se pueden hacer en grupos chicos, elijan varias.
 
    Otras ideas concretas: juntar tapitas para una organización, preparar una actividad scout con los chicos del barrio, sumarse a una maratón de cartas de Amnistía Internacional, tocar el timbre a los vecinos para ofrecerles una ayuda…
 
@@ -141,14 +141,14 @@ Tomar conciencia de los gestos gratuitos que otros hacen por nosotros y pensar e
 Acompañá a los lobatos a hacer su regalo para el mundo.
 
 ## Notas para el educador
-- **El texto de la historia:** la ficha original reproduce la letra de la canción en francés («d'après Harlan Howard et Françoise Thei»). Como es de terceros, acá se resume; pueden buscar la canción y contarla con sus palabras.
+- **El texto de la historia:** la ficha original reproduce la letra de la canción en francés ("d'après Harlan Howard et Françoise Thei"). Como es de terceros, acá se resume; pueden buscar la canción y contarla con sus palabras.
 - **Para ir más lejos:** su organización scout nacional y la Organización Mundial del Movimiento Scout tienen recursos e ideas de proyectos para cada ODS.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «C'est cadeau»
+### Louveteaux: "C'est cadeau"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/907-est_cadeau>
 
@@ -156,7 +156,7 @@ Prendre conscience des gestes gratuits que les autres posent pour nous et y réf
 
 - Maître-mot de Messua
 
-Tu peux faire un lien avec le maître-mot de Messua : « Gentillesse et générosité sont tes alliées »
+Tu peux faire un lien avec le maître-mot de Messua : "Gentillesse et générosité sont tes alliées"
 
 Étape 1 : Cadeau
 
@@ -169,7 +169,7 @@ Le premier endosse le rôle de narrateur pour présenter la situation, l’autre
 
 Texte Cadeau
 
-[Texto de la canción «Cadeau» (adaptación francesa de «No Charge», de Harlan Howard) omitido: es material de terceros, no de Les Scouts.]
+[Texto de la canción "Cadeau" (adaptación francesa de "No Charge", de Harlan Howard) omitido: es material de terceros, no de Les Scouts.]
 
 d’après Harlan Howard et Françoise They
 

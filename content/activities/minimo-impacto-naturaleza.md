@@ -93,7 +93,7 @@ references:
     year: 2020
     series: "Earth Tribe / Tribu de la Tierra"
     url: "https://sdgs.scout.org/challenges/champions-nature/nso"
-  - title: "Manual Champions for Nature, «Kit ‹Un mundo sin selva›» (referencia alternativa)"
+  - title: "Manual Champions for Nature, \"Kit ‹Un mundo sin selva›\" (referencia alternativa)"
     author: "ASDE - Scouts de España"
     year: 2024
     url: "https://scout.es/wp-content/uploads/2024/09/Manual-Champions-for-Nature.pdf"
@@ -204,7 +204,7 @@ Usá la información recopilada de las tarjetas para hablar sobre los impactos e
 3. ¿Qué podés hacer para reducir tu impacto en los bosques?
 
 ## Notas para el educador
-- En el manual Champions for Nature de ASDE (2024) esta actividad se llama «Kit ‹Un mundo sin selva›», que es lo que describe; en el kit de la OMMS aparece con el título «Mínimo Impacto a la Naturaleza». El texto es el mismo.
+- En el manual Champions for Nature de ASDE (2024) esta actividad se llama "Kit ‹Un mundo sin selva›", que es lo que describe; en el kit de la OMMS aparece con el título "Mínimo Impacto a la Naturaleza". El texto es el mismo.
 
 ## Texto original completo de la actividad
 

@@ -6,13 +6,13 @@ duration_detail: "Motivación 10 min, información 35 min (los mitos 15 a 20 min
 layout: "layouts/activity.njk"
 permalink: "/activities/ideas-creativas/"
 description: "Los protagonistas desarman mitos sobre la creatividad y practican cinco técnicas para generar opciones (anotar muchas ideas, sumar, pensar lo opuesto, combinar y descartar) organizando una fiesta imaginaria y después en sus obligaciones reales."
-summary: "Sesión del Cuerpo de Paz sobre pensamiento creativo para el paso «Explorá» de PENSÁ: repaso de PENSÁ con papelitos, verdadero o falso sobre la creatividad, «Ponete creativo» con cinco papelógrafos de una fiesta que rotan entre grupos y «Animate a lo desopilante» con las obligaciones de cada uno."
+summary: "Sesión del Cuerpo de Paz sobre pensamiento creativo para el paso \"Explorá\" de PENSÁ: repaso de PENSÁ con papelitos, verdadero o falso sobre la creatividad, \"Ponete creativo\" con cinco papelógrafos de una fiesta que rotan entre grupos y \"Animate a lo desopilante\" con las obligaciones de cada uno."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 4: Creative Ideas»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 4: Creative Ideas\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,8 +35,8 @@ materials:
   - "Papelógrafos y fibras o crayones"
   - "Cinco carteles con las letras P-E-N-S-Á"
   - "Papelitos con las preguntas de PENSÁ"
-  - "Papelógrafos: «Ponete creativo», «Comida», «Entretenimiento», «Invitados», «Lugar» y «Fecha y hora» de la fiesta"
-  - "Hoja «PENSÁ antes de decidir» (de la sesión «Tomar Decisiones»)"
+  - "Papelógrafos: \"Ponete creativo\", \"Comida\", \"Entretenimiento\", \"Invitados\", \"Lugar\" y \"Fecha y hora\" de la fiesta"
+  - "Hoja \"PENSÁ antes de decidir\" (de la sesión \"Tomar Decisiones\")"
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -144,7 +144,7 @@ image_prompt: "Teenagers rotating between five large flip chart sheets taped on 
 # Ideas Creativas
 
 ## Resumen
-Una de las partes más difíciles de decidir es encontrar opciones: muchas veces creemos que hay una sola forma de hacer algo. En esta sesión los protagonistas repasan el método PENSÁ y se concentran en su segundo paso, *Explorá las opciones*: desarman mitos sobre la creatividad y practican cinco técnicas para generar muchas ideas, primero planeando una fiesta imaginaria y después buscando decisiones posibles dentro de las cosas que «tienen que» hacer.
+Una de las partes más difíciles de decidir es encontrar opciones: muchas veces creemos que hay una sola forma de hacer algo. En esta sesión los protagonistas repasan el método PENSÁ y se concentran en su segundo paso, *Explorá las opciones*: desarman mitos sobre la creatividad y practican cinco técnicas para generar muchas ideas, primero planeando una fiesta imaginaria y después buscando decisiones posibles dentro de las cosas que "tienen que" hacer.
 
 ## Objetivos
 - Después de una actividad en grupos chicos, cada protagonista genera soluciones creativas para una prioridad personal o de la comunidad.
@@ -157,13 +157,13 @@ Una de las partes más difíciles de decidir es encontrar opciones: muchas veces
 
 ## Desarrollo
 ### 1. Motivación: Repaso de PENSÁ (10 minutos)
-1. «La vez pasada vimos PENSÁ para decidir mejor. ¿Se acuerdan qué quiere decir cada letra?». Señalá los carteles y que digan juntos las palabras (Pará, Explorá, Notá, Seleccioná, Analizá).
-2. «En cada paso había preguntas para hacernos o acciones para hacer. Le voy a dar a cada uno un papelito con una. Cuando dé la señal, formen rápido (y con cuidado) un grupo con todos los que tengan el mismo papelito». Repartí al azar y da la señal.
-3. «Ahora decidan en su grupo a qué letra de PENSÁ corresponde su pregunta o acción. A mi señal, vayan con su grupo a esa letra». Cuando estén ubicados, cada grupo cuenta qué tiene en su papelito. Si alguno está en el lugar equivocado, que el resto sugiera adónde debería ir.
-4. Cerrá: «¡Se acordaron de todo! Hoy nos vamos a detener en el segundo paso, *Explorá*. A veces cuesta pensar opciones distintas para decidir, así que vamos a aprender formas de ser más creativos y encontrar más alternativas».
+1. "La vez pasada vimos PENSÁ para decidir mejor. ¿Se acuerdan qué quiere decir cada letra?". Señalá los carteles y que digan juntos las palabras (Pará, Explorá, Notá, Seleccioná, Analizá).
+2. "En cada paso había preguntas para hacernos o acciones para hacer. Le voy a dar a cada uno un papelito con una. Cuando dé la señal, formen rápido (y con cuidado) un grupo con todos los que tengan el mismo papelito". Repartí al azar y da la señal.
+3. "Ahora decidan en su grupo a qué letra de PENSÁ corresponde su pregunta o acción. A mi señal, vayan con su grupo a esa letra". Cuando estén ubicados, cada grupo cuenta qué tiene en su papelito. Si alguno está en el lugar equivocado, que el resto sugiera adónde debería ir.
+4. Cerrá: "¡Se acordaron de todo! Hoy nos vamos a detener en el segundo paso, *Explorá*. A veces cuesta pensar opciones distintas para decidir, así que vamos a aprender formas de ser más creativos y encontrar más alternativas".
 
 ### 2. Información: Mitos sobre la creatividad (35 minutos)
-1. «Quiero saber qué piensan de la creatividad. Voy a decir una frase: si creen que es verdadera, párense; si creen que es falsa, siéntense en el piso. Si creen que puede ser verdad en algunos casos y en otros no, ¡quédense a mitad de camino!».
+1. "Quiero saber qué piensan de la creatividad. Voy a decir una frase: si creen que es verdadera, párense; si creen que es falsa, siéntense en el piso. Si creen que puede ser verdad en algunos casos y en otros no, ¡quédense a mitad de camino!".
 2. Leé de a una, esperá que se ubiquen y después da la respuesta y la explicación. Si alguien quedó a mitad de camino, invitalo a explicar por qué. Respondé dudas antes de seguir:
    - *Se nace creativo o no.* Falso: ¡todos somos creativos! Se puede ser creativo sin ser artista o músico; también es como resolvemos problemas.
    - *Se puede aprender a ser más creativo.* Verdadero: ¡hoy vamos a aprender algunas formas!
@@ -172,16 +172,16 @@ Una de las partes más difíciles de decidir es encontrar opciones: muchas veces
    - *Para ser creativo alcanza con una buena idea.* Falso: la gente creativa tiene muchísimas ideas, pero al final usa solo las mejores.
    - *A veces las ideas más tontas son las mejores.* Verdadero: las ideas tontas o raras pueden ser justo la forma distinta de pensar que hace falta.
    - *Para ser creativo hay que trabajar solo.* Falso: con más gente, las ideas suelen ser mejores.
-3. Preguntá si escucharon otras frases sobre la creatividad: «Estas son algunas ideas comunes. Mucha gente cree además que ser creativo es inventar algo totalmente nuevo uno solo. Pero también es poder cambiar o construir sobre la idea de otro. De hecho, la mayoría de las ideas creativas son variaciones de ideas anteriores de otras personas».
-4. Mostrá el papelógrafo «Ponete creativo»: «Estas son algunas formas de ser más creativos, sobre todo para encontrar muchas opciones en el paso *Explorá*. ¿Cuáles se parecen a las frases que les leí?». Ayudalos a relacionarlas: la de «una buena idea» tiene que ver con anotar muchas ideas, sumar ideas y descartar; la de «las ideas tontas», con pensar lo opuesto; y la de «trabajar solo», con que hace falta mucha gente para inventar muchas ideas.
-5. Cerrá: «Casi todas estas formas se basan en hacer algo con ideas que pensaron otros. No hace falta tener ideas únicas para ser creativos. En la próxima actividad van a ver cómo todos pueden aportar».
+3. Preguntá si escucharon otras frases sobre la creatividad: "Estas son algunas ideas comunes. Mucha gente cree además que ser creativo es inventar algo totalmente nuevo uno solo. Pero también es poder cambiar o construir sobre la idea de otro. De hecho, la mayoría de las ideas creativas son variaciones de ideas anteriores de otras personas".
+4. Mostrá el papelógrafo "Ponete creativo": "Estas son algunas formas de ser más creativos, sobre todo para encontrar muchas opciones en el paso *Explorá*. ¿Cuáles se parecen a las frases que les leí?". Ayudalos a relacionarlas: la de "una buena idea" tiene que ver con anotar muchas ideas, sumar ideas y descartar; la de "las ideas tontas", con pensar lo opuesto; y la de "trabajar solo", con que hace falta mucha gente para inventar muchas ideas.
+5. Cerrá: "Casi todas estas formas se basan en hacer algo con ideas que pensaron otros. No hace falta tener ideas únicas para ser creativos. En la próxima actividad van a ver cómo todos pueden aportar".
 
 ### 3. Práctica: Ponete creativo (30 minutos)
-1. «Imaginemos que vamos a organizar una fiesta. Hay que decidir la comida, el entretenimiento, los invitados, el lugar, la fecha y la hora. Si en el paso *Pará* ya decidimos hacer una fiesta, el siguiente es *Explorá*. Vamos a pensar entre todos la mayor cantidad de opciones posibles».
-2. Que sigan en los cinco grupos de la motivación. Dale a cada grupo un papelógrafo de la fiesta: «Anoten todas las opciones que puedan para su tema. Los grupos de comida, entretenimiento y lugar tienen [un monto] para gastar. Tienen tres minutos». Elegí un monto razonable para tu lugar y la cantidad de protagonistas.
-3. A los tres minutos, que dejen el papelógrafo y pasen al de otro grupo: «Lean rápido las ideas y hagan dos cosas: sumen al menos tres ideas, y elijan dos y escriban lo opuesto. Sean todo lo creativos que puedan, ¡aunque sea una locura! Tres minutos».
-4. Otra rotación: «Repasen todo, sumen al menos una idea nueva y combinen dos ideas en una nueva. Que mande la creatividad, sin límites. Tres minutos».
-5. Otra rotación: «Repasen todo, sumen al menos una idea nueva y descarten al menos una dibujándole un recuadro alrededor. Tres minutos».
+1. "Imaginemos que vamos a organizar una fiesta. Hay que decidir la comida, el entretenimiento, los invitados, el lugar, la fecha y la hora. Si en el paso *Pará* ya decidimos hacer una fiesta, el siguiente es *Explorá*. Vamos a pensar entre todos la mayor cantidad de opciones posibles".
+2. Que sigan en los cinco grupos de la motivación. Dale a cada grupo un papelógrafo de la fiesta: "Anoten todas las opciones que puedan para su tema. Los grupos de comida, entretenimiento y lugar tienen [un monto] para gastar. Tienen tres minutos". Elegí un monto razonable para tu lugar y la cantidad de protagonistas.
+3. A los tres minutos, que dejen el papelógrafo y pasen al de otro grupo: "Lean rápido las ideas y hagan dos cosas: sumen al menos tres ideas, y elijan dos y escriban lo opuesto. Sean todo lo creativos que puedan, ¡aunque sea una locura! Tres minutos".
+4. Otra rotación: "Repasen todo, sumen al menos una idea nueva y combinen dos ideas en una nueva. Que mande la creatividad, sin límites. Tres minutos".
+5. Otra rotación: "Repasen todo, sumen al menos una idea nueva y descarten al menos una dibujándole un recuadro alrededor. Tres minutos".
 6. Una última rotación: dales un par de minutos para repasar el papelógrafo y prepararse para resumirlo a todos. Cada grupo cuenta.
 7. Conversen:
    - ¿Sobre qué papelógrafos costó más pensar creativamente?
@@ -189,13 +189,13 @@ Una de las partes más difíciles de decidir es encontrar opciones: muchas veces
    - ¿Su grupo se fue volviendo más creativo? ¿Mucho o poco?
    - Después de pensar creativamente, ¿qué tanto más manejable parece todo lo que hay que hacer?
    - Usaron cinco técnicas: anotar muchas ideas, sumar ideas a una lista, pensar lo opuesto, combinar ideas y descartar ideas. ¿Cuál disfrutaron más?
-8. Volvé a mostrar «Ponete creativo» y cerrá: «Son algunas formas de estirar el pensamiento para encontrar más opciones. Ahora las vamos a usar en situaciones más parecidas a las de todos los días».
+8. Volvé a mostrar "Ponete creativo" y cerrá: "Son algunas formas de estirar el pensamiento para encontrar más opciones. Ahora las vamos a usar en situaciones más parecidas a las de todos los días".
 
 ### 4. Aplicación: Animate a lo desopilante (30 minutos)
 Los protagonistas practican las técnicas creativas en sus propias situaciones.
-1. «Una de las cosas más difíciles de decidir es descubrir las opciones "escondidas" dentro de lo que "tenemos que" hacer. Muchas veces no elegimos si hacemos algo, pero igual podemos tomar pequeñas decisiones mientras lo hacemos. Por ejemplo, un día querés estar con tus amigos, pero tenés tarea y cosas de la casa. El día tiene horas limitadas y querés hacer todo. Si decidís cuándo hacer cada cosa y cuánto tiempo dedicarle, tenés algo de control y hacés todo. ¿Importa en qué orden estudiás, hacés las tareas o ves a tus amigos? Si no, elegí cuándo y cuánto. Aunque hagas cosas que no te gustan, manejás tu tiempo y tu energía». Esto toca también cómo poner prioridades, que se trabaja en [Prioridades y Manejo del Tiempo](/activities/prioridades-y-manejo-del-tiempo/); podés mencionarlo.
+1. "Una de las cosas más difíciles de decidir es descubrir las opciones 'escondidas' dentro de lo que 'tenemos que' hacer. Muchas veces no elegimos si hacemos algo, pero igual podemos tomar pequeñas decisiones mientras lo hacemos. Por ejemplo, un día querés estar con tus amigos, pero tenés tarea y cosas de la casa. El día tiene horas limitadas y querés hacer todo. Si decidís cuándo hacer cada cosa y cuánto tiempo dedicarle, tenés algo de control y hacés todo. ¿Importa en qué orden estudiás, hacés las tareas o ves a tus amigos? Si no, elegí cuándo y cuánto. Aunque hagas cosas que no te gustan, manejás tu tiempo y tu energía". Esto toca también cómo poner prioridades, que se trabaja en [Prioridades y Manejo del Tiempo](/activities/prioridades-y-manejo-del-tiempo/); podés mencionarlo.
 2. Armen en un papelógrafo una lista de prioridades que tienen y que otros les ponen en la comunidad. Si les cuesta, preguntá: ¿Qué responsabilidades tienen en casa, en la escuela, en su comunidad de fe, en el barrio? (Cocinar el arroz, limpiar el patio, barrer, cuidar a un hermano menor, atender el negocio familiar). ¿Dónde pasan más tiempo y qué hacen ahí? (En la escuela, aprendiendo; en casa, ayudando o descansando; con amigos, divirtiéndose). ¿Qué les piden o exigen los adultos? (Mantener la casa o el patio de la escuela, ayudar en el negocio familiar, estudiar mucho y no dejar la escuela).
-3. Formá grupos de cuatro a seis. Escribí cada prioridad en un papelógrafo distinto, uno por grupo: «Cada grupo tiene algo que es una prioridad, que hay que hacer sí o sí. Anoten todas las formas en que alguien igual puede tomar decisiones aunque sea obligatorio. Cinco minutos». Da un ejemplo con un papelógrafo: muchas veces hay lugar para elegir cuándo empezar, cómo hacerlo o cuándo terminarlo. Si la prioridad es limpiar el patio de la casa o de la escuela, ¿pueden decidir cuándo empezar? ¿Pueden pedirle a un amigo que los ayude?
+3. Formá grupos de cuatro a seis. Escribí cada prioridad en un papelógrafo distinto, uno por grupo: "Cada grupo tiene algo que es una prioridad, que hay que hacer sí o sí. Anoten todas las formas en que alguien igual puede tomar decisiones aunque sea obligatorio. Cinco minutos". Da un ejemplo con un papelógrafo: muchas veces hay lugar para elegir cuándo empezar, cómo hacerlo o cuándo terminarlo. Si la prioridad es limpiar el patio de la casa o de la escuela, ¿pueden decidir cuándo empezar? ¿Pueden pedirle a un amigo que los ayude?
 4. Hagan las mismas rotaciones que en la práctica, con un ejemplo para el mismo papelógrafo en cada paso:
    - Sumar al menos tres ideas y escribir lo opuesto de dos, ¡aunque sea una locura! (Tres minutos). Por ejemplo: ¿y si limpiaras el patio exactamente a las 7:15 todos los días? ¿Y si les pagaras a diez amigos para que lo limpien por vos? Lo opuesto: ¿y si diez amigos te pagaran a vos para limpiarlo?
    - Sumar al menos una idea y combinar dos en una nueva, sin límites (tres minutos). Por ejemplo: ¿y si cinco amigos te ayudan a limpiar tu patio el lunes y después todos limpian el patio de otro amigo del grupo el martes, el miércoles, el jueves y el viernes?
@@ -206,10 +206,10 @@ Los protagonistas practican las técnicas creativas en sus propias situaciones.
    - ¿Qué tanto se fue volviendo más creativo su grupo?
    - Después de pensar creativamente sobre lo que tienen que hacer, ¿qué tanto más manejable parece?
    - De las cinco técnicas, ¿cuál disfrutaron más?
-6. Cerrá: «Son formas concretas de ser creativos mientras seguimos los pasos de PENSÁ. Si las usamos, encontramos más opciones para nuestras decisiones, en vez de creer que hay una sola forma de hacer las cosas».
+6. Cerrá: "Son formas concretas de ser creativos mientras seguimos los pasos de PENSÁ. Si las usamos, encontramos más opciones para nuestras decisiones, en vez de creer que hay una sola forma de hacer las cosas".
 
 ## Cierre
-La evaluación está integrada en la sesión: el último resumen y las preguntas de «Animate a lo desopilante» muestran si cada protagonista puede generar soluciones creativas para una prioridad personal o de la comunidad. Para cerrar, cada uno puede decir qué técnica creativa piensa usar en su próxima decisión.
+La evaluación está integrada en la sesión: el último resumen y las preguntas de "Animate a lo desopilante" muestran si cada protagonista puede generar soluciones creativas para una prioridad personal o de la comunidad. Para cerrar, cada uno puede decir qué técnica creativa piensa usar en su próxima decisión.
 
 ## Papelógrafos
 **Ponete creativo**: formas de ser más creativos
@@ -222,7 +222,7 @@ La evaluación está integrada en la sesión: el último resumen y las preguntas
 **La fiesta** (uno por papelógrafo): Comida · Entretenimiento · Invitados · Lugar · Fecha y hora
 
 ## Papelitos de PENSÁ
-Fotocopiá y cortá; repartí uno por protagonista, al azar. La hoja «PENSÁ antes de decidir» sirve de respuesta. Fijate que hay dos papelitos para la S.
+Fotocopiá y cortá; repartí uno por protagonista, al azar. La hoja "PENSÁ antes de decidir" sirve de respuesta. Fijate que hay dos papelitos para la S.
 - ¿Qué hay que decidir? *(Pará)*
 - ¿Qué opciones hay? *(Explorá)*
 - ¿Qué consecuencias puede tener? *(Notá)*
@@ -231,7 +231,7 @@ Fotocopiá y cortá; repartí uno por protagonista, al azar. La hoja «PENSÁ an
 - ¿Qué tal salió? *(Analizá)*
 
 ## Notas para el educador
-- En el original el método se llama PAUSE y el paso que se trabaja es *Ask* («preguntá cuáles son las opciones»); en esta colección lo llamamos PENSÁ y el paso es *Explorá*.
+- En el original el método se llama PAUSE y el paso que se trabaja es *Ask* ("preguntá cuáles son las opciones"); en esta colección lo llamamos PENSÁ y el paso es *Explorá*.
 
 ## Texto original completo de la actividad
 

@@ -223,6 +223,6 @@ La persona que ocupa el puesto B, única del grupo que tiene papel y lápiz, apu
 
 “Según la FAO, se produce lo suficiente para alimentar a casi el doble de la población mundial actual. Pero, aun así, sigue habiendo unos 800 millones de personas que no pueden comer, a las que no se les reconoce de manera real su derecho fundamental a alimentarse.”
 ---
-**Fuente:** *Cuestión de… ¿memoria?*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Cuestión de… ¿memoria?*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

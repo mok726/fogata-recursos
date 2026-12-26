@@ -9,9 +9,9 @@ summary: "Lavar bien una herida, taparla y vigilar que no se infecte."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Las heridas», «Las infecciones»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Las heridas\", \"Las infecciones\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -33,7 +33,7 @@ materials:
   - "Gasas, apósitos y venditas adhesivas"
   - "Cinta adhesiva de papel (cinta hipoalérgica)"
   - "Guantes descartables de práctica"
-  - "Fibras lavables para dibujar «heridas» en la piel o en una naranja"
+  - "Fibras lavables para dibujar \"heridas\" en la piel o en una naranja"
   - "Naranjas o mandarinas (para practicar con la cáscara)"
   - "Tarjetas con fotos o dibujos de heridas sanas e infectadas"
 tools: []
@@ -62,30 +62,30 @@ tags:
   - "curaciones"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Las_heridas"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Las heridas"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Las heridas"
     icon: "link"
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Las_infecciones"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Las infecciones"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Las infecciones"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Las heridas"
+  - title: "\"Donde no hay doctor (Serie)\": Las heridas"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Las_heridas"
-  - title: "«Donde no hay doctor (Serie)»: Las infecciones"
+  - title: "\"Donde no hay doctor (Serie)\": Las infecciones"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Las_infecciones"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -141,12 +141,12 @@ Por estaciones, se aprende a lavarse las manos, lavar una herida con abundante a
 
 ## Preparación
 - Armá cuatro estaciones: **manos**, **lavado**, **tapado** y **¿se infectó?**.
-- Dibujá «heridas» con fibra en las naranjas (para la Manada) o, si los chicos quieren, en el antebrazo de cada uno.
+- Dibujá "heridas" con fibra en las naranjas (para la Manada) o, si los chicos quieren, en el antebrazo de cada uno.
 - Prepará las tarjetas de heridas: sana, roja e hinchada, con pus, con una línea roja que sube, etc.
 
 ## Desarrollo
-1. **Primero, que no sangre.** Si sangra mucho, primero se aprieta (ver **[«Apretá Fuerte»](/activities/apreta-fuerte/)**). Un raspón o un corte chico se puede curar en el lugar.
-2. **Estación 1: las manos.** Lavarse bien con agua y jabón antes y después de curar, y ponerse guantes si hay. Se puede jugar con témperas: quien se «lava» mal queda con manchas.
+1. **Primero, que no sangre.** Si sangra mucho, primero se aprieta (ver **["Apretá Fuerte"](/activities/apreta-fuerte/)**). Un raspón o un corte chico se puede curar en el lugar.
+2. **Estación 1: las manos.** Lavarse bien con agua y jabón antes y después de curar, y ponerse guantes si hay. Se puede jugar con témperas: quien se "lava" mal queda con manchas.
 3. **Estación 2: el lavado.** Sobre la naranja o el antebrazo:
    - Echá **mucha agua limpia** sobre la herida: de 1 a 4 litros. Que el chorro arrastre la tierra.
    - Si está sucia, lavá con **agua y jabón** y después enjuagá bien con agua limpia.
@@ -167,14 +167,14 @@ Por estaciones, se aprende a lavarse las manos, lavar una herida con abundante a
 - Si la herida fue con algo sucio u oxidado, o es profunda, preguntá en la guardia por la vacuna antitetánica y revisá la ficha médica.
 
 ## Notas para el educador
-- Basada en «Las heridas» y «Las infecciones» de «Donde no hay doctor (Serie)» de Hesperian. Se dejaron afuera las partes del libro para personal de salud (anestesia, suturas, pegamento, antibióticos): en un grupo scout eso lo resuelve la guardia.
-- El libro menciona la miel y las hojas de banano lavadas como cobertura cuando no hay otra cosa; en el campamento conviene llevar gasas en el botiquín (ver **[«Kim del Botiquín»](/activities/kim-del-botiquin/)**).
+- Basada en "Las heridas" y "Las infecciones" de "Donde no hay doctor (Serie)" de Hesperian. Se dejaron afuera las partes del libro para personal de salud (anestesia, suturas, pegamento, antibióticos): en un grupo scout eso lo resuelve la guardia.
+- El libro menciona la miel y las hojas de banano lavadas como cobertura cuando no hay otra cosa; en el campamento conviene llevar gasas en el botiquín (ver **["Kim del Botiquín"](/activities/kim-del-botiquin/)**).
 - Para la Manada, la estación del lavado con naranjas y témperas funciona muy bien como juego.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Las heridas**
 

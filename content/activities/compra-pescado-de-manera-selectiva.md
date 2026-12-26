@@ -185,7 +185,7 @@ Investigá qué pescado podés comprar de manera sostenible y creá una guía de
 ## Cierre
 - ¿Qué pescado podés comprar de manera sostenible?
 - ¿Cuál debés evitar?
-- ¿Qué compromiso adquieres para comprar pescado de manera responsable?
+- ¿Qué compromiso asumís para comprar pescado de manera responsable?
 
 ---
 ## Texto original completo de la actividad

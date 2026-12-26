@@ -181,7 +181,7 @@ Emplea algunas horas cada semana, durante un par de meses, para ayudar a una org
 ## Cierre
 - ¿Qué aprendiste sobre el trabajo de conservación forestal?
 - ¿Cómo te sentiste al contribuir a la protección de los bosques?
-- ¿Qué compromiso adquieres para seguir apoyando la conservación?
+- ¿Qué compromiso asumís para seguir apoyando la conservación?
 
 ---
 ## Texto original completo de la actividad

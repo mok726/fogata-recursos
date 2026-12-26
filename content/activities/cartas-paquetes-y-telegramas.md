@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,18 +140,18 @@ Un juego de ronda con asientos en el que hay que cambiar de lugar cuando nombran
 
 ## Desarrollo
 1. Se ponen asientos en ronda alrededor del salón. Cada jugador se sienta en uno y elige el nombre de una ciudad (Córdoba, Mendoza, Rosario, Salta…). Un jugador se queda en el centro, sin asiento.
-2. El que dirige nombra dos ciudades y dice si es una «carta», un «paquete» o un «telegrama». Por ejemplo: «¡Carta de Salta a Rosario!».
+2. El que dirige nombra dos ciudades y dice si es una "carta", un "paquete" o un "telegrama". Por ejemplo: "¡Carta de Salta a Rosario!".
 3. Las dos ciudades nombradas tienen que cambiar de asiento entre sí. Mientras tanto, el del centro trata de sentarse en uno de los dos asientos que quedan libres.
 4. La forma de moverse depende del envío, y vale para todos, incluido el del centro:
-   - si es «carta», todos caminan;
-   - si es «paquete», todos gatean (o saltan en un pie);
-   - si es «telegrama» (el envío urgente de la época), todos corren.
+   - si es "carta", todos caminan;
+   - si es "paquete", todos gatean (o saltan en un pie);
+   - si es "telegrama" (el envío urgente de la época), todos corren.
 5. Si el del centro consigue un asiento, el que se quedó sin lugar pasa al centro.
 
 **A ciegas (variante del original):** el del centro tiene los ojos vendados y, en lugar de buscar un asiento, trata de atrapar a uno de los dos jugadores que están cambiando de lugar. Él no tiene que saltar ni gatear.
 
 ### Variante: ¡Correo general!
-Si el que dirige grita «¡Correo general!», todos cambian de silla a la vez.
+Si el que dirige grita "¡Correo general!", todos cambian de silla a la vez.
 
 ## Cierre
 - ¿Qué ciudades eligieron? ¿Saben dónde quedan en el mapa?
@@ -171,7 +171,7 @@ Players in circle round room, each takes the name of a town. One player in centr
 Variation.-Player in centre is blindfold and tries to catch one of the two moving, and need not hop or crawl.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, «General Post». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, "General Post". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

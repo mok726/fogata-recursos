@@ -4,7 +4,7 @@ title: "Camas de Abeto Balsámico"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cama-de-campamento-aislarse-del-suelo/"
-description: "El suelo roba más calor que el aire. Probar distintas capas aislantes y armar una cama «tejada» como la de Beard."
+description: "El suelo roba más calor que el aire. Probar distintas capas aislantes y armar una cama \"tejada\" como la de Beard."
 summary: "Por qué el frío viene de abajo y cómo armar una cama aislante."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Shelters, Shacks and Shanties - Daniel Carter Beard (1914)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28255"
   image: ""
-  note: "«Shelters, Shacks and Shanties» se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Shelters, Shacks and Shanties\" se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -154,7 +154,7 @@ Cómo armar un colchón de ramitas para dormir cómodo y aislado del suelo, seg�
 
 ## Preparación
 1. Buscá un lugar con hojarasca o pinocha caída. Si no hay, llevá una bolsa de paja.
-2. Separá cuatro «estaciones» para probar: suelo pelado, lona sola, colchoneta aislante, capa gruesa de hojas secas.
+2. Separá cuatro "estaciones" para probar: suelo pelado, lona sola, colchoneta aislante, capa gruesa de hojas secas.
 
 ## Desarrollo
 **Hoy:** en la mayoría de los parques, reservas y campings no se pueden cortar ramas vivas, y lo habitual es usar un aislante o una colchoneta. Esta técnica se aprende como técnica de campamento y se aplica solo donde esté permitido.
@@ -176,7 +176,7 @@ Cómo armar un colchón de ramitas para dormir cómodo y aislado del suelo, seg�
 2. Seguí poniendo capas hasta que el colchón sea tan grueso que quede blando, y terminá con las ramitas cortas.
 3. Tapalo con una frazada. Como almohada, usá la bolsa con la campera, la ropa de repuesto y el buzo.
 
-**Otros materiales (del original):** donde no hay abetos ni pinos, se puede hacer un buen colchón con ramitas verdes de cualquier árbol que sean elásticas, armado de la misma manera. Encima se pone una capa gruesa de pasto seco, paja u hojas secas; o incluso de plantas verdes, siempre que se cubran con una lona o un nylon para que la humedad no pase. El autor cuenta que una vez lo hizo con flores silvestres y que fue una de las camas más cómodas de su vida: una verdadera «cama de flores».
+**Otros materiales (del original):** donde no hay abetos ni pinos, se puede hacer un buen colchón con ramitas verdes de cualquier árbol que sean elásticas, armado de la misma manera. Encima se pone una capa gruesa de pasto seco, paja u hojas secas; o incluso de plantas verdes, siempre que se cubran con una lona o un nylon para que la humedad no pase. El autor cuenta que una vez lo hizo con flores silvestres y que fue una de las camas más cómodas de su vida: una verdadera "cama de flores".
 
 ## Cierre
 - ¿Qué aisló mejor? ¿Por qué?

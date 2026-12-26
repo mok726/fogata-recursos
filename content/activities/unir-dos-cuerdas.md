@@ -83,7 +83,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -147,7 +147,7 @@ rama_rovers:
 Una historia corta para contar antes de enseñar dos nudos para unir sogas: el nudo llano y la vuelta de escota.
 
 ## Desarrollo
-**La historia:** una scout vio a dos hombres que querían colgar un telón muy grande y pesado para el escenario de una función. Tenían que unir dos sogas, una bastante más gruesa que la otra, y cada nudo que hacían se soltaba con el peso. Ya estaban por decir «no se puede» cuando ella ofreció ayuda. La miraron con desconfianza, pero le dijeron «dale». Hizo un nudo que aguantó y después se lo tuvo que enseñar a ellos. Pudo ser útil porque sabía qué nudo une dos sogas de distinto grosor y cómo hacerlo.
+**La historia:** una scout vio a dos hombres que querían colgar un telón muy grande y pesado para el escenario de una función. Tenían que unir dos sogas, una bastante más gruesa que la otra, y cada nudo que hacían se soltaba con el peso. Ya estaban por decir "no se puede" cuando ella ofreció ayuda. La miraron con desconfianza, pero le dijeron "dale". Hizo un nudo que aguantó y después se lo tuvo que enseñar a ellos. Pudo ser útil porque sabía qué nudo une dos sogas de distinto grosor y cómo hacerlo.
 
 Dos palabras antes: la **punta** es el extremo de la soga con el que se hace el nudo; el **firme** es el resto, la parte larga; un **seno** es una curva que se forma al doblar la soga.
 

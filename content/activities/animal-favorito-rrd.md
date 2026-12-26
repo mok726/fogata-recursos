@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/animal-favorito-rrd.jpg"
 original: false
 Origin: "Insignia de la Reducción del Riesgo de Desastres - FAO"
-version: "1.00"
+version: "1.01"
 
 branch:
   - Naturaleza
@@ -137,7 +137,7 @@ Escribí una historia corta sobre cómo tu animal favorito se quedó atrapado en
 
 ## Preparación
 - Pensá en tu animal favorito.
-- Recordá qué amenazas naturales has aprendido.
+- Recordá qué amenazas naturales aprendiste.
 
 ## Desarrollo
 1. **Elección** (5 min): Elegí tu animal favorito.

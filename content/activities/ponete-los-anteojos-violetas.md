@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de la «Recopilación de experiencias de la campaña 2012 Jugando juntos/as» de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de la \"Recopilación de experiencias de la campaña 2012 Jugando juntos/as\" de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ rama_rovers:
 # Ponete los Anteojos Violetas
 
 ## Resumen
-«Ponerse los anteojos violetas» es mirar la realidad con perspectiva de género: ver las desigualdades que antes pasaban desapercibidas. Para cerrar su proyecto, los Rovers organizan un encuentro a favor de la igualdad y contra la violencia de género, abierto a las familias y a los vecinos del barrio.
+"Ponerse los anteojos violetas" es mirar la realidad con perspectiva de género: ver las desigualdades que antes pasaban desapercibidas. Para cerrar su proyecto, los Rovers organizan un encuentro a favor de la igualdad y contra la violencia de género, abierto a las familias y a los vecinos del barrio.
 
 ## Preparación
 Antes del encuentro, repartan bien las tareas y los materiales: invitaciones, anteojos, proyección, música, taller y folletos.

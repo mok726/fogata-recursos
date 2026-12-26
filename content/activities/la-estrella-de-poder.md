@@ -4,7 +4,7 @@ title: "La Estrella de Poder"
 duration: "90 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-estrella-de-poder/"
-description: "Un juego de comercio con fichas de colores: los que más puntos juntan pasan a ser los «cuadrados», reciben más ventajas y al final escriben las reglas. Una simulación para ver cómo el comercio crea estructuras de poder."
+description: "Un juego de comercio con fichas de colores: los que más puntos juntan pasan a ser los \"cuadrados\", reciben más ventajas y al final escriben las reglas. Una simulación para ver cómo el comercio crea estructuras de poder."
 summary: "Comerciar con fichas para descubrir cómo se arma el poder."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -86,7 +86,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente Edualter (www.pangea.org/edualter). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente Edualter (www.pangea.org/edualter). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso a Edualter (edualter.org)."
   status: "permiso-pendiente"
@@ -97,7 +97,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -167,7 +167,7 @@ Una simulación de comercio que va creando estructuras de poder: el grupo que lo
 3. **Bonificación.** Cada equipo recibe tres fichas de bonificación (3 puntos cada una) y tiene que repartirlas por unanimidad en 4 minutos. Las que no se reparten se pierden.
 4. **Promociones.** Con los nuevos puntos, algunos cambian de equipo. Los equipos pueden expulsar por mayoría a algunos integrantes, y otros equipos pueden aceptarlos.
 5. **Segunda vuelta.** Se repite, pero en la bolsa de los cuadrados agregá muchas fichas doradas (sin decirlo).
-6. **Tercera parte.** Los cuadrados «se ganaron» el derecho de poner las reglas. Los demás pueden proponer cambios por escrito, pero los cuadrados deciden. Juegan al menos una sesión más de comercio con las nuevas reglas.
+6. **Tercera parte.** Los cuadrados "se ganaron" el derecho de poner las reglas. Los demás pueden proponer cambios por escrito, pero los cuadrados deciden. Juegan al menos una sesión más de comercio con las nuevas reglas.
 
 > **Nota para el educador:** podés agudizar o calmar el conflicto con mensajes secretos (por ejemplo, avisar a los triángulos y círculos que pueden robar fichas a los cuadrados). Si el conflicto crece mucho, pará y reflexionen. El original sugiere un premio material para los tres mejores; si lo usás, que sea simbólico.
 

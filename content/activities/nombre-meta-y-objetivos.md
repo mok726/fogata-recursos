@@ -8,7 +8,7 @@ summary: "Definir la meta, los objetivos y el nombre del proyecto de incidencia.
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «8. Nombre, metas y objetivos del proyecto de propugnación» (p. 58-63)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"8. Nombre, metas y objetivos del proyecto de propugnación\" (p. 58-63)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -137,15 +137,15 @@ Ya identificaron el problema, sus causas y efectos, investigaron su entorno y re
    - **Objetivo:** un resultado concreto, a corto plazo, que se logra durante el proyecto y ayuda a llegar a la meta. *Por ejemplo: enseñarles a chicos y jóvenes sus derechos digitales para que puedan defenderlos.*
    La meta tiene que ser lo bastante ambiciosa como para cambiar la vida de la gente e inspirar a otros.
 2. Completen juntos la plantilla y péguenla en un lugar visible: va a ser la referencia de todo el proyecto.
-3. Elijan el **nombre del proyecto**: corto, fácil de recordar y de decir, y que refleje el objetivo. Algunos nombres de otros proyectos Surf Smart: «Internet más allá de los "me gusta"», «Romper el silencio», «Nuestra solución para la contaminación informativa», «Compartir con inteligencia», «Ciberhéroes».
+3. Elijan el **nombre del proyecto**: corto, fácil de recordar y de decir, y que refleje el objetivo. Algunos nombres de otros proyectos Surf Smart: "Internet más allá de los 'me gusta'", "Romper el silencio", "Nuestra solución para la contaminación informativa", "Compartir con inteligencia", "Ciberhéroes".
 
 ### Manada
-Plantilla de la montaña: dibujen una montaña. Al pie, el **problema**; en la cima, la **meta** («¿qué querés que pase?»); en el camino, **tres cosas que pueden hacer para llegar a la cima** (los objetivos).
+Plantilla de la montaña: dibujen una montaña. Al pie, el **problema**; en la cima, la **meta** ("¿qué querés que pase?"); en el camino, **tres cosas que pueden hacer para llegar a la cima** (los objetivos).
 
 ### Scouts
 Ajusten cada objetivo con el método **SMART** (por sus siglas en inglés):
 - **Específico:** ¿qué queremos hacer exactamente?
-- **Medible:** ¿cómo sabremos que lo logramos? (Por ejemplo: «juntamos 100 firmas», «hablamos con 5 personas que deciden».)
+- **Medible:** ¿cómo sabremos que lo logramos? (Por ejemplo: "juntamos 100 firmas", "hablamos con 5 personas que deciden".)
 - **Alcanzable:** con nuestro tiempo y recursos, ¿lo podemos hacer de verdad?
 - **Relevante:** ¿ayuda a resolver nuestro problema?
 - **Temporal:** ¿para cuándo lo vamos a terminar?
@@ -158,12 +158,12 @@ Plantilla en pasos: 1) el problema, 2) la evidencia (investigación), 3) la meta
 - Para seguir: ¿a quiénes van a necesitar sumar y con qué estrategias? ¿Qué obstáculos podrían aparecer y cómo los superarían?
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «8. Nombre, metas y objetivos del proyecto de propugnación», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "8. Nombre, metas y objetivos del proyecto de propugnación", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - Los objetivos no tienen que ser complejos: cualquier meta importa y el cambio puede llegar de a poco.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «8. Nombre, metas y objetivos del proyecto de propugnación».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "8. Nombre, metas y objetivos del proyecto de propugnación".

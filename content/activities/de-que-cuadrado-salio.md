@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -142,7 +142,7 @@ Un juego de memoria visual.
 1. Sobre una mesa se dibujan varios cuadraditos (con tiza o con cinta) y se pone un objeto chico dentro de cada uno.
 2. Los jugadores miran la mesa durante unos 45 segundos.
 3. Después el que dirige saca todos los objetos de la mesa.
-4. Los muestra de a uno y pregunta: «¿De qué cuadrado salió?».
+4. Los muestra de a uno y pregunta: "¿De qué cuadrado salió?".
 
 **Cómo se gana:** el primer equipo o jugador que dice bien de qué cuadrado salió cada objeto suma un punto. Cada jugador tiene un solo intento por objeto. Gana el mejor total.
 
@@ -165,7 +165,7 @@ Usá una cuadrícula de 5 x 5 con objetos parecidos entre sí, por ejemplo, ocho
 A number of small squares are marked out on a table, and a small object placed in each; the players look at the table for about ¾ of a minute and then all the objects are moved off the table. Leader holds up each object in turn, and the first team or player to correctly name the square it came out of scores a point. Only one guess per player per object. Best total wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 90, «Which Square?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 90, "Which Square?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

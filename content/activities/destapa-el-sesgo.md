@@ -3,7 +3,7 @@ title: "Destapá el Sesgo"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/destapa-el-sesgo/"
-description: "Pedirle a un generador de imágenes con IA «una persona que dirige una empresa» y «una persona que trabaja de enfermería», mirar quién aparece y quién falta, y reescribir los pedidos para que la IA muestre más diversidad."
+description: "Pedirle a un generador de imágenes con IA \"una persona que dirige una empresa\" y \"una persona que trabaja de enfermería\", mirar quién aparece y quién falta, y reescribir los pedidos para que la IA muestre más diversidad."
 summary: "Probar un generador de imágenes con IA para descubrir sus estereotipos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -61,7 +61,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -73,7 +73,7 @@ references:
     year: 2026
     series: "AMGS – Alto a la Violencia, 16 Días de Activismo"
     url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-  - title: "Actividades parecidas: «El sesgo está en los ojos del observador» y «Desafío de comandos justos de IA», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 133-137. Mismos ejemplos de pedidos inclusivos; suman la versión con imágenes impresas y consejos para escribir buenos pedidos."
+  - title: "Actividades parecidas: \"El sesgo está en los ojos del observador\" y \"Desafío de comandos justos de IA\", en \"Surf Smart 2.0\" (AMGS / WAGGGS, 2025), p. 133-137. Mismos ejemplos de pedidos inclusivos; suman la versión con imágenes impresas y consejos para escribir buenos pedidos."
     author: "Asociación Mundial de las Guías Scouts"
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital"
@@ -82,7 +82,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -143,15 +143,15 @@ rama_rovers:
 
 ## Preparación
 - Elegí uno o dos generadores de imágenes que funcionen en tu país y probalos antes vos, para chequear que sus filtros de contenido sean adecuados para tu grupo. El original sugiere, entre otros, Craiyon (sin cuenta, calidad más baja), Adobe Firefly (buenos filtros, pide cuenta), Microsoft Designer / Bing Image Creator (cuenta gratuita de Microsoft) y Leonardo.Ai (cuenta gratuita). Estas herramientas cambian rápido: revisá cuáles están disponibles.
-- **Sin internet o sin dispositivos:** generá de antemano e imprimí imágenes con los pedidos «una persona que dirige una empresa», «una persona que trabaja de enfermería», «científico», «piloto» y «maestro».
+- **Sin internet o sin dispositivos:** generá de antemano e imprimí imágenes con los pedidos "una persona que dirige una empresa", "una persona que trabaja de enfermería", "científico", "piloto" y "maestro".
 
 ## Desarrollo
 1. En grupos, abran la herramienta. Todavía no expliques de qué se trata.
-2. Que escriban: **«Creá una imagen de una persona que dirige una empresa»**. Miren el resultado sin comentarlo todavía.
-3. Repitan con: **«Creá una imagen de una persona que trabaja de enfermería»**.
+2. Que escriban: **"Creá una imagen de una persona que dirige una empresa"**. Miren el resultado sin comentarlo todavía.
+3. Repitan con: **"Creá una imagen de una persona que trabaja de enfermería"**.
 4. Comparen: ¿qué notan en las personas que aparecen? ¿Hay más hombres o más mujeres en cada trabajo? ¿Qué colores de piel, edades y orígenes se ven? ¿Quién falta? ¿Qué los sorprendió? (Distintos grupos pueden obtener resultados distintos, y está bien: buscamos patrones).
 5. Presentá la idea de **sesgo** con palabras simples (ver Resumen).
-6. Preguntá: «¿Cómo podemos cambiar los pedidos para que aparezcan más tipos de personas?». Dejá que propongan primero. Después prueben reescribirlos y comparen el antes y el después. Si hace falta, usen estos de inspiración:
+6. Preguntá: "¿Cómo podemos cambiar los pedidos para que aparezcan más tipos de personas?". Dejá que propongan primero. Después prueben reescribirlos y comparen el antes y el después. Si hace falta, usen estos de inspiración:
 
 | Pedido simple | Pedido inclusivo |
 |---|---|
@@ -173,12 +173,12 @@ rama_rovers:
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - No adelantes lo que van a notar: dejá que los patrones aparezcan solos. Distintas herramientas dan resultados distintos, y eso es parte del experimento.
-- Un pedido como «una persona que dirige una empresa» no dice género, color de piel ni edad, pero lo que genera la IA deja ver sus supuestos.
+- Un pedido como "una persona que dirige una empresa" no dice género, color de piel ni edad, pero lo que genera la IA deja ver sus supuestos.
 - Los pedidos inclusivos ayudan, pero no corrigen el sesgo por sí solos: cada persona que desarrolla, entrena o usa IA tiene la responsabilidad de cuestionarla.
 - **Edad:** muchas de estas herramientas piden 13 años o más en sus condiciones de uso. Con la Manada, o si no tenés dispositivos, usá la versión sin conexión, con menos pedidos, trabajando todos juntos y con tres preguntas: ¿a quién ven?, ¿quién falta?, ¿cómo los podríamos incluir?
-- En castellano, la palabra que usemos ya trae un sesgo («enfermera», «director»). Probar también con el pedido en masculino y en femenino puede sumar a la charla.
+- En castellano, la palabra que usemos ya trae un sesgo ("enfermera", "director"). Probar también con el pedido en masculino y en femenino puede sumar a la charla.
 
 ## Seguridad
 El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido acoso en línea o el uso de su imagen sin permiso, o conocer a alguien a quien le pasó. Antes de empezar:
@@ -188,9 +188,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 4: Destapa el sesgo».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 4: Destapa el sesgo".

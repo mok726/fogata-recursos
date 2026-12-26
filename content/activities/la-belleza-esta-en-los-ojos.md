@@ -5,7 +5,7 @@ duration: "1 semana"
 duration_detail: "Una compra y una comida, en una semana"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-belleza-esta-en-los-ojos/"
-description: "Rescatá frutas y verduras «feas» que nadie compra, cociná algo rico con ellas y mostrá el antes y el después para inspirar a otros."
+description: "Rescatá frutas y verduras \"feas\" que nadie compra, cociná algo rico con ellas y mostrá el antes y el después para inspirar a otros."
 summary: "Rescatar frutas y verduras feas pero perfectas para comer."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -33,7 +33,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Frutas y verduras «feas» de la verdulería o la feria
+  - "Frutas y verduras \"feas\" de la verdulería o la feria"
   - Cocina
   - Cámara o celular
 tools: []
@@ -79,7 +79,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -151,7 +151,7 @@ translation_notice:
 # La Belleza Está en los Ojos de Quien Mira
 
 ## Resumen
-¿En tu verdulería o feria hay frutas y verduras «feas» que nadie quiere? Convencé a tu familia de rescatarlas: vas a descubrir que son tan ricas como las «lindas». Sacales fotos antes de cocinarlas y también al plato terminado, y mostrá el antes y el después a tu familia y tus amigos. Compartí lo que cocinaste e invitalos a comprar también frutas y verduras feas.
+¿En tu verdulería o feria hay frutas y verduras "feas" que nadie quiere? Convencé a tu familia de rescatarlas: vas a descubrir que son tan ricas como las "lindas". Sacales fotos antes de cocinarlas y también al plato terminado, y mostrá el antes y el después a tu familia y tus amigos. Compartí lo que cocinaste e invitalos a comprar también frutas y verduras feas.
 
 ## Desarrollo
 1. En la verdulería o la feria, buscá frutas y verduras deformes, con manchitas o de tamaño raro que estén sanas.
@@ -159,7 +159,7 @@ translation_notice:
 3. Cocinen algo rico con ellas en casa y fotografiá el resultado.
 4. Mostrá las fotos y contá la experiencia.
 
-> **Nota para el educador:** «feo» no es lo mismo que «en mal estado». Una zanahoria torcida o un tomate con forma rara están perfectos; una fruta con moho o podrida, no.
+> **Nota para el educador:** "feo" no es lo mismo que "en mal estado". Una zanahoria torcida o un tomate con forma rara están perfectos; una fruta con moho o podrida, no.
 
 ## Cierre
 - ¿Notaron alguna diferencia de sabor?

@@ -11,11 +11,11 @@ summary: "Trazar el camino más corto que pase por todos los signos pedidos."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -63,20 +63,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -140,7 +140,7 @@ El dirigente dibuja en el pizarrón varios signos de los que aparecen en el mapa
 
 ## Desarrollo
 1. Con los mapas cerrados, miren el pizarrón: el dirigente dibuja cada signo y dice qué es.
-2. Cuando dice «¡Abran!», abran el mapa y busquen dónde aparece cada signo.
+2. Cuando dice "¡Abran!", abran el mapa y busquen dónde aparece cada signo.
 3. Pensá qué combinación de lugares te deja el camino más corto. No hace falta seguir el orden del pizarrón.
 4. Trazá con el lápiz un recorrido continuo, siguiendo caminos y sendas, desde el punto de salida.
 5. Al terminar el tiempo, se mide cada recorrido con la escala.
@@ -155,4 +155,4 @@ El dirigente dibuja en el pizarrón varios signos de los que aparecen en el mapa
 - Buen momento para repasar los signos convencionales antes de una salida.
 
 ---
-**Fuente:** inspirada en el juego «El Cartógrafo» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "El Cartógrafo" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

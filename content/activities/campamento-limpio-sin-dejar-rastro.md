@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,8 +80,8 @@ references:
     year: 1920
     series: "Project Gutenberg, eBook #28490"
     url: "https://www.gutenberg.org/ebooks/28490"
-  - title: "Cuaderno de Campo N.º 4: Amarres y Construcciones Rústicas, «Letrinas» (versión parecida: zanja de 1 m × 30 cm × 60 cm para 10 a 12 personas durante 4 o 5 días, a más de 50 m del agua)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Cuaderno de Campo N.º 4: Amarres y Construcciones Rústicas, \"Letrinas\" (versión parecida: zanja de 1 m × 30 cm × 60 cm para 10 a 12 personas durante 4 o 5 días, a más de 50 m del agua)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2002
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -90,7 +90,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -163,7 +163,7 @@ rama_rovers:
 Un texto de época sobre cómo mantener limpio el campamento y dejar el lugar como lo encontramos. La idea central sigue vigente; algunos métodos de 1920 hoy se hacen distinto, y se indica cuáles.
 
 ## Desarrollo
-**La idea.** El original dice que no hay nada más limpio y sano que un bosque que nadie estropeó, y pocas cosas más feas que un campamento «chancho», con aguas sucias tiradas, latas y botellas rotas por el suelo y restos de comida pudriéndose al sol y llenándose de moscas, que después contagian enfermedades. El autor cuenta que vio un lugar hermoso convertido en pocos meses en un foco de enfermedades por un grupo de hacheros descuidados.
+**La idea.** El original dice que no hay nada más limpio y sano que un bosque que nadie estropeó, y pocas cosas más feas que un campamento "chancho", con aguas sucias tiradas, latas y botellas rotas por el suelo y restos de comida pudriéndose al sol y llenándose de moscas, que después contagian enfermedades. El autor cuenta que vio un lugar hermoso convertido en pocos meses en un foco de enfermedades por un grupo de hacheros descuidados.
 
 **Los residuos:**
 1. Los restos de comida que atraen moscas se sacan enseguida del campamento.

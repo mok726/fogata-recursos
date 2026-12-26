@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -76,7 +76,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -137,11 +137,11 @@ rama_rovers:
 # ¿Qué Me Quita Libertad?
 
 ## Resumen
-Una reflexión personal y escrita para pensar qué aspectos de la vida pueden restarnos libertad. En el original se llama «Compromisos».
+Una reflexión personal y escrita para pensar qué aspectos de la vida pueden restarnos libertad. En el original se llama "Compromisos".
 
 ## Desarrollo
 De a uno, cada rover escribe sobre dos temas:
-1. ¿En qué aspectos de mi vida me siento «esclavo» de algo? Pueden ser hábitos, el celular, la mirada de los demás, una relación, un consumo. ¿Qué podría hacer para superarlo?
+1. ¿En qué aspectos de mi vida me siento "esclavo" de algo? Pueden ser hábitos, el celular, la mirada de los demás, una relación, un consumo. ¿Qué podría hacer para superarlo?
 2. ¿Por qué hago cada cosa que hago, en el estudio, el trabajo, la casa, la familia, los amigos o los scouts? ¿Lo elijo yo o lo hago por otros motivos?
 
 ## Cierre

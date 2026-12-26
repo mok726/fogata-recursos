@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 La clásica carrera de a dos con una pierna atada a la del compañero, como si entre los dos tuvieran tres piernas.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Dentro de cada equipo, los jugadores se agrupan de a dos. Enfrente se marca un punto de vuelta.
 2. Los dos de cada pareja se paran uno al lado del otro. Se atan juntas las piernas de adentro (la derecha de uno con la izquierda del otro) a la altura de la rodilla y del tobillo, con pañuelos o tiras de tela.
@@ -174,7 +174,7 @@ Teams divided into pairs of players, each pair having their inner legs, as they 
 Teams in line, with each player’s legs tied at the knee and ankle to those of the players on either side of him. In this formation they race round a given course. First team to finish intact wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 46, «Three-legged Race» y n.º 47, «Many-legged Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 46, "Three-legged Race" y n.º 47, "Many-legged Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

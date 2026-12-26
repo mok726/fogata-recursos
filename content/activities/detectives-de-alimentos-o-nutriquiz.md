@@ -3,7 +3,7 @@ title: "Detectives de Alimentos o NutriQuiz"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/detectives-de-alimentos-o-nutriquiz/"
-description: "Cuarta etapa del parche Girl Powered Nutrition para 6 a 10 años: Rebecca descubre que el cereal «saludable» de la tele está lleno de azúcar; el grupo hace un programa de televisión de detectives de envases o un NutriQuiz de verdadero o falso saltando una rayuela."
+description: "Cuarta etapa del parche Girl Powered Nutrition para 6 a 10 años: Rebecca descubre que el cereal \"saludable\" de la tele está lleno de azúcar; el grupo hace un programa de televisión de detectives de envases o un NutriQuiz de verdadero o falso saltando una rayuela."
 summary: "Aprender a desconfiar de la publicidad y a leer los envases de los alimentos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -78,7 +78,7 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5039/"
-  - title: "Set de actividades Día Mundial de la Alimentación: «NutriQuiz» (referencia alternativa)"
+  - title: "Set de actividades Día Mundial de la Alimentación: \"NutriQuiz\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -133,7 +133,7 @@ rama_rovers: []
 # Detectives de Alimentos o NutriQuiz
 
 ## Resumen
-Cuarta etapa (turquesa) del parche *Girl Powered Nutrition*. Rebecca ve en la tele una publicidad de un cereal «saludable» y descubre, leyendo la letra chica, que está lleno de azúcar. Después se elige una actividad: hacer un **programa de televisión de detectives de alimentos** que enseñan a leer envases, o un **NutriQuiz** de verdadero o falso donde cada respuesta correcta hace avanzar un casillero en la rayuela.
+Cuarta etapa (turquesa) del parche *Girl Powered Nutrition*. Rebecca ve en la tele una publicidad de un cereal "saludable" y descubre, leyendo la letra chica, que está lleno de azúcar. Después se elige una actividad: hacer un **programa de televisión de detectives de alimentos** que enseñan a leer envases, o un **NutriQuiz** de verdadero o falso donde cada respuesta correcta hace avanzar un casillero en la rayuela.
 
 ## Objetivos
 Mensajes clave:
@@ -149,7 +149,7 @@ Mensajes clave:
 3. Elegí la actividad principal:
    - **Detectives de alimentos** (para grupos que conocen los alimentos procesados): juntá envases de alimentos procesados.
    - **NutriQuiz** (para grupos que conocen la publicidad y los mitos sobre alimentos): adaptá las preguntas (abajo) y dibujá con tiza o cinta una rayuela del 1 al 10 por grupo chico.
-4. ¡Si pueden, usen alimentos! Hagan una «prueba a ciegas» de distintas marcas del mismo alimento y adivinen qué marca es cuál.
+4. ¡Si pueden, usen alimentos! Hagan una "prueba a ciegas" de distintas marcas del mismo alimento y adivinen qué marca es cuál.
 
 ## Desarrollo
 ### Calentamiento (5 min)
@@ -166,10 +166,10 @@ Un juego de movimiento corto.
 2. Explicá que las palabras y los dibujos suelen ser publicidad, y que la publicidad busca que queramos comprar.
 3. Que el grupo señale la información en la que se puede confiar: la lista de ingredientes y la tabla nutricional.
 4. En grupos chicos, cada uno con un envase, preparen un programa de televisión corto: son detectives que ayudan al público a leer los envases.
-5. Cada grupo puede inventar un lema pegadizo, por ejemplo: «¡Revisamos, descubrimos y te cuidamos!».
+5. Cada grupo puede inventar un lema pegadizo, por ejemplo: "¡Revisamos, descubrimos y te cuidamos!".
 
 **Opción B: NutriQuiz.** ¡El objetivo es ser el primer equipo en llegar saltando al 10!
-1. Formen equipos, cada uno parado en su rayuela. Cada equipo elige un «saltador».
+1. Formen equipos, cada uno parado en su rayuela. Cada equipo elige un "saltador".
 2. Leé la primera pregunta. Los equipos gritan la respuesta. Los que aciertan dejan que su saltador avance un casillero. Usá las respuestas de abajo para aclarar.
 3. Seguí con la próxima pregunta hasta que un equipo llegue al 10.
 
@@ -178,7 +178,7 @@ Un juego de movimiento corto.
 - *Siempre podemos confiar en la publicidad.* FALSO. Las publicidades se hacen para vender. Las empresas quieren vender para ganar plata. Siempre conviene revisar la publicidad con alguien de confianza.
 - *En los envases, los ingredientes van de mayor a menor cantidad.* VERDADERO. El primero de la lista es siempre el ingrediente principal.
 - *Si no estás seguro sobre un alimento, preguntale a tus amigos.* FALSO. Tus amigos te pueden ayudar, pero primero consultá a un trabajador de la salud o a un docente.
-- *Si un envase dice «bajo en grasas», es sano.* FALSO. Puede tener poca grasa pero mucha azúcar o sal. El azúcar y la sal agregadas son para muy de vez en cuando. El azúcar también da caries, y los dientes de los chicos se cuidan mientras crecen.
+- *Si un envase dice "bajo en grasas", es sano.* FALSO. Puede tener poca grasa pero mucha azúcar o sal. El azúcar y la sal agregadas son para muy de vez en cuando. El azúcar también da caries, y los dientes de los chicos se cuidan mientras crecen.
 - *A los varones hay que servirles primero y más cantidad.* FALSO. Es un mito. Chicas y chicos tienen el mismo derecho a comer sano. Es muy importante que cada uno coma la cantidad adecuada para él o ella: un plato arcoíris con todos los grupos de alimentos.
 - *Hervir mucho tiempo las verduras les quita nutrientes.* VERDADERO. Las verduras conservan sus vitaminas y minerales si se cocinan poco. ¡Las verduras crocantes son las mejores!
 - *Las verduras de hoja verde oscuro le hacen bien al cuerpo.* VERDADERO. La espinaca, la acelga o el repollo están llenos de vitaminas y minerales, sobre todo hierro para las chicas que menstrúan.
@@ -188,7 +188,7 @@ Un juego de movimiento corto.
 ### Recurso: La historia de Rebecca, capítulo 4
 Rebecca mira tele en su casa con sus hermanos. Es su programa favorito, un concurso de talentos. Quiere que su número preferido, un grupo de breakdance que se llama Bailarines Dinámicos, llegue a la final. Justo cuando van a anunciar a los finalistas, hay una tanda publicitaria. Ella se levanta a buscar algo para tomar, y sus hermanos se ponen a cantar con una publicidad de cereales para el desayuno.
 
-Cantan: «¡Miel Pops, Miel Pops, felices vas a ser con Miel Pops!». Rebecca le pregunta a Zack: —¿Qué es eso? —Zack revolea los ojos—: Son nuevos: Miel Pops saludables. Convencimos a mamá de que los comprara el viernes.
+Cantan: "¡Miel Pops, Miel Pops, felices vas a ser con Miel Pops!". Rebecca le pregunta a Zack: —¿Qué es eso? —Zack revolea los ojos—: Son nuevos: Miel Pops saludables. Convencimos a mamá de que los comprara el viernes.
 
 *Preguntá: ¿Conocen alguna canción o frase de publicidad?*
 
@@ -200,9 +200,9 @@ Rebecca le lleva la caja a su mamá: —Mamá, ¿sabés qué tiene este cereal n
 
 La lee en voz alta: —Avena, azúcar, miel… —Su mamá la interrumpe—: ¡Uy, tendría que haber leído esto antes de comprárselo a Zack! —Rebecca no entiende. Su mamá sigue—: Los ingredientes siempre van de mayor a menor cantidad. En este cereal, dos de los ingredientes principales son azúcares. Pensé que era un cereal sano, ¡pero tiene demasiada azúcar!
 
-Rebecca va a la alacena y se pone a leer las etiquetas de todo. —¡Mamá, mirá esto! Adelante, esta bebida energizante dice «light», y eso me hace pensar que es sana. ¡Pero en la información nutricional de atrás dice que tiene un montón de azúcar! —Su mamá saca un yogur de la heladera y se preocupa—: ¡Dios mío! Este dice «bajo en grasas», pero en la información nutricional tiene muchísima azúcar.
+Rebecca va a la alacena y se pone a leer las etiquetas de todo. —¡Mamá, mirá esto! Adelante, esta bebida energizante dice "light", y eso me hace pensar que es sana. ¡Pero en la información nutricional de atrás dice que tiene un montón de azúcar! —Su mamá saca un yogur de la heladera y se preocupa—: ¡Dios mío! Este dice "bajo en grasas", pero en la información nutricional tiene muchísima azúcar.
 
-*Preguntá: ¿Qué envases de comida o bebida vieron con palabras como «light» o «bajo en grasas»?*
+*Preguntá: ¿Qué envases de comida o bebida vieron con palabras como "light" o "bajo en grasas"?*
 
 Rebecca se sienta, rodeada de todos esos alimentos. —Bueno, mamá. El lunes voy a hablar con la señora Bupe en la escuela. Le voy a pedir que me ayude a entender las etiquetas, así podemos comer más sano. —Su mamá sonríe—. Eso nos ayudaría a toda la familia. Gracias.
 
@@ -217,19 +217,19 @@ Rebecca se sienta, rodeada de todos esos alimentos. —Bueno, mamá. El lunes vo
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con «EXCESO EN AZÚCARES», «EXCESO EN SODIO», «EXCESO EN GRASAS», etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
+- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con "EXCESO EN AZÚCARES", "EXCESO EN SODIO", "EXCESO EN GRASAS", etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
 - No nombres ni critiques marcas reales delante del grupo: la idea es aprender a leer cualquier envase.
 - **Si no se pueden reunir:** que lean el capítulo 4 con un adulto y después hagan el NutriQuiz en familia.
 - **Si tienen tecnología:** miren un video sobre cuánta azúcar tienen las bebidas y hagan una lista de bebidas sanas para elegir en lugar de gaseosas.
@@ -237,5 +237,5 @@ Rebecca se sienta, rodeada de todos esos alimentos. —Bueno, mamá. El lunes vo
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad «Actividades turquesa: Detectives de alimentos / NutriQuiz».
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «NutriQuiz», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad "Actividades turquesa: Detectives de alimentos / NutriQuiz".
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "NutriQuiz", en "Set de actividades Día Mundial de la Alimentación" (2024); enlace en las referencias.

@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,7 +143,7 @@ rama_rovers:
 Un juego de adivinanzas con pistas que se van haciendo más fáciles.
 
 ## Desarrollo
-1. El que dirige piensa en algo (un animal, un objeto, un lugar) y prepara diez pistas, de la más difícil a la más fácil. Por ejemplo, para «cuervo»: la primera pista podría ser «Es un pájaro» y la última, «Hace cra, cra».
+1. El que dirige piensa en algo (un animal, un objeto, un lugar) y prepara diez pistas, de la más difícil a la más fácil. Por ejemplo, para "cuervo": la primera pista podría ser "Es un pájaro" y la última, "Hace cra, cra".
 2. Lee las pistas de a una.
 3. Cada jugador tiene un solo intento. Cuando cree que sabe qué es, lo escribe en un papel junto con el número de la última pista que escuchó. Se escribe para no ayudar a los que todavía están pensando.
 
@@ -171,7 +171,7 @@ Cada patrulla prepara una adivinanza de diez pistas para las demás. ¡Es lo má
 Each player has one guess. Leader describes something in ten progressive clues, whenever a player thinks he knows what it is, he writes it down with the number of the clue last spoken. If right at clue 1 he counts 10, at 2-9, at 9-2 and so on, if wrong he counts 0. E.g. Crow might start with “A bird” and end with “It says Caw-Caw.” These clues need very careful preparation to get gradually more difficult. The writing is to prevent assistance to one who is still thinking from an earlier guess.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 27, «What Am I?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 27, "What Am I?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

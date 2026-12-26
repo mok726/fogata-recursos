@@ -156,7 +156,7 @@ Dos ejercicios de equilibrio para lobatos. Vienen de una de sus pruebas: caminar
 4. El que lo logra se queda con el premio.
 
 **Piedras para cruzar el arroyo.**
-1. Se arma un recorrido en zigzag de «piedras», como si hubiera que cruzar un arroyo saltando de piedra en piedra. Pueden ser pedacitos de tabla o de cartón clavados al suelo, o marcas dibujadas en el piso. Algunas van juntas y otras más separadas.
+1. Se arma un recorrido en zigzag de "piedras", como si hubiera que cruzar un arroyo saltando de piedra en piedra. Pueden ser pedacitos de tabla o de cartón clavados al suelo, o marcas dibujadas en el piso. Algunas van juntas y otras más separadas.
 2. Cada lobato, por turno, hace el recorrido pisando solo las piedras. Tiene dos intentos.
 3. En el segundo intento lleva en la mano una tablita de unos 20 centímetros de lado con una pelota de tenis apoyada encima, y no se le puede caer.
 

@@ -32,7 +32,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Una ficha de control «Nuestro modelo de consumo» por persona (en el material original)"
+  - "Una ficha de control \"Nuestro modelo de consumo\" por persona (en el material original)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -167,7 +167,7 @@ Cada participante completa un cuestionario de 14 preguntas sobre consumo de ener
 
 ## Notas para el educador
 - Manos Unidas publica esta actividad con el mismo texto para Primaria y para Secundaria, así que sirve para todas las ramas desde Manada hasta Caminantes.
-- Algunas preguntas del cuestionario se refieren a hábitos de la familia (calefacción, auto, productos de limpieza): tomalo con cuidado para no incomodar a ningún chico. Podés remitir a «Despilfarro casero» para la pregunta sobre comida desperdiciada.
+- Algunas preguntas del cuestionario se refieren a hábitos de la familia (calefacción, auto, productos de limpieza): tomalo con cuidado para no incomodar a ningún chico. Podés remitir a "Despilfarro casero" para la pregunta sobre comida desperdiciada.
 
 
 ## Texto original completo de la actividad
@@ -235,6 +235,6 @@ No, utilizamos productos biodegradables.                                        
 Si, es algo que controlamos y entendemos.                                                    F No, compramos cosas sin preguntarnos por quién y cómo están hechas.                          D A veces, no siempre podemos estar pendientes.                                                M 14. ¿Compras productos con garantías ambientales en su elaboración?  
 Sí, es algo que controlamos y entendemos.                                                    F No, porque es un tema que no conocemos y no nos importa.                                     D No siempre nos preguntamos por las garantías ambientales de lo que compramos.                M Las preguntas respondidas con F, son un punto fuerte Las preguntas respondidas con D, son un punto débil Las preguntas respondidas con M, son un área a mejorar
 ---
-**Fuente:** *Investigación de conductas*, de Manos Unidas (2026), sección «Consumo y Ambiente» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Investigación de conductas*, de Manos Unidas (2026), sección "Consumo y Ambiente" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

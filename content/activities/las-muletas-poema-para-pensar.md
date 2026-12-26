@@ -4,7 +4,7 @@ title: "Las Muletas: Poema para Pensar"
 duration: "45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/las-muletas-poema-para-pensar/"
-description: "A partir del poema «Las muletas», de Bertolt Brecht, la unidad piensa en las cosas de las que dependemos aunque no las necesitemos."
+description: "A partir del poema \"Las muletas\", de Bertolt Brecht, la unidad piensa en las cosas de las que dependemos aunque no las necesitemos."
 summary: "Un poema de Brecht para pensar qué nos impide caminar."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El poema «Las muletas», de Bertolt Brecht (ver nota)
+  - "El poema \"Las muletas\", de Bertolt Brecht (ver nota)"
   - Hojas, revistas y pegamento para un collage (opcional)
 tools: []
 responsible:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -137,7 +137,7 @@ rama_rovers:
 ## Resumen
 Bertolt Brecht, uno de los grandes escritores alemanes del siglo XX, tuvo que exiliarse cuando los nazis llegaron al poder. En este poema breve, un hombre que no podía caminar descubre que eran las muletas las que se lo impedían. Sirve para pensar en lo que nos hace depender sin necesidad.
 
-> **Sobre el texto:** El poema «Las muletas» (Bertolt Brecht) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
+> **Sobre el texto:** El poema "Las muletas" (Bertolt Brecht) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
 
 ## Objetivos
 - Descubrir cosas de las que dependemos y no son necesarias.
@@ -152,7 +152,7 @@ Bertolt Brecht, uno de los grandes escritores alemanes del siglo XX, tuvo que ex
 3. Si quieren, terminen con un collage de frases o dibujos sobre el poema.
 
 ## Cierre
-¿Qué aprendimos? ¿Cuáles son nuestras «muletas»?
+¿Qué aprendimos? ¿Cuáles son nuestras "muletas"?
 
 ## Texto original completo de la actividad
 
@@ -162,7 +162,7 @@ SCOUTS
 LAS MULETAS
 Destinatarios/as: Niños/as de 11 a 14 años
 
-*[Texto del poema «Las muletas», de Bertolt Brecht, omitido por derechos de autor]*
+*[Texto del poema "Las muletas", de Bertolt Brecht, omitido por derechos de autor]*
 
 **OBJETIVOS**
 

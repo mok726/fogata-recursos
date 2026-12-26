@@ -69,7 +69,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Forest of feelings trail» (The Scout Association)"
+  - title: "Idea de base: \"Forest of feelings trail\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/forest-of-feelings-trail/"
 
 # ========== LICENCIA ==========

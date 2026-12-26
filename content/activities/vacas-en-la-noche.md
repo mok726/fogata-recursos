@@ -4,14 +4,14 @@ title: "Vacas en la Noche"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/vacas-en-la-noche/"
-description: "Las «vacas» son dirigentes escondidos en el bosque con un silbato y un pedazo de plano; hay que encontrarlas a todas para armar el plano que lleva al tesoro."
+description: "Las \"vacas\" son dirigentes escondidos en el bosque con un silbato y un pedazo de plano; hay que encontrarlas a todas para armar el plano que lleva al tesoro."
 summary: "Encontrar a todas las vacas y armar el plano del tesoro."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Ágora Marianista"
 source:
-  - "«Juegos de noche» (Ágora Marianista, marianistas.org)"
+  - "\"Juegos de noche\" (Ágora Marianista, marianistas.org)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -31,7 +31,7 @@ momento: "noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Un silbato por «vaca»"
+  - "Un silbato por \"vaca\""
   - "Un plano del lugar cortado en pedazos (un juego por equipo)"
   - "Un tesoro escondido"
 tools: []
@@ -82,7 +82,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ágora Marianista"
-    role: "autor del texto original («Juegos de noche»)"
+    role: "autor del texto original (\"Juegos de noche\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -139,10 +139,10 @@ rama_rovers:
 # Vacas en la Noche
 
 ## Resumen
-Las «vacas» son dirigentes escondidos en el bosque con un silbato y un pedazo de plano; hay que encontrarlas a todas para armar el plano que lleva al tesoro.
+Las "vacas" son dirigentes escondidos en el bosque con un silbato y un pedazo de plano; hay que encontrarlas a todas para armar el plano que lleva al tesoro.
 
 ## Preparación
-- Junten el material: un silbato por «vaca»; un plano del lugar cortado en pedazos (un juego por equipo); un tesoro escondido.
+- Junten el material: un silbato por "vaca"; un plano del lugar cortado en pedazos (un juego por equipo); un tesoro escondido.
 
 ## Desarrollo
 1. Las **vacas** son varios dirigentes escondidos en el bosque, cada uno con un silbato.
@@ -155,7 +155,7 @@ Las «vacas» son dirigentes escondidos en el bosque con un silbato y un pedazo 
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
@@ -171,6 +171,6 @@ Las «vacas» son dirigentes escondidos en el bosque con un silbato y un pedazo 
 Las vacas son unos cuantos monitores que están escondidos en el bosque, cada uno con un pito. Cada una de estas vacas tiene un trozo de un plano o bien tantos trozos iguales de un plano, según la cantidad de grupos que tienen que ir a buscarlos. Los jugadores tienen que encontrar a todas las vacas para conseguir los trozos de su plano. Ese plano llevará a un tesoro escondido.
 
 ---
-**Fuente:** «Juegos de noche», documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego «Vacas en la noche».
+**Fuente:** "Juegos de noche", documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego "Vacas en la noche".
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

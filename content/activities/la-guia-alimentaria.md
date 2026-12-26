@@ -180,7 +180,7 @@ Averiguá si tu país tiene una guía alimentaria y creá pósteres para difundi
 ## Cierre
 - ¿Qué recomienda la guía alimentaria de tu país?
 - ¿Cómo podés ayudar a difundirla?
-- ¿Qué compromiso adquieres para seguir una dieta saludable?
+- ¿Qué compromiso asumís para seguir una dieta saludable?
 
 ---
 ## Texto original completo de la actividad

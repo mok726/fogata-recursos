@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 20 min, información 30 min, práctica 30 min, aplicación 30 min, evaluación 10 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/salir-adelante-en-los-momentos-dificiles/"
-description: "Los protagonistas repasan cómo bajaron el estrés, conocen la vida de Nelson Mandela, piensan qué aprendieron de un momento difícil propio, buscan en sus afiches las claves de una vida sana y cierran la unidad con «Fracaso total»."
-summary: "Sesión del Cuerpo de Paz que cierra la unidad de desarrollo personal: repaso de estrategias contra el estrés, la historia de Nelson Mandela, la hoja «Soy un sobreviviente», un recorrido de galería por los afiches personales y la evaluación «Fracaso total», que da vuelta ideas para fracasar en estrategias para tener éxito."
+description: "Los protagonistas repasan cómo bajaron el estrés, conocen la vida de Nelson Mandela, piensan qué aprendieron de un momento difícil propio, buscan en sus afiches las claves de una vida sana y cierran la unidad con \"Fracaso total\"."
+summary: "Sesión del Cuerpo de Paz que cierra la unidad de desarrollo personal: repaso de estrategias contra el estrés, la historia de Nelson Mandela, la hoja \"Soy un sobreviviente\", un recorrido de galería por los afiches personales y la evaluación \"Fracaso total\", que da vuelta ideas para fracasar en estrategias para tener éxito."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 7: Surviving Tough Times»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 7: Surviving Tough Times\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,11 +35,11 @@ materials:
   - "Papel, lapiceras o lápices"
   - "Fibras, crayones, lápices de colores, témperas"
   - "Papelitos, cinta, chinches o alfileres"
-  - "Afiches personales de la sesión «Las Etapas de la Adolescencia»"
-  - "Papelógrafo «Cómo bajar el estrés» de la sesión «Estrés y Emociones»"
-  - "Papelógrafos: «Cuidarse», «Conseguir el apoyo que necesitás» y «Actividades positivas»"
-  - "Hoja «Soy un sobreviviente» (una por protagonista)"
-  - "Lista de valores de la sesión «Elegir Valores Positivos»"
+  - "Afiches personales de la sesión \"Las Etapas de la Adolescencia\""
+  - "Papelógrafo \"Cómo bajar el estrés\" de la sesión \"Estrés y Emociones\""
+  - "Papelógrafos: \"Cuidarse\", \"Conseguir el apoyo que necesitás\" y \"Actividades positivas\""
+  - "Hoja \"Soy un sobreviviente\" (una por protagonista)"
+  - "Lista de valores de la sesión \"Elegir Valores Positivos\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -156,66 +156,66 @@ image_prompt: "Teenagers walking slowly around a gallery of colorful handmade pe
 # Salir Adelante en los Momentos Difíciles
 
 ## Resumen
-Todos pasamos por momentos difíciles, algunos fuera de nuestro control. En esta sesión, la última de la unidad de desarrollo personal, los protagonistas cuentan cómo les fue con las estrategias para bajar el estrés, conocen cómo Nelson Mandela transformó un pasado muy doloroso en un futuro con esperanza, piensan qué aprendieron de una situación difícil propia (sin contar detalles), buscan en los afiches de todos las claves de una vida sana y repasan la unidad dando vuelta ideas para «fracasar».
+Todos pasamos por momentos difíciles, algunos fuera de nuestro control. En esta sesión, la última de la unidad de desarrollo personal, los protagonistas cuentan cómo les fue con las estrategias para bajar el estrés, conocen cómo Nelson Mandela transformó un pasado muy doloroso en un futuro con esperanza, piensan qué aprendieron de una situación difícil propia (sin contar detalles), buscan en los afiches de todos las claves de una vida sana y repasan la unidad dando vuelta ideas para "fracasar".
 
 ## Objetivos
 - Después de conocer la vida de Nelson Mandela y entrevistarse entre pares, cada protagonista identifica al menos una lección aprendida de las dificultades que vivió y al menos dos pares o adultos positivos con quienes hablar cuando tiene problemas.
 - Después de revisar su afiche personal, cada protagonista identifica los componentes de su visión de una vida sana y plena, y al menos dos estrategias que necesita poner en práctica para lograrla.
 
 ## Preparación
-1. Prepará los tres papelógrafos con estos títulos: «Cuidarse», «Conseguir el apoyo que necesitás» y «Actividades positivas».
-2. Llevá la «Lista de valores» de [Elegir Valores Positivos](/activities/elegir-valores-positivos/), los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/) y el papelógrafo «Cómo bajar el estrés» de [Estrés y Emociones](/activities/estres-y-emociones/).
-3. Fotocopiá la hoja «Soy un sobreviviente» (abajo).
+1. Prepará los tres papelógrafos con estos títulos: "Cuidarse", "Conseguir el apoyo que necesitás" y "Actividades positivas".
+2. Llevá la "Lista de valores" de [Elegir Valores Positivos](/activities/elegir-valores-positivos/), los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/) y el papelógrafo "Cómo bajar el estrés" de [Estrés y Emociones](/activities/estres-y-emociones/).
+3. Fotocopiá la hoja "Soy un sobreviviente" (abajo).
 
 ## Desarrollo
 ### 1. Motivación: Bajar el estrés (20 minutos)
 Los protagonistas repasan lo que hacen para calmarse y atravesar situaciones difíciles.
-1. Mostrá el papelógrafo «Cómo bajar el estrés»: «La vez pasada vimos cómo el estrés de nuestras manías se acumula como basura dentro de nuestra "casa". Buscamos formas de bajarlo y cada uno se comprometió a probar una estrategia nueva. Cuéntenme cuál probaron y cómo les funcionó». Si hay protagonistas que no estuvieron, que pregunten por las técnicas y que primero les respondan sus compañeros: así todos repasan y muestran lo que aprendieron.
-2. Repartí fibras: «Pasen por el papelógrafo y pongan una X al lado de todas las estrategias que usaron desde el último encuentro. Quizás vean su nombre al lado de una: está bien si no pudieron usarla, seguramente usaron otras». Pueden pasar tres o cuatro a la vez.
+1. Mostrá el papelógrafo "Cómo bajar el estrés": "La vez pasada vimos cómo el estrés de nuestras manías se acumula como basura dentro de nuestra 'casa'. Buscamos formas de bajarlo y cada uno se comprometió a probar una estrategia nueva. Cuéntenme cuál probaron y cómo les funcionó". Si hay protagonistas que no estuvieron, que pregunten por las técnicas y que primero les respondan sus compañeros: así todos repasan y muestran lo que aprendieron.
+2. Repartí fibras: "Pasen por el papelógrafo y pongan una X al lado de todas las estrategias que usaron desde el último encuentro. Quizás vean su nombre al lado de una: está bien si no pudieron usarla, seguramente usaron otras". Pueden pasar tres o cuatro a la vez.
 3. Entre todos, identifiquen las tres más usadas y conversen:
    - ¿Les sorprende cuáles fueron las más usadas? ¿Por qué creen que son tan populares?
    - ¿Qué tan difícil fue usarlas, o acordarse de usarlas? ¿Qué los ayudaría a usarlas más seguido?
    - ¿Qué estrategias nuevas se les ocurrieron desde entonces? ¿Cuál les gustaría probar todavía?
    - ¿Qué consejo le darían a alguien que usa estas estrategias?
-4. Cerrá: «Cada uno tiene estrategias para manejar el estrés y recursos para atravesar los momentos difíciles. Hoy vamos a ver más formas de enfrentar los problemas».
+4. Cerrá: "Cada uno tiene estrategias para manejar el estrés y recursos para atravesar los momentos difíciles. Hoy vamos a ver más formas de enfrentar los problemas".
 
 ### 2. Información: Fuertes en los momentos difíciles (30 minutos)
 Los protagonistas conversan sobre alguien que transformó una vida de adversidad en una de esperanza y oportunidad.
-1. «Hasta ahora hablamos sobre todo de manías y problemas de todos los días. Pero también hay momentos muy duros que están fuera de nuestro control: la pérdida de un ser querido, sufrir abuso, una enfermedad o una lesión, tener que dejar tu casa o quedarse sin ella. Pueden hacer que alguien se sienta enojado, deprimido o hasta que se pregunte si vale la pena vivir. Todos pasamos momentos duros, pero también desarrollamos formas de mantener la esperanza, de recuperarnos y empezar de nuevo si hace falta. Les voy a contar la historia de alguien que vivió un momento especialmente difícil y transformó un pasado doloroso en un futuro con esperanza».
-2. Leé en voz alta «La vida de Nelson Mandela» (abajo) y conversen:
+1. "Hasta ahora hablamos sobre todo de manías y problemas de todos los días. Pero también hay momentos muy duros que están fuera de nuestro control: la pérdida de un ser querido, sufrir abuso, una enfermedad o una lesión, tener que dejar tu casa o quedarse sin ella. Pueden hacer que alguien se sienta enojado, deprimido o hasta que se pregunte si vale la pena vivir. Todos pasamos momentos duros, pero también desarrollamos formas de mantener la esperanza, de recuperarnos y empezar de nuevo si hace falta. Les voy a contar la historia de alguien que vivió un momento especialmente difícil y transformó un pasado doloroso en un futuro con esperanza".
+2. Leé en voz alta "La vida de Nelson Mandela" (abajo) y conversen:
    - ¿Qué les pareció más interesante o inspirador de su vida?
    - ¿Qué hechos de su pasado creen que le habrán dolido más? ¿Qué emociones habrá sentido?
    - Si estuvieran en su lugar, ¿qué formas de bajar el estrés les servirían más?
    - ¿Cómo se cubrían (o no) sus necesidades mientras estaba preso?
-   - Pensando en los valores que vimos en «Elegir Valores Positivos», ¿cuáles creen que eran los valores de Mandela? (Paciencia, perdón, libertad, igualdad, justicia, humor, democracia, integridad, coraje, fe). ¿Cómo lo habrán fortalecido sus creencias en los momentos difíciles?
-   - ¿Cómo describirían la «casa» que construyó Mandela? (Tenía valores positivos, se comunicaba bien, podía ver el punto de vista de los otros, sabía perdonar).
-3. Cerrá: «Nelson Mandela fue una persona extraordinaria. Pocos vivieron tanto y siguieron con esperanza y haciendo cosas. Pudo transformar algunas de las situaciones más difíciles de su pasado en algo positivo: si no hubiera pasado tanto tiempo preso y mantenido esa actitud de perdón, quizás no lo habrían elegido presidente. Su vida inspira a todos los que atraviesan momentos difíciles, porque construyó una "casa" muy fuerte».
+   - Pensando en los valores que vimos en "Elegir Valores Positivos", ¿cuáles creen que eran los valores de Mandela? (Paciencia, perdón, libertad, igualdad, justicia, humor, democracia, integridad, coraje, fe). ¿Cómo lo habrán fortalecido sus creencias en los momentos difíciles?
+   - ¿Cómo describirían la "casa" que construyó Mandela? (Tenía valores positivos, se comunicaba bien, podía ver el punto de vista de los otros, sabía perdonar).
+3. Cerrá: "Nelson Mandela fue una persona extraordinaria. Pocos vivieron tanto y siguieron con esperanza y haciendo cosas. Pudo transformar algunas de las situaciones más difíciles de su pasado en algo positivo: si no hubiera pasado tanto tiempo preso y mantenido esa actitud de perdón, quizás no lo habrían elegido presidente. Su vida inspira a todos los que atraviesan momentos difíciles, porque construyó una 'casa' muy fuerte".
 
 ### 3. Práctica: Ser un sobreviviente (30 minutos)
 Los protagonistas transforman experiencias negativas en oportunidades para aprender y crecer.
-1. Pedí que piensen en momentos difíciles que vivieron, aclarando que no quieren que cuenten detalles, sobre todo si fue reciente o traumático: «Todos tuvimos momentos difíciles, ojalá no tan graves como los de Mandela, y seguro hay mucho para aprender de cómo los superaron. No quiero saber qué les pasó, sino cómo se ayudaron a mantenerse fuertes. Piensen un momento en una situación difícil que vivieron».
-2. Unos momentos de silencio. Repartí la hoja «Soy un sobreviviente» y dales unos minutos para completar lo que puedan (está bien si no completan todo). Después, cada uno elige a alguien que conozca bien y le cuenta las partes que le resulte cómodo contar.
+1. Pedí que piensen en momentos difíciles que vivieron, aclarando que no quieren que cuenten detalles, sobre todo si fue reciente o traumático: "Todos tuvimos momentos difíciles, ojalá no tan graves como los de Mandela, y seguro hay mucho para aprender de cómo los superaron. No quiero saber qué les pasó, sino cómo se ayudaron a mantenerse fuertes. Piensen un momento en una situación difícil que vivieron".
+2. Unos momentos de silencio. Repartí la hoja "Soy un sobreviviente" y dales unos minutos para completar lo que puedan (está bien si no completan todo). Después, cada uno elige a alguien que conozca bien y le cuenta las partes que le resulte cómodo contar.
 3. A los diez minutos, conversen:
    - ¿Quién los ayudó o los inspiró en ese momento difícil?
    - ¿Qué harían distinto en una situación parecida?
    - ¿Qué consejo le darían a alguien que está pasando un momento difícil?
    - ¿A qué personas (pares o adultos) pueden recurrir cuando tienen problemas o pasan momentos difíciles?
-4. Cerrá: «No podemos cambiar el pasado para borrar las malas experiencias. Pero muchas veces hay una forma de transformar los momentos difíciles en una oportunidad nueva. Si aprendemos de ellos, vamos a descubrir que ganamos habilidades valiosas para el futuro. Aprender de las dificultades es una forma de mantener encendida una luz de esperanza en nuestra "casa"».
+4. Cerrá: "No podemos cambiar el pasado para borrar las malas experiencias. Pero muchas veces hay una forma de transformar los momentos difíciles en una oportunidad nueva. Si aprendemos de ellos, vamos a descubrir que ganamos habilidades valiosas para el futuro. Aprender de las dificultades es una forma de mantener encendida una luz de esperanza en nuestra 'casa'".
 
 ### 4. Aplicación: Recorrido de galería (30 minutos)
 Los protagonistas suman estrategias para bajar el estrés, mantenerse fuertes en los momentos difíciles y tener una vida positiva.
-1. Colgá todos los afiches personales: «Muchas veces volvimos a estos afiches. Hoy los vamos a mirar de otra forma. Vimos que cuando nuestras necesidades están cubiertas somos más felices, más sanos y salimos adelante. Recorran en silencio los afiches y busquen imágenes, palabras y símbolos que muestren una vida positiva y plena: alguien que se siente bien consigo, tiene valores positivos y maneja bien sus emociones. Por ejemplo, pasar tiempo con la familia, comunicarse bien, usar bien el tiempo o tomar decisiones».
-2. A los cinco minutos, compartan lo que observaron. Escribí cada idea sobre una vida sana en un papelito (tratá de juntar tantas como protagonistas, y sumá algunas tuyas si hace falta). Repartí los papelitos lo más parejo posible: «Cada uno tiene al menos una idea para tener una vida sana: formas de construir una "casa" fuerte. Cuando dé la señal, péguenla en el papelógrafo que mejor le corresponda: "Cuidarse", "Conseguir el apoyo que necesitás" o "Actividades positivas"».
+1. Colgá todos los afiches personales: "Muchas veces volvimos a estos afiches. Hoy los vamos a mirar de otra forma. Vimos que cuando nuestras necesidades están cubiertas somos más felices, más sanos y salimos adelante. Recorran en silencio los afiches y busquen imágenes, palabras y símbolos que muestren una vida positiva y plena: alguien que se siente bien consigo, tiene valores positivos y maneja bien sus emociones. Por ejemplo, pasar tiempo con la familia, comunicarse bien, usar bien el tiempo o tomar decisiones".
+2. A los cinco minutos, compartan lo que observaron. Escribí cada idea sobre una vida sana en un papelito (tratá de juntar tantas como protagonistas, y sumá algunas tuyas si hace falta). Repartí los papelitos lo más parejo posible: "Cada uno tiene al menos una idea para tener una vida sana: formas de construir una 'casa' fuerte. Cuando dé la señal, péguenla en el papelógrafo que mejor le corresponda: 'Cuidarse', 'Conseguir el apoyo que necesitás' o 'Actividades positivas'".
 3. Cuando estén todos pegados, que miren los tres papelógrafos. ¿Están de acuerdo con dónde quedó cada idea? Si hay desacuerdos, que expliquen por qué; muevan papelitos o hagan duplicados hasta que todos estén conformes.
 4. Invitá a sumar al afiche personal todas las ideas que les sirvan.
-5. Cerrá: «La mayoría de las estrategias para construir una "casa" fuerte y crecer bien mientras trabajamos por nuestros sueños entran en tres grandes grupos: cuidarnos, conseguir el apoyo que necesitamos de los demás y hacer actividades sanas».
+5. Cerrá: "La mayoría de las estrategias para construir una 'casa' fuerte y crecer bien mientras trabajamos por nuestros sueños entran en tres grandes grupos: cuidarnos, conseguir el apoyo que necesitamos de los demás y hacer actividades sanas".
 
 ## Cierre
 ### Fracaso total (10 minutos)
-1. Recordá lo que aprendieron en la unidad: «Ya tuvimos siete encuentros y aprendieron un montón. Hablamos de construir una "casa" fuerte y estable para quienes van a ser. Vimos fortalezas, etapas de la adolescencia, cómo levantar la confianza con afirmaciones, la importancia de los valores positivos y qué influye en ellos. Vimos emociones y necesidades, cómo manejar el estrés y hoy, cómo transformar los momentos difíciles en oportunidades de aprender y crecer».
-2. Repartí papel y lápiz: «Piensen en todo lo que aprendieron y escriban tres cosas que podrían hacer para asegurarse de que estos encuentros fueron una pérdida de tiempo. Es un pedido raro, pero sé que pueden. O sea: ¿qué podrían hacer para que lo que aprendieron NO tenga ninguna influencia positiva en su futuro? Por ejemplo, llevarse el afiche a casa y esconderlo debajo de la cama para no verlo nunca más». Si hace falta, exagerá. Algunos van a dudar de la consigna: insistí en que es en serio.
-3. A los pocos minutos: «Obviamente no quiero que haya sido una pérdida de tiempo. Ahora den vuelta cada idea para fracasar en una estrategia para tener éxito. Si iban a esconder el afiche debajo de la cama, pueden comprometerse a colgarlo arriba de la cama, para mirarlo, pensarlo e inspirarse con esa visión de su futuro cada noche antes de dormir». Ayudá a quien lo necesite; algunos voluntarios comparten sus frases.
-4. Cerrá: «A veces es más fácil encontrar las fallas y debilidades de nuestra "casa". Cuando las encontramos, alcanza con cambiar el foco para mantenerla en buen estado. Aprendieron muchas formas de mantenerse fuertes: conocen sus fortalezas y pueden seguir usándolas mientras desarrollan otras. Entienden los cambios físicos, mentales, emocionales y sociales de la adolescencia, y están preparados para los que vienen. Saben levantar su confianza con frases positivas, conocen sus valores y cómo los guían. Conocen los modelos mentales, que influyen en cómo entendemos y respondemos al mundo. Y aprendieron sobre el estrés, las emociones y cómo aprender de las experiencias pasadas en lugar de bajonearse. Sobre todo esto vamos a construir para comunicarnos y relacionarnos mejor. ¡Los espero en el próximo encuentro!».
+1. Recordá lo que aprendieron en la unidad: "Ya tuvimos siete encuentros y aprendieron un montón. Hablamos de construir una 'casa' fuerte y estable para quienes van a ser. Vimos fortalezas, etapas de la adolescencia, cómo levantar la confianza con afirmaciones, la importancia de los valores positivos y qué influye en ellos. Vimos emociones y necesidades, cómo manejar el estrés y hoy, cómo transformar los momentos difíciles en oportunidades de aprender y crecer".
+2. Repartí papel y lápiz: "Piensen en todo lo que aprendieron y escriban tres cosas que podrían hacer para asegurarse de que estos encuentros fueron una pérdida de tiempo. Es un pedido raro, pero sé que pueden. O sea: ¿qué podrían hacer para que lo que aprendieron NO tenga ninguna influencia positiva en su futuro? Por ejemplo, llevarse el afiche a casa y esconderlo debajo de la cama para no verlo nunca más". Si hace falta, exagerá. Algunos van a dudar de la consigna: insistí en que es en serio.
+3. A los pocos minutos: "Obviamente no quiero que haya sido una pérdida de tiempo. Ahora den vuelta cada idea para fracasar en una estrategia para tener éxito. Si iban a esconder el afiche debajo de la cama, pueden comprometerse a colgarlo arriba de la cama, para mirarlo, pensarlo e inspirarse con esa visión de su futuro cada noche antes de dormir". Ayudá a quien lo necesite; algunos voluntarios comparten sus frases.
+4. Cerrá: "A veces es más fácil encontrar las fallas y debilidades de nuestra 'casa'. Cuando las encontramos, alcanza con cambiar el foco para mantenerla en buen estado. Aprendieron muchas formas de mantenerse fuertes: conocen sus fortalezas y pueden seguir usándolas mientras desarrollan otras. Entienden los cambios físicos, mentales, emocionales y sociales de la adolescencia, y están preparados para los que vienen. Saben levantar su confianza con frases positivas, conocen sus valores y cómo los guían. Conocen los modelos mentales, que influyen en cómo entendemos y respondemos al mundo. Y aprendieron sobre el estrés, las emociones y cómo aprender de las experiencias pasadas en lugar de bajonearse. Sobre todo esto vamos a construir para comunicarnos y relacionarnos mejor. ¡Los espero en el próximo encuentro!".
 
 ## La vida de Nelson Mandela
 Aunque fue preso político durante muchos años, Nelson Mandela llegó a ser uno de los líderes más influyentes del mundo.
@@ -226,15 +226,15 @@ Nelson Mandela nació en ese sistema de segregación en 1918. De joven estudió 
 
 En 1960 el régimen del apartheid prohibió el CNA. Las tensiones empeoraron y estalló la violencia entre militantes y gobierno cuando 69 personas negras fueron masacradas en Sharpeville, uno de los barrios donde estaban obligadas a vivir. Mandela empezó una campaña de sabotaje económico para presionar al gobierno. Por eso lo arrestaron y lo condenaron a cadena perpetua en la isla Robben. Pasó allí 18 años y después lo trasladaron a una cárcel en el continente, donde estuvo hasta 1990. En total, estuvo preso 27 años.
 
-Durante su juicio dijo: «He acariciado el ideal de una sociedad democrática y libre en la que todas las personas vivan juntas en armonía y con igualdad de oportunidades… Es un ideal por el que espero vivir y que espero alcanzar. Pero, si es necesario, es un ideal por el que estoy dispuesto a morir».
+Durante su juicio dijo: "He acariciado el ideal de una sociedad democrática y libre en la que todas las personas vivan juntas en armonía y con igualdad de oportunidades… Es un ideal por el que espero vivir y que espero alcanzar. Pero, si es necesario, es un ideal por el que estoy dispuesto a morir".
 
 Mientras estaba preso, su amigo y socio Oliver Tambo empezó una campaña internacional para liberarlo, y su esposa, Winnie, trabajó sin descanso para que el mundo conociera el apartheid. Después de diez años de boicot económico internacional contra Sudáfrica, Mandela quedó libre.
 
 Una vez libre, trabajó sin descanso, con muchas de las mismas personas que lo habían encarcelado, para terminar con el apartheid. Así llegó a ser el primer presidente negro de Sudáfrica, en las primeras elecciones en las que pudieron votar personas de todas las razas. Parecía no tener nada de rencor ni de enojo por el trato brutal que sufrió en la cárcel. En 1993 recibió el Premio Nobel de la Paz, compartido con Frederik Willem de Klerk, que había sido presidente de Sudáfrica. El comunicado oficial del Premio Nobel decía:
 
-> «Desde distintos puntos de partida, Mandela y De Klerk acordaron los principios para una transición hacia un nuevo orden político basado en el principio de una persona, un voto. Al mirar hacia adelante, hacia la reconciliación sudafricana, en lugar de hacia atrás, hacia las profundas heridas del pasado, mostraron integridad personal y un gran coraje político».
+> "Desde distintos puntos de partida, Mandela y De Klerk acordaron los principios para una transición hacia un nuevo orden político basado en el principio de una persona, un voto. Al mirar hacia adelante, hacia la reconciliación sudafricana, en lugar de hacia atrás, hacia las profundas heridas del pasado, mostraron integridad personal y un gran coraje político".
 
-En 1999 Mandela dejó la presidencia, pero siguió siendo un líder influyente en el mundo: ayudó a negociar acuerdos de paz en varios países africanos, impulsó la investigación sobre el VIH/sida, fue clave para que Sudáfrica organizara el Mundial de fútbol de 2010 y convenció a varios líderes mundiales de formar un grupo llamado The Elders («Los Mayores») para aconsejar sobre temas globales.
+En 1999 Mandela dejó la presidencia, pero siguió siendo un líder influyente en el mundo: ayudó a negociar acuerdos de paz en varios países africanos, impulsó la investigación sobre el VIH/sida, fue clave para que Sudáfrica organizara el Mundial de fútbol de 2010 y convenció a varios líderes mundiales de formar un grupo llamado The Elders ("Los Mayores") para aconsejar sobre temas globales.
 
 ## Hoja: Soy un sobreviviente
 - ¿Por qué esa situación fue difícil para vos?
@@ -245,7 +245,7 @@ En 1999 Mandela dejó la presidencia, pero siguió siendo un líder influyente e
 
 ## Notas para el educador
 - El objetivo de recordar momentos difíciles es aprender de ellos y ganar estrategias para el futuro. Ayudá a que mantengan su situación en privado: no se trata de resolver problemas pasados ni de hacer terapia de grupo.
-- Las respuestas a las cuatro preguntas de la práctica sirven para evaluar el primer objetivo, y lo que suman al afiche en el recorrido de galería, el segundo. «Fracaso total» sirve como evaluación de toda la unidad.
+- Las respuestas a las cuatro preguntas de la práctica sirven para evaluar el primer objetivo, y lo que suman al afiche en el recorrido de galería, el segundo. "Fracaso total" sirve como evaluación de toda la unidad.
 - El manual es de 2013: Nelson Mandela murió el 5 de diciembre de 2013, poco después de su publicación. Por eso contamos su vida en pasado. La historia de Sudáfrica está muy resumida; los colonizadores fueron primero holandeses y después británicos.
 
 ## Seguridad

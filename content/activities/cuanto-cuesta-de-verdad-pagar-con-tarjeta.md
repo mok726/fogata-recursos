@@ -8,9 +8,9 @@ summary: "Calcular el costo real de una compra con tarjeta cuando no se paga el 
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Managing credit card payments»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Managing credit card payments\""
 original: false
-Origin: "CFPB - Building Blocks «Managing credit card payments»"
+Origin: "CFPB - Building Blocks \"Managing credit card payments\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -24,7 +24,7 @@ age_group:
 momento: "día o noche"
 materials:
 - "Seis tarjetas de crédito de muestra con distintas tasas (ver Preparación)"
-- "Siete papelitos de «En venta»"
+- "Siete papelitos de \"En venta\""
 - "Calculadoras o celulares"
 - "La hoja de cálculo de esta ficha, una por persona"
 tools: []
@@ -55,7 +55,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/managing-credit-card-payments/"
-  caption: "«Managing credit card payments», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Managing credit card payments\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_managing-credit-card-payments_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -65,7 +65,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Managing credit card payments»"
+- title: "Building Blocks Teacher Guide: \"Managing credit card payments\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -74,7 +74,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -137,7 +137,7 @@ Cuanto más bajos son esos números, menos intereses pagás: menos capital es me
 - Pensar maneras de reducir lo que se debe en la tarjeta.
 
 ## Preparación
-Prepará seis tarjetas de crédito de muestra, cada una con una tasa anual: **55 %, 62 %, 68 %, 74 %, 79 % y 86 %**. Prepará siete papelitos «En venta»:
+Prepará seis tarjetas de crédito de muestra, cada una con una tasa anual: **55 %, 62 %, 68 %, 74 %, 79 % y 86 %**. Prepará siete papelitos "En venta":
 - Calculadora científica: US$ 40; pagando el mínimo, tardás 4 meses.
 - Bici: US$ 400; pagando el mínimo, tardás 12 meses.
 - Notebook: US$ 900; pagando el mínimo, tardás 10 meses.
@@ -175,7 +175,7 @@ Compartan resultados: ¿cuánto costaba lo que compraron y cuánto terminaron pa
 ## Notas para el educador
 - Las tasas son de referencia de la financiación de tarjetas en pesos en la Argentina a fines de 2026 (BBVA, por ejemplo, publicaba 79 % de TNA en diciembre de 2026). El original de EE. UU. usaba del 11 al 26 %. El costo financiero total (CFT), que suma impuestos y cargos, es todavía más alto: para la cuenta real, buscá la TNA y el CFT en cualquier resumen de tarjeta. En pesos hay inflación, así que parte de esa tasa solo compensa la suba de precios.
 - Los montos están en dólares para que no queden viejos con la inflación. En la realidad, el saldo en dólares de la tarjeta no se puede financiar: hay que pagarlo completo.
-- Acá es muy común comprar en «cuotas sin interés». Vale la pena charlar en qué se diferencia de financiar el saldo pagando el mínimo, y por qué una cuota sin interés no es lo mismo que «plata gratis» (hay que pagarla igual todos los meses).
+- Acá es muy común comprar en "cuotas sin interés". Vale la pena charlar en qué se diferencia de financiar el saldo pagando el mínimo, y por qué una cuota sin interés no es lo mismo que "plata gratis" (hay que pagarla igual todos los meses).
 - El original propone mostrar un video de la FTC (en inglés) sobre los pagos mínimos; se puede reemplazar por un resumen de tarjeta real con los datos tapados.
 - Los precios son de referencia de la Argentina a fines de 2026, en dólares, y el *hoverboard* pasó a ser una patineta eléctrica.
 
@@ -549,6 +549,6 @@ Reflection questions
 Managing credit card payments
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Managing credit card payments»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/managing-credit-card-payments/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Managing credit card payments"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/managing-credit-card-payments/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

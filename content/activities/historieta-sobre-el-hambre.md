@@ -184,7 +184,7 @@ Creá una historieta sobre un aventurero que descubre las diferencias entre la v
 ## Cierre
 - ¿Cómo explicarías el hambre a los niños más pequeños?
 - ¿Qué parte de tu historieta fue más difícil de dibujar?
-- ¿Qué compromiso adquieres para ayudar a crear conciencia sobre el hambre?
+- ¿Qué compromiso asumís para ayudar a crear conciencia sobre el hambre?
 
 ---
 ## Texto original completo de la actividad

@@ -152,7 +152,7 @@ rama_rovers:
 # Un Diario Hecho de Nieve
 
 ## Resumen
-Un relato del *Wolf Cub's Handbook* para enseñar a leer huellas: la nieve es como un diario donde los animales y las personas dejan escritas sus «noticias». Se puede leer en voz alta en la Manada y, si hay barro, arena húmeda o nieve, salir después a buscar huellas de verdad.
+Un relato del *Wolf Cub's Handbook* para enseñar a leer huellas: la nieve es como un diario donde los animales y las personas dejan escritas sus "noticias". Se puede leer en voz alta en la Manada y, si hay barro, arena húmeda o nieve, salir después a buscar huellas de verdad.
 
 ## Preparación
 1. Alisá un terreno de arena, tierra o barro. Dejá huellas que cuenten una historia corta (pasos que caminan y corren, saltitos de pájaro, un objeto que se cae, alguien que vuelve).

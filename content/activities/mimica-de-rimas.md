@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,9 +140,9 @@ Un juego de mímica con rimas.
 
 ## Desarrollo
 1. Un equipo sale del salón.
-2. Los demás eligen una palabra fácil de actuar, por ejemplo «gato».
-3. Cuando el equipo vuelve, le dicen solamente con qué palabra rima: «Rima con pato».
-4. El equipo tiene que actuar con mímica, sin hablar, las palabras que se le ocurran que riman: un plato, un zapato, un rato… Los demás les dicen «No» hasta que actúan la palabra correcta.
+2. Los demás eligen una palabra fácil de actuar, por ejemplo "gato".
+3. Cuando el equipo vuelve, le dicen solamente con qué palabra rima: "Rima con pato".
+4. El equipo tiene que actuar con mímica, sin hablar, las palabras que se le ocurran que riman: un plato, un zapato, un rato… Los demás les dicen "No" hasta que actúan la palabra correcta.
 5. Se toma el tiempo. Después sale otro equipo.
 
 **Cómo se gana:** gana el equipo que acierta en menos tiempo.
@@ -163,7 +163,7 @@ Un juego de mímica con rimas.
 One team goes out of the room, the rest choose a word (say) “moat” and tell the acting team that it rhymes with (say) “boat.” The acting team then act in dumb show all the words they can think of which rhyme with the given word, until they hit on the right one. Then another team goes out and the one taking the shortest time to succeed wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 77, «Dumb Crambo». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 77, "Dumb Crambo". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

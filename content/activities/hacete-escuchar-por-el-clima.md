@@ -9,7 +9,7 @@ summary: "Aprender a pedirles a quienes deciden que actúen por el clima, y a ha
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Carta al alcalde/presidente municipal» (Para niñas de 7 a 10 años); «Conversación familiar» (Para niñas de 11 a 15 años); «Eco partidarias» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Carta al alcalde/presidente municipal\" (Para niñas de 7 a 10 años); \"Conversación familiar\" (Para niñas de 11 a 15 años); \"Eco partidarias\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -30,7 +30,7 @@ materials:
   - "Papel y lapiceras"
   - "Manada: modelo de carta (en la ficha) y una lista de referentes de la comunidad"
   - "Scouts: cartas de roles impresas o copiadas (en la ficha), un juego cada cuatro"
-  - "Caminantes y Rovers: cartas «A quién influir» y «Métodos de campaña» recortadas (en la ficha); un celular (opcional)"
+  - "Caminantes y Rovers: cartas \"A quién influir\" y \"Métodos de campaña\" recortadas (en la ficha); un celular (opcional)"
 tools: []
 responsible:
   - Docente o Scouter
@@ -99,7 +99,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -161,7 +161,7 @@ rama_rovers:
 # Hacete Escuchar por el Clima
 
 ## Resumen
-Además de cambiar nuestros hábitos, podemos pedirles a quienes tienen más poder (autoridades, empresas, escuelas) que tomen decisiones a gran escala. Eso se llama **incidencia**: convencer a quienes deciden para que construyan un mundo mejor para todos. Nadie es demasiado chico para hacerlo: todos los chicos tienen derecho a que se escuche su opinión. Y también cuenta hablar del tema en casa. Esta actividad es de la etapa «Comparte el conocimiento» de «Todas por el Planeta».
+Además de cambiar nuestros hábitos, podemos pedirles a quienes tienen más poder (autoridades, empresas, escuelas) que tomen decisiones a gran escala. Eso se llama **incidencia**: convencer a quienes deciden para que construyan un mundo mejor para todos. Nadie es demasiado chico para hacerlo: todos los chicos tienen derecho a que se escuche su opinión. Y también cuenta hablar del tema en casa. Esta actividad es de la etapa "Comparte el conocimiento" de "Todas por el Planeta".
 
 ## Objetivos
 - Elegir un problema ambiental de la comunidad y pedir una solución concreta a quien puede darla.
@@ -171,7 +171,7 @@ Además de cambiar nuestros hábitos, podemos pedirles a quienes tienen más pod
 ## Preparación
 - Manada: adaptá el modelo de carta de abajo y armá una lista de referentes de la comunidad que trabajen temas ambientales (intendente, concejales, director de la escuela, área de ambiente del municipio…).
 - Scouts: prepará los juegos de cartas de roles (abajo), uno cada cuatro personas; cada juego son ocho cartas para empezar la charla y ocho situaciones.
-- Caminantes y Rovers: recortá las cartas «A quién influir» y «Métodos de campaña» (abajo), y tené a mano algunos datos sobre cómo el cambio climático afecta a mujeres y chicas y cuántas participan en las decisiones (el original remite a la hoja «Comparte el conocimiento» del libro de apoyo para dirigentes de la AMGS).
+- Caminantes y Rovers: recortá las cartas "A quién influir" y "Métodos de campaña" (abajo), y tené a mano algunos datos sobre cómo el cambio climático afecta a mujeres y chicas y cuántas participan en las decisiones (el original remite a la hoja "Comparte el conocimiento" del libro de apoyo para dirigentes de la AMGS).
 
 ## Desarrollo
 
@@ -224,11 +224,11 @@ Además de cambiar nuestros hábitos, podemos pedirles a quienes tienen más pod
 1. **Por qué incluir a mujeres y chicas (10 min).** Todos tenemos que actuar, pero también hay que **hacer incidencia**: convencer a gobiernos y empresas, que tienen más poder para resolver el cambio climático, de que tomen medidas a gran escala. Charlen en grupo por qué es importante que gobiernos y empresas incluyan a mujeres y chicas en las decisiones y planes contra el cambio climático, apoyándose en los datos que preparaste.
    - *Incidencia:* influir en quienes deciden para que tomen decisiones que construyan un mundo igualitario, donde todas las chicas y todos los chicos puedan crecer.
    - *Campaña:* actuar para convencer o informar a mucha gente sobre un problema; por ejemplo, pedirle al público que les escriba a sus autoridades locales para que actúen contra el cambio climático.
-2. **Inventar campañas (20 min).** Leé las definiciones. La propuesta de la AMGS es que sean las chicas, y en un grupo mixto los jóvenes, quienes eligen el problema, la diferencia que quieren lograr y a qué autoridades influir. En grupos chicos, escriban seis problemas del cambio climático en papelitos y mézclenlos; mezclen también las cartas «A quién influir» y «Métodos de campaña». Por turno, cada uno saca una carta de cada pila, las lee en voz alta y tiene **un minuto** para inventar una campaña. Por ejemplo, con «pérdida de biodiversidad» + «un lugar de trabajo» + «petitorios», la campaña podría ser un petitorio para que los compañeros de trabajo dejen el plástico descartable y así cuidar la biodiversidad. Repitan hasta usar todas las cartas. Después el grupo elige su campaña favorita, decide cómo la va a comunicar (en serio, con humor, motivadora, informativa…), le busca un nombre pegadizo y un hashtag, y la presenta al resto.
+2. **Inventar campañas (20 min).** Leé las definiciones. La propuesta de la AMGS es que sean las chicas, y en un grupo mixto los jóvenes, quienes eligen el problema, la diferencia que quieren lograr y a qué autoridades influir. En grupos chicos, escriban seis problemas del cambio climático en papelitos y mézclenlos; mezclen también las cartas "A quién influir" y "Métodos de campaña". Por turno, cada uno saca una carta de cada pila, las lee en voz alta y tiene **un minuto** para inventar una campaña. Por ejemplo, con "pérdida de biodiversidad" + "un lugar de trabajo" + "petitorios", la campaña podría ser un petitorio para que los compañeros de trabajo dejen el plástico descartable y así cuidar la biodiversidad. Repitan hasta usar todas las cartas. Después el grupo elige su campaña favorita, decide cómo la va a comunicar (en serio, con humor, motivadora, informativa…), le busca un nombre pegadizo y un hashtag, y la presenta al resto.
 
-**Cartas «A quién influir»:** el gobierno nacional o provincial · el intendente · la asociación scout o guía · las familias · profesionales (en un lugar de trabajo) · estudiantes de escuelas o universidades.
+**Cartas "A quién influir":** el gobierno nacional o provincial · el intendente · la asociación scout o guía · las familias · profesionales (en un lugar de trabajo) · estudiantes de escuelas o universidades.
 
-**Cartas «Métodos de campaña»:** expresión artística (juego de roles, teatro callejero, muestras de arte, talleres) · acción directa (estar presente para impedir algo, como la tala de árboles; en general, el último recurso) · petitorios y cartas · marchas y manifestaciones · campañas en redes (publicaciones con hashtags) · reuniones públicas para debatir un problema.
+**Cartas "Métodos de campaña":** expresión artística (juego de roles, teatro callejero, muestras de arte, talleres) · acción directa (estar presente para impedir algo, como la tala de árboles; en general, el último recurso) · petitorios y cartas · marchas y manifestaciones · campañas en redes (publicaciones con hashtags) · reuniones públicas para debatir un problema.
 
 ## Cierre
 - **Para llevar a casa:** Manada, mandar o entregar la carta. Scouts: usar las ideas para empezar una charla sobre el cambio climático con la familia antes de la próxima reunión. Caminantes y Rovers: llevar adelante la campaña elegida (en grupos chicos o todos juntos). Si el grupo viene armando su plan de acción por el planeta, sumen ahí estas acciones.
@@ -238,11 +238,11 @@ Además de cambiar nuestros hábitos, podemos pedirles a quienes tienen más pod
 - Marchas y acciones directas: sólo con permiso de las familias, adultos a cargo y respetando las normas locales.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En Argentina la autoridad local es el intendente o el jefe comunal; también pueden escribir al Concejo Deliberante o al área de ambiente del municipio. Adaptá el modelo de carta a tu localidad.
-- El original propone versiones en línea: mandar las cartas por chat (Scouts) y usar un sorteador de números para «mezclar» las cartas (Caminantes y Rovers).
+- El original propone versiones en línea: mandar las cartas por chat (Scouts) y usar un sorteador de números para "mezclar" las cartas (Caminantes y Rovers).
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Carta al alcalde/presidente municipal» (Para niñas de 7 a 10 años); «Conversación familiar» (Para niñas de 11 a 15 años); «Eco partidarias» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Carta al alcalde/presidente municipal" (Para niñas de 7 a 10 años); "Conversación familiar" (Para niñas de 11 a 15 años); "Eco partidarias" (Para niñas de 16+ años).

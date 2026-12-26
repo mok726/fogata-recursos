@@ -4,7 +4,7 @@ title: "El Scout Dialógico"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-scout-dialogico/"
-description: "Los protagonistas descubren dónde aparece el diálogo en la vida scout y dibujan la silueta de un «scout dialógico» con las habilidades, actitudes y valores que necesita."
+description: "Los protagonistas descubren dónde aparece el diálogo en la vida scout y dibujan la silueta de un \"scout dialógico\" con las habilidades, actitudes y valores que necesita."
 summary: "¿Qué necesita un scout para ser un buen facilitador del diálogo?"
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -164,7 +164,7 @@ rama_rovers:
 # El Scout Dialógico
 
 ## Resumen
-Después de ver qué es (y qué no es) el diálogo y dónde aparece en la vida scout, los equipos dibujan la silueta de un «scout dialógico» y la llenan con las habilidades, actitudes y valores que necesita quien facilita un diálogo.
+Después de ver qué es (y qué no es) el diálogo y dónde aparece en la vida scout, los equipos dibujan la silueta de un "scout dialógico" y la llenan con las habilidades, actitudes y valores que necesita quien facilita un diálogo.
 
 Un scout dialógico es alguien que incorporó los principios del diálogo a su vida diaria y muestra siempre curiosidad por lo que hay detrás de las palabras, las conductas o las actitudes de los demás.
 

@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ Un juego para aguantar la risa.
 
 ## Desarrollo
 1. Los jugadores se forman en fila.
-2. El que dirige dice: «Hagan lo que yo hago, y no se rían».
+2. El que dirige dice: "Hagan lo que yo hago, y no se rían".
 3. Hace gestos, muecas y movimientos graciosos, y todos tienen que copiarlo lo mejor que puedan.
 4. El que se ríe pierde una vida.
 5. Los que pierden tres vidas salen y pagan una prenda al final (una prenda es una pequeña penitencia divertida: cantar, imitar a alguien, etc.).
@@ -158,7 +158,7 @@ Un juego para aguantar la risa.
 Players in line ; leader gives the order—”Do as I do, don’t laugh.” Players must then copy his actions as well as possible, any laughing lose a life. Players losing three lives fall out for execution later.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 21, «Don’t Laugh». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 21, "Don’t Laugh". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

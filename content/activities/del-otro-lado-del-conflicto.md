@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "Distrito Querétaro 16, Guías de México"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «On The Other Side Of The Conflict»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"On The Other Side Of The Conflict\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "On The Other Side Of The Conflict"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -129,7 +129,7 @@ rama_rovers:
 # Del Otro Lado del Conflicto
 
 ## Resumen
-Cada equipo tiene que pasar al otro lado de una telaraña de soga sin tocarla y sin poder hablar. Después charlan si el conflicto que surgió fue positivo o negativo y qué aprendieron. Es una actividad de la etapa «De Pie» del paquete «Juntos por la Paz».
+Cada equipo tiene que pasar al otro lado de una telaraña de soga sin tocarla y sin poder hablar. Después charlan si el conflicto que surgió fue positivo o negativo y qué aprendieron. Es una actividad de la etapa "De Pie" del paquete "Juntos por la Paz".
 
 ## Objetivos
 - Reconocer la diferencia entre un conflicto positivo y uno negativo.
@@ -146,7 +146,7 @@ Cada equipo tiene que pasar al otro lado de una telaraña de soga sin tocarla y 
 4. Desde que empieza el juego, nadie puede comunicarse: ni hablar, ni lengua de señas, ni gestos con las manos.
 5. Cada equipo tiene un minuto para planear su estrategia antes de empezar.
 6. Tienen seis minutos para cruzar.
-7. Leé en voz alta: «El conflicto en sí no es bueno ni malo. Depende de cómo lo manejamos y de si dejamos que empeore. Si lo enfrentamos de forma sana, puede ser una gran oportunidad para aprender. Pero si se lo ignora o se lo maneja mal, puede traer incomodidad, incidentes, malentendidos, tensión y hasta una crisis para todos.»
+7. Leé en voz alta: "El conflicto en sí no es bueno ni malo. Depende de cómo lo manejamos y de si dejamos que empeore. Si lo enfrentamos de forma sana, puede ser una gran oportunidad para aprender. Pero si se lo ignora o se lo maneja mal, puede traer incomodidad, incidentes, malentendidos, tensión y hasta una crisis para todos."
 
 ## Cierre
 ¿Les parece que el equipo tuvo un conflicto positivo o negativo durante el desafío? Según la respuesta:
@@ -158,16 +158,16 @@ Cada equipo tiene que pasar al otro lado de una telaraña de soga sin tocarla y 
 - Si hay que levantar a alguien para pasarlo por una abertura alta, que lo sostengan varios, con la cabeza siempre protegida, y que no se pase por encima de la cintura de los que levantan. Con la Manada, usá sólo aberturas bajas.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - En el original, la consigna de silencio es parte del desafío: genera el conflicto que después se analiza. Si el grupo se frustra mucho, podés permitir hablar en una segunda ronda y comparar.
 
 ## Texto original completo de la actividad
 
-Actividad «On The Other Side Of The Conflict» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "On The Other Side Of The Conflict" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 ON THE OTHER SIDE OF THE CONFLICT Recognise the difference between positive conflict and negative conflict. BE PREPARED A timer, rope (approx. five meters long) and two firm posts - like trees or goal posts. YOU WILL NEED Set up your spider web, by tying the rope to the trees, adapt the difficulty level to suit your group. It should be challenging! Divide your group into teams of up to eight people. IDEA PROVIDED BY Distrito Querétaro 16 from Guías de México. ACTIVITY STEPS 1. Choose a timekeeper who will not play (this can be the group leader). Divide into at least two teams. 2. The whole team should start on one side of the spider’s web. 3. The aim of the game is to climb through the web without touching it. If you touch the web everyone must start again. 4. When the game begins, no one can speak (no talking, sign language or hand gestures) 5. Each group has one minute to plan their strategy to get across to the other side. 6. Try to get across the web in six minutes. 7. Read aloud: Conflict itself is not good or bad. It depends on how we deal with the situation and if we allow the conflict to get worse. If we deal with the conflict in a healthy way it can be a great way to learn. However, if it is ignored or handled badly, it can cause discomfort, incidents, misunderstanding tension and even a crisis, for everyone involved. 8. Let’s reflect Do you think your group had good conflict or bad conflict during the challenge? Depending on your answer, discuss the questions below. We had positive conflict What stopped your conflict from becoming negative? What did you learn from your conflict to work as a better team next time? We had negative conflict Were you using everyone’s skills and including your own team? What adjustment could everyone have made to prevent your conflict from turning negative? What action will you take to prevent negative conflict in your Girl Guide or Girl Scout group?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «On The Other Side Of The Conflict». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "On The Other Side Of The Conflict". London: WAGGGS.

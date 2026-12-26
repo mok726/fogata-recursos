@@ -4,14 +4,14 @@ title: "Cruzando el Puente hacia la Empleabilidad"
 duration: "2 horas 30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cruzando-el-puente-hacia-la-empleabilidad/"
-description: "Primera reunión de un ciclo sobre búsqueda de trabajo: el grupo se presenta pasándose una pelota, acuerda sus normas, mira la dramatización de dos amigas que buscan empleo, arma entre todos un gran «puente» con lo que hace falta para pasar de desempleado a empleado y cada uno completa una autoevaluación."
-summary: "Entender qué es ser «empleable» y qué destrezas hacen falta para conseguir y mantener un trabajo."
+description: "Primera reunión de un ciclo sobre búsqueda de trabajo: el grupo se presenta pasándose una pelota, acuerda sus normas, mira la dramatización de dos amigas que buscan empleo, arma entre todos un gran \"puente\" con lo que hace falta para pasar de desempleado a empleado y cada uno completa una autoevaluación."
+summary: "Entender qué es ser \"empleable\" y qué destrezas hacen falta para conseguir y mantener un trabajo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 1 — Cruzando el Puente: una introducción a la Empleabilidad»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 1 — Cruzando el Puente: una introducción a la Empleabilidad\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -144,45 +144,45 @@ image_prompt: "Teenagers in a community hall gathered in front of a huge paper m
 # Cruzando el Puente hacia la Empleabilidad
 
 ## Resumen
-Es la sesión de apertura de un curso de empleabilidad. Después de un rompehielos con una pelota y de presentaciones de un minuto, el grupo acuerda sus normas de trabajo. Dos voluntarios actúan la historia de Lucy y Emma, dos amigas que buscan trabajo, y a partir de ella el grupo construye el **Puente hacia la Empleabilidad**: el camino que va de «desempleado» a «empleado» y los tablones (destrezas) que hacen falta para cruzarlo. Cierra con una autoevaluación que se repite a mitad y al final del curso.
+Es la sesión de apertura de un curso de empleabilidad. Después de un rompehielos con una pelota y de presentaciones de un minuto, el grupo acuerda sus normas de trabajo. Dos voluntarios actúan la historia de Lucy y Emma, dos amigas que buscan trabajo, y a partir de ella el grupo construye el **Puente hacia la Empleabilidad**: el camino que va de "desempleado" a "empleado" y los tablones (destrezas) que hacen falta para cruzarlo. Cierra con una autoevaluación que se repite a mitad y al final del curso.
 
 ## Objetivos
-- Escribir con sus propias palabras qué es la «empleabilidad».
+- Escribir con sus propias palabras qué es la "empleabilidad".
 - Nombrar al menos cuatro habilidades o destrezas necesarias para ser empleable.
 
 ## Preparación
 1. Leé la sesión y adaptala: cambiá los nombres de los personajes de la dramatización por nombres locales y ajustá la historia a la realidad del lugar.
 2. Si podés, pedí a dos voluntarios que preparen la dramatización (10 minutos) y ensayala con ellos antes (ver Notas para el educador). Si no es posible, sacá copias de la historia para todos, o leela en voz alta.
-3. Sacá copias de la autoevaluación «¡Yo Puedo Hacerlo!» (o escribila en un afiche).
-4. Armá el afiche del **Puente hacia la Empleabilidad**, del tamaño de una pared (dos o tres afiches unidos con cinta): a la izquierda unas figuras de personas con la palabra «Activos» (habilidades, educación, conocimiento, destrezas, talentos, valores); en el medio el puente, con sus tablones en blanco («Desarrollo de destrezas para la empleabilidad»); a la derecha «Empleable, empleado» (trabajo asalariado, trabajo independiente, pasantías, práctica profesional, voluntariado). Tapá o enrollá la parte del puente hasta el momento de usarla.
-5. Conseguí un cuaderno barato de muestra para el «Plan de acción».
+3. Sacá copias de la autoevaluación "¡Yo Puedo Hacerlo!" (o escribila en un afiche).
+4. Armá el afiche del **Puente hacia la Empleabilidad**, del tamaño de una pared (dos o tres afiches unidos con cinta): a la izquierda unas figuras de personas con la palabra "Activos" (habilidades, educación, conocimiento, destrezas, talentos, valores); en el medio el puente, con sus tablones en blanco ("Desarrollo de destrezas para la empleabilidad"); a la derecha "Empleable, empleado" (trabajo asalariado, trabajo independiente, pasantías, práctica profesional, voluntariado). Tapá o enrollá la parte del puente hasta el momento de usarla.
+5. Conseguí un cuaderno barato de muestra para el "Plan de acción".
 
 ## Desarrollo
 **Motivación (40 minutos)**
 
 *A. Trabajos: pasar la pelota (15 minutos)*
 1. Dales la bienvenida, presentate brevemente y decí que van a arrancar con un poco de diversión.
-2. Armen una ronda. Explicá: «Como vamos a trabajar juntos sobre empleabilidad, empecemos pensando en los trabajos que hace la gente. Vamos a tirarnos la pelota: cuando la agarres, nombrá un trabajo que hayas visto en tu barrio o que conozcas. El que agarre la pelota después repite todos los trabajos que se dijeron hasta ese momento y agrega uno».
+2. Armen una ronda. Explicá: "Como vamos a trabajar juntos sobre empleabilidad, empecemos pensando en los trabajos que hace la gente. Vamos a tirarnos la pelota: cuando la agarres, nombrá un trabajo que hayas visto en tu barrio o que conozcas. El que agarre la pelota después repite todos los trabajos que se dijeron hasta ese momento y agrega uno".
 3. Ayudá para que la ronda no se corte hasta que todos hayan pasado. Que sea liviano y divertido.
 4. Al volver a las sillas, comentá que se juntaron para prepararse mejor y conseguir trabajos como los que acaban de nombrar, y que conviene tener ese resultado en mente.
 
 *B. Conocerte: presentaciones de un minuto (25 minutos)*
-1. Preguntá: «Vamos a pasar mucho tiempo juntos. ¿Por qué es importante conocer a las personas con las que uno trabaja?» (nos sentimos cómodos, trabajamos mejor, genera confianza). Si ya se conocen entre ellos pero no a vos, que se presenten para que los conozcas.
+1. Preguntá: "Vamos a pasar mucho tiempo juntos. ¿Por qué es importante conocer a las personas con las que uno trabaja?" (nos sentimos cómodos, trabajamos mejor, genera confianza). Si ya se conocen entre ellos pero no a vos, que se presenten para que los conozcas.
 2. Cada uno tiene **un minuto** para contar todo lo que pueda de sí: nombre, de dónde viene, actividades favoritas, trabajos que le interesan. Recordales que, igual que en el juego de la pelota, en el trabajo hay que escuchar con atención y respeto: que lo practiquen ahora.
 3. Mostrá la tarjeta amarilla (falta poco) y la roja (se terminó el tiempo). También podés nombrar a un participante como controlador del tiempo.
 4. Presentate primero vos, con la pelota en la mano, de forma divertida y respetando el minuto. Después tirásela a alguien; cada uno se la pasa al siguiente hasta que todos se presenten.
-5. Cerrá: «Es importante sentirse cómodo hablando de uno mismo cuando se busca trabajo; vamos a practicarlo mucho».
+5. Cerrá: "Es importante sentirse cómodo hablando de uno mismo cuando se busca trabajo; vamos a practicarlo mucho".
 
 *C. Para trabajar en armonía: normas del grupo (20 minutos)*
-1. Proponé armar juntos la lista de normas, empezando por un ejemplo: «Para mí es importante empezar y terminar a tiempo. ¿A ustedes les parece importante?».
+1. Proponé armar juntos la lista de normas, empezando por un ejemplo: "Para mí es importante empezar y terminar a tiempo. ¿A ustedes les parece importante?".
 2. Con una lluvia de ideas, anotá lo que surja de estas preguntas:
-   - «Piensen en una clase y un profesor que les gustaron mucho. ¿Qué hacía el profesor para que se sintieran bien?» (felicitaba, hacía participar a distintos chicos, preguntaba bien, daba tiempo para pensar).
-   - «¿Y qué hacían los compañeros para que fuera una buena clase?» (escuchaban, prestaban atención, respetaban las ideas de los otros, no hablaban encima, se ayudaban).
-   - «¿Está bien preguntar? ¿Y equivocarse?» (sí: otro puede tener la misma duda, y los errores son parte del aprendizaje).
-   - «¿Cómo nos tratamos entre compañeros?» (devoluciones positivas, aplausos, preguntar para mostrar interés). Fijate que hablen tanto las chicas como los chicos.
-3. Que las normas sean conductas concretas y observables, no solo conceptos. Si alguien dice «ser cortés», preguntá: «¿Qué tengo que decir y hacer para que ustedes sepan que soy cortés?».
+   - "Piensen en una clase y un profesor que les gustaron mucho. ¿Qué hacía el profesor para que se sintieran bien?" (felicitaba, hacía participar a distintos chicos, preguntaba bien, daba tiempo para pensar).
+   - "¿Y qué hacían los compañeros para que fuera una buena clase?" (escuchaban, prestaban atención, respetaban las ideas de los otros, no hablaban encima, se ayudaban).
+   - "¿Está bien preguntar? ¿Y equivocarse?" (sí: otro puede tener la misma duda, y los errores son parte del aprendizaje).
+   - "¿Cómo nos tratamos entre compañeros?" (devoluciones positivas, aplausos, preguntar para mostrar interés). Fijate que hablen tanto las chicas como los chicos.
+3. Que las normas sean conductas concretas y observables, no solo conceptos. Si alguien dice "ser cortés", preguntá: "¿Qué tengo que decir y hacer para que ustedes sepan que soy cortés?".
 4. Agregá una última norma: cada uno tiene su **Plan de acción** (un cuaderno barato o uno de casa), para anotar en cada sesión lo que aprende, ideas para buscar trabajo y lo que va a hacer después. Lo traen a cada encuentro.
-5. Pedí comentarios sobre la lista y pasá a la segunda mitad: «Ahora que nos conocemos un poco más y decidimos cómo trabajar, pensemos juntos qué significa ser empleable».
+5. Pedí comentarios sobre la lista y pasá a la segunda mitad: "Ahora que nos conocemos un poco más y decidimos cómo trabajar, pensemos juntos qué significa ser empleable".
 
 **Información (45 minutos)**
 
@@ -190,14 +190,14 @@ Es la sesión de apertura de un curso de empleabilidad. Después de un rompehiel
 1. Los dos voluntarios actúan la historia (ver Notas para el educador). Agradeceles y pedí un aplauso. Podés inventar un aplauso del grupo para usar en todo el curso.
 
 *B. ¿Cómo cruzamos el puente de desempleados a empleados?*
-1. Recuperá la historia: «¿Qué les llamó la atención? ¿Por qué Lucy tuvo más éxito que Emma? ¿Qué pasos dio Lucy para conseguir trabajo? ¿Qué fuentes para encontrar trabajo nombraron? ¿Cuáles usarían ustedes y por qué?».
-2. Desplegá el afiche del puente: «Imaginen su búsqueda de trabajo como cruzar este puente. Ustedes están parados en este extremo y llegan con muchas destrezas, conocimientos, talentos y valores (escribilos ahí). Su meta, del otro lado, es estar empleados en un trabajo seguro y digno: por un sueldo o por cuenta propia. ¿Qué hace falta para ser empleable?».
-3. Con una lluvia de ideas basada en la historia, completen los tablones. Reformulá las respuestas para que sirvan en general: «Lucy practicó la entrevista con su papá» → «buenas habilidades para la entrevista»; «le pidió prestado un vestido a la tía» → «vestirse adecuadamente para el trabajo». Por lo general el puente termina teniendo los temas del curso: conocer las propias habilidades y talentos, comunicarse y escuchar bien, saber presentarse, vestirse para el trabajo, tomar decisiones, conocer los tipos de empleo (asalariado, pasantías, voluntariado, trabajo independiente), llevarse bien con los compañeros, conocer los propios valores, tener una meta clara, hacer contactos, saber dónde buscar, escribir un CV y una carta de presentación, comportarse adecuadamente en el trabajo. Definí **pasantía**: un período de capacitación supervisada para aprender las destrezas de un trabajo; puede ser paga o no, y suele ser temporal.
-4. Seguí con dos preguntas: «Si trabajaran con su tía o con su papá, ¿igual necesitarían estas destrezas? ¿Por qué?» y «Seguro conocen a alguien que tiene todas estas destrezas y no consigue trabajo. ¿Qué más puede hacer falta?» (conocimientos de un oficio, un título, que haya más trabajos en la zona). Concluí que a veces hay factores más grandes, como la cantidad de trabajos disponibles; el curso ayuda a estar mejor preparado y a descubrir si hace falta algo más, como estudiar o mudarse.
-5. Cerrá: «En cada sesión vamos a trabajar uno de estos tablones, para que al final se sientan seguros de poder cruzar el puente».
+1. Recuperá la historia: "¿Qué les llamó la atención? ¿Por qué Lucy tuvo más éxito que Emma? ¿Qué pasos dio Lucy para conseguir trabajo? ¿Qué fuentes para encontrar trabajo nombraron? ¿Cuáles usarían ustedes y por qué?".
+2. Desplegá el afiche del puente: "Imaginen su búsqueda de trabajo como cruzar este puente. Ustedes están parados en este extremo y llegan con muchas destrezas, conocimientos, talentos y valores (escribilos ahí). Su meta, del otro lado, es estar empleados en un trabajo seguro y digno: por un sueldo o por cuenta propia. ¿Qué hace falta para ser empleable?".
+3. Con una lluvia de ideas basada en la historia, completen los tablones. Reformulá las respuestas para que sirvan en general: "Lucy practicó la entrevista con su papá" → "buenas habilidades para la entrevista"; "le pidió prestado un vestido a la tía" → "vestirse adecuadamente para el trabajo". Por lo general el puente termina teniendo los temas del curso: conocer las propias habilidades y talentos, comunicarse y escuchar bien, saber presentarse, vestirse para el trabajo, tomar decisiones, conocer los tipos de empleo (asalariado, pasantías, voluntariado, trabajo independiente), llevarse bien con los compañeros, conocer los propios valores, tener una meta clara, hacer contactos, saber dónde buscar, escribir un CV y una carta de presentación, comportarse adecuadamente en el trabajo. Definí **pasantía**: un período de capacitación supervisada para aprender las destrezas de un trabajo; puede ser paga o no, y suele ser temporal.
+4. Seguí con dos preguntas: "Si trabajaran con su tía o con su papá, ¿igual necesitarían estas destrezas? ¿Por qué?" y "Seguro conocen a alguien que tiene todas estas destrezas y no consigue trabajo. ¿Qué más puede hacer falta?" (conocimientos de un oficio, un título, que haya más trabajos en la zona). Concluí que a veces hay factores más grandes, como la cantidad de trabajos disponibles; el curso ayuda a estar mejor preparado y a descubrir si hace falta algo más, como estudiar o mudarse.
+5. Cerrá: "En cada sesión vamos a trabajar uno de estos tablones, para que al final se sientan seguros de poder cruzar el puente".
 
 **Práctica: evaluación de activos y capacidades (15 minutos)**
-1. «Hablamos de lo que hace falta para ser empleable. Ahora miremos quiénes son ustedes (señalá el extremo izquierdo del puente)». Repartí la autoevaluación «¡Yo Puedo Hacerlo!»: marcan en la primera columna («al inicio del curso») cada frase que hoy sea cierta para ellos. Pueden preguntarte las palabras que no entiendan. Recorré el salón mientras trabajan.
+1. "Hablamos de lo que hace falta para ser empleable. Ahora miremos quiénes son ustedes (señalá el extremo izquierdo del puente)". Repartí la autoevaluación "¡Yo Puedo Hacerlo!": marcan en la primera columna ("al inicio del curso") cada frase que hoy sea cierta para ellos. Pueden preguntarte las palabras que no entiendan. Recorré el salón mientras trabajan.
 
 **Aplicación: compartir metas (20 minutos)**
 1. De a dos, comentan la autoevaluación con estas preguntas (en un afiche): ¿Qué aprendiste de vos al completarla? ¿En qué áreas ya te sentís seguro? ¿Qué factores externos o costumbres pueden influir en tu autoevaluación, como el apoyo de la familia para salir a trabajar, ideas sobre el género que no animan a las chicas a ciertos puestos, o tener (o no) modelos a seguir? ¿Cuáles son las dos destrezas en las que más querés enfocarte en el curso? (marcalas con un asterisco).
@@ -206,15 +206,15 @@ Es la sesión de apertura de un curso de empleabilidad. Después de un rompehiel
 
 ## Cierre
 1. Resumí la sesión y contá de qué trata la próxima.
-2. Evaluación rápida (hasta 10 minutos): repartí una tarjetita a cada uno, sin nombre, numerada del 1 al 2. Leé las preguntas y dejá unos minutos para cada una: 1) Describí qué significa ser «empleable». 2) Nombrá cuatro destrezas que hacen falta para «cruzar el puente» y ser empleable.
+2. Evaluación rápida (hasta 10 minutos): repartí una tarjetita a cada uno, sin nombre, numerada del 1 al 2. Leé las preguntas y dejá unos minutos para cada una: 1) Describí qué significa ser "empleable". 2) Nombrá cuatro destrezas que hacen falta para "cruzar el puente" y ser empleable.
 3. Pedí que anoten unas líneas en su Plan de acción. Recogé las tarjetas, agradecé y cerrá.
 
 ## Notas para el educador
-- **La historia de Lucy y Emma (resumen para la dramatización):** dos amigas del mismo barrio terminaron la primaria juntas y buscan trabajo hace un año. Lucy se encuentra con Emma, la abraza y le grita: «¡Conseguí trabajo!». Emma la felicita y le cuenta, triste, que ella sigue sin suerte: les preguntó a amigos y parientes y no hay nada. Lucy le cuenta que ella también empezó preguntando a amigos, parientes y gente del barrio (así consiguió trabajo su hermano), pero que le fue mejor cuando además buscó en los avisos (*adaptá: bolsas de trabajo en internet, la oficina de empleo municipal, carteleras del club, la escuela o la facultad*), aunque no todos los trabajos se publican. Su gran estrategia fue tener claro qué destrezas tiene y hacer contactos; así encontró buenas oportunidades y mandó su CV. Emma pregunta: «¿Qué es un CV?» y cuenta que ella va a los lugares a hablar o llama por teléfono. Lucy explica que no solo contó que quería trabajar, sino lo que sabe hacer; alguien le avisó de este puesto, mandó el CV y la llamaron para una entrevista. Antes habló con un conocido para saber más del trabajo y confirmar que tenía lo que buscaban; buscó ropa adecuada (le pidió prestado un vestido a la tía) y practicó: su papá hizo de entrevistador. Emma: «Es mucho trabajo; yo no pensé en averiguar sobre la empresa». Lucy cuenta que el colectivo vino tarde, pero había salido con tiempo; en la entrevista estaba nerviosa, pero fue amable y habló claro de lo que podía aportar, y la llamaron para ofrecerle el trabajo. «¡Mi familia está tan orgullosa!». Se abrazan y se despiden.
+- **La historia de Lucy y Emma (resumen para la dramatización):** dos amigas del mismo barrio terminaron la primaria juntas y buscan trabajo hace un año. Lucy se encuentra con Emma, la abraza y le grita: "¡Conseguí trabajo!". Emma la felicita y le cuenta, triste, que ella sigue sin suerte: les preguntó a amigos y parientes y no hay nada. Lucy le cuenta que ella también empezó preguntando a amigos, parientes y gente del barrio (así consiguió trabajo su hermano), pero que le fue mejor cuando además buscó en los avisos (*adaptá: bolsas de trabajo en internet, la oficina de empleo municipal, carteleras del club, la escuela o la facultad*), aunque no todos los trabajos se publican. Su gran estrategia fue tener claro qué destrezas tiene y hacer contactos; así encontró buenas oportunidades y mandó su CV. Emma pregunta: "¿Qué es un CV?" y cuenta que ella va a los lugares a hablar o llama por teléfono. Lucy explica que no solo contó que quería trabajar, sino lo que sabe hacer; alguien le avisó de este puesto, mandó el CV y la llamaron para una entrevista. Antes habló con un conocido para saber más del trabajo y confirmar que tenía lo que buscaban; buscó ropa adecuada (le pidió prestado un vestido a la tía) y practicó: su papá hizo de entrevistador. Emma: "Es mucho trabajo; yo no pensé en averiguar sobre la empresa". Lucy cuenta que el colectivo vino tarde, pero había salido con tiempo; en la entrevista estaba nerviosa, pero fue amable y habló claro de lo que podía aportar, y la llamaron para ofrecerle el trabajo. "¡Mi familia está tan orgullosa!". Se abrazan y se despiden.
 - **Preparar la dramatización:** si conocés a algunos participantes, pedí a dos que la preparen con vos (a los chicos les encanta ver a sus compañeros actuar, y más el primer día). Si no, podés hacer de Lucy vos y pedirle a alguien del grupo que haga de Emma, o invitar a dos jóvenes de la comunidad. Que los voluntarios lean toda la historia, juntalos al menos una hora antes (mejor el día anterior), adaptá nombres y detalles, actuala una vez con indicaciones claras para que queden los mensajes que después se usan en el puente, y dejá que le agreguen lo suyo. Ensayen de nuevo sin tu guía.
-- **Autoevaluación «¡Yo Puedo Hacerlo!»:** tres columnas (al inicio, a mitad y al final del curso) y estas frases: Tengo una visión personal para el futuro y metas para mi vida. Sé cuáles son mis valores personales. Puedo describir mi trabajo ideal. Puedo hacer una lista de mis destrezas y habilidades para el trabajo. Sé cómo encontrar información sobre oportunidades de trabajo. Sé qué destrezas tengo para ofrecer a los empleadores. Puedo identificar las destrezas que buscan los empleadores. Sé cómo vestirme para una entrevista. Sé cómo vestirme para el trabajo que busco. Puedo preparar un CV. Sé cómo completar una solicitud de empleo. Sé cómo responder en una entrevista de trabajo. Puedo hablar con confianza de mí frente a un grupo. Sé escuchar. Sé cómo darle una devolución a alguien. Sé cómo pedir una devolución. Puedo trabajar bien con otras personas. Sé cómo comunicar mis ideas y opiniones. Sé cómo estar en desacuerdo con alguien de manera respetuosa. Sé cómo manejar mi tiempo. Sé cómo tomar buenas decisiones.
+- **Autoevaluación "¡Yo Puedo Hacerlo!":** tres columnas (al inicio, a mitad y al final del curso) y estas frases: Tengo una visión personal para el futuro y metas para mi vida. Sé cuáles son mis valores personales. Puedo describir mi trabajo ideal. Puedo hacer una lista de mis destrezas y habilidades para el trabajo. Sé cómo encontrar información sobre oportunidades de trabajo. Sé qué destrezas tengo para ofrecer a los empleadores. Puedo identificar las destrezas que buscan los empleadores. Sé cómo vestirme para una entrevista. Sé cómo vestirme para el trabajo que busco. Puedo preparar un CV. Sé cómo completar una solicitud de empleo. Sé cómo responder en una entrevista de trabajo. Puedo hablar con confianza de mí frente a un grupo. Sé escuchar. Sé cómo darle una devolución a alguien. Sé cómo pedir una devolución. Puedo trabajar bien con otras personas. Sé cómo comunicar mis ideas y opiniones. Sé cómo estar en desacuerdo con alguien de manera respetuosa. Sé cómo manejar mi tiempo. Sé cómo tomar buenas decisiones.
 - Si no hay tiempo, podés construir solo el puente y no el extremo izquierdo (las destrezas que ya traen).
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

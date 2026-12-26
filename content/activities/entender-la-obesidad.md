@@ -175,7 +175,7 @@ Debatí sobre las principales causas de la obesidad infantil y su prevalencia en
 ## Cierre
 - ¿Cuáles son las principales causas de la obesidad infantil?
 - ¿Qué hábitos son comunes en tu comunidad?
-- ¿Qué compromiso adquieres para prevenir la obesidad?
+- ¿Qué compromiso asumís para prevenir la obesidad?
 
 ---
 ## Texto original completo de la actividad

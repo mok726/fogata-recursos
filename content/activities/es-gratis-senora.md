@@ -8,7 +8,7 @@ summary: "Homenaje a personas que actúan por la sociedad y acciones de servicio
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «C'est gratuit ma p'tite dame» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"C'est gratuit ma p'tite dame\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/es-gratis-senora.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/921-est_gratuit_ma_tite_dame"
-    caption: "Ficha original: «C'est gratuit ma p'tite dame» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"C'est gratuit ma p'tite dame\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -121,7 +121,7 @@ rama_rovers:
 # Es Gratis, Señora
 
 ## Resumen
-Una reflexión sobre las personas que actúan por el bien de la sociedad. En parejas, los caminantes eligen a alguien que impulsa una iniciativa social, le arman un documento de identidad y lo presentan de forma original. Después debaten si serían capaces de algo parecido, aun sin reconocimiento, y piensan acciones de servicio para su año. Es la ficha 5 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). El título original, «C'est gratuit ma p'tite dame», es una frase coloquial que se usa en Bélgica y Francia.
+Una reflexión sobre las personas que actúan por el bien de la sociedad. En parejas, los caminantes eligen a alguien que impulsa una iniciativa social, le arman un documento de identidad y lo presentan de forma original. Después debaten si serían capaces de algo parecido, aun sin reconocimiento, y piensan acciones de servicio para su año. Es la ficha 5 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). El título original, "C'est gratuit ma p'tite dame", es una frase coloquial que se usa en Bélgica y Francia.
 
 ## Objetivos
 - Reconocer y valorar a las personas que actúan por una sociedad más abierta y solidaria.
@@ -129,7 +129,7 @@ Una reflexión sobre las personas que actúan por el bien de la sociedad. En par
 - Elegir acciones de servicio para hacer juntos.
 
 ## Desarrollo
-1. **Documento de identidad (20 min).** «Miren a su alrededor. Seguro conocen personas o grupos que trabajan con energía por una sociedad más abierta, más amable y más solidaria. Hoy los vamos a homenajear». Cada uno piensa en una persona (cercana o no) que impulsó una iniciativa social. Para ayudar, repartí la lista de los 17 Objetivos de Desarrollo Sostenible, que muestran los distintos ámbitos posibles; explicá que la ONU los adoptó en 2015 como metas para 2030, para «erradicar la pobreza, proteger el planeta y garantizar la prosperidad para todos». En parejas, se ponen de acuerdo en una de las dos personas y completan su ficha de identidad (nombre, qué hace, desde cuándo, por qué, a quiénes ayuda, qué logró…).
+1. **Documento de identidad (20 min).** "Miren a su alrededor. Seguro conocen personas o grupos que trabajan con energía por una sociedad más abierta, más amable y más solidaria. Hoy los vamos a homenajear". Cada uno piensa en una persona (cercana o no) que impulsó una iniciativa social. Para ayudar, repartí la lista de los 17 Objetivos de Desarrollo Sostenible, que muestran los distintos ámbitos posibles; explicá que la ONU los adoptó en 2015 como metas para 2030, para "erradicar la pobreza, proteger el planeta y garantizar la prosperidad para todos". En parejas, se ponen de acuerdo en una de las dos personas y completan su ficha de identidad (nombre, qué hace, desde cuándo, por qué, a quiénes ayuda, qué logró…).
 2. **Presentación original (25 min).** Cada pareja presenta a su persona de forma original, en 5 minutos como máximo: un sketch, un video, una entrevista falsa, un testimonio, un mapa mental… Si la Comunidad es numerosa, divídanla en dos o tres subgrupos para no pasar los 25 minutos de presentaciones.
 3. **Reflexión (15 min).** Charla con todos:
    - Una ronda para que todos hablen: ¿estaría dispuesto a hacer algo así? ¿Qué, exactamente? ¿Por qué?
@@ -146,9 +146,9 @@ Una reflexión sobre las personas que actúan por el bien de la sociedad. En par
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «C'est gratuit ma p'tite dame»
+### Pionniers: "C'est gratuit ma p'tite dame"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/921-est_gratuit_ma_tite_dame>
 
@@ -156,9 +156,9 @@ Réflexion autour des personnes qui agissent pour le bien de la société.
 
 - Étape 1 : Carte d‘identité (20 min)
 
-« Regardez autour de vous. Vous connaissez certainement des personnes ou des groupes de personnes qui œuvrent avec énergie pour une société plus ouverte, plus conviviale et plus solidaire. Aujourd’hui, vous allez les mettre à l’honneur ».
+"Regardez autour de vous. Vous connaissez certainement des personnes ou des groupes de personnes qui œuvrent avec énergie pour une société plus ouverte, plus conviviale et plus solidaire. Aujourd’hui, vous allez les mettre à l’honneur".
 
-Chaque participant réfléchit à une personne qui a mis en œuvre une initiative sociale (personne proche ou non). Pour nourrir la réflexion, distribue aux participants la liste de 17 objectifs de développement durable (ODD) (Annexe 5.1). En effet, ils présentent les différents domaines d’implications possibles. Explique-leur que ces objectifs ont été adoptés, en 2015, par l’Organisation des Nations Unies et consistent en des objectifs à atteindre à l’horizon de 2030, en vue d’ « éradiquer la pauvreté, protéger la planète et garantir la prospérité pour tous ».
+Chaque participant réfléchit à une personne qui a mis en œuvre une initiative sociale (personne proche ou non). Pour nourrir la réflexion, distribue aux participants la liste de 17 objectifs de développement durable (ODD) (Annexe 5.1). En effet, ils présentent les différents domaines d’implications possibles. Explique-leur que ces objectifs ont été adoptés, en 2015, par l’Organisation des Nations Unies et consistent en des objectifs à atteindre à l’horizon de 2030, en vue d’ "éradiquer la pauvreté, protéger la planète et garantir la prospérité pour tous".
 
 Ensuite, les participants se rassemblent par deux et se mettent d’accord sur l’une des deux personnes qu’ils conservent et qu’ils présenteront au groupe par la suite. Ils réalisent la carte d’identité de la personne sélectionnée (annexe 5.2).
 

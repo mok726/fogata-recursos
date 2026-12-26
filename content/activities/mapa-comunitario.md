@@ -8,7 +8,7 @@ summary: "Combinar los mapas del barrio de cada uno para pensar qué saberes y q
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Community Mapping»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Community Mapping\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "Community Mapping"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Mapa Comunitario
 
 ## Resumen
-El **mapeo comunitario** es una forma de hacer mapas con los saberes locales y tradicionales del lugar. **Hindou Oumarou Ibrahim** lo usó en Chad para resolver disputas por la tierra y los recursos y para preservar el conocimiento tradicional. En esta actividad, el grupo combina en un solo mapa lo que cada uno sabe de su barrio. Es una actividad de la etapa «Practicar la igualdad de género».
+El **mapeo comunitario** es una forma de hacer mapas con los saberes locales y tradicionales del lugar. **Hindou Oumarou Ibrahim** lo usó en Chad para resolver disputas por la tierra y los recursos y para preservar el conocimiento tradicional. En esta actividad, el grupo combina en un solo mapa lo que cada uno sabe de su barrio. Es una actividad de la etapa "Practicar la igualdad de género".
 
 ## Objetivos
 - Conocer cómo el mapeo comunitario ayudó a que se escuchara la voz de las mujeres indígenas.
@@ -150,17 +150,17 @@ El **mapeo comunitario** es una forma de hacer mapas con los saberes locales y t
 - ¿Se les ocurren ideas para que mujeres y chicas tengan una voz más igualitaria en distintas situaciones?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - **Para los más chicos:** que dibujen el local en vez del barrio y combinen los dibujos.
 
 ## Texto original completo de la actividad
 
-Actividad «Community Mapping» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Community Mapping" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Community Mapping Preparation & Materials Print, find or draw a map of your local area. Community mapping is a way of creating maps using local and traditional knowledge of the environment. Hindou Oumarou Ibrahim used this method to help settle community disputes over land and resources, and to preserve traditional knowledge about the land. Younger years Paper A map/ drawing of an area local to ypur group You can go on a walk around the meeting space, or for younger age groups, show an already existing map of the area, take a minute to study and memorise it and then recreate it individually. Create groups of 4-5. Create a new map that combines all maps from the group, with all your knowledge. Adapting for online / face-to-face This activity could be run in the same way in a online meeting, but using breakout rooms would be helpful if you have a large group. Pens The use of mapping in Chad highlighted the importance of women’s knowledge to the community. Hindou Oumarou Ibrahim passionately believes that, since women are relied upon to collect water and food, gather traditional medicine and take care of cattle, they know and understand their surrounding landscape as well as anyone and have valuable traditional knowledge to share. In more conservative communities’ women’s voices are not heard in public forums where men are speaking. Through running mapping sessions specifically with female members of the community, Ibrahim was able to capture their knowledge and have it be respected by the male members of the community. Do you have ideas on how women and girls can be given a more equal voice in different situations? Individually, draw a map of the local area around your meeting space. Middle years How was it combining your knowledge? Was everyone in your group’s contributions valued equally? Do you think your perspective, as a young person, as a girl or a boy, is different to that of other people? Have you every been in an environment where your voice isn’t being equally heard? Mins In this activity, learners will learn about how community mapping has helped raise the voices of indigenous women. Discuss If you remember some things about the area that you didn’t put in the initial map, you can add it now to the group map. For younger age groups You could have them draw the meeting space instead, and combine their drawings together. Did you know? Girls and women having an equal voice at the table is very important to us. We support 20 different Girl Guiding and Girl Scouting associations to run projects on themes of equity, empowerment and engagement. Find out more See Activities Do you want to learn more about how Hindou Oumarou Ibrahim has supported indigenous women in her community. Walk in her footsteps by doing the “Community storytelling activity” on page 56. Explore further how you can support women to make their voice heard and raise awareness for environmental action by doing the “Trash into treasure” activity on page 50. Continue exploring environmental issues in your area by doing the “Nature zine” activity on page 54.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Community Mapping». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Community Mapping". London: WAGGGS.

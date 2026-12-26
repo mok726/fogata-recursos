@@ -182,7 +182,7 @@ Iniciá un programa educativo sobre dietas sanas para tu comunidad con talleres 
 ## Cierre
 - ¿Cómo reaccionó la comunidad al programa?
 - ¿Qué fue lo más efectivo de tu programa?
-- ¿Qué compromiso adquieres para seguir educando sobre nutrición?
+- ¿Qué compromiso asumís para seguir educando sobre nutrición?
 
 ---
 ## Texto original completo de la actividad

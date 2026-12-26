@@ -8,7 +8,7 @@ summary: "El objeto bajo la almohada para pensar qué valoramos y por qué."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Mon trésor» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Mon trésor\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/mi-tesoro.jpg"
@@ -49,7 +49,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/886-mon_tresor"
-    caption: "Ficha original: «Mon trésor» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Mon trésor\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -64,7 +64,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -143,17 +143,17 @@ En campamento, cada lobato esconde bajo la almohada el objeto que trajo y que m�
 4. **¿Y la plata? (10 min).** Muchas veces, cuando hablamos de cosas valiosas, tienen un costo. Retomen las categorías con más éxito y piensen cuánto tiene que ver el dinero en ellas. El grupo charla sobre qué importancia tiene tener plata.
 
 ## Cierre
-Para cerrar, pueden leer «El ankus del rey», de «El segundo libro de la selva» de Rudyard Kipling: la historia de un tesoro que despierta la codicia de los hombres.
+Para cerrar, pueden leer "El ankus del rey", de "El segundo libro de la selva" de Rudyard Kipling: la historia de un tesoro que despierta la codicia de los hombres.
 
 ## Notas para el educador
-- **La máxima:** la versión original empieza con la máxima de Messua, «La amabilidad y la generosidad son tus aliadas». Si su Manada usa otras máximas, usen la que corresponda.
+- **La máxima:** la versión original empieza con la máxima de Messua, "La amabilidad y la generosidad son tus aliadas". Si su Manada usa otras máximas, usen la que corresponda.
 - **Fuera de campamento:** pueden pedirles que traigan de casa su objeto más valioso en una bolsa cerrada.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Mon trésor»
+### Louveteaux: "Mon trésor"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/886-mon_tresor>
 
@@ -213,7 +213,7 @@ Propose de reprendre les catégories qui ont eu le plus de succès et de consid�
 
 Pour aller plus loin…
 
-Pour clôturer l’activité, tu peux lire l’histoire : « L’ankus du roi » du Jungle à la meute page 27.
+Pour clôturer l’activité, tu peux lire l’histoire : "L’ankus du roi" du Jungle à la meute page 27.
 
 - But :
 - Réfléchir aux notions de partage et de possession, à la distinction entre l’être et l’avoir, et entre ce qui compte et ce qui compte moins dans la vie.

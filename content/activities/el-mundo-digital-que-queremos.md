@@ -8,7 +8,7 @@ summary: "Imaginar y dibujar una internet segura para todos, y pensar cómo lleg
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «2. El mundo que queremos ver» (p. 34-35)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"2. El mundo que queremos ver\" (p. 34-35)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -136,8 +136,8 @@ Ahora que conocen los problemas del mundo digital, se toman un rato para imagina
 - Usar el arte como forma de expresión y de activismo.
 
 ## Desarrollo
-1. Leé en voz alta: «Ahora que conocen los problemas del mundo digital, imaginen lo distinto que sería el mundo sin ellos. Como defensores, queremos que todos puedan hacer lo que les gusta libremente, expresar sus opiniones y disfrutar de internet sin preocuparse por su seguridad».
-2. Charlen: ¿cómo sería una «internet segura»?
+1. Leé en voz alta: "Ahora que conocen los problemas del mundo digital, imaginen lo distinto que sería el mundo sin ellos. Como defensores, queremos que todos puedan hacer lo que les gusta libremente, expresar sus opiniones y disfrutar de internet sin preocuparse por su seguridad".
+2. Charlen: ¿cómo sería una "internet segura"?
 3. Cada uno, con papel y lápiz, dibuja cómo se vería su escuela, su barrio, su ciudad o el mundo si internet fuera un espacio inclusivo, donde nadie se sintiera inseguro ni se quedara sin acceso. Pueden sumar recortes y stickers. Una pista: ¿cómo sería su vida diaria libre del problema que eligieron?
 4. Peguen los dibujos por todo el salón y armen una **galería**. Que todos recorran y admiren las obras.
 5. Reflexionen sobre las obras:
@@ -154,12 +154,12 @@ Que sea simple: que dibujen o pinten un mundo en el que todos se sientan libres 
 Junten las obras y armen entre todos un **fanzine**: una revistita o folleto, hecho a mano o digital, de producción independiente, que sirve para crear comunidad y dar opiniones sobre temas sociales. Sumen historias o textos que expliquen su problema, por qué importa y por qué hace falta un cambio.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «2. El mundo que queremos ver», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "2. El mundo que queremos ver", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - Para profundizar: ¿qué significa para ustedes ser parte de un mundo digitalmente inclusivo y seguro? Esto es una forma de *craftivismo* (activismo con manualidades): investiguen otras formas.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «2. El mundo que queremos ver».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "2. El mundo que queremos ver".

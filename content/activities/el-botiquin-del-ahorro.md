@@ -3,14 +3,14 @@ title: "El Botiquín del Ahorro"
 duration: "45-60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-botiquin-del-ahorro/"
-description: "El grupo lista gastos inesperados y decide cuáles son de verdad emergencias; después cada uno elige gastos que puede dejar, calcula cuánto ahorraría en un mes, tres, seis y doce, y arma un plan para su «botiquín» de ahorro."
+description: "El grupo lista gastos inesperados y decide cuáles son de verdad emergencias; después cada uno elige gastos que puede dejar, calcula cuánto ahorraría en un mes, tres, seis y doce, y arma un plan para su \"botiquín\" de ahorro."
 summary: "Reconocer qué es una emergencia financiera y armar un plan para un fondo de emergencia."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Creating a savings first aid kit»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Creating a savings first aid kit\""
 original: false
-Origin: "CFPB - Building Blocks «Creating a savings first aid kit»"
+Origin: "CFPB - Building Blocks \"Creating a savings first aid kit\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -54,7 +54,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/creating-savings-first-aid-kit/"
-  caption: "«Creating a savings first aid kit», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Creating a savings first aid kit\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_creating-savings-first-aid-kit_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -63,14 +63,14 @@ link:
   caption: "Hoja de trabajo original (PDF, en inglés)"
   icon: "pdf"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_como-crear-un-kit-de-ahorro_guia.pdf"
-  caption: "«Cómo crear un kit de ahorro», guía docente del CFPB en castellano (PDF)"
+  caption: "\"Cómo crear un kit de ahorro\", guía docente del CFPB en castellano (PDF)"
   icon: "pdf"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_como-crear-un-kit-de-ahorro_tabla.pdf"
-  caption: "«Cómo crear un kit de ahorro», hoja de trabajo del CFPB en castellano (PDF)"
+  caption: "\"Cómo crear un kit de ahorro\", hoja de trabajo del CFPB en castellano (PDF)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Creating a savings first aid kit»"
+- title: "Building Blocks Teacher Guide: \"Creating a savings first aid kit\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -157,7 +157,7 @@ Si hay tiempo, pedí que compartan ejemplos de gastos que pueden dejar para arma
 ## Notas para el educador
 - Esta es una de las pocas actividades del CFPB que tiene versión oficial en castellano (ver enlaces). Esta ficha es una traducción propia del original en inglés, adaptada a la Argentina.
 - En la Argentina mucha gente ahorra en efectivo o en otra moneda por la inflación. Para un fondo de emergencia lo importante es que la plata esté segura, a mano y que no pierda mucho valor: charlá las opciones sin recomendar ninguna en particular.
-- El botiquín de primeros auxilios es una buena puerta de entrada para la patrulla: ¿qué es lo que «hay que tener a mano por si acaso»?
+- El botiquín de primeros auxilios es una buena puerta de entrada para la patrulla: ¿qué es lo que "hay que tener a mano por si acaso"?
 
 ## Texto original completo de la actividad
 
@@ -282,6 +282,6 @@ Describe your plan below.
 Creating a savings first aid kit
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Creating a savings first aid kit»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/creating-savings-first-aid-kit/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Creating a savings first aid kit"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/creating-savings-first-aid-kit/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

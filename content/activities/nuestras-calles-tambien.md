@@ -3,17 +3,17 @@ title: "Nuestras Calles También"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/nuestras-calles-tambien/"
-description: "El grupo representa sin palabras un día de su vida, dibuja con tiza su espacio privado y el espacio público, marca en un mapa de la calle lo que hace que las chicas se sientan inseguras y termina proponiendo qué necesitan para estar seguras: «Las chicas necesitan… estas también son nuestras calles»."
+description: "El grupo representa sin palabras un día de su vida, dibuja con tiza su espacio privado y el espacio público, marca en un mapa de la calle lo que hace que las chicas se sientan inseguras y termina proponiendo qué necesitan para estar seguras: \"Las chicas necesitan… estas también son nuestras calles\"."
 summary: "Pensar por qué las chicas se sienten inseguras en la calle y qué haría falta para cambiarlo."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): «Our Streets Too (16 Days of Activism 2018)»"
+- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): \"Our Streets Too (16 Days of Activism 2018)\""
 original: false
 Origin: "AMGS - 16 Días de Activismo contra la Violencia de Género"
 version: "DRAFT"
 estado: "oculta"
-motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete «16 Days of Activism» 2018 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
+motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete \"16 Days of Activism\" 2018 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
 titular_pendiente:
 - "wagggs"
 branch:
@@ -81,7 +81,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «16 Days of Activism against Gender-based Violence 2018» de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"16 Days of Activism against Gender-based Violence 2018\" de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -183,7 +183,7 @@ Contá que la actividad forma parte de los 16 Días de Activismo (ver las notas)
 
 **Actividad 3: pedir cambios**
 1. Ahora toca pensar soluciones. Que los equipos conversen qué se puede hacer para que las calles sean más seguras para las chicas. Cada uno escribe en un cartel o una hoja lo que cree que las chicas necesitan para sentirse más seguras en la calle. Por ejemplo: luminarias, vecinos atentos, seguridad pública, que las chicas participen en la planificación de la ciudad y del campo, relaciones respetuosas, leyes contra el acoso callejero. Que sean creativos.
-2. Cada uno completa la frase: **«Las chicas necesitan…: estas también son nuestras calles».**
+2. Cada uno completa la frase: **"Las chicas necesitan…: estas también son nuestras calles".**
 3. Si el grupo quiere, sáquense fotos con los carteles (con permiso, ver Seguridad).
 4. Por último, hagan llegar a quienes toman las decisiones lo que las chicas y jóvenes dijeron que necesitan para sentirse seguras en la calle: una petición o una carta que explique el problema y diga qué hay que hacer, firmada por todos. También pueden compartirla con su organización scout nacional.
 
@@ -197,13 +197,13 @@ Contá que la actividad forma parte de los 16 Días de Activismo (ver las notas)
 - No pidas que nadie cuente situaciones de acoso vividas: el mapa trabaja sobre lo que pasa en general. Si alguien cuenta algo, escuchalo y seguí la política de protección.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña «Stop the Violence». En 2018 la campaña se llamó «Our Streets Too» («Nuestras calles también»).
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña "Stop the Violence". En 2018 la campaña se llamó "Our Streets Too" ("Nuestras calles también").
 - El acoso callejero sigue siendo un tema bastante descuidado: pocos países tienen leyes o políticas para prevenirlo y sancionarlo. La seguridad de chicas y mujeres en el espacio público se trata muchas veces como un problema de infraestructura, y eso deja de lado la desigualdad de género y las normas sociales dañinas. (En la Argentina, la Ley 27.501 de 2019 incorporó el acoso callejero como una forma de violencia contra las mujeres.)
 - El paquete original ofrece para descargar el mapa de la calle, los carteles y un modelo de petición.
-- **Trabajar con chicos y varones jóvenes** (del paquete 2020): sumar a los varones es clave para la igualdad de género y para terminar con la violencia contra chicas y mujeres. Algunos pueden ponerse a la defensiva y sentir que los acusan de violentos; es importante que vean el aporte positivo que pueden hacer al alzar la voz. Algunas ideas: consultalos antes sobre qué quieren saber y usá sus respuestas para armar la actividad; que participen de las reglas del grupo y pedí, con firmeza y amabilidad, que todos las cumplan; empezá con actividades cortas y centradas en una tarea (a medida que ganan confianza se animan a hablar de sentimientos y vínculos); no permitas que las chicas se burlen de ellos; cuestioná cualquier comentario sexista; tratalos como aliados; evitá pedir ejemplos personales y usá la tercera persona («¿qué podría hacer un chico o una chica en esta situación?»); y cuidá que los materiales muestren muchas maneras de ser varón. Los estereotipos de género también los encierran a ellos: hay muchas maneras de ser varón, y la idea no es decirles qué ser o hacer, sino que las preguntas salgan de ellos, siendo claros en que las chicas nunca tienen la culpa de la violencia que sufren.
+- **Trabajar con chicos y varones jóvenes** (del paquete 2020): sumar a los varones es clave para la igualdad de género y para terminar con la violencia contra chicas y mujeres. Algunos pueden ponerse a la defensiva y sentir que los acusan de violentos; es importante que vean el aporte positivo que pueden hacer al alzar la voz. Algunas ideas: consultalos antes sobre qué quieren saber y usá sus respuestas para armar la actividad; que participen de las reglas del grupo y pedí, con firmeza y amabilidad, que todos las cumplan; empezá con actividades cortas y centradas en una tarea (a medida que ganan confianza se animan a hablar de sentimientos y vínculos); no permitas que las chicas se burlen de ellos; cuestioná cualquier comentario sexista; tratalos como aliados; evitá pedir ejemplos personales y usá la tercera persona ("¿qué podría hacer un chico o una chica en esta situación?"); y cuidá que los materiales muestren muchas maneras de ser varón. Los estereotipos de género también los encierran a ellos: hay muchas maneras de ser varón, y la idea no es decirles qué ser o hacer, sino que las preguntas salgan de ellos, siendo claros en que las chicas nunca tienen la culpa de la violencia que sufren.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2018. *16 Days of Activism against Gender-based Violence 2018 – Our Streets Too*: «Our Streets Too (16 Days of Activism 2018)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2018. *16 Days of Activism against Gender-based Violence 2018 – Our Streets Too*: "Our Streets Too (16 Days of Activism 2018)". Traducción y adaptación: Fogata de Recursos.

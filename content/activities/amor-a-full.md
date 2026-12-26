@@ -8,7 +8,7 @@ summary: "Una escala en el piso para debatir las muchas formas de amar."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Full in love?» (Adultes)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Full in love?\" (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/amor-a-full.jpg"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1112-full_in_love_"
-    caption: "Ficha original: «Full in love?» – Adultes (Les Scouts, en francés)"
+    caption: "Ficha original: \"Full in love?\" – Adultes (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -125,7 +125,7 @@ Un debate sobre el amor en sentido amplio: el cariño, la ternura o la amistad q
 - Pensar los aspectos positivos y los límites de distintas relaciones.
 
 ## Preparación
-Marcá en el piso una escala del 0 al 10, con tiza o con hojas numeradas. Prepará dos afiches: uno que diga «El amor se vive» y otro «El amor se dice». Un tercer afiche va a recoger las formas de amor, y en el cuarto podés escribir las preguntas del paso 2.
+Marcá en el piso una escala del 0 al 10, con tiza o con hojas numeradas. Prepará dos afiches: uno que diga "El amor se vive" y otro "El amor se dice". Un tercer afiche va a recoger las formas de amor, y en el cuarto podés escribir las preguntas del paso 2.
 
 ## Desarrollo
 
@@ -153,19 +153,19 @@ Se forman grupos de cuatro o cinco por afinidad: debatir sobre el amor puede ped
 - ¿Qué aspectos positivos tiene esta relación? ¿Y qué límites?
 - ¿Tienen ganas de compartir otras situaciones parecidas?
 
-Antes de empezar, presentá los afiches «El amor se vive» y «El amor se dice». Durante el debate, cada grupo puede ir en cualquier momento a escribir una palabra o frase que, para ellos, sea un acto o una palabra de amor. Cuando un grupo siente que terminó la charla, saca otra situación.
+Antes de empezar, presentá los afiches "El amor se vive" y "El amor se dice". Durante el debate, cada grupo puede ir en cualquier momento a escribir una palabra o frase que, para ellos, sea un acto o una palabra de amor. Cuando un grupo siente que terminó la charla, saca otra situación.
 
 ## Cierre
 Una ronda con todos: cada uno comparte una idea, algo que lo marcó, que lo sorprendió, o simplemente una reflexión.
 
 ## Notas para el educador
-- **Relaciones que dañan:** algunas situaciones (los celos, el amor «exclusivo», el interés) permiten hablar de los límites de una relación. Si en el debate aparece una situación de violencia o de control, no la dejen pasar: pongan nombre a lo que no es amor y, si alguien está en riesgo, sigan los protocolos de cuidado de su organización scout nacional.
+- **Relaciones que dañan:** algunas situaciones (los celos, el amor "exclusivo", el interés) permiten hablar de los límites de una relación. Si en el debate aparece una situación de violencia o de control, no la dejen pasar: pongan nombre a lo que no es amor y, si alguien está en riesgo, sigan los protocolos de cuidado de su organización scout nacional.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes: «Full in love?»
+### Adultes: "Full in love?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1112-full_in_love_>
 
@@ -233,17 +233,17 @@ L’animateur explique que chaque petit groupe va débattre d’une situation pi
 
 Pour soutenir la réflexion, on peut inscrire les questions suivantes sur une affiche :
 
-« Est-ce vraiment de l’amour ? A quelle intensité ?
+"Est-ce vraiment de l’amour ? A quelle intensité ?
 
 Quels sont les aspects positifs de cette relation ? Et quelles en sont les limites ?
 
-Envie de partager d’autres situations de ce type ? »
+Envie de partager d’autres situations de ce type ?"
 
 Avant de lancer les petits groupes dans leurs discussions, l’animateur présente deux panneaux affichés dans le local sur lesquels il aura écrit préalablement :
 
-Sur l’un : « L’amour se vit. »
+Sur l’un : "L’amour se vit."
 
-Sur l’autre : « L’amour se dit. »
+Sur l’autre : "L’amour se dit."
 
 Pendant les débats, chaque groupe est libre à tout moment d’aller écrire un mot ou une phrase qui traduit selon eux un acte ou une parole d’amour.
 

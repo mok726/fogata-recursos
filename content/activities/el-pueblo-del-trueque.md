@@ -18,7 +18,7 @@ original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "Falta identificar el origen de «Juegos de educación en el desarrollo para Scouts» y pedir permiso"
+motivo_estado: "Falta identificar el origen de \"Juegos de educación en el desarrollo para Scouts\" y pedir permiso"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - Diez fichas del mismo producto por lobato (agua, comida, ropa, calzado y algún lujo)
-  - Un «almacén» con fichas de repuesto
+  - "Un \"almacén\" con fichas de repuesto"
   - Lápiz y papel
 tools: []
 responsible:
@@ -83,9 +83,9 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Juegos de educación en el desarrollo para Scouts». La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Juegos de educación en el desarrollo para Scouts\". La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Identificar la publicación «Juegos de educación en el desarrollo para Scouts» (posiblemente OMMS) y pedir permiso."
+  pending: "Identificar la publicación \"Juegos de educación en el desarrollo para Scouts\" (posiblemente OMMS) y pedir permiso."
   status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -161,7 +161,7 @@ Con un juego, los lobatos aprenden a colaborar y a relacionarse con los demás.
 
 ### Variantes
 - Dar cinco fichas de una cosa y cinco de otra.
-- Armar el lugar como un pueblo con «mostradores».
+- Armar el lugar como un pueblo con "mostradores".
 - Meter algún producto que no pega con el resto, como una consola de videojuegos o una secadora de pelo.
 
 ## Cierre

@@ -156,12 +156,12 @@ Un juego de búsqueda por el barrio o el campo: un lobato se esconde con un gorr
 3. Contá la prueba del chico zulú: para hacerse hombre, lo pintaban de blanco y lo mandaban a sobrevivir solo en el monte hasta que se le fuera la pintura.
 
 ## Desarrollo
-El original lo presenta así: un lobato es el «chico zulú», al que se pinta de blanco y se larga al monte para que la tribu lo cace. Los zulúes son un pueblo del sur de África. En el juego, como dice el mismo original, no se pinta a nadie: el chico lleva un gorro blanco de papel en lugar de la pintura, y eso es lo que hay que capturar.
+El original lo presenta así: un lobato es el "chico zulú", al que se pinta de blanco y se larga al monte para que la tribu lo cace. Los zulúes son un pueblo del sur de África. En el juego, como dice el mismo original, no se pinta a nadie: el chico lleva un gorro blanco de papel en lugar de la pintura, y eso es lo que hay que capturar.
 
 1. **El chico zulú.** Se elige a un lobato para que sea el chico zulú. Se pone un gorro de papel blanco de tres puntas (se hace con una hoja doblada) y no se lo puede sacar en todo el juego.
-2. **La «selva».** Es la zona de juego: el campo o las calles hasta unos 550 metros a la redonda de un punto que todos conozcan, como la iglesia, la escuela o un árbol alto.
+2. **La "selva".** Es la zona de juego: el campo o las calles hasta unos 550 metros a la redonda de un punto que todos conozcan, como la iglesia, la escuela o un árbol alto.
 3. **La ventaja.** A una hora fijada, el chico zulú sale a esconderse. Tiene diez minutos de ventaja.
-4. **La cacería.** Después, la Manada (la «tribu») se divide en parejas, que salen en distintas direcciones a buscarlo. Pueden seguirle el rastro o preguntarles a los que pasan si vieron a un chico con un gorro blanco.
+4. **La cacería.** Después, la Manada (la "tribu") se divide en parejas, que salen en distintas direcciones a buscarlo. Pueden seguirle el rastro o preguntarles a los que pasan si vieron a un chico con un gorro blanco.
 5. **La captura.** Si lo encuentran, lo pueden perseguir hasta sacarle el gorro. Pero tienen que hacerlo los dos de la pareja juntos: un lobato solo no lo puede capturar.
 6. **Reglas para el que se esconde.** No puede meterse en casas ni edificios donde viva gente, salvo que se haya acordado antes que sí. Tiene que tener el gorro puesto todo el tiempo.
 

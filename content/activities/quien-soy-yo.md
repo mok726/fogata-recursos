@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -154,13 +154,13 @@ Cada protagonista responde, en un lugar tranquilo de la naturaleza, preguntas so
    - Algo que me decepciona que hagan los demás.
    - **Un sueño que siempre tuve.** ¿Por qué lo tengo? ¿Hice algo para conseguirlo? ¿Qué me lleva a luchar por él? ¿Se va a cumplir algún día? ¿Por qué?
 2. **Puesta en común:** en patrullas o equipos, o directamente todos juntos. Cada uno cuenta lo que escribió y se comenta si coinciden, o se agrupan respuestas parecidas por pregunta.
-3. **La pregunta clave:** deténganse en «¿Se va a cumplir algún día? ¿Por qué?». Aparecen respuestas como «porque tengo esa esperanza», «porque lo sé» o «porque voy a hacer todo lo necesario». Muestren que, al final, es cuestión de fe: creemos en ello, algo nos dice que lo vamos a lograr aunque no sepamos explicar por qué.
+3. **La pregunta clave:** deténganse en "¿Se va a cumplir algún día? ¿Por qué?". Aparecen respuestas como "porque tengo esa esperanza", "porque lo sé" o "porque voy a hacer todo lo necesario". Muestren que, al final, es cuestión de fe: creemos en ello, algo nos dice que lo vamos a lograr aunque no sepamos explicar por qué.
 4. **Segunda parte:** lancen preguntas al grupo: ¿cuándo nos movimos por fe? ¿Tenemos fe en algo? ¿Tener fe facilita las cosas? ¿Conocen a alguien que actúe por su fe? Si les cuesta, den ejemplos. Si el grupo está maduro para eso, cierren con: ¿es necesaria la fe? ¿Por qué?
 
 ## Cierre
 ¿Se entregaron en sus respuestas e hicieron el esfuerzo de ir más allá? ¿Descubrieron cosas nuevas de sus compañeros? ¿Les costó mucho o poco responder? Eso muestra cuánto se conocen a sí mismos.
 
-> **Nota para el educador:** el original propone completar con un video o una lectura sobre alguien movido por su fe, famoso (como la Madre Teresa de Calcuta) o desconocido, o con una canción como «Habrá milagros» de la película «El príncipe de Egipto». Elijan ejemplos que respeten las distintas creencias del grupo, también las de quienes no tienen una religión: la fe se puede entender como confianza en uno mismo, en los demás o en algo más grande. Ninguna respuesta es obligatoria de compartir.
+> **Nota para el educador:** el original propone completar con un video o una lectura sobre alguien movido por su fe, famoso (como la Madre Teresa de Calcuta) o desconocido, o con una canción como "Habrá milagros" de la película "El príncipe de Egipto". Elijan ejemplos que respeten las distintas creencias del grupo, también las de quienes no tienen una religión: la fe se puede entender como confianza en uno mismo, en los demás o en algo más grande. Ninguna respuesta es obligatoria de compartir.
 
 ## Texto original completo de la actividad
 

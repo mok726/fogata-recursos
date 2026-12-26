@@ -11,7 +11,7 @@ summary: "Imaginar el futuro ideal para enfocar la búsqueda de trabajo en un pr
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 2 — Imagina tu Futuro Ideal»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 2 — Imagina tu Futuro Ideal\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -145,15 +145,15 @@ image_prompt: "A teenager kneeling on the floor of a community hall gluing magaz
 # Imaginá tu Futuro Ideal
 
 ## Resumen
-Antes de buscar trabajo conviene «ampliar la mirada» y pensar en la vida que uno quiere. El grupo arranca adivinando personajes admirados que tienen pegados en la espalda, hace una visualización de su propio cumpleaños número 60, arma un collage de su **Futuro Ideal**, recorre la galería de collages y lo resume en dos o tres frases que lee frente a todos.
+Antes de buscar trabajo conviene "ampliar la mirada" y pensar en la vida que uno quiere. El grupo arranca adivinando personajes admirados que tienen pegados en la espalda, hace una visualización de su propio cumpleaños número 60, arma un collage de su **Futuro Ideal**, recorre la galería de collages y lo resume en dos o tres frases que lee frente a todos.
 
 ## Objetivos
-- Hacer un tablero personal de «Futuro Ideal» que refleje sus metas.
-- Decir frente a sus compañeros una frase de dos o tres oraciones sobre su «Futuro Ideal».
+- Hacer un tablero personal de "Futuro Ideal" que refleje sus metas.
+- Decir frente a sus compañeros una frase de dos o tres oraciones sobre su "Futuro Ideal".
 
 ## Preparación
 1. Escribí en un afiche los temas y objetivos de la sesión.
-2. Armá tu propio tablero de «Futuro Ideal» como ejemplo: un collage con imágenes, palabras y dibujos positivos sobre el futuro (amor, respeto, familia, un buen trabajo; imágenes de la familia, símbolos de paz o de plata). Escribí en otro afiche dos o tres frases que se correspondan con tu tablero.
+2. Armá tu propio tablero de "Futuro Ideal" como ejemplo: un collage con imágenes, palabras y dibujos positivos sobre el futuro (amor, respeto, familia, un buen trabajo; imágenes de la familia, símbolos de paz o de plata). Escribí en otro afiche dos o tres frases que se correspondan con tu tablero.
 3. Juntá revistas y diarios viejos y otros materiales de colores que haya en la comunidad (retazos de tela, semillas o piedritas, plumas).
 4. Colgá de nuevo el afiche del Puente hacia la Empleabilidad.
 
@@ -161,24 +161,24 @@ Antes de buscar trabajo conviene «ampliar la mirada» y pensar en la vida que u
 **Motivación (15 minutos)**
 
 *A. Personas admiradas de la comunidad y del mundo*
-1. Cada uno recibe un papelito autoadhesivo. «Piensen en las muchas personas memorables de la comunidad, del país y del mundo». Dá dos o tres ejemplos: uno del barrio, uno del país y uno conocido en todo el mundo.
-2. «Elegí a una persona que admires y que estés seguro de que todos conocen. Escribí su nombre sin que nadie lo vea». Dales tres o cuatro minutos y recogé los papelitos.
-3. Mezclalos y pegá uno en la espalda de cada participante. Todos circulan preguntándose cosas para adivinar quién tienen en la espalda, pero **solo con preguntas de sí o no** («¿es mujer?» sí; «¿es hombre o mujer?» no). Tienen unos siete minutos; avisá cuando quede un minuto.
-4. Que se saquen los papelitos y lean los nombres en voz alta. Preguntá: «¿Quién adivinó? ¿Qué tienen en común estas personas? (son respetadas, exitosas, conocidas por sus buenas obras) ¿Qué podemos aprender de sus vidas? Imagínenlas a la edad de ustedes: ¿qué esperaban de la vida? ¿Sabían adónde las iba a llevar?».
+1. Cada uno recibe un papelito autoadhesivo. "Piensen en las muchas personas memorables de la comunidad, del país y del mundo". Dá dos o tres ejemplos: uno del barrio, uno del país y uno conocido en todo el mundo.
+2. "Elegí a una persona que admires y que estés seguro de que todos conocen. Escribí su nombre sin que nadie lo vea". Dales tres o cuatro minutos y recogé los papelitos.
+3. Mezclalos y pegá uno en la espalda de cada participante. Todos circulan preguntándose cosas para adivinar quién tienen en la espalda, pero **solo con preguntas de sí o no** ("¿es mujer?" sí; "¿es hombre o mujer?" no). Tienen unos siete minutos; avisá cuando quede un minuto.
+4. Que se saquen los papelitos y lean los nombres en voz alta. Preguntá: "¿Quién adivinó? ¿Qué tienen en común estas personas? (son respetadas, exitosas, conocidas por sus buenas obras) ¿Qué podemos aprender de sus vidas? Imagínenlas a la edad de ustedes: ¿qué esperaban de la vida? ¿Sabían adónde las iba a llevar?".
 5. Resumí: son modelos para nosotros; podemos mirarlas para aprender a vivir nuestra propia vida.
 
 *B. Repaso del puente*
-1. Frente al afiche del puente (o con un voluntario que lo explique): «La vez pasada hablamos de cruzar este puente para ser empleables. Hoy, antes de seguir, pensemos en lo que hay más allá del puente. Si dentro de 40 años los chicos del barrio hicieran el juego de hoy y los nombraran a ustedes, ¿qué historia contarían de su vida? ¿Qué eligieron? ¿Qué lograron? ¿Cómo encaja su búsqueda de trabajo de hoy en esa imagen?».
+1. Frente al afiche del puente (o con un voluntario que lo explique): "La vez pasada hablamos de cruzar este puente para ser empleables. Hoy, antes de seguir, pensemos en lo que hay más allá del puente. Si dentro de 40 años los chicos del barrio hicieran el juego de hoy y los nombraran a ustedes, ¿qué historia contarían de su vida? ¿Qué eligieron? ¿Qué lograron? ¿Cómo encaja su búsqueda de trabajo de hoy en esa imagen?".
 
 **Información: el cumpleaños número 60 (15 minutos)**
 1. Explicá que, para tener claro qué trabajo buscamos, para qué estamos preparados y qué nos va a hacer felices, sirve primero mirar la vida completa.
-2. Invitá a relajarse y, si se sienten cómodos, a cerrar los ojos. Leé despacio: «Imaginá que estás festejando tus 60 años. Todas las personas que conociste se juntaron para homenajearte y celebrar la vida que viviste. Te sentás frente a la torta y mirás alrededor: familiares, amigos, compañeros de trabajo, profesores, gente de la escuela y de trabajos anteriores. Antes de prender las velas, uno por uno dicen cómo cambiaste sus vidas, lo orgullosos que están de quién sos y de todo lo que lograste». Adaptá la escena a cómo se festeja un cumpleaños en tu lugar.
-3. Hacé pausas y preguntá: «¿Qué dicen? ¿Qué dicen tus hijos de vos? ¿Tu pareja? ¿La gente del barrio? ¿Tus compañeros de trabajo o tus empleados? ¿Tus profesores o mentores? ¿Tus amigos?».
-4. «Te emocionan esas palabras de cariño, admiración y gratitud. Cuando te agachás para soplar las velas, pensás: mi vida estuvo llena de… ¿qué? ¿Cómo completarías la frase?».
-5. Dejá unos minutos de silencio: «Guarden en la cabeza las imágenes que ven, en el corazón lo que sienten y en la mente las palabras que les vienen cuando abran los ojos».
+2. Invitá a relajarse y, si se sienten cómodos, a cerrar los ojos. Leé despacio: "Imaginá que estás festejando tus 60 años. Todas las personas que conociste se juntaron para homenajearte y celebrar la vida que viviste. Te sentás frente a la torta y mirás alrededor: familiares, amigos, compañeros de trabajo, profesores, gente de la escuela y de trabajos anteriores. Antes de prender las velas, uno por uno dicen cómo cambiaste sus vidas, lo orgullosos que están de quién sos y de todo lo que lograste". Adaptá la escena a cómo se festeja un cumpleaños en tu lugar.
+3. Hacé pausas y preguntá: "¿Qué dicen? ¿Qué dicen tus hijos de vos? ¿Tu pareja? ¿La gente del barrio? ¿Tus compañeros de trabajo o tus empleados? ¿Tus profesores o mentores? ¿Tus amigos?".
+4. "Te emocionan esas palabras de cariño, admiración y gratitud. Cuando te agachás para soplar las velas, pensás: mi vida estuvo llena de… ¿qué? ¿Cómo completarías la frase?".
+5. Dejá unos minutos de silencio: "Guarden en la cabeza las imágenes que ven, en el corazón lo que sienten y en la mente las palabras que les vienen cuando abran los ojos".
 
-**Práctica: el tablero de «Futuro Ideal» (40 minutos)**
-1. «Usen esas imágenes, sentimientos y palabras para armar su tablero de Futuro Ideal. Sean todo lo creativos que puedan: dibujen, escriban, recorten y peguen de las revistas, usen cualquier material».
+**Práctica: el tablero de "Futuro Ideal" (40 minutos)**
+1. "Usen esas imágenes, sentimientos y palabras para armar su tablero de Futuro Ideal. Sean todo lo creativos que puedan: dibujen, escriban, recorten y peguen de las revistas, usen cualquier material".
 2. Mostrá tu tablero de ejemplo y contá brevemente cómo se relaciona con tu visión del futuro.
 3. Dales unos 20 minutos (hasta 40 si hace falta). Recorré, ayudá, y avisá cuando falten 10 y 5 minutos.
 4. Que peguen los tableros en la pared (o los dejen en el piso, en su lugar de trabajo).
@@ -187,10 +187,10 @@ Antes de buscar trabajo conviene «ampliar la mirada» y pensar en la vida que u
 
 *A. Paseo por la galería (15 minutos)*
 1. Durante unos 10 minutos recorren el salón mirando los tableros. Pueden hacer preguntas respetuosas, decir cosas positivas y anotarse mentalmente lo que les gustaría sumar al suyo.
-2. Preguntá: «¿Qué les llamó la atención? ¿Qué los sorprendió? ¿Qué se repite en todos los tableros? ¿Qué les gustaría agregar al suyo?».
+2. Preguntá: "¿Qué les llamó la atención? ¿Qué los sorprendió? ¿Qué se repite en todos los tableros? ¿Qué les gustaría agregar al suyo?".
 
-*B. Una frase sobre nuestro «Futuro Ideal» (15 minutos)*
-1. «Si tuvieran que resumir su tablero en dos o tres oraciones, ¿cuáles serían?». Mostrá tu tablero y tus frases y señalá la relación. Por ejemplo, si tenés imágenes de ser madre o padre: «Soy una mamá querida y respetada que crió hijos felices y bien educados»; si hay un trabajo: «Soy un emprendedor creativo que fundó su propio negocio».
+*B. Una frase sobre nuestro "Futuro Ideal" (15 minutos)*
+1. "Si tuvieran que resumir su tablero en dos o tres oraciones, ¿cuáles serían?". Mostrá tu tablero y tus frases y señalá la relación. Por ejemplo, si tenés imágenes de ser madre o padre: "Soy una mamá querida y respetada que crió hijos felices y bien educados"; si hay un trabajo: "Soy un emprendedor creativo que fundó su propio negocio".
 2. Tienen 10 minutos para escribirlas en su Plan de acción. Avisá cuando falten 5.
 
 ## Cierre
@@ -199,11 +199,11 @@ Antes de buscar trabajo conviene «ampliar la mirada» y pensar en la vida que u
 3. Pedí que anoten unas líneas en su Plan de acción, presentá la próxima sesión y cerrá.
 
 ## Notas para el educador
-- **Ejemplos de frases de «Futuro Ideal»:** «Soy una mamá querida y respetada que crió hijos felices y bien educados». «Soy un emprendedor creativo que fundó su propio negocio». «Soy un productor que cultiva comida sana y cuida el ambiente». «Cuido a mis hijos en casa, y eso me da tiempo para ser una buena mamá». «Tengo una panadería y le doy pan a todo el barrio».
-- Podés guardar los tableros: se usan otra vez en la sesión «Imaginá tu Trabajo Ideal» (/activities/imagina-tu-trabajo-ideal/).
+- **Ejemplos de frases de "Futuro Ideal":** "Soy una mamá querida y respetada que crió hijos felices y bien educados". "Soy un emprendedor creativo que fundó su propio negocio". "Soy un productor que cultiva comida sana y cuida el ambiente". "Cuido a mis hijos en casa, y eso me da tiempo para ser una buena mamá". "Tengo una panadería y le doy pan a todo el barrio".
+- Podés guardar los tableros: se usan otra vez en la sesión "Imaginá tu Trabajo Ideal" (/activities/imagina-tu-trabajo-ideal/).
 - La visualización puede tocar temas sensibles (familia, pérdidas). Dejá claro que nadie está obligado a compartir lo que imaginó.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

@@ -8,9 +8,9 @@ summary: "Reflexionar sobre los propios hábitos de gasto y ahorro con un juego 
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Bouncing ball budgets»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Bouncing ball budgets\""
 original: false
-Origin: "CFPB - Building Blocks «Bouncing ball budgets»"
+Origin: "CFPB - Building Blocks \"Bouncing ball budgets\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,14 +53,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-budgets/"
-  caption: "«Bouncing ball budgets», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Bouncing ball budgets\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_bouncing-ball-budgets_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Bouncing ball budgets»"
+- title: "Building Blocks Teacher Guide: \"Bouncing ball budgets\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -130,7 +130,7 @@ Escribí o pegá los números del 1 al 10 en la pelota y tené la lista de pregu
    - **Presupuesto:** un plan con la plata que esperás ganar o recibir (ingresos) y cómo la vas a ahorrar o gastar (gastos) en un período; también se lo llama plan de gastos.
    - **Hábito:** una manera de actuar que se adquiere con el tiempo y se repite.
 2. **Reglas.** Cada número de la pelota es una pregunta sobre hábitos de gasto. No hay respuestas correctas ni incorrectas, pero no valen las respuestas de una palabra: hay que dar un detalle o un ejemplo, en 30 segundos como máximo. Las preguntas se repiten con distintas personas.
-3. Tirá la pelota. Quien la agarra dice el número más cercano a su dedo índice derecho y responde esa pregunta (la podés leer vos u otro participante). Repreguntá si hace falta y sumá lo de «Para ampliar».
+3. Tirá la pelota. Quien la agarra dice el número más cercano a su dedo índice derecho y responde esa pregunta (la podés leer vos u otro participante). Repreguntá si hace falta y sumá lo de "Para ampliar".
 4. Sigan hasta que se termine el tiempo, se hayan respondido las 10 preguntas o hayan jugado todos.
 
 | N.º | Pregunta | Para ampliar |
@@ -150,7 +150,7 @@ Escribí o pegá los números del 1 al 10 en la pelota y tené la lista de pregu
 Si hay tiempo, cada uno comparte una cosa que aprendió o que quiere recordar sobre gastar o hacer un presupuesto.
 
 ## Notas para el educador
-- El «prom» del original se pasó a la fiesta de egresados y el viaje de la clase, al viaje de egresados.
+- El "prom" del original se pasó a la fiesta de egresados y el viaje de la clase, al viaje de egresados.
 - Encaja muy bien antes de armar el presupuesto de un campamento o de una salida de la patrulla.
 
 ## Texto original completo de la actividad
@@ -271,6 +271,6 @@ Spending habits change over time and as your lifestyle, responsibilities, and in
 Bouncing ball budgets
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Bouncing ball budgets»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-budgets/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Bouncing ball budgets"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-budgets/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

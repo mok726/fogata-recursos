@@ -178,7 +178,7 @@ Entrevistá a autoridades locales sobre seguridad alimentaria y nutrición en tu
 ## Cierre
 - ¿Qué prácticas de seguridad alimentaria se pueden mejorar en tu comunidad?
 - ¿Hay alimentos que deberían evitarse?
-- ¿Qué compromiso adquieres para promover la seguridad alimentaria?
+- ¿Qué compromiso asumís para promover la seguridad alimentaria?
 
 ---
 ## Texto original completo de la actividad

@@ -85,7 +85,7 @@ references:
     url: "https://www.argentina.gob.ar/normativa/nacional/ley-27159-249563/texto"
   - title: "Ministerio de Salud de la Nación: Preguntas frecuentes sobre RCP"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP/preguntas"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -165,7 +165,7 @@ El grupo conoce el DEA, aprende la secuencia de uso y cómo se combina con la RC
 - Organizarse en equipo para que la RCP casi no se interrumpa.
 
 ## Preparación
-- Requiere haber hecho antes **[«Las Manos que Salvan»](/activities/las-manos-que-salvan/)** (RCP solo con las manos) o un curso de RCP.
+- Requiere haber hecho antes **["Las Manos que Salvan"](/activities/las-manos-que-salvan/)** (RCP solo con las manos) o un curso de RCP.
 - Conseguí el DEA de entrenamiento y al instructor. Si no hay, el equipo arma un DEA de cartón con un botón de encendido y uno de descarga, y alguien lee en voz alta las frases que diría el aparato.
 - Prepará las tarjetas de casos especiales.
 
@@ -174,7 +174,7 @@ El grupo conoce el DEA, aprende la secuencia de uso y cómo se combina con la RC
    1. **Encenderlo** y seguir lo que dice.
    2. **Pegar los parches** sobre el pecho desnudo y seco, como muestra el dibujo: uno debajo de la clavícula derecha y otro al costado izquierdo, debajo de la axila. Mientras tanto, otro sigue con las compresiones.
    3. **Dejar que analice:** nadie toca a la persona, ni siquiera vos.
-   4. **Descargar si lo indica:** gritá «¡DESPEJEN!», mirá que nadie la toque y apretá el botón.
+   4. **Descargar si lo indica:** gritá "¡DESPEJEN!", mirá que nadie la toque y apretá el botón.
    5. **Seguir con 2 minutos de RCP** enseguida y repetir desde el paso 3 cuando el DEA lo pida.
 2. **Casos especiales (15 min).** Cada equipo saca una tarjeta, piensa qué hacer y lo muestra con el maniquí:
    - **Agua:** sacar a la persona del agua y secarle el pecho (con la toalla).
@@ -184,13 +184,13 @@ El grupo conoce el DEA, aprende la secuencia de uso y cómo se combina con la RC
    - **Cadenitas o joyas:** correrlas o pegar el parche lejos, sin que lo toquen.
    - **Corpiño:** acomodarlo lo justo para pegar los parches sobre la piel, sin sacarlo del todo si no molesta.
    - **Chico menor de 8 años:** usar parches pediátricos si hay; si no, los de adulto. El DEA es seguro en chicos y embarazadas en paro.
-3. **Simulacros (45 min).** Cada equipo reparte roles: **comprime**, **busca y trae el DEA** (que está escondido en otro lugar del salón, como en la vida real), **llama al 107** y **coordina** (da las órdenes y cuida que nadie toque durante el análisis). El instructor lee la escena («en la cancha de fútbol, un señor cae al piso») y cronometra. Después de cada simulacro se cuenta cuánto tiempo pasó **sin compresiones** y se rotan los roles.
+3. **Simulacros (45 min).** Cada equipo reparte roles: **comprime**, **busca y trae el DEA** (que está escondido en otro lugar del salón, como en la vida real), **llama al 107** y **coordina** (da las órdenes y cuida que nadie toque durante el análisis). El instructor lee la escena ("en la cancha de fútbol, un señor cae al piso") y cronometra. Después de cada simulacro se cuenta cuánto tiempo pasó **sin compresiones** y se rotan los roles.
 
 ## Cierre
 - ¿Qué fue lo más difícil: encontrar el DEA, pegar los parches o coordinar?
 - ¿Cuántos segundos se perdieron sin compresiones? ¿Cómo los acortamos?
 - ¿Por qué nadie tiene que tocar a la persona mientras el DEA analiza o descarga?
-- ¿Sabemos dónde está el DEA más cercano a nuestro local? (Se puede seguir con **[«Cazadores de DEA»](/activities/cazadores-de-dea/)**).
+- ¿Sabemos dónde está el DEA más cercano a nuestro local? (Se puede seguir con **["Cazadores de DEA"](/activities/cazadores-de-dea/)**).
 
 ## Seguridad
 - Los DEA de entrenamiento **no dan descargas**. Nunca se practica con un DEA real ni se pegan parches a una persona.
@@ -198,7 +198,7 @@ El grupo conoce el DEA, aprende la secuencia de uso y cómo se combina con la RC
 - Las compresiones, siempre sobre el maniquí.
 
 ## Notas para el educador
-- La Ley 27.159 obliga a muchos espacios públicos y privados de acceso público a tener DEA y personal capacitado («espacios cardioprotegidos»).
+- La Ley 27.159 obliga a muchos espacios públicos y privados de acceso público a tener DEA y personal capacitado ("espacios cardioprotegidos").
 - Cada modelo de DEA es un poco distinto, pero todos hablan y tienen el dibujo de los parches: lo importante es encenderlo y hacerle caso.
 - En los simulacros, felicitá a los equipos que se animaron rápido aunque se equivoquen en algo: en la vida real, la demora es el peor error.
 

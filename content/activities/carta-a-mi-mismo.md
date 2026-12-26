@@ -9,9 +9,9 @@ summary: "Una carta con metas personales que llega por correo meses después, pa
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Carta a mí mismo», área Carácter, p. 75. Idea original: Valeria Negro (Argentina) y Héctor O. Carrer, Oficina Scout Interamericana"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Carta a mí mismo\", área Carácter, p. 75. Idea original: Valeria Negro (Argentina) y Héctor O. Carrer, Oficina Scout Interamericana"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "critica"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -145,7 +145,7 @@ Después de una dinámica para pensar en las virtudes y defectos de cada uno, ca
 8. **Desde los tres meses**, cuando lo crean conveniente (porque ven avances o porque no los ven), mandan cada carta por correo, sin aviso, de a poco, para que en cada reunión haya algunos con carta para comentar. Pueden sumar una nota personal.
 
 ## Cierre
-**«¿Llegó carta?»** En las reuniones siguientes, quienes la recibieron comparten su contenido y evaluación con la Comunidad: no más de tres por reunión, para que todos tengan su tiempo. ¿Reconoce sus logros?, ¿acepta si avanzó poco?, ¿se conoce mejor que antes?, ¿se mide con la misma vara que usa para los demás? Al final, una charla informal para evaluar la actividad.
+**"¿Llegó carta?"** En las reuniones siguientes, quienes la recibieron comparten su contenido y evaluación con la Comunidad: no más de tres por reunión, para que todos tengan su tiempo. ¿Reconoce sus logros?, ¿acepta si avanzó poco?, ¿se conoce mejor que antes?, ¿se mide con la misma vara que usa para los demás? Al final, una charla informal para evaluar la actividad.
 
 ## Notas para el educador
 - Lo que se comparte de la carta lo decide cada joven: nadie está obligado a leerla en voz alta.
@@ -153,11 +153,11 @@ Después de una dinámica para pensar en las virtudes y defectos de cada uno, ca
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Carta a mí mismo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Carta a mí mismo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Carta a mí mismo» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Carta a mí mismo" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CARTA A MÍ MISMO**
 

@@ -84,7 +84,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/29558"
   image: ""
-  note: "«Boy Scouts Handbook» se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Boy Scouts Handbook\" se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -151,38 +151,38 @@ Un código de señales para que el dirigente y los guías de patrulla puedan dar
 
 ## Desarrollo
 **Señales de silbato**
-1. Un toque largo: «Silencio», «Atención», «Esperen mi próxima señal».
-2. Dos toques cortos: «Todo bien».
-3. Varios toques largos y lentos: «Salgan», «Aléjense», «Avancen», «Despliéguense», «Dispérsense».
-4. Varios toques cortos y fuertes: «Reúnanse», «Acérquense», «Fórmense», y también «Peligro» o «Alarma».
-5. Tres toques cortos y uno largo, del jefe de tropa: «Guías de patrulla, vengan acá».
+1. Un toque largo: "Silencio", "Atención", "Esperen mi próxima señal".
+2. Dos toques cortos: "Todo bien".
+3. Varios toques largos y lentos: "Salgan", "Aléjense", "Avancen", "Despliéguense", "Dispérsense".
+4. Varios toques cortos y fuertes: "Reúnanse", "Acérquense", "Fórmense", y también "Peligro" o "Alarma".
+5. Tres toques cortos y uno largo, del jefe de tropa: "Guías de patrulla, vengan acá".
 
 Cualquier señal de silbato se obedece al instante y a la carrera, sin importar qué se esté haciendo.
 
 **Señales con la mano o el banderín** (los guías pueden hacerlas con el banderín de patrulla)
-- Mano o banderín moviéndose de lado a lado delante de la cara: «No», «No importa», «Como estaban».
-- Brazo en alto, bien estirado, moviéndolo como si empujara hacia adelante: «Despliéguense», «Vayan más lejos».
-- Brazo en alto, moviéndolo rápido de lado a lado: «Acérquense», «Reúnanse», «Peligro», «Hay animales en el camino».
-- Mano o banderín apuntando hacia un lado: «Vayan para allá».
-- Puño cerrado o banderín subiendo y bajando rápido: «Apúrense», «Corran». Si a la vez se hace el gesto de llamar o de empujar, se entiende «apúrense para acá» o «para allá».
-- Mano levantada sobre la cabeza, con la palma hacia adelante: «Alto».
+- Mano o banderín moviéndose de lado a lado delante de la cara: "No", "No importa", "Como estaban".
+- Brazo en alto, bien estirado, moviéndolo como si empujara hacia adelante: "Despliéguense", "Vayan más lejos".
+- Brazo en alto, moviéndolo rápido de lado a lado: "Acérquense", "Reúnanse", "Peligro", "Hay animales en el camino".
+- Mano o banderín apuntando hacia un lado: "Vayan para allá".
+- Puño cerrado o banderín subiendo y bajando rápido: "Apúrense", "Corran". Si a la vez se hace el gesto de llamar o de empujar, se entiende "apúrense para acá" o "para allá".
+- Mano levantada sobre la cabeza, con la palma hacia adelante: "Alto".
 
 Cuando el jefe le grita algo a un scout que está lejos, el scout mantiene la mano levantada a la altura de la cabeza mientras escucha bien. Si no escucha, se queda quieto sin hacer seña, y el jefe repite más fuerte o le hace señas para que se acerque.
 
 **Señales con el bastón** (para el scout que sale a explorar a la vista de su patrulla)
-- Bastón horizontal con las dos manos sobre la cabeza: «Encontré».
-- Lo mismo, subiéndolo y bajándolo despacio: «Encontré, pero está lejos».
-- Lo mismo, subiéndolo y bajándolo rápido: «Encontré, y está cerca».
-- Bastón vertical sobre la cabeza: «Nada a la vista».
+- Bastón horizontal con las dos manos sobre la cabeza: "Encontré".
+- Lo mismo, subiéndolo y bajándolo despacio: "Encontré, pero está lejos".
+- Lo mismo, subiéndolo y bajándolo rápido: "Encontré, y está cerca".
+- Bastón vertical sobre la cabeza: "Nada a la vista".
 
 ## Cierre
 - ¿Qué señal les resultó más útil?
 - ¿Por qué es mejor un silbato que gritar?
 - ¿En qué situaciones puede ser importante que todos reaccionen enseguida al silbato?
 
-> **Nota para el educador:** el original incluye «ganado en la vía» como uno de los significados de reunirse. Se adapta a cualquier peligro.
+> **Nota para el educador:** el original incluye "ganado en la vía" como uno de los significados de reunirse. Se adapta a cualquier peligro.
 
-> **Nota de seguridad:** acuerden también la señal de auxilio que se usa en montaña (tres silbatos cortos repetidos), distinta de las señales del juego. Ver «Si Te Perdés en el Monte».
+> **Nota de seguridad:** acuerden también la señal de auxilio que se usa en montaña (tres silbatos cortos repetidos), distinta de las señales del juego. Ver "Si Te Perdés en el Monte".
 
 ## Texto original completo de la actividad
 

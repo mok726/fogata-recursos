@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,7 +138,7 @@ rama_rovers:
 Un juego de persecución en ronda en el que todos ayudan a la liebre a escaparse de los perros.
 
 ## Desarrollo
-1. Los jugadores forman una ronda tomados de las manos. Un jugador, la «liebre», se pone adentro de la ronda. Otros dos, los «perros», se ponen afuera.
+1. Los jugadores forman una ronda tomados de las manos. Un jugador, la "liebre", se pone adentro de la ronda. Otros dos, los "perros", se ponen afuera.
 2. A la señal, los perros tratan de atrapar a la liebre, es decir, de tocarla.
 3. Los de la ronda están del lado de la liebre: la dejan entrar y salir cuando quiere, levantando los brazos para que pase por debajo.
 4. En cambio, a los perros les cierran el paso o se lo hacen difícil: bajan los brazos, se juntan, se mueven para taparlos, siempre sin soltarse las manos.
@@ -157,7 +157,7 @@ Un juego de persecución en ronda en el que todos ayudan a la liebre a escaparse
 Players in circle join hands, “hare” inside, two “hounds,” outside. Hounds try to catch hare, players in circle let hare in or out at will, but prevent or hinder the hounds to best aid the hare.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 20, «Catch the Hare». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 20, "Catch the Hare". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -178,7 +178,7 @@ Creá un póster del cuerpo humano etiquetando qué alimentos son buenos para ca
 ## Cierre
 - ¿Qué alimentos son buenos para cada parte del cuerpo?
 - ¿Cómo podés asegurarte de obtener los nutrientes que necesitás?
-- ¿Qué compromiso adquieres para cuidar tu cuerpo?
+- ¿Qué compromiso asumís para cuidar tu cuerpo?
 
 ---
 ## Texto original completo de la actividad

@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -136,7 +136,7 @@ rama_rovers:
 # ¿Tiene Sentido?
 
 ## Preparación
-1. Prepará unas 20 frases, ordenadas primero y después mezcladas. Que haya verdaderas («la flor de lis es el símbolo scout»), falsas («el sol sale por el oeste») y algunas que nadie puede saber («en Marte hay vida»).
+1. Prepará unas 20 frases, ordenadas primero y después mezcladas. Que haya verdaderas ("la flor de lis es el símbolo scout"), falsas ("el sol sale por el oeste") y algunas que nadie puede saber ("en Marte hay vida").
 
 ## Resumen
 Un juego de pensar rápido con frases desordenadas.
@@ -145,17 +145,17 @@ Un juego de pensar rápido con frases desordenadas.
 1. El que dirige lee una frase con las palabras mezcladas.
 2. Los jugadores tienen que ordenarla en la cabeza y decir rápido si lo que dice la frase es verdadero, falso o no se sabe.
 3. Ejemplos:
-   - «El mar del agua es salada» → «El agua del mar es salada»: verdadero.
-   - «Lobatos los ladran manada en la» → «Los lobatos ladran en la manada»: falso (los lobatos aúllan el Gran Aullido, pero no ladran).
-   - «Vida en Marte hay» → «Hay vida en Marte»: no se sabe.
+   - "El mar del agua es salada" → "El agua del mar es salada": verdadero.
+   - "Lobatos los ladran manada en la" → "Los lobatos ladran en la manada": falso (los lobatos aúllan el Gran Aullido, pero no ladran).
+   - "Vida en Marte hay" → "Hay vida en Marte": no se sabe.
 
 **Cómo se gana:** cada respuesta correcta vale un punto.
 
 ## Cierre
-- ¿Qué frases eran de «no se sabe»? ¿Qué diferencia hay entre «no lo sé» y «nadie lo sabe»?
+- ¿Qué frases eran de "no se sabe"? ¿Qué diferencia hay entre "no lo sé" y "nadie lo sabe"?
 
 ## Notas para el educador
-- La tercera opción («no se sabe») da para una buena charla sobre lo que sabemos, lo que creemos y lo que todavía no se descubrió.
+- La tercera opción ("no se sabe") da para una buena charla sobre lo que sabemos, lo que creemos y lo que todavía no se descubrió.
 
 
 ## Texto original completo de la actividad
@@ -167,7 +167,7 @@ Un juego de pensar rápido con frases desordenadas.
 Leader reads out a sentence with the words jumbled out of order, and players must say quickly if the sense of corrected sentence is true or false. E.g. The sea in the water is salt.” (True.) The Scout badge King's is a Woodman.” (False.) Animal there is Mars in life.” (Unknown.) etc. etc.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 98, «Sense?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 98, "Sense?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

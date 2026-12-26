@@ -8,7 +8,7 @@ summary: "Bailar danzas de distintos países y descubrir su origen."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Just dance the world» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Just dance the world\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/bailando-el-mundo.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/908-just_dance_the_world"
-    caption: "Ficha original: «Just dance the world» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Just dance the world\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -73,7 +73,7 @@ link:
     caption: "Coreografía: danza de pueblos originarios de América del Norte"
     icon: "youtube"
   - url: "https://www.youtube.com/watch?v=2c7Uv8JAyjE"
-    caption: "Coreografía: danza «española» y latinoamericana"
+    caption: "Coreografía: danza \"española\" y latinoamericana"
     icon: "youtube"
   - url: "https://www.youtube.com/watch?v=tLBUnhAjaOA"
     caption: "Danza real: kazachok"
@@ -103,7 +103,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -163,12 +163,12 @@ Descubrir que hay otras culturas y otras formas de vivir en la Tierra a través 
 - Conocer el origen y la historia de algunas danzas del mundo.
 
 ## Desarrollo
-1. **¡A bailar! (40 min).** Elegí qué orígenes geográficos querés trabajar y armá una sesión de baile en la que se diviertan, se muevan y se rían. Les Scouts propone coreografías del videojuego «Just Dance» (los enlaces están en la ficha): danza rusa, de África occidental, oriental, country, de pueblos originarios de América del Norte y «española» y latinoamericana. Podés buscar otras que te gusten más. Proyectá las coreografías sobre una pared o una sábana blanca y que todos se ubiquen frente al proyector, ¡listos para bailar!
+1. **¡A bailar! (40 min).** Elegí qué orígenes geográficos querés trabajar y armá una sesión de baile en la que se diviertan, se muevan y se rían. Les Scouts propone coreografías del videojuego "Just Dance" (los enlaces están en la ficha): danza rusa, de África occidental, oriental, country, de pueblos originarios de América del Norte y "española" y latinoamericana. Podés buscar otras que te gusten más. Proyectá las coreografías sobre una pared o una sábana blanca y que todos se ubiquen frente al proyector, ¡listos para bailar!
 2. **Una diversidad de países (20 min).** Sentados frente al proyector, miran el globo terráqueo (o un mapa proyectado) y ubican los países y continentes de las danzas que bailaron. Corregí con ellos las respuestas y mostrales un pedacito de cada danza real, contando brevemente su origen e historia:
-   - **El kazachok, la danza rusa de los cosacos:** es una danza del folclore de los cosacos, un pueblo de Rusia y Ucrania. Se distingue por su rapidez y sus acrobacias. Se bailaba en los espectáculos de «Vertep», un teatro de títeres ucraniano que daba lugar a celebraciones, sobre todo a orillas del río Dniéper. En el siglo XX, las presentaciones de los Coros del Ejército Rojo la hicieron famosa en todo el mundo.
+   - **El kazachok, la danza rusa de los cosacos:** es una danza del folclore de los cosacos, un pueblo de Rusia y Ucrania. Se distingue por su rapidez y sus acrobacias. Se bailaba en los espectáculos de "Vertep", un teatro de títeres ucraniano que daba lugar a celebraciones, sobre todo a orillas del río Dniéper. En el siglo XX, las presentaciones de los Coros del Ejército Rojo la hicieron famosa en todo el mundo.
    - **Danza africana:** hay muchas danzas africanas, según los países del continente. La del video es una danza tradicional congoleña. Las bailan hombres, mujeres y también chicos al ritmo del djembé; tradicionalmente, en casamientos, fiestas, etc.
-   - **Danza oriental:** es de origen egipcio y se desarrolló en el Magreb y en Medio Oriente, con muchos estilos. A veces, de forma incorrecta, se la llama «danza del vientre». Admirada y criticada a la vez hoy en Egipto, se difundió mucho en Occidente, donde tiene millones de seguidores y las nuevas generaciones la presentan en teatros.
-   - **Country:** es una danza inglesa del siglo XVII que después llegó a Estados Unidos. Tras trabajos agotadores, la mejor forma que tenían los vaqueros de descargarse era sumarse a grupos de baile en ambientes alegres. Se la considera «western» porque se bailaba sobre todo en ranchos, en el campo y hasta en los salones. Al principio eran movimientos improvisados; hoy tiene figuras mucho más precisas.
+   - **Danza oriental:** es de origen egipcio y se desarrolló en el Magreb y en Medio Oriente, con muchos estilos. A veces, de forma incorrecta, se la llama "danza del vientre". Admirada y criticada a la vez hoy en Egipto, se difundió mucho en Occidente, donde tiene millones de seguidores y las nuevas generaciones la presentan en teatros.
+   - **Country:** es una danza inglesa del siglo XVII que después llegó a Estados Unidos. Tras trabajos agotadores, la mejor forma que tenían los vaqueros de descargarse era sumarse a grupos de baile en ambientes alegres. Se la considera "western" porque se bailaba sobre todo en ranchos, en el campo y hasta en los salones. Al principio eran movimientos improvisados; hoy tiene figuras mucho más precisas.
    - **Danzas de pueblos originarios de América del Norte:** los pueblos originarios de América son quienes la habitaban antes de la colonización europea, y sus descendientes. Sus danzas tradicionales se practicaban antes de la llegada de los europeos; por ejemplo, cuando los guerreros volvían a sus pueblos y contaban bailando la historia de sus combates, o cuando los cazadores imitaban la persecución de la presa después de una buena caza.
    - **Flamenco:** es lo más típico de la cultura española, sobre todo de Andalucía. Con la música flamenca se desarrolló la danza, reconocida como danza estructurada en el siglo XVIII. Tras siglos de mezcla cultural, lo que empezó en cuevas como forma de expresión de los gitanos y otras culturas oprimidas se volvió el flamenco espectacular que hoy se conoce en todo el mundo.
 
@@ -176,16 +176,16 @@ Descubrir que hay otras culturas y otras formas de vivir en la Tierra a través 
 Cada uno piensa una palabra que refleje la actividad que vivió. Cuando todos la tienen, marcá el ritmo de la ronda con un djembé u otro instrumento (o golpeando las manos sobre los muslos) y cada uno dice su palabra.
 
 ## Notas para el educador
-- **La máxima:** la versión original empieza con la máxima de Chil, «Vos y yo somos de la misma sangre». Si su Manada usa otras máximas, usen la que corresponda.
+- **La máxima:** la versión original empieza con la máxima de Chil, "Vos y yo somos de la misma sangre". Si su Manada usa otras máximas, usen la que corresponda.
 - **Estereotipos:** las coreografías de videojuego simplifican mucho las danzas reales (y algunas, como la de pueblos originarios, pueden reforzar estereotipos). Por eso es importante el paso 2: mostrar las danzas reales y contar su origen. Pueden sumar danzas de su país (en Argentina, por ejemplo, la chacarera, el carnavalito o el malambo) o de las colectividades de su barrio.
 - **Para ir más lejos:** invitá a madres, padres o amigos de otras culturas a animar la actividad. Si no tienen proyector, hagan la versión de Castores, [Bocaditos del Mundo](/activities/bocaditos-del-mundo/).
 - **Enlaces:** los videos son los que propone la ficha original (consultada en 2026); alguno puede haber dejado de estar disponible.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Just dance the world»
+### Louveteaux: "Just dance the world"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/908-just_dance_the_world>
 
@@ -193,7 +193,7 @@ Découvrir qu’il existe d’autres cultures, d’autres manières de vivre sur
 
 - Maitre-mot de Chil
 
-« Nous sommes du même sang toi et moi »
+"Nous sommes du même sang toi et moi"
 
 Étape 1 : Just dance ! (40 min)
 
@@ -206,7 +206,7 @@ Organise alors toute une session de danses où les participants vont s’amuser,
 - Danse orientale : https://www.youtube.com/watch?v=MuXLpj9idng
 - Danse cowboy : https://www.youtube.com/watch?v=MWwu93MnCdI
 - Danse indienne (indiens d’Amérique) : https://www.youtube.com/watch?v=BGZmiRSJnzY
-- Danse « espagnole » et d’Amérique latine : https://www.youtube.com/watch?v=2c7Uv8JAyjE
+- Danse "espagnole" et d’Amérique latine : https://www.youtube.com/watch?v=2c7Uv8JAyjE
 
 Projette les chorégraphies des danses sur un mur blanc ou un drap blanc. Ensuite, les participants se placent tous face au projecteur, prêts à danser !
 
@@ -221,7 +221,7 @@ Utilise une Mappemonde si tu en possèdes une, ou projette une carte via le proj
 
 Danse russe : https://www.youtube.com/watch?v=tLBUnhAjaOA
 
-Le kazatchok, la danse russe des cozaques : Le kazatchok est une danse issue du folklore des Cosaques, un peuple de Russie et d’Ukraine. Cette danse se distingue par sa rapidité et son caractère acrobatique. Le kazatchok était dansé à l’occasion des spectacles de « Vertep », un théâtre de poupées ukrainien donnant lieu à des célébrations, notamment sur les bords du fleuve Dniepr. Au 20ème siècle, les représentations des Chœurs de l’Armée rouge ont contribué à rendre cette danse célèbre dans le monde entier.
+Le kazatchok, la danse russe des cozaques : Le kazatchok est une danse issue du folklore des Cosaques, un peuple de Russie et d’Ukraine. Cette danse se distingue par sa rapidité et son caractère acrobatique. Le kazatchok était dansé à l’occasion des spectacles de " Vertep ", un théâtre de poupées ukrainien donnant lieu à des célébrations, notamment sur les bords du fleuve Dniepr. Au 20ème siècle, les représentations des Chœurs de l’Armée rouge ont contribué à rendre cette danse célèbre dans le monde entier.
 
 Danse africaine : https://www.youtube.com/watch?v=AdbrXXk31Fk
 
@@ -229,7 +229,7 @@ Il y a plusieurs sortes de danses africaines selon les pays du continent Africai
 
 Danse orientale : https://www.youtube.com/watch?v=aP3AWgoE3GI
 
-La danse orientale est une danse d'origine égyptienne, développée au Maghreb et au Proche-Orient, qui comprend de nombreux styles. De façon abusive, on parle parfois de « danse du ventre » dans le langage populaire. À la fois admirée et détestée en Égypte de nos jours, elle s'est davantage répandue en Occident où elle compte désormais des millions d'adeptes. En Occident, les jeunes générations présentent cet art dans les théâtres.
+La danse orientale est une danse d'origine égyptienne, développée au Maghreb et au Proche-Orient, qui comprend de nombreux styles. De façon abusive, on parle parfois de "danse du ventre" dans le langage populaire. À la fois admirée et détestée en Égypte de nos jours, elle s'est davantage répandue en Occident où elle compte désormais des millions d'adeptes. En Occident, les jeunes générations présentent cet art dans les théâtres.
 
 Danse cowboy (country) : https://www.youtube.com/watch?v=lTLZD1ZM_i4
 
@@ -249,11 +249,11 @@ La flamenco est connu comme l'aspect le plus typique de la culture espagnole, no
 Pour aller plus loin…
 
 - Propose à un/des parent(s) ou un/des ami(s) de culture(s) différente(s) d’animer cet atelier avec toi.
-- Une autre manière de faire découvrir et appréhender les richesses de notre monde, c’est par la cuisine ! Va lire la fiche Baladins n°7 : « Apéros du monde ».
+- Une autre manière de faire découvrir et appréhender les richesses de notre monde, c’est par la cuisine ! Va lire la fiche Baladins n°7 : "Apéros du monde".
 
 Alternative
 
-Si ton unité ne dispose pas de projecteur, utilise la fiche Baladins n°7 : « Apéros du monde ».
+Si ton unité ne dispose pas de projecteur, utilise la fiche Baladins n°7 : "Apéros du monde".
 
 - Matériel
 - Un baffle

@@ -68,7 +68,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «First aid kit Kim’s game» (The Scout Association)"
+  - title: "Idea de base: \"First aid kit Kim’s game\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/first-aid-kit-kim-s-game/"
   - title: "Ministerio de Salud de la Nación: Botiquín de primeros auxilios"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/botiquin"
@@ -166,7 +166,7 @@ Antes de un campamento o una salida, cada equipo piensa qué le podría pasar y 
 ## Cierre
 - ¿Qué fue lo más difícil de elegir?
 - ¿Quién se encarga del botiquín en nuestras salidas? ¿Cada cuánto se revisa?
-- «Mejor tenerlo y no necesitarlo que necesitarlo y no tenerlo».
+- "Mejor tenerlo y no necesitarlo que necesitarlo y no tenerlo".
 
 ## Notas para el educador
 - Un botiquín sirve si alguien sabe usarlo: esta actividad es una buena entrada a otras de primeros auxilios.

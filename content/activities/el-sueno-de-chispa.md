@@ -2,7 +2,7 @@
 # ========== METADATOS OBLIGATORIOS ==========
 title: "El Sueño de Chispa"
 duration: "1 hora 30 minutos"
-duration_detail: "Cuento y preguntas: 25 minutos. «Alimentamos a Chispa»: 2 semanas con 20 minutos al día. Teatro: a largo plazo, para una fiesta de fin de año"
+duration_detail: "Cuento y preguntas: 25 minutos. \"Alimentamos a Chispa\": 2 semanas con 20 minutos al día. Teatro: a largo plazo, para una fiesta de fin de año"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-sueno-de-chispa/"
 description: "Un cuento sobre un girasol solidario que cuida a una oca herida y ve cumplido su sueño de viajar, con juegos de alimentación y una obra de teatro."
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El sueño de Chispa"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El sueño de Chispa» (en el material original)"
+  - "El cuento \"El sueño de Chispa\" (en el material original)"
   - "Cuencos o recipientes para armar nidos"
   - "Papel de seda de cuatro colores (rojo, verde, azul y amarillo)"
   - "Frases de la obra de teatro y materiales para disfraces y decorado"
@@ -152,10 +152,10 @@ rama_rovers:
 # El Sueño de Chispa
 
 ## Resumen
-Chispa es un girasol que sueña con viajar pero no puede moverse de la tierra. Cuando una oca llamada Fito se lastima el ala, Chispa la cuida todo el verano. Para agradecerle, Fito se lleva sus semillas y las siembra en cada lugar que recorre: así Chispa viaja. Después se alimenta a los «nidos» de la sala con bolitas de colores y se prepara una obra de teatro.
+Chispa es un girasol que sueña con viajar pero no puede moverse de la tierra. Cuando una oca llamada Fito se lastima el ala, Chispa la cuida todo el verano. Para agradecerle, Fito se lleva sus semillas y las siembra en cada lugar que recorre: así Chispa viaja. Después se alimenta a los "nidos" de la sala con bolitas de colores y se prepara una obra de teatro.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«El Sueño de Chispa»](../../material/cuento-el-sueno-de-chispa/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["El Sueño de Chispa"](../../material/cuento-el-sueno-de-chispa/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Lectura del cuento
 1. Leé el cuento comentando cada aspecto que aparece.
@@ -165,7 +165,7 @@ Chispa es un girasol que sueña con viajar pero no puede moverse de la tierra. C
 ### Alimentamos a Chispa
 Para el último año de jardín de infantes en adelante. 
 1. Dividí al grupo en cuatro equipos. Cada uno hace al menos 40 bolitas de papel de seda de un solo color: son el alimento de las ocas.
-2. Explicá: «Somos girasoles y llegan muchas ocas a las que hay que alimentar. Durante dos semanas, la clase pone cada día dos bolitas de cada color en los nidos».
+2. Explicá: "Somos girasoles y llegan muchas ocas a las que hay que alimentar. Durante dos semanas, la clase pone cada día dos bolitas de cada color en los nidos".
 3. Como cada equipo tiene un solo color, tienen que intercambiar bolitas con otros equipos. Preguntales qué se les ocurre y dejá que encuentren la forma. Mediá solo si hace falta, y mirá en qué condiciones se hace el intercambio.
 4. Reflexionen en ronda: ¿conseguimos todos los colores? ¿Colaboramos entre equipos? ¿Es importante ayudarse? Podés vincular los colores con una alimentación equilibrada (carnes, pescados, verduras, frutas) y hablar de comer de todo.
 5. Durante dos semanas, cada día entre 2 y 4 protagonistas llevan las bolitas al nido al empezar la jornada y las devuelven al final. Todos deberían ser responsables un par de veces.
@@ -174,14 +174,14 @@ Para el último año de jardín de infantes en adelante.
 ### Podemos ser Chispa
 1. Reproducí o adaptá la obra de teatro del material original: repartí las frases para que todos digan al menos una (azul para Chispa, verde para Fito) y vos hacés de narrador.
 2. Ensayen cada día el tiempo que haga falta y preparen el decorado (por ejemplo, un campo de girasoles) y los disfraces.
-3. Presenten la obra en la primera ocasión que haya, como una fiesta de fin de año. Cierren todos juntos con la frase: «Aunque Chispa era un girasol cumplió su sueño y viajó… porque supo escuchar, ser ella misma y ayudar».
+3. Presenten la obra en la primera ocasión que haya, como una fiesta de fin de año. Cierren todos juntos con la frase: "Aunque Chispa era un girasol cumplió su sueño y viajó… porque supo escuchar, ser ella misma y ayudar".
 
 ## Cierre
 - ¿Qué hizo Chispa por los demás? ¿Esperaba algo a cambio?
 - ¿Qué aprendimos de ayudar y de ser agradecidos?
 
 ## Notas para el educador
-- La obra trabaja los valores del cuento: sencillez, gratuidad, generosidad, solidaridad y ayuda a los demás. «Alimentamos a Chispa» está pensada para los más grandes del grupo; con los más chicos se puede hacer solo la lectura.
+- La obra trabaja los valores del cuento: sencillez, gratuidad, generosidad, solidaridad y ayuda a los demás. "Alimentamos a Chispa" está pensada para los más grandes del grupo; con los más chicos se puede hacer solo la lectura.
 
 
 ## Texto original completo de la actividad
@@ -363,6 +363,6 @@ NARRADOR/A: Aunque Chispa era un girasol cumplió su sueño y viajó…
 TODOS/AS: … porque supo escuchar, ser ella misma y ayudar.
 
 ---
-**Fuente:** *El sueño de Chispa*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El sueño de Chispa*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

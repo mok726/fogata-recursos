@@ -8,9 +8,9 @@ summary: "Carreras de postas para juntar láminas y armar comidas saludables."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Set de actividades Prosperidad y Vida Sana» (2024), actividad «Arma tu canasta saludable»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Set de actividades Prosperidad y Vida Sana\" (2024), actividad \"Arma tu canasta saludable\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Set de actividades Prosperidad y Vida Sana» (2024)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Set de actividades Prosperidad y Vida Sana\" (2024)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -74,7 +74,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "El set no trae licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "El set no trae licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -137,7 +137,7 @@ Una carrera de postas para aprender a elegir: los equipos buscan láminas de ali
 
 ## Preparación
 - Prepará un set de láminas por equipo: alimentos saludables y no saludables (los distractores). Si las plastificás o forrás con cinta, sirven para otras veces.
-- Armá un circuito de no más de 4 postas, por ejemplo: un «piedra, papel o tijera» para pasar, una mini gymkhana con sogas, bloques, sillas y pañuelos, o conos para hacer zigzag.
+- Armá un circuito de no más de 4 postas, por ejemplo: un "piedra, papel o tijera" para pasar, una mini gymkhana con sogas, bloques, sillas y pañuelos, o conos para hacer zigzag.
 - Distribuí las láminas en lugares estratégicos del circuito.
 
 ## Desarrollo
@@ -156,17 +156,17 @@ Conversen y propongan cambios en la alimentación que tienen hoy: ¿cómo cambia
 - Estate atento: puede haber chicos con problemas de salud o con trastornos de la alimentación. Hablá de alimentos, nunca de cuerpos ni de peso.
 
 ## Notas para el educador
-- Es una de las actividades del set «Mes de la Prosperidad y Vida Sana» 2024 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa «Contrapeso» de AGSCh; en Fogata no otorga ninguna insignia.
-- En Chile, los alimentos procesados llevan «sellos negros» por exceso de calorías, azúcar, grasas o sodio. En la Argentina existe algo equivalente: los octógonos negros de la Ley 27.642 de Promoción de la Alimentación Saludable («etiquetado frontal»).
+- Es una de las actividades del set "Mes de la Prosperidad y Vida Sana" 2024 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa "Contrapeso" de AGSCh; en Fogata no otorga ninguna insignia.
+- En Chile, los alimentos procesados llevan "sellos negros" por exceso de calorías, azúcar, grasas o sodio. En la Argentina existe algo equivalente: los octógonos negros de la Ley 27.642 de Promoción de la Alimentación Saludable ("etiquetado frontal").
 - El tiempo es flexible y la canasta puede ser otra: un menú de campamento, una cena, un refrigerio para una fiesta.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2024). *Set de actividades Prosperidad y Vida Sana*. «Arma tu canasta saludable». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2024). *Set de actividades Prosperidad y Vida Sana*. "Arma tu canasta saludable". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Arma tu canasta saludable» de *Set de actividades Prosperidad y Vida Sana* (AGSCh, 2024), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Arma tu canasta saludable" de *Set de actividades Prosperidad y Vida Sana* (AGSCh, 2024), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 Arma tu canasta saludable TIEMPO: 45 minutos HABILIDADES:
 organización.

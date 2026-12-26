@@ -9,7 +9,7 @@ summary: "Construir tu refugio y defenderlo de noche."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -68,7 +68,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -81,7 +81,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -148,7 +148,7 @@ Cada equipo construye a escondidas un refugio de ramas secas; después, de noche
 1. Formen equipos (más de dos y en número impar). Acuerden la zona de juego y cuánto dura.
 2. Cada equipo construye, dentro de la zona y escondido, un **refugio rústico** sobre el suelo, solo con ramas secas, donde entren más de dos personas sentadas.
 3. Mientras construyen, cada equipo puede mandar **un observador** a espiar las posiciones enemigas. Si lo descubren, queda fuera de juego y el equipo no puede mandar otro.
-4. El juez revisa cada refugio terminado. Cuando todos terminaron, o pasado el tiempo acordado, se da la señal de «Falta tanto para que empiece el juego…».
+4. El juez revisa cada refugio terminado. Cuando todos terminaron, o pasado el tiempo acordado, se da la señal de "Falta tanto para que empiece el juego…".
 5. Empieza el juego: hay que destruir los refugios enemigos y lograr que el propio quede en pie. Se acuerda un sistema de vidas muy preciso y cómo se pueden defender los refugios.
 6. Gana el equipo que mantiene mejor construido su refugio al terminar el juego.
 
@@ -158,15 +158,15 @@ Cada equipo construye a escondidas un refugio de ramas secas; después, de noche
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - Usen solo ramas caídas y secas. Al terminar, desarmen los refugios y desparramen las ramas para dejar el lugar como estaba.
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -185,6 +185,6 @@ Iniciado ya el juego, comienzan las hostilidades. Se trata de destruir los refug
 Ganará el juego aquel equipo que logre mantener mejor construido su refugio al finalizar el tiempo de juego.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Ataque a los Refugios». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Ataque a los Refugios". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

@@ -3,12 +3,12 @@ title: "Hacer o Romper la Paz"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/hacer-o-romper-la-paz/"
-description: "Juego de persecución: los «constructores de paz» tratan de formar rondas tomados de la mano antes de que los «rompedores de paz» las corten. Después, charla sobre qué hace y qué rompe la paz en la vida real."
+description: "Juego de persecución: los \"constructores de paz\" tratan de formar rondas tomados de la mano antes de que los \"rompedores de paz\" las corten. Después, charla sobre qué hace y qué rompe la paz en la vida real."
 summary: "Un juego de rondas y cortes para pensar qué construye y qué rompe la paz."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Make Or Break»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Make Or Break\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -61,7 +61,7 @@ references:
   - title: "Make Or Break"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -121,7 +121,7 @@ rama_rovers:
 # Hacer o Romper la Paz
 
 ## Resumen
-Un juego de corridas en el que la mayoría trata de formar rondas tomados de la mano y unos pocos tratan de impedirlo. Sirve para pensar qué acciones construyen la paz y cuáles la rompen. Es una actividad de la etapa «Firmes».
+Un juego de corridas en el que la mayoría trata de formar rondas tomados de la mano y unos pocos tratan de impedirlo. Sirve para pensar qué acciones construyen la paz y cuáles la rompen. Es una actividad de la etapa "Firmes".
 
 ## Objetivos
 - Reconocer acciones de la vida diaria que construyen paz y acciones que la rompen.
@@ -133,7 +133,7 @@ Un juego de corridas en el que la mayoría trata de formar rondas tomados de la 
 ## Desarrollo
 1. Los rompedores de paz empiezan en el centro, juntos. Los constructores de paz empiezan en los bordes del espacio, separados.
 2. **Los constructores de paz** tienen que formar rondas tomados de la mano. Una ronda cerrada, de tres o más personas tomadas de la mano, ya no puede romperse. Si hay varias rondas, pueden unirse entre sí; pero mientras una ronda no esté cerrada, los rompedores pueden cortarla.
-3. **Los rompedores de paz** tienen que cortar las rondas antes de que se cierren: juntan las manos, las levantan y las bajan entre dos personas que se están dando la mano. Esas dos personas quedan «convencidas» y se pasan al equipo de los rompedores.
+3. **Los rompedores de paz** tienen que cortar las rondas antes de que se cierren: juntan las manos, las levantan y las bajan entre dos personas que se están dando la mano. Esas dos personas quedan "convencidas" y se pasan al equipo de los rompedores.
 4. El juego termina cuando (a) queda un solo constructor o ninguno, (b) todos los constructores formaron una gran ronda o varias rondas chicas, o (c) pasaron diez minutos.
 
 ## Cierre
@@ -144,22 +144,22 @@ Elijan al menos dos preguntas:
 - ¿Qué cosas hacemos en la vida diaria que rompen la paz?
 - ¿Qué cosas hacemos que ayudan a construirla?
 
-**Para leer en voz alta: qué es la paz y qué es construir paz.** «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía.»
+**Para leer en voz alta: qué es la paz y qué es construir paz.** "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía."
 
 ## Seguridad
-- Elegí un terreno sin pozos ni obstáculos. El «corte» se hace bajando las manos con suavidad, sin golpear los brazos de nadie.
+- Elegí un terreno sin pozos ni obstáculos. El "corte" se hace bajando las manos con suavidad, sin golpear los brazos de nadie.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Con grupos chicos, empezá con dos rompedores aunque sean más del 10 %.
 
 ## Texto original completo de la actividad
 
-Actividad «Make Or Break» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Make Or Break" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 MAKE OR BREAK Identify actions that build up or break down peace. BE PREPARED Divide into two teams. 90% of the group will be one team and 10% of the group will be in another team. YOU WILL NEED Space to run around . ACTIVITY STEPS 1. Divide into two teams – 90% of your groups should be peace makers and 10% should be peace breakers. 2. The peace breakers should start in the middle of the space close together and the peace makers should start on the edges of the space far apart. The peace makers: Have to try to form a circle by holding hands. Once a completed circle has been formed, with three or more people all holding hands, it cannot be broken by a peace breaker. If you have multiple circles, you can choose to join together. However, the peace breakers can still break the circle if it is not yet complete. The peace breakers: Have to try and break the circle before it is formed. Can break an incomplete circle by raising their hands together in the air and dropping it between two people holding hands. Those two people are influenced and join the peace breakers. 3. The game ends when; (a) there is one or no peacemakers left, (b) all peacemakers have formed a single circle or many smaller circles (c) after ten minutes of the game. 4. Let’s reflect (choose at least 2 questions) Who do you think won the game? Was it easier to be a peacemaker or a peace breaker in the game? Read the definition on peace and peacebuilding on page eight In real life is it easier to be a peacemaker or a peace breaker? What things do you do in your lives that break peace? What things do you do in your lives that help to make peace?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Make Or Break». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Make Or Break". London: WAGGGS.

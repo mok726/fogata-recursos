@@ -180,7 +180,7 @@ Ayudá a tu familia con la compra eligiendo alimentos frescos, de temporada y so
 ## Cierre
 - ¿Qué alimentos de temporada encontraste?
 - ¿Cómo podés reducir el impacto ambiental de tu compra?
-- ¿Qué compromiso adquieres para comprar de manera más sostenible?
+- ¿Qué compromiso asumís para comprar de manera más sostenible?
 
 ---
 ## Texto original completo de la actividad

@@ -4,7 +4,7 @@ title: "La Fiesta del Compartir"
 duration: "30 a 45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-fiesta-del-compartir/"
-description: "Juegos de palabras con el lema «Buscá tu luz, sos estrella», una caja misteriosa con lapiceras-linterna y la historia de un chico que compartió su paraguas. Para sentirnos afortunados y aprender a compartir."
+description: "Juegos de palabras con el lema \"Buscá tu luz, sos estrella\", una caja misteriosa con lapiceras-linterna y la historia de un chico que compartió su paraguas. Para sentirnos afortunados y aprender a compartir."
 summary: "Lapiceras-linterna y un paraguas compartido para aprender a compartir."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pastoral-la-salle
 
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -92,7 +92,7 @@ attributions:
     role: "autora de las actividades originales"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -149,16 +149,16 @@ rama_rovers:
 Una celebración para sentirnos afortunados por tener nuestras necesidades cubiertas y entender que hay que compartir lo que tenemos con quienes lo necesitan.
 
 ## Preparación
-- Un cartel con el lema **«Buscá tu luz, sos estrella»** y el dibujo de una persona con una estrella en el corazón.
+- Un cartel con el lema **"Buscá tu luz, sos estrella"** y el dibujo de una persona con una estrella en el corazón.
 - Una caja de zapatos con una lapicera-linterna para cada castor.
 
 ## Desarrollo
 1. **Palabras nuevas.** Escriban el lema en el pizarrón. Cada uno arma en una hoja todas las palabras que pueda combinando sus letras. Anótenlas en el pizarrón y mírenlas juntas: combinando letras nacen palabras nuevas, y compartiendo lo que somos y sentimos nacen emociones nuevas que nos enriquecen a todos.
 2. **La caja.** En ronda, escuchen una canción sobre el lema y apaguen las luces. Muestren la caja: ¿qué habrá adentro? Es un regalo para cada uno; que adivinen por el tamaño o el ruido. Son lapiceras especiales: sirven para escribir, dibujar ¡y dan luz!
 3. Repartan una a cada uno, pero que **no la prendan** hasta que el dirigente diga.
-4. **La historia del paraguas.** Una mamá le da un paraguas a su hijo para ir a la escuela porque anunciaron lluvia. Al mediodía, el chico vuelve con el paraguas mojado y la espalda y las zapatillas empapadas... ¿Qué habrá pasado? Escuchen las respuestas. Después, terminen la historia con las palabras del chico: «Vos siempre me dijiste que hay que ayudar y compartir con los demás. A la salida vi que dos amigos no tenían paraguas, así que lo compartí y volvimos los tres juntos».
+4. **La historia del paraguas.** Una mamá le da un paraguas a su hijo para ir a la escuela porque anunciaron lluvia. Al mediodía, el chico vuelve con el paraguas mojado y la espalda y las zapatillas empapadas... ¿Qué habrá pasado? Escuchen las respuestas. Después, terminen la historia con las palabras del chico: "Vos siempre me dijiste que hay que ayudar y compartir con los demás. A la salida vi que dos amigos no tenían paraguas, así que lo compartí y volvimos los tres juntos".
 5. **Charla:** ¿cómo se siente el chico? ¿Y su mamá? Escriban (o dibujen) tres cosas que se pueden compartir y se ven, y tres que se pueden compartir y no se ven. Cuando compartimos, se enciende una luz adentro nuestro.
-6. **La luz.** En silencio y con música tranquila, todos prenden su linterna y apuntan al corazón de la persona del cartel, donde está la estrella. El dirigente guía: «Pensá en alguien a quien te gustaría ayudar... en qué te gustaría que te ayudaran a vos... en un momento en que te sentiste bien... en un momento en que viste que los demás estaban bien».
+6. **La luz.** En silencio y con música tranquila, todos prenden su linterna y apuntan al corazón de la persona del cartel, donde está la estrella. El dirigente guía: "Pensá en alguien a quien te gustaría ayudar... en qué te gustaría que te ayudaran a vos... en un momento en que te sentiste bien... en un momento en que viste que los demás estaban bien".
 7. Prendan las luces. Cada uno le regala su lapicera, que es su luz, al compañero de la derecha, para que la guarde todo el año.
 8. Canten juntos una canción sobre el lema.
 

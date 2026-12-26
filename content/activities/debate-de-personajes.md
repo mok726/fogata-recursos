@@ -9,9 +9,9 @@ summary: "Personajes que vivieron según su fe debaten los problemas de hoy."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Debate de personajes», área Espiritualidad, p. 153. Idea original: Equipo REME Costa Rica y Equipo REME Guatemala"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Debate de personajes\", área Espiritualidad, p. 153. Idea original: Equipo REME Costa Rica y Equipo REME Guatemala"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "dialogo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -144,7 +144,7 @@ Cada miembro de la Comunidad elige a un personaje, histórico o actual, que se d
 2. Durante la semana, cada joven elige un personaje que haya vivido según sus principios religiosos y que tenga un mensaje sobre el tema de su equipo. Para darle un toque de juego, se puede pedir que comparta el nombre de pila o algún rasgo con quien lo elige.
 3. Insistí en investigarlo a fondo, porque en el debate hablará en su nombre, y en traer algo para caracterizarse.
 4. **Segunda reunión.** Por equipos, con el documento y lo investigado, debaten su tema tratando de reflejar el pensamiento de sus personajes. Un dirigente modera y ayuda a ver cómo una opción religiosa se traduce en un estilo de vida y en decisiones concretas.
-5. Cada equipo escribe una «Carta del Grupo de…» a los jóvenes del mundo con el resultado del debate, y la entrega en un acto final de la Comunidad.
+5. Cada equipo escribe una "Carta del Grupo de…" a los jóvenes del mundo con el resultado del debate, y la entrega en un acto final de la Comunidad.
 6. **Tercera reunión.** Debate abierto: en qué se parece y en qué no cada uno a su personaje, y en qué está de acuerdo o no con él sobre el tema. Así se independizan del personaje y lo miran con más distancia.
 
 ## Cierre
@@ -156,11 +156,11 @@ Evalúen la actividad contra sus objetivos. Observá la motivación, la búsqued
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Debate de personajes». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Debate de personajes". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Debate de personajes» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Debate de personajes" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **DEBATE DE PERSONAJES**
 

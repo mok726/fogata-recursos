@@ -4,12 +4,12 @@ title: "Sitiados"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/sitiados/"
-description: "La base está sitiada: los sitiados salen de a uno a buscar un mensaje a una «central telefónica» lejana y tienen que volver con él; cada sitiador sabe a quién perseguir, pero no cuándo sale."
+description: "La base está sitiada: los sitiados salen de a uno a buscar un mensaje a una \"central telefónica\" lejana y tienen que volver con él; cada sitiador sabe a quién perseguir, pero no cuándo sale."
 summary: "Salir de la base sitiada, buscar el mensaje y volver con él."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -30,7 +30,7 @@ momento: "noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Papeles con «Perseguí a…» para cada sitiador"
+  - "Papeles con \"Perseguí a…\" para cada sitiador"
   - "Mensajes para la central"
   - "Una vincha o marca para los que vuelven con mensaje"
   - "Vidas para cada jugador"
@@ -41,7 +41,7 @@ responsible:
 prep_time: "20 minutos"
 participants: "12-40"
 location: "Exterior"
-space_required: "La base de campamento y una «central» a buena distancia"
+space_required: "La base de campamento y una \"central\" a buena distancia"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
 sdgs:
@@ -70,7 +70,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -83,7 +83,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -141,16 +141,16 @@ rama_rovers:
 # Sitiados
 
 ## Resumen
-La base está sitiada: los sitiados salen de a uno a buscar un mensaje a una «central telefónica» lejana y tienen que volver con él; cada sitiador sabe a quién perseguir, pero no cuándo sale.
+La base está sitiada: los sitiados salen de a uno a buscar un mensaje a una "central telefónica" lejana y tienen que volver con él; cada sitiador sabe a quién perseguir, pero no cuándo sale.
 
 ## Preparación
-- Junten el material: papeles con «Perseguí a…» para cada sitiador; mensajes para la central; una vincha o marca para los que vuelven con mensaje; vidas para cada jugador; un colaborador en la central.
+- Junten el material: papeles con "Perseguí a…" para cada sitiador; mensajes para la central; una vincha o marca para los que vuelven con mensaje; vidas para cada jugador; un colaborador en la central.
 
 ## Desarrollo
 1. La base de campamento es un lugar **sitiado**. El grupo se divide en partes iguales: **sitiados** y **sitiadores**.
-2. A los sitiados se les da una tarea: «Tienen que salir de a uno, cruzar las líneas enemigas, ir hasta una "central telefónica" lejana, recoger un mensaje de un aliado todavía más lejano y volver a la base con ese mensaje». Hace falta un colaborador que entregue ese mensaje.
+2. A los sitiados se les da una tarea: "Tienen que salir de a uno, cruzar las líneas enemigas, ir hasta una 'central telefónica' lejana, recoger un mensaje de un aliado todavía más lejano y volver a la base con ese mensaje". Hace falta un colaborador que entregue ese mensaje.
 3. Acá cada conductor tiene mucho lugar para el ingenio: puede inventar tipos, formas y complejidad de los mensajes y cómo se transmiten, buscando que ejerciten la memoria y que se despierte el sentido del humor.
-4. Al empezar, los sitiadores se ubican fuera de la base. Cada uno recibió un papel que dice «Perseguí a Juan…», «Perseguí a Julieta…», etc., que le indica a quién perseguir.
+4. Al empezar, los sitiadores se ubican fuera de la base. Cada uno recibió un papel que dice "Perseguí a Juan…", "Perseguí a Julieta…", etc., que le indica a quién perseguir.
 5. Hay que equilibrar las parejas en tamaño. Ningún sitiador sabe qué sitiado va a salir de la base (se sortea) ni adónde va a ir su presa si la ve salir. Los sitiados tampoco saben quién es su perseguidor.
 6. Cada sitiador solo puede atacar a su sitiado cuando vuelve de la misión. Para eso conviene que los sitiados lleven una marca cuando ya tienen el mensaje (por ejemplo, vuelven con una vincha puesta).
 7. Se puede usar cualquier sistema de vidas, siempre que todos lo hayan entendido. Si atrapan al que lleva el mensaje, tiene que entregárselo a su captor. Si el ataque tuvo éxito, el mensaje se considera destruido.
@@ -162,14 +162,14 @@ La base está sitiada: los sitiados salen de a uno a buscar un mensaje a una «c
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -196,6 +196,6 @@ No se podrá atacar en un área a menos de X mts. de la Base ya que se supone es
 Se concederán puntos por cada mensaje exitoso para uno u otro bando.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Sitiados». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Sitiados". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

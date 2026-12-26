@@ -178,7 +178,7 @@ Prepará un menú semanal con cenas saludables y equilibradas, variando los grup
 ## Cierre
 - ¿Cómo variaste los grupos de alimentos en tu menú?
 - ¿Qué culturas culinarias incluiste?
-- ¿Qué compromiso adquieres para diversificar tu alimentación?
+- ¿Qué compromiso asumís para diversificar tu alimentación?
 
 ---
 ## Texto original completo de la actividad

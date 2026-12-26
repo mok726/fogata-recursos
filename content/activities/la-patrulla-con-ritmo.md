@@ -9,9 +9,9 @@ summary: "Componer una canción por patrulla y presentarla en un festival."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «La patrulla con ritmo», área Creatividad, p. 63. Idea original: Carmen Gaete, Pamela Pereira y Catherine León, Equipo REME Chile; José A. Ramírez, Equipo REME Costa Rica; Mauricio Romero, Equipo REME Bolivia; Equipo REME Uruguay y Equipo REME Argentina"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"La patrulla con ritmo\", área Creatividad, p. 63. Idea original: Carmen Gaete, Pamela Pereira y Catherine León, Equipo REME Chile; José A. Ramírez, Equipo REME Costa Rica; Mauricio Romero, Equipo REME Bolivia; Equipo REME Uruguay y Equipo REME Argentina"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "composicion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -146,7 +146,7 @@ Celebren juntos. Las canciones pueden quedar en el cancionero de la Unidad.
 **Variantes del texto original:**
 - **Festival del Grupo:** con las otras Unidades, por ejemplo para el aniversario del Grupo.
 - **Festival del Distrito:** en un campamento distrital, para elegir la canción del evento.
-- **Festival «Les Luthiers»:** las patrullas fabrican los instrumentos con los que acompañan su canción. Hay que prever tiempo para construirlos y practicar. Los anexos del original explican, con distintos niveles de dificultad:
+- **Festival "Les Luthiers":** las patrullas fabrican los instrumentos con los que acompañan su canción. Hay que prever tiempo para construirlos y practicar. Los anexos del original explican, con distintos niveles de dificultad:
   - vientos de caña o bambú: quena, órgano de tubos, flauta y flautín, zampoña, pitos, flauta traversa, pitos gangosos con cáscara de cebolla, caramillo;
   - percusión: birimbao de bambú, tambor de cuero remojado y atado con cuerda, sanza de laminillas.
   Los instrumentos quedan en el inventario de la patrulla o de la Unidad.
@@ -154,11 +154,11 @@ Celebren juntos. Las canciones pueden quedar en el cancionero de la Unidad.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «La patrulla con ritmo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "La patrulla con ritmo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «La patrulla con ritmo» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "La patrulla con ritmo" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LA PATRULLA CON RITMO**
 

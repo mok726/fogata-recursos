@@ -175,7 +175,7 @@ Investigá los problemas de salud causados por deficiencias de vitaminas y miner
 ## Cierre
 - ¿Qué deficiencias nutricionales son más comunes?
 - ¿Cómo afectan a la salud?
-- ¿Qué compromiso adquieres para promover una nutrición adecuada?
+- ¿Qué compromiso asumís para promover una nutrición adecuada?
 
 ---
 ## Texto original completo de la actividad

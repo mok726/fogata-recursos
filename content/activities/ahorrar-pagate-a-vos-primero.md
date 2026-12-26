@@ -11,7 +11,7 @@ summary: "Ponerse una meta de ahorro, calcular cuánto separar y comprometerse a
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #9: Savings: Pay Yourself!»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #9: Savings: Pay Yourself!\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -30,9 +30,9 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Una caja con «tarjetas de ahorro» (casos, dos copias de cada uno)"
+  - "Una caja con \"tarjetas de ahorro\" (casos, dos copias de cada uno)"
   - "Afiches y marcadores"
-  - "Copias de «¿Qué necesito saber para ahorrar?» y de la plantilla del plan de ahorro"
+  - "Copias de \"¿Qué necesito saber para ahorrar?\" y de la plantilla del plan de ahorro"
   - "Hojas y lapiceras"
 tools: []
 responsible:
@@ -150,41 +150,41 @@ La sesión prepara a los participantes para tomar decisiones de ahorro y armar u
 - Comprometerse con una meta de ahorro.
 
 ## Preparación
-- Conviene haber hecho antes «De los Sueños a las Metas Financieras».
+- Conviene haber hecho antes "De los Sueños a las Metas Financieras".
 - Prepará la caja con las **tarjetas de ahorro** (abajo), con montos y moneda adaptados al lugar: al menos dos copias de cada una.
-- Copiá en un afiche el diálogo «¿Qué necesito saber para ahorrar?».
-- Prepará los afiches **«Para qué ahorra la gente»**, **«Reglas del ahorro»**, **«Qué es una meta de ahorro»** y **«Preguntas para evaluarme»** (textos abajo).
+- Copiá en un afiche el diálogo "¿Qué necesito saber para ahorrar?".
+- Prepará los afiches **"Para qué ahorra la gente"**, **"Reglas del ahorro"**, **"Qué es una meta de ahorro"** y **"Preguntas para evaluarme"** (textos abajo).
 
 ## Desarrollo
 **Motivación: decidir ahorrar (20 minutos)**
-1. Decí: «Si alguna vez ahorraron plata para algo especial, párense. Si están ahorrando ahora, levanten la mano. Si quieren empezar a ahorrar para algo especial, levanten un pie».
+1. Decí: "Si alguna vez ahorraron plata para algo especial, párense. Si están ahorrando ahora, levanten la mano. Si quieren empezar a ahorrar para algo especial, levanten un pie".
    - *Nota:* asegurate de que todos puedan hacer estos movimientos; si no, cambiá la actividad. Tené en cuenta a las personas con discapacidad.
-2. «En general, casi todos estamos en alguno de estos grupos».
-3. Leé o repartí el diálogo «¿Qué necesito saber para ahorrar?»: «Léanlo y díganle a su amigo qué preguntas tiene que hacerse antes de decidir cuánto ahorrar».
+2. "En general, casi todos estamos en alguno de estos grupos".
+3. Leé o repartí el diálogo "¿Qué necesito saber para ahorrar?": "Léanlo y díganle a su amigo qué preguntas tiene que hacerse antes de decidir cuánto ahorrar".
 4. Algunos voluntarios leen sus respuestas; anotá las preguntas en el afiche.
-5. Resumí: «Ayuda saber para qué querés ahorrar, cuánta plata necesitás, cuánto ingreso podés tener y por cuánto tiempo vas a ahorrar. Hoy vamos a hablar de un plan de ahorro y de buenas ideas para ahorrar».
+5. Resumí: "Ayuda saber para qué querés ahorrar, cuánta plata necesitás, cuánto ingreso podés tener y por cuánto tiempo vas a ahorrar. Hoy vamos a hablar de un plan de ahorro y de buenas ideas para ahorrar".
 
 **Información (40 minutos)**
 
 *A. Para qué ahorrar*
-1. En grupos de tres o cuatro: «Discutan y escriban algunas razones por las que la gente ahorra». Escribí en el pizarrón: *La gente ahorra para: 1) … 2) … 3) … 4) …*
+1. En grupos de tres o cuatro: "Discutan y escriban algunas razones por las que la gente ahorra". Escribí en el pizarrón: *La gente ahorra para: 1) … 2) … 3) … 4) …*
 2. Recorré los grupos y que compartan.
-3. Resumí comparando con el afiche «Para qué ahorra la gente»:
+3. Resumí comparando con el afiche "Para qué ahorra la gente":
    - **Inversión:** para poner plata en una actividad que genere ingresos.
    - **Gastos:** para cubrir necesidades o deseos que no pueden pagar ahora o que van a pagar más adelante.
    - **Emergencias:** para prepararse ante algo repentino e imprevisto.
    - **Vejez:** para asegurarse de que, cuando sean grandes y ya no trabajen, igual van a tener plata para vivir.
    Para cada una, pedí ejemplos de lo que discutieron.
-4. «De estas cuatro razones, pónganles un número del 1 al 4 (4 la más importante y 1 la menos) según por qué ahorran los jóvenes de este lugar, y den un ejemplo de lo que quieren hacer con sus ahorros». Usá esta tabla: **Razones | Puntaje del 1 al 4 | Un ejemplo concreto** (Inversión / Gastos / Emergencias / Vejez). Fijate que los ejemplos sean concretos.
+4. "De estas cuatro razones, pónganles un número del 1 al 4 (4 la más importante y 1 la menos) según por qué ahorran los jóvenes de este lugar, y den un ejemplo de lo que quieren hacer con sus ahorros". Usá esta tabla: **Razones | Puntaje del 1 al 4 | Un ejemplo concreto** (Inversión / Gastos / Emergencias / Vejez). Fijate que los ejemplos sean concretos.
 5. Cada grupo presenta su trabajo.
 
 *B. Ponerse metas de ahorro*
-1. «¿Se acuerdan de la pregunta que le hicieron al amigo que quería ahorrar? Le preguntaron: "¿Para qué ahorrás?". En grupo, decidan y escriban una de las cosas más importantes para las que quieren ahorrar». Cada grupo elige un ejemplo concreto.
-2. «Ya tienen algo para lo que quieren ahorrar. ¿Qué es lo próximo que quieren saber antes de empezar?». (Esperado: cuánto cuesta).
+1. "¿Se acuerdan de la pregunta que le hicieron al amigo que quería ahorrar? Le preguntaron: '¿Para qué ahorrás?'. En grupo, decidan y escriban una de las cosas más importantes para las que quieren ahorrar". Cada grupo elige un ejemplo concreto.
+2. "Ya tienen algo para lo que quieren ahorrar. ¿Qué es lo próximo que quieren saber antes de empezar?". (Esperado: cuánto cuesta).
 3. Los grupos calculan cuánto cuesta su ejemplo. Recorré los grupos y asegurate de que todos tengan el monto.
-4. «¡Felicitaciones! Todos tienen una **meta de ahorro**: es la cantidad de plata que querés separar para una fecha o en un plazo para lograr algo importante (leelo del afiche). Lo siguiente es saber cuánta plata tenés que ahorrar regularmente en un período (por día, semana o mes) para lograr tu meta».
-5. «¿Cómo saben cuánto tienen que ahorrar por semana o por mes?». (Esperado: depende de cuánto tiempo quieras tardar; dividís el costo de la meta por la cantidad de aportes que querés hacer, y eso depende de si aportás por día, por semana o por mes).
-6. «Para saber cuánto ahorrar cada vez, dividís el total de la meta por la cantidad de días, semanas o meses en que querés lograrla. Por ejemplo, si lo que querés comprar cuesta $4 y lo querés en cuatro semanas, tenés que ahorrar $1 por semana. Otros pueden hacerlo en menos tiempo, según sus ingresos y gastos»:
+4. "¡Felicitaciones! Todos tienen una **meta de ahorro**: es la cantidad de plata que querés separar para una fecha o en un plazo para lograr algo importante (leelo del afiche). Lo siguiente es saber cuánta plata tenés que ahorrar regularmente en un período (por día, semana o mes) para lograr tu meta".
+5. "¿Cómo saben cuánto tienen que ahorrar por semana o por mes?". (Esperado: depende de cuánto tiempo quieras tardar; dividís el costo de la meta por la cantidad de aportes que querés hacer, y eso depende de si aportás por día, por semana o por mes).
+6. "Para saber cuánto ahorrar cada vez, dividís el total de la meta por la cantidad de días, semanas o meses en que querés lograrla. Por ejemplo, si lo que querés comprar cuesta $4 y lo querés en cuatro semanas, tenés que ahorrar $1 por semana. Otros pueden hacerlo en menos tiempo, según sus ingresos y gastos":
 
 | Si quiero llegar a mi meta en… | Tengo que ahorrar… |
 |---|---|
@@ -198,44 +198,44 @@ La sesión prepara a los participantes para tomar decisiones de ahorro y armar u
 *C. Armar un plan de ahorro*
 1. Con lo que ya decidieron, los grupos completan el **plan de ahorro** (plantilla abajo): ¿para qué ahorran? ¿Cuánta plata necesitan? ¿En cuánto tiempo? ¿Cuánto van a ahorrar por período?
 2. Recorré y ayudá.
-3. «¡Felicitaciones, todos armaron un plan de ahorro! Acuérdense de estas tres **reglas del ahorro**:
+3. "¡Felicitaciones, todos armaron un plan de ahorro! Acuérdense de estas tres **reglas del ahorro**:
    - Ahorrá cada vez que cobrás (por día, por semana o por mes).
    - Gastá menos de lo que ganás.
-   - Ahorrá siempre: ninguna cantidad es demasiado chica para ahorrar».
+   - Ahorrá siempre: ninguna cantidad es demasiado chica para ahorrar".
    (Acá podés hacer un recreo de 10 minutos).
 
 **Práctica: armar un plan de ahorro con un caso (20 minutos)**
-1. De a dos, cada pareja saca una tarjeta de ahorro de la caja: «Usen la plantilla para armar un plan de ahorro para el caso de su tarjeta».
-2. Recorré el lugar. Cuando terminan, pueden hacer otro caso. (Para la tarjeta 3, «¿Para qué ahorrar?», la respuesta esperada es ahorrar para emergencias, gastos futuros o para invertir en una pequeña actividad que dé ingresos).
+1. De a dos, cada pareja saca una tarjeta de ahorro de la caja: "Usen la plantilla para armar un plan de ahorro para el caso de su tarjeta".
+2. Recorré el lugar. Cuando terminan, pueden hacer otro caso. (Para la tarjeta 3, "¿Para qué ahorrar?", la respuesta esperada es ahorrar para emergencias, gastos futuros o para invertir en una pequeña actividad que dé ingresos).
 3. Algunos voluntarios comparten su trabajo; animá a los que tuvieron la tarjeta 3.
-4. «¿Qué pareja ahorró más de lo que necesitaba?».
-5. Si hay alguna, felicitala: «Acuérdense de que no siempre se ahorra para una sola meta. Puede aparecer algo que no esperaban, como ayudar a un amigo o conseguir algo que quieren, o puede haber una emergencia. Así que, cuando se pueda, ahorren de más».
-6. Resumí: «Casi todos tenían una meta, una razón para ahorrar. La tarjeta 3 no tenía una meta concreta, pero aun así es importante ahorrar para imprevistos o gastos futuros. Acuérdense de las tres reglas del ahorro».
+4. "¿Qué pareja ahorró más de lo que necesitaba?".
+5. Si hay alguna, felicitala: "Acuérdense de que no siempre se ahorra para una sola meta. Puede aparecer algo que no esperaban, como ayudar a un amigo o conseguir algo que quieren, o puede haber una emergencia. Así que, cuando se pueda, ahorren de más".
+6. Resumí: "Casi todos tenían una meta, una razón para ahorrar. La tarjeta 3 no tenía una meta concreta, pero aun así es importante ahorrar para imprevistos o gastos futuros. Acuérdense de las tres reglas del ahorro".
 
 **Aplicación (25 minutos)**
 
 *A. Mi plan de ahorro*
 1. Cada uno escribe una meta personal que quiere lograr en cuatro semanas.
-2. «Como ahorrar es importante, lo vamos a poner en práctica. Piensen en algo que hace rato quieren lograr. Descríbanlo o dibújenlo; lo van a compartir con el grupo». Podés recordarles las metas de «De los Sueños a las Metas Financieras»; animalos a elegir algo de corto plazo (que crean que pueden lograr en menos de un mes).
-3. Que armen grupos de hasta cuatro con quienes quieran compartir sus metas, y charlen: «¿Por qué eligieron esa meta?».
+2. "Como ahorrar es importante, lo vamos a poner en práctica. Piensen en algo que hace rato quieren lograr. Descríbanlo o dibújenlo; lo van a compartir con el grupo". Podés recordarles las metas de "De los Sueños a las Metas Financieras"; animalos a elegir algo de corto plazo (que crean que pueden lograr en menos de un mes).
+3. Que armen grupos de hasta cuatro con quienes quieran compartir sus metas, y charlen: "¿Por qué eligieron esa meta?".
 4. Algunos voluntarios cuentan lo que charlaron.
-5. «¡Felicitaciones! Ya tienen una buena razón para ahorrar, saben cómo hacerlo y sus amigos lo saben».
+5. "¡Felicitaciones! Ya tienen una buena razón para ahorrar, saben cómo hacerlo y sus amigos lo saben".
 6. Cada uno copia la plantilla del plan de ahorro y arma el suyo. Recorré y fijate quién necesita ayuda con las cuentas.
 7. Lo comparten con su grupo y algunos voluntarios con todos.
 
 *B. El desafío*
-1. «Ya tienen una razón para ahorrar y un plan. ¿Cómo van a saber sus amigos que de verdad están ahorrando? ¿A alguien se le ocurre una idea?». (Para arrancar la charla, podés proponer que en cuatro semanas cada uno muestre lo que logró).
-2. «¡Felicitaciones por comprometerse a ahorrar! Veamos en cuatro semanas qué sale».
+1. "Ya tienen una razón para ahorrar y un plan. ¿Cómo van a saber sus amigos que de verdad están ahorrando? ¿A alguien se le ocurre una idea?". (Para arrancar la charla, podés proponer que en cuatro semanas cada uno muestre lo que logró).
+2. "¡Felicitaciones por comprometerse a ahorrar! Veamos en cuatro semanas qué sale".
 
 ## Cierre
-- Cada uno responde por escrito (15 minutos): a. Dos razones por las que la gente ahorra. b. ¿Qué preguntas te ayudan a armar tu plan de ahorro? c. Un amigo te dice: «Gano tan poco por semana que no puedo ahorrar para nada». ¿Qué consejo le das? Recorré el lugar para ver que todos respondan y dónde quedan dudas.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Cada uno responde por escrito (15 minutos): a. Dos razones por las que la gente ahorra. b. ¿Qué preguntas te ayudan a armar tu plan de ahorro? c. Un amigo te dice: "Gano tan poco por semana que no puedo ahorrar para nada". ¿Qué consejo le das? Recorré el lugar para ver que todos respondan y dónde quedan dudas.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 - En cuatro semanas, hacé la ronda para que cada uno muestre si llegó a su meta.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
 - **Montos:** el original usa dólares de 2012. Los pasé a pesos con los mismos números para no cambiar las cuentas; si querés que suenen reales, multiplicalos todos por el mismo número y ajustalos a los precios de hoy.
-- **Ahorrar con inflación:** en la Argentina, guardar pesos en la alcancía durante mucho tiempo hace perder valor. Para metas de cuatro semanas no importa tanto; para plazos largos, conviene charlar dónde ahorrar (lo ve «¿Dónde Ahorro? ¿En el Colchón o en el Banco?»).
+- **Ahorrar con inflación:** en la Argentina, guardar pesos en la alcancía durante mucho tiempo hace perder valor. Para metas de cuatro semanas no importa tanto; para plazos largos, conviene charlar dónde ahorrar (lo ve "¿Dónde Ahorro? ¿En el Colchón o en el Banco?").
 - El desafío de las cuatro semanas encaja muy bien con el seguimiento de la progresión personal.
 
 ### Diálogo: ¿qué necesito saber para ahorrar?

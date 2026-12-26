@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,16 +138,16 @@ rama_rovers:
 Un juego de ronda para pensar rápido palabras con una letra.
 
 ## Desarrollo
-1. Los jugadores se sientan en ronda. El que dirige dice una letra, por ejemplo la «M».
-2. Le pregunta al primero: «¿Cómo se llama el barco?». Tiene que contestar enseguida con un nombre que empiece con M: «La Mariposa».
-3. Al segundo: «¿Cómo se llama el capitán?» («Martín»). Al tercero: «¿A dónde va?» («A Mendoza»). Al cuarto: «¿Qué lleva?» («Mandarinas»). Y así siguiendo la ronda, con otras preguntas.
+1. Los jugadores se sientan en ronda. El que dirige dice una letra, por ejemplo la "M".
+2. Le pregunta al primero: "¿Cómo se llama el barco?". Tiene que contestar enseguida con un nombre que empiece con M: "La Mariposa".
+3. Al segundo: "¿Cómo se llama el capitán?" ("Martín"). Al tercero: "¿A dónde va?" ("A Mendoza"). Al cuarto: "¿Qué lleva?" ("Mandarinas"). Y así siguiendo la ronda, con otras preguntas.
 4. Cuando hace falta, el que dirige cambia la letra.
 5. El que se equivoca o no contesta pasa al último lugar de la ronda.
 
 **Cómo se gana:** gana el que está en el primer lugar al terminar.
 
 ### Variante: El barco del campamento
-Todo lo que lleva el barco tiene que servir para el campamento: con la M, «mochilas», «mate», «mantas».
+Todo lo que lleva el barco tiene que servir para el campamento: con la M, "mochilas", "mate", "mantas".
 
 ## Cierre
 - ¿Qué letras fueron las más difíciles?
@@ -165,7 +165,7 @@ Todo lo que lleva el barco tiene que servir para el campamento: con la M, «moch
 Players in circle. Leader names a letter (say) “C.” He then asks the first player “Name of the ship? “ who answers with any reasonable name starting with “ C.” Second player is asked “Name of the captain? Where to? What cargo? etc., and so on round the circle, the letter being changed as necessary. Any player making a mistake, or failing to reply, goes to the bottom.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, «Ship's Alphabet». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, "Ship's Alphabet". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

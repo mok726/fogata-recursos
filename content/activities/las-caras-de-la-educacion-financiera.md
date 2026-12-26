@@ -8,7 +8,7 @@ summary: "Aprender los conceptos básicos para manejar la plata y medir cuánto 
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session FL1: Different sides of financial literacy»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session FL1: Different sides of financial literacy\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -68,7 +68,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -128,14 +128,14 @@ La educación financiera es el conjunto de conocimientos y habilidades que sirve
 
 ## Desarrollo
 **Parte 1: qué es la educación financiera (45 minutos)**
-1. Preguntá qué palabras o ideas asocian con «educación financiera» y anotalas en el afiche a medida que aparecen.
-2. Leé y escribí la definición: *«La educación financiera es el conjunto de conocimientos y habilidades útiles para manejar la plata. Incluye ganarla, ahorrarla o gastarla, invertirla o donarla. Es una herramienta clave para tomar decisiones sobre los propios recursos.»*
+1. Preguntá qué palabras o ideas asocian con "educación financiera" y anotalas en el afiche a medida que aparecen.
+2. Leé y escribí la definición: *"La educación financiera es el conjunto de conocimientos y habilidades útiles para manejar la plata. Incluye ganarla, ahorrarla o gastarla, invertirla o donarla. Es una herramienta clave para tomar decisiones sobre los propios recursos."*
 3. En equipos chicos, unen cada concepto con su definición (si podés, imprimilos y recortalos):
    - **Ganar:** recibir plata a cambio de un bien o un servicio.
    - **Ahorrar:** guardar plata para más adelante. Si recibiste plata, es la diferencia entre lo que recibiste y lo que gastaste.
    - **Gastar:** cambiar plata por un bien o un servicio (usarla para comprar algo).
    - **Invertir:** convertir tu plata en más plata, comprando algo que probablemente te dé ingresos: ponerla en un banco que te paga interés por tenerla ahí, o comprar bienes o servicios que después podés vender más caros.
-   - **Donar:** dar plata «gratis». Si recibiste más de lo que necesitás y pensás que otra persona la necesita más, se la das para ayudarla.
+   - **Donar:** dar plata "gratis". Si recibiste más de lo que necesitás y pensás que otra persona la necesita más, se la das para ayudarla.
 4. Cada equipo comparte sus respuestas; conversen hasta que todos se sientan cómodos con los cinco conceptos.
 5. Cada equipo inventa un ejemplo de la vida real para cada concepto y lo cuenta.
 6. Por último, ordenan los cinco conceptos de más fácil a más difícil de hacer en la vida real.
@@ -146,7 +146,7 @@ La educación financiera es el conjunto de conocimientos y habilidades que sirve
 2. Cuando todos respondieron, cualquier equipo puede cambiar su respuesta (porque le gustó más la de otro o cree que es la correcta). Después leés la respuesta. No hace falta contar puntos: la idea es pensar y discutir. Si querés, como variante, cuenten aciertos y den un premio al final.
 3. Podés saltear las preguntas muy difíciles para el grupo o si falta tiempo.
 
-1. **¿Qué quieren decir los bancos con «interés»?** a) Que están interesados en vos. b) Que vos estás interesado en ellos. c) Plata extra que recibís por la plata que tenés en el banco. d) Plata extra que tenés que pagarle al banco.
+1. **¿Qué quieren decir los bancos con "interés"?** a) Que están interesados en vos. b) Que vos estás interesado en ellos. c) Plata extra que recibís por la plata que tenés en el banco. d) Plata extra que tenés que pagarle al banco.
    *Respuesta: c. El interés es la plata extra que recibís por prestarle tu plata a alguien o a una institución. Si pongo 100 en un banco al 10 % anual, al año tengo 110; al otro año recibo 10 más y llego a 120. También hay interés en las deudas: si pido 100 prestados, devolverlos cuesta algo más, y eso también se llama interés.*
 2. **¿Qué es el interés compuesto?** a) Un interés especial de la libra esterlina. b) El interés que se calcula sobre el monto del año anterior y no sobre el inicial. c) Un interés que baja todos los años. d) Otro nombre del interés de la pregunta anterior.
    *Respuesta: b. Pongo 100, al año tengo 110; al segundo año tengo 121, porque el 10 % se calcula sobre 110 (11) y no sobre los 100 iniciales.*
@@ -169,10 +169,10 @@ La educación financiera es el conjunto de conocimientos y habilidades que sirve
 Todos juntos, cada uno piensa y comparte, si quiere, qué aprendió en el juego, qué le gustaría aprender más y qué se va a llevar para su vida.
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - Las preguntas 4, 5 y 6 no tienen una respuesta correcta: sirven para que cada uno se dé cuenta de sus hábitos. Cuidá que nadie se sienta juzgado por cuánto tiene o gasta su familia.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session FL1: Different sides of financial literacy». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session FL1: Different sides of financial literacy". Traducción y adaptación: Fogata de Recursos.

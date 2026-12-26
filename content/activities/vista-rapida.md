@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/29558"
   image: ""
-  note: "«Boy Scouts Handbook» se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Boy Scouts Handbook\" se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -167,7 +167,7 @@ El original no dice cómo se gana; una opción es jugar varias vueltas y que gan
 - ¿Mejoraron de una ronda a otra?
 - ¿En qué situaciones reales sirve recordar algo que se vio por un instante?
 
-> **Nota para el educador:** complementa «El Juego de Kim» de la colección de B-P, que entrena la memoria de los objetos. Acá se entrena la memoria de las posiciones.
+> **Nota para el educador:** complementa "El Juego de Kim" de la colección de B-P, que entrena la memoria de los objetos. Acá se entrena la memoria de las posiciones.
 
 ## Texto original completo de la actividad
 

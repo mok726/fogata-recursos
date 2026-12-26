@@ -9,9 +9,9 @@ summary: "Juglares del barrio: rondas de cuentos en plazas, escuelas y hospitale
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Cuenta cuentos», área Proyectos, p. 25. Idea original: Central de Coordinación REME, a partir de ideas de los Equipos REME de Brasil y Bolivia"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Cuenta cuentos\", área Proyectos, p. 25. Idea original: Central de Coordinación REME, a partir de ideas de los Equipos REME de Brasil y Bolivia"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "infancias"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -151,7 +151,7 @@ Cuatro **actividades centrales**:
 
 **Actividades conexas:**
 - **Bibliotecas viajeras:** cajas con dos o tres libros para leer en familia, que cada chico lleva a su casa unos quince días y devuelve en un punto cercano (grupo scout, escuela, biblioteca). Llevar registro de las familias para que circulen. Alguna editorial o librería puede donar libros.
-- **Juegos de cuento:** después del relato, juegos dramáticos: ensalada de cuentos o de personajes, «¿qué pasaría si…?», personajes intrusos, nuevos finales. Tarjetas con personajes o frases para inventar historias.
+- **Juegos de cuento:** después del relato, juegos dramáticos: ensalada de cuentos o de personajes, "¿qué pasaría si…?", personajes intrusos, nuevos finales. Tarjetas con personajes o frases para inventar historias.
 - **Encuadernación:** para darles nueva vida a libros usados; con ayuda de alguien que sepa. Puede ser la semilla de un oficio o de un emprendimiento.
 - **Talleres de manualidades:** títeres, marionetas, señaladores, máscaras con materiales simples, relacionados con el cuento escuchado.
 
@@ -165,11 +165,11 @@ Evaluación del proyecto: cuántos encuentros, cuánta gente, qué funcionó, qu
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Cuenta cuentos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Cuenta cuentos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Cuenta cuentos» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Cuenta cuentos" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 CUENTA CUENTOS
 

@@ -9,9 +9,9 @@ summary: "Un tablero gigante para descubrir los servicios del barrio y cómo lle
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Descubriendo nuestro vecindario», área Sociabilidad, p. 138. Idea original: Central de Coordinación REME, en base a ideas de Fernando Solari (REME Argentina), Mónica Maldonado (REME Bolivia) y el Equipo REME-Jalisco (México)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Descubriendo nuestro vecindario\", área Sociabilidad, p. 138. Idea original: Central de Coordinación REME, en base a ideas de Fernando Solari (REME Argentina), Mónica Maldonado (REME Bolivia) y el Equipo REME-Jalisco (México)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "orientacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -132,11 +132,11 @@ Con un juego de tablero gigante donde las seisenas enfrentan situaciones cotidia
 
 ## Preparación
 - **Dado gigante:** una caja de cartón cúbica forrada y con los puntos pintados.
-- **Tablero:** de 3 x 3 m como mínimo, inspirado en los juegos tipo «El Estanciero». También puede ser una maqueta del barrio, que pueden armar los mismos chicos.
+- **Tablero:** de 3 x 3 m como mínimo, inspirado en los juegos tipo "El Estanciero". También puede ser una maqueta del barrio, que pueden armar los mismos chicos.
 - **Fichas** de colores bien visibles, una por seisena.
 - **Plano grande** del barrio, colgado donde se juega.
 - **Íconos** de los servicios: hospital o salita, policía, escuela, templos, bomberos, comercios, farmacia, plaza, grupo scout, municipalidad, biblioteca, paradas de colectivo, polideportivo, bicicletería, supermercado…
-- **Tarjetas:** a cada casillero numerado le corresponden tantas situaciones como seisenas, para que no se repitan. Ejemplos: «estás en tu casa y tenés que encontrarte con amigos en la biblioteca, ¿por dónde vas?»; «se te rompió la bici, ¿cuál es la bicicletería más cercana?»; «ves que empezó un incendio en una casa del barrio y sos el primero en notarlo, ¿a qué número llamás?».
+- **Tarjetas:** a cada casillero numerado le corresponden tantas situaciones como seisenas, para que no se repitan. Ejemplos: "estás en tu casa y tenés que encontrarte con amigos en la biblioteca, ¿por dónde vas?"; "se te rompió la bici, ¿cuál es la bicicletería más cercana?"; "ves que empezó un incendio en una casa del barrio y sos el primero en notarlo, ¿a qué número llamás?".
 
 ## Desarrollo
 1. La Manada se reúne alrededor del tablero. Una seisena tira el dado y avanza.
@@ -154,11 +154,11 @@ Una caminata por el barrio (antes, como motivación, o después, como refuerzo) 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Descubriendo nuestro vecindario». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Descubriendo nuestro vecindario". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Descubriendo nuestro vecindario» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Descubriendo nuestro vecindario" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 DESCUBRIENDO NUESTRO VECINDARIO
 
@@ -168,13 +168,13 @@ Maldonado, REME Bolivia; y Equipo REME-Jalisco, México.
 
 A través de un entretenido juego de tablero en el que las seisenas se ven enfrentadas a diferentes situaciones cotidianas, lobatos y lobeznas hacen un recorrido imaginario de su barrio descubriendo los servicios que en él pueden encontrar y la forma más rápida y segura de acceder a ellos.
 
-Para realizar esta actividad, los dirigentes deberán confeccionar u obtener los siguientes materiales: • Dado «gigante»: puede confeccionarse forrando una cada cuadrada de cartón y pintando a continuación los puntos que corresponden a los números del dado. • Tablero de juego: para darle mayor emoción al juego, las dimensiones de este tablero deben ser, como mínimo, de 3x3 (metros). El diseño interior puede confeccionarse una vez que se tenga claridad sobre la forma en que operará el juego y pueden tomarse como ejemplo cualquiera de los tableros de juego tipo «Metrópolis», «El gran capital», «El estanciero», «Citypol», etc. También es posible confeccionar un tablero en relieve, tipo maqueta, que recree el barrio en que viven los niños. • Fichas de avance para las seisenas: teniendo en cuenta las dimensiones del tablero será necesario confeccionar fichas para cada seisena. Lo fundamental es que estas fichas sean de diferentes colores y de un tamaño visible para todos.
+Para realizar esta actividad, los dirigentes deberán confeccionar u obtener los siguientes materiales: • Dado "gigante": puede confeccionarse forrando una cada cuadrada de cartón y pintando a continuación los puntos que corresponden a los números del dado. • Tablero de juego: para darle mayor emoción al juego, las dimensiones de este tablero deben ser, como mínimo, de 3x3 (metros). El diseño interior puede confeccionarse una vez que se tenga claridad sobre la forma en que operará el juego y pueden tomarse como ejemplo cualquiera de los tableros de juego tipo "Metrópolis", "El gran capital", "El estanciero", "Citypol", etc. También es posible confeccionar un tablero en relieve, tipo maqueta, que recree el barrio en que viven los niños. • Fichas de avance para las seisenas: teniendo en cuenta las dimensiones del tablero será necesario confeccionar fichas para cada seisena. Lo fundamental es que estas fichas sean de diferentes colores y de un tamaño visible para todos.
 
 Para su confección existen varias alternativas: tarros de lata vacíos y pintados de diferentes colores; fichas gigantes de cartulina de diferentes colores; banderines que, con una plataforma adecuada, puedan posarse sobre el tablero; etc. • Plano gigante del barrio o la comuna: mientras más grande y claro mejor. Este plano deberá estar colgado en el mismo lugar donde se desarrolla el juego y a la vista de todos los participantes. • Dibujos, fotografías o iconos que representen los principales servicios de la comuna o barrio: hospital o consultorio, policía, escuela, iglesia, bomberos, centro comercial, farmacia, plaza, grupo scout, alcaldía, biblioteca, restaurantes, café-internet, paradas de autobús, teléfonos públicos, gimnasio municipal, reparación de bicicletas, supermercado, etc. • Tarjetas con situaciones a resolver: los casilleros del tablero de juego pueden estar numerados y a cada número corresponderle 4 preguntas o situaciones, o tantas como seisenas o pequeños grupos estén participando de modo que las actividades a realizar no se repitan.
 
 La dinámica de la actividad es la siguiente. Reunida la Unidad en torno al tablero de juego, una seisena lanza el dado.
 
-Desde la posición de «partida» avanza tantos casilleros como indique el dado y, una vez allí, debe responder la pregunta o resolver la situación que la tarjeta correspondiente indique. Si la respuesta es correcta, ubican y marcan en el plano el lugar al que la pregunta se refiere, lanzan nuevamente el dado y avanzan al casillero que corresponda prosiguiendo con el juego de la manera indicada. En caso que la respuesta sea incorrecta, la seisena pierde su turno de juego y debe continuar la siguiente. La misma dinámica continúa hasta que una de las seisenas llegue a la «meta».
+Desde la posición de "partida" avanza tantos casilleros como indique el dado y, una vez allí, debe responder la pregunta o resolver la situación que la tarjeta correspondiente indique. Si la respuesta es correcta, ubican y marcan en el plano el lugar al que la pregunta se refiere, lanzan nuevamente el dado y avanzan al casillero que corresponda prosiguiendo con el juego de la manera indicada. En caso que la respuesta sea incorrecta, la seisena pierde su turno de juego y debe continuar la siguiente. La misma dinámica continúa hasta que una de las seisenas llegue a la "meta".
 
 Las situaciones a las que los participantes se verán enfrentados durante el juego, y que estarán señaladas en las tarjetas, tienen como objetivo conocer: ¿dónde está ubicado determinado servicio?, ¿qué camino se debe recorrer para llegar, desde distintos puntos del barrio (escuela, grupo scout, hogar, etc.), hasta el lugar donde se ubica dicho servicio?, ¿cuál es la utilidad que ese servicio presta? y, en los casos que corresponda, ¿cuál es el teléfono de urgencia al que se debe llamar en caso de necesitar de dicho servicio? Naturalmente, será menos probable que esta última información la manejen los participantes por lo que, cuando dicho servicio aparezca en el juego, los dirigentes entregarán la información con el objeto que los niños la apunten en su Cartilla.
 

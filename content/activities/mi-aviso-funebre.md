@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - gerza
 
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de las fichas de dinámicas de grupo de Gerza (gerza.com); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de las fichas de dinámicas de grupo de Gerza (gerza.com); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -93,7 +93,7 @@ attributions:
     role: "fuente de la dinámica original"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -147,7 +147,7 @@ rama_rovers:
 # Mi Aviso Fúnebre
 
 ## Resumen
-Una dinámica para ver la propia vida con más claridad desde la perspectiva de una muerte imaginada, y para darse cuenta de que queda mucha vida por delante y se puede hacer con ella lo que uno quiera. En la publicación se llama «La esquela».
+Una dinámica para ver la propia vida con más claridad desde la perspectiva de una muerte imaginada, y para darse cuenta de que queda mucha vida por delante y se puede hacer con ella lo que uno quiera. En la publicación se llama "La esquela".
 
 ## Desarrollo
 1. El dirigente le da a cada uno una hoja y un lápiz.

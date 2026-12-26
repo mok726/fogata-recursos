@@ -176,7 +176,7 @@ Investigá un hábitat marino diferente a tu playa local y presentá tus hallazg
 ## Cierre
 - ¿Qué hábitat marino te pareció más interesante?
 - ¿Cómo podemos proteger estos hábitats?
-- ¿Qué compromiso adquieres para aprender más sobre los hábitats marinos?
+- ¿Qué compromiso asumís para aprender más sobre los hábitats marinos?
 
 ---
 ## Texto original completo de la actividad

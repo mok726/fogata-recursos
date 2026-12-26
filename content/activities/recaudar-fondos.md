@@ -182,7 +182,7 @@ Organizá una rifa para recaudar fondos para un proyecto de nutrición en tu com
 ## Cierre
 - ¿Cómo te sentiste al contribuir a un proyecto de nutrición?
 - ¿Qué aprendiste sobre la solidaridad?
-- ¿Qué compromiso adquieres para seguir apoyando causas sociales?
+- ¿Qué compromiso asumís para seguir apoyando causas sociales?
 
 ---
 ## Texto original completo de la actividad

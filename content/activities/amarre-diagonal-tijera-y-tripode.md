@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Pathfinder Wiki: Amarres - Pathfinder Wiki (2022)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-SA 4.0"
   url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-sa/4.0/88x31.png"
-  note: "Adaptación de «AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)», de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
+  note: "Adaptación de \"AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)\", de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -149,7 +149,7 @@ rama_rovers:
 # ¡Amarre Diagonal, Tijera y Trípode!
 
 ## Resumen
-Tres amarres que completan el repertorio básico. El **diagonal** une palos que se cruzan sin tocarse, como las diagonales que evitan que una estructura «se tuerza». El **amarre en ocho** (o de tijera) une dos palos paralelos que después se abren como una tijera: la base de una «A». Con tres palos, el mismo amarre arma un **trípode** que se para solo. La patrulla los aprende y los pone a prueba colgando peso.
+Tres amarres que completan el repertorio básico. El **diagonal** une palos que se cruzan sin tocarse, como las diagonales que evitan que una estructura "se tuerza". El **amarre en ocho** (o de tijera) une dos palos paralelos que después se abren como una tijera: la base de una "A". Con tres palos, el mismo amarre arma un **trípode** que se para solo. La patrulla los aprende y los pone a prueba colgando peso.
 
 ## Preparación
 1. Prepará juegos de tres palos y cuerdas para cada patrulla.
@@ -172,7 +172,7 @@ Tres amarres que completan el repertorio básico. El **diagonal** une palos que 
 
 > **Nota ambiental:** usá palos o cañas que ya tenga el grupo o que te dé el encargado del lugar. No se cortan árboles ni ramas vivas para practicar amarres.
 
-> **Nota para el educador:** la traducción de la wiki usa «vuelta de braza» para el *timber hitch* (en Argentina se le dice también «nudo de leñador» o «vuelta de braza») y llama «wrap» y «frap» a las vueltas: las «vueltas» rodean los dos palos y las «ligadas» (o «ahorcadas») van entre los palos y aprietan las anteriores.
+> **Nota para el educador:** la traducción de la wiki usa "vuelta de braza" para el *timber hitch* (en Argentina se le dice también "nudo de leñador" o "vuelta de braza") y llama "wrap" y "frap" a las vueltas: las "vueltas" rodean los dos palos y las "ligadas" (o "ahorcadas") van entre los palos y aprietan las anteriores.
 
 > **Nota para el educador:** la wiki no da los pasos del amarre de trípode por separado. Se usa el amarre en ocho con tres palos, que la misma wiki describe.
 
@@ -245,11 +245,11 @@ El amarre en ocho usa dos o tres palos o postes, 15 - 20 pies de cuerda.
 
 Para hacer el amarre en ocho, coloque los dos palos uno al lado del otro y paralelos entre sí. Amarre un ballestrinque alrededor de un palo. Luego, envuelva el extremo libre de la cuerda alrededor de ambos palos alrededor de siete u ocho veces. Apriételos lo más posible. Entonces, haga tres vueltas alrededor del amarre, y otra vez, jale de la cuerda fuertemente. Finalmente, amarre un ballestrinque en el segundo palo.
 
-Dos palos: Se comienza con un ballestrinque y se da vueltas a la cuerda alrededor de los dos postes como muestra la figura. Se «ahorca» el amarre y se asegura con otro ballestrinque. Igualmente es necesario apretar cada vuelta del amarre para darle mayor solidez. Un buen truco para que los mástiles queden mucho más sólidos es unirlos con dos amarres redondos pequeños, uno arriba y otro abajo.
+Dos palos: Se comienza con un ballestrinque y se da vueltas a la cuerda alrededor de los dos postes como muestra la figura. Se "ahorca" el amarre y se asegura con otro ballestrinque. Igualmente es necesario apretar cada vuelta del amarre para darle mayor solidez. Un buen truco para que los mástiles queden mucho más sólidos es unirlos con dos amarres redondos pequeños, uno arriba y otro abajo.
 
 Para usar el amarre en ocho con tres palos, coloque los tres polos uno al lado del otro y paralelos entre sí. Amarre un ballestrinque alrededor de un palo y envuelva la cuerda alrededor de los tres palos siete u ocho veces. Apriételos lo más posible. Entonces, haga tres vueltas entre dos de los palos y después cruce y haga tres más entre los otros dos palos. Apriete las vueltas fuertemente y termine con un ballestrinque.
 
-Tres palos: Se comienza con un ballestrinque en un palo y se da vueltas a la cuerda alrededor del palo. Hace vueltas entre el primer y segundo palo varias veces y entre el segundo y tercer palo. Se «ahorca» los amarres y se aseguran con otro ballestrinque. Se puede parar como un trípode para sostener una taza, etc.
+Tres palos: Se comienza con un ballestrinque en un palo y se da vueltas a la cuerda alrededor del palo. Hace vueltas entre el primer y segundo palo varias veces y entre el segundo y tercer palo. Se "ahorca" los amarres y se aseguran con otro ballestrinque. Se puede parar como un trípode para sostener una taza, etc.
 
 ---
 **Fuente:** Colaboradores de Pathfinder Wiki, *AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)*, Pathfinder Wiki. Texto bajo licencia CC BY-SA 3.0. Versión en inglés: https://wiki.pathfindersonline.org/w/AY_Honors/Lashing/Answer_Key · Versión en español: https://wiki.pathfindersonline.org/w/AY_Honors/Lashing/Answer_Key/es

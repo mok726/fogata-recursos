@@ -189,7 +189,7 @@ Organizá una versión local de la Carrera Contra el Hambre de la FAO cerca del 
 ## Cierre
 - ¿Cómo te sentiste al participar en la carrera?
 - ¿Qué impacto creés que tuvo el evento?
-- ¿Qué compromiso adquieres para seguir participando en iniciativas solidarias?
+- ¿Qué compromiso asumís para seguir participando en iniciativas solidarias?
 
 ---
 ## Texto original completo de la actividad

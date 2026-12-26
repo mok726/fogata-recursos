@@ -8,7 +8,7 @@ summary: "Adivinar quién soy con cualidades pegadas en la frente."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Qui suis-je ?» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Qui suis-je ?\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/quien-soy.jpg"
@@ -50,7 +50,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1203-qui_suis-je_"
-    caption: "Ficha original: «Qui suis-je ?» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Qui suis-je ?\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -65,7 +65,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -115,7 +115,7 @@ rama_rovers:
 # ¿Quién Soy?
 
 ## Resumen
-Cada uno escribe en una nota adhesiva su nombre, dos cualidades y un dato más. Las notas se reparten al azar y cada uno se pega la que le toca en la frente: con preguntas de sí o no, tiene que adivinar quién es. Para cerrar, de a dos buscan actitudes que confirmen esas cualidades. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir».
+Cada uno escribe en una nota adhesiva su nombre, dos cualidades y un dato más. Las notas se reparten al azar y cada uno se pega la que le toca en la frente: con preguntas de sí o no, tiene que adivinar quién es. Para cerrar, de a dos buscan actitudes que confirmen esas cualidades. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir".
 
 ## Objetivos
 - Reforzar la cohesión del grupo.
@@ -126,7 +126,7 @@ Cada uno escribe en una nota adhesiva su nombre, dos cualidades y un dato más. 
 1. Cada uno escribe en una nota adhesiva su nombre, 2 características positivas suyas y un dato más (una pasión, una preferencia…).
 2. Juntá las notas y repartilas al azar.
 3. Cada uno se pega en la frente la nota que recibió.
-4. Circulan y tratan de adivinar quiénes son haciendo como máximo tres preguntas cerradas (que se responden con «sí» o «no») a quien quieran.
+4. Circulan y tratan de adivinar quiénes son haciendo como máximo tres preguntas cerradas (que se responden con "sí" o "no") a quien quieran.
 5. Si con esas preguntas no adivinaron su nueva identidad, pueden pedirle a alguien que les lea el dato extra, y otra vez pueden hacer tres preguntas a quien quieran.
 6. Cuando creen que adivinaron, se ponen al lado de esa persona y verifican.
 
@@ -134,15 +134,15 @@ Cada uno escribe en una nota adhesiva su nombre, dos cualidades y un dato más. 
 De a dos, buscan actitudes que confirmen la cualidad. A partir de ahí se puede abrir una charla: ¿fue fácil escribir cosas positivas de uno mismo? ¿Los demás nos ven como nosotros nos vemos?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Edades:** la ficha original es para Éclaireurs (Scouts), pero funciona desde la Manada.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Qui suis-je ?»
+### Éclaireurs: "Qui suis-je ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1203-qui_suis-je_>
 

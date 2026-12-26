@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -141,7 +141,7 @@ La manada pinta murales sin usar las manos. Después conversa sobre cómo se sin
 - Buscar otras formas de expresarse.
 - Usar el cuerpo de otra manera para pintar.
 
-> **Nota sobre discapacidad:** la ficha es de 2001 y usa palabras que hoy se evitan («minusválido», «deficiente», «normalizado»). Hablamos de **personas con discapacidad**, personas ciegas, sordas o usuarias de silla de ruedas. Ponerse por un rato «en el lugar de» ayuda a descubrir barreras, pero no muestra cómo es vivir con una discapacidad. Cerrá siempre destacando lo que las personas con discapacidad **pueden** hacer y las barreras que pone el entorno, no la lástima. Si podés, invitá a una persona con discapacidad o a una organización que las represente para que cuente su experiencia.
+> **Nota sobre discapacidad:** la ficha es de 2001 y usa palabras que hoy se evitan ("minusválido", "deficiente", "normalizado"). Hablamos de **personas con discapacidad**, personas ciegas, sordas o usuarias de silla de ruedas. Ponerse por un rato "en el lugar de" ayuda a descubrir barreras, pero no muestra cómo es vivir con una discapacidad. Cerrá siempre destacando lo que las personas con discapacidad **pueden** hacer y las barreras que pone el entorno, no la lástima. Si podés, invitá a una persona con discapacidad o a una organización que las represente para que cuente su experiencia.
 
 ## Desarrollo
 1. Tres grupos, cada uno pinta con una parte del cuerpo:

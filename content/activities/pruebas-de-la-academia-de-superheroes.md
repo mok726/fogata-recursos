@@ -159,7 +159,7 @@ rama_rovers: []
 # Pruebas de Entrenamiento de la Academia de Superhéroes
 
 ## Resumen
-Los chicos son «aspirantes a superhéroes de verdad» y superan seis pruebas de entrenamiento. En cada una ven una lámina y responden o actúan: reconocen emociones, eligen cómo comportarse, viven un reparto desigual, piensan qué hacer cuando alguien es maltratado, cuidan el agua y separan residuos, y escuchan a Olisa y Ernesto, dos chicos de otros países. Al superar cada prueba reciben un sticker con la inicial del valor: Solidaridad, Generosidad o Respeto.
+Los chicos son "aspirantes a superhéroes de verdad" y superan seis pruebas de entrenamiento. En cada una ven una lámina y responden o actúan: reconocen emociones, eligen cómo comportarse, viven un reparto desigual, piensan qué hacer cuando alguien es maltratado, cuidan el agua y separan residuos, y escuchan a Olisa y Ernesto, dos chicos de otros países. Al superar cada prueba reciben un sticker con la inicial del valor: Solidaridad, Generosidad o Respeto.
 
 ## Preparación
 1. Conseguí o prepará una lámina por prueba. Los paneles originales son de Manos Unidas (se piden a sus delegaciones en España); si no los tenés, dibujá las escenas que se describen en cada prueba.
@@ -201,8 +201,8 @@ Contá que van a conocer a superhéroes de verdad de otros países y a descubrir
 - ¿Qué superpoder (solidaridad, generosidad o respeto) vamos a usar esta semana?
 
 ## Notas para el educador
-- Es el «recurso didáctico» de la Academia de Superhéroes de Verdad, con paneles grandes impresos, pruebas y stickers que Manos Unidas presta a escuelas de España. Fuera de España hay que reemplazar los paneles por dibujos propios.
-- Se complementa con la ficha «Academia de Superhéroes de Verdad», del mismo personaje (Jotam).
+- Es el "recurso didáctico" de la Academia de Superhéroes de Verdad, con paneles grandes impresos, pruebas y stickers que Manos Unidas presta a escuelas de España. Fuera de España hay que reemplazar los paneles por dibujos propios.
+- Se complementa con la ficha "Academia de Superhéroes de Verdad", del mismo personaje (Jotam).
 - En la prueba 3, cuidá que nadie se quede sin galletita al final: el cierre es buscar juntos un reparto justo.
 - El texto original es un póster de una página; para leerlo mejor, en el texto original de esta ficha las pruebas están ordenadas de la 1 a la 6.
 - Idea y textos: Ángel Bustamante, Mercedes Palombi y Miriam Pardo. Ilustraciones: Enma Bustamante.
@@ -294,6 +294,6 @@ Hacer hincapié en que Olisa y Ernesto no tienen acceso a tantas cosas como ello
 Idea y textos: Ángel Bustamante, Mercedes Palombi y Miriam Pardo.  
 Ilustraciones: Enma Bustamante.
 ---
-**Fuente:** *Recurso didáctico de la Academia de Superhéroes de Verdad*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Recurso didáctico de la Academia de Superhéroes de Verdad*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

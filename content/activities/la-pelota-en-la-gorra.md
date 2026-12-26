@@ -4,7 +4,7 @@ title: "Pelota al Sombrero"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-pelota-en-la-gorra/"
-description: "Las gorras de todos se juntan en el centro. Alguien emboca la pelota en una gorra, y el dueño corre a buscarla y grita «¡Alto!» para intentar tocar a otro."
+description: "Las gorras de todos se juntan en el centro. Alguien emboca la pelota en una gorra, y el dueño corre a buscarla y grita \"¡Alto!\" para intentar tocar a otro."
 summary: "Embocar la pelota en una gorra y escapar del dueño."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -144,8 +144,8 @@ Un juego de puntería con gorras y una pelota: primero hay que embocar en una go
 1. Se marca en el piso un círculo de unos 3 m de radio. En el centro se juntan las gorras (o sombreros) de todos los jugadores, boca arriba, bien juntas. Los jugadores se ponen en el borde del círculo.
 2. Un jugador tira una pelota de tenis tratando de meterla en una gorra que no sea la suya.
 3. Si no emboca, se le pone una marca en su gorra (una piedrita o una ficha). Si erra tres veces, deja de tirar y otro toma su lugar.
-4. Cuando la pelota cae en una gorra, el dueño de esa gorra corre al centro, agarra la pelota y grita «¡Alto!».
-5. Mientras tanto, todos los demás salen corriendo para alejarse, pero cuando escuchan «¡Alto!» se tienen que quedar quietos donde están.
+4. Cuando la pelota cae en una gorra, el dueño de esa gorra corre al centro, agarra la pelota y grita "¡Alto!".
+5. Mientras tanto, todos los demás salen corriendo para alejarse, pero cuando escuchan "¡Alto!" se tienen que quedar quietos donde están.
 6. El que tiene la pelota no puede salir del círculo. Desde ahí trata de pegarle con la pelota a alguno de los demás.
 7. Si no le pega a nadie, se le pone una ficha en su gorra. Si le pega a alguien, el que recibió el pelotazo pasa a ser el que tira la pelota a las gorras.
 
@@ -167,7 +167,7 @@ Un juego de puntería con gorras y una pelota: primero hay que embocar en una go
 Players' hats bunched together in centre of a 10-feet radius circle, players round edge. One throws a tennis ball into one of the hats, not his own, If he misses, a mark is put in his hat, if three times, another takes his place. Owner of the hat in which the ball lodges runs in, picks up ball, and then cries “ halt.” The rest run away but stop at the word. Player with the ball may not leave circle and tries to hit one of the others with ball, if he fails, a chip is put in his hat; one hit becomes IT. Team with fewest chips wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 6, «Egg-if-i-moo (or Hat Ball)». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 6, "Egg-if-i-moo (or Hat Ball)". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -3,14 +3,14 @@ title: "Un Día Pagado con Impuestos"
 duration: "15-20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/un-dia-pagado-con-impuestos/"
-description: "El grupo sigue un día en la vida de una adolescente y, en cada momento, corre hacia el cartel de «Lo pagamos con impuestos» o al de «Lo paga un privado», para descubrir cuántas cosas de todos los días se pagan entre todos."
+description: "El grupo sigue un día en la vida de una adolescente y, en cada momento, corre hacia el cartel de \"Lo pagamos con impuestos\" o al de \"Lo paga un privado\", para descubrir cuántas cosas de todos los días se pagan entre todos."
 summary: "Descubrir, corriendo de un cartel a otro, qué cosas de la vida diaria se pagan con impuestos."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Investigating taxes in your life»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Investigating taxes in your life\""
 original: false
-Origin: "CFPB - Building Blocks «Investigating taxes in your life»"
+Origin: "CFPB - Building Blocks \"Investigating taxes in your life\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -23,7 +23,7 @@ age_group:
 - "rovers"
 momento: "día o noche"
 materials:
-- "Dos carteles: «Lo pagamos con impuestos» y «Lo paga un privado»"
+- "Dos carteles: \"Lo pagamos con impuestos\" y \"Lo paga un privado\""
 - "Las situaciones de esta ficha"
 tools: []
 responsible:
@@ -52,14 +52,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/investigating-taxes-your-life/"
-  caption: "«Investigating taxes in your life», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Investigating taxes in your life\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_investigating-taxes-your-life_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Investigating taxes in your life»"
+- title: "Building Blocks Teacher Guide: \"Investigating taxes in your life\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -276,6 +276,6 @@ Answer: No. A movie theater is a private business. It is paid for using private 
 Investigating taxes in your life
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Investigating taxes in your life»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/investigating-taxes-your-life/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Investigating taxes in your life"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/investigating-taxes-your-life/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

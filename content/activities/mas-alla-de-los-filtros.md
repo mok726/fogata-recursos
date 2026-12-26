@@ -3,12 +3,12 @@ title: "Más Allá de los Filtros"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/mas-alla-de-los-filtros/"
-description: "Cada uno escribe y decora un compromiso de aceptarse tal como es en línea («Me comprometo a amar mi sonrisa de verdad…»). Después diseñan una campaña de belleza real: un póster, una galería de fotos sin filtro o una serie de publicaciones, con una etiqueta propia para sumar a otros."
+description: "Cada uno escribe y decora un compromiso de aceptarse tal como es en línea (\"Me comprometo a amar mi sonrisa de verdad…\"). Después diseñan una campaña de belleza real: un póster, una galería de fotos sin filtro o una serie de publicaciones, con una etiqueta propia para sumar a otros."
 summary: "Crear una campaña de belleza real y sin filtros para inspirar a otros."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Más allá de los filtros» (p. 155)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Más allá de los filtros\" (p. 155)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -134,15 +134,15 @@ Tenemos el poder de cambiar la historia. Esta actividad invita a plantarse frent
 
 ## Desarrollo
 1. **Mi compromiso.** Cada uno escribe un compromiso de aceptar su verdadero yo en línea. Por ejemplo:
-   - «Me comprometo a querer mi sonrisa, mi piel y mi forma de ser de verdad».
-   - «Prometo publicar fotos que muestren quién soy, no quién los filtros dicen que debería ser».
+   - "Me comprometo a querer mi sonrisa, mi piel y mi forma de ser de verdad".
+   - "Prometo publicar fotos que muestren quién soy, no quién los filtros dicen que debería ser".
    Decórenlo: que sea colorido, expresivo y personal.
 2. **La campaña.** Elijan una o varias ideas:
    - un póster, en papel o digital, sobre el amor propio y la belleza natural;
    - una galería o pared de belleza real, de a uno o en grupo;
    - una serie de publicaciones sobre la aceptación del cuerpo;
    - una historia o carrusel de fotos reales, sin filtros;
-   - una etiqueta propia para la campaña (el original propone #BeyondTheFilter, «más allá del filtro»).
+   - una etiqueta propia para la campaña (el original propone #BeyondTheFilter, "más allá del filtro").
 3. Compartan la campaña e inviten a sus amigos a sumarse y a usar su etiqueta.
 
 ## Cierre
@@ -150,12 +150,12 @@ Tenemos el poder de cambiar la historia. Esta actividad invita a plantarse frent
 - ¿Cómo se sintieron al escribir su compromiso?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Más allá de los filtros», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Más allá de los filtros", traducida al rioplatense y adaptada.
 - La campaña funciona igual de bien sin internet: pósters y collages en el local, la escuela o el barrio.
 - Si publican fotos, que sean solo de quienes dieron permiso y, en menores, con autorización de las familias.
-- Con los más grandes, se puede vincular con la salud mental y la alfabetización mediática. Es una buena continuación de «Espejito, Espejito».
+- Con los más grandes, se puede vincular con la salud mental y la alfabetización mediática. Es una buena continuación de "Espejito, Espejito".
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Más allá de los filtros».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Más allá de los filtros".

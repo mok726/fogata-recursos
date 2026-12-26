@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -145,7 +145,7 @@ Un juego tradicional con la ambientación de la Selva. La crecida del río Waing
 - Vivir el marco simbólico de *El Libro de la Selva*.
 
 ## Preparación
-- Marcá un «río» de al menos 12 metros, con dos orillas.
+- Marcá un "río" de al menos 12 metros, con dos orillas.
 - Despejalo de cosas con las que se puedan lastimar.
 - Dejá en una orilla tantos objetos como lobatos.
 
@@ -155,7 +155,7 @@ Un juego tradicional con la ambientación de la Selva. La crecida del río Waing
 3. Cada seisena arma su puente y, como no hay más material, tiene que ir levantando las piezas de atrás para ponerlas adelante. Si alguien pisa el agua… ¡no hay nada que le guste más a un gavial que un lobato!
 4. Al llegar a la otra orilla desarman el puente y dejan el río limpio, con todo el material apilado.
 
-> **Nota de seguridad:** si usan sillas o mesas, que sean firmes y que nadie salte de una a otra. Con lobatos chicos, alcanza con cartones o mantas como «piedras».
+> **Nota de seguridad:** si usan sillas o mesas, que sean firmes y que nadie salte de una a otra. Con lobatos chicos, alcanza con cartones o mantas como "piedras".
 
 ## Cierre
 ¿Trabajaron en equipo? ¿Alguien se sintió líder en algún momento? ¿Se divirtieron?

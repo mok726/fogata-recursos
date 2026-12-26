@@ -179,7 +179,7 @@ Aprendé cómo construir y disfrutar de una fogata al aire libre de manera segur
 
 ## Desarrollo
 1. **Construcción** (20 min): Construí la fogata con la supervisión de un adulto.
-2. **Encendido** (10 min): Enciende la fogata con precaución.
+2. **Encendido** (10 min): Prendé el fuego con precaución.
 3. **Asado** (20 min): Asa alimentos sobre el fuego cuidadosamente.
 4. **Investigación** (15 min): Creá una lista de por qué el fuego es esencial para la supervivencia.
 5. **Investigación** (15 min): Investigá sobre diferentes tipos de madera y su velocidad de combustión.
@@ -189,7 +189,7 @@ Aprendé cómo construir y disfrutar de una fogata al aire libre de manera segur
 ## Cierre
 - ¿Qué aprendiste sobre la construcción segura de fogatas?
 - ¿Cómo podés prevenir incendios forestales?
-- ¿Qué compromiso adquieres para usar el fuego de manera responsable?
+- ¿Qué compromiso asumís para usar el fuego de manera responsable?
 
 ---
 ## Texto original completo de la actividad

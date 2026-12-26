@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El cuento del revés"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El texto de «El cuento del revés» (en Material de apoyo) y sus imágenes"
+  - "El texto de \"El cuento del revés\" (en Material de apoyo) y sus imágenes"
   - "Hojas"
   - "Fibras o crayones"
 tools: []
@@ -151,10 +151,10 @@ rama_rovers:
 # El Cuento del Revés
 
 ## Resumen
-Se lee un cuento rimado que cuenta cómo sería un mundo al revés, en el que gana el que se porta mal: envidioso, egoísta, que no pide perdón. En el medio, se le «da la vuelta» al cuento y se muestra lo que significa ser buena persona. Después cada protagonista dibuja una cualidad de la buena persona y se arma un mural.
+Se lee un cuento rimado que cuenta cómo sería un mundo al revés, en el que gana el que se porta mal: envidioso, egoísta, que no pide perdón. En el medio, se le "da la vuelta" al cuento y se muestra lo que significa ser buena persona. Después cada protagonista dibuja una cualidad de la buena persona y se arma un mural.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«El Cuento del Revés»](../../material/cuento-el-cuento-del-reves/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["El Cuento del Revés"](../../material/cuento-el-cuento-del-reves/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
@@ -164,7 +164,7 @@ Se lee un cuento rimado que cuenta cómo sería un mundo al revés, en el que ga
    - Las personas buenas se sienten superiores a los demás.
    - Las personas buenas comparten y son generosas.
 3. Seguí con preguntas: ¿qué les llamó la atención?, ¿qué es la envidia y es bueno comportarse así?, ¿conocen personas que no comparten?, cuando se hace algo mal o se lastima a otra persona, ¿hay que pedir perdón?
-4. Recordá los versos del final: «Respeta, cuida y aprende a valorar lo que hay en el interior de los demás. Ayuda, perdona y comparte, sin envidias y alegrándote». Preguntá qué aprendieron.
+4. Recordá los versos del final: "Respeta, cuida y aprende a valorar lo que hay en el interior de los demás. Ayuda, perdona y comparte, sin envidias y alegrándote". Preguntá qué aprendieron.
 
 ### Le damos la vuelta al cuento
 1. Al terminar, hagan una lista de qué significa ser buena persona, como dicen los versos del final.
@@ -261,6 +261,6 @@ Colgar en un lugar visible del aula todos los dibujos agrupándolos por la cuali
 Hacer un repaso de todas las propuestas y utilizar el mural para asentar lo trabajado con el cuento.
 
 ---
-**Fuente:** *El cuento del revés*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El cuento del revés*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

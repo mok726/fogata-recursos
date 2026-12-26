@@ -169,7 +169,7 @@ Un juego en línea de simulación: hay que proteger a una comunidad de desastres
 
 ## Notas para el educador
 - **Nota para el educador:** el juego está en inglés (y en otros idiomas según la versión). Con los más chicos, jueguen en equipos con un adulto o un protagonista más grande que ayude con la lectura.
-- La ficha original indica «1 hora» y «30 minutos»; se toma 90 minutos como duración total.
+- La ficha original indica "1 hora" y "30 minutos"; se toma 90 minutos como duración total.
 
 ---
 **Citación requerida / Required citation:**

@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/superheroes-rrd.jpg"
 original: false
 Origin: "Insignia de la Reducción del Riesgo de Desastres - FAO"
-version: "1.00"
+version: "1.01"
 
 branch:
   - Naturaleza
@@ -139,7 +139,7 @@ Escribí una historia y creá una historieta sobre un superhéroe que ayuda a la
 
 ## Preparación
 - Pensá en los superhéroes que conocés.
-- Recordá qué desastres has aprendido.
+- Recordá qué desastres aprendiste.
 
 ## Desarrollo
 1. **Creación** (30 min): Diseñá tu superhéroe y su historia.

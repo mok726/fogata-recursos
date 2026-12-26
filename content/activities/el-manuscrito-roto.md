@@ -158,7 +158,7 @@ Un juego de búsqueda entre dos patrullas: cada una tiene solo la mitad de las i
 
 **La historia:** en algún lugar de los alrededores hay un escondite secreto donde se cree que unos viejos contrabandistas dejaron un tesoro. La única pista es un papel con las indicaciones para llegar, que se rompió en dos a propósito, por seguridad. Es como en un banco donde dos empleados tienen cada uno una llave y hacen falta las dos juntas para abrir la caja fuerte. Dos grupos consiguieron cada uno una mitad del papel y los dos quieren llegar al tesoro.
 
-1. Antes del juego, el que dirige esconde el «tesoro» en algún lugar de la zona.
+1. Antes del juego, el que dirige esconde el "tesoro" en algún lugar de la zona.
 2. En un papel escribe cómo llegar hasta ahí desde el punto de partida: por dónde ir, qué referencias buscar, cuántos pasos dar.
 3. Rompe el papel por el medio, de arriba abajo y de forma irregular, de modo que cada mitad tenga solo la mitad de cada renglón.
 4. Le da una mitad a cada una de las dos patrullas que compiten.
@@ -183,10 +183,10 @@ A secret hiding, place is known to exist somewhere in the neighborhood, but the 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 3: «The Torn Manuscript». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 3: "The Torn Manuscript". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

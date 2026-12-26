@@ -176,7 +176,7 @@ Registrá tus hábitos alimenticios durante una semana y comparalos con lo que c
 
 ## Desarrollo
 1. **Registro** (durante una semana): Anotá todo lo que comés cada día en la tabla.
-2. **Análisis** (15 min): Al final de la semana, revisa lo que has enumerado.
+2. **Análisis** (15 min): Al final de la semana, revisá lo que anotaste.
 3. **Comparación** (15 min): Compará tus hábitos con lo que come una persona que vive con 1 USD al día.
 4. **Reflexión** (15 min): Discutí y reflexioná sobre tus hallazgos con tu grupo.
 5. **Extensión** (opcional): Registrá cuánto pagaron por los alimentos y calculá cuánto podrías comprar con 1 o 2 USD al día.

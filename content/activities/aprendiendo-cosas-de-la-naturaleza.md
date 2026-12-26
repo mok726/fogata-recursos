@@ -11,7 +11,7 @@ summary: "Salir a buscar la hoja que nombra el Viejo Lobo."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -75,7 +75,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -134,7 +134,7 @@ Juego de postas: el Viejo Lobo nombra un árbol y un número, y el lobato de ese
 
 ## Desarrollo
 1. La Manada está de pie y las seisenas en fila india. Cada lobato de cada seisena tiene un número.
-2. El Viejo Lobo dice en voz alta, por ejemplo: «¡Álamo, número 4!». Los lobatos que tienen el número 4 en cada seisena salen a buscar una hoja, una flor o la corteza de un álamo.
+2. El Viejo Lobo dice en voz alta, por ejemplo: "¡Álamo, número 4!". Los lobatos que tienen el número 4 en cada seisena salen a buscar una hoja, una flor o la corteza de un álamo.
 3. Se anota puntos la seisena que llega más rápido con lo pedido.
 4. Los objetos tienen que ser muy sencillos, pero es una gran oportunidad para enseñar algún árbol, flor o hierba nueva.
 
@@ -143,7 +143,7 @@ Juego de postas: el Viejo Lobo nombra un árbol y un número, y el lobato de ese
 
 ## Notas para el educador
 - Pidan hojas o flores caídas, o una sola hoja por planta: nada de arrancar ramas ni corteza del árbol vivo (la corteza, que sea un pedacito ya caído).
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -152,6 +152,6 @@ Juego de postas: el Viejo Lobo nombra un árbol y un número, y el lobato de ese
 La Manada de pié y las Seisenas en fila india. Cada Seisena, será numerada. El Viejo Lobo dirá en voz alta “Álamo” Nº 4: Los Lobatos que tengan el Nº 4 en cada Seisena saldrán a buscar una hoja, flor o la corteza de “Álamo”. Se anotará puntos la Seisena que más rápido llegue con lo pedido. Los objetos deben ser muy sencillos, pero es una gran oportunidad para enseñar algún nuevo árbol, flor, hierba, etc.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 5.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 5.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

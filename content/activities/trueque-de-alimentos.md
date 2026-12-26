@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -73,7 +73,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -142,7 +142,7 @@ translation_notice:
 # Trueque de Alimentos
 
 ## Resumen
-Cada uno trae de casa un alimento que está en peligro de desperdiciarse: porque se acerca su fecha de «consumir preferentemente antes de» o porque a nadie en casa le gusta. Hacen un trueque en el que todos intercambian sus alimentos.
+Cada uno trae de casa un alimento que está en peligro de desperdiciarse: porque se acerca su fecha de "consumir preferentemente antes de" o porque a nadie en casa le gusta. Hacen un trueque en el que todos intercambian sus alimentos.
 
 ## Desarrollo
 1. Avisen a las familias con anticipación qué traer y qué no.

@@ -149,7 +149,7 @@ Cada grupo (de 5 o 6, con un observador) arma una torre y tiene que sacar la may
 
 ## Desarrollo
 1. Dividí la clase en grupos de cinco o seis, con una persona observadora por grupo. Antes de empezar explicá aparte a los observadores su papel: velar por que se cumplan las normas, anotar la estrategia del grupo y contar las fichas; no pueden asesorar. Aclarales que es válido sacar todas las fichas desde arriba, sin seguir las pautas del juego original.
-2. Cada grupo se sienta alrededor de una mesa y arma su torre. Explicá: «Cada grupo tiene una torre similar y el juego consiste en extraer fichas, una a una, para conseguir la mayor cantidad posible. Gana el grupo que más fichas extraiga sin que se le derrumbe la torre. Si se hunde, no se puede volver a montar. Tienen un momento para pensar una estrategia y ensayarla. Una vez definida y conocida por el observador, no se puede cambiar. Cualquier duda me la hacen por lo bajo».
+2. Cada grupo se sienta alrededor de una mesa y arma su torre. Explicá: "Cada grupo tiene una torre similar y el juego consiste en extraer fichas, una a una, para conseguir la mayor cantidad posible. Gana el grupo que más fichas extraiga sin que se le derrumbe la torre. Si se hunde, no se puede volver a montar. Tienen un momento para pensar una estrategia y ensayarla. Una vez definida y conocida por el observador, no se puede cambiar. Cualquier duda me la hacen por lo bajo".
 3. Cuando terminan, cada observador explica la estrategia del grupo, el número de fichas extraídas y si la torre se derrumbó.
 
 ## Cierre
@@ -214,6 +214,6 @@ A continuación, en gran grupo se pasa a una reflexión con preguntas como estas
 #### Ficha de Lectura
 
 ---
-**Fuente:** *Torres de recursos*, de Manos Unidas (2026), sección «Consumo y Ambiente» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Torres de recursos*, de Manos Unidas (2026), sección "Consumo y Ambiente" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

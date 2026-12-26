@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -88,7 +88,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -160,7 +160,7 @@ rama_rovers:
 Un juego de un día entero que corre al mismo tiempo que las actividades normales del campamento. Cada rama o patrulla solo puede usar el agua de su bidón, y anota todo lo que gasta y en qué. A la noche se comparan los resultados con una tabla de referencia y se reflexiona sobre el valor del agua.
 
 ## Desarrollo
-1. **Ambientación:** a la mañana, con todo el Grupo reunido, lean este texto: «Son miembros de una tribu que vive en un lugar donde el agua escasea. El río está contaminado por los metales pesados que una fábrica tira río arriba. La única fuente de agua potable está a varios kilómetros y es difícil llegar. El Consejo de Sabios quiere saber cuánta agua usa el pueblo. Cada vez que llenen su bidón, anótenlo. Al final, los sabios decidirán. El futuro de su tribu depende de cómo usen cada gota».
+1. **Ambientación:** a la mañana, con todo el Grupo reunido, lean este texto: "Son miembros de una tribu que vive en un lugar donde el agua escasea. El río está contaminado por los metales pesados que una fábrica tira río arriba. La única fuente de agua potable está a varios kilómetros y es difícil llegar. El Consejo de Sabios quiere saber cuánta agua usa el pueblo. Cada vez que llenen su bidón, anótenlo. Al final, los sabios decidirán. El futuro de su tribu depende de cómo usen cada gota".
 2. Durante el día, cada grupo usa solo el agua de su bidón y anota cuántas veces lo llena, a qué hora y para qué. También anotan las duchas: cuántas y cuánto tiempo.
 3. Reciben una planilla con una tabla de referencia (ver abajo) y un espacio para sus anotaciones.
 4. **Puesta en común:** diez minutos antes de la cena, todos se juntan, comparan los resultados de cada grupo con la tabla y conversan.

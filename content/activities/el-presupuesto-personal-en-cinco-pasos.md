@@ -11,7 +11,7 @@ summary: "Armar un presupuesto propio, con ingreso fijo o variable, y decidir qu
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #8: Developing a Personal Budget»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #8: Developing a Personal Budget\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -30,8 +30,8 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Una «caja de gastos» con juegos de cuatro tarjetas numeradas, cada una con varios gastos"
-  - "Una «caja de ingresos variables» con tarjetas de distintos montos"
+  - "Una \"caja de gastos\" con juegos de cuatro tarjetas numeradas, cada una con varios gastos"
+  - "Una \"caja de ingresos variables\" con tarjetas de distintos montos"
   - "Afiches y marcadores"
   - "Copias de la plantilla de presupuesto"
   - "Calculadoras (o celulares)"
@@ -148,73 +148,73 @@ Los participantes arman un presupuesto personal para planear mejor cómo usar su
 - Armar un presupuesto personal semanal (con ingreso fijo o variable).
 
 ## Preparación
-- Conviene haber hecho antes «¿De Dónde Sale la Plata?» y «¿Lo Necesito o lo Quiero?».
+- Conviene haber hecho antes "¿De Dónde Sale la Plata?" y "¿Lo Necesito o lo Quiero?".
 - Practicá el ejercicio de la motivación.
-- Prepará en afiches (o en copias) **«El presupuesto en la mano»** (los cinco pasos: anotar, sumar, restar, decidir, cumplir; se puede dibujar como una mano, un paso por dedo) y la **plantilla de presupuesto** (abajo).
-- **Caja de gastos:** con tarjetas chicas (de unos 5 × 8 cm), armá juegos de cuatro tarjetas, cada una con varios gastos distintos (ejemplos abajo). Usá los gastos que salieron en «¿Lo Necesito o lo Quiero?» y en «De los Sueños a las Metas». Numerá las tarjetas del 1 al 4 y hacé tantos juegos como grupos de cuatro vaya a haber. Mezclalas en la caja.
+- Prepará en afiches (o en copias) **"El presupuesto en la mano"** (los cinco pasos: anotar, sumar, restar, decidir, cumplir; se puede dibujar como una mano, un paso por dedo) y la **plantilla de presupuesto** (abajo).
+- **Caja de gastos:** con tarjetas chicas (de unos 5 × 8 cm), armá juegos de cuatro tarjetas, cada una con varios gastos distintos (ejemplos abajo). Usá los gastos que salieron en "¿Lo Necesito o lo Quiero?" y en "De los Sueños a las Metas". Numerá las tarjetas del 1 al 4 y hacé tantos juegos como grupos de cuatro vaya a haber. Mezclalas en la caja.
 - **Caja de ingresos variables:** tarjetas con distintos montos de ingreso, entre el mínimo y el máximo que puede tener por mes un joven del lugar. Vos decidís si querés que a cada grupo le dé déficit o superávit, según en qué quieras que se concentre.
 
 ## Desarrollo
 **Motivación: ¿necesito un presupuesto? (30 minutos)**
-1. Con la caja de gastos: «Cada uno va a sacar una tarjeta. Tienen que escribir un precio realista para cada cosa de su tarjeta. No le muestren a nadie lo que escriben».
-2. Cada uno saca una tarjeta y escribe los montos: el precio, «no sé» o «cero» (si no es quien lo paga).
-3. Asegurá la confidencialidad: «Cuando junte las tarjetas, las voy a mezclar, así nadie sabe quién escribió qué».
+1. Con la caja de gastos: "Cada uno va a sacar una tarjeta. Tienen que escribir un precio realista para cada cosa de su tarjeta. No le muestren a nadie lo que escriben".
+2. Cada uno saca una tarjeta y escribe los montos: el precio, "no sé" o "cero" (si no es quien lo paga).
+3. Asegurá la confidencialidad: "Cuando junte las tarjetas, las voy a mezclar, así nadie sabe quién escribió qué".
 4. Recorré el lugar y juntá las tarjetas.
 5. Armá juegos completos de cuatro (1, 2, 3 y 4) y organizá grupos de cuatro, cada uno con un juego. (La cantidad de gastos por tarjeta se puede ajustar para que, al juntarlas, salga un presupuesto completo).
 6. Cada grupo pone sus tarjetas una debajo de la otra.
-7. Preguntá: «¿Qué grupo tiene todos los casilleros con un monto?».
-8. Si algún grupo tiene casilleros vacíos, preguntá: «¿Qué gastos no tienen monto? ¿Qué puede pasar cuando no sabés cuánto vas a gastar? ¿Y cuando no sabés cuánto vas a ganar?».
-9. Después de escuchar: «¿Por qué es importante calcular los gastos futuros?». Anotá las respuestas.
-10. Concluí: «Hoy vamos a usar una herramienta que ayuda a calcular los gastos futuros y a planear cómo repartir el ingreso para cubrirlos».
+7. Preguntá: "¿Qué grupo tiene todos los casilleros con un monto?".
+8. Si algún grupo tiene casilleros vacíos, preguntá: "¿Qué gastos no tienen monto? ¿Qué puede pasar cuando no sabés cuánto vas a gastar? ¿Y cuando no sabés cuánto vas a ganar?".
+9. Después de escuchar: "¿Por qué es importante calcular los gastos futuros?". Anotá las respuestas.
+10. Concluí: "Hoy vamos a usar una herramienta que ayuda a calcular los gastos futuros y a planear cómo repartir el ingreso para cubrirlos".
 
 **Información (45 minutos)**
 
 *A. ¿Qué es un presupuesto?*
-1. «Un **presupuesto** es un plan con números que muestra cómo vas a usar el ingreso que calculás tener para cubrir los gastos que calculás tener. El futuro puede ser de semanas, meses o incluso años».
+1. "Un **presupuesto** es un plan con números que muestra cómo vas a usar el ingreso que calculás tener para cubrir los gastos que calculás tener. El futuro puede ser de semanas, meses o incluso años".
 2. Mostrá la plantilla de presupuesto y explicá las partes principales (ingresos, gastos, semanas y diferencia entre ingresos y gastos).
-3. «¿Por qué conviene poner más de una semana o un mes?».
-4. Resumí: «Siempre es bueno tener más de una semana o un mes, porque te deja ver con tiempo la plata que vas a ganar (ingresos) y la que vas a gastar (gastos)».
-5. «¿Por qué es importante tener un presupuesto?». Anotá las respuestas.
-6. «Un presupuesto te ayuda a conocer tus gastos futuros y a calcular tus ingresos para alcanzar tus metas financieras, pagar a tiempo, saber qué debés y quién te debe, cuánto vas a poder ahorrar, etc.».
+3. "¿Por qué conviene poner más de una semana o un mes?".
+4. Resumí: "Siempre es bueno tener más de una semana o un mes, porque te deja ver con tiempo la plata que vas a ganar (ingresos) y la que vas a gastar (gastos)".
+5. "¿Por qué es importante tener un presupuesto?". Anotá las respuestas.
+6. "Un presupuesto te ayuda a conocer tus gastos futuros y a calcular tus ingresos para alcanzar tus metas financieras, pagar a tiempo, saber qué debés y quién te debe, cuánto vas a poder ahorrar, etc.".
 
 *B. Cómo se arma un presupuesto*
-1. «Presupuestar es planear cómo vas a usar tu ingreso para cubrir tus gastos. Se hace en cinco pasos». Usá la plantilla mientras explicás.
-2. **Paso 1: Anotar.** «Pensá en todos tus gastos de las semanas o los meses que quieras cubrir. Algunos son semanales o mensuales, como el alquiler, los servicios y la comida. Otros cambian de un mes a otro: anotá los que es muy probable que tengas y al resto llamalo "otros gastos". Acordate de que algunos gastos son metas financieras que te pusiste para cumplir tus sueños, como ahorrar. Anotá cuánto calculás que vas a gastar en cada uno.
+1. "Presupuestar es planear cómo vas a usar tu ingreso para cubrir tus gastos. Se hace en cinco pasos". Usá la plantilla mientras explicás.
+2. **Paso 1: Anotar.** "Pensá en todos tus gastos de las semanas o los meses que quieras cubrir. Algunos son semanales o mensuales, como el alquiler, los servicios y la comida. Otros cambian de un mes a otro: anotá los que es muy probable que tengas y al resto llamalo "otros gastos". Acordate de que algunos gastos son metas financieras que te pusiste para cumplir tus sueños, como ahorrar. Anotá cuánto calculás que vas a gastar en cada uno.
    - **Gastos fijos:** el monto se conoce. Por ejemplo, el alquiler, la cuota del colegio y a veces el transporte a la escuela o al trabajo.
    - **Gastos variables:** como los servicios o los impuestos. El monto no siempre se sabe de antemano porque cambia de un período a otro: tenés que prever cuánto vas a gastar.
    - **Otros gastos:** no son frecuentes, pero sabés que van a venir, como regalos o cosas o servicios que querés tener (por ejemplo, la cuota nueva de un club).
-   - **Ingresos:** calculá cuánto vas a recibir cada semana o mes. Asegurate de anotar el **ingreso neto**: si cobrás un sueldo, lo que llevás a casa después de descuentos e impuestos. Puede venir de varias fuentes: trabajo, ventas, alquileres, ganancias, regalos, la semanal».
-3. **Paso 2: Sumar.** «Sumá todos tus gastos de cada semana y todos tus ingresos de cada semana. Si cobrás a fin de mes, anotá el total de gastos e ingresos del mes».
-4. **Paso 3: Restar.** «Restá el total de gastos al total de ingresos para saber cuánto te sobra (**superávit**) o cuánto te falta (**déficit**)». Mostrá la fila del resultado en la plantilla.
-5. Preguntá: «¿Qué quiere decir un número negativo en tu presupuesto? ¿Y uno positivo?».
-6. Resumí: «Un número positivo es un **superávit**: vas a ganar más de lo que vas a gastar. Un número negativo es un **déficit**: vas a gastar más de lo que vas a ganar. Puede variar de una semana a otra: podés tener plata de más una semana y que te falte a la siguiente».
+   - **Ingresos:** calculá cuánto vas a recibir cada semana o mes. Asegurate de anotar el **ingreso neto**: si cobrás un sueldo, lo que llevás a casa después de descuentos e impuestos. Puede venir de varias fuentes: trabajo, ventas, alquileres, ganancias, regalos, la semanal".
+3. **Paso 2: Sumar.** "Sumá todos tus gastos de cada semana y todos tus ingresos de cada semana. Si cobrás a fin de mes, anotá el total de gastos e ingresos del mes".
+4. **Paso 3: Restar.** "Restá el total de gastos al total de ingresos para saber cuánto te sobra (**superávit**) o cuánto te falta (**déficit**)". Mostrá la fila del resultado en la plantilla.
+5. Preguntá: "¿Qué quiere decir un número negativo en tu presupuesto? ¿Y uno positivo?".
+6. Resumí: "Un número positivo es un **superávit**: vas a ganar más de lo que vas a gastar. Un número negativo es un **déficit**: vas a gastar más de lo que vas a ganar. Puede variar de una semana a otra: podés tener plata de más una semana y que te falte a la siguiente".
 7. **Paso 4: Decidir.** El resultado pide una decisión.
-   a. «¿Qué podés decidir si el número es positivo?». Después de escuchar: «Podés separar esa plata para imprevistos, como un accidente; para un regalo; para cubrir el déficit de las semanas o meses en que los gastos sean más altos que los ingresos. También podés ahorrarla, si todavía no estás ahorrando, o usarla para empezar un pequeño emprendimiento».
-   b. «¿Y si tu presupuesto da negativo, o sea, si tenés más gastos que ingresos?».
-   c. Después de escuchar: «Vas a tener que bajar gastos. Acá sirve lo que vimos de necesidades y deseos. ¿Alguien nos recuerda la diferencia?».
-   d. «Empezá por reconocer lo que no podés dejar (necesidades) y lo que te gustaría tener pero no es necesario (deseos). Fijate si hay deseos que podés sacar o en los que podés gastar menos. Después sumá todos los gastos con los montos nuevos y fijate si la diferencia con tus ingresos da cero o positivo. ¡Ya tenés un presupuesto! Lo que sigue es cumplirlo y ajustarlo cuando haga falta».
-8. **Paso 5: Cumplir.** «Ahora tenés un plan para usar tu ingreso, cubrir tus gastos y alcanzar tus metas. Tiene la información que necesitás para tus decisiones de plata. Puede haber cambios, pero cuidado al hacerlos: cada cambio tiene consecuencias en tu situación».
-9. «Ahora vamos a practicar». (Acá podés hacer un recreo de 15 minutos).
+   a. "¿Qué podés decidir si el número es positivo?". Después de escuchar: "Podés separar esa plata para imprevistos, como un accidente; para un regalo; para cubrir el déficit de las semanas o meses en que los gastos sean más altos que los ingresos. También podés ahorrarla, si todavía no estás ahorrando, o usarla para empezar un pequeño emprendimiento".
+   b. "¿Y si tu presupuesto da negativo, o sea, si tenés más gastos que ingresos?".
+   c. Después de escuchar: "Vas a tener que bajar gastos. Acá sirve lo que vimos de necesidades y deseos. ¿Alguien nos recuerda la diferencia?".
+   d. "Empezá por reconocer lo que no podés dejar (necesidades) y lo que te gustaría tener pero no es necesario (deseos). Fijate si hay deseos que podés sacar o en los que podés gastar menos. Después sumá todos los gastos con los montos nuevos y fijate si la diferencia con tus ingresos da cero o positivo. ¡Ya tenés un presupuesto! Lo que sigue es cumplirlo y ajustarlo cuando haga falta".
+8. **Paso 5: Cumplir.** "Ahora tenés un plan para usar tu ingreso, cubrir tus gastos y alcanzar tus metas. Tiene la información que necesitás para tus decisiones de plata. Puede haber cambios, pero cuidado al hacerlos: cada cambio tiene consecuencias en tu situación".
+9. "Ahora vamos a practicar". (Acá podés hacer un recreo de 15 minutos).
 
 **Práctica (45 minutos)**
 
 *A. Presupuesto de un mes con ingreso fijo*
 1. Con los mismos grupos de la motivación, repartí la plantilla y pediles que hagan los pasos 1 y 2 con los gastos de sus tarjetas:
-   a. «Anoten todos los gastos y los ingresos. En los gastos, empiecen por la semana 1. Donde dice "no sé", pónganse de acuerdo en un monto».
-   b. «Como ingreso, usen un **ingreso fijo** de $25 por semana. Un ingreso fijo es el que tiene el mismo monto todas las semanas, meses o años. No usen el ingreso que pusieron en las tarjetas».
+   a. "Anoten todos los gastos y los ingresos. En los gastos, empiecen por la semana 1. Donde dice 'no sé', pónganse de acuerdo en un monto".
+   b. "Como ingreso, usen un **ingreso fijo** de $25 por semana. Un ingreso fijo es el que tiene el mismo monto todas las semanas, meses o años. No usen el ingreso que pusieron en las tarjetas".
    - *Nota:* elegí un ingreso semanal realista según lo que salió en la motivación (ni el máximo ni el mínimo), para que a algunos grupos les dé déficit y a otros superávit.
 2. Pasá por los grupos para revisar la diferencia entre ingresos y gastos, y que cada uno cuente su resultado.
-3. Que decidan según el resultado: «Los que tienen superávit: ¿qué cambios van a hacer y por qué? Los que tienen déficit: ¿qué cambios van a hacer y por qué?». Dales tiempo y que cada grupo explique su decisión.
+3. Que decidan según el resultado: "Los que tienen superávit: ¿qué cambios van a hacer y por qué? Los que tienen déficit: ¿qué cambios van a hacer y por qué?". Dales tiempo y que cada grupo explique su decisión.
    - *Nota:* es una oportunidad para ver si los grupos con superávit piensan en ahorrar o deciden gastar más (recordales que aumentar gastos aunque sobre plata tiene consecuencias: por ejemplo, les deja menos margen para imprevistos, y hay costos de oportunidad). En los grupos con déficit, fijate si entendieron lo de necesidades y deseos.
 
 *B. Presupuesto con ingreso variable*
-1. «En el ejercicio anterior tenían un ingreso que conocían y esperaban. Ahora van a tener un ingreso que no esperaban y del que no saben el monto exacto de antemano: se llama **ingreso variable**». Que discutan: «¿Cómo afecta eso a sus gastos del mes? ¿Qué ponen como ingreso?», y que compartan.
-   - *Notas:* son preguntas difíciles porque no tienen un monto de partida. Pero la realidad de muchos es que no saben cuándo ni cuánto van a ganar el mes que viene, y el ejercicio simula eso. Respuestas esperadas: «voy a bajar los deseos, lo que no es necesario para vivir»; «voy a calcular el ingreso según lo que hago para ganar plata y lo que gané antes». Lo importante: con ingreso variable, el presupuesto se concentra en las necesidades más que en los deseos.
-2. Cada grupo arma el presupuesto del segundo mes, tomando el que ya tiene como base pero sin saber con certeza ingresos ni gastos. Cuando todos terminaron, cada grupo saca una tarjeta de la caja de ingresos variables y ajusta el presupuesto. Preguntá: «¿Cómo afecta el ingreso variable al presupuesto?».
-3. Después de escuchar: «Vimos que aunque tengas un ingreso variable, como la mayoría de los jóvenes que hacen changas o reciben plata de la familia, igual necesitás un presupuesto. Es importante poner las necesidades antes que los deseos y separar plata cuando sobra, porque no sabés cuánto ni cuándo va a llegar el próximo ingreso».
+1. "En el ejercicio anterior tenían un ingreso que conocían y esperaban. Ahora van a tener un ingreso que no esperaban y del que no saben el monto exacto de antemano: se llama **ingreso variable**". Que discutan: "¿Cómo afecta eso a sus gastos del mes? ¿Qué ponen como ingreso?", y que compartan.
+   - *Notas:* son preguntas difíciles porque no tienen un monto de partida. Pero la realidad de muchos es que no saben cuándo ni cuánto van a ganar el mes que viene, y el ejercicio simula eso. Respuestas esperadas: "voy a bajar los deseos, lo que no es necesario para vivir"; "voy a calcular el ingreso según lo que hago para ganar plata y lo que gané antes". Lo importante: con ingreso variable, el presupuesto se concentra en las necesidades más que en los deseos.
+2. Cada grupo arma el presupuesto del segundo mes, tomando el que ya tiene como base pero sin saber con certeza ingresos ni gastos. Cuando todos terminaron, cada grupo saca una tarjeta de la caja de ingresos variables y ajusta el presupuesto. Preguntá: "¿Cómo afecta el ingreso variable al presupuesto?".
+3. Después de escuchar: "Vimos que aunque tengas un ingreso variable, como la mayoría de los jóvenes que hacen changas o reciben plata de la familia, igual necesitás un presupuesto. Es importante poner las necesidades antes que los deseos y separar plata cuando sobra, porque no sabés cuánto ni cuándo va a llegar el próximo ingreso".
 
 **Aplicación: ¿tenés un presupuesto personal? ¿Qué tiene? (20 minutos)**
-1. «Ahora cada uno va a armar su presupuesto personal para el mes que viene. Sigan los cinco pasos y sean realistas». Recordales que ya juntaron información: los gastos en «¿Lo Necesito o lo Quiero?», los ingresos en «¿De Dónde Sale la Plata?» y las metas en «De los Sueños a las Metas Financieras».
+1. "Ahora cada uno va a armar su presupuesto personal para el mes que viene. Sigan los cinco pasos y sean realistas". Recordales que ya juntaron información: los gastos en "¿Lo Necesito o lo Quiero?", los ingresos en "¿De Dónde Sale la Plata?" y las metas en "De los Sueños a las Metas Financieras".
 2. Recorré el lugar y ayudá a quien lo necesite. Recordales que este presupuesto se usa en el resto del ciclo y les puede servir en su vida.
 
 ## Cierre
@@ -225,12 +225,12 @@ Los participantes arman un presupuesto personal para planear mejor cómo usar su
   d. ¿Cómo podés calcular un ingreso variable en un presupuesto?
   e. ¿Qué más necesitás para empezar a usar tu presupuesto?
 - *Respuestas esperadas:* a. me ayuda a pensar cómo usar mi ingreso para cubrir mis gastos, a pagar a tiempo y a tener una idea de cuánto puedo separar. b. es cuando mis ingresos son más que mis gastos; lo puedo separar, ahorrar o invertir en un emprendimiento. c. bajar o sacar deseos, o postergar algunos pagos (recordá que esta última puede tener consecuencias, como pagar más interés o recargos la próxima vez). d. según lo que gané antes o el tipo de actividades con las que gano plata.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
 - **Montos:** el original usa dólares de 2012. Los pasé a pesos con los mismos números para no cambiar las cuentas; si querés que suenen reales, multiplicalos todos por el mismo número y ajustalos a los precios de hoy.
-- El original cita como referencia la guía «How to budget your expenses» de Smart Personal Money.
+- El original cita como referencia la guía "How to budget your expenses" de Smart Personal Money.
 - Para Caminantes y Rovers, el mismo ejercicio sirve después para el presupuesto de una salida o de un campamento de la comunidad.
 
 ### Plantilla: presupuesto de un mes
@@ -266,7 +266,7 @@ Los participantes arman un presupuesto personal para planear mejor cómo usar su
 | **Superávit (+) o déficit (−)** | $ | | | | |
 
 ### Ejemplo de tarjetas para la caja de gastos
-Cada tarjeta tiene, para cada gasto, una columna por semana (1 a 4) y el total del mes, y al final una fila «Tu ingreso neto».
+Cada tarjeta tiene, para cada gasto, una columna por semana (1 a 4) y el total del mes, y al final una fila "Tu ingreso neto".
 - **Tarjeta 1:** comida; carga del celular; regalos para amigos, familia, la parroquia u otras instituciones; cuota de un préstamo; internet; imprevistos (enfermedad, accidente…).
 - **Tarjeta 2:** remedios; gaseosas y golosinas; transporte; servicios (agua, luz, gas, garrafa, cable…).
 - **Tarjeta 3:** salidas (cine, recitales…); ropa; estudio (cuota, libros…); ayudar a familiares o amigos.

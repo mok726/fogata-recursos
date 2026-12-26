@@ -189,7 +189,7 @@ Construí un modelo del profundo lecho marino con sus características geológic
 ## Cierre
 - ¿Qué características del lecho marino incluiste?
 - ¿Cómo creés que es la vida en el fondo del océano?
-- ¿Qué compromiso adquieres para aprender más sobre el océano profundo?
+- ¿Qué compromiso asumís para aprender más sobre el océano profundo?
 
 ---
 ## Texto original completo de la actividad

@@ -82,7 +82,7 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5039/"
-  - title: "Set de actividades Día Mundial de la Alimentación: «Fiesta colorida» (referencia alternativa)"
+  - title: "Set de actividades Día Mundial de la Alimentación: \"Fiesta colorida\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -140,7 +140,7 @@ rama_rovers: []
 # Fiesta Colorida o Programa de Cocina
 
 ## Resumen
-Quinta etapa (azul) del parche *Girl Powered Nutrition*. Sophie, la amiga de Rebecca, por fin fue al médico; Rebecca la invita a cocinar juntas, y cuando su hermano dice que «los varones no cocinan», le demuestra que cocinar es para todos. Después se elige una actividad: planificar una **fiesta colorida** con comida sana o actuar un **programa de cocina**.
+Quinta etapa (azul) del parche *Girl Powered Nutrition*. Sophie, la amiga de Rebecca, por fin fue al médico; Rebecca la invita a cocinar juntas, y cuando su hermano dice que "los varones no cocinan", le demuestra que cocinar es para todos. Después se elige una actividad: planificar una **fiesta colorida** con comida sana o actuar un **programa de cocina**.
 
 ## Objetivos
 Mensajes clave:
@@ -202,7 +202,7 @@ Ese fin de semana, Rebecca está en la cocina con su familia. Huele riquísimo. 
 
 Faith entra corriendo desde el patio: —¡Quiero ayudar! —Su papá le contesta—: No hasta que te laves muy bien las manos con jabón. Después lavá también las verduras y las frutas antes de usarlas. No queremos que se esparzan los gérmenes. —Faith se lava las manos y ve a Sophie por la ventana—: ¡Llegó! —Sophie entra, se lava las manos también y se pone a cocinar con ellos.
 
-Cuando está todo listo, Sophie, Rebecca, Zack, Faith, la mamá y el papá se lavan las manos con jabón y se sientan a comer juntos. Rebecca les sirve a todos una porción suficiente. Sophie huele su plato: —¡Qué rico huele! —Rebecca le muestra todos los alimentos con hierro que las van a ayudar a estar felices y sanas. Usa todo lo que aprendió sobre alimentación para explicar qué es un «plato arcoíris» y por qué es importante. Al final, el papá les sirve fruta fresca de estación para que todos prueben. —Esto también es una colación excelente y sana, si tienen hambre entre comidas —dice.
+Cuando está todo listo, Sophie, Rebecca, Zack, Faith, la mamá y el papá se lavan las manos con jabón y se sientan a comer juntos. Rebecca les sirve a todos una porción suficiente. Sophie huele su plato: —¡Qué rico huele! —Rebecca le muestra todos los alimentos con hierro que las van a ayudar a estar felices y sanas. Usa todo lo que aprendió sobre alimentación para explicar qué es un "plato arcoíris" y por qué es importante. Al final, el papá les sirve fruta fresca de estación para que todos prueben. —Esto también es una colación excelente y sana, si tienen hambre entre comidas —dice.
 
 Todos se quedan tranquilos, con la panza llena de comida sana y rica.
 
@@ -218,18 +218,18 @@ Todos se quedan tranquilos, con la panza llena de comida sana y rica.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - Si cocinan de verdad, los cuchillos y el fuego los maneja un adulto o se usan con supervisión cercana; elijan recetas sin cocción para esta edad.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
 - **Si no se pueden reunir:** que lean el capítulo 5 con un adulto y planifiquen o preparen juntos una comida sana.
 - **Si tienen tecnología:** miren videos de chicos que prueban desayunos de otras partes del mundo y graben su propio programa probando comidas y colaciones sanas.
@@ -238,5 +238,5 @@ Todos se quedan tranquilos, con la panza llena de comida sana y rica.
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad «Actividades azules: Fiesta colorida / Programa de cocina».
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Fiesta colorida», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad "Actividades azules: Fiesta colorida / Programa de cocina".
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Fiesta colorida", en "Set de actividades Día Mundial de la Alimentación" (2024); enlace en las referencias.

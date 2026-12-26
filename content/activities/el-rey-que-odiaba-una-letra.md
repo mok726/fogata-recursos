@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,10 +140,10 @@ Un juego de ronda: hay que contestar sin usar una letra prohibida.
 ## Desarrollo
 1. Los jugadores se sientan en ronda. Uno es el Gran Mogol (un emperador muy caprichoso) y se para en el medio.
 2. El Gran Mogol anuncia que no soporta una letra, por ejemplo la R.
-3. Después le pregunta a cada jugador, por turno: «¿Qué me vas a dar de cenar?».
-4. Cada uno tiene que contestar enseguida con una comida o bebida que no tenga esa letra: «fideos» sirve, pero «arroz» no.
+3. Después le pregunta a cada jugador, por turno: "¿Qué me vas a dar de cenar?".
+4. Cada uno tiene que contestar enseguida con una comida o bebida que no tenga esa letra: "fideos" sirve, pero "arroz" no.
 5. El que duda demasiado queda afuera. El que dice una comida con la letra prohibida pierde una vida; con tres vidas perdidas, sale.
-6. Conviene cambiar seguido la letra, el Gran Mogol y la pregunta («¿Qué me regalás?», «¿Qué llevo de viaje?»).
+6. Conviene cambiar seguido la letra, el Gran Mogol y la pregunta ("¿Qué me regalás?", "¿Qué llevo de viaje?").
 
 **Cómo se gana:** gana el último que queda.
 
@@ -163,7 +163,7 @@ Un juego de ronda: hay que contestar sin usar una letra prohibida.
 Players in circle, one player is the Grand Mogul and he states that he has an aversion to anything with the letter (say) D in it. He then asks each player in turn what he will give him for dinner and each must answer some food or drink which does not contain the letter D. Hesitaters are counted out, those saying a word with D lose a life, and three lives lost is death. Letter, Mogul, and form of question should change frequently.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 92, «Grand Mogul». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 92, "Grand Mogul". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

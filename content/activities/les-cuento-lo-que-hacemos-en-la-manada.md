@@ -8,9 +8,9 @@ summary: "Cada uno le cuenta a su familia lo vivido en la Manada con una histori
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «¿Les cuento lo que hacemos en la Manada?», área Afectividad, p. 117. Idea original: Equipo REME, Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"¿Les cuento lo que hacemos en la Manada?\", área Afectividad, p. 117. Idea original: Equipo REME, Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -50,7 +50,7 @@ tags:
   - "campamento"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -120,7 +120,7 @@ Al terminar un campamento, después de una actividad que los marcó o al cerrar 
 - Contarle a la familia lo que se hace en la Manada.
 
 ## Desarrollo
-1. Cada uno hace su «relato»: una historieta, un dibujo, un collage, una carta…
+1. Cada uno hace su "relato": una historieta, un dibujo, un collage, una carta…
 2. Lo comparte primero con un compañero de la seisena, después con la seisena y después con toda la Manada.
 3. Cada uno decide cómo se lo va a hacer llegar a su familia. Podés darles ideas: por correo, envuelto en papel de regalo, escondido debajo de la almohada, en mano…
 
@@ -129,11 +129,11 @@ Después de un tiempo, cuando todas las familias lo hayan recibido, el dirigente
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «¿Les cuento lo que hacemos en la Manada?». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "¿Les cuento lo que hacemos en la Manada?". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¿Les cuento lo que hacemos en la Manada?» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¿Les cuento lo que hacemos en la Manada?" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¿LES CUENTO LO QUE
 

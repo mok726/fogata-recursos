@@ -183,7 +183,7 @@ Construí un telescopio para observar la vida bajo el agua en pozas rocosas o ag
 ## Cierre
 - ¿Qué viste bajo el agua?
 - ¿Cómo funciona el telescopio submarino?
-- ¿Qué compromiso adquieres para explorar y cuidar la vida marina?
+- ¿Qué compromiso asumís para explorar y cuidar la vida marina?
 
 ---
 ## Texto original completo de la actividad

@@ -9,7 +9,7 @@ summary: "Repartir el precio de un plátano entre los eslabones de la cadena y d
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 52 y 77-83"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 52 y 77-83"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -62,7 +62,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -71,7 +71,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -131,7 +131,7 @@ El grupo se divide en cinco, uno por cada eslabón de la cadena por la que pasa 
 - Tomar conciencia de que hace falta comunicación entre ellas para un comercio más equitativo y justo.
 
 ## Preparación
-Prepará una ficha por grupo con su rol, el dibujo de un plátano y esta pregunta: «Suponiendo que un plátano cuesta 1 y teniendo en cuenta sus gastos y su trabajo, ¿cuánto les corresponde a ustedes y cuánto al resto de los grupos? (1. Productores, 2. Intermediarios, 3. Compañía internacional, 4. Mayoristas, 5. Minoristas)».
+Prepará una ficha por grupo con su rol, el dibujo de un plátano y esta pregunta: "Suponiendo que un plátano cuesta 1 y teniendo en cuenta sus gastos y su trabajo, ¿cuánto les corresponde a ustedes y cuánto al resto de los grupos? (1. Productores, 2. Intermediarios, 3. Compañía internacional, 4. Mayoristas, 5. Minoristas)".
 
 **Fichas de rol**
 
@@ -153,13 +153,13 @@ Haya acuerdo o no, hagan un debate entre todos (20 min):
 - Si nadie lo menciona, explicá en qué consiste el comercio justo: menos intermediarios, un precio mínimo para quien produce y condiciones de trabajo dignas.
 
 ## Notas para el educador
-- En la guía el plátano cuesta 1 euro. Usá la moneda local o simplemente «1» (o 100 centavos), que facilita repartir en porcentajes.
+- En la guía el plátano cuesta 1 euro. Usá la moneda local o simplemente "1" (o 100 centavos), que facilita repartir en porcentajes.
 - Si querés un dato para el final: según estudios sobre la cadena de la banana, a quienes la cultivan les queda una parte muy chica del precio final, mientras que la mayor parte se la quedan los supermercados y las grandes compañías. Buscá un dato actualizado antes de usarlo.
 - Para seguir con el comercio justo, ver [Alimentos Justos](/activities/alimentos-justos/).
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 52 y Anexo V, pp. 77-83):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 52 y Anexo V, pp. 77-83):**
 
 **Actividad 14. El reparto justo del plátano**
 
@@ -175,9 +175,9 @@ Tanto si se llega a un acuerdo como si no, se hará un debate entre todos los gr
 
 **Materiales necesarios:** Fichas de juego de rol.
 
-**Anexo V. Fichas «El reparto justo del plátano»**
+**Anexo V. Fichas "El reparto justo del plátano"**
 
-Cada ficha termina con la pregunta: «Suponiendo que un plátano cuesta 1 € y teniendo en cuenta vuestros gastos y vuestro trabajo, ¿cuánto consideráis que os corresponde a vosotros y al resto de grupos? 1. Productor/a – 2. Intermediario/a – 3. Compañía Internacional – 4. Mayorista – 5. Minorista».
+Cada ficha termina con la pregunta: "Suponiendo que un plátano cuesta 1 € y teniendo en cuenta vuestros gastos y vuestro trabajo, ¿cuánto consideráis que os corresponde a vosotros y al resto de grupos? 1. Productor/a – 2. Intermediario/a – 3. Compañía Internacional – 4. Mayorista – 5. Minorista".
 
 - **Productores/as.** Representáis a una persona campesina. Con los árboles que poseéis, conseguís 4-6 producciones al año. Para conseguir esa producción trabajáis todo el día junto a vuestra hija e hijo mayor. Vendéis la producción a un intermediario y con el dinero que conseguís, pagáis los gastos de insumos (abonos, pesticidas,...) y las necesidades básicas de la familia (alimentación, vivienda, salud, educación...).
 - **Intermediarios/as.** Representáis al intermediario/a. Compráis los plátanos que recolectan unas 200 personas y los almacenáis. Para ello tenéis tres naves preparadas y vendéis el producto a una compañía internacional de alimentación. Tenéis unos ingresos estables, pero también asumís unos gastos.
@@ -186,4 +186,4 @@ Cada ficha termina con la pregunta: «Suponiendo que un plátano cuesta 1 € y 
 - **Minorista o pequeña tienda.** Representar a un/a minorista. Tenéis una tienda de barrio, que compra los plátanos a un/a mayorista. Las ganancias que tenéis que sacar de cada plátano tienen que ser grandes, porque no es mucha la cantidad que vendéis.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

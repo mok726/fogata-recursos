@@ -4,7 +4,7 @@ title: "Juego Limpio"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/juego-limpio-higiene/"
-description: "Cuatro minijuegos sobre higiene personal: mímica, memotest de objetos y partes del cuerpo, «¿quién empieza?» y buscar la pareja del alimento que llevás en la espalda."
+description: "Cuatro minijuegos sobre higiene personal: mímica, memotest de objetos y partes del cuerpo, \"¿quién empieza?\" y buscar la pareja del alimento que llevás en la espalda."
 summary: "Cuatro minijuegos para aprender hábitos de higiene."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Salud y TIC» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Salud y TIC\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -153,7 +153,7 @@ Antes de jugar, hablen con los castores sobre los hábitos de higiene: lavarse l
 1. **Mímica:** en papelitos, escriban acciones de higiene de todos los días. Uno la representa y su equipo la adivina y lo alienta.
 2. **Memotest:** un mazo de cartas con objetos (jabón, cepillo de dientes, cortaúñas, enjuague bucal) y otro con partes del cuerpo (manos, dientes, uñas, boca). Den vuelta todas las cartas y busquen las parejas: cada objeto con su parte del cuerpo.
 3. **¿Quién empieza?:** todos en ronda menos uno, que sale. Se elige en secreto quién dirige. El que dirige hace una acción de higiene (peinarse, lavarse los dientes) y el resto la copia. El de afuera entra al centro y tiene que adivinar quién la empieza.
-4. **¿Qué alimento soy?:** cada castor lleva pegado en la espalda el dibujo de un alimento, sin verlo. Tiene que encontrar a su pareja (el mismo alimento) sin decirle qué es: solo dando pistas («sos amarillo», «te pelan»).
+4. **¿Qué alimento soy?:** cada castor lleva pegado en la espalda el dibujo de un alimento, sin verlo. Tiene que encontrar a su pareja (el mismo alimento) sin decirle qué es: solo dando pistas ("sos amarillo", "te pelan").
 
 ## Cierre
 - ¿Se divirtieron?

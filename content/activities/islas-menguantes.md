@@ -3,12 +3,12 @@ title: "Islas Menguantes"
 duration: "45 a 90 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/islas-menguantes/"
-description: "Con música, los chicos caminan entre «islas» de diario y, cuando se corta, se suben a una. En cada ronda desaparecen islas sin aviso y cada vez hay más gente afuera. Después se habla de qué pasó, cómo se sintieron y qué tiene que ver con los conflictos, la pobreza y la migración."
+description: "Con música, los chicos caminan entre \"islas\" de diario y, cuando se corta, se suben a una. En cada ronda desaparecen islas sin aviso y cada vez hay más gente afuera. Después se habla de qué pasó, cómo se sintieron y qué tiene que ver con los conflictos, la pobreza y la migración."
 summary: "Un juego de islas que se achican para hablar de las causas de los conflictos y de la solidaridad."
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 32, «Islas menguantes»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 32, \"Islas menguantes\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://ethicseducationforchildren.org/images/zdocs/Aprender-a-vivir-juntos-SP.pdf"
-  caption: "Material completo en que se basa: Fundación Arigatou, «Aprender a vivir juntos» (2008), p. 114"
+  caption: "Material completo en que se basa: Fundación Arigatou, \"Aprender a vivir juntos\" (2008), p. 114"
   icon: "link"
 files: []
 references:
@@ -63,14 +63,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Fundación Arigatou, «Aprender a vivir juntos» (2008), p. 114"
+- title: "Fundación Arigatou, \"Aprender a vivir juntos\" (2008), p. 114"
   url: "https://ethicseducationforchildren.org/images/zdocs/Aprender-a-vivir-juntos-SP.pdf"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Islas menguantes», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Fundación Arigatou, «Aprender a vivir juntos» (2008), p. 114; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Islas menguantes\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Fundación Arigatou, \"Aprender a vivir juntos\" (2008), p. 114; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -120,7 +120,7 @@ rama_rovers:
 # Islas Menguantes
 
 ## Resumen
-Un juego parecido a la silla musical, pero con «islas» de papel de diario. Cada vez quedan menos islas y más gente afuera. El juego sirve para presentar las causas más frecuentes de los conflictos y la importancia de colaborar y de no usar la violencia.
+Un juego parecido a la silla musical, pero con "islas" de papel de diario. Cada vez quedan menos islas y más gente afuera. El juego sirve para presentar las causas más frecuentes de los conflictos y la importancia de colaborar y de no usar la violencia.
 
 ## Objetivos
 - Reconocer cómo es una comunidad que convive en paz.
@@ -144,12 +144,12 @@ Ayudalos a entender que los conflictos son normales y que lo importante es actua
 ## Notas para el educador
 - La charla final es lo central de la actividad: no la saltees.
 - Después de la charla, se puede volver a jugar y desafiarlos a que en la segunda ronda muestren cómo colaboran y se ayudan entre ellos para que nadie quede afuera.
-- La actividad original es de la Fundación Arigatou («Aprender a vivir juntos»), que tiene el material completo en español.
+- La actividad original es de la Fundación Arigatou ("Aprender a vivir juntos"), que tiene el material completo en español.
 - **Seguridad:** cuando las islas son pocas, cuidá que no se empujen ni se suban unos encima de otros.
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 32):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 32):**
 
 **Islas menguantes**
 

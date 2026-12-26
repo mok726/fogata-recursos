@@ -8,7 +8,7 @@ summary: "Filosofar sobre la muerte y el duelo, y expresarlo con el arte."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La mort» (Éclaireurs); «La mort» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La mort\" (Éclaireurs); \"La mort\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -54,10 +54,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1150-mort"
-    caption: "Ficha original: «La mort» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"La mort\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1153-mort"
-    caption: "Ficha original: «La mort» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"La mort\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -149,7 +149,7 @@ La muerte no tiene que ser un tema tabú. Scouts y Caminantes comparten qué es 
 
 ## Desarrollo
 
-**Paso 1: charla sobre la muerte (20 min).** Repartan dos pósits a cada uno. En uno escriben qué significa para ellos «vivir es…» y en el otro «morir es…», y los pegan en dos afiches con esos títulos. Quien quiera explica lo que escribió. Va a haber diferencias: charlen sobre por qué. No todos tenemos la misma sensibilidad ni la misma historia con la muerte, y es importante que cada uno entienda por qué las opiniones son distintas.
+**Paso 1: charla sobre la muerte (20 min).** Repartan dos pósits a cada uno. En uno escriben qué significa para ellos "vivir es…" y en el otro "morir es…", y los pegan en dos afiches con esos títulos. Quien quiera explica lo que escribió. Va a haber diferencias: charlen sobre por qué. No todos tenemos la misma sensibilidad ni la misma historia con la muerte, y es importante que cada uno entienda por qué las opiniones son distintas.
 
 **Paso 2: filosofar sobre la muerte (40 min).** Propongan un taller de filosofía. Pongan afiches en blanco por todo el lugar, cada uno con una pregunta. Los participantes pueden:
 - en grupos chicos, sentarse junto a una pregunta, leerla, charlarla y anotar algunas palabras clave en el afiche. Cada 10 minutos, por ejemplo, el grupo elige otro afiche y pasa a la pregunta siguiente;
@@ -165,7 +165,7 @@ Preguntas posibles:
 - ¿Morirías por defender tus ideas?
 - ¿Qué te gustaría haber hecho antes de morir?
 
-Al terminar, cada uno comparte libremente lo que pensó. Después, en grupo grande, muestren el gráfico de las etapas del duelo (anexo de Les Scouts; la «curva del duelo»). Expliquen cada etapa y dejen que se expresen sobre el tema.
+Al terminar, cada uno comparte libremente lo que pensó. Después, en grupo grande, muestren el gráfico de las etapas del duelo (anexo de Les Scouts; la "curva del duelo"). Expliquen cada etapa y dejen que se expresen sobre el tema.
 
 **Paso 3: expresar lo que sentimos con el arte (30 min).** El arte ayuda a desarrollar la resiliencia: expresa, comunica y vincula, y permite expresar las emociones con libertad. Propongan que cada uno haga una obra sobre un lindo recuerdo vivido con una persona, viva o fallecida: una pintura, una foto, una canción, un slam o lo que quiera. Después, quien quiera la presenta al grupo.
 
@@ -176,21 +176,21 @@ Terminen con una vuelta de palabra: cada uno cuenta cómo se siente y qué se ll
 - **Por qué hablar de la muerte:** con los chicos, la muerte no tiene que ser un tema tabú. No hay que esquivar su curiosidad ni presentarla como algo negativo, sino simplemente como un hecho. Lo que no se dice y las preguntas sin respuesta pueden generarles angustia y culpa.
 - **A esta edad** la idea de la muerte ya está formada. Las preguntas son más existenciales: qué hay después, la propia muerte, el sentido de la vida.
 - **Cuidado:** como en las versiones de 2006, no conviene hacer esta actividad si alguien del grupo está atravesando una pérdida reciente; si lo hacen, hablen antes con esa persona y su familia. Si alguien se angustia, acompáñenlo aparte y sigan el protocolo de cuidado de su organización. Respeten todas las creencias, también la de quienes no creen en nada después de la muerte.
-- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): «Si même les arbres meurent», de Jeanne Benameur; «Óscar y Mamie Rose», de Éric-Emmanuel Schmitt; «Pourquoi on meurt?», de Françoise de Guibert y Marie-Sabine Roger.
+- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): "Si même les arbres meurent", de Jeanne Benameur; "Óscar y Mamie Rose", de Éric-Emmanuel Schmitt; "Pourquoi on meurt?", de Françoise de Guibert y Marie-Sabine Roger.
 - **Anexo:** la curva del duelo está como adjunto en la ficha original (ver enlaces). No la reproducimos.
 - **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](/activities/hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](/activities/rincones-sobre-la-muerte/).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «La mort»
+### Éclaireurs: "La mort"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1150-mort>
 
 Étape 1 Discussion autour du thème de la mort (20’)
 
-Donne à chaque participant 2 post-it. Demande leur d’écrire sur les post-it ce que représentent ces deux phrases « vivre, c’est.. » et « mourir, c’est… » pour eux et de venir les coller sur deux panneaux intitulés par les deux thèmes. Demande aux participants, s’ils le souhaitent, d’expliquer ses réflexions aux autres. Il y aura des divergences entre les différentes représentations. Discutez ensemble des raisons de celles-ci. Tout le monde n’a pas la même sensibilité, ni le même vécu par rapport à la mort, il est important que chacun comprenne pourquoi les avis sont différents.
+Donne à chaque participant 2 post-it. Demande leur d’écrire sur les post-it ce que représentent ces deux phrases "vivre, c’est.." et "mourir, c’est…" pour eux et de venir les coller sur deux panneaux intitulés par les deux thèmes. Demande aux participants, s’ils le souhaitent, d’expliquer ses réflexions aux autres. Il y aura des divergences entre les différentes représentations. Discutez ensemble des raisons de celles-ci. Tout le monde n’a pas la même sensibilité, ni le même vécu par rapport à la mort, il est important que chacun comprenne pourquoi les avis sont différents.
 
 Étape 2 Philosopher autour de la mort (40’)
 
@@ -246,13 +246,13 @@ Pourquoi on meurt ? La question de la mort, Françoise de Guibert, 2001. Une his
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Pionniers: «La mort»
+### Pionniers: "La mort"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1153-mort>
 
 Étape 1 : Discussion autour du thème de la mort (20’)
 
-Donne à ton groupe 2 post-it avec écrit « Vivre c’est… » sur l’un et « Mourir c’est… » sur l’autre.
+Donne à ton groupe 2 post-it avec écrit "Vivre c’est…" sur l’un et "Mourir c’est…" sur l’autre.
 
 Demande leur d’écrire sur les post-it ce que représentent ces deux phrases pour eux et de venir les coller sur deux panneaux intitulés par les deux thèmes. Demande à chaque participant d’expliquer leurs réflexions aux autres. Il y aura des divergences entre les différentes représentations. Discutez ensemble de la raison de ces divergences.   Tout le monde n’a pas la même sensibilité par rapport à la mort, il est important que chacun comprenne pourquoi il y a des divergences au sein du groupe.
 

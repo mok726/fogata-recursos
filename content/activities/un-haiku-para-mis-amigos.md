@@ -8,7 +8,7 @@ summary: "Un poema corto para agradecer a los amigos, tan distintos a uno."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «My World Thinking Day Haiku»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"My World Thinking Day Haiku\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "My World Thinking Day Haiku"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -140,8 +140,8 @@ Un haiku es un poema japonés muy corto, de tres versos con 5, 7 y 5 sílabas, q
    - *pen-sa-mos-di-fe-ren-te* (7)
    - *y-nos-que-re-mos* (5)
 
-   El ejemplo del original, en inglés, es «Just one of the girls / Different in many ways / Thoughtful like them all» («Una más del grupo / distinta de muchas formas / atenta como todas»). Si querés, escriban uno entre todos en el pizarrón antes de empezar.
-2. Consigna: «Pensá en tu grupo de amigos. Sabés que son personas muy distintas en muchas cosas, pero el mundo parece mejor cuando estás con ellos. Deciles que los valorás, con sus diferencias, con un haiku de tres versos.»
+   El ejemplo del original, en inglés, es "Just one of the girls / Different in many ways / Thoughtful like them all" ("Una más del grupo / distinta de muchas formas / atenta como todas"). Si querés, escriban uno entre todos en el pizarrón antes de empezar.
+2. Consigna: "Pensá en tu grupo de amigos. Sabés que son personas muy distintas en muchas cosas, pero el mundo parece mejor cuando estás con ellos. Deciles que los valorás, con sus diferencias, con un haiku de tres versos."
 3. El primer verso tiene 5 sílabas; el segundo, 7; y el tercero, de nuevo 5.
 4. Pueden ilustrarlo en papel o compartirlo en línea.
 5. Cuando todos terminen, compartan los haikus con el grupo. Siempre es lindo valorar a quienes hacen que el mundo valga la pena.
@@ -152,16 +152,16 @@ Un haiku es un poema japonés muy corto, de tres versos con 5, 7 y 5 sílabas, q
 - ¿Qué tienen en común los haikus del grupo? ¿Qué diferencias tienen nuestros amigos con nosotros, y por qué los valoramos igual?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - En castellano, al contar sílabas poéticas, dos vocales seguidas entre palabras pueden unirse en una sola (sinalefa). Para chicos alcanza con contar sílabas comunes.
 
 ## Texto original completo de la actividad
 
-Actividad «My World Thinking Day Haiku» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "My World Thinking Day Haiku" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 • Recognise what diversity means to each participant. • e Reflect on what connects you with others. • Celebrate diversity and creativity. • Paper • Pen Lo J arate ¢ Painting / Colouring Materials POOF + Mobile Phone / Tablet x 20 minutes l} 1+ WHAT A Haiku is a very short form of Japanese poetry in 3 phrases. It uses the 5 - 7 - 5 HAPPENS syllable count and the lines do not have to rhyme. Here's an example: Just one of the girls (5 syllables) 1234 5 Dif-fer-rent in ma-ny ways (7 syllables) 12 34567 Thought-ful like them all (5 syllables) 4 23 4 5 Give the following directions to participants: 1. Think about your circle of friends. You know you are very different people in many ways, but the world seems to be a better place whenever you're with them. Let them know you appreciate them despite your differences through a Haiku. Use only 3 phrases. 2. The first phrase must only have 5 syllables; the second must have 7 syllables; and the third must again have 5 (as in the example above). You may choose whether to use a pen and paper to illustrate it in art form or you could go paperless by joining the worldwide conversation using the hashtags #lnOurHands #WTD2020 #WorldThinkingDay 3. When you're all done, share your Haiku with your fellow Girl Guides and Girl Scouts. It is always nice to appreciate people who make our world worth living in. ia If doing a Haiku seems difficult, the group could create a word cloud or a chant instead.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «My World Thinking Day Haiku». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "My World Thinking Day Haiku". London: WAGGGS.

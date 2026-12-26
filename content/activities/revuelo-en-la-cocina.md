@@ -2,11 +2,11 @@
 # ========== METADATOS OBLIGATORIOS ==========
 title: "Revuelo en la Cocina"
 duration: "1 hora 15 minutos"
-duration_detail: "Juego «¿Chicas o chicos?»: 20 minutos. Lectura y charla: 25 minutos. Reparto de tareas: 30 minutos"
+duration_detail: "Juego \"¿Chicas o chicos?\": 20 minutos. Lectura y charla: 25 minutos. Reparto de tareas: 30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/revuelo-en-la-cocina/"
-description: "Un cuento en verso donde los cubiertos «chicos» se creen más importantes que las «chicas», para hablar de igualdad entre niños y niñas y del reparto de las tareas del hogar."
-summary: "Cuando los cubiertos «chicos» se van de la mesa, aprendemos que todos son importantes."
+description: "Un cuento en verso donde los cubiertos \"chicos\" se creen más importantes que las \"chicas\", para hablar de igualdad entre niños y niñas y del reparto de las tareas del hogar."
+summary: "Cuando los cubiertos \"chicos\" se van de la mesa, aprendemos que todos son importantes."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Revuelo en la cocina» e ilustraciones (en el material original)"
+  - "El cuento \"Revuelo en la cocina\" e ilustraciones (en el material original)"
   - "Hojas y fibras de colores"
   - "Hoja de actividades con las tareas del hogar (verde y roja)"
 tools: []
@@ -154,19 +154,19 @@ rama_rovers:
 # Revuelo en la Cocina
 
 ## Resumen
-Los utensilios de cocina son los protagonistas: los «chicos» (el tenedor, el plato, el vaso, el cuchillo, el salero, el cazo) se creen más importantes y se van de la mesa; las «chicas» (la cuchara, la copa, la bandeja, la servilleta, la escudilla) sacan la comida adelante igual. Los protagonistas reflexionan sobre la igualdad entre varones y mujeres y sobre quién hace las tareas de la casa.
+Los utensilios de cocina son los protagonistas: los "chicos" (el tenedor, el plato, el vaso, el cuchillo, el salero, el cazo) se creen más importantes y se van de la mesa; las "chicas" (la cuchara, la copa, la bandeja, la servilleta, la escudilla) sacan la comida adelante igual. Los protagonistas reflexionan sobre la igualdad entre varones y mujeres y sobre quién hace las tareas de la casa.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«Revuelo en la Cocina»](../../material/cuento-revuelo-en-la-cocina/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["Revuelo en la Cocina"](../../material/cuento-revuelo-en-la-cocina/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### ¿Chicas o chicos?
-1. Colgá a la vista el póster con las ilustraciones del cuento. Explicá que van a escuchar una historia sobre los utensilios de la mesa, algunos «chicos» y otros «chicas», y que los que llevan «el» delante son chicos y los que llevan «la» son chicas.
+1. Colgá a la vista el póster con las ilustraciones del cuento. Explicá que van a escuchar una historia sobre los utensilios de la mesa, algunos "chicos" y otros "chicas", y que los que llevan "el" delante son chicos y los que llevan "la" son chicas.
 2. Repasá varias veces la lista: chicos (el tenedor, el plato, el vaso, el cuchillo, el salero, el cazo) y chicas (la cuchara, la copa, la bandeja, la servilleta, la escudilla).
 3. Cada protagonista dibuja y colorea un utensilio (repartilos para que estén todos). Marcá en el piso o la pared dos lugares, el de las chicas y el de los chicos, y cada uno ubica su utensilio donde corresponde. Repitan hasta que quede claro.
 
 ### Leemos el cuento
 1. Leé el cuento apoyándote en las ilustraciones hasta asegurarte de que se entendió el mensaje.
-2. Conversen: ¿qué les gustó más y por qué? ¿Por qué los cubiertos «chicos» se van de la mesa? ¿Son más importantes que las «chicas»? ¿Logran las «chicas» sacar la comida adelante? ¿Conocen algún ejemplo en el mundo real en que los varones se sientan superiores a las mujeres? Con ejemplos sencillos, hablá de la desigualdad y la discriminación hacia las mujeres.
+2. Conversen: ¿qué les gustó más y por qué? ¿Por qué los cubiertos "chicos" se van de la mesa? ¿Son más importantes que las "chicas"? ¿Logran las "chicas" sacar la comida adelante? ¿Conocen algún ejemplo en el mundo real en que los varones se sientan superiores a las mujeres? Con ejemplos sencillos, hablá de la desigualdad y la discriminación hacia las mujeres.
 3. Insistí en que todos tenemos cosas que hacemos bien (correr, dibujar, bailar) y niños y niñas pueden hacer las mismas cosas, que hay que valorar lo que hacen bien los demás y que en equipo los resultados son mejores.
 
 ### Reparto de tareas
@@ -317,6 +317,6 @@ Idea clave: Valorar las acciones que los/as demás hacen por ti
 
 
 ---
-**Fuente:** *Revuelo en la cocina*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Revuelo en la cocina*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -192,7 +192,7 @@ h) ¿Cómo creés que se compara tu uso de agua con personas en otros países?
 i) Condiciones como sequía, contaminación, aumento de población y distribución desigual de los recursos naturales amenazan nuestro suministro de agua. ¿Qué podría pasar si nos enfrentáramos a una escasez extrema de agua? (El costo aumentaría, nuestro uso tendría que disminuir, el acceso sería menos confiable, las prácticas de conservación serían más comunes, etc.)
 
 ### Paso 4: Compromiso familiar
-6. Finalmente, pide a cada participante que escriba un breve boletín para sus padres informando sobre los resultados de sus auditorías. Con la ayuda de sus familiares, pediles que piensen en formas de conservar agua en casa. En una próxima reunión, podés pedir a cada participante que comparta las soluciones que encontraron.
+6. Por último, pedí a cada participante que escriba un breve boletín para sus padres informando sobre los resultados de sus auditorías. Con la ayuda de sus familiares, pediles que piensen en formas de conservar agua en casa. En una próxima reunión, podés pedir a cada participante que comparta las soluciones que encontraron.
 
 ## Auditoría Personal del Agua
 
@@ -202,7 +202,7 @@ Respondé las siguientes preguntas sobre tu uso de agua hoy. Si no sabés los n�
 
 | Pregunta | Respuesta | Cálculo | Total |
 |----------|-----------|---------|-------|
-| 1. ¿Cuántas veces hoy has tirado de la cadena del inodoro? | | Multiplica este número por 3. El inodoro promedio usa 11.4 litros de agua por descarga. | ____ L |
+| 1. ¿Cuántas veces hoy tiraste la cadena del inodoro? | | Multiplica este número por 3. El inodoro promedio usa 11.4 litros de agua por descarga. | ____ L |
 | 2. ¿Te duchaste o bañaste? | | Escribe 150 litros si te bañaste. Escribí 30 litros por cada minuto que estuviste en la ducha. | ____ L |
 | 3. ¿Cuántas veces funcionó el lavavajillas hoy en tu casa? | | Aproximadamente 40 litros por carga. | ____ L |
 | 4. ¿Cuántas cargas de lavadora hiciste hoy en tu casa? | | Multiplica por 150 (o 90 si tenés lavadora de carga frontal). | ____ L |

@@ -4,7 +4,7 @@ title: "Todavía No Encontré lo que Busco"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/aun-no-he-encontrado-lo-que-busco/"
-description: "A partir de «I Still Haven't Found What I'm Looking For», de U2, el clan conversa sobre la búsqueda personal y espiritual."
+description: "A partir de \"I Still Haven't Found What I'm Looking For\", de U2, el clan conversa sobre la búsqueda personal y espiritual."
 summary: "Una canción de U2 para hablar de búsqueda y sentido."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -135,7 +135,7 @@ rama_rovers:
 # Todavía No Encontré lo que Busco
 
 ## Resumen
-U2 nació como una banda muy marcada por su herencia católica irlandesa. *The Joshua Tree* (1987) los lanzó al mundo y cerró su etapa más mística. En «I Still Haven't Found What I'm Looking For» alguien lo intentó todo y sigue buscando. Sirve para darle un valor positivo a la búsqueda y a las inquietudes sobre uno mismo y la vida.
+U2 nació como una banda muy marcada por su herencia católica irlandesa. *The Joshua Tree* (1987) los lanzó al mundo y cerró su etapa más mística. En "I Still Haven't Found What I'm Looking For" alguien lo intentó todo y sigue buscando. Sirve para darle un valor positivo a la búsqueda y a las inquietudes sobre uno mismo y la vida.
 
 > **Sobre el texto:** La letra de la canción (U2) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
 
@@ -148,7 +148,7 @@ U2 nació como una banda muy marcada por su herencia católica irlandesa. *The J
    - ¿Qué les pareció la canción?
    - ¿Qué quería transmitir el autor?
    - ¿Hay alguna enseñanza para la vida diaria?
-   - ¿Qué les sugieren palabras como «cruz», «vergüenza», «reino», «lazos», «cadenas»?
+   - ¿Qué les sugieren palabras como "cruz", "vergüenza", "reino", "lazos", "cadenas"?
    - ¿Se sienten identificados?
 
 > **Nota para el educador:** la canción tiene referencias cristianas. Abrí la charla para que cada uno hable desde sus propias creencias, o desde ninguna.
@@ -165,7 +165,7 @@ ROVERS/COMPAÑEROS
 ESTOY BUSCANDO”
 Destinatarios/as: jóvenes de 17 a 21 años
 
-*[Letra de «I Still Haven't Found What I'm Looking For», de U2, omitida por derechos de autor]*
+*[Letra de "I Still Haven't Found What I'm Looking For", de U2, omitida por derechos de autor]*
 
 **OBJETIVOS**
 

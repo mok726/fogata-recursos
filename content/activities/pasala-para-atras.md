@@ -153,7 +153,7 @@ Una carrera de relevos entre dos equipos: la pelota pasa de mano en mano a lo la
 1. Se necesitan dos pelotas de goma huecas (también sirve un par de guantes de boxeo).
 2. Los jugadores se dividen en dos equipos iguales. Cada equipo se forma en fila india, y las dos filas quedan una al lado de la otra.
 3. El guía de cada equipo se para primero en su fila, con la pelota.
-4. A la señal de «¡Ya!», el guía pasa la pelota hacia atrás por entre sus piernas al que tiene detrás. Este la pasa igual al siguiente, y así hasta llegar al último.
+4. A la señal de "¡Ya!", el guía pasa la pelota hacia atrás por entre sus piernas al que tiene detrás. Este la pasa igual al siguiente, y así hasta llegar al último.
 5. El último sale corriendo con la pelota por afuera de su fila y se la entrega al guía.
 
 **Cómo se gana:** gana el equipo que devuelve primero la pelota a su guía.
@@ -179,10 +179,10 @@ This game can be played either in the clubroom or out of doors, and two or more 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 13: «Pass It on». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 13: "Pass It on". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

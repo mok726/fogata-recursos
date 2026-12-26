@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,13 +140,13 @@ rama_rovers:
 Un juego de ingenio por equipos: hay que armar un mensaje con las letras de una palabra.
 
 ## Desarrollo
-1. El que dirige dice una palabra y un tema. Por ejemplo: «FOGÓN» y «un telegrama del Jefe Scout».
-2. Cada equipo arma un telegrama sobre ese tema, en el que cada palabra empieza con una letra de «fogón», en el mismo orden: F, O, G, O, N. Por ejemplo: «Felices. Olvidamos Galletitas. Organizamos Nuevamente. EL JEFE».
+1. El que dirige dice una palabra y un tema. Por ejemplo: "FOGÓN" y "un telegrama del Jefe Scout".
+2. Cada equipo arma un telegrama sobre ese tema, en el que cada palabra empieza con una letra de "fogón", en el mismo orden: F, O, G, O, N. Por ejemplo: "Felices. Olvidamos Galletitas. Organizamos Nuevamente. EL JEFE".
 3. Los telegramas eran mensajes cortos que se mandaban por el correo y se cobraban por palabra; por eso eran tan breves.
 
 **Cómo se gana:** gana el mejor telegrama hecho en menos tiempo.
 
-**Armar oraciones (variante del original):** el que dirige dice una palabra, por ejemplo «CONEJO». Cada jugador del equipo, por turno, dice una palabra que empiece con la letra que le toca, de modo que entre todos armen una oración que tenga sentido: «Carlos Olvidó Nuestras Empanadas, Juana Odió» (seis jugadores, una palabra cada uno). La palabra elegida tiene tantas letras como jugadores tiene cada equipo. Gana la mejor oración armada en menos tiempo.
+**Armar oraciones (variante del original):** el que dirige dice una palabra, por ejemplo "CONEJO". Cada jugador del equipo, por turno, dice una palabra que empiece con la letra que le toca, de modo que entre todos armen una oración que tenga sentido: "Carlos Olvidó Nuestras Empanadas, Juana Odió" (seis jugadores, una palabra cada uno). La palabra elegida tiene tantas letras como jugadores tiene cada equipo. Gana la mejor oración armada en menos tiempo.
 
 ## Cierre
 - ¿Qué era un telegrama? ¿Por qué se escribía tan corto? (Se pagaba por palabra.)
@@ -168,7 +168,7 @@ Players in teams. Leader mentions a word and a subject, e.g. “Skiff and Chief 
 Players in teams. Leader mentions a word (say) “Rabbit,” each player of each team must say a word in his turn, beginning with the letters of “Rabbit” in turn, so that the whole team make up a reasonable sentence. E.g., 1st player, Rain; 2nd, Angered; 3rd, Big; 4th, Burly; 5th, Idiotic; 6th, Thomas. Best sentence in shortest time wins. Word of origin has as many letters as there are players in the teams.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, «Telegrams» y n.º 19, «Sentence Making». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 22, "Telegrams" y n.º 19, "Sentence Making". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

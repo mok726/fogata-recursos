@@ -152,7 +152,7 @@ En el campamento, todo lo que queda en el suelo se moja con el rocío, se embarr
 
 ## Desarrollo
 1. **Diseño (10 min).** La patrulla mide sus mochilas y decide el largo y la altura: unos **40 cm** del suelo alcanzan para que no las moje el agua que corre si llueve.
-2. **Las patas y el marco (40 min).** Armen dos «caballetes» con dos patas cruzadas en tijera o dos patas y un travesaño de 60 cm con amarre cuadrado. Únanlos con los dos largueros de 2 m.
+2. **Las patas y el marco (40 min).** Armen dos "caballetes" con dos patas cruzadas en tijera o dos patas y un travesaño de 60 cm con amarre cuadrado. Únanlos con los dos largueros de 2 m.
 3. **La base (20 min).** Aten palitos o cañas atravesados sobre los largueros, separados unos 10 cm, para que las mochilas no se caigan entre los largueros.
 4. **El zapatero (10 min).** En una punta, aten palitos verticales de 30 cm. Las botas se cuelgan boca abajo: no les entra agua ni bichos y se airean.
 5. **El techo (10 min).** Dejen el nylon enrollado arriba del estante, atado de un lado. Si llueve, se baja y se ata del otro lado, sin tener que buscar nada.

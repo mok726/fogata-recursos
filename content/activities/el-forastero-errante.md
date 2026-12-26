@@ -11,11 +11,11 @@ summary: "Seguir con el mapa un viaje contado sin nombres de lugares."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -62,20 +62,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -131,11 +131,11 @@ rama_rovers:
 # El Forastero Errante
 
 ## Resumen
-Todos tienen el mismo mapa. El dirigente arranca diciendo de qué pueblo o esquina sale el forastero y después cuenta su viaje como un cuento, pero sin nombrar lugares: «cruzó un río por un puente, llegó a una estación de tren, subió una loma con una antena arriba…». Cada uno va siguiendo el recorrido con el dedo en el mapa. Al final hay que decir dónde terminó el forastero.
+Todos tienen el mismo mapa. El dirigente arranca diciendo de qué pueblo o esquina sale el forastero y después cuenta su viaje como un cuento, pero sin nombrar lugares: "cruzó un río por un puente, llegó a una estación de tren, subió una loma con una antena arriba…". Cada uno va siguiendo el recorrido con el dedo en el mapa. Al final hay que decir dónde terminó el forastero.
 
 ## Preparación
 1. Elegí en el mapa un recorrido con cosas que se vean en el mapa: puentes, cruces, vías, arroyos, lomas, una capilla, una escuela.
-2. Escribí el cuento del viaje describiendo cada cosa sin nombrarla. Sumá pistas de rumbo: «el sol de la mañana le daba en la cara» (iba hacia el este).
+2. Escribí el cuento del viaje describiendo cada cosa sin nombrarla. Sumá pistas de rumbo: "el sol de la mañana le daba en la cara" (iba hacia el este).
 3. Anotá en tu mapa el punto exacto donde termina.
 
 ## Desarrollo
@@ -161,4 +161,4 @@ Cada patrulla escribe su propio viaje del forastero y se lo lee a otra patrulla 
 - Estamos en el hemisferio sur: al mediodía el sol queda hacia el norte. Si alguno se orienta por el sol, que lo tenga en cuenta.
 
 ---
-**Fuente:** inspirada en el juego «El Forastero Errante» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "El Forastero Errante" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

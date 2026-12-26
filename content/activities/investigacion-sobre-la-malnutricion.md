@@ -178,7 +178,7 @@ Investigá diferentes formas de malnutrición, sus causas y efectos en diferente
 ## Cierre
 - ¿Qué formas de malnutrición descubriste?
 - ¿Cómo afectan a las personas?
-- ¿Qué compromiso adquieres para ayudar a combatir la malnutrición?
+- ¿Qué compromiso asumís para ayudar a combatir la malnutrición?
 
 ---
 ## Texto original completo de la actividad

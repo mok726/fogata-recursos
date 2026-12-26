@@ -3,13 +3,13 @@ title: "Dar Vuelta la Lona"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/dar-vuelta-la-lona/"
-description: "El grupo «pone» sobre una lona las injusticias que vio en su escuela o barrio, se para encima y tiene que darla vuelta sin bajarse. Para pensar cómo apoyarse para defender la justicia."
-summary: "Dar vuelta una lona sin bajarse para pensar cómo «dar vuelta» las injusticias juntos."
+description: "El grupo \"pone\" sobre una lona las injusticias que vio en su escuela o barrio, se para encima y tiene que darla vuelta sin bajarse. Para pensar cómo apoyarse para defender la justicia."
+summary: "Dar vuelta una lona sin bajarse para pensar cómo \"dar vuelta\" las injusticias juntos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "The PeaceJam Foundation"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Turn It Around»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Turn It Around\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -66,13 +66,13 @@ references:
   - title: "Turn It Around"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo «Compassion in Action» de The PeaceJam Foundation, incluida por la AMGS en su paquete."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo \"Compassion in Action\" de The PeaceJam Foundation, incluida por la AMGS en su paquete."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -80,7 +80,7 @@ attributions:
     role: "autora y titular de los derechos de autor"
     year: 2020
   - entity: "The PeaceJam Foundation"
-    role: "autora de la actividad original (currículo «Compassion in Action»), incluida por la AMGS en su paquete"
+    role: "autora de la actividad original (currículo \"Compassion in Action\"), incluida por la AMGS en su paquete"
   - entity: "Mariano S. Cosentino"
     role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
@@ -128,7 +128,7 @@ rama_rovers:
 # Dar Vuelta la Lona
 
 ## Resumen
-El grupo charla sobre las injusticias que vio en su escuela o barrio y las «pone» sobre una lona. Después se para encima y tiene que darla vuelta sin bajarse: «dar vuelta la página». Es una actividad de la etapa «Juntos».
+El grupo charla sobre las injusticias que vio en su escuela o barrio y las "pone" sobre una lona. Después se para encima y tiene que darla vuelta sin bajarse: "dar vuelta la página". Es una actividad de la etapa "Juntos".
 
 ## Objetivos
 - Reconocer injusticias de la propia comunidad y por qué pasan.
@@ -145,7 +145,7 @@ El grupo charla sobre las injusticias que vio en su escuela o barrio y las «pon
    - ¿Qué grupos distintos se les ocurren en su barrio, su escuela, etc.?
    - ¿Qué situaciones vieron en que se trató a alguien de forma injusta o mal en la escuela o en el barrio? Traten de contar injusticias que hayan visto. En la imaginación, pónganlas sobre la lona.
    - ¿Por qué pasaron esas injusticias? ¿Por qué se trató a esas personas de forma distinta e injusta?
-3. Párense todos sobre la lona y leé en voz alta: «Este lado de la lona representa las injusticias que vimos en nuestra comunidad. Vamos a "dar vuelta la página", a dar vuelta las cosas: como símbolo del cambio, vamos a dar vuelta la lona.»
+3. Párense todos sobre la lona y leé en voz alta: "Este lado de la lona representa las injusticias que vimos en nuestra comunidad. Vamos a 'dar vuelta la página', a dar vuelta las cosas: como símbolo del cambio, vamos a dar vuelta la lona."
 4. Trabajen juntos para dar vuelta la lona sin bajarse.
 
 ## Cierre
@@ -158,15 +158,15 @@ El grupo charla sobre las injusticias que vio en su escuela o barrio y las «pon
 - Hacelo en un piso que no resbale o sobre pasto. Que se sostengan de los hombros para no caerse.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 
 ## Texto original completo de la actividad
 
-Actividad «Turn It Around» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Turn It Around" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 TURN IT AROUND Recognise some of the ways we can support each other to stand up for justice. BE PREPARED YOU WILL NEED IDEA PROVIDED BY Protect time for the discussion questions in this activity. Tarpaulins (tarps) or sheets, one per small group. Large enough that all group members can stand on it without touching anybody else. The PeaceJam Foundation. ACTIVITY STEPS 1. Lay the tarp out in the centre of the group. 2. Take a few minutes to discuss: What are the reasons we might identify with, or belong to, different groups in society? (social, ethnicity, race, religion etc) What are the different groups you can think of in your community, school etc? What examples can you think of when you have seen people treated unfairly or badly in your school or community? Try to share examples of injustices you have seen. In your imagination, put these injustices on the tarp. Why have these injustices happened? Why were these people treated differently and unfairly? 3. Move so you are all standing on the tarp and read the following aloud: "This side of the tarp represents those injustices we have seen in our communities. We are going to “turn over a new leaf” or “turn things around” symbolise making a change by turning the tarp over.” 4. As a group, work together to turn the tarp over without stepping off it. 5. Let’s reflect How did it go? What did you have to do to succeed? Can you see any similarities between what you had to do to turn the tarp around, and what we may have to do to turn our communities around, to become safer, more peaceful and more equal places? Think back to the injustices you shared before. Did anyone stand up for the person/group being treated unfairly? Can you think of a time you have seen someone stand up for others facing injustice? How can we support each other to turn things around and stand together for justice? This activity is from the PeaceJam Foundation Compassion in Action curriculum
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Turn It Around». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Turn It Around". London: WAGGGS.

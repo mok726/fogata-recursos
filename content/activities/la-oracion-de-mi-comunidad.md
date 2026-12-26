@@ -9,9 +9,9 @@ summary: "Una oración propia de la Comunidad, inspirada en lo que se descubre e
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «La oración de mi Comunidad», área Espiritualidad, p. 137. Idea original: Central de Coordinación REME, en base a ideas de Xavier Favre y José Varas"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"La oración de mi Comunidad\", área Espiritualidad, p. 137. Idea original: Central de Coordinación REME, en base a ideas de Xavier Favre y José Varas"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "fraternidad-scout"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -138,10 +138,10 @@ En parejas, los jóvenes recorren un sector del barrio donde está el Grupo Scou
 
 ## Desarrollo
 1. **Primera reunión.** En un ambiente distendido y sin distracciones, un juego de integración para generar confianza.
-2. Leé esta historia (u otra parecida): durante la Segunda Guerra Mundial, en una isla del Pacífico, un soldado estadounidense yacía gravemente herido cuando se le acercó un soldado japonés con la bayoneta lista. Sin nada más que hacer, casi sin pensarlo, hizo el saludo scout. Horas después despertó con las heridas curadas y una nota en la camisa: «Soy el soldado japonés que trató de matarte, pero tu saludo scout me recordó que yo también fui scout de chico. ¿Cómo podría haberte matado? Te di los primeros auxilios lo mejor que pude. Buena suerte». Los scouts japoneses buscaron a ese soldado, pero nunca lo encontraron.
+2. Leé esta historia (u otra parecida): durante la Segunda Guerra Mundial, en una isla del Pacífico, un soldado estadounidense yacía gravemente herido cuando se le acercó un soldado japonés con la bayoneta lista. Sin nada más que hacer, casi sin pensarlo, hizo el saludo scout. Horas después despertó con las heridas curadas y una nota en la camisa: "Soy el soldado japonés que trató de matarte, pero tu saludo scout me recordó que yo también fui scout de chico. ¿Cómo podría haberte matado? Te di los primeros auxilios lo mejor que pude. Buena suerte". Los scouts japoneses buscaron a ese soldado, pero nunca lo encontraron.
 3. En equipos, reflexionen con una pauta: ¿solo el saludo scout motivó al soldado japonés?, ¿qué valores rescatan de la historia?, ¿qué acciones de todos los días se apoyan en esos valores?, ¿cómo podemos imitarlo en tiempos de paz y con personas que no son scouts?
-4. Cada uno busca hechos de su vida cotidiana relacionados con las frases de la Oración Scout o con sus valores: «Señor, enséñanos a ser generosos, a servirte como lo merecés, a dar sin medida, a combatir sin miedo a que nos hieran, a trabajar sin descanso y a no buscar otra recompensa que saber que hacemos tu voluntad».
-5. Se forman parejas y cada una recibe un mensaje (puede ir en clave): «Misión: salgan del local y recorran la calle…, desde… hasta…. Descubran un hecho, una cosa o una persona que les llame la atención y que les permita escribir una frase para la oración de la Comunidad. Recuerden la Oración Scout. Tienen 60 minutos».
+4. Cada uno busca hechos de su vida cotidiana relacionados con las frases de la Oración Scout o con sus valores: "Señor, enséñanos a ser generosos, a servirte como lo merecés, a dar sin medida, a combatir sin miedo a que nos hieran, a trabajar sin descanso y a no buscar otra recompensa que saber que hacemos tu voluntad".
+5. Se forman parejas y cada una recibe un mensaje (puede ir en clave): "Misión: salgan del local y recorran la calle…, desde… hasta…. Descubran un hecho, una cosa o una persona que les llame la atención y que les permita escribir una frase para la oración de la Comunidad. Recuerden la Oración Scout. Tienen 60 minutos".
 6. Al volver, cada pareja cuenta en su equipo lo que vio y propone su frase. El equipo elige las mejores y redacta un borrador.
 7. Cada equipo presenta su propuesta a la Comunidad, leyéndola o con algún juego. Se escriben todas a la vista y se eligen las que más gusten. Algunos voluntarios se encargan de la redacción final para la próxima reunión.
 8. **Segunda reunión.** Se presentan las redacciones y la Comunidad elige la que mejor la represente.
@@ -156,11 +156,11 @@ Evalúen la actividad contra sus objetivos. Observá la conducta de los jóvenes
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «La oración de mi Comunidad». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "La oración de mi Comunidad". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «La oración de mi Comunidad» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "La oración de mi Comunidad" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LA ORACIÓN DE MI COMUNIDAD**
 

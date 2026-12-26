@@ -69,7 +69,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Build a wellbeing box» (The Scout Association)"
+  - title: "Idea de base: \"Build a wellbeing box\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/build-a-wellbeing-box/"
 
 # ========== LICENCIA ==========
@@ -168,4 +168,4 @@ Cada uno arma su caja del bienestar: una caja de zapatos decorada a su gusto, co
 
 ## Notas para el educador
 - La caja es personal: nadie tiene que mostrar lo que tiene adentro.
-- Puede llevarse al campamento como «caja de patrulla», con mensajes para quien extrañe su casa.
+- Puede llevarse al campamento como "caja de patrulla", con mensajes para quien extrañe su casa.

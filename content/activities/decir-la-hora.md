@@ -151,17 +151,17 @@ rama_rovers:
 Una actividad del *Wolf Cub's Handbook* para que los lobatos aprendan a leer la hora en un reloj de agujas y, de paso, a ser útiles a los demás.
 
 ## Desarrollo
-B-P empieza con una idea para charlar: hace mucho tiempo, cuando la gente pasaba el día cazando, comiendo y descansando, nadie necesitaba saber la hora exacta. Hoy tenemos tantas cosas que hacer que necesitamos saberla «al segundo».
+B-P empieza con una idea para charlar: hace mucho tiempo, cuando la gente pasaba el día cazando, comiendo y descansando, nadie necesitaba saber la hora exacta. Hoy tenemos tantas cosas que hacer que necesitamos saberla "al segundo".
 
 1. **Repasen las medidas del tiempo.** 60 segundos hacen un minuto, 60 minutos hacen una hora y 24 horas hacen un día con su noche.
 2. **Miren juntos un reloj de agujas** (uno de pared, o un dibujo grande). Tiene dos agujas, una grande y una chica, doce números y sesenta rayitas alrededor.
 3. **La aguja chica marca la hora.** Se mueve despacio, y el número al que apunta (o al que tiene más cerca) es la hora.
 4. **La aguja grande marca los minutos.** Se mueve mucho más rápido: da toda la vuelta, pasando por las sesenta rayitas, mientras la chica avanza de un número al siguiente.
-5. **Cada número vale cinco minutos para la aguja grande.** Así no hay que contar rayitas: en el 2 son las «y diez» (dos veces cinco); en el 3, las «y cuarto»; en el 6, las «y media»; en el 9, las «menos cuarto»; en el 8, las «menos veinte» (faltan cuatro veces cinco minutos para la hora siguiente).
+5. **Cada número vale cinco minutos para la aguja grande.** Así no hay que contar rayitas: en el 2 son las "y diez" (dos veces cinco); en el 3, las "y cuarto"; en el 6, las "y media"; en el 9, las "menos cuarto"; en el 8, las "menos veinte" (faltan cuatro veces cinco minutos para la hora siguiente).
 6. **Hagan preguntas de práctica.** Por ejemplo: si la aguja chica está entre el 3 y el 4 y la grande en el 5, ¿qué hora es? Son las tres y veinticinco.
 7. **Cada lobato se fabrica un reloj de juguete** con agujas que se muevan; por ejemplo, un plato de cartón con los números escritos y dos agujas de cartulina sujetas en el centro con un broche mariposa. Con ese reloj, uno pone una hora y el otro la tiene que decir.
 
-B-P cierra con la razón para aprender: así, cuando una persona mayor que no ve bien te pregunte la hora, vas a poder decírsela en vez de contestar «no sé».
+B-P cierra con la razón para aprender: así, cuando una persona mayor que no ve bien te pregunte la hora, vas a poder decírsela en vez de contestar "no sé".
 
 ## Cierre
 - ¿Qué hora es si la aguja chica está entre el 7 y el 8 y la grande en el 4?

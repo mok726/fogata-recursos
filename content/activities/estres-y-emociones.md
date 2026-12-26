@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 10 min, información 30 min, práctica 30 min, aplicación 30 min, evaluación 20 min. Se puede partir en dos encuentros."
 layout: "layouts/activity.njk"
 permalink: "/activities/estres-y-emociones/"
-description: "Los protagonistas sienten el peso del estrés con una mochila llena de libros, actúan situaciones típicas, relacionan emociones con necesidades no cubiertas, desenredan sus «manías» con un ovillo y practican una relajación."
-summary: "Sesión del Cuerpo de Paz sobre estrés y emociones: «El peso del estrés», dramatizaciones para nombrar emociones, la hoja «Lo que necesitamos», el ovillo con nudos «Hecho un nudo», la relajación «Relajate y aflojá» y mímica de estrategias para bajar el estrés."
+description: "Los protagonistas sienten el peso del estrés con una mochila llena de libros, actúan situaciones típicas, relacionan emociones con necesidades no cubiertas, desenredan sus \"manías\" con un ovillo y practican una relajación."
+summary: "Sesión del Cuerpo de Paz sobre estrés y emociones: \"El peso del estrés\", dramatizaciones para nombrar emociones, la hoja \"Lo que necesitamos\", el ovillo con nudos \"Hecho un nudo\", la relajación \"Relajate y aflojá\" y mímica de estrategias para bajar el estrés."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 6: Stress and Emotions»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 6: Stress and Emotions\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -37,8 +37,8 @@ materials:
   - "Papelógrafo o papel grueso, fibras o crayones"
   - "Pelota chica u otro objeto blando para lanzar"
   - "Ovillo de hilo, lana o piolín con nudos a distancias variadas"
-  - "Papelógrafos: «Emociones y necesidades» y «Cómo bajar el estrés»"
-  - "Hoja «Lo que necesitamos» (una por protagonista)"
+  - "Papelógrafos: \"Emociones y necesidades\" y \"Cómo bajar el estrés\""
+  - "Hoja \"Lo que necesitamos\" (una por protagonista)"
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -158,34 +158,34 @@ Los adolescentes viven muchas emociones que generan estrés y dificultan resolve
 
 ## Objetivos
 - Después de actuar situaciones típicas de la adolescencia, cada protagonista identifica al menos tres emociones distintas que se viven en la adolescencia o la juventud y las relaciona con necesidades básicas que pueden no estar cubiertas.
-- Después de compartir y conversar en grupo, cada protagonista identifica al menos una «manía» (algo que lo saca de quicio) y al menos una alternativa positiva a enojarse.
+- Después de compartir y conversar en grupo, cada protagonista identifica al menos una "manía" (algo que lo saca de quicio) y al menos una alternativa positiva a enojarse.
 - Después de una lluvia de ideas y una charla, cada protagonista identifica al menos tres estrategias para manejar el enojo o el estrés que puede usar en su vida diaria.
 
 ## Preparación
-1. Juntá los materiales y fotocopiá la hoja «Lo que necesitamos» (abajo).
-2. Prepará los títulos de los papelógrafos: «Emociones y necesidades» (dos columnas) y «Cómo bajar el estrés».
-3. Prepará el ovillo para «Hecho un nudo»: hacele nudos al azar, separados entre 15 centímetros y casi un metro.
-4. Guardá el papelógrafo «Cómo bajar el estrés» con lo que agreguen: se usa en [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/).
+1. Juntá los materiales y fotocopiá la hoja "Lo que necesitamos" (abajo).
+2. Prepará los títulos de los papelógrafos: "Emociones y necesidades" (dos columnas) y "Cómo bajar el estrés".
+3. Prepará el ovillo para "Hecho un nudo": hacele nudos al azar, separados entre 15 centímetros y casi un metro.
+4. Guardá el papelógrafo "Cómo bajar el estrés" con lo que agreguen: se usa en [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/).
 
 ## Desarrollo
 ### 1. Motivación: El peso del estrés (10 minutos)
-1. Pedí un voluntario: «Necesito ayuda para presentar el tema de hoy. ¿Alguien me sostiene esta mochila un ratito?».
-2. Que la sostenga con el brazo estirado al costado del cuerpo, en ángulo recto. Mientras nombrás cada responsabilidad, metés otro libro en la mochila y lo alentás a mantener el brazo recto: «Todos tenemos muchas responsabilidades. Algunas en casa, como cuidar a los hermanos, hacer tareas, ayudar a cocinar o limpiar. Otras en la escuela, como la tarea, los trabajos prácticos, los experimentos o prepararse para las pruebas. Otras en la comunidad, como llevarse bien con los vecinos, ir a un grupo juvenil o participar en una comunidad de fe. Y otras con los amigos: encontrarse después de la escuela o los fines de semana, tocar en una banda, jugar en un equipo o simplemente estar juntos».
-3. A esta altura seguramente le cuesta sostener el brazo. Si no, preguntale cuánto más aguantaría así: «Cuantas más responsabilidades se nos apilan (o aceptamos), más cuesta sostenerlas todas. Al final, nos cansamos».
+1. Pedí un voluntario: "Necesito ayuda para presentar el tema de hoy. ¿Alguien me sostiene esta mochila un ratito?".
+2. Que la sostenga con el brazo estirado al costado del cuerpo, en ángulo recto. Mientras nombrás cada responsabilidad, metés otro libro en la mochila y lo alentás a mantener el brazo recto: "Todos tenemos muchas responsabilidades. Algunas en casa, como cuidar a los hermanos, hacer tareas, ayudar a cocinar o limpiar. Otras en la escuela, como la tarea, los trabajos prácticos, los experimentos o prepararse para las pruebas. Otras en la comunidad, como llevarse bien con los vecinos, ir a un grupo juvenil o participar en una comunidad de fe. Y otras con los amigos: encontrarse después de la escuela o los fines de semana, tocar en una banda, jugar en un equipo o simplemente estar juntos".
+3. A esta altura seguramente le cuesta sostener el brazo. Si no, preguntale cuánto más aguantaría así: "Cuantas más responsabilidades se nos apilan (o aceptamos), más cuesta sostenerlas todas. Al final, nos cansamos".
 4. Sacale la carga, agradecele y que se siente. Pedí que nombren otras emociones o efectos que sintieron por el peso de demasiadas responsabilidades juntas (enojo, resentimiento, frustración, no poder dormir, ansiedad, miedo, sentirse ahogado o aplastado, sentir que no hay salida).
-5. Cerrá: «Tener que ocuparse de muchas cosas a la vez genera estrés. Demasiado estrés puede afectar el sueño y hacer que nos enfermemos más fácil, dañar la relación con amigos y padres y llevar a la depresión. Hoy vamos a aprender a responder al estrés de forma de estar más contentos y emocionalmente más fuertes».
+5. Cerrá: "Tener que ocuparse de muchas cosas a la vez genera estrés. Demasiado estrés puede afectar el sueño y hacer que nos enfermemos más fácil, dañar la relación con amigos y padres y llevar a la depresión. Hoy vamos a aprender a responder al estrés de forma de estar más contentos y emocionalmente más fuertes".
 
 ### 2. Información: ¿Qué pasa acá? (30 minutos)
 Los protagonistas identifican emociones típicas de la adolescencia.
-1. Formá grupos de dos o tres: «Los jóvenes viven todo tipo de emociones que generan estrés y hacen difícil resolver problemas, decidir o llevarse bien con los demás. En su grupo, inventen y actúen una situación que podría ser estresante o muy emotiva para alguien. Les doy un tema y ustedes inventan una situación realista. No tiene que ser algo personal ni su propia situación: inventen algo que les pase a muchos jóvenes o que hayan escuchado. Dura dos o tres minutos».
+1. Formá grupos de dos o tres: "Los jóvenes viven todo tipo de emociones que generan estrés y hacen difícil resolver problemas, decidir o llevarse bien con los demás. En su grupo, inventen y actúen una situación que podría ser estresante o muy emotiva para alguien. Les doy un tema y ustedes inventan una situación realista. No tiene que ser algo personal ni su propia situación: inventen algo que les pase a muchos jóvenes o que hayan escuchado. Dura dos o tres minutos".
 2. Proponé temas generales: los padres que controlan, la presión de los pares, la escuela y los estudios, conductas de riesgo con drogas, alcohol u otras sustancias, patotas o cosas ilegales, la actividad sexual, etc. Dales 5 a 10 minutos para elegir, inventar y ensayar. Es importante que actúen algo que tenga que ver con su realidad, así que dales tiempo en vez de suponer qué situaciones viven.
-3. Cada grupo actúa. Después de cada escena, pedí que nombren las emociones que podían estar sintiendo los personajes y anotalas en la columna «Emociones» del papelógrafo. Tené listas definiciones de algunas emociones posibles: cariño, enojo, miedo, amor, pasión, furia, vergüenza de uno mismo, timidez. Que estas charlas sean breves para no cortar el ritmo de las escenas.
-4. Agradecé la creatividad, pidan un fuerte aplauso y cerrá: «Las emociones que viven como adolescentes son muchísimas. Ahora vamos a ver cómo manejarlas de forma productiva».
+3. Cada grupo actúa. Después de cada escena, pedí que nombren las emociones que podían estar sintiendo los personajes y anotalas en la columna "Emociones" del papelógrafo. Tené listas definiciones de algunas emociones posibles: cariño, enojo, miedo, amor, pasión, furia, vergüenza de uno mismo, timidez. Que estas charlas sean breves para no cortar el ritmo de las escenas.
+4. Agradecé la creatividad, pidan un fuerte aplauso y cerrá: "Las emociones que viven como adolescentes son muchísimas. Ahora vamos a ver cómo manejarlas de forma productiva".
 
 ### 3. Práctica: ¿Qué pasa acá?, segunda parte (30 minutos)
 Los protagonistas practican reconocer las necesidades no cubiertas que se expresan en las emociones.
-1. Relacioná emociones, necesidades y acciones: «Nuestras emociones están muy unidas a nuestras necesidades. Cuando están cubiertas, solemos sentirnos más contentos, con más esperanza y más unidos a los demás. Cuando no, muchas veces nos sentimos amenazados, con miedo, enojo, vergüenza u otras emociones negativas, y podemos decir o hacer cosas que lastiman a la gente y dañan la relación. Pero si nos damos cuenta de qué necesidad hay detrás de la emoción, podemos empezar a comunicarnos y relacionarnos mejor».
-2. Repartí la hoja «Lo que necesitamos» y comentala. Recuerden las escenas y las emociones que nombraron, e imaginen qué quería o necesitaba cada personaje. Anotá esas necesidades en la columna «Necesidades».
+1. Relacioná emociones, necesidades y acciones: "Nuestras emociones están muy unidas a nuestras necesidades. Cuando están cubiertas, solemos sentirnos más contentos, con más esperanza y más unidos a los demás. Cuando no, muchas veces nos sentimos amenazados, con miedo, enojo, vergüenza u otras emociones negativas, y podemos decir o hacer cosas que lastiman a la gente y dañan la relación. Pero si nos damos cuenta de qué necesidad hay detrás de la emoción, podemos empezar a comunicarnos y relacionarnos mejor".
+2. Repartí la hoja "Lo que necesitamos" y comentala. Recuerden las escenas y las emociones que nombraron, e imaginen qué quería o necesitaba cada personaje. Anotá esas necesidades en la columna "Necesidades".
 3. Conversen con las preguntas de la hoja:
    - ¿Cuáles de estas necesidades son las más importantes para vos? ¿Cuáles agregarías?
    - ¿Sin cuáles creés que podés estar un tiempo?
@@ -193,19 +193,19 @@ Los protagonistas practican reconocer las necesidades no cubiertas que se expres
    - ¿Cómo te ayuda conocer estas necesidades a entender mejor lo que sienten los demás?
    - ¿Qué necesidades creés que son las más importantes para los jóvenes en general?
 4. Pensar, en pareja, compartir: cada uno piensa en silencio al menos en una emoción que siente seguido y con qué necesidades podría estar relacionada, y lo comparte brevemente con quien tenga al lado. Si a alguien no le resulta cómodo, puede escribirlo para aclararse; respetá su privacidad y no juntes lo escrito.
-5. Cerrá: «Para mantener nuestra "casa" fuerte y en buen estado hay necesidades físicas y emocionales que tienen que estar cubiertas. Cuando estás bajoneado, enojado o mal, podés pensar qué necesitás en esa situación y quizás encontrar otra forma de cubrirlo. Y si no podés, por lo menos vas a entender por qué no estás bien y quizás puedas planear cómo cubrir esas necesidades a largo plazo».
+5. Cerrá: "Para mantener nuestra 'casa' fuerte y en buen estado hay necesidades físicas y emocionales que tienen que estar cubiertas. Cuando estás bajoneado, enojado o mal, podés pensar qué necesitás en esa situación y quizás encontrar otra forma de cubrirlo. Y si no podés, por lo menos vas a entender por qué no estás bien y quizás puedas planear cómo cubrir esas necesidades a largo plazo".
 
 ### 4. Aplicación (30 minutos)
-**Hecho un nudo.** Los protagonistas inventan alternativas a enojarse por sus «manías».
-1. Explicá: «Casi todos tenemos cosas que nos molestan seguido: cosas que nos dicen, que nos hacen o situaciones en las que caemos y nos enojan. Por ejemplo, un hermano menor que usa nuestras cosas sin permiso, un padre que nos "taladra" para que hagamos las tareas, un compañero que dice cosas vergonzosas de nosotros delante de otros, o gente atropellada y maleducada. Son pequeñas molestias que nos persiguen como una mascota. Y así como un animal que pasa mucho tiempo encerrado en una casa hace un enchastre, si dejamos que estas molestias nos tengan enojados, nuestra "casa" se vuelve muy desagradable. Tenemos que reconocer lo que nos molesta y planear cómo evitarlo o "limpiar" después».
-2. Mostrá el ovillo: «Por turno, cada uno cuenta cosas que lo sacan de quicio. Mientras habla, va desenrollando el hilo, y sigue hablando hasta llegar a un nudo. Ahí le pasa el ovillo, con todo el hilo, al siguiente». Empezá vos. Si se termina el ovillo antes de que todos hablen, el siguiente empieza a enrollarlo de nuevo desde una punta, con la misma regla.
-3. Cuando todos hayan hablado, recordá las escenas y las necesidades no cubiertas: esa es una forma de bajar el estrés, identificar qué lo causa, frenar, escuchar lo que sentimos y buscar qué necesitamos para seguir adelante de forma más positiva. Pedí que piensen en silencio qué otras cosas hacen para calmarse cuando están enojados o mal, que lo compartan y anotalo en «Cómo bajar el estrés». Primero sus ideas; si hacen falta más, sugerí: hacer ejercicio intenso, caminar en la naturaleza, reírse, irse del lugar, hablar con un amigo, respirar hondo, escuchar o tocar música, jugar a algo, cuidar una mascota, leer, ayudar a alguien, meditar o rezar, hacer una lista de lo que te pone contento. No hace falta que conozcan todas: alcanza con que tengan más opciones que antes.
-4. Cerrá: «Cuando no sacamos las manías de nuestra "casa", se van enganchando unas con otras en un enredo. Al final no sabemos por qué estamos enojados, porque los sentimientos están todos enredados. Cada vez que bajamos el estrés es como limpiar la casa y empezar de nuevo con espacio libre».
+**Hecho un nudo.** Los protagonistas inventan alternativas a enojarse por sus "manías".
+1. Explicá: "Casi todos tenemos cosas que nos molestan seguido: cosas que nos dicen, que nos hacen o situaciones en las que caemos y nos enojan. Por ejemplo, un hermano menor que usa nuestras cosas sin permiso, un padre que nos 'taladra' para que hagamos las tareas, un compañero que dice cosas vergonzosas de nosotros delante de otros, o gente atropellada y maleducada. Son pequeñas molestias que nos persiguen como una mascota. Y así como un animal que pasa mucho tiempo encerrado en una casa hace un enchastre, si dejamos que estas molestias nos tengan enojados, nuestra 'casa' se vuelve muy desagradable. Tenemos que reconocer lo que nos molesta y planear cómo evitarlo o 'limpiar' después".
+2. Mostrá el ovillo: "Por turno, cada uno cuenta cosas que lo sacan de quicio. Mientras habla, va desenrollando el hilo, y sigue hablando hasta llegar a un nudo. Ahí le pasa el ovillo, con todo el hilo, al siguiente". Empezá vos. Si se termina el ovillo antes de que todos hablen, el siguiente empieza a enrollarlo de nuevo desde una punta, con la misma regla.
+3. Cuando todos hayan hablado, recordá las escenas y las necesidades no cubiertas: esa es una forma de bajar el estrés, identificar qué lo causa, frenar, escuchar lo que sentimos y buscar qué necesitamos para seguir adelante de forma más positiva. Pedí que piensen en silencio qué otras cosas hacen para calmarse cuando están enojados o mal, que lo compartan y anotalo en "Cómo bajar el estrés". Primero sus ideas; si hacen falta más, sugerí: hacer ejercicio intenso, caminar en la naturaleza, reírse, irse del lugar, hablar con un amigo, respirar hondo, escuchar o tocar música, jugar a algo, cuidar una mascota, leer, ayudar a alguien, meditar o rezar, hacer una lista de lo que te pone contento. No hace falta que conozcan todas: alcanza con que tengan más opciones que antes.
+4. Cerrá: "Cuando no sacamos las manías de nuestra 'casa', se van enganchando unas con otras en un enredo. Al final no sabemos por qué estamos enojados, porque los sentimientos están todos enredados. Cada vez que bajamos el estrés es como limpiar la casa y empezar de nuevo con espacio libre".
 
 **Relajate y aflojá.** Los protagonistas viven cómo centrarse en el presente ayuda a bajar el estrés.
-1. «Hicimos una gran lista de formas de calmarnos. Ahora vamos a probar una. Cuando nos preocupa lo que pasa en nuestra vida, la cabeza parece descontrolarse: nos ponemos ansiosos y más estresados. Es importante calmarse, relajarse y aflojar unos minutos, para poder seguir adelante bien. Este ejercicio lleva solo unos momentos».
+1. "Hicimos una gran lista de formas de calmarnos. Ahora vamos a probar una. Cuando nos preocupa lo que pasa en nuestra vida, la cabeza parece descontrolarse: nos ponemos ansiosos y más estresados. Es importante calmarse, relajarse y aflojar unos minutos, para poder seguir adelante bien. Este ejercicio lleva solo unos momentos".
 2. Que se sienten cómodos y cierren los ojos. Leé despacio el guion de abajo, con una pausa después de cada línea.
-3. Volvé a traer suavemente la atención al lugar y cerrá: «Cuando estén estresados, es importante hacerse un "espacio" para enfriarse. Pueden hacer esto solos, sentándose tranquilos, respirando más despacio y recordando su lugar especial. No hace falta todo el guion; con práctica, ni siquiera van a tener que cerrar los ojos o sentarse: con unas respiraciones profundas se van a relajar. Si pueden respirar hondo y contar hasta cinco antes de reaccionar a lo que hacen otros, van a tener unos momentos para asegurarse de ir en una dirección positiva».
+3. Volvé a traer suavemente la atención al lugar y cerrá: "Cuando estén estresados, es importante hacerse un 'espacio' para enfriarse. Pueden hacer esto solos, sentándose tranquilos, respirando más despacio y recordando su lugar especial. No hace falta todo el guion; con práctica, ni siquiera van a tener que cerrar los ojos o sentarse: con unas respiraciones profundas se van a relajar. Si pueden respirar hondo y contar hasta cinco antes de reaccionar a lo que hacen otros, van a tener unos momentos para asegurarse de ir en una dirección positiva".
 
 **Guion: Relajate y aflojá** (adaptalo a tu lugar; por ejemplo, sacá las sillas si están al aire libre)
 > Cerrá los ojos y sentate cómodo. Sentí el asiento de la silla. Sentí cómo tu cuerpo se hunde en la silla.
@@ -225,9 +225,9 @@ Dejá varios momentos de silencio antes de volver a llamar la atención del grup
 
 ## Cierre
 ### Mejor que enojarse (20 minutos)
-1. «Repasemos las ideas para calmarnos o bajar el estrés. Cada uno elige una para actuarla en silencio para el resto».
+1. "Repasemos las ideas para calmarnos o bajar el estrés. Cada uno elige una para actuarla en silencio para el resto".
 2. Dales unos momentos y tirale la pelota a alguien para empezar. Los demás adivinan qué estrategia actúa; aplauso, y el actor le tira la pelota a otro. Sigan hasta que pasen todos.
-3. «Haciendo estas cosas nos ayudamos a sentirnos mejor y cubrimos necesidades que aparecen después de las de todos los días, como agua, comida, techo y seguridad: una imagen positiva de uno mismo, amor, sentido, estar unido a otros. Miremos las dos listas: ¿qué necesidades se pueden cubrir con cada estrategia?». Por ejemplo:
+3. "Haciendo estas cosas nos ayudamos a sentirnos mejor y cubrimos necesidades que aparecen después de las de todos los días, como agua, comida, techo y seguridad: una imagen positiva de uno mismo, amor, sentido, estar unido a otros. Miremos las dos listas: ¿qué necesidades se pueden cubrir con cada estrategia?". Por ejemplo:
    - Imagen positiva (sentirme bien conmigo): hacer ejercicio.
    - Seguridad: caminar en la naturaleza; irse del lugar.
    - Independencia: irse del lugar.
@@ -235,7 +235,7 @@ Dejá varios momentos de silencio antes de volver a llamar la atención del grup
    - Usar las propias habilidades: tocar música.
    - Sentido y propósito: cuidar una mascota, ayudar a alguien, meditar o rezar.
 4. Que anoten en su hoja algunas estrategias al lado de las necesidades que podrían cubrir.
-5. Cerrá: «Cuando usamos estas técnicas para controlar el estrés, también cubrimos necesidades importantes. Elijan al menos una estrategia que no usen habitualmente y comprométanse a probarla en los próximos días. Escriban su nombre en el papelógrafo al lado de las que van a probar (pueden repetir la de otro). ¡La próxima vez les pregunto cómo les fue!».
+5. Cerrá: "Cuando usamos estas técnicas para controlar el estrés, también cubrimos necesidades importantes. Elijan al menos una estrategia que no usen habitualmente y comprométanse a probarla en los próximos días. Escriban su nombre en el papelógrafo al lado de las que van a probar (pueden repetir la de otro). ¡La próxima vez les pregunto cómo les fue!".
 
 ## Hoja: Lo que necesitamos
 Así como una casa necesita buenos materiales para ser fuerte y durar, cada uno de nosotros tiene necesidades que tienen que estar cubiertas para crecer bien de la niñez a la adultez, pasando por la adolescencia. Algunas las necesitamos todos los días solo para sobrevivir. Sin otras podemos estar un tiempo, ¡aunque quizás no muy contentos mientras esperamos!
@@ -253,7 +253,7 @@ Cuando estamos mal, enojados, con miedo o con otros sentimientos negativos, es p
 ## Notas para el educador
 - La sesión parte de una idea simplificada: somos más felices cuando tenemos más necesidades cubiertas. Pero hay personas con muchas necesidades cubiertas y muchas cosas que no son felices, y otras con muy pocas necesidades básicas cubiertas, como comida y techo, que son bastante felices. Una razón (también simplificada) es que las personas tienen distinta resiliencia, la capacidad de recuperarse de situaciones de estrés. Las personas con más fortalezas (ver [Yo y Mis Fortalezas](/activities/yo-y-mis-fortalezas/)) suelen ser más resilientes, y saber lo que uno necesita y cómo manejar el estrés son fortalezas que ayudan a construir resiliencia.
 - Esto es especialmente importante con chicos en situación de calle, sin hogar, sin cuidados parentales o en situación de vulnerabilidad: quizás necesiten más acompañamiento para entender que lo que uno tiene importa menos que cómo usa lo que tiene.
-- «Pensar, en pareja, compartir» sirve para evaluar el primer objetivo; «Hecho un nudo», el segundo; y «Mejor que enojarse» con la elección de una estrategia, el tercero.
+- "Pensar, en pareja, compartir" sirve para evaluar el primer objetivo; "Hecho un nudo", el segundo; y "Mejor que enojarse" con la elección de una estrategia, el tercero.
 - Si la charla de la práctica fue rica y larga, podés terminar ahí y hacer la aplicación y la evaluación en el encuentro siguiente, avisando que van a buscar formas útiles de bajar el estrés y manejar estas emociones.
 
 ## Seguridad

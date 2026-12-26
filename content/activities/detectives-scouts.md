@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -158,11 +158,11 @@ Una serie de juegos de *Scouting for Boys* para entrenar a los scouts a observar
 
 **2. La charla de dos minutos.** Otra forma: cada scout conversa dos minutos con una de esas personas y trata de averiguar todo lo que pueda sobre ella, preguntando y observando.
 
-**3. La escena preparada.** El que dirige prepara un cuarto o un pedazo de terreno con pequeñas señales y huellas, como si ahí hubiera pasado algo: es la escena de un «crimen» o misterio inventado por él. Lee en voz alta la historia de ese caso hasta el momento en que se descubre la escena, sin contar qué pasó ni quién fue. Cada scout o cada patrulla, por turno, examina la escena durante un tiempo fijo y después le cuenta en privado al que dirige su explicación de lo que pasó.
+**3. La escena preparada.** El que dirige prepara un cuarto o un pedazo de terreno con pequeñas señales y huellas, como si ahí hubiera pasado algo: es la escena de un "crimen" o misterio inventado por él. Lee en voz alta la historia de ese caso hasta el momento en que se descubre la escena, sin contar qué pasó ni quién fue. Cada scout o cada patrulla, por turno, examina la escena durante un tiempo fijo y después le cuenta en privado al que dirige su explicación de lo que pasó.
 
 - Al principio, las escenas tienen que ser muy simples, e ir complicándose de a poco. Por ejemplo: unas pisadas junto a un árbol que muestran que alguien se quedó ahí un rato largo, dando vueltas, tratando de hacer algo.
-- Para una escena más elaborada, B-P propone armar un cuarto basado en un cuento de Sherlock Holmes («El paciente residente»): pisadas de botas embarradas sobre la alfombra, un destornillador y tornillos, y otros objetos que cuentan lo que pasó.
-- Se marca en el piso un caminito de pañuelos, papeles o trapos, que funcionan como «piedras de paso»: los investigadores solo pueden pisar ahí, para no borrar ni mezclar las huellas.
+- Para una escena más elaborada, B-P propone armar un cuarto basado en un cuento de Sherlock Holmes ("El paciente residente"): pisadas de botas embarradas sobre la alfombra, un destornillador y tornillos, y otros objetos que cuentan lo que pasó.
+- Se marca en el piso un caminito de pañuelos, papeles o trapos, que funcionan como "piedras de paso": los investigadores solo pueden pisar ahí, para no borrar ni mezclar las huellas.
 - Cada scout o patrulla entra por separado y tiene tres minutos para investigar. Después sale, y media hora más tarde da su solución, por escrito o de palabra.
 
 **4. Huellas de una patrulla para la otra.** Una patrulla deja huellas haciendo una serie de acciones, como en la escena que resolvió D'Artagnan, el mosquetero de las novelas de Alejandro Dumas, que reconstruyó lo que había pasado mirando las marcas en el suelo. La otra patrulla hace de detectives y trata de descubrir qué pasó a partir de las huellas y las otras señales.

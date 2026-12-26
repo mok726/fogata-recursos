@@ -9,9 +9,9 @@ summary: "Teatro de sombras para representar un artículo de la Ley y que los de
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «El secreto de las sombras», área Carácter, p. 89. Idea original: Pérez, REME Perú (según el libro)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"El secreto de las sombras\", área Carácter, p. 89. Idea original: Pérez, REME Perú (según el libro)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "velada"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -138,7 +138,7 @@ Después de aprender y probar el teatro de sombras chinescas, cada grupo elige u
   4. La luz va a 2 o 3 metros detrás del telón y a media altura del cuerpo (no en el piso), para que las siluetas no se deformen.
   5. Cuanto más cerca de la luz, más grande y borrosa la sombra; cuanto más cerca del telón, más chica y nítida.
   6. Con hilo fino se hacen figuras que vuelan.
-  7. Algo que «crece»: la figura al ras del piso se desliza desde el telón hacia la luz.
+  7. Algo que "crece": la figura al ras del piso se desliza desde el telón hacia la luz.
   8. Con cartón recortado se hace cualquier objeto: espadas, coronas, flores, árboles.
   9. El lugar tiene que estar a oscuras.
 - Usá el texto de la Ley de la Manada de tu organización. El libro trae la de la propuesta de programa de la Región: la lobezna y el lobato escuchan y respetan a los otros, dicen la verdad, son alegres y amigables, comparten con su familia, ayudan a los demás, cuidan la naturaleza y desean aprender.
@@ -161,11 +161,11 @@ Ahí mismo, una charla: ¿qué les pareció?, ¿qué les costó?, ¿qué ayudó 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «El secreto de las sombras». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "El secreto de las sombras". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El secreto de las sombras» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El secreto de las sombras" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL SECRETO DE LAS SOMBRAS**
 

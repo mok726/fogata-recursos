@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ Unas prácticas de *Scouting for Boys* para que cada scout aprenda a calcular di
 
 ## Desarrollo
 **1. Distancia y rumbo.**
-1. El que dirige manda a cada scout, de a uno, en una dirección distinta, con una orden escrita como esta: «Andá 3 kilómetros hacia el nornoreste. Escribí un informe que diga exactamente dónde estás (con un croquis, si podés, para explicarlo). Traé tu informe lo más rápido posible».
+1. El que dirige manda a cada scout, de a uno, en una dirección distinta, con una orden escrita como esta: "Andá 3 kilómetros hacia el nornoreste. Escribí un informe que diga exactamente dónde estás (con un croquis, si podés, para explicarlo). Traé tu informe lo más rápido posible".
 2. Cuando vuelve, se controla con una carta topográfica o un mapa (o de otra manera) cuánto se desvió de la distancia y el rumbo que se le pidieron.
 
 **2. Llegar sin ser visto.** Se manda a los scouts en parejas, y cada pareja compite contra las demás. Todas tienen que llegar al mismo lugar, pero cada una sale por un camino distinto, se guía con el mapa y tiene que llegar a la meta sin que las otras la vean en el camino. Esto entrena la lectura de mapas, el ojo para el terreno, el arte de esconderse y la vigilancia.

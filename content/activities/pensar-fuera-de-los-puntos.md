@@ -8,7 +8,7 @@ summary: "El acertijo de los nueve puntos para aprender a mirar desde otro lugar
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Think differently at Our Cabaña»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Think differently at Our Cabaña\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Think differently at Our Cabaña"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 # Pensar Fuera de los Puntos
 
 ## Resumen
-Inspirado en Nuestra Cabaña, el Centro Mundial de la AMGS en Cuernavaca, México, «un lugar donde los sueños se hacen realidad y todos son bienvenidos». Los grupos enfrentan el clásico acertijo de los nueve puntos, cuya solución obliga a salirse del cuadrado: igual que entender a otros obliga a salirse de la propia mirada.
+Inspirado en Nuestra Cabaña, el Centro Mundial de la AMGS en Cuernavaca, México, "un lugar donde los sueños se hacen realidad y todos son bienvenidos". Los grupos enfrentan el clásico acertijo de los nueve puntos, cuya solución obliga a salirse del cuadrado: igual que entender a otros obliga a salirse de la propia mirada.
 
 ## Objetivos
 - Pensar cómo mirar algo desde otra perspectiva ayuda a entender a los demás.
@@ -157,17 +157,17 @@ Inspirado en Nuestra Cabaña, el Centro Mundial de la AMGS en Cuernavaca, Méxic
 - ¿Cómo podemos entender a alguien si no pensamos igual? ¿Se les ocurren ideas para entender la posición de otra persona?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - La consigna del original no dice cuántas líneas; la versión clásica del acertijo pide cuatro, que es lo que obliga a salirse del cuadrado.
 - **Centros Mundiales de la AMGS:** son cinco lugares de encuentro para Guías y Guías Scouts de todo el mundo: Pax Lodge (Londres, Reino Unido), Sangam (Pune, India), Nuestra Cabaña (Cuernavaca, México), Nuestro Chalet (Adelboden, Suiza) y Kusafiri, que no tiene sede fija y va cambiando de país en la región África. Varias actividades de este paquete llevan el nombre de uno de ellos.
 
 ## Texto original completo de la actividad
 
-Actividad «Think differently at Our Cabaña» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Think differently at Our Cabaña" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 a ~~) Our Cabaiia is WAGGGS’ World Centre in Cuernavaca, Mexico. It’s a place where dreams come true and everybody is welcome. Find out about what’s happening at Our Cabana: http://ourcabana.org.mx Z • Reflect on how looking at something from different perspectives can help you understand others. • Understand how being open and accepting diversity can help you personally. • Chalk or paper and pencils || 3=\pal | 10 minutes Small groups (3-5 people per group) TN _ WHAT 1. Participants form small groups (3-5 people HAPPENS per group). 2. Pass around a copy of DOTS or asks participants yy to draw the pattern below using chalk. 4 3. Ask the groups to connect all of the dots with 4 straight lines without lifting their pencil/chalk off the paper/floor, and without retracing over any line. The lines may cross if needed. 4. Allow about 5 minutes for them to work on the puzzle. When time's up, ask if anyone solved the puzzle. Lead a brief discussion using the questions below: • Why is it that we don't think of going outside the lines? *¢ How do you think this activity reflects on the way we generally act? • Why is it hard to understand others’ points of view? • Have you ever been stuck in a problem and when you looked at it from another perspective you finally found the solution? • How can you understand someone else if you are not thinking the same way? Can you think of some ideas to understand someone's position?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Think differently at Our Cabaña». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Think differently at Our Cabaña". London: WAGGGS.

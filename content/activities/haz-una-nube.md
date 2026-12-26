@@ -186,7 +186,7 @@ Creá una nube dentro de una botella para entender el ciclo del agua y la conden
 ## Cierre
 - ¿Qué ingredientes necesitás para hacer una nube?
 - ¿Cómo se relaciona este experimento con el ciclo del agua?
-- ¿Qué compromiso adquieres para cuidar el agua?
+- ¿Qué compromiso asumís para cuidar el agua?
 
 ---
 ## Texto original completo de la actividad

@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/no-toques-el-sombrero.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,7 +68,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -162,8 +162,8 @@ Los jugadores se dan las manos y forman una ronda, con un sombrero scout en el c
 Boys join hands and form a circle, and a Scout hat is placed in the centre. The boys all pull against each other, the object being to make another boy touch the hat. Boys doing so drop out. This game is quite a good one.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «The Hat Game». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "The Hat Game". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

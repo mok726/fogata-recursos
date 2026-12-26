@@ -173,11 +173,11 @@ Reflexioná sobre tus elecciones de alimentos y planificá una comida sostenible
 ## Preparación
 1. Reflexioná sobre tus elecciones de alimentos y hábitos alimenticios.
 2. Pedí permiso para usar la cocina en el colegio o en casa.
-3. Planea un menú en grupo y haz una lista de ingredientes.
+3. Planeen un menú en grupo y hagan una lista de ingredientes.
 
 ## Desarrollo
 1. **Debate** (15 min): Discutí sobre tus elecciones de alimentos.
-2. **Planificación** (20 min): Planea un menú sostenible y nutritivo.
+2. **Planificación** (20 min): Planeen un menú sostenible y nutritivo.
 3. **Compra** (30 min): Andá al supermercado o mercado agrícola.
 4. **Cocina** (30 min): Prepará la comida con el grupo.
 5. **Reflexión** (15 min): Hablá sobre la importancia de hábitos sostenibles.
@@ -185,7 +185,7 @@ Reflexioná sobre tus elecciones de alimentos y planificá una comida sostenible
 ## Cierre
 - ¿Qué alimentos elegiste y por qué?
 - ¿Cómo podés hacer elecciones más sostenibles en el futuro?
-- ¿Qué compromiso adquieres para seguir una dieta sostenible?
+- ¿Qué compromiso asumís para seguir una dieta sostenible?
 
 ---
 ## Texto original completo de la actividad

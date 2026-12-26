@@ -9,9 +9,9 @@ summary: "Armar un mini invernadero con una botella reciclada y sembrar en él."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020), ficha de actividad «Un refugio para Choyu»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020), ficha de actividad \"Un refugio para Choyu\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -82,7 +82,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "Las fichas no traen licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "Las fichas no traen licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -169,11 +169,11 @@ Durante las semanas siguientes, cada uno observa su invernadero: ¿cuándo apare
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. «Un refugio para Choyu». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. "Un refugio para Choyu". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Un refugio para Choyu» de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Un refugio para Choyu" de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 UN REFUGIO PARA CHOYU
 

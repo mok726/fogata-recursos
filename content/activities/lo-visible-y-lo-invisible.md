@@ -172,12 +172,12 @@ Trabaja los requisitos **Reconocer** y **Responder** del desafío Diálogo para 
 - Pegá tres o cuatro hojas de afiche formando un cuadrado en una pared libre y dibujá un árbol con raíces profundas que las ocupe todas.
 
 ## Desarrollo
-1. **Presentá el tema.** Preguntá qué palabras se les vienen a la cabeza con «conflicto» y anotalas.
+1. **Presentá el tema.** Preguntá qué palabras se les vienen a la cabeza con "conflicto" y anotalas.
 2. **Definí el conflicto.** Es una relación entre dos o más partes (personas o grupos) que tienen, o creen tener, objetivos incompatibles. También aparece cuando los objetivos son compatibles pero los medios o las formas son distintos (Abu-Nimer, 1996).
    - El conflicto no siempre es negativo: puede impulsar cambios positivos.
    - Lo importante es cómo se maneja, para que no se vuelva físico o violento.
    - Puede ser chico: una pelea con un hermano, una diferencia sobre cómo hacer un trabajo o si la ventana va abierta o cerrada.
-3. **Tipos de conflicto.** Preguntá: «¿Qué tipos de conflicto hay?». Explicá tres áreas: **físico**, **emocional** y **estructural** (cuando las instituciones mantienen vivo el conflicto con sus sistemas y políticas).
+3. **Tipos de conflicto.** Preguntá: "¿Qué tipos de conflicto hay?". Explicá tres áreas: **físico**, **emocional** y **estructural** (cuando las instituciones mantienen vivo el conflicto con sus sistemas y políticas).
 4. **Lluvia de causas.** En grupos de tres, tienen cinco minutos para escribir en post-it todas las causas de conflicto que se les ocurran (plata, comida, la tele, la religión…). Todas valen.
 5. **Visibles e invisibles.** Juntá a todos y explicá que las causas pueden ser visibles o invisibles, con un ejemplo de cada una.
 6. **El árbol.** Las hojas son las causas visibles; las raíces, bajo la superficie, las invisibles.

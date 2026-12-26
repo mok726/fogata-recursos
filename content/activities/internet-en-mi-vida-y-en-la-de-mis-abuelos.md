@@ -1,7 +1,7 @@
 ---
 title: "Internet en Mi Vida y en la de Mis Abuelos"
 duration: "30 minutos"
-duration_detail: "30 minutos más el tiempo de las entrevistas. La versión «¡Que sea grande!» (11 años o más) lleva una hora más."
+duration_detail: "30 minutos más el tiempo de las entrevistas. La versión \"¡Que sea grande!\" (11 años o más) lleva una hora más."
 layout: "layouts/activity.njk"
 permalink: "/activities/internet-en-mi-vida-y-en-la-de-mis-abuelos/"
 description: "Lista de lo bueno y lo malo de cada cosa que hacemos en internet, entrevistas a padres y abuelos sobre cómo lo usan ellos y una muestra con carteles, videos o memes. Los más grandes hacen una encuesta en la escuela para ver si chicas y chicos lo usan distinto."
@@ -9,7 +9,7 @@ summary: "Comparar cómo usan internet distintas generaciones y aprender unos de
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Lo que significa para mí / ¡Que sea grande!» (p. 43)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Lo que significa para mí / ¡Que sea grande!\" (p. 43)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -144,7 +144,7 @@ La World Wide Web se volvió accesible para casi todo el mundo recién en los a�
 2. **Otras generaciones.** Pregúntenles a personas de otra generación, como sus padres y abuelos, cómo usan internet en su vida diaria. ¿En qué se parecen y en qué se diferencian sus respuestas de las de ustedes?
 3. **La muestra.** Armen una muestra con las respuestas: carteles, folletos, publicaciones, videos o memes.
 
-### Versión «¡Que sea grande!» (11 años o más, una hora más)
+### Versión "¡Que sea grande!" (11 años o más, una hora más)
 Armen una encuesta más amplia para los chicos de su escuela. Traten de averiguar si las chicas y los chicos usan internet de manera diferente. Muestren los resultados con gráficos hechos con alguna herramienta en línea (por ejemplo, Canva o una planilla de cálculo), separados por edad, por género o por tipo de uso, y preséntenlos al grupo o en la escuela.
 
 ## Cierre
@@ -155,10 +155,10 @@ Armen una encuesta más amplia para los chicos de su escuela. Traten de averigua
 - La encuesta en la escuela, con permiso de la dirección y sin pedir nombres ni datos personales.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Lo que significa para mí / ¡Que sea grande!», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Lo que significa para mí / ¡Que sea grande!", traducida al rioplatense y adaptada.
 - El original sugiere hacer una encuesta internacional sobre hábitos en línea con U-Report, la plataforma de UNICEF para escuchar a los jóvenes.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Lo que significa para mí / ¡Que sea grande!».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Lo que significa para mí / ¡Que sea grande!".

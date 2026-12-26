@@ -161,7 +161,7 @@ rama_rovers:
 # ¡Fiesta por los Bosques!
 
 ## Resumen
-Planea y/o participa en una celebración por los bosques, con juegos, música, deportes, entretenimiento, alimentos y otras cosas divertidas. Invitá a tu familia y a tus amigos a que se unan a las festividades.
+Organicen una celebración por los bosques o participen en una celebración por los bosques, con juegos, música, deportes, entretenimiento, alimentos y otras cosas divertidas. Invitá a tu familia y a tus amigos a que se unan a las festividades.
 
 ## Preparación
 1. Elegí una fecha para la celebración. Puede ser el **Día Internacional de los Bosques** (21 de marzo), el **Día Internacional de la Diversidad Biológica** (22 de mayo) o el día nacional de los bosques de tu país.
@@ -173,7 +173,7 @@ Planea y/o participa en una celebración por los bosques, con juegos, música, d
 ## Desarrollo
 1. **Inauguración** (10 min): Da la bienvenida a los invitados y explica el motivo de la celebración.
 2. **Actividades lúdicas** (45-60 min): Organizá juegos, deportes y actividades relacionadas con los bosques.
-3. **Presentaciones** (30 min): Si has preparado exhibiciones, presentaciones o representaciones a lo largo de la insignia, este es el momento de mostrarlas.
+3. **Presentaciones** (30 min): Si preparaste exhibiciones, presentaciones o representaciones a lo largo de la insignia, este es el momento de mostrarlas.
 4. **Comida y música** (30 min): Compartí alimentos y disfrutá de música y bailes.
 5. **Cierre** (10 min): Reflexioná sobre la importancia de los bosques y agradece a los participantes.
 

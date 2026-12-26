@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -181,14 +181,14 @@ No es un juego para ganar: es una herramienta para ver cuánta energía consume 
 3. Con las tarjetas numéricas ajustan las horas por día, las cargas o la cantidad. Calculan los Wh/día de cada aparato y ubican la carta a esa altura de la escala. Solo importa la altura.
 4. Al final agregan las cartas de stand-by: cuenten los aparatos que gastan en espera, separando los nuevos (menos de 3 años) de los viejos.
 5. Opción: una persona por grupo anota cada consumo y calcula el total.
-6. **Optimicen la casa:** empezando por los que más consumen, traten de «bajar las cartas». Pueden cambiar el modelo del aparato, usar menos unidades (por ejemplo, de lámparas), usarlo menos horas o dejar de usarlo.
+6. **Optimicen la casa:** empezando por los que más consumen, traten de "bajar las cartas". Pueden cambiar el modelo del aparato, usar menos unidades (por ejemplo, de lámparas), usarlo menos horas o dejar de usarlo.
 
 ## Cierre
 1. ¿Qué aparatos gastan más de lo que pensaban? ¿Cuáles consumen escondidos?
 2. ¿Qué cambios son fáciles y cuáles cuestan más?
 3. ¿Qué podemos cambiar en casa y en el local del grupo?
 
-> **Opción:** una versión probada es armar dos grupos. Uno calcula la «casa ecológica» y el otro la «casa de lujo del derrochador», y después discuten juntos cómo bajar el consumo de la segunda y cuánto cuesta la electricidad por año en cada casa.
+> **Opción:** una versión probada es armar dos grupos. Uno calcula la "casa ecológica" y el otro la "casa de lujo del derrochador", y después discuten juntos cómo bajar el consumo de la segunda y cuánto cuesta la electricidad por año en cada casa.
 
 > **Nota para el educador:** las letras de eficiencia A a G de las cartas son las de la Unión Europea. En Argentina, por ejemplo, también hay una etiqueta de eficiencia energética con letras en heladeras, lavarropas y aires acondicionados.
 

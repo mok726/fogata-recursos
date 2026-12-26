@@ -8,9 +8,9 @@ summary: "Pasapalabra de platos típicos del mundo, de la A a la Z."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Rosco culinario»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Rosco culinario\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -133,26 +133,26 @@ Un pasapalabra culinario: las patrullas investigan platos típicos de otros paí
 - Armen el rosco: letras pegadas alrededor de un aro o de cualquier superficie redonda.
 
 ## Desarrollo
-1. Un animador o animadora lee la descripción de cada plato: «Con la A: plato venezolano de masa de maíz, redondo, que se rellena…» (arepa).
-2. El concursante tiene las oportunidades que definan para contestar. Si no sabe, dice «¡pasapalabra culinario!» y le toca a otra persona.
+1. Un animador o animadora lee la descripción de cada plato: "Con la A: plato venezolano de masa de maíz, redondo, que se rellena…" (arepa).
+2. El concursante tiene las oportunidades que definan para contestar. Si no sabe, dice "¡pasapalabra culinario!" y le toca a otra persona.
 3. Pueden hacer más de un rosco y competir entre patrullas o Unidades.
 
 ## Cierre
 Gana la patrulla con más aciertos. Después evalúen: cuánto aprendieron, si fue muy difícil, qué platos les llamaron la atención. Un rosco parecido, con palabras típicas en lugar de comidas, es [Rosco Típico](/activities/rosco-tipico/).
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Comida internacional», nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Comida internacional", nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Rosco culinario». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Rosco culinario". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Rosco culinario» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Rosco culinario" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ROSCO CULINARIO
 

@@ -9,9 +9,9 @@ summary: "Una botella con capas de colores muestra cómo usa cada uno su tiempo;
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Botellas del tiempo», área Corporalidad, p. 11. Idea original: Luis Felipe Fantini, Chile. Redacción: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Botellas del tiempo\", área Corporalidad, p. 11. Idea original: Luis Felipe Fantini, Chile. Redacción: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "metas"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -138,7 +138,7 @@ Durante una semana cada uno anota cuánto tiempo dedica a cada cosa. Después lo
 ## Desarrollo
 1. **Primera reunión.** Presentá los seis materiales y qué representa cada uno: dormir = arena; escuela = carbón; estudio en casa = maíz; lo cotidiano = tiza de color; juego y recreación = arroz; pantallas = lentejas.
 2. Cada uno llena su botella en ese orden, con la arena abajo: **1 cm de altura por cada hora** de promedio diario. Se llena parejo y con cuidado, usando el embudo de cartulina. Una opción más barata: forrar la botella con franjas de papel de colores.
-3. Cada uno pega un papel con su nombre en el pico. Todas las botellas se ponen a la vista y la Manada recorre la «exposición».
+3. Cada uno pega un papel con su nombre en el pico. Todas las botellas se ponen a la vista y la Manada recorre la "exposición".
 4. Después del recorrido, charlen sobre cómo usan su tiempo. Destacá el valor del sueño, del estudio, del juego y de la recreación activa.
 5. Cada uno se propone una meta para el próximo mes con una mejor distribución. Una copia queda en tu poder y otra en el cuaderno de cada protagonista. Sugeriles que tengan la botella a la vista en casa.
 6. **Segunda reunión (un mes después).** Se repite todo y se comparan las dos botellas: ¿cambió algo?, ¿se cumplió la meta?
@@ -153,11 +153,11 @@ En la segunda reunión, compartan cómo les fue con la meta, qué les costó y q
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Botellas del tiempo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Botellas del tiempo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Botellas del tiempo» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Botellas del tiempo" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **BOTELLAS DEL TIEMPO**
 

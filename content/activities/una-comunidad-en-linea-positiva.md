@@ -9,7 +9,7 @@ summary: "Ser una fuente de buena onda en las redes, con preguntas para hacerse 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Una comunidad en línea positiva» (p. 141-142)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Una comunidad en línea positiva\" (p. 141-142)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -159,12 +159,12 @@ La Ley y la Promesa no terminan en el mundo físico: también se viven en línea
 - ¿Qué pregunta de la lista les parece más importante? ¿Cuál se olvidan más seguido?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Una comunidad en línea positiva», traducida al rioplatense y adaptada.
-- El original propone usar las etiquetas de la campaña «Patrulla de Positividad» de la AMGS (#PositivityPatrol, #LeaderLikeYou) y mirar como ejemplo de comunidad positiva una cuenta de retratos e historias de personas comunes (Humans of New York, en inglés).
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Una comunidad en línea positiva", traducida al rioplatense y adaptada.
+- El original propone usar las etiquetas de la campaña "Patrulla de Positividad" de la AMGS (#PositivityPatrol, #LeaderLikeYou) y mirar como ejemplo de comunidad positiva una cuenta de retratos e historias de personas comunes (Humans of New York, en inglés).
 - Las preguntas están adaptadas por la AMGS de una guía de la organización británica Kidscape.
-- Para seguir: «¿Qué Ves?» muestra cómo el contenido positivo cambia nuestra huella digital.
+- Para seguir: "¿Qué Ves?" muestra cómo el contenido positivo cambia nuestra huella digital.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Una comunidad en línea positiva».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Una comunidad en línea positiva".

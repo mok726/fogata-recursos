@@ -3,12 +3,12 @@ title: "Tras la Pista del Tráfico de Fauna"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/tras-la-pista-del-trafico-de-fauna/"
-description: "Una aventura de «elegí tu camino» con tarjetas escondidas por el local: los protagonistas investigan a unos traficantes de fauna en un pueblo, mientras algunos personajes no los toman en serio por ser chicas o jóvenes. Al final, buscan argumentos para que nadie les diga que no pueden actuar."
+description: "Una aventura de \"elegí tu camino\" con tarjetas escondidas por el local: los protagonistas investigan a unos traficantes de fauna en un pueblo, mientras algunos personajes no los toman en serio por ser chicas o jóvenes. Al final, buscan argumentos para que nadie les diga que no pueden actuar."
 summary: "Una aventura de pistas contra el tráfico de fauna y contra los que dicen que los jóvenes no pueden."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Hunt for wildlife trade»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Hunt for wildlife trade\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Hunt for wildlife trade"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -126,7 +126,7 @@ rama_rovers:
 # Tras la Pista del Tráfico de Fauna
 
 ## Resumen
-**Malaika Vaz** quiere proteger a las especies en peligro y frenar el tráfico de fauna. El tráfico de animales silvestres tiene un impacto grave: comer animales salvajes o usar partes de ellos como adornos, trofeos o remedios sigue siendo común en muchas partes del mundo. En esta aventura de «elegí tu camino», los protagonistas siguen la ruta de unos traficantes. Es una actividad de la etapa «Practicar la igualdad de género».
+**Malaika Vaz** quiere proteger a las especies en peligro y frenar el tráfico de fauna. El tráfico de animales silvestres tiene un impacto grave: comer animales salvajes o usar partes de ellos como adornos, trofeos o remedios sigue siendo común en muchas partes del mundo. En esta aventura de "elegí tu camino", los protagonistas siguen la ruta de unos traficantes. Es una actividad de la etapa "Practicar la igualdad de género".
 
 ## Objetivos
 - Entender por qué el tráfico de fauna es peligroso para los ecosistemas.
@@ -153,7 +153,7 @@ rama_rovers:
 - **14.** ¡Encontraste el lugar! Gracias a tu llamado, la policía atrapó a los traficantes y la fauna de la zona está un poco más segura.
 
 ## Desarrollo
-1. Contá que es una historia de «elegí tu camino»: eligen adónde ir y buscan la tarjeta que corresponde para decidir el paso siguiente. Cada tarjeta trae una decisión y dice qué tarjeta buscar.
+1. Contá que es una historia de "elegí tu camino": eligen adónde ir y buscan la tarjeta que corresponde para decidir el paso siguiente. Cada tarjeta trae una decisión y dice qué tarjeta buscar.
 2. ¿Pueden encontrar la ruta de los traficantes y frenar su negocio ilegal? Lean la tarjeta de inicio y ¡a buscar!
 3. Pueden jugar todos juntos o en grupos chicos, cada uno con su juego de tarjetas.
 
@@ -162,17 +162,17 @@ rama_rovers:
 - En el juego, algunos personajes no los tomaron en serio porque pensaban que el tráfico de fauna no es tema para chicas, o para jóvenes en general. Entre todos, busquen cinco argumentos para usar si alguien les dice que las chicas y los jóvenes no pueden actuar por el ambiente.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - En la Argentina, el tráfico de fauna afecta, por ejemplo, a loros, tortugas terrestres, cardenales amarillos y monos. Se puede denunciar ante la autoridad de fauna de cada provincia.
 
 ## Texto original completo de la actividad
 
-Actividad «Hunt for wildlife trade» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Hunt for wildlife trade" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Hunt for wildlife trade Mins Older years In this activity, learners will learn why wildlife trade is dangerous to our ecosystem and explore the role girls can have in wildlife conservation. Preparation & Materials Print the cards with the story, put the number on the other side and hide them all over your meeting place. Malaika Vaz is passionate about protecting endangered species and preventing wildlife trafficking. Wildlife trade has a serious impact on wildlife preservation. Consuming wild animals or using parts of them for jewellery, as trophies or remedies is still popular in many parts of the world. Choose your own adventure cards on page 73-74 Discussion: Did you find the traders? Was it easy or hard? In the game, some characters did not take you seriously because they thought that wildlife trafficking shouldn’t be an issue that girls, or young people in general, take action on. As a group, find five arguments that you could use if someone told you that girls and young people can’t take environmental action. Middle years Can you find the route of the traders and stop their illegal business? This is a “choose your own adventure” story. Choose where you want to go, and find the right card to decide on your next step. Each card includes a decision and indicates the next card that has to be found. Your journey starts in the Village of Pran. You heard about wildlife traders coming through here. Where does your investigation start? Younger years The post office > Find card 1 The local coffee house > Find card 2 Adapting for online / face-to-face Go through the stories online, without physically looking for the next card. Note: Wasn’t this game action-packed? A great place to have adventures is Our Chalet, the first WAGGGS World Centre. Since 1932 we have been providing adventure, fun, and international friendship, high up in the Swiss Alps. Our Chalet is open to groups, families, and individuals for an overnight stay, day visit, or as participants in one of our many international events. See Activities Still interested in wildlife conservation? Continue exploring Malaika Vaz’s work by doing the “Wildlife filmmaker” activity on page 60. Some people are more dependant than others on wildlife and natural resources. Put yourself in their shoes by doing the “Community storytelling” activity on page 56. Be creative and share why you love nature and why it needs protecting by doing the “Creativity is your voice” activity on page 58. TAKE ACTION Become part of the solution and step up and become a changemaker too by completing an activity from this section. Identify ways to make a difference in your community, gather your resources and take action against climate change. Hunt For Wildlife Trade Activity Choose you own adventure cards You are at the post office. Traders delievered strange packages yesterday. No one knows what was in the packages, but they heard that the traders went to the coffee house and to the market. Where do you go next? The coffee house > Find card 2 The marketplace > Find card 3 You are at the coffee house. People say that the coffee house isn’t a place for a girl like you and refuse to answer your questions. Fortunately, one kind stranger tells you that people they had never seen before were here last night. They paid well and were traders of some sort. They went to the market and stayed in the cabin west of the village. Where do you go next? The marketplace > Find card 3 The cabin > Find card 4 You are at the marketplace. There are many traders here. Maybe someone saw something? There is a small tent to your left and a butcher to your right. Where do you go next? The small tent > Find card 5 The butcher > Find card 6 You are at the cabin. It is empty but people were here last night. You look around and can see footprints going east and some going north. Where do you go next? East > Find card 7 North > Find card 8 You are at the small tent. You ask the man inside about the traders. He doesn’t understand why you’re interested in the traders and refuses to answer your question clearly but mumbles something about a butcher and a cabin west of the village. Where do you go next? The butcher > Find card 6 The cabin > Find card 4 You are at the butchers. He laughs in your face and says that wildlife trafficking is an issue for adults, not for a girl like you. Where do you go next? The coffee house > Find card 2 The small tent > Find card 5 Choose you own adventure cards You are back in the village. Did you get lost? Go back to the cabin (Card 4) and follow the path north! You followed the path north and you hear footsteps. What do you do? Hide in the woods > Find card 9 Follow them > Find card 10 You are hiding. You see a woman and a man walking behind her. You talk to the woman. She says that her brother knows where the traders cross the border. What do you do? Ask her if you can meet her brother > Find card 10 Talk to the man behind her > Find card 11 You follow the woman to a hut. Her brother tells you where to find the hunting spot. What do you do? Call the sheriff and tell him > Find card 13 Call the police and meet them there > Find card 14 with you on a serious topic. We are learning about climate change, and we think that, We call on you to help us protect the environment/adapt to climate change by You are talking to the man. He doesn’t know what the woman is talking about. But he knows of a hunting spot west of here. What do you do? Ask the woman if you can meet her brother > Find card 10 Go west > Find card 12 The man did not tell you the truth. Maybe he was also a trader? You lost the trace of the traders in the woods. But next time, you will be more successful! ____________________________________________________________________________________________ You found the spot! The sheriff did not take you serseriously. Sadly, the sheriff is friends with the traders. He warned them that someone was on their track, and they are already gone. You found the spot! Thanks to your call, the police caught the traders and wildlife is a little safer around here!
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Hunt for wildlife trade». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Hunt for wildlife trade". London: WAGGGS.

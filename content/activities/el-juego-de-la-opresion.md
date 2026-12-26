@@ -4,7 +4,7 @@ title: "El Juego de la Opresión"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-juego-de-la-opresion/"
-description: "Un juego de simulación con opresores, trabajadores oprimidos, policías y distribuidores: los trabajadores hacen tareas humillantes para ganar tarjetas que los opresores recortan como «paga». Después, una charla a fondo sobre la explotación laboral."
+description: "Un juego de simulación con opresores, trabajadores oprimidos, policías y distribuidores: los trabajadores hacen tareas humillantes para ganar tarjetas que los opresores recortan como \"paga\". Después, una charla a fondo sobre la explotación laboral."
 summary: "Una simulación fuerte para vivir y analizar la explotación en el trabajo."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -85,9 +85,9 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Resource Manual for a Living Revolution», de Virginia Coover y otros (New Society Publishers, Filadelfia). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Resource Manual for a Living Revolution\", de Virginia Coover y otros (New Society Publishers, Filadelfia). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Pedir permiso a New Society Publishers por «Resource Manual for a Living Revolution»."
+  pending: "Pedir permiso a New Society Publishers por \"Resource Manual for a Living Revolution\"."
   status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
@@ -96,7 +96,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -158,9 +158,9 @@ Una simulación con distintos roles para vivir la desigualdad y la desventaja qu
 
 ## Roles
 Por ejemplo: 3 opresores, 2 trabajadores por cada opresor, 2 policías y 1 distribuidor.
-- **Opresores:** sentados juntos de un lado del salón. Reciben las tarjetas de los trabajadores después de tres reverencias, les recortan un pedazo (la «paga») y se las devuelven. Les dicen que trabajen más rápido.
-- **Distribuidor:** del otro lado. Da una tarjeta al trabajador cuando hace bien su «trabajo» (tocarse cinco veces los pies u otra tarea). Libera a quien juntó recortes equivalentes a una tarjeta entera.
-- **Trabajadores oprimidos:** hablan muy bajo, hacen cola para «trabajar», llevan la tarjeta al opresor y esperan con la mano extendida y en silencio.
+- **Opresores:** sentados juntos de un lado del salón. Reciben las tarjetas de los trabajadores después de tres reverencias, les recortan un pedazo (la "paga") y se las devuelven. Les dicen que trabajen más rápido.
+- **Distribuidor:** del otro lado. Da una tarjeta al trabajador cuando hace bien su "trabajo" (tocarse cinco veces los pies u otra tarea). Libera a quien juntó recortes equivalentes a una tarjeta entera.
+- **Trabajadores oprimidos:** hablan muy bajo, hacen cola para "trabajar", llevan la tarjeta al opresor y esperan con la mano extendida y en silencio.
 - **Policías:** cuidan que se cumplan las reglas.
 
 En el mazo hay algunas tarjetas marcadas que no valen. Nadie lo sabe, ni el distribuidor: la reacción de los jugadores es clave.

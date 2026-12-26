@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 15 min, información 30 min, práctica 30 min, aplicación 30 min, evaluación 15 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/metas-smart/"
-description: "Los protagonistas miran objetos con un «telescopio» de papel, aprenden a escribir metas específicas, medibles, alcanzables, realistas y con plazo, escriben la historia de su «futuro sorprendente» y redactan sus propias metas de corto y largo plazo."
-summary: "Segunda sesión de la unidad de metas del Cuerpo de Paz: «Telescopio», «Pensar SMART» con un papelógrafo de ejemplos, reescritura de metas mal escritas con la «receta», la historia «Mi futuro sorprendente», «Mi propia meta SMART» y las rondas concéntricas «Contame más»."
+description: "Los protagonistas miran objetos con un \"telescopio\" de papel, aprenden a escribir metas específicas, medibles, alcanzables, realistas y con plazo, escriben la historia de su \"futuro sorprendente\" y redactan sus propias metas de corto y largo plazo."
+summary: "Segunda sesión de la unidad de metas del Cuerpo de Paz: \"Telescopio\", \"Pensar SMART\" con un papelógrafo de ejemplos, reescritura de metas mal escritas con la \"receta\", la historia \"Mi futuro sorprendente\", \"Mi propia meta SMART\" y las rondas concéntricas \"Contame más\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 3, Session 2: SMART Goals»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 3, Session 2: SMART Goals\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,7 +34,7 @@ momento: "día o noche"
 materials:
   - "Papel de papelógrafo o diarios viejos y cinta adhesiva (un tubo por protagonista)"
   - "Fibras o crayones"
-  - "Papelógrafo «Escribir una meta»"
+  - "Papelógrafo \"Escribir una meta\""
   - "Hoja 1: Metas SMART (una por protagonista)"
   - "Hoja 2: Receta para metas SMART (al menos dos por protagonista)"
   - "Hoja 3: Mi futuro sorprendente (una por protagonista)"
@@ -149,7 +149,7 @@ image_prompt: "Teenagers in a community hall looking through rolled-up newspaper
 # Metas SMART
 
 ## Resumen
-Definir metas de corto y largo plazo es una fortaleza interna del desarrollo. Los jóvenes que pueden describir o mostrar esta habilidad tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. Esta sesión sigue a [Ponerse Metas: lo Básico](/activities/metas-lo-basico/) y enseña a ser más concretos con las metas personales: los protagonistas descubren con un «telescopio» de papel la importancia de ver tanto el panorama como los detalles, aprenden a escribir metas SMART (específicas, medibles, alcanzables, realistas y con plazo), cuentan su futuro como si ya hubiera pasado y escriben sus propias metas.
+Definir metas de corto y largo plazo es una fortaleza interna del desarrollo. Los jóvenes que pueden describir o mostrar esta habilidad tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. Esta sesión sigue a [Ponerse Metas: lo Básico](/activities/metas-lo-basico/) y enseña a ser más concretos con las metas personales: los protagonistas descubren con un "telescopio" de papel la importancia de ver tanto el panorama como los detalles, aprenden a escribir metas SMART (específicas, medibles, alcanzables, realistas y con plazo), cuentan su futuro como si ya hubiera pasado y escriben sus propias metas.
 
 ## Objetivos
 - En grupos chicos, los protagonistas describen metas específicas, medibles, alcanzables, realistas y con plazo.
@@ -157,51 +157,51 @@ Definir metas de corto y largo plazo es una fortaleza interna del desarrollo. Lo
 - Primero solo y después con una pareja, cada protagonista escribe al menos una meta de corto plazo y una de largo plazo, que incluya algo que quiere lograr o aprender.
 
 ## Preparación
-1. Practicá cómo armar el tubo y mirar a través de él para la motivación «Telescopio», así sabés qué objetos conviene mirar para que se note el efecto.
+1. Practicá cómo armar el tubo y mirar a través de él para la motivación "Telescopio", así sabés qué objetos conviene mirar para que se note el efecto.
 2. Hacé al menos dos copias de la Hoja 2 por protagonista, y una de las Hojas 1 y 3.
 3. Elegí qué ejemplo vas a usar en la práctica: el Ejemplo 1 del texto o el Ejemplo 2 (más abajo). También podés escribir tu propia versión.
-4. Prepará el papelógrafo «Escribir una meta» (ver abajo), con el nombre de una universidad o instituto de tu zona y un monto realista en pesos.
+4. Prepará el papelógrafo "Escribir una meta" (ver abajo), con el nombre de una universidad o instituto de tu zona y un monto realista en pesos.
 
 ## Desarrollo
 ### 1. Motivación: Telescopio (15 minutos)
 Los protagonistas descubren la importancia de ver tanto el panorama como los pequeños detalles al ponerse una meta.
-1. Ubicá la sesión: «La última vez hablamos de lo básico de ponernos metas. Vimos que cuando tenemos una meta clara, podemos dar pasos chicos para alcanzarla con el tiempo. Hoy vamos a seguir aprendiendo sobre metas y a descubrir cómo tener más éxito con metas claras y bien armadas». Retomá lo que se haya dicho en la sesión anterior sobre cómo ve el grupo la posibilidad de influir en su propio futuro.
-2. Dale a cada uno una hoja de papel o de diario. Que la enrollen en un tubo largo, un poco más ancho que su ojo, y lo sujeten con cinta. «Miren un objeto del otro lado del lugar (un cuadro, cosas sobre una mesa o un estante, algo que se vea por la ventana). Ahora tápense o cierren un ojo y, con el otro, miren el objeto por el tubo. Sin acercarse, explórenlo con el tubo. Si ven el objeto entero por el tubo, elijan uno más grande o más cerca. Fíjense en todos los detalles». Si podés, salgan afuera, donde hay más objetos para elegir. Pediles que elijan objetos y no personas, sobre todo no a sus compañeros. No hace falta que todos miren lo mismo.
+1. Ubicá la sesión: "La última vez hablamos de lo básico de ponernos metas. Vimos que cuando tenemos una meta clara, podemos dar pasos chicos para alcanzarla con el tiempo. Hoy vamos a seguir aprendiendo sobre metas y a descubrir cómo tener más éxito con metas claras y bien armadas". Retomá lo que se haya dicho en la sesión anterior sobre cómo ve el grupo la posibilidad de influir en su propio futuro.
+2. Dale a cada uno una hoja de papel o de diario. Que la enrollen en un tubo largo, un poco más ancho que su ojo, y lo sujeten con cinta. "Miren un objeto del otro lado del lugar (un cuadro, cosas sobre una mesa o un estante, algo que se vea por la ventana). Ahora tápense o cierren un ojo y, con el otro, miren el objeto por el tubo. Sin acercarse, explórenlo con el tubo. Si ven el objeto entero por el tubo, elijan uno más grande o más cerca. Fíjense en todos los detalles". Si podés, salgan afuera, donde hay más objetos para elegir. Pediles que elijan objetos y no personas, sobre todo no a sus compañeros. No hace falta que todos miren lo mismo.
 3. Después de unos momentos, en ronda, conversen:
    - Primero miraron el objeto y después lo miraron por el tubo. ¿En qué caso notaron más detalles? (Por el tubo).
    - ¿Qué tuvo mirar por el tubo que los ayudó a notar más detalles? (Había menos distracciones; no veía mucho a la vez, así que iba moviendo el tubo; algunas cosas resaltaban más).
    - ¿Qué otras diferencias hubo? (Me hizo ir más despacio y tomarme mi tiempo; el objeto se volvió más interesante y lo miré más tiempo; ¡se me cansaron los brazos y el ojo!).
    - Supongamos que elegir un objeto a lo lejos es como elegir una meta. ¿Qué podría representar mirarlo por el tubo? (El tubo me ayuda a identificar y definir mejor la meta; el tubo son mis habilidades, capacidades o valores, que enfocan mi atención; conocer los detalles de mi meta me ayuda a tener más claro qué quiero).
-4. Cerrá: «A veces, cuando describimos las cosas, no damos todos los detalles que deberíamos. Empezamos con una vista general, y eso está bien por un tiempo. Pero para entender todo, tenemos que identificar y describir más detalles. Al enfocar la atención en partes concretas, empezamos a ver conexiones importantes y cómo se relacionan las partes entre sí. Hoy vamos a ver que es una habilidad importante para ponerse metas».
+4. Cerrá: "A veces, cuando describimos las cosas, no damos todos los detalles que deberíamos. Empezamos con una vista general, y eso está bien por un tiempo. Pero para entender todo, tenemos que identificar y describir más detalles. Al enfocar la atención en partes concretas, empezamos a ver conexiones importantes y cómo se relacionan las partes entre sí. Hoy vamos a ver que es una habilidad importante para ponerse metas".
 
-> **Nota para el educador:** en algunas culturas la gente está más acostumbrada a mirar el «todo» que las «partes». Preguntá al grupo cuál de las dos miradas es más común entre ellos: ¿solemos mirar los sistemas y cómo se relacionan, o los detalles concretos y cómo funcionan por separado? Lo que surja te va a servir en las actividades siguientes.
+> **Nota para el educador:** en algunas culturas la gente está más acostumbrada a mirar el "todo" que las "partes". Preguntá al grupo cuál de las dos miradas es más común entre ellos: ¿solemos mirar los sistemas y cómo se relacionan, o los detalles concretos y cómo funcionan por separado? Lo que surja te va a servir en las actividades siguientes.
 
 ### 2. Información: Pensar SMART (30 minutos)
 Los protagonistas aprenden por qué sirven las metas específicas, medibles y con plazo.
-1. «Antes hablamos de los sueños que tienen para el futuro. Fue como mirar algo desde la otra punta del lugar, sin el tubo: podían imaginar cómo podría ser su futuro, pero no les pedí muchos detalles. Hoy quiero que sean más concretos con su sueño, mirando de cerca todos los detalles y definiendo una meta con mucha precisión».
-2. Mostrá el papelógrafo «Escribir una meta»: «Miren la primera meta, 1A. ¿"Quiero estudiar en la universidad" es una buena meta?». Escuchá algunas reacciones. «Está bien para un sueño, pero no da ninguna idea de cómo hacerlo realidad. Una meta bien escrita te dice cómo y cuándo es probable que logres lo que querés».
-3. Señalá la segunda versión, 1B: «¿Qué hace que "Voy a estudiar agronomía en la Universidad de mi ciudad durante al menos dos años antes de cumplir 22" sea una mejor meta?» (Dice qué va a estudiar, dónde, cuánto tiempo y cuándo).
-4. Armá grupos de tres a cinco. Que miren 2A y 2B y conversen qué hace mejor la segunda versión («Voy a conseguir un trabajo que pague al menos $… por hora en una de las fábricas de la ciudad antes de esta fecha el año que viene»). Que cada grupo comparta una razón. Después decí: «En los dos ejemplos la segunda versión es mejor, porque tiene varias cosas en común. Las metas son:
+1. "Antes hablamos de los sueños que tienen para el futuro. Fue como mirar algo desde la otra punta del lugar, sin el tubo: podían imaginar cómo podría ser su futuro, pero no les pedí muchos detalles. Hoy quiero que sean más concretos con su sueño, mirando de cerca todos los detalles y definiendo una meta con mucha precisión".
+2. Mostrá el papelógrafo "Escribir una meta": "Miren la primera meta, 1A. ¿'Quiero estudiar en la universidad' es una buena meta?". Escuchá algunas reacciones. "Está bien para un sueño, pero no da ninguna idea de cómo hacerlo realidad. Una meta bien escrita te dice cómo y cuándo es probable que logres lo que querés".
+3. Señalá la segunda versión, 1B: "¿Qué hace que 'Voy a estudiar agronomía en la Universidad de mi ciudad durante al menos dos años antes de cumplir 22' sea una mejor meta?" (Dice qué va a estudiar, dónde, cuánto tiempo y cuándo).
+4. Armá grupos de tres a cinco. Que miren 2A y 2B y conversen qué hace mejor la segunda versión ("Voy a conseguir un trabajo que pague al menos $… por hora en una de las fábricas de la ciudad antes de esta fecha el año que viene"). Que cada grupo comparta una razón. Después decí: "En los dos ejemplos la segunda versión es mejor, porque tiene varias cosas en común. Las metas son:
    - **Específicas (S):** dicen exactamente qué va a pasar (estudiar agronomía; conseguir un trabajo).
    - **Medibles (M):** dicen cuánto va a pasar (al menos dos años; al menos $… por hora).
    - **Alcanzables (A):** ayudan a pensar en grande, a estirarse e inspirarse, sin dejar de ser posibles.
    - **Realistas (R):** son importantes para quien las escribe.
    - **Con plazo (T, de *time-bound*):** dicen cuándo se van a terminar (antes de los 22; antes de esta fecha el año que viene).
-   Tomen la primera letra de cada una en inglés y tienen la palabra SMART, que significa "inteligente". Si logran que todas sus metas sean SMART, van a tener mucho más claro cómo alcanzarlas».
+   Tomen la primera letra de cada una en inglés y tienen la palabra SMART, que significa "inteligente". Si logran que todas sus metas sean SMART, van a tener mucho más claro cómo alcanzarlas".
 5. Repartí la Hoja 1 y revisala con el grupo. Compartí los ejemplos de la mitad de arriba e invitá a dar ejemplos propios. Respondé las dudas.
-6. «En la mitad de abajo hay varias metas que no son SMART. Con su grupo, reescríbanlas para que sean específicas, medibles, alcanzables, realistas y con plazo». Repartí varias copias de la Hoja 2 por grupo: «Usen las frases de inicio para que sean específicas, medibles y con plazo, y marquen las casillas de "alcanzable" y "realista" cuando crean que también lo lograron».
+6. "En la mitad de abajo hay varias metas que no son SMART. Con su grupo, reescríbanlas para que sean específicas, medibles, alcanzables, realistas y con plazo". Repartí varias copias de la Hoja 2 por grupo: "Usen las frases de inicio para que sean específicas, medibles y con plazo, y marquen las casillas de 'alcanzable' y 'realista' cuando crean que también lo lograron".
 7. A los 20 minutos, que cada grupo comparta una de sus metas reescritas, y que otros cuenten cómo reescribieron la misma. Señalá lo mejor de cada una: a veces la mejor meta SMART sale de combinar varias versiones. Conversen (las preguntas 1 y 3 son las más importantes):
    - De las metas que reescribieron, ¿cuáles fueron las más difíciles y por qué?
    - ¿Sobre qué parte de escribir metas SMART todavía tienen dudas?
    - ¿Qué ventajas tiene escribir metas SMART?
    - De las cinco partes, ¿cuál les parece la más importante? ¿Por qué?
    - ¿Qué consejo le darían a alguien que está escribiendo metas SMART?
-8. Cerrá: «Cuando hacemos SMART nuestras metas, le sumamos a un sueño suficientes detalles como para empezar a saber cómo y cuándo podemos alcanzarlo».
+8. Cerrá: "Cuando hacemos SMART nuestras metas, le sumamos a un sueño suficientes detalles como para empezar a saber cómo y cuándo podemos alcanzarlo".
 
 ### 3. Práctica: ¿Adónde vas? (30 minutos)
 Los protagonistas imaginan su futuro e identifican los pasos que tendrían que dar para hacerlo realidad.
-1. «Usemos las metas SMART para algo que quieran en su vida. Empecemos por un sueño. Como vimos la sesión pasada, poder describir un sueño ayuda a enfocar la energía y a tomar mejores decisiones. Ahora vamos a ser mucho más concretos sobre cuál es ese sueño para cada uno».
-2. Repartí la Hoja 3: «Imaginen que pasaron unos años y ya son adultos. Piensen en silencio qué lograron y cuáles de sus sueños se hicieron realidad. Puede ser el futuro que imaginaron la vez pasada u otro. Imaginen que lo que querían para su vida en casa, su trabajo, su familia, su comunidad y sus amigos pasó tal como esperaban. Tienen todo lo que querían». Hacé una pausa. «Escriban una historia sobre su futuro exitoso, como si ya hubiera pasado y fuera verdad ahora. Para que se concentren en la historia y no en la redacción, usen la Hoja 3 para arrancar».
+1. "Usemos las metas SMART para algo que quieran en su vida. Empecemos por un sueño. Como vimos la sesión pasada, poder describir un sueño ayuda a enfocar la energía y a tomar mejores decisiones. Ahora vamos a ser mucho más concretos sobre cuál es ese sueño para cada uno".
+2. Repartí la Hoja 3: "Imaginen que pasaron unos años y ya son adultos. Piensen en silencio qué lograron y cuáles de sus sueños se hicieron realidad. Puede ser el futuro que imaginaron la vez pasada u otro. Imaginen que lo que querían para su vida en casa, su trabajo, su familia, su comunidad y sus amigos pasó tal como esperaban. Tienen todo lo que querían". Hacé una pausa. "Escriban una historia sobre su futuro exitoso, como si ya hubiera pasado y fuera verdad ahora. Para que se concentren en la historia y no en la redacción, usen la Hoja 3 para arrancar".
 3. Compartí uno o más ejemplos.
 
    **Ejemplo 1**
@@ -232,30 +232,30 @@ Los protagonistas imaginan su futuro e identifican los pasos que tendrían que d
    - ¿Qué ideas para su propia historia sacaron escuchando las de los demás?
    - Si escribieran otra historia sobre su futuro, ¿qué harían distinto?
    - ¿Qué pueden hacer para que su historia se haga realidad?
-6. Cerrá: «Muchas veces, si podemos imaginar el futuro que deseamos, empezamos a ver los pasos concretos que tenemos que dar para llegar».
+6. Cerrá: "Muchas veces, si podemos imaginar el futuro que deseamos, empezamos a ver los pasos concretos que tenemos que dar para llegar".
 
 ### 4. Aplicación: Mi propia meta SMART (30 minutos)
 Los protagonistas escriben metas SMART para su propio futuro.
-1. «Ahora que pueden ver y sentir cómo sería alcanzar al menos uno de sus sueños, el paso lógico es escribir al menos una meta SMART de corto plazo y una de largo plazo que los ayuden a llegar. Piensen en el sueño que describieron. ¿Qué meta chica podrían lograr en un par de meses (corto plazo)? ¿Y qué meta podrían ponerse para lograr en más o menos un año (largo plazo)? Pueden estar conectadas, de modo que la de corto plazo ayude a la de largo plazo, pero no es obligatorio. Usen la "receta" igual que con las metas que reescribieron en grupo. Empiecen solos; en un rato los voy a juntar con otra persona».
+1. "Ahora que pueden ver y sentir cómo sería alcanzar al menos uno de sus sueños, el paso lógico es escribir al menos una meta SMART de corto plazo y una de largo plazo que los ayuden a llegar. Piensen en el sueño que describieron. ¿Qué meta chica podrían lograr en un par de meses (corto plazo)? ¿Y qué meta podrían ponerse para lograr en más o menos un año (largo plazo)? Pueden estar conectadas, de modo que la de corto plazo ayude a la de largo plazo, pero no es obligatorio. Usen la 'receta' igual que con las metas que reescribieron en grupo. Empiecen solos; en un rato los voy a juntar con otra persona".
 2. Repartí más copias de la Hoja 2 (o que copien la receta en el dorso de una hoja usada). Recorré ayudando: proponé ideas para hacer las metas más específicas o medibles, y hacé preguntas para comprobar que sean alcanzables y realistas.
-3. Cuando todos tengan al menos una meta SMART: «Busquen una pareja y compartan sus metas. Pídanle ideas para hacerlas más específicas y medibles, y fíjense que sigan siendo alcanzables y realistas».
+3. Cuando todos tengan al menos una meta SMART: "Busquen una pareja y compartan sus metas. Pídanle ideas para hacerlas más específicas y medibles, y fíjense que sigan siendo alcanzables y realistas".
 4. A los cinco minutos, conversen (las preguntas 1 y 4 son las más importantes):
    - ¿Qué es lo que más los entusiasma de escribir una meta SMART para su sueño?
    - ¿Qué fue difícil de esta actividad? ¿Qué fue fácil?
    - ¿Qué harían distinto la próxima vez que escriban metas SMART?
    - ¿Qué aprendieron sobre las metas SMART escribiendo las suyas o ayudando a otro?
-5. Cerrá: «A esta altura deberían tener mucho más claro cómo alcanzar al menos una parte de su sueño, porque identificaron una meta. Las metas SMART ayudan a pensar todos los detalles al planificar y a hacer realidad el sueño».
+5. Cerrá: "A esta altura deberían tener mucho más claro cómo alcanzar al menos una parte de su sueño, porque identificaron una meta. Las metas SMART ayudan a pensar todos los detalles al planificar y a hacer realidad el sueño".
 
 ## Cierre
 ### Evaluación: Contame más (15 minutos)
 Los protagonistas aumentan su entusiasmo y su compromiso con sus metas SMART.
-1. «Pónganse al lado de quien quieran (si son impares, participo yo). Imaginen que tengo una naranja y una banana (o dos frutas que haya en la zona). Uno de ustedes se queda con una y su pareja con la otra. Decidan ahora quién es naranja y quién es banana. Las naranjas formen una ronda mirando al centro. Las bananas, una ronda adentro de la de las naranjas, mirando hacia afuera, hacia su pareja». Quedan dos rondas concéntricas, cada uno frente a su pareja.
-2. «Cuéntenle a su pareja la parte más emocionante o interesante de su historia del futuro. Tienen unos dos minutos para los dos. ¡Ya!».
-3. A los 2 o 3 minutos: «La ronda de adentro se corre una persona a la derecha (la de afuera no se mueve). Con su nueva pareja, cuenten qué necesitan aprender o qué habilidades tienen que desarrollar para que su historia se haga realidad. Escuchen bien y estén listos para sugerir cómo aprender todavía más. ¡Ya!».
-4. A los 2 o 3 minutos: «Ahora la ronda de afuera se corre una persona a la derecha (la de adentro no se mueve). Con su nueva pareja, hablen de las personas que pueden ayudarlos a hacer realidad su historia. Escuchen las ideas de su pareja para sumar más gente que los ayude. ¡Arranquen!».
-5. A los 2 o 3 minutos, terminá la actividad y cerrá: «Hoy aprendimos a convertir un sueño en una meta SMART. Las metas específicas, medibles, alcanzables, realistas y con plazo nos dan una estrategia concreta para lograr lo que queremos. También aprendimos que, si tenemos claro cómo queremos que sea nuestra historia, empezamos a ver los pasos para llegar. Y vimos que, para los sueños de corto y de largo plazo, va a haber cosas que aprender, habilidades que practicar y mucha gente dispuesta a ayudarnos en el camino».
+1. "Pónganse al lado de quien quieran (si son impares, participo yo). Imaginen que tengo una naranja y una banana (o dos frutas que haya en la zona). Uno de ustedes se queda con una y su pareja con la otra. Decidan ahora quién es naranja y quién es banana. Las naranjas formen una ronda mirando al centro. Las bananas, una ronda adentro de la de las naranjas, mirando hacia afuera, hacia su pareja". Quedan dos rondas concéntricas, cada uno frente a su pareja.
+2. "Cuéntenle a su pareja la parte más emocionante o interesante de su historia del futuro. Tienen unos dos minutos para los dos. ¡Ya!".
+3. A los 2 o 3 minutos: "La ronda de adentro se corre una persona a la derecha (la de afuera no se mueve). Con su nueva pareja, cuenten qué necesitan aprender o qué habilidades tienen que desarrollar para que su historia se haga realidad. Escuchen bien y estén listos para sugerir cómo aprender todavía más. ¡Ya!".
+4. A los 2 o 3 minutos: "Ahora la ronda de afuera se corre una persona a la derecha (la de adentro no se mueve). Con su nueva pareja, hablen de las personas que pueden ayudarlos a hacer realidad su historia. Escuchen las ideas de su pareja para sumar más gente que los ayude. ¡Arranquen!".
+5. A los 2 o 3 minutos, terminá la actividad y cerrá: "Hoy aprendimos a convertir un sueño en una meta SMART. Las metas específicas, medibles, alcanzables, realistas y con plazo nos dan una estrategia concreta para lograr lo que queremos. También aprendimos que, si tenemos claro cómo queremos que sea nuestra historia, empezamos a ver los pasos para llegar. Y vimos que, para los sueños de corto y de largo plazo, va a haber cosas que aprender, habilidades que practicar y mucha gente dispuesta a ayudarnos en el camino".
 
-La práctica en grupos (paso 7 de «Pensar SMART») evalúa el primer objetivo; las historias y su conversación, el segundo; «Mi propia meta SMART» y «Contame más», el segundo y el tercero.
+La práctica en grupos (paso 7 de "Pensar SMART") evalúa el primer objetivo; las historias y su conversación, el segundo; "Mi propia meta SMART" y "Contame más", el segundo y el tercero.
 
 ### Papelógrafo: Escribir una meta
 - **Ejemplo 1.** A) Quiero estudiar en la universidad. B) Voy a estudiar agronomía en la Universidad de mi ciudad (poné el nombre de una universidad o instituto de la zona) durante al menos dos años antes de cumplir 22.
@@ -299,10 +299,10 @@ Completá los espacios para que la meta sea SMART (la hoja repite la receta tres
 - De ahora en más, siempre voy a…
 
 ## Notas para el educador
-- La Hoja 3 tiene tres renglones con «por eso», que estiran la historia. Dejá que usen más o menos renglones según necesiten: sirven para identificar los pasos más chicos que después van a tener que dar al planificar. El último renglón («De ahora en más, siempre voy a…») se puede omitir.
-- La sigla SMART viene del inglés (*Specific, Measurable, Achievable, Realistic, Time-bound*) y es la forma en que se la conoce también en español; si preferís, explicá que *smart* significa «inteligente».
+- La Hoja 3 tiene tres renglones con "por eso", que estiran la historia. Dejá que usen más o menos renglones según necesiten: sirven para identificar los pasos más chicos que después van a tener que dar al planificar. El último renglón ("De ahora en más, siempre voy a…") se puede omitir.
+- La sigla SMART viene del inglés (*Specific, Measurable, Achievable, Realistic, Time-bound*) y es la forma en que se la conoce también en español; si preferís, explicá que *smart* significa "inteligente".
 - Los nombres de lugares y los montos del papelógrafo y de los ejemplos son para adaptar a tu zona.
-- Esta sesión es la segunda de la unidad «Metas»; sigue [Pasos para la Acción](/activities/pasos-para-la-accion/).
+- Esta sesión es la segunda de la unidad "Metas"; sigue [Pasos para la Acción](/activities/pasos-para-la-accion/).
 
 ## Texto original completo de la actividad
 

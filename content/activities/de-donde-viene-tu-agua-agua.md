@@ -156,14 +156,14 @@ translation_notice:
 Cuando una persona abre una canilla para beber un vaso de agua, puede estar obteniendo agua de una fuente cercana o de cientos de kilómetros de distancia. El hecho de que el agua caiga del cielo hace que muchos de nosotros pensemos que siempre habrá suficiente para satisfacer todas nuestras necesidades. Pero antes de que la lluvia y el deshielo puedan llegar a nuestros canillas, esta agua primero fluye sobre la tierra hacia ríos, lagos y acuíferos. Luego, el agua se dirige a tuberías y sistemas de filtración para que la administración local de agua pueda proporcionarla a su jurisdicción. En esta actividad, los participantes siguen un laberinto para descubrir el camino desde su hogar hasta las fuentes de agua.
 
 ## Preparación
-1. Antes de la actividad, investiga de dónde proviene el agua en tu localidad (río, lago, acuífero, etc.) para que los participantes puedan entender mejor el tema.
+1. Antes de la actividad, investigá de dónde proviene el agua en tu localidad (río, lago, acuífero, etc.) para que los participantes puedan entender mejor el tema.
 2. Prepará una breve explicación sobre el sistema de agua de tu comunidad.
 3. Hacé copias del laberinto para cada participante.
 
 ## Desarrollo
 
 ### Paso 1: Investigación previa
-1. Antes de la actividad, investiga de dónde proviene el agua en tu localidad para que los participantes puedan entender mejor el tema.
+1. Antes de la actividad, investigá de dónde proviene el agua en tu localidad para que los participantes puedan entender mejor el tema.
 2. Explicá a los participantes cómo llega el agua a sus hogares.
 
 ### Paso 2: El laberinto
@@ -183,7 +183,7 @@ Cuando una persona abre una canilla para beber un vaso de agua, puede estar obte
 
 ![Laberinto - ¿De dónde viene tu agua?](/imagenes/actividades/de-donde-viene-tu-agua-agua-laberinto.png)
 
-**Instrucciones:** Encuentra el camino desde tu casa hasta cada una de las fuentes de agua. Podés usar diferentes colores para cada camino.
+**Instrucciones:** Encontrá el camino desde tu casa hasta cada una de las fuentes de agua. Podés usar diferentes colores para cada camino.
 
 **Fuentes de agua:**
 1. Lago

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/no-desperdiciar-no-querer.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -161,7 +161,7 @@ translation_notice:
 # ¡No Desperdiciar, No Querer!
 
 ## Resumen
-¿Sabías que aproximadamente un tercio de los alimentos producidos para consumo humano se pierde o desperdicia? ¿Has pensado en cuánta energía se desperdicia junto con esa comida? En Estados Unidos, el equivalente energético de unos 350 millones de barriles de petróleo al año podría ahorrarse reduciendo el desperdicio de alimentos.
+¿Sabías que aproximadamente un tercio de los alimentos producidos para consumo humano se pierde o desperdicia? ¿Pensaste en cuánta energía se desperdicia junto con esa comida? En Estados Unidos, el equivalente energético de unos 350 millones de barriles de petróleo al año podría ahorrarse reduciendo el desperdicio de alimentos.
 
 ## Preparación
 1. Prepará un diario para observar el desperdicio de alimentos.

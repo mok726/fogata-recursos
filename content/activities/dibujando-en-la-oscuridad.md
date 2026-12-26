@@ -4,14 +4,14 @@ title: "Dibujando en la Oscuridad"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/dibujando-en-la-oscuridad/"
-description: "A oscuras o con los ojos vendados, Akela dicta: «Dibujen un bosque… ahora una casita… un lago… un perro…». Al prender la luz, ¡a ver qué salió!"
+description: "A oscuras o con los ojos vendados, Akela dicta: \"Dibujen un bosque… ahora una casita… un lago… un perro…\". Al prender la luz, ¡a ver qué salió!"
 summary: "Dibujar lo que dicta Akela sin ver."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -129,7 +129,7 @@ rama_rovers:
 # Dibujando en la Oscuridad
 
 ## Resumen
-A oscuras o con los ojos vendados, Akela dicta: «Dibujen un bosque… ahora una casita… un lago… un perro…». Al prender la luz, ¡a ver qué salió!
+A oscuras o con los ojos vendados, Akela dicta: "Dibujen un bosque… ahora una casita… un lago… un perro…". Al prender la luz, ¡a ver qué salió!
 
 ## Desarrollo
 1. Cada lobato recibe papel y lápiz, y se apagan las luces o se vendan los ojos.
@@ -143,7 +143,7 @@ Cada lobato recibe una hoja de diario y, en la oscuridad, la rompe para formar u
 - ¿Qué dibujo salió más gracioso? ¿Cuál se parece más a lo pedido?
 
 ## Notas para el educador
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -152,6 +152,6 @@ Cada lobato recibe una hoja de diario y, en la oscuridad, la rompe para formar u
 Se le entrega a cada Lobato un papel y lápiz y se apagan las luces o se vendan los ojos. Akela ahora da instrucciones para dibujar por ejemplo: Un bosque, enseguida agregar una casita, después un lago, un perro, una vaca, etc. Según la imaginación de Akela. Se puede empezar con formas sencillas y como los Lobatos tienen más práctica se puede hacer algo más detallado. Como variación entregar a cada Lobato una hoja de diario para que él en la oscuridad lo rompa y forme un animal de la selva.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 89.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 89.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

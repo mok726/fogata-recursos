@@ -193,7 +193,7 @@ Extrae agua dulce del agua salada usando un proceso de evaporación y condensaci
 ## Cierre
 - ¿Cómo funciona el proceso de destilación?
 - ¿Por qué el agua recolectada es dulce?
-- ¿Qué compromiso adquieres para cuidar el agua dulce?
+- ¿Qué compromiso asumís para cuidar el agua dulce?
 
 ---
 ## Texto original completo de la actividad

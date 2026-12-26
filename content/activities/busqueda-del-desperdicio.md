@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Lista de pistas o de «tesoros» a encontrar
+  - "Lista de pistas o de \"tesoros\" a encontrar"
   - Lápices
   - Guantes (opcional)
 tools: []
@@ -73,7 +73,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -143,7 +143,7 @@ translation_notice:
 Una búsqueda del tesoro, pero lo que se busca es comida que se está desperdiciando en casa o en el local: restos de comida, fruta pasada, sobras olvidadas en la heladera.
 
 ## Preparación
-Armá una lista de «tesoros» con dibujos para los que todavía no leen. Por ejemplo: una fruta muy madura, un pan duro, una sobra en la heladera, algo que vence esta semana, restos en un plato.
+Armá una lista de "tesoros" con dibujos para los que todavía no leen. Por ejemplo: una fruta muy madura, un pan duro, una sobra en la heladera, algo que vence esta semana, restos en un plato.
 
 ## Desarrollo
 1. Formen equipos. Cada uno recibe la lista.

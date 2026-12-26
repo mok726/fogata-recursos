@@ -4,14 +4,14 @@ title: "La Pista de los Nativos"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/noche-de-revision-en-tierra-de-nativos/"
-description: "La Manada «visita un país extraño y salvaje»: dirigentes y ayudantes disfrazados esperan escondidos en el local, y los lobatos siguen una pista superando sus pruebas hasta llegar a la fiesta del jefe."
+description: "La Manada \"visita un país extraño y salvaje\": dirigentes y ayudantes disfrazados esperan escondidos en el local, y los lobatos siguen una pista superando sus pruebas hasta llegar a la fiesta del jefe."
 summary: "Pasar las pruebas de los nativos para volver sanos y salvos."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -78,7 +78,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -133,7 +133,7 @@ rama_rovers:
 # La Pista de los Nativos
 
 ## Resumen
-La Manada «visita un país extraño y salvaje»: dirigentes y ayudantes disfrazados esperan escondidos en el local, y los lobatos siguen una pista superando sus pruebas hasta llegar a la fiesta del jefe.
+La Manada "visita un país extraño y salvaje": dirigentes y ayudantes disfrazados esperan escondidos en el local, y los lobatos siguen una pista superando sus pruebas hasta llegar a la fiesta del jefe.
 
 ## Desarrollo
 Es una buena idea que dos veces al año se organice una noche de disfraces.
@@ -147,8 +147,8 @@ Es una buena idea que dos veces al año se organice una noche de disfraces.
 - ¿Qué prueba fue la más difícil?
 
 ## Notas para el educador
-- Los «nativos» son personajes inventados de un país de fantasía (gigantes, magos, guardianes del bosque): eviten disfrazarse de pueblos originarios reales o de estereotipos.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- Los "nativos" son personajes inventados de un país de fantasía (gigantes, magos, guardianes del bosque): eviten disfrazarse de pueblos originarios reales o de estereotipos.
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -157,6 +157,6 @@ Es una buena idea que dos veces al año se organice una noche de disfraces.
 Es buena idea que dos veces al año se organice una noche de revisión de disfraz. Una manera es avisar a la Manada que la próxima semana visitará un país extraño y salvaje y su única esperanza de regresar salvo será aprobarse en las pruebas de los nativos. Para la noche, los Viejos Lobos y otros ayudantes como Rovers, Scout mayores, guías de patrullas disfrazados previamente se esconderán como y donde puedan alrededor del local (se puede aprovechar bancos, pisos, cortinas, ramas, cartón, etc.). Se traza una pista con tiza o pedazos de papel atravesando el local, los Lobatos siguen la pista, de cubil a cubil, saltando en un pie ríos, pisando estribones, etc. Y contestando preguntas o ejecutando diferentes pruebas en cada cubil hasta que han pasado con éxito por todos los nativos y al final son bienvenidos por el Jefe quién los lleva a una gran fiesta. Una bolsa de calugas para cada uno.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 50.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 50.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

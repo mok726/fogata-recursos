@@ -189,7 +189,7 @@ Plantá plántulas de árboles forestales con tu grupo. Discutí sobre el proces
 ## Cierre
 - ¿Qué aprendiste sobre la plantación de árboles?
 - ¿Qué cuidados necesitan las plántulas?
-- ¿Qué compromiso adquieres para cuidar las plántulas?
+- ¿Qué compromiso asumís para cuidar las plántulas?
 
 ---
 ## Texto original completo de la actividad

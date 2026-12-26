@@ -172,7 +172,7 @@ Enumerá cinco razones por las cuales los bosques son importantes para la natura
 ## Cierre
 - ¿Qué razones te parecieron más importantes?
 - ¿Cómo benefician los bosques a las personas?
-- ¿Qué compromiso adquieres para cuidar los bosques?
+- ¿Qué compromiso asumís para cuidar los bosques?
 
 ---
 ## Texto original completo de la actividad

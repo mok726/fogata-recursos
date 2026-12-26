@@ -184,7 +184,7 @@ Cada protagonista o cada patrulla hace a mano una postal que muestra su ciudad, 
 1. **Conseguí grupos con quienes intercambiar.** Opciones, de la más cercana a la más lejana:
    - Grupos de tu mismo distrito o zona, o grupos amigos de otras provincias que conozcas de campamentos o eventos.
    - Tu organización scout nacional o su equipo internacional, que suele tener contactos con grupos de otros países.
-   - Listas y redes de intercambio de postales scouts (ver los enlaces de la ficha), o grupos de redes sociales del tipo «Scout postcard exchange».
+   - Listas y redes de intercambio de postales scouts (ver los enlaces de la ficha), o grupos de redes sociales del tipo "Scout postcard exchange".
 2. **Acordá las reglas con los dirigentes del otro grupo:** cuántas postales manda cada uno, para cuándo y en qué idioma.
 3. **Usá siempre la dirección del grupo** (el local, la parroquia, la escuela o una casilla de correo), **nunca la de la casa de un chico**.
 4. **Averiguá la tarifa vigente del correo** para cartas y postales nacionales e internacionales, y decidí cómo se va a pagar el franqueo (ver Notas para el educador).

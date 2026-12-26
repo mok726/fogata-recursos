@@ -184,7 +184,7 @@ Investigá en qué países la desigualdad de género es significativa y cómo se
 ## Cierre
 - ¿Cómo afecta la desigualdad de género al hambre?
 - ¿Qué diferencias encontraste entre países?
-- ¿Qué compromiso adquieres para promover la igualdad de género?
+- ¿Qué compromiso asumís para promover la igualdad de género?
 
 ---
 ## Texto original completo de la actividad

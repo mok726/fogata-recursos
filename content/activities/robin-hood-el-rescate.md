@@ -9,7 +9,7 @@ summary: "Cambiar la sentencia del rey por el perdón falso."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -32,7 +32,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "La sentencia de muerte (un papel o sobre)"
-  - "El mensaje falso: «Robin Hood, recibí mi perdón»"
+  - "El mensaje falso: \"Robin Hood, recibí mi perdón\""
   - "Vidas para cada jugador"
 tools: []
 responsible:
@@ -68,7 +68,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -81,7 +81,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -141,13 +141,13 @@ rama_rovers:
 Robin Hood está preso y el verdugo espera la carta del rey. Sus seguidores preparan una emboscada para quitarles la sentencia a los mensajeros y llevar a la prisión un perdón falso.
 
 ## Preparación
-- Junten el material: la sentencia de muerte (un papel o sobre); el mensaje falso: «Robin Hood, recibí mi perdón»; vidas para cada jugador.
+- Junten el material: la sentencia de muerte (un papel o sobre); el mensaje falso: "Robin Hood, recibí mi perdón"; vidas para cada jugador.
 
 ## Desarrollo
 Robin Hood, jefe de los caminos del bosque, fue capturado y el verdugo solo espera una carta del rey para ejecutarlo. Sus seguidores están decididos a no dejar que su jefe pierda la vida y van a tratar de interceptar el mensaje del rey antes de que llegue del palacio a la prisión.
 
 1. Se eligen dos lugares, bien separados, que van a ser la **prisión** y el **palacio**.
-2. El grupo se divide en dos equipos: los **mensajeros del rey**, que tienen la sentencia de muerte de Robin Hood y están en el palacio, y los **seguidores de Robin**, que tienen un mensaje falso que dice «Robin Hood, recibí mi perdón».
+2. El grupo se divide en dos equipos: los **mensajeros del rey**, que tienen la sentencia de muerte de Robin Hood y están en el palacio, y los **seguidores de Robin**, que tienen un mensaje falso que dice "Robin Hood, recibí mi perdón".
 3. Los seguidores de Robin salen al camino a preparar una emboscada.
 4. Después de un tiempo acordado, salen los mensajeros llevando la sentencia a la prisión.
 5. Si los seguidores logran quitarles la sentencia, tratan de llevarle al verdugo el mensaje falso a la prisión, perseguidos por los mensajeros.
@@ -158,14 +158,14 @@ Robin Hood, jefe de los caminos del bosque, fue capturado y el verdugo solo espe
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
-- La «ejecución» es solo parte de la historia: con la Manada, se puede contar que Robin va a ser desterrado.
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- La "ejecución" es solo parte de la historia: con la Manada, se puede contar que Robin va a ser desterrado.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -186,6 +186,6 @@ Si los Seguidores de Robin logran quitarle la sentencia a los Mensajeros tratar�
 Ganará el equipo que lleve SU mensaje a la Prisión.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Robin Hood: El Rescate». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Robin Hood: El Rescate". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

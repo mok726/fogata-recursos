@@ -164,7 +164,7 @@ Un bingo en el que, en lugar de números, salen situaciones de la vida real. Cad
 4. Cada uno tiene su cartón de bingo.
 5. Por turnos, cada jugador saca un papel al azar y lo lee en voz alta.
 6. Todos marcan en su cartón la emoción que más asocian a esa situación.
-7. El primero que completa cinco casilleros en fila, columna o diagonal grita «¡Bingo!» y gana.
+7. El primero que completa cinco casilleros en fila, columna o diagonal grita "¡Bingo!" y gana.
 
 ## Notas para el educador
 - **Sugerencia de cierre:** ¿todos marcaron la misma emoción para la misma situación? ¿Por qué creés que cambia de persona a persona?

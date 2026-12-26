@@ -4,8 +4,8 @@ title: "Desiderata: Texto para Pensar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/desiderata-texto-para-pensar/"
-description: "El clan lee «Desiderata», el texto que durante años circuló como «Manuscrito de Baltimore», y conversa sobre los consejos de vida que propone."
-summary: "«Desiderata» y sus consejos para vivir en paz."
+description: "El clan lee \"Desiderata\", el texto que durante años circuló como \"Manuscrito de Baltimore\", y conversa sobre los consejos de vida que propone."
+summary: "\"Desiderata\" y sus consejos para vivir en paz."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El texto «Desiderata», de Max Ehrmann (ver nota)
+  - "El texto \"Desiderata\", de Max Ehrmann (ver nota)"
   - Papel y lápices
 tools: []
 responsible:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -136,9 +136,9 @@ rama_rovers:
 # Desiderata: Texto para Pensar
 
 ## Resumen
-La ficha original lo presenta como «Manuscrito de Baltimore», un texto supuestamente encontrado en una iglesia de Baltimore en 1693. En realidad es **«Desiderata»**, un poema en prosa que escribió el estadounidense Max Ehrmann en 1927. La confusión viene de una edición de los años cincuenta. Es un buen dato para empezar a hablar de cómo circulan los textos y de verificar las fuentes.
+La ficha original lo presenta como "Manuscrito de Baltimore", un texto supuestamente encontrado en una iglesia de Baltimore en 1693. En realidad es **"Desiderata"**, un poema en prosa que escribió el estadounidense Max Ehrmann en 1927. La confusión viene de una edición de los años cincuenta. Es un buen dato para empezar a hablar de cómo circulan los textos y de verificar las fuentes.
 
-> **Sobre el texto:** la situación de derechos de «Desiderata» es discutida, así que acá no lo copiamos. Se encuentra fácilmente en libros y en internet. Contrastá la versión con la original de Ehrmann.
+> **Sobre el texto:** la situación de derechos de "Desiderata" es discutida, así que acá no lo copiamos. Se encuentra fácilmente en libros y en internet. Contrastá la versión con la original de Ehrmann.
 
 ## Objetivos
 - Pensar en distintos valores y en cómo vivirlos.
@@ -148,7 +148,7 @@ La ficha original lo presenta como «Manuscrito de Baltimore», un texto supuest
 1. Lean el texto en voz alta.
 2. Conversen:
    - ¿Qué quería transmitir el autor?
-   - ¿Están de acuerdo con todos los «consejos»?
+   - ¿Están de acuerdo con todos los "consejos"?
    - ¿Son temas actuales?
    - ¿Qué les sugiere la frase final?
 3. Contales la historia real del texto. ¿Cambia algo saber quién lo escribió y cuándo?
@@ -167,7 +167,7 @@ ROVERS/COMPAÑEROS
 MANUSCRITO DE BALTIMORE
 Destinatarios/as: jóvenes de 17 a 21 años
 
-*[Texto de «Desiderata», de Max Ehrmann (1927), omitido: ASDE lo publica como «manuscrito anónimo de 1693», pero tiene autor conocido]*
+*[Texto de "Desiderata", de Max Ehrmann (1927), omitido: ASDE lo publica como "manuscrito anónimo de 1693", pero tiene autor conocido]*
 
 **OBJETIVOS**
 

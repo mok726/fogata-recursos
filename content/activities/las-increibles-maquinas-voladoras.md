@@ -9,9 +9,9 @@ summary: "Aeromodelismo sin motor: construir aviones y competir por categorías.
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Las increíbles máquinas voladoras», área Creatividad, p. 91. Idea original: Gustavo H. Anzil, Equipo REME Argentina"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Las increíbles máquinas voladoras\", área Creatividad, p. 91. Idea original: Gustavo H. Anzil, Equipo REME Argentina"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "construccion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -129,11 +129,11 @@ Las patrullas organizan una competencia de aeromodelismo y participan en ella. P
 1. Las patrullas investigan modelos de aviones de cartón o madera liviana, eligen algunos, los construyen y practican. No se permiten modelos con motor eléctrico ni a combustión.
 2. Se fijan día, hora y lugar. Se anuncian de antemano las categorías: creatividad y originalidad, calidad de construcción, distancia de vuelo, tiempo de vuelo, acrobacia, aterrizaje.
 3. Se convoca un jurado: integrantes de otras Unidades del Grupo, familias u otros dirigentes.
-4. La competencia arranca por las categorías de construcción, sigue con las de vuelo y termina con el aterrizaje. Una patrulla bien organizada tiene modelos distintos para cada categoría y un equipo de «mecánicos» que repara entre prueba y prueba.
+4. La competencia arranca por las categorías de construcción, sigue con las de vuelo y termina con el aterrizaje. Una patrulla bien organizada tiene modelos distintos para cada categoría y un equipo de "mecánicos" que repara entre prueba y prueba.
 5. Al final de cada categoría se anuncia el ganador y los puntos acumulados.
 
 ## Cierre
-Se entregan los resultados y se premia a la patrulla ganadora. El Equipo de Unidad puede hacer una insignia de participación, por ejemplo «Las alas de Santos Dumont», en recuerdo del pionero brasileño de la aviación. Como todo evento de categoría, termina con un festejo. Si sale bien, puede ser una competencia anual con desafíos nuevos.
+Se entregan los resultados y se premia a la patrulla ganadora. El Equipo de Unidad puede hacer una insignia de participación, por ejemplo "Las alas de Santos Dumont", en recuerdo del pionero brasileño de la aviación. Como todo evento de categoría, termina con un festejo. Si sale bien, puede ser una competencia anual con desafíos nuevos.
 
 ## Notas para el educador
 - Aprovechen para hablar de sustentación, peso, empuje y resistencia: por qué un ala cambia el vuelo.
@@ -141,11 +141,11 @@ Se entregan los resultados y se premia a la patrulla ganadora. El Equipo de Unid
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Las increíbles máquinas voladoras». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Las increíbles máquinas voladoras". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Las increíbles máquinas voladoras» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Las increíbles máquinas voladoras" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LAS INCREÍBLES
 

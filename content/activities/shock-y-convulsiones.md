@@ -9,9 +9,9 @@ summary: "Qué hacer ante un shock o una convulsión hasta que llegue la ayuda."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «El choque», «Ataques, convulsiones», «Pérdida del conocimiento»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"El choque\", \"Ataques, convulsiones\", \"Pérdida del conocimiento\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -57,36 +57,36 @@ tags:
   - "epilepsia"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:El_choque"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: El choque"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": El choque"
     icon: "link"
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Ataques,_convulsiones"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Ataques, convulsiones"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Ataques, convulsiones"
     icon: "link"
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:P%C3%A9rdida_del_conocimiento"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Pérdida del conocimiento"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Pérdida del conocimiento"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: El choque"
+  - title: "\"Donde no hay doctor (Serie)\": El choque"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:El_choque"
-  - title: "«Donde no hay doctor (Serie)»: Ataques, convulsiones"
+  - title: "\"Donde no hay doctor (Serie)\": Ataques, convulsiones"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Ataques,_convulsiones"
-  - title: "«Donde no hay doctor (Serie)»: Pérdida del conocimiento"
+  - title: "\"Donde no hay doctor (Serie)\": Pérdida del conocimiento"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:P%C3%A9rdida_del_conocimiento"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -127,7 +127,7 @@ rama_rovers:
 # Shock y Convulsiones
 
 ## Introducción
-El **shock** (en el libro, «choque») no es el susto después de un accidente: es una emergencia en la que el cuerpo empieza a apagarse, por un sangrado fuerte, una quemadura grande, una alergia grave, una deshidratación o una infección. Una **convulsión** asusta mucho a quien la ve, pero lo que más ayuda es no hacer cosas de más.
+El **shock** (en el libro, "choque") no es el susto después de un accidente: es una emergencia en la que el cuerpo empieza a apagarse, por un sangrado fuerte, una quemadura grande, una alergia grave, una deshidratación o una infección. Una **convulsión** asusta mucho a quien la ve, pero lo que más ayuda es no hacer cosas de más.
 
 ## Resumen
 Se aprenden las señales del shock y qué hacer hasta que llega la ayuda, y cómo cuidar a alguien que convulsiona. Se practica con escenas en las que hay que llamar al 107, acostar, abrigar, levantar las piernas, despejar el lugar y poner a la persona de costado.
@@ -139,7 +139,7 @@ Se aprenden las señales del shock y qué hacer hasta que llega la ayuda, y cóm
 - Recordar que a una persona desmayada no se le da nada por la boca.
 
 ## Preparación
-- Repasá con el grupo la posición lateral de seguridad de **[«Primero, Mirar»](/activities/primero-mirar/)**.
+- Repasá con el grupo la posición lateral de seguridad de **["Primero, Mirar"](/activities/primero-mirar/)**.
 - Prepará escenas: un corte grande que sangró mucho, una persona que convulsiona en el comedor, alguien que se desmaya después de un día de mucho calor, una alergia grave.
 
 ## Desarrollo
@@ -149,7 +149,7 @@ Se aprenden las señales del shock y qué hacer hasta que llega la ayuda, y cóm
    - **Pulso débil y rápido.**
 2. **Shock: qué hacer.**
    - **Llamar al 107.**
-   - Atender la causa, si se puede: si sangra mucho, **apretar** (**[«Apretá Fuerte»](/activities/apreta-fuerte/)**).
+   - Atender la causa, si se puede: si sangra mucho, **apretar** (**["Apretá Fuerte"](/activities/apreta-fuerte/)**).
    - Acostar a la persona, **abrigarla** (o sacarle ropa si tiene mucho calor) y **levantarle las piernas**, apoyando las rodillas sobre una mochila (si no hay lesión en piernas, cadera o columna).
    - Mantener la calma y tranquilizarla. No darle de comer ni de tomar si está confundida o somnolienta.
 3. **Convulsiones: qué hacer.**
@@ -171,14 +171,14 @@ Se aprenden las señales del shock y qué hacer hasta que llega la ayuda, y cóm
 - No se levantan las piernas a quien puede tener una lesión de columna, cadera o piernas.
 
 ## Notas para el educador
-- Basada en «El choque», «Ataques, convulsiones» y «Pérdida del conocimiento» de «Donde no hay doctor (Serie)» de Hesperian. Se dejaron afuera los tratamientos con medicamentos, sueros por vía rectal o intravenosa y antibióticos, que son para personal de salud.
+- Basada en "El choque", "Ataques, convulsiones" y "Pérdida del conocimiento" de "Donde no hay doctor (Serie)" de Hesperian. Se dejaron afuera los tratamientos con medicamentos, sueros por vía rectal o intravenosa y antibióticos, que son para personal de salud.
 - **Diferencia con el original:** el libro sugiere pedir ayuda si la convulsión dura más de 15 minutos; los servicios de emergencia suelen indicar llamar si dura más de 5. La ficha toma el criterio más prudente, a confirmar por quien la revise.
 - Si alguien del grupo tiene epilepsia, su familia y su médico pueden indicar qué hacer en su caso: pedilo por escrito para la ficha médica.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **El choque**
 

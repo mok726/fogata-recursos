@@ -180,7 +180,7 @@ Creá un espacio educativo sobre nutrientes en tu escuela con pósteres y materi
 ## Cierre
 - ¿Qué nutrientes destacaste en el rincón?
 - ¿Cómo puede ayudar este rincón a la comunidad escolar?
-- ¿Qué compromiso adquieres para mantenerlo actualizado?
+- ¿Qué compromiso asumís para mantenerlo actualizado?
 
 ---
 ## Texto original completo de la actividad

@@ -2,13 +2,13 @@
 title: "Algunos Aplausos y Bravos"
 summary: "Aplausos conducidos y bravos para reconocer a alguien en el fogón o en una reunión: de la lluvia, matemáticos, cantados y con relato."
 category: fogon
-origin: "Recopilación de Juan Manuel «Gaviota Graciosa» Lourenço (Hoja de Campo N.º 3, 1997): formas conocidas en los campamentos y otras creadas por el autor y sus grupos"
+origin: "Recopilación de Juan Manuel \"Gaviota Graciosa\" Lourenço (Hoja de Campo N.º 3, 1997): formas conocidas en los campamentos y otras creadas por el autor y sus grupos"
 region: "Argentina"
 age: "Todas las edades"
-educator_note: "<p>Se reproduce tal como lo publicó el autor, salvo un matemático adaptado (ver abajo); solo se ordenó según el índice del folleto y se corrigieron tildes y signos. Algunos bravos son de autores que él nombra (Fernando Trigniagui, Jirafa Mazzoni) y el «Coca-Cola» y el «Tanguero» se cantan con melodías ajenas.</p><p>Como dice el autor, el aplauso conducido es un reconocimiento del grupo, no un premio: si el grupo aplaude solo, no hace falta conducirlo. El «Matemático de los Enamorados» está adaptado: en lugar del beso, se choca los cinco (va aclarado en el texto).</p>"
+educator_note: "<p>Se reproduce tal como lo publicó el autor, salvo un matemático adaptado (ver abajo); solo se ordenó según el índice del folleto y se corrigieron tildes y signos. Algunos bravos son de autores que él nombra (Fernando Trigniagui, Jirafa Mazzoni) y el \"Coca-Cola\" y el \"Tanguero\" se cantan con melodías ajenas.</p><p>Como dice el autor, el aplauso conducido es un reconocimiento del grupo, no un premio: si el grupo aplaude solo, no hace falta conducirlo. El \"Matemático de los Enamorados\" está adaptado: en lugar del beso, se choca los cinco (va aclarado en el texto).</p>"
 source:
-  author: "Juan Manuel «Gaviota Graciosa» Lourenço"
-  title: "Hoja de Campo N.º 3: Algunos Aplausos & Bravos (extracto del Cuaderno de Campo N.º 13 «Reuniones de Fogón»)"
+  author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
+  title: "Hoja de Campo N.º 3: Algunos Aplausos & Bravos (extracto del Cuaderno de Campo N.º 13 \"Reuniones de Fogón\")"
   year: 1997
   url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 license:
@@ -106,11 +106,11 @@ Como un aplauso común, pero utilizando el reverso de las palmas para aplaudir a
 
 *(Dícese del aplauso que surge espontáneamente y en forma efusiva y masiva en un público)*
 
-El aplauso cerrado de fogón es una «chanza» al concepto de aplauso cerrado y se realiza dando una palmada todos a la vez, y cerrando una cerradura imaginaria en la palma de la mano, acompañando con ruido de llave que cierra.
+El aplauso cerrado de fogón es una "chanza" al concepto de aplauso cerrado y se realiza dando una palmada todos a la vez, y cerrando una cerradura imaginaria en la palma de la mano, acompañando con ruido de llave que cierra.
 
 ### Aplauso Abierto
 
-Ídem anterior: una palmada todos a la vez con la diferencia que en vez de cerrar con una llave, esta vez abro bien los brazos y las piernas hacia los lados. (Este aplauso se «juega» después de haber hecho el cerrado.)
+Ídem anterior: una palmada todos a la vez con la diferencia que en vez de cerrar con una llave, esta vez abro bien los brazos y las piernas hacia los lados. (Este aplauso se "juega" después de haber hecho el cerrado.)
 
 ### Aplauso de los Marcianos
 
@@ -155,23 +155,23 @@ El tradicional aplauso matemático es uno de los más utilizados en los grupos d
 
 Hay varias formas de explicártelo para que lo entiendas leyendo solamente, lo que resulta bastante difícil. Quizás te oriente el siguiente dato: es como si dijeses con los golpes de palmas lo siguiente:
 
-«1-2-3, 2-3, 2-3. 1-2-3, 2-3, 2-3. 1-2-3, 1-2-3, 3.»
+"1-2-3, 2-3, 2-3. 1-2-3, 2-3, 2-3. 1-2-3, 1-2-3, 3."
 
 o
 
-«Hoja de té, de té, de té.\
+"Hoja de té, de té, de té.\
 Hoja de té, de té, de té.\
-Hoja de té, hoja de té, té.»
+Hoja de té, hoja de té, té."
 
 o
 
-«Miga de pan, de pan, de pan.\
+"Miga de pan, de pan, de pan.\
 Miga de pan, de pan, de pan.\
-Miga de pan, miga de pan, pan.»
+Miga de pan, miga de pan, pan."
 
-Este sería un matemático normal que generalmente el conductor inicia diciendo: «¡Matemático normaaal, va!» (...Y todos empiezan a la misma vez.)
+Este sería un matemático normal que generalmente el conductor inicia diciendo: "¡Matemático normaaal, va!" (...Y todos empiezan a la misma vez.)
 
-**Variantes:** Manteniendo la misma estructura de golpes, se han creado diferentes variantes del matemático desde los más creativos a los más «chonguis» (¿?). He podido rescatar algunos de los más escuchados:
+**Variantes:** Manteniendo la misma estructura de golpes, se han creado diferentes variantes del matemático desde los más creativos a los más "chonguis" (¿?). He podido rescatar algunos de los más escuchados:
 
 ### Matemático Silbado
 
@@ -183,7 +183,7 @@ Cada uno cruza sus brazos delante de sí y golpea con la izquierda en la mano de
 
 ### Matemático Japonés
 
-Se hace en posición de rodillas. La primera parte se golpea en el piso con las manos. La segunda parte se golpea con las palmas en el pecho. Las dos últimas se combinan con uno y otro golpe. En la última parte (final) en lugar de golpe va «Grito de Samurái Desesperado»: ¡Aaaaaaaahhhhh! (Levantando ambos brazos y con cara de arte marcial ruda.)
+Se hace en posición de rodillas. La primera parte se golpea en el piso con las manos. La segunda parte se golpea con las palmas en el pecho. Las dos últimas se combinan con uno y otro golpe. En la última parte (final) en lugar de golpe va "Grito de Samurái Desesperado": ¡Aaaaaaaahhhhh! (Levantando ambos brazos y con cara de arte marcial ruda.)
 
 ### Matemático Zapateao
 
@@ -193,7 +193,7 @@ Se ejecuta con los pies golpeando el piso. Debe ser mucho más lento.
 
 Se ejecuta normalmente pero en el pulso final, en lugar de hacer un golpe, cada uno choca los cinco con la persona de al lado.
 
-*Adaptado por Fogata de Recursos. En el original, «Matemático de los Enamorados», el grupo se mezcla en parejas de chica y varón y en el pulso final se da un beso a la persona de al lado.*
+*Adaptado por Fogata de Recursos. En el original, "Matemático de los Enamorados", el grupo se mezcla en parejas de chica y varón y en el pulso final se da un beso a la persona de al lado.*
 
 ### Matemático Falseado
 
@@ -211,7 +211,7 @@ Se ejecuta normalmente con la diferencia de que el pulso final en lugar de ser u
 
 Todos aquellos aplausos que se te ocurren o puedas crear con tus Grupos después de dejar de depender de este o cualquier recetario.
 
-Otras «palabras-idea» para crear aplausos o bravos: folklorero, regional, religioso, etcéteras tuyos.
+Otras "palabras-idea" para crear aplausos o bravos: folklorero, regional, religioso, etcéteras tuyos.
 
 ## Bravos cantados
 
@@ -256,7 +256,7 @@ o oooo ooo *(Agachándose)*\
 
 ### Tanguero
 
-*(Con música del tango «Volver»)*
+*(Con música del tango "Volver")*
 
 Bravoooo\
 con el bravo te canto\
@@ -419,11 +419,11 @@ Todos: ¡Puumm! ¡Bravooo!
 
 *(De J. M. Lourenço. Ambientación: filmación de una película de terror. El conductor mimifica.)*
 
-El grupo está dividido en 3 sectores según los sonidos: «sonidos de viento, sonidos de lobos aullando, y sonidos de carcajadas tenebrosas». A medida que alguien relata el grupo va ejecutando los sonidos. Voz de relato tenebrosa.
+El grupo está dividido en 3 sectores según los sonidos: "sonidos de viento, sonidos de lobos aullando, y sonidos de carcajadas tenebrosas". A medida que alguien relata el grupo va ejecutando los sonidos. Voz de relato tenebrosa.
 
 Texto de ejemplo:
 
-«...Era una noche típica de tormenta allá en las serranías del Castillo Encantado. Soplaba un viento sospechoso... *(Entra ruido de viento)*\
+"...Era una noche típica de tormenta allá en las serranías del Castillo Encantado. Soplaba un viento sospechoso... *(Entra ruido de viento)*\
 ...Se confundía con el aullido de los lobos... *(Entra ruido de lobos)*\
 ...A veces parecían carcajadas diabólicas... *(Entran carcajadas diabólicas)*\
 Johnny Temería se acercaba sigilosamente al castillo. Llega a la puerta grande de madera y de bronce pesados. Pone toda su fuerza para abrirla... *(Ruido de puerta pesada vieja que se abre)*\
@@ -432,7 +432,7 @@ Johnny Temería se acercaba sigilosamente al castillo. Llega a la puerta grande 
 ...Pasa por un lago... *(Palmoteo de sacudida de polvo de las manos)*\
 ...Sigue corriendo despavorido... *(Musiquita de huida)*\
 ...Llega a su casa, abre una puerta y la cierra violentamente... *(Ruido de puerta)*\
-...Cae desmayado y en su inconsciente se escucha...»:\
+...Cae desmayado y en su inconsciente se escucha...":\
 ¡¡BRAAAVOOO!!
 
 ### El Bravo de los Leñadores
@@ -450,6 +450,6 @@ Todos: *(Silban caída del árbol)*\
 Capataz: *(Hace una seña de caída y todos gritan)*\
 ¡BRAVOOO!!! *(Pues voltearon uno.)*
 
-### Otras «palabras-idea»
+### Otras "palabras-idea"
 
 Para crear alguno que otro Bravo: Del Cú Cú / Del Tirabuzón / La Bomba / Etc.

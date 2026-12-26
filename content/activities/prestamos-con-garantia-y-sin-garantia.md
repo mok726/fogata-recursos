@@ -8,9 +8,9 @@ summary: "Diferenciar préstamos con y sin garantía ordenando tarjetas en equip
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Differentiating between secured and unsecured loans»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Differentiating between secured and unsecured loans\""
 original: false
-Origin: "CFPB - Building Blocks «Differentiating between secured and unsecured loans»"
+Origin: "CFPB - Building Blocks \"Differentiating between secured and unsecured loans\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -54,14 +54,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/differentiating-secured-unsecured-loans/"
-  caption: "«Differentiating between secured and unsecured loans», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Differentiating between secured and unsecured loans\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_differentiating-secured-unsecured-loans_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Differentiating between secured and unsecured loans»"
+- title: "Building Blocks Teacher Guide: \"Differentiating between secured and unsecured loans\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -179,7 +179,7 @@ Escribí las tarjetas (un juego de cada tipo por grupo, en colores distintos). L
 4. **Segunda ronda: cosas para comprar.** Dales las tarjetas de cosas y las ordenan en dos pilas: lo que se suele pagar con préstamo con garantía y lo que se suele pagar sin garantía. Compartan. Algunas pueden ir en las dos: que expliquen qué tuvieron en cuenta.
 
 ## Cierre
-Si hay tiempo, cada uno completa una tarjeta de salida: «¿Cómo explicarías la diferencia entre un préstamo con garantía y uno sin garantía?».
+Si hay tiempo, cada uno completa una tarjeta de salida: "¿Cómo explicarías la diferencia entre un préstamo con garantía y uno sin garantía?".
 
 ## Notas para el educador
 - En la Argentina, los préstamos con garantía más comunes son el **prendario** (sobre un auto) y el **hipotecario** (sobre una casa). El empeño (por ejemplo, de joyas) también es un préstamo con garantía.
@@ -361,6 +361,6 @@ Wedding expenses
 Differentiating between secured and unsecured loans
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Differentiating between secured and unsecured loans»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/differentiating-secured-unsecured-loans/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Differentiating between secured and unsecured loans"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/differentiating-secured-unsecured-loans/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

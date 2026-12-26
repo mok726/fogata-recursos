@@ -4,12 +4,12 @@ duration: "45 min"
 duration_detail: "Reservá tiempo suficiente para la charla final."
 layout: "layouts/activity.njk"
 permalink: "/activities/la-linea/"
-description: "Todos en silencio sobre una línea negra; el dirigente lee frases («alguna vez tuviste un apodo», «se rieron de vos por…») y quien se reconoce cruza a la línea roja. Una experiencia fuerte sobre diferencias, puntos en común y exclusión."
+description: "Todos en silencio sobre una línea negra; el dirigente lee frases (\"alguna vez tuviste un apodo\", \"se rieron de vos por…\") y quien se reconoce cruza a la línea roja. Una experiencia fuerte sobre diferencias, puntos en común y exclusión."
 summary: "Cruzar la línea en silencio para descubrir diferencias y exclusiones."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La ligne» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La ligne\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/la-linea.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1227-ligne"
-    caption: "Ficha original: «La ligne» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"La ligne\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -115,7 +115,7 @@ rama_rovers:
 # La Línea
 
 ## Resumen
-Una experiencia de grupo en silencio: cada uno da un paso adelante cuando se reconoce en una frase. Muestra las diferencias y los puntos en común del grupo y hace vivir la exclusión basada en la diferencia. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios».
+Una experiencia de grupo en silencio: cada uno da un paso adelante cuando se reconoce en una frase. Muestra las diferencias y los puntos en común del grupo y hace vivir la exclusión basada en la diferencia. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios".
 
 ## Objetivos
 - Entender los mecanismos de etiquetado.
@@ -130,7 +130,7 @@ Antes de empezar, asegurate de tener tiempo suficiente para la charla final: est
 Con cinta adhesiva o sogas, marcá en el piso dos líneas paralelas (una roja y una negra), lo bastante largas para que todos entren uno al lado del otro, separadas unos tres metros.
 
 ## Desarrollo
-1. Consigna: «Ubíquense sobre la línea negra. Voy a leer algunas frases. Si se reconocen en alguna, los invito a pasar a la línea roja, adelante. Después, a mi señal, se dan vuelta y vuelven a su lugar en la línea negra. La actividad se hace en silencio total, con respeto y tolerancia».
+1. Consigna: "Ubíquense sobre la línea negra. Voy a leer algunas frases. Si se reconocen en alguna, los invito a pasar a la línea roja, adelante. Después, a mi señal, se dan vuelta y vuelven a su lugar en la línea negra. La actividad se hace en silencio total, con respeto y tolerancia".
 2. Después de cada frase, esperá unos instantes para que se sientan seguros y se animen a dar el paso. El resto de los dirigentes puede participar con ellos.
 
 Frases propuestas. Pasá a la línea roja si, en tu vida…
@@ -161,22 +161,22 @@ Charlá la actividad, si podés con otro dirigente que observe mejor las reaccio
 - ¿Fue fácil o difícil no hablar? ¿Por qué?
 - ¿Qué te hubiera gustado poder decir?
 - ¿Qué observaste de las personas de tu grupo?
-- «La diferencia es el otro, o soy yo». ¿Qué relación ves con lo que acabás de vivir?
+- "La diferencia es el otro, o soy yo". ¿Qué relación ves con lo que acabás de vivir?
 - ¿Cómo te sentiste cuando fuiste objeto de burlas?
 - En nuestra rama, ¿viste situaciones parecidas? ¿Por qué criterios se rechaza a esos chicos?
 - ¿Qué se podría hacer en esas situaciones? ¿Con qué consecuencias?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Charla por edades:** puede servir dividir la rama por edad para la charla final. Si no están acostumbrados, a un chico de 12 años no siempre le resulta fácil abrirse delante de otros de 15 o 16, y las experiencias tampoco son las mismas.
 - **Un paso más:** en un grupo con confianza y cohesión, podés proponer que al llegar a la línea roja se den vuelta y queden de frente a los que siguen en la negra.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «La ligne»
+### Éclaireurs et Pionniers: "La ligne"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1227-ligne>
 
@@ -220,7 +220,7 @@ Avant de débuter l’activité, assure-toi que tu disposeras d’un temps suffi
 
 1. En collant du ruban adhésif ou en déposant une corde sur le sol, prévois deux lignes parallèles au sol (une ligne rouge et une ligne noire), suffisamment longues pour que tous les participants puissent s’y tenir côte à côte et distantes de trois mètres environ.
 
-2. Donne la consigne suivante : « Prenez place sur la ligne noire. Je vais lire quelques affirmations. Si vous vous reconnaissez dans l’une d’entre elles, je vous propose d’aller vous positionner sur la ligne rouge, devant vous. Ensuite, à mon signal, vous vous retournerez et irez reprendre votre place sur la ligne noire. L’activité doit se dérouler dans un silence complet et sous le sceau du respect et de la tolérance. »
+2. Donne la consigne suivante : "Prenez place sur la ligne noire. Je vais lire quelques affirmations. Si vous vous reconnaissez dans l’une d’entre elles, je vous propose d’aller vous positionner sur la ligne rouge, devant vous. Ensuite, à mon signal, vous vous retournerez et irez reprendre votre place sur la ligne noire. L’activité doit se dérouler dans un silence complet et sous le sceau du respect et de la tolérance."
 
 3. Après avoir lu chaque énoncé, patiente quelques instants pour permettre aux scouts de se sentir en sécurité et osent franchir le pas. Le reste du staff peut se joindre aux scouts pour participer avec eux.
 
@@ -255,7 +255,7 @@ NB : Respecte l’ordre de ces énoncés pour que ceux qui sont les moins impac
 - Était-ce facile ou difficile de ne pas parler pendant l’activité ? Explique.
 - Qu’aurais-tu aimé pouvoir exprimer pendant l’activité ?
 - Qu’as-tu observé concernant les personnes qui font partie de votre groupe ?
-- « La différence, c’est l’autre ou c’est moi. ». Quel(s) lien(s) fais-tu avec l’expérience que tu viens de vivre ?
+- "La différence, c’est l’autre ou c’est moi.". Quel(s) lien(s) fais-tu avec l’expérience que tu viens de vivre ?
 - Comment t’es-tu senti quand tu as fait l’objet de railleries, de moqueries ?
 - Dans notre section, as-tu déjà observé des situations analogues ? Sur quel(s) critère(s) ces scouts sont-ils rejetés ?
 - Quelle(s) serai(en)t la/les réaction(s) possible(s) dans de telles situations ? Quelle(s) en serai(en)t la/les conséquence(s) ?

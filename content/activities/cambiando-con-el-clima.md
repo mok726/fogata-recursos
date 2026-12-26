@@ -181,7 +181,7 @@ Compará cómo tres diferentes tipos de bosques se verán afectados por el cambi
 ## Cierre
 - ¿Qué aprendiste sobre los diferentes tipos de bosques y su relación con el clima?
 - ¿Cómo podés contribuir a combatir el cambio climático?
-- ¿Qué compromiso adquieres para actuar frente al cambio climático?
+- ¿Qué compromiso asumís para actuar frente al cambio climático?
 
 ---
 ## Texto original completo de la actividad

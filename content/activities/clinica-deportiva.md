@@ -9,9 +9,9 @@ summary: "Las seisenas investigan deportes poco conocidos y se los enseñan a to
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Clínica deportiva», área Corporalidad, p. 7. Idea original: José Luis Rada Alayón, REME Venezuela. Redacción: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Clínica deportiva\", área Corporalidad, p. 7. Idea original: José Luis Rada Alayón, REME Venezuela. Redacción: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "liderazgo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -132,7 +132,7 @@ Cada seisena elige un deporte que en su entorno casi no se juega, averigua cómo
 - Animarse a liderar: cada seisena enseña lo que aprendió.
 
 ## Preparación
-- Armá una lista de deportes de equipo que sean poco comunes para tu Manada. «Novedoso» no quiere decir desconocido: alcanza con que no se juegue mucho donde viven. En la Argentina pueden ser el béisbol, el críquet, el fútbol americano, el handball, el hockey sobre césped, la petanca, las bochas o el sapo.
+- Armá una lista de deportes de equipo que sean poco comunes para tu Manada. "Novedoso" no quiere decir desconocido: alcanza con que no se juegue mucho donde viven. En la Argentina pueden ser el béisbol, el críquet, el fútbol americano, el handball, el hockey sobre césped, la petanca, las bochas o el sapo.
 - Elegí un lugar para el día central y pedí permiso si hace falta.
 - Prepará un diploma en cartulina para cada protagonista.
 
@@ -154,15 +154,15 @@ Al final del día, una ceremonia sencilla en la que cada protagonista recibe su 
 
 ## Notas para el educador
 - La conversación del cierre sirve para evaluar la actividad y para sacar ideas para otras parecidas.
-- El original propone deportes «de otro lado» (la rayuela chilena, la petanca francesa, las bochas italianas): también se pueden sumar juegos tradicionales de otras provincias o de pueblos originarios.
+- El original propone deportes "de otro lado" (la rayuela chilena, la petanca francesa, las bochas italianas): también se pueden sumar juegos tradicionales de otras provincias o de pueblos originarios.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Clínica deportiva». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Clínica deportiva". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Clínica deportiva» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Clínica deportiva" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CLÍNICA DEPORTIVA**
 

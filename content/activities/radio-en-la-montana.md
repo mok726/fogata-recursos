@@ -97,7 +97,7 @@ link:
     caption: "Conocé y usá la FEM, Frecuencia de Emergencias en Montaña (Federación Andinistas Argentinos)"
     icon: "link"
   - url: "https://www.youtube.com/watch?v=6ak_hdG6-x8"
-    caption: "Charla «Comunicaciones por radio: Frecuencia de Emergencias en Montaña (FEM) de uso libre» (Federación Andinistas Argentinos, 2021)"
+    caption: "Charla \"Comunicaciones por radio: Frecuencia de Emergencias en Montaña (FEM) de uso libre\" (Federación Andinistas Argentinos, 2021)"
     icon: "youtube"
   - url: "https://www.instagram.com/p/CU7j5mSlmRu/"
     caption: "Presentación de la charla sobre la FEM (Federación Andinistas Argentinos)"
@@ -233,7 +233,7 @@ rama_rovers:
 # Radio en la Montaña: Más Alto, Más Lejos
 
 ## Introducción
-En la montaña el celular suele quedarse sin señal justo cuando más se lo necesita. Una radio portátil (un «handy») es liviana, barata y no depende de antenas de telefonía, pero tiene una regla de oro: las ondas que usan estas radios viajan casi en línea recta, como la luz. Si entre las dos antenas hay un cerro, una quebrada o un bosque cerrado, la comunicación se corta. Si una de las dos sube a una loma, un filo o cualquier punto alto despejado, de golpe «ve» mucho más lejos y saltea los obstáculos.
+En la montaña el celular suele quedarse sin señal justo cuando más se lo necesita. Una radio portátil (un "handy") es liviana, barata y no depende de antenas de telefonía, pero tiene una regla de oro: las ondas que usan estas radios viajan casi en línea recta, como la luz. Si entre las dos antenas hay un cerro, una quebrada o un bosque cerrado, la comunicación se corta. Si una de las dos sube a una loma, un filo o cualquier punto alto despejado, de golpe "ve" mucho más lejos y saltea los obstáculos.
 
 En varios países de la región hay frecuencias acordadas para que quienes andan por la montaña se escuchen entre sí y puedan pedir ayuda. Esta actividad enseña a usarlas bien y a buscar el lugar desde donde una llamada llega.
 
@@ -251,16 +251,16 @@ Primero, un taller corto: por qué la altura multiplica el alcance, qué frecuen
 - Programá en todas las radios el mismo canal **de práctica**. Para la práctica no uses nunca la frecuencia de emergencias ni ocupes mucho rato la primaria: en Argentina, lo lógico es la secundaria (138.510 MHz); con radios FRS/PMR, cualquier canal libre.
 - Recorré antes la zona de la salida y elegí 4 a 6 **puntos de prueba**: alguno en el fondo de una quebrada o detrás de un cerro, alguno a media ladera y alguno en un punto alto despejado al que se pueda llegar sin riesgo. Marcalos en el mapa. Elegí también dónde va a estar la base (por ejemplo, el campamento en el valle).
 - Prepará las tarjetas para el simulacro. Algunas ideas:
-  - «Una compañera se torció el tobillo bajando del filo. Están en la ladera norte, cerca de un algarrobo grande. Son 5.»
-  - «Se hizo de noche y la patrulla perdió el sendero. Ven las luces de un puesto hacia el este. Nadie está herido. Son 4.»
-  - «Un compañero tiene mucho frío, tiembla y está confundido. Están en el portezuelo, a 2 horas del campamento. Son 6.»
-  - «Encontraron a un caminante solo, con un corte en la mano. Está bien abrigado. Están junto al arroyo, debajo del puente de troncos.»
+  - "Una compañera se torció el tobillo bajando del filo. Están en la ladera norte, cerca de un algarrobo grande. Son 5."
+  - "Se hizo de noche y la patrulla perdió el sendero. Ven las luces de un puesto hacia el este. Nadie está herido. Son 4."
+  - "Un compañero tiene mucho frío, tiembla y está confundido. Están en el portezuelo, a 2 horas del campamento. Son 6."
+  - "Encontraron a un caminante solo, con un corte en la mano. Está bien abrigado. Están junto al arroyo, debajo del puente de troncos."
 - Imprimí una tarjeta de bolsillo por protagonista con las frecuencias y el orden del mensaje de emergencia.
 - Mirá el pronóstico: con tormenta eléctrica no se sube a ningún punto alto (ver Seguridad).
 
 ## Desarrollo
 ### Primera parte: el taller (30 minutos)
-1. **¿Por qué más alto?** Pedí a dos protagonistas que se paren a ambos lados de una mesa y que se agachen hasta no verse: «así quedan dos radios con un cerro en el medio». Que uno se pare arriba de una silla: ahora se ven. Con las radios de VHF y UHF pasa lo mismo: si una antena «ve» a la otra, hay comunicación; si no, casi nunca.
+1. **¿Por qué más alto?** Pedí a dos protagonistas que se paren a ambos lados de una mesa y que se agachen hasta no verse: "así quedan dos radios con un cerro en el medio". Que uno se pare arriba de una silla: ahora se ven. Con las radios de VHF y UHF pasa lo mismo: si una antena "ve" a la otra, hay comunicación; si no, casi nunca.
 2. Mostrá cuánto crece el horizonte con la altura de la antena sobre el terreno que la rodea (en teoría, con terreno parejo y sin obstáculos; el alcance real de un handy es menor):
 
    | Altura de la antena | Horizonte aproximado |
@@ -280,14 +280,14 @@ Primero, un taller corto: por qué la altura multiplica el alcance, qué frecuen
    - **Chile:** UBAK9 Chile recomienda como canal de emergencia en montaña **462.7125 MHz (UHF)**.
    - **Venezuela:** el **Canal 9-11 Radio de Montaña** usa equipos de uso libre FRS en el **canal 9 (467.5875 MHz) con subtono 11 (97.4 Hz)**, como red comunitaria de escucha y apoyo.
    Remarcá que en cada país rige su propia normativa y que conviene confirmar con la autoridad local, el club andino o el guardaparque de la zona qué frecuencia se escucha ahí. Las frecuencias de guardaparques, policía, clubes o radioaficionados **no** se usan sin autorización o licencia, aunque el equipo las tenga.
-6. **Una red que funciona si todos escuchan.** Si cada uno lleva la radio apagada y la prende recién en la emergencia, nadie va a estar escuchando. La costumbre que proponen los montañistas: llevarla prendida en la frecuencia primaria, anunciarse al salir («Acá la patrulla Cóndor desde la quebrada del arroyo, ¿alguien me toma?»), contar cuántos son y qué ruta hacen, y quedar a la escucha. Para charlar con un conocido, pasarse a la secundaria y dejar libre la primaria.
+6. **Una red que funciona si todos escuchan.** Si cada uno lleva la radio apagada y la prende recién en la emergencia, nadie va a estar escuchando. La costumbre que proponen los montañistas: llevarla prendida en la frecuencia primaria, anunciarse al salir ("Acá la patrulla Cóndor desde la quebrada del arroyo, ¿alguien me toma?"), contar cuántos son y qué ruta hacen, y quedar a la escucha. Para charlar con un conocido, pasarse a la secundaria y dejar libre la primaria.
 7. **Cómo se habla por radio** (buenas prácticas del Canal 9-11 y de los radioaficionados de montaña):
    - **Escuchá primero**, para no pisar una comunicación en curso.
    - **Apretá, esperá un segundo y hablá**: si hablás antes de apretar, se pierde la primera palabra.
-   - **Mensajes cortos**, claros y de a uno por vez; hablá natural, pausado y sin gritar; al terminar decí «cambio».
+   - **Mensajes cortos**, claros y de a uno por vez; hablá natural, pausado y sin gritar; al terminar decí "cambio".
    - **No hacen falta códigos de película**: solo usá los que el otro seguro conoce, y si complican, ninguno.
    - **Confirmá** lo que recibiste repitiendo lo importante.
-8. **Antes de que sea una emergencia, avisá.** Un esguince bajando lento todavía no es una emergencia, pero puede serlo si se hace de noche. Conviene reportar la situación y pactar horarios («me reporto de nuevo en una hora»): quien escucha no dispara una alerta mientras los reportes lleguen como se acordó.
+8. **Antes de que sea una emergencia, avisá.** Un esguince bajando lento todavía no es una emergencia, pero puede serlo si se hace de noche. Conviene reportar la situación y pactar horarios ("me reporto de nuevo en una hora"): quien escucha no dispara una alerta mientras los reportes lleguen como se acordó.
 9. **Qué decir en una emergencia**, siempre en este orden (basado en la guía del Canal 9-11):
    1. **Quién sos** (nombre o grupo).
    2. **Dónde estás**, lo más preciso posible (lugar, referencia, altura, coordenadas si las tenés).
@@ -296,7 +296,7 @@ Primero, un taller corto: por qué la altura multiplica el alcance, qué frecuen
    5. **Cómo está** la persona afectada.
    6. **Qué necesitás** (tipo de ayuda).
 
-   Ejemplo: «Emergencia, emergencia. Habla la patrulla Cóndor del Grupo Scout Los Andes. Estamos en el filo norte del cerro, a unos 2.700 metros, junto a una roca grande. Una caminante se torció el tobillo y no puede apoyar el pie. Somos cinco. Está consciente, abrigada y con dolor. Necesitamos ayuda para bajarla. Cambio.»
+   Ejemplo: "Emergencia, emergencia. Habla la patrulla Cóndor del Grupo Scout Los Andes. Estamos en el filo norte del cerro, a unos 2.700 metros, junto a una roca grande. Una caminante se torció el tobillo y no puede apoyar el pie. Somos cinco. Está consciente, abrigada y con dolor. Necesitamos ayuda para bajarla. Cambio."
 
 ### Segunda parte: el mapa de cobertura (60 a 90 minutos, en la salida)
 1. Un equipo queda en la **base** con una radio, el mapa grande y la planilla. Las otras patrullas salen con su radio y su mapa.
@@ -308,7 +308,7 @@ Primero, un taller corto: por qué la altura multiplica el alcance, qué frecuen
 
 ### Tercera parte: simulacro de llamada de emergencia (30 minutos)
 1. Cada patrulla recibe en un punto del recorrido una tarjeta con una situación (ver Preparación) y un tiempo límite.
-2. Tiene que decidir desde dónde llamar (usando lo que aprendió con el mapa), llegar a ese punto sin correr riesgos y pasar el mensaje completo en el orden de los seis datos, en el canal de práctica y empezando con «simulacro».
+2. Tiene que decidir desde dónde llamar (usando lo que aprendió con el mapa), llegar a ese punto sin correr riesgos y pasar el mensaje completo en el orden de los seis datos, en el canal de práctica y empezando con "simulacro".
 3. La base copia el mensaje en la planilla y lo lee de vuelta para confirmar. Después se compara con la tarjeta: ¿faltó algún dato? ¿La ubicación alcanzaba para encontrarlos?
 4. Un punto por cada dato completo, uno por la confirmación correcta y uno por haber elegido bien el lugar desde donde llamar.
 
@@ -320,7 +320,7 @@ Primero, un taller corto: por qué la altura multiplica el alcance, qué frecuen
 - Sumen al plan de las próximas salidas: la frecuencia que se escucha en la zona, los puntos de llamada conocidos y quién lleva la radio.
 
 ## Seguridad
-- **Nunca uses la frecuencia de emergencias (140.970 MHz en Argentina) para practicar ni para charlar.** Alguien puede estar pidiendo ayuda en ese momento. Las prácticas van en otra frecuencia y empiezan con la palabra «simulacro».
+- **Nunca uses la frecuencia de emergencias (140.970 MHz en Argentina) para practicar ni para charlar.** Alguien puede estar pidiendo ayuda en ese momento. Las prácticas van en otra frecuencia y empiezan con la palabra "simulacro".
 - Subir a un punto alto es para mejorar la señal, no para correr riesgos: solo a lugares a los que se llega caminando con seguridad. No se trepa a árboles ni a rocas sin condiciones seguras (ramas firmes y vivas, poca altura, tres puntos de apoyo y supervisión de un adulto); casi siempre alcanza con salir del fondo de la quebrada o subir a una loma cercana.
 - **Con tormenta eléctrica, nada de cumbres, filos, árboles aislados ni antenas levantadas:** se baja a terreno más bajo y se espera.
 - Cada patrulla sale con su adulto o con un plan de seguridad acordado, y con horarios de llamada fijos: si una patrulla no llama a la hora acordada, la base sabe que tiene que ir a buscarla.

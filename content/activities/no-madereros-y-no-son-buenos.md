@@ -179,7 +179,7 @@ Investigá productos forestales no madereros (PFNM) y su producción sostenible.
 ## Cierre
 - ¿Qué aprendiste sobre los productos forestales no madereros en tu hogar?
 - ¿Cómo podés cambiar tus hábitos de consumo para apoyar la sostenibilidad?
-- ¿Qué compromiso adquieres para consumir de manera más responsable?
+- ¿Qué compromiso asumís para consumir de manera más responsable?
 
 ---
 ## Texto original completo de la actividad

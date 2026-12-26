@@ -11,7 +11,7 @@ summary: "Arrancar un ciclo sobre manejo de la plata sabiendo de dónde parte ca
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #1: Introduction: Getting Ready»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #1: Introduction: Getting Ready\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -150,54 +150,54 @@ Es la sesión de apertura de un ciclo sobre manejo de la plata. Los participante
 ## Preparación
 - Prepará papelitos si no conseguís autoadhesivos.
 - Armá una pelota con hojas usadas y cinta: se la van a ir pasando.
-- Prepará tres afiches: **«Cosas que me gustaría aprender sobre el manejo de la plata»**, **«Recorrido del ciclo»** (la lista de sesiones que vas a dar, adaptada a tu ciclo) y **«Lo que aprendí hoy»**.
+- Prepará tres afiches: **"Cosas que me gustaría aprender sobre el manejo de la plata"**, **"Recorrido del ciclo"** (la lista de sesiones que vas a dar, adaptada a tu ciclo) y **"Lo que aprendí hoy"**.
 - La reunión se puede hacer en un salón, en el patio, abajo de un árbol o donde haya lugar.
 
 ## Desarrollo
 **Motivación: bienvenida (10 minutos)**
-1. Decí: «Bienvenidos. En las próximas horas o días vamos a hablar de plata, aprender maneras nuevas de manejarla y también vamos a salir a conocer las instituciones que ofrecen servicios financieros».
-2. «Pero antes de empezar, conozcámonos». Presentate vos con tu nombre y de dónde sos (país, provincia, ciudad y dónde vivís ahora).
-3. Pedí que cada uno diga solo su nombre, cómo quiere que lo llamen y de dónde viene (barrio, pueblo o ciudad). «¿Quién arranca?». El primero que habla recibe la pelota de papel y se la tira al siguiente.
+1. Decí: "Bienvenidos. En las próximas horas o días vamos a hablar de plata, aprender maneras nuevas de manejarla y también vamos a salir a conocer las instituciones que ofrecen servicios financieros".
+2. "Pero antes de empezar, conozcámonos". Presentate vos con tu nombre y de dónde sos (país, provincia, ciudad y dónde vivís ahora).
+3. Pedí que cada uno diga solo su nombre, cómo quiere que lo llamen y de dónde viene (barrio, pueblo o ciudad). "¿Quién arranca?". El primero que habla recibe la pelota de papel y se la tira al siguiente.
    - *Nota:* pedí solo nombre y lugar. En este momento conviene evitar todo lo que pueda armar jerarquías en el grupo, como el nivel de estudios, la profesión o el trabajo. Va a haber tiempo de sobra para eso.
-4. Cuando terminan, agradecé: «Gracias. Ahora conozcamos más de nosotros y del ciclo».
+4. Cuando terminan, agradecé: "Gracias. Ahora conozcamos más de nosotros y del ciclo".
 
 **Información (30 minutos)**
 
 *A. Autorretrato*
-1. Pedí que cada uno muestre con un dibujo cómo gana y cómo usa su plata: «Tómense cinco minutos para pensar cómo ganan y usan su plata. Después hagan un dibujo, o escriban el nombre de un animal o de cualquier cosa, que describa mejor su situación. Los vamos a juntar y pegar en la pared».
+1. Pedí que cada uno muestre con un dibujo cómo gana y cómo usa su plata: "Tómense cinco minutos para pensar cómo ganan y usan su plata. Después hagan un dibujo, o escriban el nombre de un animal o de cualquier cosa, que describa mejor su situación. Los vamos a juntar y pegar en la pared".
    - *Nota:* puede que algunas técnicas sean nuevas para el grupo; conviene que en esta primera reunión muestres un ejemplo o dos. Por ejemplo, un monigote que camina de un puesto de feria a una heladería, o un conejo con sombrero que lleva una canasta de zanahorias al almacén. ¡Usá la imaginación!
 2. Recorré el lugar para ver cómo van.
 3. Cuando terminan, cada uno busca un compañero y conversan sobre sus dibujos. Después cada uno presenta a la persona con la que habló. (Si son impares, sumate vos a una pareja).
-4. Pedí que empiece una pareja voluntaria: «Cada uno resume en pocas palabras lo que dijo el otro. Lo bueno de presentar primero es que eligen qué pareja sigue».
+4. Pedí que empiece una pareja voluntaria: "Cada uno resume en pocas palabras lo que dijo el otro. Lo bueno de presentar primero es que eligen qué pareja sigue".
    - *Nota:* las presentaciones se pueden alargar aunque pidas que sean breves. Según cuántos sean, podés limitarlas a una o dos parejas.
-5. Juntá los dibujos y decí: «Bien. Ya saben cómo se describe cada uno a la hora de ganar y usar plata. Ahora vamos a ver qué queremos sacar de este ciclo».
+5. Juntá los dibujos y decí: "Bien. Ya saben cómo se describe cada uno a la hora de ganar y usar plata. Ahora vamos a ver qué queremos sacar de este ciclo".
 
 *B. Lo que quiero aprender y el recorrido del ciclo*
-1. «Tómense cinco minutos para escribir preguntas que les gustaría que se respondan, o cosas que quisieran saber sobre el manejo de la plata. Una pregunta o idea por papelito».
-2. «Cuando terminen, péguenlos en el afiche "Cosas que me gustaría aprender sobre el manejo de la plata"».
-   - *Nota:* a algunos les puede dar vergüenza escribir y pegar (por ejemplo, si les cuesta escribir). Cuando terminan de pegar, preguntá: «Los que no llegaron a escribir, ¿me dicen sus preguntas o ideas y las anoto yo?».
+1. "Tómense cinco minutos para escribir preguntas que les gustaría que se respondan, o cosas que quisieran saber sobre el manejo de la plata. Una pregunta o idea por papelito".
+2. "Cuando terminen, péguenlos en el afiche 'Cosas que me gustaría aprender sobre el manejo de la plata'".
+   - *Nota:* a algunos les puede dar vergüenza escribir y pegar (por ejemplo, si les cuesta escribir). Cuando terminan de pegar, preguntá: "Los que no llegaron a escribir, ¿me dicen sus preguntas o ideas y las anoto yo?".
 3. Pedí a un voluntario que te ayude a leer en voz alta algunas preguntas.
 4. Mostrá el afiche con el recorrido del ciclo. Repasá los temas y mostrá dónde entran algunas de las cosas que quieren aprender.
-5. «Después de la reunión voy a ordenar estas ideas. El afiche queda acá, y al final de cada reunión van a marcar las preguntas que sientan que ya se respondieron».
+5. "Después de la reunión voy a ordenar estas ideas. El afiche queda acá, y al final de cada reunión van a marcar las preguntas que sientan que ya se respondieron".
    - *Nota:* después de la reunión pasá el afiche a una tabla con estas columnas y llevala a todas las reuniones: **Cosas que me gustaría aprender | Ya lo entiendo | Todavía no lo entiendo | Sé cómo usarlo | Voy a empezar a usarlo**. Si podés, agrupá las preguntas según la sesión donde se tratan. Esta tabla te ayuda a ver cómo avanza el aprendizaje del grupo.
 
 *C. Seguir lo que voy aprendiendo: el registro de aprendizaje*
-1. Preguntá: «¿Qué los ayudaría a acordarse de lo que aprendan en este ciclo?».
+1. Preguntá: "¿Qué los ayudaría a acordarse de lo que aprendan en este ciclo?".
 2. Anotá las ideas a medida que las dicen.
-3. Resumí con el afiche «Lo que aprendí hoy»: «Una manera de acordarse es registrarlo. Tomen notas. Al final de cada reunión, o durante, anoten lo que aprendieron. Pueden copiar este afiche en su cuarto, en algún lugar de la casa o en la libreta».
+3. Resumí con el afiche "Lo que aprendí hoy": "Una manera de acordarse es registrarlo. Tomen notas. Al final de cada reunión, o durante, anoten lo que aprendieron. Pueden copiar este afiche en su cuarto, en algún lugar de la casa o en la libreta".
 
 *D. Buenas costumbres para que el ciclo funcione*
-1. «Quiero que cada uno piense dos reglas que el grupo tendría que respetar para que este ciclo salga bien».
+1. "Quiero que cada uno piense dos reglas que el grupo tendría que respetar para que este ciclo salga bien".
 2. Un voluntario empieza y pasa la pelota al siguiente.
-   - *Nota:* si les cuesta, dales un ejemplo: «Todos tienen el celular apagado o en silencio durante la reunión». Anotá las reglas a medida que las dicen y, cada tanto, pedí que aclaren qué quieren decir.
-3. Cuando hablaron todos, leé las reglas y preguntá si todos están de acuerdo. «Felicitaciones: ya tenemos nuestras reglas para que el ciclo salga bien».
+   - *Nota:* si les cuesta, dales un ejemplo: "Todos tienen el celular apagado o en silencio durante la reunión". Anotá las reglas a medida que las dicen y, cada tanto, pedí que aclaren qué quieren decir.
+3. Cuando hablaron todos, leé las reglas y preguntá si todos están de acuerdo. "Felicitaciones: ya tenemos nuestras reglas para que el ciclo salga bien".
 
 **Práctica: el registro de aprendizaje (10 minutos)**
-1. Cada uno completa «Lo que aprendí hoy» respondiendo: ¿De qué se trata este ciclo? ¿Qué otras cosas aprendí hoy? ¿Qué quiero aprender en este ciclo?
+1. Cada uno completa "Lo que aprendí hoy" respondiendo: ¿De qué se trata este ciclo? ¿Qué otras cosas aprendí hoy? ¿Qué quiero aprender en este ciclo?
 2. Recorré el lugar para ver cómo van.
 
 **Aplicación: el ciclo y mi vida (10 minutos)**
-1. «Ya tienen ideas de lo que quieren aprender y de los temas que vamos a ver. ¿Cómo creen que este ciclo puede cambiar su vida? Escriban al menos dos ejemplos de cosas que podrían cambiar».
+1. "Ya tienen ideas de lo que quieren aprender y de los temas que vamos a ver. ¿Cómo creen que este ciclo puede cambiar su vida? Escriban al menos dos ejemplos de cosas que podrían cambiar".
 2. Uno o dos voluntarios comparten sus respuestas.
 
 ## Cierre

@@ -174,7 +174,7 @@ Aprendé sobre normas de seguridad y protección para trabajadores forestales. C
 ## Cierre
 - ¿Qué normas de seguridad te parecieron más importantes?
 - ¿Cómo podés mantenerte seguro en el bosque?
-- ¿Qué compromiso adquieres para priorizar la seguridad?
+- ¿Qué compromiso asumís para priorizar la seguridad?
 
 ---
 ## Texto original completo de la actividad

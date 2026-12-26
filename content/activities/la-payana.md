@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,5 +166,5 @@ La payana es uno de los juegos más viejos que se conocen: se jugaba en la antig
 
 ## Notas para el educador
 - **Juego tradicional:** se juega en toda la Argentina y en buena parte de Latinoamérica, con nombres y reglas que cambian de un lugar a otro. Si en tu zona se juega distinto, usá la versión local: es parte de la tradición.
-- **Opción:** para Castores, empezá solo con «de a una» y sin tirar la madre muy alto.
+- **Opción:** para Castores, empezá solo con "de a una" y sin tirar la madre muy alto.
 - **Seguridad:** usá piedritas grandes (no menos de 2 cm) si juegan chicos que todavía se llevan cosas a la boca.

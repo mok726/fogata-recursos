@@ -8,12 +8,12 @@ summary: "Sentir el peso de culpar a la víctima y armar una red de apoyo con la
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): «#NotHerFault – Part 2: Support / Part 3: Speak up & take the pledge (16 Days of Activism 2020)»"
+- "AMGS – 16 Days of Activism against Gender-based Violence (Stop the Violence): \"#NotHerFault – Part 2: Support / Part 3: Speak up & take the pledge (16 Days of Activism 2020)\""
 original: false
 Origin: "AMGS - 16 Días de Activismo contra la Violencia de Género"
 version: "DRAFT"
 estado: "oculta"
-motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete «16 Days of Activism» 2020 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
+motivo_estado: "Pendiente de permiso de la AMGS (WAGGGS): paquete \"16 Days of Activism\" 2020 © WAGGGS, sin licencia abierta. Traducida del inglés y adaptada."
 titular_pendiente:
 - "wagggs"
 branch:
@@ -80,7 +80,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «16 Days of Activism against Gender-based Violence 2020» de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"16 Days of Activism against Gender-based Violence 2020\" de la campaña Stop the Violence. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -170,19 +170,19 @@ Esta actividad ayuda a entender cómo afecta a chicas y jóvenes que se las culp
 ## Desarrollo
 **Parte 1: estatuas**
 1. Pedí que todos cierren los ojos. Explicá que vas a leer frases que las chicas y las jóvenes pueden escuchar:
-   - «No tendría que haber salido sin permiso (o en cuarentena).»
-   - «¿Qué hacía afuera tan tarde, y sola?»
-   - «Cuando te vestís así, ¿qué esperás?»
-   - «No tendría que haber tomado.»
-   - «Si era tan grave, ¿por qué no se fue?»
-   - «Si pasó de verdad, ¿por qué no dijo nada antes?»
-   - «No parece lastimada, no le veo cortes ni moretones.»
-   - «Tendría que haberse defendido.»
-   - «No tendría que haber salido sin su hermano, su papá o su marido.»
-   - «Ese no es trabajo para una mujer, se está poniendo en riesgo.»
-   - «No tendría que volver sola a la casa.»
-   - «No es culpa de él, ella parece mucho más grande.»
-   - «Seguro lo provocó.»
+   - "No tendría que haber salido sin permiso (o en cuarentena)."
+   - "¿Qué hacía afuera tan tarde, y sola?"
+   - "Cuando te vestís así, ¿qué esperás?"
+   - "No tendría que haber tomado."
+   - "Si era tan grave, ¿por qué no se fue?"
+   - "Si pasó de verdad, ¿por qué no dijo nada antes?"
+   - "No parece lastimada, no le veo cortes ni moretones."
+   - "Tendría que haberse defendido."
+   - "No tendría que haber salido sin su hermano, su papá o su marido."
+   - "Ese no es trabajo para una mujer, se está poniendo en riesgo."
+   - "No tendría que volver sola a la casa."
+   - "No es culpa de él, ella parece mucho más grande."
+   - "Seguro lo provocó."
 2. Con los ojos todavía cerrados, que cada uno piense cómo se siente. Ahora, sin hablar, que lo muestre con el cuerpo en una pose quieta, como una estatua.
 3. Cuando todos tengan su pose, abren los ojos y miran las de los demás. Probablemente se sientan tristes, asustados, lastimados, sin ganas. Eso mismo sienten las chicas y las jóvenes cuando las culpan por la violencia que vivieron.
 
@@ -195,7 +195,7 @@ Esta actividad ayuda a entender cómo afecta a chicas y jóvenes que se las culp
 **Para chicos y varones jóvenes:** en la mano, en lugar de cinco personas, que piensen **cinco cosas que pueden hacer para que las chicas y las mujeres de su entorno estén más seguras**. Anímalos a investigar o a preguntarles a sus amigas para entender mejor lo que viven. Cada acción va en un dedo del dibujo: su mano queda como recordatorio de su poder para terminar con la violencia de género. Preguntales: la próxima vez que escuchen a alguien culpar a una víctima, ¿van a decir algo? ¿Cómo pueden contarles a otras chicas, chicos o adultos sobre los servicios de ayuda?
 
 **Parte 3: el compromiso**
-Cada uno elige o escribe un compromiso contra la culpa sobre la víctima (por ejemplo: «Me comprometo a no culpar nunca a una víctima y a decir algo cuando escuche a alguien hacerlo»). Lo escriben a mano o lo imprimen. Si quieren, se sacan una foto con su compromiso y lo comparten con su familia y sus amigos, e invitan a otros a sumarse.
+Cada uno elige o escribe un compromiso contra la culpa sobre la víctima (por ejemplo: "Me comprometo a no culpar nunca a una víctima y a decir algo cuando escuche a alguien hacerlo"). Lo escriben a mano o lo imprimen. Si quieren, se sacan una foto con su compromiso y lo comparten con su familia y sus amigos, e invitan a otros a sumarse.
 
 ## Cierre
 - ¿Cómo se sintieron al ver las estatuas de los demás?
@@ -208,11 +208,11 @@ Cada uno elige o escribe un compromiso contra la culpa sobre la víctima (por ej
 - Antes de publicar fotos, pedí permiso, y cuidá que nadie publique fotos de otros sin permiso.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña «Stop the Violence». El paquete 2020 incluía además una encuesta de U-Report (UNICEF y la AMGS) sobre culpar a la víctima, que ya cerró.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- Los **16 Días de Activismo contra la Violencia de Género** van del 25 de noviembre (Día Internacional de la Eliminación de la Violencia contra la Mujer) al 10 de diciembre (Día de los Derechos Humanos). Es un momento del año en que personas de todo el mundo alzan la voz y se unen para pedir el fin de todas las formas de violencia contra chicas y mujeres. La AMGS lo acompaña cada año con su campaña "Stop the Violence". El paquete 2020 incluía además una encuesta de U-Report (UNICEF y la AMGS) sobre culpar a la víctima, que ya cerró.
 - Las actividades se pueden hacer también en línea, siguiendo las políticas de tu organización para actividades virtuales.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2020. *16 Days of Activism against Gender-based Violence 2020 – #NotHerFault: victim blaming*: «#NotHerFault – Part 2: Support / Part 3: Speak up & take the pledge (16 Days of Activism 2020)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2020. *16 Days of Activism against Gender-based Violence 2020 – #NotHerFault: victim blaming*: "#NotHerFault – Part 2: Support / Part 3: Speak up & take the pledge (16 Days of Activism 2020)". Traducción y adaptación: Fogata de Recursos.

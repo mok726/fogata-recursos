@@ -8,7 +8,7 @@ summary: "Ponerse en el lugar del otro y saber a qué adulto recurrir."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Si j'étais à sa place...» (Baladins et Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Si j'étais à sa place...\" (Baladins et Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/si-yo-estuviera-en-su-lugar.jpg"
@@ -49,13 +49,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1223-si_etais_sa_place..."
-    caption: "Ficha original: «Si j'étais à sa place...» – Baladins et Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Si j'étais à sa place...\" – Baladins et Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://violences-sexuelles.info/dl/atelier-des-emotions.pdf"
-    caption: "«Atelier des émotions» (violences-sexuelles.info, en francés)"
+    caption: "\"Atelier des émotions\" (violences-sexuelles.info, en francés)"
     icon: "pdf"
 files: []
 references:
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el «Atelier des émotions» del sitio violences-sexuelles.info."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el \"Atelier des émotions\" del sitio violences-sexuelles.info."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # Si Yo Estuviera en Su Lugar…
 
 ## Resumen
-A partir de situaciones cotidianas, los chicos piensan qué harían en el lugar del otro y a quién le podrían contar lo que pasa. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+A partir de situaciones cotidianas, los chicos piensan qué harían en el lugar del otro y a quién le podrían contar lo que pasa. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -136,7 +136,7 @@ Hacé dos tarjetas de preguntas:
    - Solange quiere jugar al fútbol con sus amigos, pero ellos no quieren.
    - En el campamento, un lobato se tiene que cambiar delante de todos y eso no lo hace sentir cómodo.
    - Tu amiga te contó un secreto. Te gustaría hablarlo, pero prometiste no contarlo.
-   - A Sacha los más grandes le dicen «gordinflón». Eso me pone triste.
+   - A Sacha los más grandes le dicen "gordinflón". Eso me pone triste.
 2. Poné las dos tarjetas de preguntas frente a los jugadores.
 3. Leé una situación en voz alta y asegurate de que todos la entiendan.
 4. Por turno, cada uno propone una respuesta para cada pregunta: ¿qué harías en su lugar? y ¿con quién lo podrías hablar? Pediles que expliquen su elección y busquen otras respuestas con los demás.
@@ -147,15 +147,15 @@ Hacé dos tarjetas de preguntas:
 - Cuidá que se respete cada opinión y cada sentimiento: no todos vivimos lo mismo de la misma manera.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - Podés pedirles a los chicos que propongan situaciones.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux: «Si j'étais à sa place...»
+### Baladins et Louveteaux: "Si j'étais à sa place..."
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1223-si_etais_sa_place...>
 
@@ -207,7 +207,7 @@ Au préalable, crée deux cartes questions :
 - Ta copine t'a confié un secret. Tu aimerais bien en parler, mais tu as promis de ne pas le répéter.
 - Sacha se fait traiter de patapouf par les plus grands. Ça me rend triste.
 
-2. Place les deux cartes « question » face aux joueurs.
+2. Place les deux cartes "question" face aux joueurs.
 
 3. Lis une situation à voix haute et assure-toi qu’elle est bien comprise par tout le monde.
 

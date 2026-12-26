@@ -149,7 +149,7 @@ Se explica el IDH con una infografía y la esperanza de vida al nacer con una ta
 2. Mostrá la tabla de esperanza de vida al nacer y explicá el concepto.
 3. Hagan cuentas con esos datos: suponiendo que la clase es toda la población mundial, calculen cuántos chicos y chicas corresponderían a cada uno de los cuatro grupos del IDH.
 4. Dividí la clase en cuatro grupos, que representan los cuatro tipos de países. En cada grupo, cada persona memoriza la esperanza de vida que le corresponde, según sea varón o mujer.
-5. Explicá: «Ahora todos de pie. Vamos a ir diciendo años y se van sentando cuando llegue la esperanza de vida que memorizaron». Empezá a contar desde 50 y seguí hasta la esperanza de vida más alta. Cuando se sienta un grupo, pará un momento para que todos tomen conciencia.
+5. Explicá: "Ahora todos de pie. Vamos a ir diciendo años y se van sentando cuando llegue la esperanza de vida que memorizaron". Empezá a contar desde 50 y seguí hasta la esperanza de vida más alta. Cuando se sienta un grupo, pará un momento para que todos tomen conciencia.
 
 ## Cierre
 - ¿Cuál es la primera impresión al hacer la dinámica? ¿Qué les llama la atención?
@@ -206,6 +206,6 @@ Comentar con el alumnado con preguntas como estas:
 Esperanza de vida al nacer (años)  
 IDH                 media                       mujeres     hombres Muy alto                78,5                         81,6      75,6 Alto                  74,7                         77,7      71,9 Medio                  67,4                         69,4      65,6 Bajo                   61,3                         63,4      59,6 Fuente: Informe del Desarrollo Humano. PUND 2022
 ---
-**Fuente:** *Visibilizar desigualdades*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Visibilizar desigualdades*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -8,7 +8,7 @@ summary: "Un juego de sillas y jugo para entender el privilegio y el cambio clim
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «We're all in this together (Younger years)»"
+- "AMGS – International Women's Day Activity Pack: \"We're all in this together (Younger years)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -72,7 +72,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -173,7 +173,7 @@ Explicá: las tarjetas se repartieron al azar. Eso representa las distintas situ
 Cada uno nombra una manera en la que el cambio climático puede afectar a las personas, y cuenta cómo puede ser distinto para quienes tienen más y menos privilegios.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 **Para contar: el impacto del cambio climático en quienes tienen menos privilegios** (del original):
 - Por el cambio climático, algunas verduras pueden dejar de crecer y algunos animales pueden morir. Quien tiene mucha plata puede comprar otros alimentos en los negocios, pero las personas con menos privilegios no tienen otra opción que comer lo que cultivan o lo que les alcanza. Por eso puede que no coman lo que quieren, ni tanto como quisieran.
 - En algunas comunidades, las mujeres y las chicas son las encargadas de buscar agua para la familia. Con el cambio climático puede haber menos agua y tienen que ir más lejos a buscarla. A los varones y a los chicos de esas comunidades no les afecta tanto, porque no se considera su responsabilidad y pueden hacer otras cosas.
@@ -181,4 +181,4 @@ Cada uno nombra una manera en la que el cambio climático puede afectar a las pe
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «We're all in this together (Younger years)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "We're all in this together (Younger years)". Traducción y adaptación: Fogata de Recursos.

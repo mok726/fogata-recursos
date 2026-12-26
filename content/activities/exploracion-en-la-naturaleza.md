@@ -5,7 +5,7 @@ duration: "45 minutos"
 duration_detail: "45 minutos en el lugar, sin contar el traslado"
 layout: "layouts/activity.njk"
 permalink: "/activities/exploracion-en-la-naturaleza/"
-description: "Una salida a un parque, una reserva o un jardín botánico cercano para observar de cerca la naturaleza, explorar con las manos y jugar en grupo, con una charla final sobre el «flow» y cómo la naturaleza ayuda a la mente a descansar."
+description: "Una salida a un parque, una reserva o un jardín botánico cercano para observar de cerca la naturaleza, explorar con las manos y jugar en grupo, con una charla final sobre el \"flow\" y cómo la naturaleza ayuda a la mente a descansar."
 summary: "Una salida para observar, explorar y dejar que la mente descanse."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -163,10 +163,10 @@ rama_rovers:
 # Aventura de Exploración en la Naturaleza
 
 ## Resumen
-Una salida a la naturaleza para observar de cerca, explorar y jugar juntos. Al final se conversa sobre el «flow»: muchas veces la mente necesita viajar y desconectarse para descansar, y la naturaleza es el lugar perfecto.
+Una salida a la naturaleza para observar de cerca, explorar y jugar juntos. Al final se conversa sobre el "flow": muchas veces la mente necesita viajar y desconectarse para descansar, y la naturaleza es el lugar perfecto.
 
 ## Objetivos
-- Descubrir el compromiso y el «flow» en la exploración al aire libre.
+- Descubrir el compromiso y el "flow" en la exploración al aire libre.
 - Desarrollar la observación y el aprecio por la naturaleza.
 - Fortalecer el sentido de pertenencia a una comunidad a través de experiencias compartidas.
 
@@ -180,7 +180,7 @@ Una salida a la naturaleza para observar de cerca, explorar y jugar juntos. Al f
 7. Creá un clima de apoyo e inclusión, donde todos se sientan conectados entre sí y con la naturaleza.
 
 ## Cierre
-Reunilos después de la salida y conversen sobre lo que vivieron y observaron. El «flow» (o «estado de flujo») es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta.
+Reunilos después de la salida y conversen sobre lo que vivieron y observaron. El "flow" (o "estado de flujo") es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta.
 - ¿Qué fue lo que más te gustó de la aventura?
 - ¿Sentiste una conexión con la naturaleza mientras explorábamos?
 - ¿Cómo te sentiste estando totalmente inmerso en la naturaleza?

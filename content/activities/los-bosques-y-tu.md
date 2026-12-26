@@ -176,7 +176,7 @@ Escribí un reporte sobre lo que el bosque significa para vos y para tu comunida
 ## Cierre
 - ¿Qué aprendiste sobre la importancia de los bosques en tu vida?
 - ¿Cómo te sentirías si el bosque desapareciera?
-- ¿Qué compromiso adquieres para cuidar los bosques?
+- ¿Qué compromiso asumís para cuidar los bosques?
 
 ---
 ## Texto original completo de la actividad

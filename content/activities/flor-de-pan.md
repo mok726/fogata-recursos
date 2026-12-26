@@ -11,7 +11,7 @@ summary: "Hacer una flor de miga de pan para regalar."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -80,7 +80,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -148,7 +148,7 @@ Con miga de pan mojada se modelan pétalos, se dejan secar, se pintan y se barni
 ## Notas para el educador
 - Puede ser un regalo para la madre, el padre, una abuela o quien cada lobato elija: no todos los chicos tienen a su mamá cerca.
 - El secado lleva un día; conviene hacerlo en dos reuniones.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -157,6 +157,6 @@ Con miga de pan mojada se modelan pétalos, se dejan secar, se pintan y se barni
 Se moja pan fresco con agua para después sacar pedazos chicos y aprensarlos en partes planas, entonces se doblan para formar pétalos. Después de dejarlos secar se pueden pintar con colores aguamarinas y una vez secos nuevamente una mano de barniz que se usa para las uñas. Se puede usar cola para afirmar los pétalos y finalmente fijar la flor a un broche. Cuando se terminan puede servir como lindos regalos para que los Lobatos entreguen a sus madres en el día de la madre.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 88.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 88.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

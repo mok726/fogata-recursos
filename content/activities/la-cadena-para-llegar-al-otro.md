@@ -8,7 +8,7 @@ summary: "Una cadena humana con ropa y mochilas para pensar cómo apoyar a quien
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Chains»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Chains\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Chains"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -135,9 +135,9 @@ Un integrante del equipo está lejos. El resto tiene que formar una cadena para 
 
 ## Desarrollo
 1. Un integrante del equipo se para lejos del resto.
-2. El equipo forma una gran fila, una cadena, para «ayudar» a su amigo.
+2. El equipo forma una gran fila, una cadena, para "ayudar" a su amigo.
 3. Cada uno se para al lado del otro, pero lo bastante separados como para que, aun así, no lleguen al amigo.
-4. Tienen que usar todo lo que puedan para alargar la cadena (ropa, mochilas) hasta llegar a su amigo y «ayudarlo».
+4. Tienen que usar todo lo que puedan para alargar la cadena (ropa, mochilas) hasta llegar a su amigo y "ayudarlo".
 5. Si son muchos para el espacio, armen dos o tres grupos.
 
 ## Cierre
@@ -152,15 +152,15 @@ Un integrante del equipo está lejos. El resto tiene que formar una cadena para 
 - Que la ropa no se estire alrededor del cuello ni de las muñecas de nadie, y que nadie tire de golpe.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 
 ## Texto original completo de la actividad
 
-Actividad «Chains» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Chains" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 ching eg • Think about your power as a team and reflect on how together you can support other environment. () people. • Reflect on what someone might be experiencing when they come into a completely new O—O ¢ Large space (the bigger the team, the larger the space needed) L- J x 15 minutes ey © WHAT HAPPENS 1. Ateam member is standing far away from the rest of the team. 2. The team forms a big row/ chain so that they can “help” their friend. Make sure the space is large enough so that participants cannot reach their friend by holding hands. Each person stands next to each other to form the chain, but they need to be far enough away from each other so that they still cannot reach their friend. They have to use whatever they can to make their chain bigger - such as clothes or bags - so they can reach and ‘help’ their friend. If there are too many participants for the size of your space, 2 or 3 groups can be formed. After the activity, lead a debrief discussion: How easy is to support someone? In what ways is it easier to support someone when you are part of a group? Do you know if your country supports people in need? Can you think of people in need in your country? Have you supported refugees or migrants in any way? What are some of the ways in which you could support them? What do you think refugees need from us when they arrive in a new country and how could we find out from them? Can you think of ways to know how we can support people in need better?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Chains». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Chains". London: WAGGGS.

@@ -3,12 +3,12 @@ title: "Está en Nuestras Manos"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/esta-en-nuestras-manos/"
-description: "Cierre del juego «Hilos Vivos»: cada uno teje una pulsera de la diversidad con los hilos que ganó en las actividades y el grupo escribe un compromiso para que su comunidad sea más inclusiva."
+description: "Cierre del juego \"Hilos Vivos\": cada uno teje una pulsera de la diversidad con los hilos que ganó en las actividades y el grupo escribe un compromiso para que su comunidad sea más inclusiva."
 summary: "Tejer la pulsera de la diversidad y comprometerse con una comunidad más inclusiva."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «#InOurHands»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"#InOurHands\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -68,7 +68,7 @@ references:
   - title: "#InOurHands"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -128,7 +128,7 @@ rama_rovers:
 # Está en Nuestras Manos
 
 ## Resumen
-Es el cierre del juego «Hilos Vivos». Con los hilos que ganó en cada actividad, cada uno teje su pulsera de la diversidad, y el grupo escribe un compromiso para que su comunidad sea más inclusiva.
+Es el cierre del juego "Hilos Vivos". Con los hilos que ganó en cada actividad, cada uno teje su pulsera de la diversidad, y el grupo escribe un compromiso para que su comunidad sea más inclusiva.
 
 ## Objetivos
 - Repasar lo aprendido sobre diversidad, equidad e inclusión.
@@ -137,7 +137,7 @@ Es el cierre del juego «Hilos Vivos». Con los hilos que ganó en cada activida
 ## Preparación
 - Juntá los hilos que cada uno ganó (o dale tres hilos de colores a cada uno) y la caja con los hilos del principio.
 
-**El juego «Hilos Vivos».** El paquete 2020 está armado como un juego: en cada actividad, cada participante gana un hilo de color (un color por tema: diversidad, inclusión y equidad). Al final, con todos los hilos, cada uno teje su **pulsera de la diversidad** (ver «Está en Nuestras Manos»). Si la hacés suelta, podés saltear los hilos.
+**El juego "Hilos Vivos".** El paquete 2020 está armado como un juego: en cada actividad, cada participante gana un hilo de color (un color por tema: diversidad, inclusión y equidad). Al final, con todos los hilos, cada uno teje su **pulsera de la diversidad** (ver "Está en Nuestras Manos"). Si la hacés suelta, podés saltear los hilos.
 
 ## Desarrollo
 1. **Reflexionar.** Por cada pequeño viaje que hicieron con las actividades ganaron un hilo. También pueden sacar uno de la caja donde todos pusieron el suyo al principio. No son simples hilos: son un símbolo de cómo celebrar la diversidad y hacer del mundo un lugar más inclusivo para todos.
@@ -145,21 +145,21 @@ Es el cierre del juego «Hilos Vivos». Con los hilos que ganó en cada activida
 3. **Compartir.** Cada uno es distinto, pero juntos podemos crear algo más grande y más fuerte, con un propósito que todos celebramos. Con el grupo, piensen qué compromiso pueden asumir para que su comunidad sea más inclusiva y escríbanlo en un papelito.
 
 ## Cierre
-- Saquen una foto de sus manos con las pulseras nuevas y los compromisos. El original propone compartirla con el lema «Está en nuestras manos» (#InOurHands).
+- Saquen una foto de sus manos con las pulseras nuevas y los compromisos. El original propone compartirla con el lema "Está en nuestras manos" (#InOurHands).
 - Peguen los compromisos en el local y vuelvan a mirarlos dentro de un mes: ¿los cumplieron?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - En el original, este cierre incluye una colecta para el Fondo del Día Mundial del Pensamiento de la AMGS. Si tu organización participa, pueden sumarla; acá quedó fuera.
 - Antes de publicar fotos, pedí permiso a las familias.
 
 ## Texto original completo de la actividad
 
-Actividad «#InOurHands» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "#InOurHands" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 1. Reflect For each small journey that the activities have taken you on, you have gained 1 thread. You can also pick a thread from the box where everyone added theirs at the beginning. These are not just simple threads. These threads are a symbol of how you can celebrate diversity and make the world a more inclusive place for all. 2. Create Now, you can weave your threads together and can make a diversity bracelet. This bracelet will represent the journey you've been on and how you are connected with those around you. Be creative when making your bracelet. Remember the most important thing is what the bracelet represents. It should be made full of thoughts, hopes and plans for a united, inclusive world. Next it’s time for sharing! 3. Share Each one of us is different but together we can create something that is bigger and stronger with a shared purpose we can all celebrate. With your group, think about what commitment you can make to ensure your community is more inclusive. Write it down on a small piece of paper. #InOurHands - Take a picture of your hands with your new diversity bracelets and the commitments you've made. Share your message to the world, it’s in your hands, it’s in our hands! Upload a picture/video with your message using the hashtags: #InOurHands #WTD2020 #WorldThinkingDay Hirewthordg———__
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «#InOurHands». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "#InOurHands". London: WAGGGS.

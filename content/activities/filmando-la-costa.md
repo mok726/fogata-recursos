@@ -186,7 +186,7 @@ Creá un video corto sobre el área costera, sus características, plantas, anim
 ## Cierre
 - ¿Qué mensaje quisiste transmitir en tu video?
 - ¿Cómo podés ayudar a proteger la costa?
-- ¿Qué compromiso adquieres para seguir creando conciencia?
+- ¿Qué compromiso asumís para seguir creando conciencia?
 
 ---
 ## Texto original completo de la actividad

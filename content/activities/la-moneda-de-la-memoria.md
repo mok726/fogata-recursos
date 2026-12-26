@@ -8,7 +8,7 @@ summary: "Una moneda del año en que eras chico para pensar qué buena acción p
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «The Memory Coin»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"The Memory Coin\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -62,7 +62,7 @@ references:
   - title: "The Memory Coin"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -121,7 +121,7 @@ rama_rovers:
 # La Moneda de la Memoria
 
 ## Resumen
-Cada uno mira el año de una moneda, calcula cuántos años tenía entonces y recuerda esa época. Después piensa qué habría hecho más tranquila su vida en ese momento y qué buena acción podría hacer hoy que le habría servido al chico que era. Es una actividad de la etapa «Juntos».
+Cada uno mira el año de una moneda, calcula cuántos años tenía entonces y recuerda esa época. Después piensa qué habría hecho más tranquila su vida en ese momento y qué buena acción podría hacer hoy que le habría servido al chico que era. Es una actividad de la etapa "Juntos".
 
 ## Objetivos
 - Pensar cómo se puede apoyar la construcción de paz en la propia comunidad.
@@ -142,17 +142,17 @@ Cada uno mira el año de una moneda, calcula cuántos años tenía entonces y re
 - Cada uno dice en voz alta la buena acción que eligió y cuándo la va a hacer.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - En el original, esta actividad acompaña la colecta del Fondo del Día Mundial del Pensamiento: las monedas se donan después a la AMGS. Si tu organización participa del fondo, pueden sumarlas; si no, cada uno se queda con la suya como recordatorio.
-- Con los más chicos, la moneda puede ser de cualquier año: que imaginen qué hacían «cuando eran más chiquitos».
+- Con los más chicos, la moneda puede ser de cualquier año: que imaginen qué hacían "cuando eran más chiquitos".
 
 ## Texto original completo de la actividad
 
-Actividad «The Memory Coin» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "The Memory Coin" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 MEMORY COIN Plan how you can support peacebuilding locally and fundraise for the World Thinking Day Fund. BE PREPARED Each player needs to bring in a coin dated from the year of their life. This activity works best in small groups. YOU WILL NEED A coin in your local currency. ACTIVITY STEPS 1. Looking at the year printed on your coin, work out how old you were when this coin was printed. 2. What is your most vivid memory from that year? If you cannot remember anything, think about what you may have been doing when you were this age, what did you like to do? What was your favourite food? 3. Capture your thoughts by writing it, drawing it or sharing with your group. 4. Now consider what would have made your life more peaceful at that time? Name one act of peace. 5. As a Girl Guide or a Girl Scout, you have the power to build peace, by doing a good turn every day. 6. What good turn or act of peace could you do now, that would have helped the younger you?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «The Memory Coin». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "The Memory Coin". London: WAGGGS.

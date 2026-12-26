@@ -151,7 +151,7 @@ Investigá lo que tu pueblo o ciudad está haciendo para proteger el medio ambie
 ## Desarrollo
 1. **Investigación** (25 min): Aprendé sobre iniciativas locales.
 2. **Análisis** (15 min): ¿Qué están haciendo?
-3. **Unión** (10 min): Únete a algunas iniciativas.
+3. **Unión** (10 min): Sumate a algunas iniciativas.
 4. **Reflexión** (10 min): Compartí lo aprendido.
 
 ## Cierre

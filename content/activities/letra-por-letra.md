@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,9 +139,9 @@ Un juego de palabras en ronda, sin papel.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda. El primero dice una letra, pensando en alguna palabra.
-2. El siguiente agrega otra letra, también pensando en una palabra que pueda empezar así. Por ejemplo: «C», «A», «M»…
+2. El siguiente agrega otra letra, también pensando en una palabra que pueda empezar así. Por ejemplo: "C", "A", "M"…
 3. La idea es seguir sumando letras **sin completar** una palabra de más de tres letras.
-4. Una palabra no está completa si todavía se le puede agregar algo: «cama» puede seguir hasta «camarero», y a muchas se les puede agregar una «s» para el plural.
+4. Una palabra no está completa si todavía se le puede agregar algo: "cama" puede seguir hasta "camarero", y a muchas se les puede agregar una "s" para el plural.
 5. Pierde una vida el que completa una palabra o el que no agrega su letra en un minuto.
 6. **Desafío:** si un jugador cree que con las letras que le llegan no se puede formar ninguna palabra, puede desafiar al anterior. El anterior tiene que decir en qué palabra pensaba. Si no tenía ninguna, pierde él la vida; si tenía, la pierde el que desafió.
 7. Con tres vidas perdidas, se sale.
@@ -152,7 +152,7 @@ Un juego de palabras en ronda, sin papel.
 - ¿Qué palabras salieron que nadie esperaba?
 
 ## Notas para el educador
-- Para que el juego no se trabe, aclarar al principio que los plurales y las formas verbales cuentan como «palabra que sigue».
+- Para que el juego no se trabe, aclarar al principio que los plurales y las formas verbales cuentan como "palabra que sigue".
 - Es mejor con Scouts y Caminantes: para lobatos es difícil.
 
 
@@ -165,7 +165,7 @@ Un juego de palabras en ronda, sin papel.
 Players in circle. Each adds a letter in turn, endeavouring not to complete a word of more than three letters, but having in view a word that will be ultimately formed. Any player failing to add a letter in a minute, or completing a word, loses a life, third time he falls out. If a player doubts the letters reaching him, being able to form a word, he may challenge, if it is upheld his predecessor loses a life, if not he does. A word is not complete if any addition is possible, as whomsoever or adding “s” for a plural.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, «Spelling Bee». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, "Spelling Bee". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

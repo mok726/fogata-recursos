@@ -183,7 +183,7 @@ Hacé una lluvia de ideas sobre cómo empoderar a las personas para salir de la 
 ## Cierre
 - ¿Qué significa empoderar a una persona?
 - ¿Cómo se relaciona el empoderamiento con la seguridad alimentaria?
-- ¿Qué compromiso adquieres para empoderar a otros?
+- ¿Qué compromiso asumís para empoderar a otros?
 
 ---
 ## Texto original completo de la actividad

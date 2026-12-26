@@ -3,7 +3,7 @@ title: "El Desayuno Es lo Mejor o Hábitos de Colación"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-desayuno-es-lo-mejor-o-habitos-de-colacion/"
-description: "Quinta etapa del parche Girl Powered Nutrition para 11 a 15 años: antes de la final, los cuatro amigos planean un menú y Ummy le explica a Zarook que cocinar no es «cosa de chicas»; el grupo compite por el mejor desayuno o inventa una colación nueva para adolescentes."
+description: "Quinta etapa del parche Girl Powered Nutrition para 11 a 15 años: antes de la final, los cuatro amigos planean un menú y Ummy le explica a Zarook que cocinar no es \"cosa de chicas\"; el grupo compite por el mejor desayuno o inventa una colación nueva para adolescentes."
 summary: "Diseñar desayunos y colaciones sanos, ricos, rápidos y baratos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -139,7 +139,7 @@ rama_rovers: []
 # El Desayuno Es lo Mejor o Hábitos de Colación
 
 ## Resumen
-Quinta etapa (azul) del parche *Girl Powered Nutrition*. Los cuatro amigos pasaron a la final y planean un menú sano para la semana; cuando Zarook dice que «los varones no cocinan», Ummy le responde que cocinar es para todos. Después se elige una actividad: **el desayuno es lo mejor** (inventar un desayuno y competir por el premio al mejor) o **hábitos de colación** (inventar una colación nueva para adolescentes).
+Quinta etapa (azul) del parche *Girl Powered Nutrition*. Los cuatro amigos pasaron a la final y planean un menú sano para la semana; cuando Zarook dice que "los varones no cocinan", Ummy le responde que cocinar es para todos. Después se elige una actividad: **el desayuno es lo mejor** (inventar un desayuno y competir por el premio al mejor) o **hábitos de colación** (inventar una colación nueva para adolescentes).
 
 ## Objetivos
 Mensajes clave:
@@ -195,7 +195,7 @@ Un juego de movimiento corto.
 ### Recurso: Guion del Concurso de Talentos, episodio 5
 *Escenario: la semifinal. Cuatro personajes: los cuatro adolescentes. Están en vivo por televisión haciendo su coreografía. ¡Cuando terminan, el público aplaude y grita!*
 
-**RIO:** ¡Muchísimas gracias a todos! Somos los «Bailarines Dinámicos». ¡Vótennos!
+**RIO:** ¡Muchísimas gracias a todos! Somos los "Bailarines Dinámicos". ¡Vótennos!
 
 *Todos salen del escenario.*
 
@@ -250,7 +250,7 @@ Un juego de movimiento corto.
 - ¿Cómo evitamos que se esparzan los gérmenes al preparar comida?
 - ¿Qué hace que una comida o una colación sea sana?
 
-**Opcional:** el grupo puede hacer una encuesta comunitaria para saber qué sabe la gente sobre alimentación y traer los resultados a la próxima reunión. Preguntas del original: 1) ¿Por qué creés que la alimentación es importante? 2) ¿Conocés la guía alimentaria de nuestro país? 3) ¿Me das un ejemplo de una «comida equilibrada»? 4) ¿Qué alimentos tendríamos que comer muy de vez en cuando y por qué? 5) ¿Comés colaciones seguido? ¿De qué tipo? 6) ¿Dónde buscarías información confiable sobre alimentación? 7) ¿Cuáles creés que son los principales problemas de alimentación en nuestra comunidad?
+**Opcional:** el grupo puede hacer una encuesta comunitaria para saber qué sabe la gente sobre alimentación y traer los resultados a la próxima reunión. Preguntas del original: 1) ¿Por qué creés que la alimentación es importante? 2) ¿Conocés la guía alimentaria de nuestro país? 3) ¿Me das un ejemplo de una "comida equilibrada"? 4) ¿Qué alimentos tendríamos que comer muy de vez en cuando y por qué? 5) ¿Comés colaciones seguido? ¿De qué tipo? 6) ¿Dónde buscarías información confiable sobre alimentación? 7) ¿Cuáles creés que son los principales problemas de alimentación en nuestra comunidad?
 
 ¡Felicitá a todos por completar la etapa azul!
 
@@ -258,18 +258,18 @@ Un juego de movimiento corto.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - La encuesta se hace a familiares, vecinos o conocidos, de a dos o con un adulto, nunca a desconocidos en la calle sin acompañamiento.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
 - **Si no se pueden reunir:** que lean el guion y preparen para sus amigos una comida o colación sana, rica y barata.
 - **Si tienen tecnología:** miren un video de una *boodle fight* filipina (una comida compartida servida sobre hojas de banano) y planeen y preparen juntos una versión sana, rica y barata.
@@ -278,4 +278,4 @@ Un juego de movimiento corto.
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades azules: El desayuno es lo mejor / Hábitos de refrigerio».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad "Actividades azules: El desayuno es lo mejor / Hábitos de refrigerio".

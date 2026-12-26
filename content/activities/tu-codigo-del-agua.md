@@ -4,7 +4,7 @@ title: "Tu Código del Agua"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/tu-codigo-del-agua/"
-description: "Creen el «Código del Agua» de la escuela o el grupo: una declaración de compromiso para usar el agua con cuidado."
+description: "Creen el \"Código del Agua\" de la escuela o el grupo: una declaración de compromiso para usar el agua con cuidado."
 summary: "Código del Agua del grupo."
 
 # ========== AUTORÍA Y FUENTES ==========

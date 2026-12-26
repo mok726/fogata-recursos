@@ -155,7 +155,7 @@ rama_rovers:
 # ¡Electricidad en Todas Partes!
 
 ## Resumen
-¿Has pensado en cuántos interruptores de luz y tomas eléctricas tenés en casa? ¡Bueno, seguro te sorprenderás! Contá todos los interruptores de luz y tomas eléctricas que encuentres en casa y luego haz dibujos sobre cómo se usa la electricidad en tu hogar, tu escuela y en los hospitales.
+¿Pensaste en cuántos interruptores de luz y tomas eléctricas tenés en casa? ¡Bueno, seguro te sorprenderás! Contá todos los interruptores de luz y tomas eléctricas que encuentres en casa y luego haz dibujos sobre cómo se usa la electricidad en tu hogar, tu escuela y en los hospitales.
 
 ## Preparación
 1. Prepará papel y lápices para dibujar.

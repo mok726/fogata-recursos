@@ -155,7 +155,7 @@ rama_rovers:
 Una actividad para que la Manada arme su propia banda de música con cosas de la casa, que no cuestan nada.
 
 ## Desarrollo
-B-P cuenta que los lobos, cuando corren por la selva, hacen lo que ellos llaman «música»: nadie más la llama así, pero a ellos los divierte y los pone contentos. ¿Por qué no podría hacer lo mismo una Manada de lobatos?
+B-P cuenta que los lobos, cuando corren por la selva, hacen lo que ellos llaman "música": nadie más la llama así, pero a ellos los divierte y los pone contentos. ¿Por qué no podría hacer lo mismo una Manada de lobatos?
 
 1. **El bombo:** una lata vieja grande (de galletitas o un bidón vacío y bien limpio) y dos palillos. Los palillos pueden ser huesos limpios de la carnicería o palos gruesos con un trapo atado en la punta.
 2. **Los platillos:** dos tapas de olla, si en casa te las prestan.

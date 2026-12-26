@@ -8,7 +8,7 @@ summary: "Descubrir distintas maneras de generar ingresos sostenibles, propias y
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session IG1: How to generate income»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session IG1: How to generate income\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -66,7 +66,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -123,7 +123,7 @@ rama_rovers:
 # Cómo Generar Ingresos
 
 ## Resumen
-«Dale un pescado a un hombre y comerá un día; enseñale a pescar y comerá toda la vida» (Anne Isabella Thackeray Ritchie, 1885). Generar ingresos es la capacidad de una o varias personas (una familia, una comunidad) de pensar y poner en marcha actividades que den **ingresos sostenibles**: que entren con regularidad a mediano o largo plazo y den estabilidad. Lo que hacemos más de una o dos veces necesita sostenerse. En esta sesión el grupo descubre todas las maneras de generar ingresos que ya conoce y analiza programas reales.
+"Dale un pescado a un hombre y comerá un día; enseñale a pescar y comerá toda la vida" (Anne Isabella Thackeray Ritchie, 1885). Generar ingresos es la capacidad de una o varias personas (una familia, una comunidad) de pensar y poner en marcha actividades que den **ingresos sostenibles**: que entren con regularidad a mediano o largo plazo y den estabilidad. Lo que hacemos más de una o dos veces necesita sostenerse. En esta sesión el grupo descubre todas las maneras de generar ingresos que ya conoce y analiza programas reales.
 
 ## Objetivos
 - Conocer distintas maneras de generar ingresos.
@@ -150,7 +150,7 @@ rama_rovers:
 Todos juntos (10 minutos): como los casos son distintos, cada equipo cuenta de qué se trataba el suyo, a quiénes iba dirigido y qué impacto esperaba. ¿Cuál funcionaría mejor en su barrio?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - **Los casos del original** (resumidos):
   - *Desarrollo bajo: formación de jóvenes rurales para el autoempleo.* Un gobierno del sur de Asia lanzó un programa para dar a jóvenes y mujeres de 18 a 25 años, de zonas rurales y semiurbanas, habilidades técnicas y emprendedoras para trabajar por su cuenta o en relación de dependencia en agricultura, industria, servicios y comercio. Los oficios se eligen según lo que se necesita en la zona; los cursos duran unos seis meses en centros de formación locales, con instructores del lugar y maestros artesanos. Los participantes reciben una beca, un certificado si aprueban una prueba práctica, una caja de herramientas gratis, la mitad de lo que se vende de lo que producen en el curso y ayuda para conseguir un préstamo. Benefició a miles de personas.
   - *Desarrollo medio: habilidades para quienes dejaron la escuela.* En un país del sudeste de Asia, la rama de educación no formal del Ministerio de Educación da cursos de 6 a 8 meses a jóvenes de 15 a 24 años con unos ocho años de escolaridad, en talleres técnicos de escuelas comunes: más de 600 unidades, 20 000 jóvenes por año y 55 oficios (agricultura, cría de animales, artesanías tradicionales, pequeñas industrias, construcción y servicios).
@@ -160,4 +160,4 @@ Todos juntos (10 minutos): como los casos son distintos, cada equipo cuenta de q
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session IG1: How to generate income». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session IG1: How to generate income". Traducción y adaptación: Fogata de Recursos.

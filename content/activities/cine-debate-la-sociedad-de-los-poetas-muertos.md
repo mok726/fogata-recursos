@@ -5,8 +5,8 @@ duration: "2 h 30 min"
 duration_detail: "2 horas y media (120 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-la-sociedad-de-los-poetas-muertos/"
-description: "Cine-debate con «La sociedad de los poetas muertos» sobre la libertad de pensar distinto y de elegir el propio camino."
-summary: "Ver «La sociedad de los poetas muertos» y charlar sobre la libertad de elegir la propia vida."
+description: "Cine-debate con \"La sociedad de los poetas muertos\" sobre la libertad de pensar distinto y de elegir el propio camino."
+summary: "Ver \"La sociedad de los poetas muertos\" y charlar sobre la libertad de elegir la propia vida."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «La sociedad de los poetas muertos (Dead Poets Society, 1989; en España, «El club de los poetas muertos»)» (cada Grupo la consigue por su cuenta)
+  - "La película \"La sociedad de los poetas muertos (Dead Poets Society, 1989; en España, 'El club de los poetas muertos')\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Guía de observación para cada protagonista
   - Hojas y lápices
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -145,9 +145,9 @@ rama_rovers:
 # Cine Debate: La Sociedad de los Poetas Muertos
 
 ## Resumen
-En una escuela para varones muy estricta, cuyo único objetivo es que los alumnos entren a las mejores universidades, llega un profesor de literatura distinto, John Keating. Les propone vivir intensamente cada momento, «Carpe diem», y eso choca con las reglas de la escuela. Los alumnos forman «la sociedad de los poetas muertos». Uno de ellos, que quiere ser actor contra la voluntad de su padre, se quita la vida, y la escuela culpa y echa a Keating.
+En una escuela para varones muy estricta, cuyo único objetivo es que los alumnos entren a las mejores universidades, llega un profesor de literatura distinto, John Keating. Les propone vivir intensamente cada momento, "Carpe diem", y eso choca con las reglas de la escuela. Los alumnos forman "la sociedad de los poetas muertos". Uno de ellos, que quiere ser actor contra la voluntad de su padre, se quita la vida, y la escuela culpa y echa a Keating.
 
-> **Película:** «La sociedad de los poetas muertos (Dead Poets Society, 1989; en España, «El club de los poetas muertos»)». Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
+> **Película:** "La sociedad de los poetas muertos (Dead Poets Society, 1989; en España, 'El club de los poetas muertos')". Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos.
 
 ## Preparación
 1. Mírenla antes los dirigentes y decidan qué quieren trabajar.
@@ -165,7 +165,7 @@ La guía general de cine-debate de la publicación recuerda que la función del 
 
 ## Desarrollo
 Charlen a partir de la guía de observación y de preguntas como estas:
-- ¿Qué significa «Carpe diem»? ¿Cómo lo vivirían ustedes?
+- ¿Qué significa "Carpe diem"? ¿Cómo lo vivirían ustedes?
 - ¿Quién decide qué van a hacer con su vida?
 - ¿Qué podría haber hecho distinto cada personaje: el alumno, su padre, la escuela, Keating?
 - ¿A quién le pedirían ayuda si se sintieran sin salida?

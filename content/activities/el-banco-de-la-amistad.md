@@ -4,12 +4,12 @@ duration: "30 a 45 min"
 duration_detail: "Una vez por año para armarlo; después, un recordatorio breve en cada reunión."
 layout: "layouts/activity.njk"
 permalink: "/activities/el-banco-de-la-amistad/"
-description: "Entre todos arman un «banco de la amistad»: un lugar conocido por todos donde quien se siente solo puede sentarse, y una señal para que los demás se acerquen a preguntarle qué necesita. Para Castores y Manada."
+description: "Entre todos arman un \"banco de la amistad\": un lugar conocido por todos donde quien se siente solo puede sentarse, y una señal para que los demás se acerquen a preguntarle qué necesita. Para Castores y Manada."
 summary: "Armar un lugar para quien se siente solo y acordar cómo acompañarlo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Le banc de l'amitié» (Baladins et Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Le banc de l'amitié\" (Baladins et Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1214-banc_amitie"
-    caption: "Ficha original: «Le banc de l'amitié» – Baladins et Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le banc de l'amitié\" – Baladins et Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -118,7 +118,7 @@ rama_rovers:
 # El Banco de la Amistad
 
 ## Resumen
-Tener un «banco de la amistad» es tener un lugar elegido y conocido por todos, con dos objetivos: que el chico que se siente solo pueda hacer algo, sentándose en el banco y expresando así lo que necesita; y que, al verlo sentado, los demás reciban una señal para acercarse, hablar con él y entender qué necesita (y, ojalá, invitarlo a sumarse a un grupo o a un juego, o dejarlo solo si es lo que quiere). Es parte de la campaña de prevención del acoso de Les Scouts (Bélgica).
+Tener un "banco de la amistad" es tener un lugar elegido y conocido por todos, con dos objetivos: que el chico que se siente solo pueda hacer algo, sentándose en el banco y expresando así lo que necesita; y que, al verlo sentado, los demás reciban una señal para acercarse, hablar con él y entender qué necesita (y, ojalá, invitarlo a sumarse a un grupo o a un juego, o dejarlo solo si es lo que quiere). Es parte de la campaña de prevención del acoso de Les Scouts (Bélgica).
 
 ## Objetivos
 - Pedir algo de forma clara, concreta y realista.
@@ -143,14 +143,14 @@ Acuerden entre todos qué van a hacer cuando alguien se siente en el banco y emp
 ## Notas para el educador
 - **Una vez por año:** el momento para pensar y armar el banco se hace una sola vez por año scout. Pero en cada reunión recuerden para qué sirve y qué hacer para acompañar a un castor o a un lobato que se sienta ahí.
 - **Les Scouts recomienda** un video y un artículo sobre el banco de la amistad (en francés; ver la ficha original).
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux: «Le banc de l'amitié»
+### Baladins et Louveteaux: "Le banc de l'amitié"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1214-banc_amitie>
 
@@ -190,12 +190,12 @@ Activité
 
 Apport
 
-Instaurer le « banc de l’amitié », c’est prévoir un lieu, choisi et connu de tous, qui poursuit deux objectifs :
+Instaurer le "banc de l’amitié", c’est prévoir un lieu, choisi et connu de tous, qui poursuit deux objectifs :
 
 - permettre à l’enfant qui se sent seul d’agir en s’asseyant sur le banc et lui donner ainsi l’occasion d’exprimer ses besoins ;
 - en s’asseyant sur le banc, émettre un signal aux autres pour qu’ils s’arrêtent, communiquent avec lui pour comprendre ses besoins (et, espérons-le, pour l’inviter à rejoindre un groupe, une activité ou le laissent seul si telle est sa volonté).
 
-Aujourd’hui, nombreuses sont les écoles qui ont installé un « banc de l’amitié » en leur sein. Dès lors, il y a fort à parier que l'un ou l'autre enfant sache déjà ce que c'est et puisse l'expliquer aux autres. Invite ces baladins à partager leur expérience, tout en prévenant que le fonctionnement sera peut-être un peu différent au sein de votre ribambelle.
+Aujourd’hui, nombreuses sont les écoles qui ont installé un "banc de l’amitié" en leur sein. Dès lors, il y a fort à parier que l'un ou l'autre enfant sache déjà ce que c'est et puisse l'expliquer aux autres. Invite ces baladins à partager leur expérience, tout en prévenant que le fonctionnement sera peut-être un peu différent au sein de votre ribambelle.
 
 Mise en œuvre
 

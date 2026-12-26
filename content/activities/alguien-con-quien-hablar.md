@@ -8,7 +8,7 @@ summary: "Pensar a quién pedirle ayuda en cada situación."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Quelqu'un à qui parler» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Quelqu'un à qui parler\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/alguien-con-quien-hablar.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1239-quelqu_qui_parler"
-    caption: "Ficha original: «Quelqu'un à qui parler» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quelqu'un à qui parler\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el dossier sobre ciberacoso de Child Focus; sus anexos de situaciones y tarjetas no se reproducen."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el dossier sobre ciberacoso de Child Focus; sus anexos de situaciones y tarjetas no se reproducen."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -116,7 +116,7 @@ rama_rovers:
 # Alguien con Quien Hablar
 
 ## Resumen
-Los protagonistas descubren a quién pueden pedirle ayuda y piensan cuál es la persona «ideal» para cada situación. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar contra el acoso».
+Los protagonistas descubren a quién pueden pedirle ayuda y piensan cuál es la persona "ideal" para cada situación. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar contra el acoso".
 
 ## Objetivos
 - Pensar a quién pedirle ayuda.
@@ -139,15 +139,15 @@ Recordá que siempre hay alguien con quien hablar, y que si el primer adulto no 
 Esta actividad puede hacer aparecer situaciones dolorosas, hasta traumáticas, para algunos chicos. Si pasa, escuchalos con calma y, si hace falta, derivalos a profesionales que puedan acompañarlos. En el original, la línea gratuita belga 103 (Écoute enfants/ados); en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Tarjetas y situaciones (opción, no son las del original):** el original trae sus propios anexos. Tarjetas posibles: mamá o papá, otro familiar, un dirigente, un docente, un amigo o amiga, un compañero scout más grande, la línea de ayuda para chicos de tu país, nadie. Situaciones posibles: alguien te manda mensajes que te asustan; en el grupo de chat se burlan de un compañero; te sacaron una foto en el vestuario; un más grande te pide plata todos los días; no te dejan jugar en el recreo desde hace semanas.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Quelqu'un à qui parler»
+### Tous: "Quelqu'un à qui parler"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1239-quelqu_qui_parler>
 
@@ -188,7 +188,7 @@ Lors de cette activité, les scouts vont découvrir une série de personnes à q
 
 1. Divise ta section en sous-groupes de 6 à 8 scouts. Veille à garder les scouts du même âge ensemble. Il faut prévoir un animateur par sous-groupe pour animer les discussions et recadrer si nécessaire.
 
-2. L’animateur ou un scout lit à voix haute une situation. Ensuite, chacun se positionne à côté de la carte « personne » correspondant à la personne à qui il / elle irait parler de la situation énoncée.
+2. L’animateur ou un scout lit à voix haute une situation. Ensuite, chacun se positionne à côté de la carte "personne" correspondant à la personne à qui il / elle irait parler de la situation énoncée.
 
 3. L’animateur propose alors un temps d’échange et de discussion autour des réponses apportées.
 

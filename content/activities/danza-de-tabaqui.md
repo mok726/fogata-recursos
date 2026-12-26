@@ -158,11 +158,11 @@ Una danza teatral de la Manada con tres personajes de *El libro de la selva*: Ta
 **La danza:**
 1. La Manada se divide en dos mitades. Una mitad son los chacales (Tabaqui), con un lobato que hace de Shere Khan. La otra mitad son los Lobos, y con ellos está Mowgli.
 2. Los Lobos esperan acostados en una punta del salón (o del campo).
-3. Los chacales forman una ronda alrededor de Shere Khan, que se pavonea en el centro con todo el orgullo que puede, como desafiando a cualquiera a pelear. Gruñe: «¡Soy Shere Khan, el Rey Tigre!», y los chacales, girando a su alrededor, murmuran: «Chacal, chacal».
-4. De pronto un chacal sale de la ronda, se acerca a escondidas a Shere Khan y le hace una reverencia muy humilde. Shere Khan, solo por el gusto de abusar, le amaga una patada. El chacal la esquiva, vuelve a hacer una reverencia como diciendo «gracias» y vuelve corriendo a su lugar.
+3. Los chacales forman una ronda alrededor de Shere Khan, que se pavonea en el centro con todo el orgullo que puede, como desafiando a cualquiera a pelear. Gruñe: "¡Soy Shere Khan, el Rey Tigre!", y los chacales, girando a su alrededor, murmuran: "Chacal, chacal".
+4. De pronto un chacal sale de la ronda, se acerca a escondidas a Shere Khan y le hace una reverencia muy humilde. Shere Khan, solo por el gusto de abusar, le amaga una patada. El chacal la esquiva, vuelve a hacer una reverencia como diciendo "gracias" y vuelve corriendo a su lugar.
 5. Mientras Shere Khan lo ve, el chacal se achica todo. Pero cuando queda a sus espaldas, cambia por completo: se endereza y le hace una mueca de burla. Lo pueden repetir otros chacales.
 6. De repente se mueven los Lobos: caen sobre los chacales y cada Lobo se lleva a uno, tomándolo del brazo, a su punta del salón. Ahí se quedan todos acostados y quietos otra vez.
-7. Shere Khan, que se puso un poco nervioso con el alboroto, mira alrededor, ve que quedó solo y piensa que es todavía más grande de lo que creía. Ruge: «¡Soy Shere Khan, el Rey Tigre!», para que toda la Selva lo oiga.
+7. Shere Khan, que se puso un poco nervioso con el alboroto, mira alrededor, ve que quedó solo y piensa que es todavía más grande de lo que creía. Ruge: "¡Soy Shere Khan, el Rey Tigre!", para que toda la Selva lo oiga.
 8. Pero Mowgli siempre supo que el tigre es un abusador cobarde. Cruza muy despacio hacia él, con un brazo estirado, señalándolo con el dedo y mirándolo fijo a los ojos.
 9. Shere Khan no puede sostenerle la mirada al Hombre. Tiene miedo y, aunque sigue repitiendo que es el Rey Tigre, se va achicando hasta quedar tendido a los pies de Mowgli.
 

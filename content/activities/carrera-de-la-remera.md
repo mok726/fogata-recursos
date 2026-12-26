@@ -147,7 +147,7 @@ Una carrera por equipos en la que una remera gigante tiene que pasar de un jugad
 2. Cada equipo se pone en fila, uno al lado del otro.
 3. El primero de cada equipo se pone la remera grande.
 4. El primero y el segundo de cada equipo se ponen frente a frente y se toman de las manos.
-5. Cuando quien dirige dice «¡Ya!», el resto del equipo trabaja la remera: se la sube al primero por encima de la cabeza, se la pasa por los brazos, la cruza por las manos unidas y la baja sobre el segundo, sin que ellos dos se suelten. A esta altura la remera queda del revés.
+5. Cuando quien dirige dice "¡Ya!", el resto del equipo trabaja la remera: se la sube al primero por encima de la cabeza, se la pasa por los brazos, la cruza por las manos unidas y la baja sobre el segundo, sin que ellos dos se suelten. A esta altura la remera queda del revés.
 6. Entonces el segundo se da vuelta hacia el tercero, se toman de las manos y el equipo repite lo mismo, y así a lo largo de la fila.
 7. Gana el primer equipo que consigue ponerle la remera al último jugador.
 

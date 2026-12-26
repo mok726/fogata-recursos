@@ -78,13 +78,13 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: No tiene pulso. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": No tiene pulso. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:No_tiene_pulso"
   - title: "Ministerio de Salud de la Nación: Reanimación cardiopulmonar (RCP)"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP"
   - title: "Ministerio de Salud de la Nación: Preguntas frecuentes sobre RCP"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP/preguntas"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -166,31 +166,31 @@ Se aprende a reconocer un paro (no responde y no respira normalmente), a pedir a
 
 ## Preparación
 - Conseguí al instructor y los maniquíes (los bomberos, la Cruz Roja o el municipio suelen prestarlos).
-- Armá una lista de canciones de 100 a 120 golpes por minuto. Sirven, por ejemplo, «Stayin' Alive» o «Macarena»; buscá también alguna que el grupo conozca (hay apps de metrónomo para medir el ritmo).
+- Armá una lista de canciones de 100 a 120 golpes por minuto. Sirven, por ejemplo, "Stayin' Alive" o "Macarena"; buscá también alguna que el grupo conozca (hay apps de metrónomo para medir el ritmo).
 - Ubicá los maniquíes separados, con una colchoneta al lado de cada uno.
 
 ## Desarrollo
 1. **¿Cuándo?** El instructor muestra la secuencia con un maniquí y la repiten todos en voz alta:
-   - «¿La escena es segura?» (tránsito, cables, fuego, agua).
-   - «¿Me escuchás?», tocando los hombros y hablando fuerte.
-   - «¡Vos, llamá al 107 y traé un DEA!», señalando a alguien.
-   - «¿Respira normal?», mirando el pecho hasta 10 segundos. Si no respira o solo boquea, **es un paro: empezar RCP**.
+   - "¿La escena es segura?" (tránsito, cables, fuego, agua).
+   - "¿Me escuchás?", tocando los hombros y hablando fuerte.
+   - "¡Vos, llamá al 107 y traé un DEA!", señalando a alguien.
+   - "¿Respira normal?", mirando el pecho hasta 10 segundos. Si no respira o solo boquea, **es un paro: empezar RCP**.
 2. **Las manos.** Arrodillados al costado del pecho:
    - El talón de una mano en el **centro del pecho** (la mitad de abajo del esternón), la otra mano encima, los dedos entrelazados y levantados.
    - Brazos **rectos**, hombros justo encima de las manos.
    - Empujá con el peso del cuerpo, no con los brazos: el pecho baja unos **5 cm** (no más de 6) y tiene que **volver a subir del todo** antes de la próxima compresión.
    - Ritmo: **100 a 120 por minuto**, con la música.
 3. **Estación 1: el ritmo.** Con la canción, cada uno hace 30 compresiones mientras el grupo cuenta en voz alta. El instructor corrige la posición de manos y brazos.
-4. **Estación 2: los relevos.** Un participante comprime sin parar; a los **2 minutos** el instructor dice «¡Cambio!» y entra otro sin dejar pasar más de unos segundos. Así hasta que pasen todos. Después se habla de cómo se sentía el que comprimía al final de su turno.
-5. **Estación 3: la escena completa.** Por grupos: uno encuentra a la víctima (el maniquí) y hace la secuencia completa, otro llama al 107 (con un celular apagado, diciendo en voz alta dónde están y qué pasa) y los demás se turnan en las compresiones. El instructor marca el final («llegó la ambulancia») a los 4 o 5 minutos.
+4. **Estación 2: los relevos.** Un participante comprime sin parar; a los **2 minutos** el instructor dice "¡Cambio!" y entra otro sin dejar pasar más de unos segundos. Así hasta que pasen todos. Después se habla de cómo se sentía el que comprimía al final de su turno.
+5. **Estación 3: la escena completa.** Por grupos: uno encuentra a la víctima (el maniquí) y hace la secuencia completa, otro llama al 107 (con un celular apagado, diciendo en voz alta dónde están y qué pasa) y los demás se turnan en las compresiones. El instructor marca el final ("llegó la ambulancia") a los 4 o 5 minutos.
 6. **Para quien ya hizo un curso.** El instructor puede mostrar la RCP con respiraciones: 30 compresiones y 2 ventilaciones con una máscara de RCP, abriendo la vía aérea con la maniobra frente-mentón. Se practica solo sobre el maniquí y con máscara.
 
 ## Cierre
 - ¿Cuándo empezamos la RCP y hasta cuándo la seguimos? (Hasta que el DEA nos diga que no toquemos a la persona, llegue el personal de salud, la persona empiece a moverse, estemos demasiado cansados para seguir o corramos peligro).
-- ¿Por qué es mejor hacer compresiones «mal» que no hacer nada?
+- ¿Por qué es mejor hacer compresiones "mal" que no hacer nada?
 - ¿Cuántos cambios hicimos en 5 minutos? ¿Qué pasaría si estuviéramos solos?
 - ¿Dónde se puede hacer un curso completo de RCP cerca de casa?
-- ¿Y si hay un desfibrilador cerca? Se puede seguir con **[«El DEA Te Habla»](/activities/el-dea-te-habla/)**.
+- ¿Y si hay un desfibrilador cerca? Se puede seguir con **["El DEA Te Habla"](/activities/el-dea-te-habla/)**.
 
 ## Seguridad
 - **Nunca** se practican compresiones sobre una persona: solo sobre un maniquí o un almohadón. En una persona que no está en paro pueden lastimar.
@@ -199,9 +199,9 @@ Se aprende a reconocer un paro (no responde y no respira normalmente), a pedir a
 
 ## Notas para el educador
 - El operador del 107 puede guiar la RCP por teléfono: conviene poner el altavoz y seguir sus instrucciones.
-- **Chicos y bebés:** en chicos de 1 a 12 años las compresiones se hacen con una o dos manos y en bebés con dos pulgares o dos dedos; hay una orientación en **[«RCP en Chicos y Bebés»](/activities/rcp-en-chicos-y-bebes/)**, pero la técnica se aprende en un curso con maniquí pediátrico.
+- **Chicos y bebés:** en chicos de 1 a 12 años las compresiones se hacen con una o dos manos y en bebés con dos pulgares o dos dedos; hay una orientación en **["RCP en Chicos y Bebés"](/activities/rcp-en-chicos-y-bebes/)**, pero la técnica se aprende en un curso con maniquí pediátrico.
 - La Ley 26.835 promueve la capacitación en RCP básica de los estudiantes del secundario: es un buen argumento para pedirle una capacitación al municipio o a la escuela.
 - Repetir la práctica una vez al año: la técnica se olvida si no se entrena.
-- Si los participantes sienten miedo de «hacerlo mal», recordales que una persona en paro, sin ayuda, no tiene casi ninguna posibilidad. Cualquier compresión ayuda.
+- Si los participantes sienten miedo de "hacerlo mal", recordales que una persona en paro, sin ayuda, no tiene casi ninguna posibilidad. Cualquier compresión ayuda.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).

@@ -8,7 +8,7 @@ summary: "Juntar valores a ciegas y descubrir cómo se conectan con la Promesa y
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Impact in our Values»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Impact in our Values\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -68,7 +68,7 @@ references:
   - title: "Impact in our Values"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -157,18 +157,18 @@ Un juego a ciegas para explorar las creencias personales y su relación con los 
 - ¿Qué valor eligieron más veces? ¿Hubo alguno que nadie eligió? ¿Por qué?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - Los valores del Movimiento que nombra el original son los de la AMGS. Si tu organización los formula de otra forma, usá los de tu Promesa y tu Ley.
 - Recordá que las indicaciones falsas son parte del juego, pero sin empujones: el recolector tiene que poder moverse seguro.
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Impact in our Values» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Impact in our Values" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 4.IMPACT IN OUR VALUES 6+ Learning outcome: Explore your personal beliefs and the connection they have with our Movement’s values. Preparations: Collect 19 recyclable objects (plastic bottles, newspapers, cans, etc.) and write the following values, one on each object: Wealth, Happiness, Success, Spirituality, Citizenship, Friendship, Fame, Authenticity, Power, Influence, Integrity, Justice, Joy, Love, Recognition, Family, Truth, Wisdom, and Status. You will also need two reusable bags, two blindfolds and a piece of paper and pencil for each person in the group. Choose an outdoor space or an open area to run this activity. Step 1. The group splits into two equal teams (A and B) and forms two lines facing each other, about 10 steps apart. One person is the facilitator. Between the two lines, the facilitator randomly sets out the recyclable objects covering the space between the two teams. One person (the Collector) from each team stands at the beginning of each line, wearing a blindfold and holding a shopping bag. The facilitator signals the start, and the Collector from Team A grabs as many items as they can. Since the Collector is blindfolded, their team can give directions and guide them to the recyclable objects. However, the other team can shout wrong instructions to mislead the Collector. Each team takes turns and changes the person who is the collector. The team that collects the most recyclable objects wins! GROUP A RECYCLABLE OBJECTS GROUP B 16 Step 2. Place all the recyclable objects in a line and ask the group the following questions: • What do you think these words represent? If needed you can facilitate the discussion to understand that these are values. • Why are values important? How are values connected to what we do? • Do we need all of these in our bag, (meaning our everyday lives)? • Ask the group if they could have only three values in their bag, which ones would they choose? Ask them individually to write down their top three values. • Ask them to share their top three values and why they chose them • Ask them if they can recall their Girl Guiding and Girl Scouting Promise and Law. • Ask what values come to mind when you are thinking of the Law and Promise? • Explain that our Movement’s values are reflected in our Promise and Law: integrity, spirituality and citizenship. • Does anyone have these values or values connected to these in their top three? Step 3. Ask everyone to write their values on three separate pieces of paper and then stand in a circle. Take the recyclable objects on which the following Girl Guiding and Girl Scouting values are written: integrity, spirituality and citizenship and place them in the centre of the circle. Each person takes their three personal values they have written on the pieces of paper and places them next to one of the three Girl Guiding and Girl Scouting values which they think their values belong with. For example, if you have written as your personal value ‘friendship’, you could put it with the ‘Integrity’ value. Explain that there is no wrong answer. At the end of this activity, explain that our personal values can be connected with the Girl Guiding and Girl Scouting values in many different ways. If you need more information on WAGGGS values visit: http://bit.ly/P2LP2L and http://bit.ly/Learning2Thrive 17 TWO STARS Bringing a positive change and a meaningful impact requires help and certain abilities. This section can help to practise all the skills you need.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Impact in our Values». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Impact in our Values". London: WAGGGS.

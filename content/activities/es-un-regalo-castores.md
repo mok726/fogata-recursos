@@ -3,12 +3,12 @@ title: "Es un Regalo (Castores)"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/es-un-regalo-castores/"
-description: "Una mancha por equipos: cada dirigente atrapado cuenta una escena en la que alguien hace algo gratis por un chico. Los Castores descubren cuántos «regalos» reciben (no solo cosas, también gestos) y eligen entre todos un regalo para el mundo."
+description: "Una mancha por equipos: cada dirigente atrapado cuenta una escena en la que alguien hace algo gratis por un chico. Los Castores descubren cuántos \"regalos\" reciben (no solo cosas, también gestos) y eligen entre todos un regalo para el mundo."
 summary: "Una mancha con historias de gestos gratuitos y un regalo para el mundo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «C'est cadeau» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"C'est cadeau\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/es-un-regalo-castores.jpg"
@@ -22,7 +22,7 @@ age_group:
   - "manada"
 momento: "día"
 materials:
-  - "Cinco paquetes de regalo con una propuesta de acción cada uno (los «cinco regalos para el planeta»)"
+  - "Cinco paquetes de regalo con una propuesta de acción cada uno (los \"cinco regalos para el planeta\")"
   - "Papelitos y lápices"
 tools: []
 responsible:
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/901-est_cadeau"
-    caption: "Ficha original: «C'est cadeau» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"C'est cadeau\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,10 +117,10 @@ rama_rovers:
 # Es un Regalo (Castores)
 
 ## Resumen
-Una mancha en la que los equipos persiguen a los dirigentes. Cada dirigente atrapado cuenta una escena en la que alguien hace algo gratis por un chico de su edad. Así los Castores descubren cuántos «regalos» reciben, que no son solo cosas sino también gestos, y eligen entre todos un regalo para el mundo. Es la ficha 5 de Sens'Action, de Les Scouts (Bélgica), versión Baladins (Castores).
+Una mancha en la que los equipos persiguen a los dirigentes. Cada dirigente atrapado cuenta una escena en la que alguien hace algo gratis por un chico de su edad. Así los Castores descubren cuántos "regalos" reciben, que no son solo cosas sino también gestos, y eligen entre todos un regalo para el mundo. Es la ficha 5 de Sens'Action, de Les Scouts (Bélgica), versión Baladins (Castores).
 
 ## Objetivos
-- Darse cuenta de que recibimos muchos «regalos»: no solo cosas, también gestos.
+- Darse cuenta de que recibimos muchos "regalos": no solo cosas, también gestos.
 - Pensar gestos para hacer felices a otros y elegir juntos un regalo para el mundo.
 
 ## Desarrollo
@@ -129,19 +129,19 @@ Una mancha en la que los equipos persiguen a los dirigentes. Cada dirigente atra
    - **El postre:** los de intendencia prepararon una comida riquísima y, de postre, una ensalada de frutas hecha por ellos, pelando y cortando un montón de frutas frescas. ¡Buenísima! En realidad, podrían haberle dado una manzana a cada uno y quedarse jugando a las cartas. ¿Recibieron un premio por su trabajo? ¿Por qué creen que se tomaron el tiempo de hacer una buena ensalada de frutas?
    - **La merienda:** Gribou y Pistacho están en el recreo y Gribou saca su merienda: ¡qué suerte, tiene galletitas y una manzana! Pistacho está triste: se olvidó la suya en casa y tiene mucha hambre; le va a costar esperar hasta el mediodía. Gribou se da cuenta y le ofrece compartir sus galletitas. ¡Pistacho está re contenta! ¿Gribou recibe un premio por compartir? ¿Por qué creen que decidió compartir?
    - **El papá cansado:** Boulon y su papá están en casa a la noche. Su papá trabajó todo el día y descansa escuchando música. Boulon da vueltas, se aburre, no sabe a qué jugar… Su papá está muy cansado, pero decide ir a jugar a la pelota con él en el patio. Boulon está feliz: le encanta jugar al fútbol con su papá. ¿El papá recibió un premio por ir a jugar? ¿Por qué creen que fue?
-   - **Los cordones:** Gribou corrió mucho en el bosque y sus cordones embarrados se desataron por segunda vez. Su mamá le enseñó a atarlos, pero todavía no le sale… Va a pedirle a su dirigente, Ouistiti, que lo ayude. Al ver los cordones, Ouistiti dice riéndose: «¡Qué lindo, cordones embarrados!». Se agacha y lo ayuda a atarlos, mostrándole otra vez cómo se hace. ¿Ouistiti recibe un premio por ayudar a Gribou? ¿Por qué creen que lo ayudó?
+   - **Los cordones:** Gribou corrió mucho en el bosque y sus cordones embarrados se desataron por segunda vez. Su mamá le enseñó a atarlos, pero todavía no le sale… Va a pedirle a su dirigente, Ouistiti, que lo ayude. Al ver los cordones, Ouistiti dice riéndose: "¡Qué lindo, cordones embarrados!". Se agacha y lo ayuda a atarlos, mostrándole otra vez cómo se hace. ¿Ouistiti recibe un premio por ayudar a Gribou? ¿Por qué creen que lo ayudó?
 2. **Charla (15 min).** Al terminar, resumí con el grupo lo que escucharon y abrí la charla: hay personas que hacen cosas así, gratis, sin pedir nada a cambio, sin que les sirva para algo. Hacen esos gestos para darle una alegría a otros. Y también da alegría hacer feliz a alguien.
    - Piensen en personas que hicieron algo gratis, solo para darles una alegría. Cada uno comparte una con todos: así se arma una lista de pequeños gestos que hacen bien.
    - ¿A ustedes les pasa de hacer cosas lindas por otros?
    - Pensá en un gesto lindo que podrías hacer por un amigo de la Colonia o alguien de tu familia en estos días. Hacé un dibujo o escribí una palabra en un papelito que lo represente, y guardalo en el bolsillo o atalo a tu mochila para acordarte.
-3. **Un regalo para el mundo (15 min).** Proponé al grupo hacerle un regalo al mundo para que sea mejor. En 2015, los líderes del mundo adoptaron 17 Objetivos de Desarrollo Sostenible (ODS) para lograrlo. Las «5 P» para transformar nuestro mundo:
+3. **Un regalo para el mundo (15 min).** Proponé al grupo hacerle un regalo al mundo para que sea mejor. En 2015, los líderes del mundo adoptaron 17 Objetivos de Desarrollo Sostenible (ODS) para lograrlo. Las "5 P" para transformar nuestro mundo:
    - **Alianzas** (*partenariats*): juntarnos para actuar juntos.
    - **Paz:** vivir tranquilos, sin guerras ni conflictos.
    - **Prosperidad:** vivir bien, en armonía con la naturaleza.
    - **Planeta:** vivir respetando nuestro planeta.
    - **Personas** (*peuple*): terminar con la pobreza, asegurar respeto e igualdad para todos.
 
-   Presentá los cinco regalos que el grupo le puede hacer al planeta (en el anexo de Les Scouts, una propuesta de acción para cada «P»; para que sea más lindo, envuelvan cada frase en un paquete de regalo de verdad). El grupo elige una acción para hacer juntos con el «aplausómetro» (midiendo la fuerza de los aplausos); si no alcanza para desempatar, voten. Si las acciones solo se pueden hacer en grupos chicos, elijan varias.
+   Presentá los cinco regalos que el grupo le puede hacer al planeta (en el anexo de Les Scouts, una propuesta de acción para cada "P"; para que sea más lindo, envuelvan cada frase en un paquete de regalo de verdad). El grupo elige una acción para hacer juntos con el "aplausómetro" (midiendo la fuerza de los aplausos); si no alcanza para desempatar, voten. Si las acciones solo se pueden hacer en grupos chicos, elijan varias.
 
 ## Cierre
 Acompañá a los Castores a hacer su regalo para el mundo.
@@ -152,13 +152,13 @@ Acompañá a los Castores a hacer su regalo para el mundo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «C'est cadeau»
+### Baladins: "C'est cadeau"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/901-est_cadeau>
 
-Aider les participants à constater qu’ils reçoivent bon nombre de « cadeaux » (pas seulement des choses, mais aussi des gestes) à partir d’un jeu de poursuite des animateurs.
+Aider les participants à constater qu’ils reçoivent bon nombre de "cadeaux" (pas seulement des choses, mais aussi des gestes) à partir d’un jeu de poursuite des animateurs.
 
 - Étape 1 : Touche-touche (30 min)
 
@@ -170,7 +170,7 @@ Exemples d’histoire à raconter/jouer :
 - Les intendants ont préparé un délicieux repas. Et comme dessert, il y avait de la salade de fruits qu’ils ont faite eux-mêmes, en épluchant et coupant plein de fruits frais. Absolument délicieux ! En fait, ils auraient très bien pu donner une pomme à chacun. Ils auraient pu alors jouer aux cartes au lieu de préparer ce dessert. Ont-ils reçu une récompense pour leur travail ? Selon vous, pourquoi ont-ils pris le temps de réaliser une bonne salade de fruits ?
 - Gribou et Pistache sont dans la cour de récréation à l’école et Gribou sort sa collation. La chance, il a des biscuits et une pomme. Pistache est triste, elle a oublié la sienne à sa maison. Elle a pourtant très faim, ce sera difficile pour elle d’attendre le midi. Gribou qui remarque que son amie n’a rien à manger, lui propose de partager ses biscuits. Pistache est super heureuse ! Gribou reçoit-il une récompense d’avoir partagé sa collation ? Selon vous, pourquoi Gribou a-t-il décidé de partager sa collation avec Pistache ?
 - Boulon et son papa sont à leur maison le soir. Son papa a travaillé toute la journée et se repose dans le salon en écoutant de la musique. Boulon tourne en rond, il s’ennuie. Il ne sait pas à quoi jouer… Son papa est très fatigué mais il décide d’aller jouer au foot avec Boulon dans le jardin. Boulon est super content, il adore jouer au foot avec son papa. Le papa de Boulon a-t-il reçu une récompense pour être allé jouer au foot avec Boulon ? Selon vous, pourquoi est-il allé jouer avec Boulon ?
-- Gribou est embêté. Il a beaucoup couru dans les bois et ses lacets tout boueux se sont défaits pour la deuxième fois. Sa maman lui a appris à faire ses lacets mais il n’y arrive pas encore… Il va demander à son animatrice, Ouistiti, si elle veut bien l’aider à refaire ses lacets. Ouistiti en voyant les lacets de Gribou s’exclame en riant : « Chouette, des lacets tout boueux ! ». Elle s’accroupit alors et aida Gribou à refaire ses lacets en lui montrant à nouveau comment les faire. Ouistiti reçoit-elle une récompense pour avoir aidé Gribou ? Selon vous, pourquoi Ouistiti a-t-elle aidé Gribou à refaire ses lacets ?
+- Gribou est embêté. Il a beaucoup couru dans les bois et ses lacets tout boueux se sont défaits pour la deuxième fois. Sa maman lui a appris à faire ses lacets mais il n’y arrive pas encore… Il va demander à son animatrice, Ouistiti, si elle veut bien l’aider à refaire ses lacets. Ouistiti en voyant les lacets de Gribou s’exclame en riant : "Chouette, des lacets tout boueux !". Elle s’accroupit alors et aida Gribou à refaire ses lacets en lui montrant à nouveau comment les faire. Ouistiti reçoit-elle une récompense pour avoir aidé Gribou ? Selon vous, pourquoi Ouistiti a-t-elle aidé Gribou à refaire ses lacets ?
 
 Après l’histoire racontée, les enfants répondent aux deux questions posées. Ils réfléchissent ainsi à la raison pour laquelle la personne a réalisé ce geste.
 
@@ -225,7 +225,7 @@ Tu trouveras, sur le site des scouts, des ressources, des exemples de mise en œ
 - Des morceaux de papier
 
 - But :
-- Aider les participants à constater qu’ils reçoivent bon nombre de « cadeaux » (pas seulement des choses, mais aussi des gestes) à partir d’un jeu de poursuite des animateurs.
+- Aider les participants à constater qu’ils reçoivent bon nombre de "cadeaux" (pas seulement des choses, mais aussi des gestes) à partir d’un jeu de poursuite des animateurs.
 - Pièces jointes:
 - 20200623_sensaction_Baladins_fiche_5_annexe_1.pdf
 - Créée le : 09/06/2020

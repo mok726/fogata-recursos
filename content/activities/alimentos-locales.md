@@ -169,7 +169,7 @@ Investigá qué tipo de cultivos se producen en tu país, cómo el clima de tu p
 1. Visitá tu biblioteca local o buscá en línea información sobre cultivos de tu país.
 2. Investigá cómo el clima de tu país afecta a los cultivos.
 3. Si es posible, habla con agricultores locales para obtener información.
-4. Si el clima de tu país no es apto para producir cultivos, investiga de dónde vienen tus alimentos.
+4. Si el clima de tu país no es apto para producir cultivos, investigá de dónde vienen tus alimentos.
 5. Prepará un informe incluyendo fotos o dibujos.
 
 ## Cierre

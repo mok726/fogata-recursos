@@ -4,12 +4,12 @@ duration: "60 minutos"
 duration_detail: "10 minutos de primeras hipótesis, 15 para ordenar las pistas, 20 de puesta en común y 5 para escribir la respuesta. La guía la calcula en 50 minutos, pero sus tiempos suman 50 a 60."
 layout: "layouts/activity.njk"
 permalink: "/activities/el-misterio-de-la-deuda-externa/"
-description: "En grupos de detectives, los chicos tienen que resolver un enigma: «¿Por qué Malaika no va a la escuela?». Primero arriesgan hipótesis y después abren un sobre con 17 pistas que, bien ordenadas, cuentan cómo la deuda externa de Zambia llegó hasta su aula."
+description: "En grupos de detectives, los chicos tienen que resolver un enigma: \"¿Por qué Malaika no va a la escuela?\". Primero arriesgan hipótesis y después abren un sobre con 17 pistas que, bien ordenadas, cuentan cómo la deuda externa de Zambia llegó hasta su aula."
 summary: "Resolver con pistas por qué una chica de Zambia no va a la escuela y descubrir el peso de la deuda externa."
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 28-29 y 57-61"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 28-29 y 57-61"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -26,7 +26,7 @@ age_group:
 - "rovers"
 momento: "día o noche"
 materials:
-- "Un sobre por grupo con la pregunta «¿Por qué Malaika no va a la escuela?» escrita afuera"
+- "Un sobre por grupo con la pregunta \"¿Por qué Malaika no va a la escuela?\" escrita afuera"
 - "Las 17 tarjetas de pistas recortadas dentro de cada sobre"
 - "Una copia por grupo de la información sobre Zambia"
 - "Pizarrón o afiche"
@@ -64,7 +64,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -73,7 +73,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -126,7 +126,7 @@ rama_rovers:
 # El Misterio de la Deuda Externa
 
 ## Resumen
-Los grupos se convierten en detectives y tienen que resolver un enigma: «¿Por qué Malaika no va a la escuela?». Primero arriesgan una respuesta solo con información general sobre Zambia, su país. Después abren un sobre con pistas y las ordenan hasta armar una cadena lógica que va desde los préstamos de los años setenta hasta la escuela cerrada del pueblo de Malaika.
+Los grupos se convierten en detectives y tienen que resolver un enigma: "¿Por qué Malaika no va a la escuela?". Primero arriesgan una respuesta solo con información general sobre Zambia, su país. Después abren un sobre con pistas y las ordenan hasta armar una cadena lógica que va desde los préstamos de los años setenta hasta la escuela cerrada del pueblo de Malaika.
 
 ## Objetivos
 - Conocer los orígenes y las consecuencias de la deuda externa para la población de los países del Sur.
@@ -134,7 +134,7 @@ Los grupos se convierten en detectives y tienen que resolver un enigma: «¿Por 
 
 ## Preparación
 1. Imprimí y recortá las tarjetas de pistas (abajo). Mezclalas y poné un juego completo dentro de cada sobre.
-2. Escribí afuera de cada sobre: «¿Por qué Malaika no va a la escuela?».
+2. Escribí afuera de cada sobre: "¿Por qué Malaika no va a la escuela?".
 3. Prepará una copia por grupo de la información sobre Zambia.
 
 **Información sobre Zambia (datos de la fuente, 2007)**
@@ -146,7 +146,7 @@ La República de Zambia está en el centro-sur de África. En 2007 tenía 11,5 m
 **Tarjetas de pistas**
 
 1. Los bienes se encarecieron en Zambia al mismo ritmo en que disminuían los cultivos de alimentos para el mercado local. La mayor parte de las tierras cultivables se usan para cultivos comerciales que se exportan a otros países.
-2. Cuando el Fondo Monetario Internacional (FMI) le presta dinero a un país, le impone condiciones de préstamo muy estrictas llamadas «políticas de ajuste estructural».
+2. Cuando el Fondo Monetario Internacional (FMI) le presta dinero a un país, le impone condiciones de préstamo muy estrictas llamadas "políticas de ajuste estructural".
 3. Solita es maestra. No cobra su sueldo desde hace 9 meses. Ella sigue enseñando en la escuela, pero muchos de sus colegas hace tiempo que dejaron de trabajar.
 4. Para 1990, Zambia ya había pagado más dinero del que le había pedido prestado al banco.
 5. Las políticas de ajuste estructural obligan a los países a recortar el gasto social y a conseguir divisas aumentando las exportaciones, en general de cultivos.
@@ -169,16 +169,16 @@ La República de Zambia está en el centro-sur de África. En 2007 tenía 11,5 m
 3. **Puesta en común (20 min).** Elegí primero un grupo que haya llegado a conclusiones razonadas pero incompletas, y pedí al resto que sume las suyas. Analicen cómo cambiaron sus razonamientos antes y después de abrir el sobre.
 
 ## Cierre
-Cada uno (o cada grupo) escribe una respuesta completa a la pregunta clave: «¿Por qué Malaika ya no va a la escuela?» (5 min).
+Cada uno (o cada grupo) escribe una respuesta completa a la pregunta clave: "¿Por qué Malaika ya no va a la escuela?" (5 min).
 
 ## Notas para el educador
 - Los datos de Zambia son los de la guía (2007). Si querés actualizarlos, buscá el último Informe de Desarrollo Humano del PNUD; la historia de las pistas sigue sirviendo igual.
-- La actividad usa el método del «misterio»: muchas tarjetas sueltas, algunas importantes y otras de contexto, que solo tienen sentido cuando se las relaciona. No hay un único orden correcto.
+- La actividad usa el método del "misterio": muchas tarjetas sueltas, algunas importantes y otras de contexto, que solo tienen sentido cuando se las relaciona. No hay un único orden correcto.
 - Para grupos de Argentina puede ser interesante relacionarlo con la historia de la deuda externa argentina, siempre desde los datos y sin bajar línea partidaria.
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 28-29 y Anexo I, pp. 57-61):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 28-29 y Anexo I, pp. 57-61):**
 
 **Actividad 5. El misterio de la deuda externa**
 
@@ -210,7 +210,7 @@ El gasto público en salud representa el 3,4% del PIB y el gasto en educación e
 
 *Informe de Desarrollo Humano del Programa de las Naciones Unidas para el Desarrollo (PNUD), 2007/2008*
 
-**Anexo I. Tarjetas «El misterio de la deuda externa»** (PUEDES RECORTAR LAS TARJETAS)
+**Anexo I. Tarjetas "El misterio de la deuda externa"** (PUEDES RECORTAR LAS TARJETAS)
 
 1. Los bienes se han encarecido en Zambia al ritmo que decrecían los cultivos de alimentos destinados al mercado local. La mayor parte de los suelos cultivables son utilizados para cultivos comerciales destinados a la exportación a otros países.
 2. Cuando el Fondo Monetario Internacional (FMI) presta dinero a los países, les impone unas estrictas condiciones de préstamo llamadas políticas de ajuste estructural.
@@ -231,4 +231,4 @@ El gasto público en salud representa el 3,4% del PIB y el gasto en educación e
 17. La escuela del pueblo de Malaika ha cerrado y el colegio más cercano está ahora, a 2 horas de camino a pie.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

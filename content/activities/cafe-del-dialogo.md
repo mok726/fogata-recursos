@@ -189,7 +189,7 @@ Trabaja los requisitos **Escuchar**, **Reconocer** y **Responder** del desafío 
 8. Si hay dos o más grupos, repetí todo con cada uno.
 
 ## Cierre
-- Pregunta central: «¿Cómo te sentiste con este diálogo?». Invitá a cada uno a hablar y usá otras preguntas para profundizar.
+- Pregunta central: "¿Cómo te sentiste con este diálogo?". Invitá a cada uno a hablar y usá otras preguntas para profundizar.
 
 ## Notas para el educador
 - **Grupos de más de 10:** hacé el café en el centro del lugar y que el resto observe en silencio desde afuera. Al terminar el tiempo, pasan otros a las sillas y se cambia el tema.

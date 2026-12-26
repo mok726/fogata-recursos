@@ -3,14 +3,14 @@ title: "Sketch Migrante"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/sketch-migrante/"
-description: "Dos grupos preparan un sketch: en uno, un grupo de «extranjeros» se encuentra con personas xenófobas; en el otro, con personas xenófilas; después cada uno cuenta cómo se sintió en su papel y entre todos sacan conclusiones."
+description: "Dos grupos preparan un sketch: en uno, un grupo de \"extranjeros\" se encuentra con personas xenófobas; en el otro, con personas xenófilas; después cada uno cuenta cómo se sintió en su papel y entre todos sacan conclusiones."
 summary: "Dos sketches sobre xenofobia y xenofilia y una charla sobre cómo se sintieron."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Sketch migrante»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Sketch migrante\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -121,35 +121,35 @@ rama_rovers:
 # Sketch Migrante
 
 ## Resumen
-Ponerse en el lugar del otro está en la Ley Scout: ¿qué mejor que vivir la experiencia? Dos grupos preparan un sketch: en los dos hay un grupo de «extranjeros», pero en uno se encuentran con personas xenófobas y en el otro, con personas xenófilas. Después, cada uno cuenta cómo se sintió.
+Ponerse en el lugar del otro está en la Ley Scout: ¿qué mejor que vivir la experiencia? Dos grupos preparan un sketch: en los dos hay un grupo de "extranjeros", pero en uno se encuentran con personas xenófobas y en el otro, con personas xenófilas. Después, cada uno cuenta cómo se sintió.
 
 ## Objetivos
 - Entender, desde la emoción, el lugar de las personas extranjeras frente a la xenofobia y la xenofilia.
 - Ver las consecuencias de cada actitud.
 
 ## Desarrollo
-1. Dividan al grupo en dos. Uno prepara un sketch sobre xenofobia y el otro, sobre xenofilia. En cada uno hay «extranjeros» y «locales» xenófobos o xenófilos.
+1. Dividan al grupo en dos. Uno prepara un sketch sobre xenofobia y el otro, sobre xenofilia. En cada uno hay "extranjeros" y "locales" xenófobos o xenófilos.
 2. Representen los sketches.
-3. Después, charlen con estas preguntas: ¿cómo se sintieron los «extranjeros» en cada caso?, ¿cómo se sintieron los «xenófobos» y los «xenófilos»?, ¿qué consecuencias tendrá cada actitud para los dos grupos?, ¿cómo afecta su calidad de vida?, ¿cómo lo podemos mejorar siendo scouts y guías?
+3. Después, charlen con estas preguntas: ¿cómo se sintieron los "extranjeros" en cada caso?, ¿cómo se sintieron los "xenófobos" y los "xenófilos"?, ¿qué consecuencias tendrá cada actitud para los dos grupos?, ¿cómo afecta su calidad de vida?, ¿cómo lo podemos mejorar siendo scouts y guías?
 
 ## Cierre
 Entre todos, armen una conclusión con lo aprendido y los puntos de vista que aparecieron.
 
 ## Notas para el educador
-- Al terminar, «salgan del personaje» explícitamente (sacarse el elemento de vestuario, cambiar de lugar): quien hizo de xenófobo no tiene que cargar con el papel.
-- Si en la Comunidad hay chicos migrantes, no les asignes por defecto el papel de «extranjeros»: que los papeles se sorteen o se elijan.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Xenofobia y xenofilia», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Al terminar, "salgan del personaje" explícitamente (sacarse el elemento de vestuario, cambiar de lugar): quien hizo de xenófobo no tiene que cargar con el papel.
+- Si en la Comunidad hay chicos migrantes, no les asignes por defecto el papel de "extranjeros": que los papeles se sorteen o se elijan.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Xenofobia y xenofilia", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Sketch migrante». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Sketch migrante". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Sketch migrante» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Sketch migrante" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 SKETCH MIGRANTE
 

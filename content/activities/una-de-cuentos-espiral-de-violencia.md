@@ -83,7 +83,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente la Asociación educativa PETRA (A. Delgado, Y. Pesquero, J. Gómez). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente la Asociación educativa PETRA (A. Delgado, Y. Pesquero, J. Gómez). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso a la Asociación educativa PETRA (Asociación Pro Derechos Humanos de España)."
   status: "permiso-pendiente"
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -165,7 +165,7 @@ Contalo con tus palabras a partir de este resumen.
 3. Pongan en común y busquen acuerdos.
 4. Busquen paralelos de hoy: conflictos del grupo, de la sociedad, entre países, la carrera armamentista.
 
-> **Nota para el educador:** funciona mejor si el clan ya trabajó algo de noviolencia. No seas dogmático: si no hay acuerdo, no lo hay. Como dijo Gandhi: «ojo por ojo, y el mundo acabará ciego».
+> **Nota para el educador:** funciona mejor si el clan ya trabajó algo de noviolencia. No seas dogmático: si no hay acuerdo, no lo hay. Como dijo Gandhi: "ojo por ojo, y el mundo acabará ciego".
 
 ## Cierre
 ¿Nos sirven estos conceptos para lo que pasa en la comunidad, en casa, en la escuela? ¿Y en los conflictos entre países?

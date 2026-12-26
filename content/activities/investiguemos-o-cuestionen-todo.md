@@ -131,7 +131,7 @@ rama_rovers: []
 # Investiguemos o Cuestionen Todo
 
 ## Resumen
-Cuarta etapa (turquesa) del parche *Girl Powered Nutrition*. En el mercado, una amiga les dice a los cuatro chicos que los huevos «hacen mal y traen mala suerte»; su profesora les enseña a verificar la información y a leer los envases. Después se elige una actividad: **investiguemos** (un cartel en 3D con envases reales que distingue publicidad de información confiable) o **cuestionen todo** (rehacer publicidades engañosas como anuncios de televisión que digan solo la verdad).
+Cuarta etapa (turquesa) del parche *Girl Powered Nutrition*. En el mercado, una amiga les dice a los cuatro chicos que los huevos "hacen mal y traen mala suerte"; su profesora les enseña a verificar la información y a leer los envases. Después se elige una actividad: **investiguemos** (un cartel en 3D con envases reales que distingue publicidad de información confiable) o **cuestionen todo** (rehacer publicidades engañosas como anuncios de televisión que digan solo la verdad).
 
 ## Objetivos
 Mensajes clave:
@@ -147,7 +147,7 @@ Mensajes clave:
 3. Elegí la actividad principal:
    - **Investiguemos** (mejor para grupos que conocen los alimentos procesados): juntá envases vacíos de procesados, lapiceras, cinta y papel.
    - **Cuestionen todo** (mejor para grupos acostumbrados a ver publicidad de alimentos): copiá y recortá las publicidades de ejemplo (abajo).
-4. ¡Si pueden, usen alimentos! Hagan una «prueba a ciegas» de distintas marcas del mismo alimento: ¿qué alimento va con qué envase?
+4. ¡Si pueden, usen alimentos! Hagan una "prueba a ciegas" de distintas marcas del mismo alimento: ¿qué alimento va con qué envase?
 
 ## Desarrollo
 ### Calentamiento (5 min)
@@ -174,12 +174,12 @@ Un juego de movimiento corto.
 4. En grupos chicos, cada uno con una publicidad, representan un anuncio de televisión confiable basado en ella. ¡Solo puede tener datos ciertos!
 
 **Las publicidades y lo que no es cierto:**
-- *«LA LECHE CHOCOLATADA TE DA HUESOS FUERTES. Está comprobado que nuestra leche saborizada fortalece los huesos de los chicos para un futuro mejor.»* La leche da calcio, que forma huesos fuertes, pero la chocolatada también tiene mucha azúcar. Mejor tomar leche sin saborizar. Cuidado con palabras como «comprobado»: preguntemos «¿comprobado por quién y cómo?».
-- *«¡POR FIN, PAPAS FRITAS SANAS: SABOR ENSALADA! Comé todas las que quieras sin culpa: sabor ensalada quiere decir que es sano.»* Aunque el sabor suene sano, ¡siguen siendo papas fritas! Es una herramienta de marketing para que algo parezca más sano de lo que es. Tienen mucha sal y grasas no saludables: para comer poco y de vez en cuando.
-- *«ESTE SUPERALIMENTO TE HACE BAJAR DE PESO RÁPIDO. Hacé clic para saber cómo, comiéndolo todos los días.»* ¡Ningún alimento solo resuelve todos nuestros problemas! Hay que comer variado, de todos los grupos, en las cantidades adecuadas, y hacer ejercicio seguido. Cuidado con los «superalimentos»: ¿qué quiere decir y quién lo probó?
-- *«YOGURES SIN GRASA, IDEALES PARA LA VIANDA. ¿No sabés qué ponerles a tus hijos? Probá nuestros yogures de fruta sanos, sin grasa y extra dulces.»* Cuidado con «sin grasa»: muchas veces les agregan otras cosas para que tengan gusto, como azúcar o aditivos. El azúcar es para muy de vez en cuando y da caries.
+- *"LA LECHE CHOCOLATADA TE DA HUESOS FUERTES. Está comprobado que nuestra leche saborizada fortalece los huesos de los chicos para un futuro mejor."* La leche da calcio, que forma huesos fuertes, pero la chocolatada también tiene mucha azúcar. Mejor tomar leche sin saborizar. Cuidado con palabras como "comprobado": preguntemos "¿comprobado por quién y cómo?".
+- *"¡POR FIN, PAPAS FRITAS SANAS: SABOR ENSALADA! Comé todas las que quieras sin culpa: sabor ensalada quiere decir que es sano."* Aunque el sabor suene sano, ¡siguen siendo papas fritas! Es una herramienta de marketing para que algo parezca más sano de lo que es. Tienen mucha sal y grasas no saludables: para comer poco y de vez en cuando.
+- *"ESTE SUPERALIMENTO TE HACE BAJAR DE PESO RÁPIDO. Hacé clic para saber cómo, comiéndolo todos los días."* ¡Ningún alimento solo resuelve todos nuestros problemas! Hay que comer variado, de todos los grupos, en las cantidades adecuadas, y hacer ejercicio seguido. Cuidado con los "superalimentos": ¿qué quiere decir y quién lo probó?
+- *"YOGURES SIN GRASA, IDEALES PARA LA VIANDA. ¿No sabés qué ponerles a tus hijos? Probá nuestros yogures de fruta sanos, sin grasa y extra dulces."* Cuidado con "sin grasa": muchas veces les agregan otras cosas para que tengan gusto, como azúcar o aditivos. El azúcar es para muy de vez en cuando y da caries.
 
-Ejemplo de anuncio confiable: «La leche (no la chocolatada) te da huesos fuertes. ¡Tomar leche en lugar de bebidas azucaradas fortalece tus huesos y cuida tus dientes!».
+Ejemplo de anuncio confiable: "La leche (no la chocolatada) te da huesos fuertes. ¡Tomar leche en lugar de bebidas azucaradas fortalece tus huesos y cuida tus dientes!".
 
 ### Recurso: Guion del Concurso de Talentos, episodio 4
 *Escenario: la sala de ensayo y después el mercado. Seis personajes: los cuatro adolescentes, la profesora de baile y una amiga de Ummy. La profesora está adelante; los chicos, en fila detrás, siguen una coreografía.*
@@ -224,7 +224,7 @@ Ejemplo de anuncio confiable: «La leche (no la chocolatada) te da huesos fuerte
 
 **ZAROOK:** También pensé en los envases. Muchas veces no miro bien las cosas antes de comprarlas; tengo que tener más cuidado.
 
-**PROFESORA:** Sí, es importante saber «leer» los envases. Están hechos para proteger la comida que tienen adentro, para darnos información, pero también para vendernos el producto. En una caja de cereales, por ejemplo, la información nutricional suele estar escondida abajo. Y cuidado con el «tamaño de la porción»: la porción que imagina el fabricante puede ser mucho más chica que lo que solemos comer.
+**PROFESORA:** Sí, es importante saber "leer" los envases. Están hechos para proteger la comida que tienen adentro, para darnos información, pero también para vendernos el producto. En una caja de cereales, por ejemplo, la información nutricional suele estar escondida abajo. Y cuidado con el "tamaño de la porción": la porción que imagina el fabricante puede ser mucho más chica que lo que solemos comer.
 
 **ROJO:** ¡Cuando lleguemos a casa tenemos que revisar lo que hay en la alacena! Gracias.
 
@@ -240,24 +240,24 @@ Ejemplo de anuncio confiable: «La leche (no la chocolatada) te da huesos fuerte
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
-- La publicidad de «bajar de peso rápido» puede tocar temas sensibles: no hables de pesos ni de cuerpos del grupo.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- La publicidad de "bajar de peso rápido" puede tocar temas sensibles: no hables de pesos ni de cuerpos del grupo.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con «EXCESO EN AZÚCARES», «EXCESO EN SODIO», «EXCESO EN GRASAS», etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
+- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con "EXCESO EN AZÚCARES", "EXCESO EN SODIO", "EXCESO EN GRASAS", etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
 - **Si no se pueden reunir:** que lean el guion y armen una etiqueta nutricional para una fruta o verdura que elijan, y se la muestren a su familia.
 - **Si tienen tecnología:** miren un video sobre cuánta azúcar consumimos y hagan una lista de bebidas sanas para elegir en lugar de gaseosas.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades turquesa: Investiguemos / Cuestionen todo».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad "Actividades turquesa: Investiguemos / Cuestionen todo".

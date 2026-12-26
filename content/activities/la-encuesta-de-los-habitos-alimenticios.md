@@ -180,7 +180,7 @@ Realizá una encuesta sobre hábitos alimenticios en tu comunidad y analizá los
 ## Cierre
 - ¿Tu comunidad sigue una dieta equilibrada?
 - ¿Qué cambios harías?
-- ¿Qué compromiso adquieres para promover mejores hábitos alimenticios?
+- ¿Qué compromiso asumís para promover mejores hábitos alimenticios?
 
 ---
 ## Texto original completo de la actividad

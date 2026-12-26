@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -195,7 +195,7 @@ Otro tipo de cocina solar casera, hecha con materiales sencillos. Son cuatro pan
 
 > **Nota de seguridad:** el taladro lo usa una persona adulta o alguien con experiencia, con supervisión adulta. El aluminio refleja mucha luz: usen anteojos de sol y no miren directo al reflejo. La olla y lo que está en el centro se calientan mucho: usen guantes o agarraderas.
 
-> **Nota para el educador:** la olla oscura y la bolsa de horno no figuran en el manual de construcción. Son el uso habitual de este tipo de cocina de paneles para que el calor no se escape. Para cocinar, combiná esta ficha con «Una Comida Solar».
+> **Nota para el educador:** la olla oscura y la bolsa de horno no figuran en el manual de construcción. Son el uso habitual de este tipo de cocina de paneles para que el calor no se escape. Para cocinar, combiná esta ficha con "Una Comida Solar".
 
 ## Texto original completo de la actividad
 

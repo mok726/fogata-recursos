@@ -4,7 +4,7 @@ title: "La Caza del León"
 duration: "60-90 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-caza-del-leon/"
-description: "Gran juego de rastreo de Baden-Powell: el «león» deja un rastro de granos y la patrulla lo sigue armada con pelotas de tenis."
+description: "Gran juego de rastreo de Baden-Powell: el \"león\" deja un rastro de granos y la patrulla lo sigue armada con pelotas de tenis."
 summary: "Seguir el rastro del león y enfrentarlo con pelotas de tenis."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -145,10 +145,10 @@ rama_rovers:
 # La Caza del León
 
 ## Resumen
-Un juego de rastreo: un jugador hace de león y deja un rastro, y la patrulla lo sigue para «cazarlo» con pelotas de tenis.
+Un juego de rastreo: un jugador hace de león y deja un rastro, y la patrulla lo sigue para "cazarlo" con pelotas de tenis.
 
 ## Desarrollo
-1. **El león:** es un jugador que sale con «hierros de rastreo» en los pies. Son unas suelas que se atan debajo del calzado y dejan en el suelo una huella fácil de reconocer (se pueden improvisar con un dibujo de goma o cartón duro atado a la suela). Lleva también un bolsillo lleno de granos de maíz o arvejas secas y seis pelotas de tenis.
+1. **El león:** es un jugador que sale con "hierros de rastreo" en los pies. Son unas suelas que se atan debajo del calzado y dejan en el suelo una huella fácil de reconocer (se pueden improvisar con un dibujo de goma o cartón duro atado a la suela). Lleva también un bolsillo lleno de granos de maíz o arvejas secas y seis pelotas de tenis.
 2. El león sale con media hora de ventaja. Puede esconderse, arrastrarse o correr, como quiera.
 3. Donde el suelo es duro o tiene mucho pasto y la huella no se marca, el león tiene que dejar caer unos granos cada pocos metros, para que el rastro se pueda seguir.
 4. Después sale la patrulla de cazadores siguiendo el rastro. Cada cazador lleva una sola pelota de tenis.

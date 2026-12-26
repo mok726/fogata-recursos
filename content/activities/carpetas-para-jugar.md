@@ -9,9 +9,9 @@ summary: "Carpetas de juegos y cuentos hechas a mano para un centro infantil."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Carpetas para jugar», área Sociabilidad, p. 171. Idea original: Alejandro Valverde, Equipo REME Perú, y Patricia Cardemil, Equipo REME Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Carpetas para jugar\", área Sociabilidad, p. 171. Idea original: Alejandro Valverde, Equipo REME Perú, y Patricia Cardemil, Equipo REME Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "juegos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -125,7 +125,7 @@ rama_rovers:
 # Carpetas para Jugar
 
 ## Resumen
-Los miembros de la Comunidad juntan y crean material didáctico y de juego para chicos de pocos recursos, y arman a mano un set de «carpetas para jugar» que entregan a una institución contactada antes.
+Los miembros de la Comunidad juntan y crean material didáctico y de juego para chicos de pocos recursos, y arman a mano un set de "carpetas para jugar" que entregan a una institución contactada antes.
 
 ## Objetivos
 - Desarrollar el ingenio y las habilidades manuales.
@@ -156,11 +156,11 @@ Evalúen el interés por la acción social, la comprensión de la realidad de es
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Carpetas para jugar». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Carpetas para jugar". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Carpetas para jugar» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Carpetas para jugar" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CARPETAS PARA JUGAR**
 

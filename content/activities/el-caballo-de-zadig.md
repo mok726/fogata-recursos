@@ -152,18 +152,18 @@ rama_rovers:
 # Lectura de Huellas
 
 ## Resumen
-Un relato del *Wolf Cub's Handbook* para contarles a los lobatos y mostrarles cómo un buen observador «lee» las señales que encuentra. Se puede leer en voz alta y después charlar sobre cada deducción.
+Un relato del *Wolf Cub's Handbook* para contarles a los lobatos y mostrarles cómo un buen observador "lee" las señales que encuentra. Se puede leer en voz alta y después charlar sobre cada deducción.
 
 ## Preparación
 1. Prepará un recorrido con pistas que describan a un "personaje" que pasó: por ejemplo, huellas de un pie más largo que el otro, lana de un color en una rama a cierta altura, migas de galletita, un papel de un caramelo determinado.
 
 ## Desarrollo
-**La historia.** Zadig era un gran rastreador de Persia. Un día se escapó uno de los mejores caballos del Rey. Unos sirvientes del Rey se encontraron con Zadig en el bosque y le preguntaron si lo había visto. Zadig contestó: «¿Hablan de un caballo gris de buena raza, de un metro y medio de alzada, con una cola de un metro de largo, con un freno con adornos de oro, herraduras de plata y que renguea de la pata delantera derecha?». «¡Sí! ¿Dónde está?» «No sé. No lo vi.» Entonces lo arrestaron, porque pensaron que lo había robado. Poco después apareció el caballo, y le preguntaron a Zadig cómo sabía tanto. Él explicó:
+**La historia.** Zadig era un gran rastreador de Persia. Un día se escapó uno de los mejores caballos del Rey. Unos sirvientes del Rey se encontraron con Zadig en el bosque y le preguntaron si lo había visto. Zadig contestó: "¿Hablan de un caballo gris de buena raza, de un metro y medio de alzada, con una cola de un metro de largo, con un freno con adornos de oro, herraduras de plata y que renguea de la pata delantera derecha?". "¡Sí! ¿Dónde está?" "No sé. No lo vi." Entonces lo arrestaron, porque pensaron que lo había robado. Poco después apareció el caballo, y le preguntaron a Zadig cómo sabía tanto. Él explicó:
 
 1. **Que iba al trote y rengo:** vio las huellas en un sendero. La pata delantera derecha daba pasos más cortos que la izquierda.
 2. **Que era de buena raza:** las marcas de los cascos eran chicas, como las de un caballo fino y valioso.
 3. **El largo de la cola:** los arbustos de los dos lados del sendero tenían polvo, pero acá y allá la cola lo había barrido al moverse de lado a lado. El sendero tenía unos 2 metros de ancho, así que la cola medía un metro.
-4. **El color y la altura:** una rama cruzaba el sendero a metro y medio del suelo, y el caballo la había rozado con el lomo y había dejado pegados unos pelos grises. (La «alzada» es la altura de un caballo medida hasta la cruz, la parte alta del lomo.)
+4. **El color y la altura:** una rama cruzaba el sendero a metro y medio del suelo, y el caballo la había rozado con el lomo y había dejado pegados unos pelos grises. (La "alzada" es la altura de un caballo medida hasta la cruz, la parte alta del lomo.)
 5. **Las herraduras de plata:** al trotar, el caballo había pateado una piedra y había dejado una astillita de plata de la herradura.
 6. **El freno con adornos de oro:** en un lugar se había parado a comer pasto al lado de una piedra y había dejado en ella unos puntitos de oro, a la altura de la boca.
 

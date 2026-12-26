@@ -9,7 +9,7 @@ summary: "Ponerle nombre a lo que sentimos frente al cambio climático y convert
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Un mapa de sentimientos» (Para niñas de 7 a 10 años); «Reportera de la comunidad» (Para niñas de 11 a 15 años); «Río de la ambición» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Un mapa de sentimientos\" (Para niñas de 7 a 10 años); \"Reportera de la comunidad\" (Para niñas de 11 a 15 años); \"Río de la ambición\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -98,7 +98,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -156,7 +156,7 @@ rama_rovers:
 # De la Preocupación a la Acción
 
 ## Resumen
-Aprender sobre el cambio climático puede dar miedo, bronca, tristeza o impotencia. Es normal, y tiene nombre: **ecoansiedad**. Compartir lo que sentimos nos ayuda a entendernos, a ordenar la cabeza y a que los demás sepan cómo acompañarnos. Y esas emociones pueden convertirse en el motor para actuar. Esta actividad abre la etapa «Prepárate para actuar».
+Aprender sobre el cambio climático puede dar miedo, bronca, tristeza o impotencia. Es normal, y tiene nombre: **ecoansiedad**. Compartir lo que sentimos nos ayuda a entendernos, a ordenar la cabeza y a que los demás sepan cómo acompañarnos. Y esas emociones pueden convertirse en el motor para actuar. Esta actividad abre la etapa "Prepárate para actuar".
 
 ## Objetivos
 - Reconocer y compartir lo que sentimos frente al cambio climático.
@@ -174,7 +174,7 @@ Aprender sobre el cambio climático puede dar miedo, bronca, tristeza o impotenc
 ### Manada: Un mapa de sentimientos (45 min)
 1. **Mi mapa (15 min).** Cada uno toma una hoja y tres lápices de colores distintos. Pensando en todo lo que aprendieron sobre el cambio climático y la Tierra, ¿qué sienten? Elijan tres sentimientos y dibújenlos arriba de la hoja, cada uno de un color (palabras, símbolos, caritas…). Después muestren cuánto lugar ocupa cada sentimiento adentro de ustedes: con el color de cada uno, pinten una parte más grande o más chica de la hoja.
 2. **Compartir (10 min).** Quien quiera, comparte sus sentimientos. ¿Qué los ayuda a sentirse mejor cuando tienen sentimientos feos? ¿Qué los hace sentir bien? Buscá lo que se repite: puede haber miedo por el futuro o enojo porque se daña la naturaleza. Explicá que compartir lo que sentimos nos ayuda a entendernos, ordena la cabeza, ayuda a que los demás nos comprendan y sepan cómo ayudarnos, y que estas emociones son muy comunes… ¡pero pueden darnos ganas de actuar y cambiar las cosas!
-3. **La cadena de cualidades (20 min).** ¡Cada uno tiene el poder de cambiar las cosas a su manera! Alguien dice su nombre y algo que le gusta de sí mismo (que no sea de su aspecto): «Soy Ana y soy buena amiga». Quien se dé cuenta de cómo esa cualidad puede ayudar contra el cambio climático corre a darle la mano a Ana, lo explica y suma la suya: «Ana es buena amiga: cuando el cambio climático trae más tormentas, puede avisarles a sus amigos para que estén preparados. Yo soy Clara y soy buena en los deportes». Sigan hasta que estén todos en una larga fila de manos; si a alguien le cuesta sumarse, ayúdenlo. Al final, resumí todas las formas de actuar que encontraron y celebren: ¡juntos son poderosos! Vuelvan a mirar su mapa: ¿cómo se sienten ahora que saben qué pueden hacer? Cada vez que el cambio climático los ponga tristes o les dé miedo, hablen con alguien, y hacer alguna de estas acciones los va a ayudar a estar preparados.
+3. **La cadena de cualidades (20 min).** ¡Cada uno tiene el poder de cambiar las cosas a su manera! Alguien dice su nombre y algo que le gusta de sí mismo (que no sea de su aspecto): "Soy Ana y soy buena amiga". Quien se dé cuenta de cómo esa cualidad puede ayudar contra el cambio climático corre a darle la mano a Ana, lo explica y suma la suya: "Ana es buena amiga: cuando el cambio climático trae más tormentas, puede avisarles a sus amigos para que estén preparados. Yo soy Clara y soy buena en los deportes". Sigan hasta que estén todos en una larga fila de manos; si a alguien le cuesta sumarse, ayúdenlo. Al final, resumí todas las formas de actuar que encontraron y celebren: ¡juntos son poderosos! Vuelvan a mirar su mapa: ¿cómo se sienten ahora que saben qué pueden hacer? Cada vez que el cambio climático los ponga tristes o les dé miedo, hablen con alguien, y hacer alguna de estas acciones los va a ayudar a estar preparados.
 
 ### Scouts: Reporteros del barrio (60 min)
 1. **Mi emoji (10 min).** ¿Qué sienten cuando piensan en todo lo que aprendieron sobre el cambio climático, sus causas y sus consecuencias? Cada uno inventa y dibuja un emoji que lo muestre, y lo comparte. Buscá lo que se repite (preocupación, impotencia, enojo) y tomate un momento para aceptarlo. Explicá que compartir lo que sentimos ayuda, que la ecoansiedad es muy común y que estas emociones pueden empujarnos a actuar. Reconozcan el poder del grupo: muchos ya están entusiasmados y quieren hacer algo.
@@ -203,11 +203,11 @@ Aprender sobre el cambio climático puede dar miedo, bronca, tristeza o impotenc
 - En la recorrida, cada equipo va con un adulto o con un recorrido acordado, horario de vuelta y reglas para cruzar la calle. Pedí permiso antes de fotografiar a personas o casas.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - Recibí todas las emociones sin minimizarlas ni corregirlas. Si notás a alguien muy angustiado, hablá aparte con esa persona y, si hace falta, con su familia. El cuadernillo original de la AMGS trae un apartado para dirigentes sobre la ecoansiedad y cómo armar un espacio seguro.
 - El grupo puede ser mixto: en la cadena de cualidades y en el río, las cualidades y las metas de cada uno valen igual. El original está pensado para chicas y pone el foco en las expectativas de género que las frenan; mantené esa conversación.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Un mapa de sentimientos» (Para niñas de 7 a 10 años); «Reportera de la comunidad» (Para niñas de 11 a 15 años); «Río de la ambición» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Un mapa de sentimientos" (Para niñas de 7 a 10 años); "Reportera de la comunidad" (Para niñas de 11 a 15 años); "Río de la ambición" (Para niñas de 16+ años).

@@ -9,7 +9,7 @@ summary: "Talleres de cocina con bocaditos de distintos países."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Apéros du monde» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Apéros du monde\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/bocaditos-del-mundo.jpg"
@@ -57,7 +57,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/902-aperos_monde"
-    caption: "Ficha original: «Apéros du monde» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Apéros du monde\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -72,7 +72,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -163,9 +163,9 @@ Mucha gente se va a vivir a otros lugares, y así descubrimos nuevas culturas y 
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Apéros du monde»
+### Baladins: "Apéros du monde"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/902-aperos_monde>
 
@@ -220,7 +220,7 @@ Pour aller plus loin…
 Propose à un/des parent(s) ou un/des ami(s) de culture(s) différente(s) d’animer cet atelier avec toi.
 
 - Matériel
-- Des recettes « apéros » d’autres contrées (Annexe 6.1.)
+- Des recettes "apéros" d’autres contrées (Annexe 6.1.)
 - Les ingrédients nécessaires pour réaliser les recettes
 - Tables, planches, couteaux, assiettes, etc. (de quoi cuisiner)
 - Grands plateaux ou autre pour placer les apéros

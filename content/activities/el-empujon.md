@@ -144,12 +144,12 @@ rama_rovers:
 Dos equipos en fila, enfrentados en el medio del espacio, cada uno tomado de la cintura para formar un bloque. Al silbato, se inclinan y empujan con los hombros hasta hacer retroceder al otro unos 5 m. Se juega al mejor de tres.
 
 ## Desarrollo
-Un juego de fuerza en equipo, parecido al «scrum» del rugby: dos líneas se empujan hasta que una retrocede.
+Un juego de fuerza en equipo, parecido al "scrum" del rugby: dos líneas se empujan hasta que una retrocede.
 
 1. Se arman dos equipos. Cada uno se forma en una línea, hombro con hombro, y las dos líneas se paran frente a frente en el medio del salón.
 2. Los jugadores de cada línea se toman de la cintura unos a otros, para que la línea quede compacta.
 3. Cuando suena el silbato, las dos líneas se inclinan hacia adelante y empujan de forma pareja contra la otra con los hombros y la cabeza.
-4. Se sigue empujando hasta que una de las líneas retrocede unos 5,5 metros desde el lugar de partida. Esa línea pierde ese «scrum».
+4. Se sigue empujando hasta que una de las líneas retrocede unos 5,5 metros desde el lugar de partida. Esa línea pierde ese "scrum".
 5. Se juega tres veces.
 
 **Cómo se gana:** gana el equipo que gana dos de los tres scrums.
@@ -171,10 +171,10 @@ Two teams of Scouts form up in line and stand face to face across the middle of 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XII (Games for Strength), juego 3: «Scrum». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XII (Games for Strength), juego 3: "Scrum". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

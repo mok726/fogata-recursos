@@ -11,13 +11,13 @@ summary: "Comprimir textos con flechas, como hace una computadora."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «You Can Say That Again! (Text Compression)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"You Can Say That Again! (Text Compression)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/lo-podes-decir-otra-vez.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,11 +71,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «You Can Say That Again! (Text Compression)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"You Can Say That Again! (Text Compression)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/text-compression/unplugged-03-text_compression.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Text Compression»"
+  - title: "Classic CS Unplugged, página de la actividad \"Text Compression\""
     url: "https://classic.csunplugged.org/activities/text-compression/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -148,7 +148,7 @@ rama_rovers:
 # ¡Lo Podés Decir Otra Vez!
 
 ## Resumen
-Las computadoras guardan y mandan muchísima información, y para que entre más (o llegue más rápido) la comprimen. Una forma de hacerlo es buscar pedazos de texto que ya aparecieron antes y, en lugar de escribirlos de nuevo, poner una marca que diga «copiá lo que está allá». En esta actividad los chicos tachan lo repetido de una canción, lo reemplazan por cajitas y flechas, y después tienen que reconstruir el texto completo.
+Las computadoras guardan y mandan muchísima información, y para que entre más (o llegue más rápido) la comprimen. Una forma de hacerlo es buscar pedazos de texto que ya aparecieron antes y, en lugar de escribirlos de nuevo, poner una marca que diga "copiá lo que está allá". En esta actividad los chicos tachan lo repetido de una canción, lo reemplazan por cajitas y flechas, y después tienen que reconstruir el texto completo.
 
 ## Preparación
 1. Elegí una canción o un poema corto con muchas partes repetidas, que el grupo conozca (por ejemplo, una canción de fogón o una ronda infantil). Escribila en un afiche grande, en renglones cortos, dejando bastante espacio entre las letras.
@@ -157,13 +157,13 @@ Las computadoras guardan y mandan muchísima información, y para que entre más
 ## Desarrollo
 1. Muestren el afiche y busquen juntos grupos de dos o más letras, palabras o frases que se repitan.
 2. Cada vez que encuentren algo repetido, tápenlo con un cuadrado vacío y dibujen una flecha desde ese cuadrado hasta donde la misma parte apareció antes. Las flechas siempre apuntan hacia atrás: hacia arriba o hacia la izquierda.
-3. Cuando terminen, lean el texto «comprimido»: ¿cuántas letras quedaron escritas de verdad?
+3. Cuando terminen, lean el texto "comprimido": ¿cuántas letras quedaron escritas de verdad?
 4. Ahora al revés: denle a cada patrulla un texto ya comprimido por el dirigente (con cuadrados vacíos y flechas). Tienen que completarlo y descubrir qué dice. Se lee de izquierda a derecha y de arriba abajo, como siempre, y cada flecha dice de dónde copiar.
 5. Cada patrulla elige una canción o un poema corto y arma su propio acertijo comprimido para otra patrulla. Desafío: ¿con cuántas palabras originales se puede quedar sin que el texto se pierda?
 6. Las patrullas intercambian los acertijos y tratan de descomprimirlos.
 
 ### Para expertos: la flecha que apunta a sí misma
-Escriban «Ban» y, a continuación, tres rayitas cuya flecha apunte dos letras atrás. Si copian de a una letra, de izquierda a derecha, cada letra ya está escrita cuando la necesitan, y sale «Banana». Las computadoras no dibujan flechas: guardan dos números. «Ban(2,3)» quiere decir «volvé dos letras atrás y copiá tres». Por eso solo conviene comprimir grupos de dos o más letras: si usamos dos números para reemplazar una sola letra, el texto crece en lugar de achicarse.
+Escriban "Ban" y, a continuación, tres rayitas cuya flecha apunte dos letras atrás. Si copian de a una letra, de izquierda a derecha, cada letra ya está escrita cuando la necesitan, y sale "Banana". Las computadoras no dibujan flechas: guardan dos números. "Ban(2,3)" quiere decir "volvé dos letras atrás y copiá tres". Por eso solo conviene comprimir grupos de dos o más letras: si usamos dos números para reemplazar una sola letra, el texto crece en lugar de achicarse.
 
 ### Para expertos: ¿cuánto se puede tachar?
 Copien un cuento conocido con muchas frases repetidas (como el de los tres chanchitos y el lobo) y tachen todos los grupos de dos o más letras que ya aparecieron antes. ¿Qué patrulla logra tachar más?
@@ -171,7 +171,7 @@ Copien un cuento conocido con muchas frases repetidas (como el de los tres chanc
 ## Cierre
 - ¿Qué textos se comprimen mejor: los que repiten mucho o los que casi no repiten?
 - ¿Por qué las flechas tienen que apuntar siempre hacia atrás?
-- ¿Dónde se usa esto? Los archivos «zip» del celular o la computadora, y algunas imágenes, se comprimen con esta misma idea.
+- ¿Dónde se usa esto? Los archivos "zip" del celular o la computadora, y algunas imágenes, se comprimen con esta misma idea.
 
 ## Notas para el educador
 - El método de apuntar a partes anteriores del texto se llama codificación Ziv-Lempel (LZ), por los dos profesores israelíes que lo inventaron en la década de 1970. Con textos comunes, el tamaño se reduce más o menos a la mitad.
@@ -180,4 +180,4 @@ Copien un cuento conocido con muchas frases repetidas (como el de los tres chanc
 - La versión original propone poemas infantiles en inglés; acá conviene usar canciones o rimas que el grupo ya sepa de memoria.
 
 ---
-**Fuente:** traducción y adaptación de «You Can Say That Again! (Text Compression)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/text-compression/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/text-compression/unplugged-03-text_compression.pdf).
+**Fuente:** traducción y adaptación de "You Can Say That Again! (Text Compression)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/text-compression/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/text-compression/unplugged-03-text_compression.pdf).

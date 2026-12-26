@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -183,7 +183,7 @@ Las plantas necesitan la luz del sol para vivir, y se nota: los girasoles se gir
 2. ¿Qué pasaría con una planta que nunca recibe luz?
 3. ¿Qué otras cosas en la naturaleza dependen de la luz del sol?
 
-> **Nota para el educador:** el original propone cultivar un «frijol» (poroto) o una planta en una «caja más compleja». La caja con tabiques es esa versión más compleja.
+> **Nota para el educador:** el original propone cultivar un "frijol" (poroto) o una planta en una "caja más compleja". La caja con tabiques es esa versión más compleja.
 
 ## Texto original completo de la actividad
 

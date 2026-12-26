@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Una carrera de postas a puro soplido: hay que llevar una pluma por el recorrido sin tocarla.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Se marca un recorrido, por ejemplo hasta una línea y de vuelta. Conviene jugarlo bajo techo, sin viento.
 2. Cada equipo tiene una plumita chica y liviana, de esas suaves que flotan en el aire.
@@ -151,7 +151,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 
 **Con abanico (variante del original):** si conviene, se le puede dar a cada equipo un abanico (o un cartón) para mover la pluma con aire en lugar de soplarla.
 
-**Posta del pescado frito (variante del original):** justo delante de cada equipo se dibuja en el piso un círculo de unos 30 cm de diámetro, y otro igual en la otra punta del recorrido: son las dos «sartenes». Cada equipo tiene un abanico y un pescado recortado en papel finito, con forma de pez chato, como un lenguado. Cada jugador, por turno, lleva el pescado abanicándolo desde una sartén hasta la otra, sin tocarlo de ninguna manera. Para que cuente, el pescado tiene que quedar totalmente adentro del círculo, sin que sobresalga nada. Después sigue el siguiente. Gana el primer equipo en el que pasaron todos.
+**Posta del pescado frito (variante del original):** justo delante de cada equipo se dibuja en el piso un círculo de unos 30 cm de diámetro, y otro igual en la otra punta del recorrido: son las dos "sartenes". Cada equipo tiene un abanico y un pescado recortado en papel finito, con forma de pez chato, como un lenguado. Cada jugador, por turno, lleva el pescado abanicándolo desde una sartén hasta la otra, sin tocarlo de ninguna manera. Para que cuente, el pescado tiene que quedar totalmente adentro del círculo, sin que sobresalga nada. Después sigue el siguiente. Gana el primer equipo en el que pasaron todos.
 
 ## Cierre
 - ¿Qué truco descubrieron para que la pluma no se fuera para cualquier lado?
@@ -170,7 +170,7 @@ Teams in file; each player in turn blows a small downy feather round a given cou
 Teams in file; just in front of each team a circle about 1 foot diameter and another the same size at the other end of the course. Each team has a fan and a piece of thinnish paper cut out in the shape of a plaice. Each player in turn fans the “fish” from one “frying-pan” to the other, without touching it in any way. The fish must be absolutely in the circle, not overlapping at all. First team to finish wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 79, «Feather Blowing Relay» y n.º 90, «Fried Visit Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 79, "Feather Blowing Relay" y n.º 90, "Fried Visit Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

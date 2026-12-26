@@ -9,9 +9,9 @@ summary: "Reconocer una alergia grave y actuar rápido."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Reacciones alérgicas: leves o graves»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Reacciones alérgicas: leves o graves\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -57,24 +57,24 @@ tags:
   - "adrenalina"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Reacciones_al%C3%A9rgicas:_leves_o_graves"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Reacciones alérgicas: leves o graves"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Reacciones alérgicas: leves o graves"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Reacciones alérgicas: leves o graves"
+  - title: "\"Donde no hay doctor (Serie)\": Reacciones alérgicas: leves o graves"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Reacciones_al%C3%A9rgicas:_leves_o_graves"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -152,14 +152,14 @@ Se aprenden las señales de una alergia leve y de una grave, y qué hacer en cad
 - Los medicamentos (adrenalina, antihistamínicos, broncodilatadores) los indica el médico. El grupo solo ayuda a usar el que la persona tiene recetado.
 
 ## Notas para el educador
-- Basada en «Reacciones alérgicas: leves o graves» de «Donde no hay doctor (Serie)» de Hesperian. El libro da dosis para inyectar adrenalina con jeringa; en la ficha se deja solo el autoinyector recetado, que es lo que corresponde fuera del ámbito de la salud.
+- Basada en "Reacciones alérgicas: leves o graves" de "Donde no hay doctor (Serie)" de Hesperian. El libro da dosis para inyectar adrenalina con jeringa; en la ficha se deja solo el autoinyector recetado, que es lo que corresponde fuera del ámbito de la salud.
 - Antes de cada campamento, revisá las fichas médicas: alergias, medicación y si alguien tiene autoinyector. Que viaje con la persona y no quede en la mochila del colectivo.
-- Se puede seguir con **[«Bichos que Pican y Muerden»](/activities/bichos-que-pican-y-muerden/)**.
+- Se puede seguir con **["Bichos que Pican y Muerden"](/activities/bichos-que-pican-y-muerden/)**.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Reacciones alérgicas: leves o graves**
 

@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El puzle de Nico» (en el material original)"
+  - "El cuento \"El puzle de Nico\" (en el material original)"
   - "Plantillas de fichas de puzle para colorear"
   - "Fibras o crayones"
 tools: []
@@ -156,7 +156,7 @@ rama_rovers:
 Cinco y Seis son dos fichas de un puzle de números que se escapan de noche para conocer la sala de juegos. Cuando se enteran de que sin ellas el puzle va a la basura, vuelven corriendo y se ayudan para llegar a tiempo. Después cada protagonista colorea una pieza con su nombre y arman el puzle del grupo para ver que cada uno importa; en una segunda ronda, dibujan una vez que hayan actuado mal con alguien.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«El Puzle de Nico»](../../material/cuento-el-puzle-de-nico/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["El Puzle de Nico"](../../material/cuento-el-puzle-de-nico/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Leemos el cuento
 1. Leé el cuento y, con preguntas, asegurate de que lo entendieron: ¿por qué querían escapar Cinco y Seis? ¿Qué les dijeron las piezas de los otros puzles? ¿Por qué su huida afectaba a sus compañeras? ¿Qué plan pensaron para volver a su caja?
@@ -263,6 +263,6 @@ Desarrollo B
 - Hacer con estas piezas un nuevo puzle y colocarlo en un lugar visible del aula para que cada uno/a vea su ejemplo y les ayude a pensar y reflexionar antes de repetirlo. Eso significa ser responsable.
 
 ---
-**Fuente:** *El puzle de Nico*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El puzle de Nico*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

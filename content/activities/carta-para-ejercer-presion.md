@@ -180,7 +180,7 @@ Escribí una carta a tus líderes gubernamentales pidiendo que tomen acción con
 ## Cierre
 - ¿Qué mensaje quisiste transmitir?
 - ¿Cómo creés que tu carta puede hacer una diferencia?
-- ¿Qué compromiso adquieres para seguir involucrándote en temas políticos?
+- ¿Qué compromiso asumís para seguir involucrándote en temas políticos?
 
 ---
 ## Texto original completo de la actividad

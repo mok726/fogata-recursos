@@ -8,7 +8,7 @@ summary: "Descubrir los costos ocultos de un negocio y dar los primeros pasos de
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session FL4: Accounting, overheads, non-monetary benefits»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session FL4: Accounting, overheads, non-monetary benefits\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -66,7 +66,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -148,7 +148,7 @@ Toda actividad tiene costos visibles y costos ocultos. Con la historia de Malaik
 Un documento que reúne todos los costos y riesgos posibles de una actividad económica, la competencia, las oportunidades de ingreso y los pronósticos se llama **plan de negocios**. Le sirve al dueño para saber si la actividad es viable y, si busca un inversor, para convencerlo de que va a generar ingresos.
 
 **Parte 2: ¿cuánto cuesta mi helado? (45 minutos)**
-1. **Elegir una actividad**, de los mismos rubros de la sesión de presupuesto: gastronomía y alojamiento, entretenimiento, servicios, servicios técnicos o una «quinta categoría» propia.
+1. **Elegir una actividad**, de los mismos rubros de la sesión de presupuesto: gastronomía y alojamiento, entretenimiento, servicios, servicios técnicos o una "quinta categoría" propia.
 2. **Planificar.** De a dos, eligen una actividad y la imaginan en la vida real (en su barrio, pueblo o ciudad). Conversan:
    - ¿Hace falta esta actividad en el barrio? ¿Qué parte de ella hace falta?
    - ¿La gente de alrededor compraría lo que ofrecen? ¿Podrían tener ingresos desde el principio?
@@ -161,10 +161,10 @@ Un documento que reúne todos los costos y riesgos posibles de una actividad eco
 3. **Puesta en común.** Contales que lo que acaban de responder es parte de un plan de negocios. ¿Qué fue lo más difícil? ¿Y lo más fácil? ¿Les faltó algo? Si el grupo engancha, compartí los nombres técnicos de lo que trabajaron: análisis del entorno, análisis FODA (fortalezas, oportunidades, debilidades y amenazas), antecedentes del rubro, análisis de la competencia, estudio de mercado, plan de marketing, plan de operaciones e hitos.
 
 ## Cierre
-¿Qué costo «oculto» de los que vimos hoy se les habría pasado por alto en su propio proyecto? Si el grupo quiere ir más lejos, compartí la guía del plan de negocios de las notas.
+¿Qué costo "oculto" de los que vimos hoy se les habría pasado por alto en su propio proyecto? Si el grupo quiere ir más lejos, compartí la guía del plan de negocios de las notas.
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - **Guía para armar un plan de negocios** (del original, resumida):
   1. Investigá el rubro y el lugar donde querés trabajar: buscá información y hablá con quienes ya hacen algo parecido, para tener un panorama de con qué te vas a encontrar.
   2. Calculá el potencial: cuánto podés vender los primeros meses o el primer año, y cuánto vas a tardar en cubrir los costos y empezar a ganar.
@@ -180,4 +180,4 @@ Un documento que reúne todos los costos y riesgos posibles de una actividad eco
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session FL4: Accounting, overheads, non-monetary benefits». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session FL4: Accounting, overheads, non-monetary benefits". Traducción y adaptación: Fogata de Recursos.

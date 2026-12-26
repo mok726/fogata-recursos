@@ -154,7 +154,7 @@ Un juego de velocidad y astucia: dos jugadores corren a arrebatar un pañuelo y 
 1. Se forman dos equipos de ocho jugadores, en fila uno al lado del otro, a unos 15 metros de distancia, frente a frente.
 2. En el medio, a la misma distancia de los dos equipos, se clava un palo (o una maza de gimnasia) y se apoya un pañuelo encima.
 3. Se elige un árbitro, que se para cerca del palo.
-4. Cuando el árbitro dice «¡Ya!», sale corriendo un jugador de cada equipo hacia el palo. Los dos tratan de arrebatar el pañuelo antes que el otro.
+4. Cuando el árbitro dice "¡Ya!", sale corriendo un jugador de cada equipo hacia el palo. Los dos tratan de arrebatar el pañuelo antes que el otro.
 5. El que no lo consiguió persigue al que lo tiene y trata de mancharlo, es decir, de tocarlo, antes de que llegue a su línea.
 6. Si el que tiene el pañuelo llega a su línea sin que lo manchen, el que lo perseguía queda prisionero: pasa al equipo del que agarró el pañuelo. Si, en cambio, lo manchan antes de llegar, el que queda prisionero es el que agarró el pañuelo, y pasa al equipo del que lo manchó.
 7. Se devuelve el pañuelo al palo y salen otros dos.
@@ -177,10 +177,10 @@ To play this game, form two squads of eight Scouts and line them up about fifty 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 24: «Snatch the Handkerchief». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 24: "Snatch the Handkerchief". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

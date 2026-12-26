@@ -4,7 +4,7 @@ title: "Por Siempre Joven: Canción para Pensar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/por-siempre-joven-cancion/"
-description: "A partir de «Forever Young», de Bob Dylan, el clan conversa sobre los deseos que tenemos para nuestra vida y la de los demás."
+description: "A partir de \"Forever Young\", de Bob Dylan, el clan conversa sobre los deseos que tenemos para nuestra vida y la de los demás."
 summary: "Una canción de Dylan para pensar qué deseamos para nuestra vida."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La canción «Forever Young» (Bob Dylan, 1974) en una plataforma legal
+  - "La canción \"Forever Young\" (Bob Dylan, 1974) en una plataforma legal"
   - Equipo de audio
 tools: []
 responsible:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -136,9 +136,9 @@ rama_rovers:
 # Por Siempre Joven: Canción para Pensar
 
 ## Resumen
-Bob Dylan fue en los años sesenta la voz de una generación que quería ampliar sus horizontes. «Forever Young» es una bendición: lo que alguien desea para quien quiere. Sirve para pensar qué valores queremos para nuestra vida.
+Bob Dylan fue en los años sesenta la voz de una generación que quería ampliar sus horizontes. "Forever Young" es una bendición: lo que alguien desea para quien quiere. Sirve para pensar qué valores queremos para nuestra vida.
 
-> **Sobre el texto:** La letra de «Forever Young» (Bob Dylan) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
+> **Sobre el texto:** La letra de "Forever Young" (Bob Dylan) tiene derechos de autor, así que acá no lo copiamos. Conseguilo en una edición o una plataforma legal y leelo o escuchalo con el grupo.
 
 ## Objetivos
 - Conocer y analizar valores y cómo practicarlos.
@@ -150,11 +150,11 @@ Bob Dylan fue en los años sesenta la voz de una generación que quería ampliar
 2. En grupos:
    - ¿Qué mensaje quería transmitir?
    - ¿Están de acuerdo con todos los deseos?
-   - ¿Qué les sugieren «escalera a las estrellas», «luces», «vientos de cambio» y «que permanezcas por siempre joven»?
+   - ¿Qué les sugieren "escalera a las estrellas", "luces", "vientos de cambio" y "que permanezcas por siempre joven"?
 3. Busquen otras canciones, del mismo autor o de otros, para trabajar valores.
 
 ### Variantes
-Cada rover escribe su propia «bendición» para otra persona del clan.
+Cada rover escribe su propia "bendición" para otra persona del clan.
 
 ## Cierre
 ¿Qué deseamos para nuestra vida? ¿Qué enseñanzas nos parecen útiles?
@@ -167,7 +167,7 @@ ROVERS/COMPAÑEROS
 FOR EVER YOUNG
 Destinatarios/as: jóvenes de 17 a 21 años
 
-*[Letra de «Forever Young», de Bob Dylan, omitida por derechos de autor]*
+*[Letra de "Forever Young", de Bob Dylan, omitida por derechos de autor]*
 
 **OBJETIVOS**
 

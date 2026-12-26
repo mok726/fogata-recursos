@@ -8,9 +8,9 @@ summary: "Mímica entre seisenas: cuanto más rápido se adivina, más puntos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «El juego de la mímica», área Carácter, p. 98. Idea original: Equipo REME, Perú"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"El juego de la mímica\", área Carácter, p. 98. Idea original: Equipo REME, Perú"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -51,7 +51,7 @@ tags:
   - "seisenas"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -137,17 +137,17 @@ Premiación con reconocimientos preparados por los dirigentes.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «El juego de la mímica». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "El juego de la mímica". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «El juego de la mímica» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "El juego de la mímica" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EL JUEGO DE LA MÍMICA
 
 Idea original: Equipo REME, Perú.
 
-Se divide la Unidad en dos grupos, cada uno de ellos formado por dos seisenas. En una primera etapa los grupos trabajarán por separado siguiendo ambos la mecánica de juego que a continuación se explica. La seisena «A» selecciona un emisario que irá hasta donde se encuentra la seisena «B» y recibirá de parte de estos últimos las instrucciones de la tarea a representar. A continuación, y en absoluto silencio, el emisario representará frente a su seisena la tarea encomendada por la seisena «B» la que, naturalmente, sus compañeros deberán adivinar. Si la seisena adivina dentro del primer minuto de la representación obtendrá 5 puntos; 3 puntos si lo hace dentro de los dos primeros minutos de la representación; 2 puntos si lo logra en 3 minutos; y cero si no logra adivinar pasados 3 minutos de representación o si el emisario habla durante la representación. Realizado lo anterior, le toca el turno al emisario de la seisena «B», y así sucesivamente. Si la Manada desea continuar con el juego de la mímica, y una vez establecida la seisena ganadora dentro de cada grupo, éstas podrán enfrentarse para determinar el primer y segundo lugar y las seisenas que dentro de cada grupo obtuvieron el segundo lugar podrán hacerlo para determinar el tercer y cuarto puesto de esta «silenciosa» competencia.
+Se divide la Unidad en dos grupos, cada uno de ellos formado por dos seisenas. En una primera etapa los grupos trabajarán por separado siguiendo ambos la mecánica de juego que a continuación se explica. La seisena "A" selecciona un emisario que irá hasta donde se encuentra la seisena "B" y recibirá de parte de estos últimos las instrucciones de la tarea a representar. A continuación, y en absoluto silencio, el emisario representará frente a su seisena la tarea encomendada por la seisena "B" la que, naturalmente, sus compañeros deberán adivinar. Si la seisena adivina dentro del primer minuto de la representación obtendrá 5 puntos; 3 puntos si lo hace dentro de los dos primeros minutos de la representación; 2 puntos si lo logra en 3 minutos; y cero si no logra adivinar pasados 3 minutos de representación o si el emisario habla durante la representación. Realizado lo anterior, le toca el turno al emisario de la seisena "B", y así sucesivamente. Si la Manada desea continuar con el juego de la mímica, y una vez establecida la seisena ganadora dentro de cada grupo, éstas podrán enfrentarse para determinar el primer y segundo lugar y las seisenas que dentro de cada grupo obtuvieron el segundo lugar podrán hacerlo para determinar el tercer y cuarto puesto de esta "silenciosa" competencia.
 
 Los temas a representar son múltiples: personajes famosos, películas, oficios y profesiones, comerciales televisivos, títulos de cuentos infantiles, personajes de El Libro de las Tierras Vírgenes, acciones (lavar un elefante, cambiar la llanta de un carro, mudar un bebé, etc.), deportes… y tendrán como única restricción no realizar representaciones que puedan ridiculizar, avergonzar o molestar a alguno de los miembros de la Manada. Terminada la competencia y obtenidos los resultados finales, se dará inicio a la ceremonia de premiación en que los dirigentes entregarán reconocimientos que han preparado con anticipación.
 

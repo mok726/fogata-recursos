@@ -183,7 +183,7 @@ Organizá un evento para celebrar la Semana de la Nutrición con talleres, charl
 ## Cierre
 - ¿Qué aprendiste organizando este evento?
 - ¿Cómo reaccionó la comunidad?
-- ¿Qué compromiso adquieres para seguir promoviendo dietas saludables?
+- ¿Qué compromiso asumís para seguir promoviendo dietas saludables?
 
 ---
 ## Texto original completo de la actividad

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,8 +81,8 @@ references:
     year: 1908
     series: "Project Gutenberg, eBook #65993"
     url: "https://www.gutenberg.org/ebooks/65993"
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Toma de la Bandera (Conquista del Estandarte, Guerra de Banderas)» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"Toma de la Bandera (Conquista del Estandarte, Guerra de Banderas)\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -166,7 +166,7 @@ Un gran juego de exploración entre dos bandos: cada uno defiende sus banderas c
 ## Desarrollo
 1. **Los bandos.** Se arman dos bandos, de dos o más patrullas cada uno. A cada bando se le asigna una zona del terreno.
 2. **Las banderas.** Cada bando clava tres banderas en su zona, a no menos de 180 metros de donde va a poner su puesto de guardia. Si se juega de noche, en vez de banderas se usan tres faroles a pilas colgados a unos 60 cm del suelo, y la distancia baja a unos 90 metros.
-3. **El puesto de guardia.** Cada bando arma un «puesto avanzado»: un grupo de guardias escondidos que protegen las banderas. Pueden estar todos juntos o repartidos de a dos, con no más de 70 metros entre una pareja y otra.
+3. **El puesto de guardia.** Cada bando arma un "puesto avanzado": un grupo de guardias escondidos que protegen las banderas. Pueden estar todos juntos o repartidos de a dos, con no más de 70 metros entre una pareja y otra.
 4. **Los exploradores.** Además, cada bando manda exploradores a descubrir dónde está el puesto del enemigo. Una vez que lo encuentran, tratan de rodearlo sin que los vean, llegar hasta las banderas y traerlas a su propia línea. Cada explorador puede llevarse una sola bandera.
 5. **Quién queda eliminado.** Si un explorador llega a menos de 45 metros de un grupo más fuerte que el suyo (con más jugadores) y ese grupo lo ve, queda eliminado. Si consigue pasar sin que lo vean, puede seguir.
 6. **Los guardias.** Los guardias del puesto no se pueden mover de su lugar, pero cada uno cuenta doble al comparar qué grupo es más fuerte. Pueden mandar mensajeros, de a uno, a los guardias vecinos o a sus propios exploradores.

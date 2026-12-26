@@ -190,7 +190,7 @@ Los ecosistemas acuáticos constituyen una gran parte de los ecosistemas del mun
 6. Para verlos mejor, llena una bandeja de cubitos de hielo o un envase de huevos con agua clara y transfiere las criaturas de los recipientes colectores a la bandeja. Un cuentagotas o pincel funciona bien para recogerlos, uno a la vez. Colocá cada tipo de criatura en una sección separada de la bandeja.
 
 ### Parte III - Identificación
-Observá si has capturado algo que:
+Observá si capturaste algo que:
 - No tiene patas
 - Tiene seis patas
 - Tiene caparazón

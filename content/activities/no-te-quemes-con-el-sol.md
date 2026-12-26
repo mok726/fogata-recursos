@@ -4,7 +4,7 @@ title: "No te Quemes con el Sol"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/no-te-quemes-con-el-sol/"
-description: "Juego de persecución en el que el «sol» quema a quien atrapa; solo se salva quien tiene la pelota, que funciona como protección solar."
+description: "Juego de persecución en el que el \"sol\" quema a quien atrapa; solo se salva quien tiene la pelota, que funciona como protección solar."
 summary: "Escapá del sol y protegete con la pelota."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ rama_rovers:
 # ¡No te Quemes con el Sol!
 
 ## Resumen
-Un juego para arrancar la actividad y hablar de cuidarse del sol. Una persona es el sol y trata de atrapar a los demás. Quien queda atrapado «se quema» y pasa a ser sol también. La pelota es la protección solar: quien la tiene no puede ser atrapado.
+Un juego para arrancar la actividad y hablar de cuidarse del sol. Una persona es el sol y trata de atrapar a los demás. Quien queda atrapado "se quema" y pasa a ser sol también. La pelota es la protección solar: quien la tiene no puede ser atrapado.
 
 ## Preparación
 1. Decoren la pelota como si fuera un protector solar, una gorra o una sombrilla (opcional).

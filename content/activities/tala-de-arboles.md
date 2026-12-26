@@ -176,7 +176,7 @@ Invitá a alguien que trabaje en la industria de la tala de árboles para que ha
 ## Cierre
 - ¿Qué aprendiste sobre la industria de la tala y las prácticas sostenibles?
 - ¿Cómo podés identificar productos de madera sostenibles?
-- ¿Qué compromiso adquieres como consumidor?
+- ¿Qué compromiso asumís como consumidor?
 
 ---
 ## Texto original completo de la actividad

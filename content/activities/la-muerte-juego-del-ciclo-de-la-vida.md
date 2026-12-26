@@ -9,7 +9,7 @@ summary: "Hablar de la muerte con un juego de tablero y el mito de Orfeo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La mort» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La mort\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1147-mort"
-    caption: "Ficha original: «La mort» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"La mort\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -145,13 +145,13 @@ La muerte no tiene que ser un tema tabú. La Manada piensa qué es nacer, crecer
 
 ## Desarrollo
 
-**Paso 1: el ciclo de la vida, qué pensamos (20 min).** Peguen cuatro afiches en la pared: «Para mí, nacer es…», «Para mí, crecer es…», «Para mí, envejecer es…» y «Para mí, morir es…». Repartan cuatro pósits a cada uno para que complete cada frase y la pegue en el afiche que corresponde. Después, charlen sobre cada tema. Dejen que se expresen libremente y animen a los más tímidos a participar.
+**Paso 1: el ciclo de la vida, qué pensamos (20 min).** Peguen cuatro afiches en la pared: "Para mí, nacer es…", "Para mí, crecer es…", "Para mí, envejecer es…" y "Para mí, morir es…". Repartan cuatro pósits a cada uno para que complete cada frase y la pegue en el afiche que corresponde. Después, charlen sobre cada tema. Dejen que se expresen libremente y animen a los más tímidos a participar.
 
 **Paso 2: juego del ciclo de la vida (1 h 30).** Después de hablar de las cuatro grandes etapas de la vida, propongan vivirlas en un juego de tablero. Usen el tablero del anexo de Les Scouts (inspirado en uno de la asociación belga FWSP); se imprime uno para todo el grupo.
 - Formen equipos de 5 a 7. Cada equipo busca una ficha que lo represente.
 - El objetivo es dar la vuelta al tablero pasando por las cuatro etapas: nacer, crecer, envejecer y morir.
 - Por turno, cada equipo tira el dado y avanza esa cantidad de casilleros.
-- Hay dos tipos de casilleros: «acción» y «reflexión». En los de reflexión, el lobato elige una de tres cartas.
+- Hay dos tipos de casilleros: "acción" y "reflexión". En los de reflexión, el lobato elige una de tres cartas.
 - El equipo que termina puede empezar otra vuelta mientras espera a los demás.
 
 Al terminar, charlen sobre lo que vivieron y lo que pensaron en los casilleros de reflexión. La muerte puede dar miedo, pero es un paso necesario del ciclo de la vida.
@@ -182,15 +182,15 @@ Terminen con una vuelta de palabra: cada uno cuenta cómo se siente y qué se ll
 ## Notas para el educador
 - **Por qué hablar de la muerte:** con los chicos, la muerte no tiene que ser un tema tabú. No hay que esquivar su curiosidad ni presentarla como algo negativo, sino simplemente como un hecho. Lo que no se dice y las preguntas sin respuesta pueden generarles angustia y culpa.
 - **Cuidado:** como en las versiones de 2006, no conviene hacer esta actividad si alguien del grupo está atravesando una pérdida reciente; si lo hacen, hablen antes con esa persona y su familia. Si alguien se angustia, acompáñenlo aparte y sigan el protocolo de cuidado de su organización. Respeten todas las creencias, también la de quienes no creen en nada después de la muerte.
-- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): «Au revoir, Camille!», de Sylvie Desrosiers; «El vacío», de Anna Llenas; «Pourquoi faut-il mourir un jour?», de Patricia Goralczyk; «Faustine et le souvenir», de Sandrine Pernusch; «Si même les arbres meurent», de Jeanne Benameur.
+- **Lecturas que sugiere Les Scouts** (en francés; algunas tienen edición en español): "Au revoir, Camille!", de Sylvie Desrosiers; "El vacío", de Anna Llenas; "Pourquoi faut-il mourir un jour?", de Patricia Goralczyk; "Faustine et le souvenir", de Sandrine Pernusch; "Si même les arbres meurent", de Jeanne Benameur.
 - **Anexo:** el tablero está como adjunto en la ficha original (ver enlaces). No lo reproducimos.
 - **Versiones anteriores:** las fichas de 2006 que tradujo ASDE están en [Hablemos de la Muerte](/activities/hablemos-de-la-muerte/) y [Rincones Sobre la Muerte](/activities/rincones-sobre-la-muerte/).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «La mort»
+### Louveteaux: "La mort"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1147-mort>
 
@@ -214,7 +214,7 @@ Après s’être exprimé sur les 4 grandes étapes de la vie, propose au groupe
 - Divise les participants en petits groupes de 5 à 7 personnes. Demande à chaque équipe de trouver un pion les représentant.
 - L’objectif est de réaliser un tour du plateau du cycle de la vie en passant par les 4 stades (naitre, grandir, vieillir et mourir).
 - Chaque équipe lance à son tour un dé. La valeur inscrite sur le dé représente le nombre de case à avancer sur le plateau.
-- Deux types de cases : « action » et « réflexion". (Voir annexe_L_1.plateau, inspiré par l’ASBL FWSP). Le louveteau peut choisir parmi une des trois cartes réflexions.
+- Deux types de cases : "action" et "réflexion". (Voir annexe_L_1.plateau, inspiré par l’ASBL FWSP). Le louveteau peut choisir parmi une des trois cartes réflexions.
 - Si une équipe a terminé, elle peut démarrer un nouveau tour de plateau en attendant les autres.
 
 Une fois le jeu terminé, discute avec le groupe de l’activité, sur ce qu’ils ont vécu, ce qu’ils ont pensé des étapes de réflexion.  La mort est quelque chose qui peut faire peur mais elle est un passage nécessaire au cycle de la vie.
@@ -272,7 +272,7 @@ A partir de 10 ans…
 
 Une fleur, un animal, un humain naît, grandit et meurt. La mort, nous y serons tous confrontés un jour. Il faut donc oser aborder la cérémonie des obsèques, l’enterrement, le recueillement. Oser parler de la souffrance au fond du cœur comme une blessure, du deuil. Ne pas retenir ses larmes, accepter les mots et les gestes pour être consolé dans son chagrin.
 
-- Pernusch, Sandrine et Hoffman, Ginette. Faustine et le souvenir. Casterman, Coll. Cadet, 2005 La nouvelle maison des grands-parents de Faustine est juste en face du cimetière. Son papa trouve ça « macabre », sa maman aussi. Faustine, elle, ne sait pas ce que macabre veut dire, ni ce qu’on peut faire dans un cimetière. Là-bas, dans les allées du cimetière, Grand-Père explique à Faustine que les morts et les vivants ont des choses à s’offrir. A partir de 10 ans.
+- Pernusch, Sandrine et Hoffman, Ginette. Faustine et le souvenir. Casterman, Coll. Cadet, 2005 La nouvelle maison des grands-parents de Faustine est juste en face du cimetière. Son papa trouve ça "macabre", sa maman aussi. Faustine, elle, ne sait pas ce que macabre veut dire, ni ce qu’on peut faire dans un cimetière. Là-bas, dans les allées du cimetière, Grand-Père explique à Faustine que les morts et les vivants ont des choses à s’offrir. A partir de 10 ans.
 - Benameur, Jeanne. Si même les arbres meurent. Thierry Magnier, 2000.
 
 Le père de Céline et Mathieu est dans le coma, entre la vie et la mort. Seuls dans un couloir d’hôpital, ils attendent. Leur mère est tout entière à sa douleur. Spectateurs impuissants, les deux enfants s’inventent un monde imaginaire où leur père est un héros plus fort que la mort.

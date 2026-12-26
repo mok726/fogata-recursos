@@ -3,12 +3,12 @@ title: "La Selfie Perfecta"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-selfie-perfecta/"
-description: "En parejas se dibujan el contorno de la cabeza y los hombros y lo llenan con las cualidades que los hacen únicos, dando vuelta las negativas. Después ven cómo se retocan las fotos de famosos e influencers con filtros y edición, y charlan sobre el «mito de la imagen perfecta»."
+description: "En parejas se dibujan el contorno de la cabeza y los hombros y lo llenan con las cualidades que los hacen únicos, dando vuelta las negativas. Después ven cómo se retocan las fotos de famosos e influencers con filtros y edición, y charlan sobre el \"mito de la imagen perfecta\"."
 summary: "Darse cuenta de que muchas imágenes que vemos en línea no son reales, y valorar lo que nos hace únicos."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «La selfie perfecta» (p. 129-130)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"La selfie perfecta\" (p. 129-130)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -127,36 +127,36 @@ rama_rovers:
 # La Selfie Perfecta
 
 ## Resumen
-Una «selfie» distinta: en vez de foto, un dibujo lleno de lo que nos hace ser quienes somos. Y después, mirar cómo se fabrican las fotos «perfectas» que vemos en revistas, publicidades y redes, para entender que no son reales.
+Una "selfie" distinta: en vez de foto, un dibujo lleno de lo que nos hace ser quienes somos. Y después, mirar cómo se fabrican las fotos "perfectas" que vemos en revistas, publicidades y redes, para entender que no son reales.
 
 ## Objetivos
 - Entender que muchas imágenes que vemos en línea están retocadas y no son reales.
 - Valorar lo que nos hace únicos.
-- Pensar cómo afecta el «mito de la imagen» a la autoestima, sobre todo de chicas y mujeres.
+- Pensar cómo afecta el "mito de la imagen" a la autoestima, sobre todo de chicas y mujeres.
 
 ## Desarrollo
 1. Cada uno recibe una hoja, un lápiz y cinta para pegarla en la pared.
-2. El compañero de al lado le dibuja el contorno de la cabeza y los hombros. Alrededor de su «selfie», cada uno escribe cosas (características y cualidades) que lo hacen ser quien es. Por ejemplo: amo la pizza, bailo ballet, soy campamentero, cuento chistes, odio los bichos…
-3. Todos presentan su selfie. Si aparecen cualidades escritas en negativo, busquen entre todos una forma positiva de decirlas: «canto horrible» puede ser «me encanta la música».
+2. El compañero de al lado le dibuja el contorno de la cabeza y los hombros. Alrededor de su "selfie", cada uno escribe cosas (características y cualidades) que lo hacen ser quien es. Por ejemplo: amo la pizza, bailo ballet, soy campamentero, cuento chistes, odio los bichos…
+3. Todos presentan su selfie. Si aparecen cualidades escritas en negativo, busquen entre todos una forma positiva de decirlas: "canto horrible" puede ser "me encanta la música".
 4. Charlen: ¿alguien escribió exactamente lo mismo que otro? ¿Cómo sería si fuéramos todos iguales? ¿Por qué es importante aceptar que cada uno es único?
-5. **El mito de la imagen.** Contales que las revistas y la publicidad suelen retocar digitalmente las fotos para crear modelos y celebridades de «apariencia perfecta». El **mito de la imagen** es la idea que tiene la sociedad de cómo debería verse la chica o el chico «perfecto». Es un mito, es decir, una idea falsa e inventada, porque es imposible de lograr y porque no hay una sola forma de ser lindo. Ni los famosos se parecen a sus fotos: es el retoque por computadora. Del mismo modo, muchos influencers usan filtros en las fotos y en los videos, grabados o en vivo, para cambiar su cara y su cuerpo. ¿Escucharon hablar de eso?
-6. Hagan una lluvia de ideas sobre para qué se usa la edición de imágenes: vender productos, conseguir «me gusta» y seguidores, sentirnos bien con nosotros mismos…
-7. Si pueden, miren algún video que muestre cómo una foto se transforma con la edición (el original propone «Dove Evolution», «Should we edit our selfies?» y «Selfie Harm», en inglés) y charlen:
+5. **El mito de la imagen.** Contales que las revistas y la publicidad suelen retocar digitalmente las fotos para crear modelos y celebridades de "apariencia perfecta". El **mito de la imagen** es la idea que tiene la sociedad de cómo debería verse la chica o el chico "perfecto". Es un mito, es decir, una idea falsa e inventada, porque es imposible de lograr y porque no hay una sola forma de ser lindo. Ni los famosos se parecen a sus fotos: es el retoque por computadora. Del mismo modo, muchos influencers usan filtros en las fotos y en los videos, grabados o en vivo, para cambiar su cara y su cuerpo. ¿Escucharon hablar de eso?
+6. Hagan una lluvia de ideas sobre para qué se usa la edición de imágenes: vender productos, conseguir "me gusta" y seguidores, sentirnos bien con nosotros mismos…
+7. Si pueden, miren algún video que muestre cómo una foto se transforma con la edición (el original propone "Dove Evolution", "Should we edit our selfies?" y "Selfie Harm", en inglés) y charlen:
    - ¿Qué piensan de lo que vieron?
    - ¿Qué tan realista es el resultado? ¿Se puede lograr?
-   - ¿Esta «apariencia perfecta» que crean los medios y los famosos afecta a las chicas y a las mujeres? ¿Y a los varones?
+   - ¿Esta "apariencia perfecta" que crean los medios y los famosos afecta a las chicas y a las mujeres? ¿Y a los varones?
 
 ## Cierre
-- Vuelvan a las selfies dibujadas: ¿la «apariencia perfecta» ayuda a celebrar nuestras diferencias?
-- Tener una única apariencia presentada como «la linda» deja afuera a todos los demás, porque nadie se ve en la vida real como las princesas de los cuentos. Las imágenes y las vidas perfectas de las redes afectan nuestra autoestima y nuestra salud mental, porque son imposibles de alcanzar.
+- Vuelvan a las selfies dibujadas: ¿la "apariencia perfecta" ayuda a celebrar nuestras diferencias?
+- Tener una única apariencia presentada como "la linda" deja afuera a todos los demás, porque nadie se ve en la vida real como las princesas de los cuentos. Las imágenes y las vidas perfectas de las redes afectan nuestra autoestima y nuestra salud mental, porque son imposibles de alcanzar.
 - Dato del original: según una encuesta de U-Report (UNICEF), los mayores problemas de imagen corporal de las chicas son los estándares de cuerpo inalcanzables (27 %) y la presión de las redes (24 %).
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «La selfie perfecta», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "La selfie perfecta", traducida al rioplatense y adaptada.
 - Cuidá que nadie escriba ni diga cosas sobre el cuerpo de otro. Si alguien se angustia hablando de su imagen, acompañalo en privado.
-- El original sugiere seguir con el programa «Libre de Ser Yo» de la AMGS, sobre autoestima y confianza en el cuerpo.
+- El original sugiere seguir con el programa "Libre de Ser Yo" de la AMGS, sobre autoestima y confianza en el cuerpo.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «La selfie perfecta».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "La selfie perfecta".

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -141,13 +141,13 @@ rama_rovers:
 # El Asalto a Badajoz
 
 ## Resumen
-Un juego de fuerza entre dos patrullas: una defiende una «fortaleza» y la otra trata de tomarla bajando a los defensores.
+Un juego de fuerza entre dos patrullas: una defiende una "fortaleza" y la otra trata de tomarla bajando a los defensores.
 
 ## Desarrollo
 El nombre recuerda un hecho histórico que B-P cuenta en el original: Badajoz era una fortaleza en España, defendida por unos 5.000 soldados franceses y españoles, que el ejército británico tomó por asalto en 1812, con muchísimas bajas.
 
 1. **La fortaleza.** Puede ser un terraplén, un montículo de tierra o una plataforma baja y muy firme. El original propone una mesa de cocina muy fuerte.
-2. **Los defensores.** Una patrulla (en el original, los franceses) se sube a la fortaleza y la defiende. Pueden dejar a la mitad de su gente en el suelo, detrás de la fortaleza, que funciona como «muralla».
+2. **Los defensores.** Una patrulla (en el original, los franceses) se sube a la fortaleza y la defiende. Pueden dejar a la mitad de su gente en el suelo, detrás de la fortaleza, que funciona como "muralla".
 3. **Los atacantes.** La otra patrulla (los británicos) ataca desde adelante y trata de quedarse con la fortaleza tirando de los defensores para bajarlos.
 4. **Cuando un atacante pasa la muralla.** Si los defensores logran tirar a un atacante por encima de la fortaleza hasta el suelo de atrás, ese atacante queda eliminado.
 5. **Regla importante:** no se permite pegar ni patear. Solo se vale tirar y empujar.

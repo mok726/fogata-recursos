@@ -70,7 +70,7 @@ references:
   author: "Organización Mundial del Movimiento Scout y ONU Mujeres"
   year: 2018
   series: "Programa de Jóvenes, World Scout Bureau"
-- title: "Nothing about me, without me (variante con el «lugar para hablar»)"
+- title: "Nothing about me, without me (variante con el \"lugar para hablar\")"
   author: "Asociación Mundial de las Guías Scouts (WAGGGS)"
   year: 2016
   series: "#TeamGirl: International Day of the Girl 2016 activity pack"
@@ -136,7 +136,7 @@ rama_rovers:
 # Grupo Libre, Grupo Restringido
 
 ## Resumen
-Dos grupos hacen el mismo desafío, pero con reglas distintas: uno es «libre» y el otro, «restringido». El restringido tiene menos tiempo o no puede hablar, y además el grupo libre decide qué castigo recibe si rompe una regla. Después de la experiencia, conversan cómo se sintieron y descubren que hay reglas así en la vida real, que se aplican distinto según el género.
+Dos grupos hacen el mismo desafío, pero con reglas distintas: uno es "libre" y el otro, "restringido". El restringido tiene menos tiempo o no puede hablar, y además el grupo libre decide qué castigo recibe si rompe una regla. Después de la experiencia, conversan cómo se sintieron y descubren que hay reglas así en la vida real, que se aplican distinto según el género.
 
 ## Objetivos
 - Vivir en carne propia lo que se siente recibir un trato injusto.
@@ -144,13 +144,13 @@ Dos grupos hacen el mismo desafío, pero con reglas distintas: uno es «libre» 
 - Acordar acciones para que el Grupo sea un ambiente justo e igualitario para todas las personas.
 
 ## Preparación
-- Pensá un desafío corto que se pueda hacer en grupo: una pirámide humana, formar la palabra «SCOUTS» con los cuerpos, ordenarse por fecha de cumpleaños.
+- Pensá un desafío corto que se pueda hacer en grupo: una pirámide humana, formar la palabra "SCOUTS" con los cuerpos, ordenarse por fecha de cumpleaños.
 - Definí las reglas del grupo restringido (por ejemplo, la mitad del tiempo, o sin hablar).
 
 ## Desarrollo
 1. Dividí al grupo al azar en dos o más grupos y dejá que cada uno se ponga un nombre.
 2. Anunciá el desafío que todos tienen que cumplir.
-3. Contá que cada grupo tiene reglas distintas: uno es «libre» y el otro, «restringido».
+3. Contá que cada grupo tiene reglas distintas: uno es "libre" y el otro, "restringido".
 4. El grupo restringido tiene que hacer el mismo desafío en la mitad del tiempo, o sin poder hablar. El libre puede hablar y tiene todo el tiempo.
 5. Con el grupo libre, decidan qué pasa si el restringido rompe una regla; por ejemplo, quien la rompe no puede participar durante 30 segundos.
 6. Hagan el desafío.
@@ -160,14 +160,14 @@ Dos grupos hacen el mismo desafío, pero con reglas distintas: uno es «libre» 
 - ¿Cómo se sintieron en el grupo libre? ¿Y en el restringido?
 - ¿Fue más difícil hacer el desafío en el grupo restringido?
 - ¿Fue justo? ¿Por qué? ¿Alguna vez recibieron un trato injusto?
-- Contales que las reglas que usaron se parecen a las que enfrentan personas de distintos géneros en muchas partes del mundo. ¿Se les ocurren reglas, oficiales o no, que parezcan aplicarse sobre todo a las chicas o a los chicos? (Quién puede salir de noche, quién hace las tareas de la casa, quién puede llorar, qué deportes o carreras «corresponden».)
+- Contales que las reglas que usaron se parecen a las que enfrentan personas de distintos géneros en muchas partes del mundo. ¿Se les ocurren reglas, oficiales o no, que parezcan aplicarse sobre todo a las chicas o a los chicos? (Quién puede salir de noche, quién hace las tareas de la casa, quién puede llorar, qué deportes o carreras "corresponden".)
 - Para terminar, armen entre todos una lista de acciones para que el Grupo Scout sea un lugar justo e igualitario para todas las personas.
 
 ## Notas para el educador
 - Elegí al azar quién queda en cada grupo, para que nadie sienta que lo pusieron en el restringido por algo personal.
-- Vigilá que los «castigos» que decide el grupo libre sean cortos e inofensivos.
+- Vigilá que los "castigos" que decide el grupo libre sean cortos e inofensivos.
 - La lista de acciones del cierre puede quedar como compromiso del Grupo, de la Unidad o de la patrulla, y revisarse más adelante.
-- **Variante de la AMGS: «Nada sobre nosotros sin nosotros».** El paquete #TeamGirl 2016 de la AMGS trae un juego muy parecido, con un giro que suma la incidencia. Equipos de 4 a 6 tienen 15 minutos para construir la torre más alta con bolsas de materiales iguales (papel, palitos, cinta, alambre, hilo). En la primera ronda (5 minutos), cada minuto paralizás el juego y cambiás las reglas para algunos equipos, no para todos: solo pueden usar una mano, reciben materiales extra, les sacás materiales, no pueden hablar, trabajan con los ojos vendados o tienen que quedarse quietos un minuto. En una pausa de 5 minutos preguntás cómo se sienten: ¿todos tienen la misma oportunidad? ¿Cómo se siente que el desafío se vuelva más difícil sin poder hacer nada? Entonces ponés en el medio un **«lugar para hablar»** (un cajón firme para subirse o un círculo marcado en el piso): en la segunda ronda, cuando alguien siente que una regla es injusta para su equipo o para otro, puede subirse, decir lo que siente y tratar de cambiar las cosas; los demás pueden alentar a quien los inspira. Seguís inventando reglas injustas, pero cuando alguien habla con fuerza, dejás que su opinión cambie tus próximas reglas para que sean más justas. Para cerrar: ¿se sintieron distinto en las dos rondas? ¿Fue fácil hablar? ¿Ayudó el lugar para hablar? ¿Qué ejemplos de cosas injustas conocen en la vida real? ¿Qué podemos hacer para alzar la voz, y para ayudar a otros a alzarla? (Esta variante también espera el permiso de la AMGS.)
+- **Variante de la AMGS: "Nada sobre nosotros sin nosotros".** El paquete #TeamGirl 2016 de la AMGS trae un juego muy parecido, con un giro que suma la incidencia. Equipos de 4 a 6 tienen 15 minutos para construir la torre más alta con bolsas de materiales iguales (papel, palitos, cinta, alambre, hilo). En la primera ronda (5 minutos), cada minuto paralizás el juego y cambiás las reglas para algunos equipos, no para todos: solo pueden usar una mano, reciben materiales extra, les sacás materiales, no pueden hablar, trabajan con los ojos vendados o tienen que quedarse quietos un minuto. En una pausa de 5 minutos preguntás cómo se sienten: ¿todos tienen la misma oportunidad? ¿Cómo se siente que el desafío se vuelva más difícil sin poder hacer nada? Entonces ponés en el medio un **"lugar para hablar"** (un cajón firme para subirse o un círculo marcado en el piso): en la segunda ronda, cuando alguien siente que una regla es injusta para su equipo o para otro, puede subirse, decir lo que siente y tratar de cambiar las cosas; los demás pueden alentar a quien los inspira. Seguís inventando reglas injustas, pero cuando alguien habla con fuerza, dejás que su opinión cambie tus próximas reglas para que sean más justas. Para cerrar: ¿se sintieron distinto en las dos rondas? ¿Fue fácil hablar? ¿Ayudó el lugar para hablar? ¿Qué ejemplos de cosas injustas conocen en la vida real? ¿Qué podemos hacer para alzar la voz, y para ayudar a otros a alzarla? (Esta variante también espera el permiso de la AMGS.)
 - Esta es la primera actividad del Kit de Acción HeForShe. Siguen [Rompecabezas de la Igualdad](/activities/rompecabezas-de-la-igualdad/) y [Conceptos de la Igualdad](/activities/conceptos-de-la-igualdad/).
 
 

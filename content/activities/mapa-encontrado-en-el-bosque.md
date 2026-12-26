@@ -4,14 +4,14 @@ title: "Mapa Encontrado en el Bosque"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/mapa-encontrado-en-el-bosque/"
-description: "Akela «encuentra» en un árbol un mapa que lleva a un tesoro, y cada seisena sigue su propio rastro, con mensajes, golosinas y preguntas sobre la selva, hasta que todas se juntan en el tesoro."
+description: "Akela \"encuentra\" en un árbol un mapa que lleva a un tesoro, y cada seisena sigue su propio rastro, con mensajes, golosinas y preguntas sobre la selva, hasta que todas se juntan en el tesoro."
 summary: "Seguir el rastro de tu seisena hasta el tesoro."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -79,7 +79,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -134,11 +134,11 @@ rama_rovers:
 # Mapa Encontrado en el Bosque
 
 ## Resumen
-Akela «encuentra» en un árbol un mapa que lleva a un tesoro, y cada seisena sigue su propio rastro, con mensajes, golosinas y preguntas sobre la selva, hasta que todas se juntan en el tesoro.
+Akela "encuentra" en un árbol un mapa que lleva a un tesoro, y cada seisena sigue su propio rastro, con mensajes, golosinas y preguntas sobre la selva, hasta que todas se juntan en el tesoro.
 
 ## Desarrollo
 1. Salgan con la Manada a un campo cercano.
-2. En uno de los árboles, Akela «encuentra» un mapa que indica dónde hay un tesoro escondido.
+2. En uno de los árboles, Akela "encuentra" un mapa que indica dónde hay un tesoro escondido.
 3. Enseguida se prepara la cacería en el mismo lugar donde apareció el mapa: cada seisena tiene un camino preparado de antemano, con rastros. En los rastros se dejan mensajes, golosinas, preguntas sobre la selva, etc.
 4. Cada seisena toma un camino distinto, y todos los caminos coinciden al final de la cacería, donde está el tesoro escondido.
 
@@ -148,7 +148,7 @@ Akela «encuentra» en un árbol un mapa que lleva a un tesoro, y cada seisena s
 
 ## Notas para el educador
 - Los caminos se preparan antes de la reunión, con un dirigente por seisena o con caminos cortos y fáciles de ver.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -157,6 +157,6 @@ Akela «encuentra» en un árbol un mapa que lleva a un tesoro, y cada seisena s
 Salga con su Manada a un Campo cercano; en uno de los árboles usted encuentra un mapa que indica donde hay un tesoro escondido. Inmediatamente prepare la cacería en el mismo lugar donde encontró el mapa, seleccionando caminos ya preparados de antemano con rastros para cada Seisena. (mensajes, dulces, preguntas sobre la selva, etc. Deben ser dejados en los rastros). Haga que cada Seisena tome un camino distinto y que todos coincidan al final de la cacería (lugar donde está el tesoro escondido).
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 3.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 3.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

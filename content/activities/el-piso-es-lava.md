@@ -157,7 +157,7 @@ rama_rovers:
 # El Piso Es Lava
 
 ## Resumen
-El clásico «el piso es lava» con una vuelta de innovación: hay que planificar cómo llegar del punto A al punto B usando todo lo que hay alrededor, incluida la ayuda de otros, y después dibujar un mapa de escape para que otro pueda seguir el mismo camino.
+El clásico "el piso es lava" con una vuelta de innovación: hay que planificar cómo llegar del punto A al punto B usando todo lo que hay alrededor, incluida la ayuda de otros, y después dibujar un mapa de escape para que otro pueda seguir el mismo camino.
 
 ## Desarrollo
 1. Pediles que imaginen que el piso es lava: tienen que ir del punto A al punto B sin quemarse.
@@ -167,7 +167,7 @@ El clásico «el piso es lava» con una vuelta de innovación: hay que planifica
 ## Notas para el educador
 - **Nota de seguridad:** usá solo objetos estables y a poca altura. Sacá sillas que se puedan volcar y cuidá que nadie salte entre muebles.
 - **Sugerencia de cierre:** ¿el mapa sirvió para que otro grupo cruzara? Relacionalo con las soluciones a problemas reales: alguien las tiene que poder entender y repetir.
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

@@ -8,7 +8,7 @@ summary: "Aprender cómo transmitir en vivo sin exponerse."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¡Transmite en vivo!» (p. 63-65)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¡Transmite en vivo!\" (p. 63-65)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -141,7 +141,7 @@ Transmitir en vivo nos permite ser creadores y presentadores, ser vistos y escuc
 
 **Situaciones**
 1. Hacés un vivo sobre tu videojuego favorito desde tu cuarto, y mencionás o mostrás el nombre del juego y tu nombre. Llamás a un amigo que no sabe que está en vivo.
-2. Estás de viaje y transmitís tu visita a un lugar turístico. Usás la opción «sólo amigos», pero en la imagen aparecen tu guía y otras personas que pasan.
+2. Estás de viaje y transmitís tu visita a un lugar turístico. Usás la opción "sólo amigos", pero en la imagen aparecen tu guía y otras personas que pasan.
 3. En clase sacás el celular y empezás a transmitir en público una pelea entre compañeros.
 4. Tenés un perfil público de moda. Transmitís tu visita a un negocio del barrio para comprarte ropa y entrás al probador a cambiarte. Al terminar te llega una invitación a chatear en privado y la ignorás enseguida.
 5. Tenés un perfil público de deporte. Volviendo de correr, hacés un vivo para contarlo; atrás se ven claramente el nombre de tu calle y el frente de tu casa.
@@ -155,7 +155,7 @@ Transmitir en vivo nos permite ser creadores y presentadores, ser vistos y escuc
 5. No aceptes invitaciones a chatear en privado de desconocidos.
 6. Revisá la configuración de privacidad y seguridad con un adulto de confianza. Si podés, pediles a amigos o familiares que conozcas en persona que miren tus perfiles y videos.
 7. Cuidá tus datos: un vivo no se puede editar y lo que la gente vio no se borra. Lo que decís, lo que muestra la cámara y hasta lo que aparece de fondo puede dar información personal.
-8. ¿Quién va a ver tu vivo? Mejor la opción «sólo amigos», para saber quién mira.
+8. ¿Quién va a ver tu vivo? Mejor la opción "sólo amigos", para saber quién mira.
 9. Practicá antes lo que vas a decir: hay menos riesgo de equivocarte o irte del tema.
 10. Denunciá lo que te haga sentir incómodo con la herramienta de la plataforma, y bloqueá a quien te mande comentarios agresivos. Siempre podés hablar con un adulto de confianza.
 11. La mayoría de los servicios piden tener al menos 13 años para transmitir. Fijate la edad mínima de cada uno; si no la tenés, avisale a un adulto.
@@ -165,11 +165,11 @@ Transmitir en vivo nos permite ser creadores y presentadores, ser vistos y escuc
 - ¿Qué van a revisar en sus propias cuentas?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¡Transmite en vivo!», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¡Transmite en vivo!", traducida al rioplatense y adaptada.
 - Sobre la situación 6: lo que se espera es no contestar en caliente, denunciar y bloquear. En la 3, además del riesgo, aparece el respeto por las personas filmadas.
 - El original cuenta que más de 500 personas se conectaron por video al Seminario Juliette Low de 2019, el encuentro digital más grande de la historia del Movimiento Guía.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¡Transmite en vivo!».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¡Transmite en vivo!".

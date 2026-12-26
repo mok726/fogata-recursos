@@ -154,9 +154,9 @@ Un mensajero llega al campamento: vio a un compañero "herido" tirado en el terr
 2. Escondé al "herido" en un lugar bastante oculto. Puede ser una persona o, mejor, un muñeco o bolsa de dormir rellena.
 
 ## Desarrollo
-Un juego de campamento en el que un voluntario tiene que encontrar a un compañero «herido» y traerlo de vuelta sin que lo atrape el enemigo.
+Un juego de campamento en el que un voluntario tiene que encontrar a un compañero "herido" y traerlo de vuelta sin que lo atrape el enemigo.
 
-**La historia:** mientras todo el campamento se divierte, llega un mensajero y le cuenta a un guía de patrulla que, perseguido por el enemigo, vio a uno de sus scouts tirado en el suelo, herido, y no pudo ayudarlo. El guía les cuenta a los suyos la mala noticia y pide un voluntario que vaya a buscarlo. Ese voluntario es el «Héroe de la Cruz Roja».
+**La historia:** mientras todo el campamento se divierte, llega un mensajero y le cuenta a un guía de patrulla que, perseguido por el enemigo, vio a uno de sus scouts tirado en el suelo, herido, y no pudo ayudarlo. El guía les cuenta a los suyos la mala noticia y pide un voluntario que vaya a buscarlo. Ese voluntario es el "Héroe de la Cruz Roja".
 
 1. Antes de empezar, el que dirige esconde al scout que hace de herido en un lugar bastante escondido.
 2. Todos los que se puedan dejar en el campamento salen a hacer de enemigo y se reparten por el terreno.
@@ -189,10 +189,10 @@ One day while the whole camp are enjoying themselves a messenger arrives and tel
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XI (First-Aid Games), juego 2: «The Red Cross Hero». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. XI (First-Aid Games), juego 2: "The Red Cross Hero". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

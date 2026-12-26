@@ -9,7 +9,7 @@ summary: "Un lobato con experiencia acompaña a cada recién llegado a la Manada
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Le cornac» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Le cornac\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-cornaca.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1172-cornac"
-    caption: "Ficha original: «Le cornac» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le cornac\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -120,17 +120,17 @@ rama_rovers:
 # El Cornaca
 
 ## Resumen
-En la historia de Pequeño Toomai (otro chico, además de Mowgli, que vive en la selva con sus padres), el cornaca es el hombre que guía a los elefantes y les enseña todo lo que tienen que saber. En la Manada, el cornaca es un lobato de tercer año que se encarga de recibir especialmente a un lobato nuevo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir».
+En la historia de Pequeño Toomai (otro chico, además de Mowgli, que vive en la selva con sus padres), el cornaca es el hombre que guía a los elefantes y les enseña todo lo que tienen que saber. En la Manada, el cornaca es un lobato de tercer año que se encarga de recibir especialmente a un lobato nuevo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir".
 
 ## Objetivos
 - Reforzar la cohesión del grupo.
-- Para los lobatos de 1.º y 2.º año: usar el «mensaje yo» y el «mensaje claro»; formular un pedido claro, concreto, negociable y realista.
+- Para los lobatos de 1.º y 2.º año: usar el "mensaje yo" y el "mensaje claro"; formular un pedido claro, concreto, negociable y realista.
 - Para los de 3.º y 4.º año: que cada uno encuentre su lugar en el grupo; escuchar un pedido; buscar soluciones satisfactorias para las dos partes; practicar la mediación.
 
 ## Preparación
 Las misiones del cornaca:
 - tranquilizar al nuevo, mostrándole que está para ayudarlo;
-- explicarle el lenguaje de la Manada: los nombres de los Viejos Lobos (los personajes de «El libro de la selva»), qué son el Consejo, la seisena y la Ley de la Manada;
+- explicarle el lenguaje de la Manada: los nombres de los Viejos Lobos (los personajes de "El libro de la selva"), qué son el Consejo, la seisena y la Ley de la Manada;
 - ayudarlo a ubicarse, mostrándole los lugares importantes;
 - ayudarlo a aprender los nombres de los lobatos y a acercarse a ellos;
 - volver a explicarle un juego si no lo entendió;
@@ -139,13 +139,13 @@ Las misiones del cornaca:
 ## Desarrollo
 
 ### Momento 1: con toda la Manada y después por año
-1. Si todavía no lo conocen, presentá al cornaca contando la historia de Pequeño Toomai («Toomai de los elefantes», de Rudyard Kipling) y explicando quién es y para qué sirve. Los lobatos de primer año eligen cada uno a un lobato de tercer año como cornaca.
-2. Separá a los lobatos por año, con un dirigente por grupo, y completen las páginas correspondientes de su cuadernillo de progresión (en Les Scouts, las «Traces de loup» de cada color):
-   - **1.º año:** «Una página sobre mí» y «Encuentro con mi cornaca».
-   - **2.º año:** «Una página sobre mí» y «Trucos para acercarme a los lobatos nuevos».
-   - **3.º año:** «Una página sobre mí» y «Me acuerdo de mi primer vínculo»; además charlan sobre las misiones del cornaca y preparan la fiesta del primer vínculo.
-   - **4.º año:** «Una página sobre mí» y «Recibo a los nuevos con los Viejos Lobos».
-3. Juntá a los de 1.º y 3.º año para que se conozcan en grupos chicos y se presenten con «Una página sobre mí». Después, con ayuda de su cornaca, los de primer año completan «Mis primeros descubrimientos en la Manada». Al mismo tiempo, juntá a los de 2.º y 4.º año para charlar sobre el rol del cornaca:
+1. Si todavía no lo conocen, presentá al cornaca contando la historia de Pequeño Toomai ("Toomai de los elefantes", de Rudyard Kipling) y explicando quién es y para qué sirve. Los lobatos de primer año eligen cada uno a un lobato de tercer año como cornaca.
+2. Separá a los lobatos por año, con un dirigente por grupo, y completen las páginas correspondientes de su cuadernillo de progresión (en Les Scouts, las "Traces de loup" de cada color):
+   - **1.º año:** "Una página sobre mí" y "Encuentro con mi cornaca".
+   - **2.º año:** "Una página sobre mí" y "Trucos para acercarme a los lobatos nuevos".
+   - **3.º año:** "Una página sobre mí" y "Me acuerdo de mi primer vínculo"; además charlan sobre las misiones del cornaca y preparan la fiesta del primer vínculo.
+   - **4.º año:** "Una página sobre mí" y "Recibo a los nuevos con los Viejos Lobos".
+3. Juntá a los de 1.º y 3.º año para que se conozcan en grupos chicos y se presenten con "Una página sobre mí". Después, con ayuda de su cornaca, los de primer año completan "Mis primeros descubrimientos en la Manada". Al mismo tiempo, juntá a los de 2.º y 4.º año para charlar sobre el rol del cornaca:
    - Para todos: ¿cuál es, para vos, el rol del cornaca?
    - Para los de 2.º año: ¿te ayudó tener un cornaca? ¿Por qué? ¿Te sentías cómodo con él o ella, le contabas cosas? ¿Qué proponés mejorar este año?
    - Para los de 4.º año: ¿cómo ayudaste a los de primer año? ¿Te gustó ese rol? ¿Qué proponés mejorar este año?
@@ -157,16 +157,16 @@ En una formación u otro momento, recordales a los lobatos el rol del cornaca, p
 En las evaluaciones de la Manada, revisen cómo funcionan los cornacas y qué se puede mejorar.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Adaptar:** el cornaca, los colores de cada año (rojo, naranja, amarillo, blanco) y el «primer vínculo» de Mowgli son parte de la propuesta de Les Scouts para su rama Louveteaux. Si su Manada no tiene una figura así, esta ficha es una buena excusa para crearla, con el nombre que mejor encaje en su marco simbólico.
-- **Mensaje yo:** hablar de lo que uno siente («yo me siento… cuando…») en lugar de acusar («vos siempre…»). El «mensaje claro» es decir qué pasó, cómo me hizo sentir y qué le pido al otro.
+- **Adaptar:** el cornaca, los colores de cada año (rojo, naranja, amarillo, blanco) y el "primer vínculo" de Mowgli son parte de la propuesta de Les Scouts para su rama Louveteaux. Si su Manada no tiene una figura así, esta ficha es una buena excusa para crearla, con el nombre que mejor encaje en su marco simbólico.
+- **Mensaje yo:** hablar de lo que uno siente ("yo me siento… cuando…") en lugar de acusar ("vos siempre…"). El "mensaje claro" es decir qué pasó, cómo me hizo sentir y qué le pido al otro.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Le cornac»
+### Louveteaux: "Le cornac"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1172-cornac>
 
@@ -200,7 +200,7 @@ Objectifs
 
 - Renforcer la cohésion au sein du groupe
 - Pour les louveteaux de 1re et 2e années :
-- Utiliser le message « je » et le message « clair »
+- Utiliser le message "je" et le message "clair"
 - Formuler une demande claire, concrète, négociable et réaliste
 - Pour les louveteaux de 3e et 4e années :
 - Permettre à chacun de prendre sa place dans le groupe

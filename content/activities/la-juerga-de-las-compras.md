@@ -177,7 +177,7 @@ Visitá supermercados y mercados agrícolas para evaluar las medidas de segurida
 ## Cierre
 - ¿Qué medidas de seguridad alimentaria viste en las tiendas?
 - ¿Qué problemas observaste?
-- ¿Qué compromiso adquieres para elegir tiendas con buenas prácticas?
+- ¿Qué compromiso asumís para elegir tiendas con buenas prácticas?
 
 ---
 ## Texto original completo de la actividad

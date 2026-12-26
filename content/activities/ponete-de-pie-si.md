@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "The PeaceJam Foundation"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Please Stand If...»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Please Stand If...\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -62,13 +62,13 @@ references:
   - title: "Please Stand If..."
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo «Compassion in Action» de The PeaceJam Foundation, incluida por la AMGS en su paquete."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo \"Compassion in Action\" de The PeaceJam Foundation, incluida por la AMGS en su paquete."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -76,7 +76,7 @@ attributions:
     role: "autora y titular de los derechos de autor"
     year: 2020
   - entity: "The PeaceJam Foundation"
-    role: "autora de la actividad original (currículo «Compassion in Action»), incluida por la AMGS en su paquete"
+    role: "autora de la actividad original (currículo \"Compassion in Action\"), incluida por la AMGS en su paquete"
   - entity: "Mariano S. Cosentino"
     role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
@@ -124,19 +124,19 @@ rama_rovers:
 # Ponete de Pie Si…
 
 ## Resumen
-Sentados en el piso y en silencio, los protagonistas se paran cada vez que escuchan una frase que vivieron. Primero son experiencias de exclusión y de miedo; después, de cuidado y de seguridad. Mirar quién se para muestra la relación entre discriminación, exclusión y paz. Es una actividad de la etapa «De Pie».
+Sentados en el piso y en silencio, los protagonistas se paran cada vez que escuchan una frase que vivieron. Primero son experiencias de exclusión y de miedo; después, de cuidado y de seguridad. Mirar quién se para muestra la relación entre discriminación, exclusión y paz. Es una actividad de la etapa "De Pie".
 
 ## Objetivos
 - Explorar la relación entre discriminación, exclusión y paz en la propia vida y en la comunidad.
 - Reconocer también los lugares y las personas que nos dan seguridad.
 
 ## Preparación
-- Es una actividad para todo el grupo. Repasá las pautas de «espacio valiente» (en las notas).
+- Es una actividad para todo el grupo. Repasá las pautas de "espacio valiente" (en las notas).
 
 ## Desarrollo
 1. Elijan un narrador. Todos empiezan sentados en el piso.
-2. El narrador lee: «Cuando escuchen una frase, párense si vivieron esa experiencia. Miren alrededor y vuelvan a sentarse para la siguiente. Es una actividad en silencio: no hablen hasta que termine. La confianza es muy importante, así que no cuenten afuera del grupo lo que vivieron otros sin su permiso.»
-3. «Ponete de pie si…»
+2. El narrador lee: "Cuando escuchen una frase, párense si vivieron esa experiencia. Miren alrededor y vuelvan a sentarse para la siguiente. Es una actividad en silencio: no hablen hasta que termine. La confianza es muy importante, así que no cuenten afuera del grupo lo que vivieron otros sin su permiso."
+3. "Ponete de pie si…"
    - cambiaste cosas de tu vida diaria (de amigos, la forma de vestirte, la forma de hablar) para encajar;
    - a veces no te sentís bienvenido en tu grupo scout o en tu barrio;
    - alguien te dijo algo que te hizo sentir excluido;
@@ -145,7 +145,7 @@ Sentados en el piso y en silencio, los protagonistas se paran cada vez que escuc
 4. Charlen:
    - ¿Qué notaron en cómo se paraba el grupo? ¿Qué les dice eso de la exclusión en su comunidad? ¿Y de sus propias vidas?
    - ¿Cómo creen que responderían chicos de otras partes del país o del mundo?
-5. Repitan con estas frases. «Ponete de pie si…»
+5. Repitan con estas frases. "Ponete de pie si…"
    - te sentiste seguro en tu grupo scout y en tu barrio;
    - en el último mes hiciste algo para defender a alguien;
    - tenés un adulto (dirigente, docente, madre, padre, pariente) que se preocupa por vos;
@@ -161,16 +161,16 @@ Sentados en el piso y en silencio, los protagonistas se paran cada vez que escuc
 - Las frases pueden destapar situaciones graves. Si alguien se para en la de amenazas o miedo, buscá un momento a solas después para preguntarle cómo está, y seguí el protocolo de protección de tu organización si hace falta.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Un espacio valiente.** Algunas actividades de este paquete hacen aflorar suposiciones, prejuicios y experiencias personales. Antes de empezar, el original propone acordar con el grupo pautas de respeto y confidencialidad, dejar claro que el espacio es seguro para todos, estar atento a lo que pasa en la comunidad y en el mundo que pueda estar afectando a alguien, evitar generalizaciones, cuidar que todas las voces tengan lugar y avisar a quién pueden recurrir si algo los hace sentir mal. Si el grupo se mete en una charla profunda, está bien cambiar el plan para darle tiempo.
 
 ## Texto original completo de la actividad
 
-Actividad «Please Stand If...» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Please Stand If..." del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 PLEASE STAND IF... Explore the link between discrimination, exclusion, and peace. BE PREPARED This is an activity for your whole group. IDEA PROVIDED BY The PeaceJam Foundation. ACTIVITY STEPS 1. Choose a narrator and then start the activity by sitting on the floor. 2. The narrator reads the following: “When you hear a statement, stand up if you have had that experience. Look around the room, then sit down again ready for the next statement. This is a silent activity so please do not talk until the activity is completed. Trust is very important, so do not share other people's personal experiences outside this group without their permission." “Please Stand If…” • I have made changes in my daily life (for example, changing friends, how I dress, how I talk) to fit in • Sometimes I do not feel welcome in my Girl Guide/ Girl Scout troop and local community • Someone has said something to me that has made me feel excluded Me, a friend or a family member has been threatened because of race, ethnicity gender or nationality Someone you know personally has been in a situation where they have been scared for their safety 3. Let’s reflect What did you notice from our pattern of standing up? What does this tell you about exclusion in your community? What does this tell you about your own lives? How do you think young people in other parts of your country or other parts of the world would respond to these statements? 4. Now repeat the activity using the following prompts: “Please Stand If…” • You have felt safe in your Girl Guide/ Girl Scout troop and local community • You have done something to stand up for someone in the past month. • You have an adult (leader, teacher, parent, relative) that cares about you. • Someone has done something nice for you in the past week. • You have a place you can go to in your local area or community that feels safe and peaceful. 5. Let’s reflect • What did you notice from your group's pattern of standing up? What does this tell you about your community? • How do you think young people in other parts of your country or other parts of the world would respond to these statements? • What does this activity tell you about the relationship between peace and discrimination in your lives? This activity is from the PeaceJam Foundation Compassion in Action curriculum
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Please Stand If...». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Please Stand If...". London: WAGGGS.

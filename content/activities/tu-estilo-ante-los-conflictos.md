@@ -171,7 +171,7 @@ Trabaja los requisitos **Reconocer** y **Responder** del desafío Diálogo para 
 4. Conversen por qué eligió cada uno su cuadrado. Remarcá que ningún estilo está bien o mal.
 5. Preguntá en qué cuadrado les hubiera gustado pararse antes de ese desacuerdo, y por qué.
 6. Repartí el cuestionario para que registren sus tendencias naturales. Adaptá el lenguaje al grupo (por ejemplo, leelo en voz alta).
-7. Quien quiera, comparte sus resultados. El objetivo es mostrar que todos tenemos un estilo «por defecto» y que cada estilo tiene fortalezas y límites.
+7. Quien quiera, comparte sus resultados. El objetivo es mostrar que todos tenemos un estilo "por defecto" y que cada estilo tiene fortalezas y límites.
 
 ## Cierre
 - ¿Qué te pasa con tu estilo? ¿Cuáles son sus fortalezas y sus dificultades?

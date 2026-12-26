@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/abogar-por-el-cambio-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.03"
+version: "1.04"
 permiso_opcional:
   - wagggs
 
@@ -86,7 +86,7 @@ references:
   - title: "Advocate for change (actividad similar, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
@@ -191,7 +191,7 @@ Identificá un político o autoridad ambiental local que haya mostrado interés 
 Escribí una carta educada y respetuosa que incluya:
 
 1. **Presentación**: Quién sos y por qué te importa el tema.
-2. **Observaciones**: Lo que has visto en tu comunidad.
+2. **Observaciones**: Lo que viste en tu comunidad.
 3. **Sugerencias específicas**:
    - Más contenedores de reciclaje
    - Campañas de concientización

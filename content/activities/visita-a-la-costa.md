@@ -198,7 +198,7 @@ Visitá una playa con marea baja y observá animales y plantas que viven en la o
 ## Cierre
 - ¿Qué animales y plantas encontraste en la playa?
 - ¿Cómo sobreviven en este hábitat?
-- ¿Qué compromiso adquieres para proteger la costa?
+- ¿Qué compromiso asumís para proteger la costa?
 
 ---
 ## Texto original completo de la actividad

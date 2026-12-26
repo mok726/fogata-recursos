@@ -79,11 +79,11 @@ references:
   - title: "Scouting Games, by Robert Baden-Powell"
     author: "The Online Books Page"
     url: "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141"
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Contrabandistas» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"Contrabandistas\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
-  - title: "Juegos de noche: «Ataque nocturno por el río» (versión parecida del mismo juego)"
+  - title: "Juegos de noche: \"Ataque nocturno por el río\" (versión parecida del mismo juego)"
     author: "Ágora Marianista"
     url: "https://www.marianistas.org/"
 
@@ -158,8 +158,8 @@ Un grupo de contrabandistas llega "desde el mar" e intenta desembarcar su carga 
 Un juego de día o de noche entre contrabandistas que desembarcan y guardacostas que vigilan.
 
 1. Se arman dos grupos: los contrabandistas y los guardacostas.
-2. El original no dice cómo se marca el terreno, así que el grupo lo acuerda antes de empezar. Por ejemplo: una línea larga (un camino, un alambrado o una hilera de árboles) hace de costa; todo lo que queda de un lado es el «mar», y en el mar se marca un punto que es el «bote», desde donde salen los contrabandistas y adonde tienen que volver. Del lado de tierra, cerca de la costa, se marca la base llamada «la Cueva de los Contrabandistas».
-3. Cada contrabandista lleva su mercadería: un ladrillo. Tienen que salir del bote, cruzar la costa («desembarcar») en el punto que elijan, esconder la mercadería en la cueva y volver al bote.
+2. El original no dice cómo se marca el terreno, así que el grupo lo acuerda antes de empezar. Por ejemplo: una línea larga (un camino, un alambrado o una hilera de árboles) hace de costa; todo lo que queda de un lado es el "mar", y en el mar se marca un punto que es el "bote", desde donde salen los contrabandistas y adonde tienen que volver. Del lado de tierra, cerca de la costa, se marca la base llamada "la Cueva de los Contrabandistas".
+3. Cada contrabandista lleva su mercadería: un ladrillo. Tienen que salir del bote, cruzar la costa ("desembarcar") en el punto que elijan, esconder la mercadería en la cueva y volver al bote.
 4. Los guardacostas se reparten para vigilar la costa, que es larga. Algunos quedan como vigías solitarios, cada uno en su punto.
 5. El resto de los guardacostas espera acampado en su puesto. No se puede mover hasta que un vigía dé la alarma.
 6. Apenas un vigía ve desembarcar a los contrabandistas, da la alarma y junta al resto para atacar.
@@ -187,10 +187,10 @@ Un juego de día o de noche entre contrabandistas que desembarcan y guardacostas
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. X (Seamanship Games), juego 3: «Smugglers». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. X (Seamanship Games), juego 3: "Smugglers". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

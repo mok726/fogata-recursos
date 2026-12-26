@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -87,7 +87,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de la «Recopilación de experiencias de la campaña 2012 Jugando juntos/as» de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de la \"Recopilación de experiencias de la campaña 2012 Jugando juntos/as\" de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -185,7 +185,7 @@ Preparen una tarjeta por mujer, con su nombre y lo que logró. Algunos ejemplos:
   - Olave Baden-Powell, Jefa Guía Mundial.
 
 ## Desarrollo
-1. **Cada mujer con su logro (todo el Grupo):** al estilo de «cada oveja con su pareja», repartan a cada protagonista el nombre de una mujer o una reseña de lo que hizo. Los Rovers ayudan a los más chicos. Cuando el dirigente dice «¡ya!», cada uno busca su pareja. Al final, cada pareja presenta a su mujer.
+1. **Cada mujer con su logro (todo el Grupo):** al estilo de "cada oveja con su pareja", repartan a cada protagonista el nombre de una mujer o una reseña de lo que hizo. Los Rovers ayudan a los más chicos. Cuando el dirigente dice "¡ya!", cada uno busca su pareja. Al final, cada pareja presenta a su mujer.
 2. **Cómo vivían nuestras abuelas:** una semana antes, pidan que pregunten a sus abuelas cómo vivían cuando eran chicas. Después, por equipos (pueden mezclar ramas), ponen en común lo que averiguaron y actúan una escena de cómo se vivía hace 60 años. Cierren con un debate: ¿qué cambió? ¿Cómo creen que será en el futuro?
 3. **Mural:** armen un mural con los logros de las mujeres, con fechas y fotos.
 4. **Línea de tiempo (Caminantes y Rovers):**

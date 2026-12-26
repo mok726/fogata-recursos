@@ -198,7 +198,7 @@ Realizá experimentos para entender la salinidad, densidad y el ciclo del agua m
 - ¿Qué aprendiste sobre la salinidad y densidad del agua?
 - ¿Por qué el agua es más salada en algunos lugares que en otros?
 - ¿Cómo afecta la temperatura a la densidad del agua?
-- ¿Qué compromiso adquieres para cuidar los océanos?
+- ¿Qué compromiso asumís para cuidar los océanos?
 
 ---
 ## Texto original completo de la actividad

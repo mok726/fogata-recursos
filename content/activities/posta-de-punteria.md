@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Una carrera de postas de puntería: cada jugador tiene que voltear un blanco con pelotas de tenis.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Delante de cada equipo, a unos 9 metros, se para un blanco: un bolo, o una botella de plástico con un poco de arena para que no se caiga sola.
 2. Cada equipo tiene tres pelotas de tenis.
@@ -169,7 +169,7 @@ Teams in file; some target (Indian club) set up about 10 yards in front of each 
 Teams in line, a bucket about 30 yards in front of each team in the centre of a circle (radius about 3 yards). Placed round the circle three potatoes for each member of the team. Teams run to the edge of the circle, and each player tries to throw his three potatoes into his team’s bucket. A player, when all his potatoes are in the bucket, may help by throwing BACK potatoes which miss. First team back at the start with all its potatoes in the bucket wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 77, «Target Relay» y n.º 72, «Potato Team Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 77, "Target Relay" y n.º 72, "Potato Team Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Nos parecemos"
 image: "/imagenes/actividades/nos-parecemos-me-gusta-me-desagrada.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Una pizarra o afiche"
-  - "La plantilla de dos columnas «Me gusta» y «Me desagrada» (en el material original)"
+  - "La plantilla de dos columnas \"Me gusta\" y \"Me desagrada\" (en el material original)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -145,11 +145,11 @@ rama_rovers:
 # Nos Parecemos: Me Gusta y Me Desagrada
 
 ## Resumen
-Sentados en ronda, cada uno dice en voz alta «Me gusta…» (algo que le gusta o una afición) y «Me desagrada…». Los que comparten ese sentimiento levantan la mano y el educador anota las coincidencias. Se empieza por los gustos para ir avanzando hacia otros sentimientos, y se cierra conversando sobre la empatía.
+Sentados en ronda, cada uno dice en voz alta "Me gusta…" (algo que le gusta o una afición) y "Me desagrada…". Los que comparten ese sentimiento levantan la mano y el educador anota las coincidencias. Se empieza por los gustos para ir avanzando hacia otros sentimientos, y se cierra conversando sobre la empatía.
 
 ## Desarrollo
 1. Sentá al grupo en ronda. Elegí al azar, o como te parezca, a quien empieza.
-2. Pedile que diga en voz alta algo que le gusta especialmente o una afición y algo que le desagrada, así: «Me gusta…» y «Me desagrada…».
+2. Pedile que diga en voz alta algo que le gusta especialmente o una afición y algo que le desagrada, así: "Me gusta…" y "Me desagrada…".
 3. Quienes compartan esos sentimientos levantan la mano. Anotá las coincidencias en la plantilla de dos columnas: te van a hacer falta para la reflexión final.
 4. Seguí la ronda en el sentido de las agujas del reloj hasta que todos hayan hablado. Después pasen a la reflexión.
 
@@ -161,7 +161,7 @@ Sentados en ronda, cada uno dice en voz alta «Me gusta…» (algo que le gusta 
 
 ## Notas para el educador
 - La empatía es fundamental para entender lo que otra persona quiere transmitirnos y relacionarnos mejor. Sin ella no podemos conocer en profundidad lo que viven y sienten los demás ni ayudarlos de verdad.
-- Hay una versión para chicos más chicos con gustos y miedos: «Nos Parecemos: Me Gusta y Me Da Miedo».
+- Hay una versión para chicos más chicos con gustos y miedos: "Nos Parecemos: Me Gusta y Me Da Miedo".
 
 
 ## Texto original completo de la actividad
@@ -207,6 +207,6 @@ Es muy importante saber que muchas personas comparten con nosotros/as los mismos
 Lo que genera el sentimiento Apuntar en cada columna las coincidencias Me gusta Me desagrada
 
 ---
-**Fuente:** *Nos parecemos*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Nos parecemos*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

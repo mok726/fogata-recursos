@@ -3,7 +3,7 @@ title: "Conocé a la IA"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/conoce-a-la-ia/"
-description: "Juego de memoria por grupos: cuatro herramientas de IA (chatbot «amigo», filtro de belleza, ayudante de tareas y página «Para vos») y sus cartas de beneficio y de riesgo, para pensar quién hay detrás de cada tecnología."
+description: "Juego de memoria por grupos: cuatro herramientas de IA (chatbot \"amigo\", filtro de belleza, ayudante de tareas y página \"Para vos\") y sus cartas de beneficio y de riesgo, para pensar quién hay detrás de cada tecnología."
 summary: "Un juego de memoria para ver beneficios y riesgos de la IA."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -26,7 +26,7 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "Un juego de 12 tarjetas «Conocé a la IA» por grupo (en la ficha)"
+  - "Un juego de 12 tarjetas \"Conocé a la IA\" por grupo (en la ficha)"
   - "Papel afiche"
   - "Marcadores"
 tools: []
@@ -58,7 +58,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -74,7 +74,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -123,7 +123,7 @@ rama_rovers:
 # Conocé a la IA
 
 ## Resumen
-Cuatro herramientas de IA que muchos chicos usan (un chatbot «amigo», un filtro de belleza, un ayudante para la tarea y la página de recomendaciones «Para vos») tienen cosas buenas y riesgos. Con un juego de memoria, cada grupo tiene que encontrar el par beneficio-riesgo de cada herramienta y charlar qué hace en realidad y quién la creó.
+Cuatro herramientas de IA que muchos chicos usan (un chatbot "amigo", un filtro de belleza, un ayudante para la tarea y la página de recomendaciones "Para vos") tienen cosas buenas y riesgos. Con un juego de memoria, cada grupo tiene que encontrar el par beneficio-riesgo de cada herramienta y charlar qué hace en realidad y quién la creó.
 
 ## Objetivos
 - Ver que la IA puede traer beneficios y también riesgos.
@@ -133,13 +133,13 @@ Cuatro herramientas de IA que muchos chicos usan (un chatbot «amigo», un filtr
 - Por grupo, armá 12 tarjetas: 4 de **herramienta**, 4 de **beneficio** y 4 de **riesgo** (texto abajo). Separá las de herramienta de las otras ocho.
 - Tené listo un papel afiche y marcadores para el cierre.
 
-**Tarjetas «Conocé a la IA»**
+**Tarjetas "Conocé a la IA"**
 | Herramienta | Beneficio | Riesgo |
 |---|---|---|
-| Chatbot «amigo» o app de compañía | Puede sentirse como un lugar seguro para hacer preguntas o practicar cómo hablar de sentimientos que todavía no te animás a decirle a otra persona. | No puede interesarse de verdad por vos, y algunas apps están hechas para que sigas conversando el mayor tiempo posible, lo que no siempre es bueno para vos. |
+| Chatbot "amigo" o app de compañía | Puede sentirse como un lugar seguro para hacer preguntas o practicar cómo hablar de sentimientos que todavía no te animás a decirle a otra persona. | No puede interesarse de verdad por vos, y algunas apps están hechas para que sigas conversando el mayor tiempo posible, lo que no siempre es bueno para vos. |
 | Filtro de belleza para fotos | Puede ser una forma divertida y creativa de editar fotos, probar looks nuevos o expresarte. | Muchas veces los filtros se basan en modelos de belleza muy estrechos, que pueden afectar cómo te sentís con tu apariencia real. |
 | Ayudante de tarea o de estudio | Puede explicarte un tema complicado de otra manera o ayudarte a arrancar cuando te trabás. | Puede decir cosas equivocadas con mucha seguridad, y si confiás demasiado en él no desarrollás la habilidad por tu cuenta. |
-| Página de recomendaciones («Para vos») | Puede ayudarte a descubrir contenido, comunidades y creadores que de verdad te gustan. | Está hecha para que sigas deslizando, y con el tiempo puede mostrarte contenido cada vez más extremo o más limitado para mantener tu atención. |
+| Página de recomendaciones ("Para vos") | Puede ayudarte a descubrir contenido, comunidades y creadores que de verdad te gustan. | Está hecha para que sigas deslizando, y con el tiempo puede mostrarte contenido cada vez más extremo o más limitado para mantener tu atención. |
 
 ## Desarrollo
 1. Armá grupos de 3 a 5. Cada grupo pone las 4 tarjetas de herramienta boca arriba, a la vista de todos, y mezcla las 8 de beneficio y riesgo boca abajo.
@@ -154,8 +154,8 @@ Cuatro herramientas de IA que muchos chicos usan (un chatbot «amigo», un filtr
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
-- No hace falta ser experto. En palabras simples: la IA usa muchísima información para encontrar patrones, hacer predicciones o crear contenido (textos, imágenes, recomendaciones). No «piensa» ni «siente» como una persona.
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
+- No hace falta ser experto. En palabras simples: la IA usa muchísima información para encontrar patrones, hacer predicciones o crear contenido (textos, imágenes, recomendaciones). No "piensa" ni "siente" como una persona.
 - La IA la hacen personas: ellas deciden para qué la diseñan, de dónde aprende y cómo se usa. Por eso puede ser útil y creativa, pero también repetir errores, estereotipos y desigualdades que ya existen.
 - Si a un grupo le cuesta decir quién hizo la herramienta, ayudá con preguntas: ¿una persona real ve lo que escribís o subís? ¿Quién decide cómo responde y qué quiere que sigas haciendo (charlar, buscar, editar)?
 - Con los más chicos, usá sólo dos pares (por ejemplo, el filtro de belleza y la página de recomendaciones).
@@ -168,9 +168,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 2: Conoce a la IA».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 2: Conoce a la IA".

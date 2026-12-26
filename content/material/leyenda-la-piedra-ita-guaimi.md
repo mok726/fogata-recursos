@@ -28,4 +28,4 @@ Esta piedra, en otro tiempo, fue una muchacha desobediente, mal mandada, y que n
 
 Habiéndola mandado su madre en busca de agua al río, salió con el cántaro en la cabeza, refunfuñando entre dientes, viendo lo cual Tupá (Dios), indignado, la transformó en piedra, en el momento que llegaba a la orilla, y desde entonces ha quedado petrificada en castigo de su desobediencia.
 
-Hasta hace poco, y aun hoy, algunos indios, sobre todo los guayanás, al pasar por allí, no se atrevían a tocar la tal piedra, ni hablar fuerte delante de ella, porque tenían la creencia de que la Itá-Guaimí se enojaba, e inmediatamente sobrevenía una gran tormenta, de modo que ya cerca de allí se decían con aire misterioso: «¡Chaque Itá-Guaimí!» (Cuidado con la Itá-Guaimí).
+Hasta hace poco, y aun hoy, algunos indios, sobre todo los guayanás, al pasar por allí, no se atrevían a tocar la tal piedra, ni hablar fuerte delante de ella, porque tenían la creencia de que la Itá-Guaimí se enojaba, e inmediatamente sobrevenía una gran tormenta, de modo que ya cerca de allí se decían con aire misterioso: "¡Chaque Itá-Guaimí!" (Cuidado con la Itá-Guaimí).

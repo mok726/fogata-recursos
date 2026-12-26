@@ -4,12 +4,12 @@ duration: "Varios momentos"
 duration_detail: "Un momento para presentar al personaje y otro para la carta; después, a lo largo del año y en el campamento."
 layout: "layouts/activity.njk"
 permalink: "/activities/el-senor-leal/"
-description: "Un personaje de la Colonia en cuyo «saco» los Castores escriben o dibujan lo que les gusta de estar juntos. A partir de eso, votan con calcomanías las actitudes más importantes y construyen la imagen de su Colonia ideal, que va a ser su carta de convivencia."
+description: "Un personaje de la Colonia en cuyo \"saco\" los Castores escriben o dibujan lo que les gusta de estar juntos. A partir de eso, votan con calcomanías las actitudes más importantes y construyen la imagen de su Colonia ideal, que va a ser su carta de convivencia."
 summary: "Un personaje mural y una carta de convivencia hecha por los Castores."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Monsieur Loyal» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Monsieur Loyal\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-senor-leal.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1156-monsieur_loyal"
-    caption: "Ficha original: «Monsieur Loyal» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Monsieur Loyal\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -118,7 +118,7 @@ rama_rovers:
 # El Señor Leal
 
 ## Resumen
-Monsieur Loyal (el Señor Leal) es un soporte común de la Colonia en el que los Castores escriben, hacen escribir o dibujan lo que les gusta cuando están juntos. A partir de eso, votan las actitudes más importantes para convivir bien y construyen una imagen de su Colonia ideal, que funciona como carta de convivencia. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir».
+Monsieur Loyal (el Señor Leal) es un soporte común de la Colonia en el que los Castores escriben, hacen escribir o dibujan lo que les gusta cuando están juntos. A partir de eso, votan las actitudes más importantes para convivir bien y construyen una imagen de su Colonia ideal, que funciona como carta de convivencia. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir".
 
 ## Objetivos
 - Reforzar la cohesión del grupo.
@@ -135,28 +135,28 @@ El Señor Leal es un personaje del marco simbólico de los Baladins: un soporte 
 Con toda la Colonia, varias veces durante el año y en el campamento:
 - Si todavía no lo conocen, presentá al Señor Leal contando su historia y explicando quién es y para qué sirve (en el original hay una canción y un video).
 - Después, la Colonia puede reunirse en consejo para fabricar su propio soporte, según el marco simbólico o el tema del año.
-- Dedicá un momento a escribir, hacer escribir o dibujar lo que les gusta de los demás castores: «Cuando estoy con mis amigos castores me pone contento cuando…». Por ejemplo: «Me pone contento cuando nos saludamos al empezar la reunión», «… cuando otro castor me ayuda a atarme los cordones», «… cuando jugamos a los piratas juntos».
+- Dedicá un momento a escribir, hacer escribir o dibujar lo que les gusta de los demás castores: "Cuando estoy con mis amigos castores me pone contento cuando…". Por ejemplo: "Me pone contento cuando nos saludamos al empezar la reunión", "… cuando otro castor me ayuda a atarme los cordones", "… cuando jugamos a los piratas juntos".
 
 ### 2. La carta de la Colonia
 Con toda la Colonia. Antes de empezar: si la carta de convivencia ya existe y la hicieron con los chicos, lo que surja debería parecerse; si la hizo solo el equipo de dirigentes, esta actividad sirve para mejorarla; si no hay carta, esta actividad sirve para crearla.
 - Reúnan la Colonia en consejo para hacer una lista de cosas importantes para convivir bien, inspirándose en lo que quedó en el saco del Señor Leal.
 - Explicales que van a pensar juntos cómo sería su Colonia ideal votando las actitudes que les parecen más importantes.
 - Para priorizar, cada chico recibe la misma cantidad de calcomanías (o bolitas, u otra cosa) y las reparte como quiera entre los puntos de la lista: todas en el mismo lugar, 5 en uno y 3 en otro, una en cada uno… Así aparecen las actitudes que más les importan.
-- Juntos, imaginen y construyan una representación de SU Colonia ideal con lo priorizado, y decórenla. Por ejemplo, si eligieron «tomarnos el tiempo de saludarnos», pueden dibujar a un chico y un dirigente chocando los puños.
+- Juntos, imaginen y construyan una representación de SU Colonia ideal con lo priorizado, y decórenla. Por ejemplo, si eligieron "tomarnos el tiempo de saludarnos", pueden dibujar a un chico y un dirigente chocando los puños.
 
 ## Cierre
 La imagen de la Colonia ideal se puede modificar, actualizar o completar durante el año y en el campamento, a medida que cambian las cosas importantes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Marco simbólico:** el Señor Leal y la Colonia («ribambelle») son parte del marco simbólico de los Baladins de Les Scouts, presentado en su «Légende des Baladins». Adaptalo al de su Colonia.
+- **Marco simbólico:** el Señor Leal y la Colonia ("ribambelle") son parte del marco simbólico de los Baladins de Les Scouts, presentado en su "Légende des Baladins". Adaptalo al de su Colonia.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Monsieur Loyal»
+### Baladins: "Monsieur Loyal"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1156-monsieur_loyal>
 
@@ -209,9 +209,9 @@ Avec toute la ribambelle, régulièrement au cours de l’année et au camp
 
 - Si cela n’est pas déjà fait, présente Monsieur Loyal à ta ribambelle en racontant son histoire, et explique aux baladins qui il est et à quoi il sert. Tu peux aussi leur faire écouter la chanson (Monsieur Loyal) ou regarder le clip avec eux.
 - Suite à la découverte de ce personnage haut en couleurs, ta ribambelle peut tenir conseil pour confectionner son propre support en fonction du cadre imaginaire de ta section ou du thème de l’année par exemple.
-- Enfin, prends un moment avec les baladins pour écrire, faire écrire ou dessiner ce qu’ils apprécient particulièrement chez les baladins. « Quand je suis avec mes copains baladins ça me fait plaisir quand… ».
+- Enfin, prends un moment avec les baladins pour écrire, faire écrire ou dessiner ce qu’ils apprécient particulièrement chez les baladins. "Quand je suis avec mes copains baladins ça me fait plaisir quand…".
 
-Exemple : un enfant pourrait écrire, dessiner : « Ça me fait plaisir quand on se dit bonjour au début de la réunion. », « Ça me fait plaisir quand un autre bala vient m’aider à faire mes lacets. », «  Ça me fait plaisir bien quand on joue aux pirates ensemble. », etc.
+Exemple : un enfant pourrait écrire, dessiner : "Ça me fait plaisir quand on se dit bonjour au début de la réunion.", "Ça me fait plaisir quand un autre bala vient m’aider à faire mes lacets.", "Ça me fait plaisir bien quand on joue aux pirates ensemble.", etc.
 
 La charte de ribambelle
 
@@ -231,7 +231,7 @@ Il n’y a pas encore de charte dans ta section ? Cette activité te permet d’
 - Pour prioriser les points d’attention pour bien vivre ensemble, distribue le même nombre de gommettes (ou billes ou autres) à chaque enfant. Chacun répartit ses gommettes (ou billes ou autres) sur les points de la liste, comme il le souhaite : toutes les gommettes peuvent être mises au même endroit, 5 sur un des points et 3 sur un autre, une partout… L’objectif est que chaque baladin comprenne qu’il va choisir les valeurs qui lui paraissent le(s) plus importante(s). Au terme de cette étape, vont apparaitre les attitudes que les baladins trouvent les plus intéressantes pour votre ribambelle.
 - Ensemble, imaginez puis construisez une représentation de VOTRE ribambelle idéale sur base des éléments qui ont été priorisés, puis décorez-la.
 
-Exemple : Si on a priorisé « prendre le temps de se dire bonjour », on pourrait l’illustrer avec un enfant et un animateur se faisant un check.
+Exemple : Si on a priorisé "prendre le temps de se dire bonjour", on pourrait l’illustrer avec un enfant et un animateur se faisant un check.
 
 Petit +
 

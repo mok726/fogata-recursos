@@ -166,7 +166,7 @@ Un juego de movimiento corto.
 **Opción A: Asiento caliente.** ¡El objetivo es representar el Concurso de Talentos!
 1. Repasen qué aprendió cada personaje: Ummy aprendió sobre las necesidades de nutrición de las chicas; Rojo, que necesita más hierro; Zarook, que chicas y chicos merecen una buena alimentación; Rio, lo importantes que son los suplementos de hierro y ácido fólico.
 2. Formen grupos de cuatro, cada uno con una silla. Susurrá a cada integrante el nombre de uno de los cuatro personajes (en secreto).
-3. En cada grupo, se turnan para sentarse en la silla (el «asiento caliente») y actuar como su personaje. ¡El resto le hace preguntas sobre su alimentación para descubrir quién es!
+3. En cada grupo, se turnan para sentarse en la silla (el "asiento caliente") y actuar como su personaje. ¡El resto le hace preguntas sobre su alimentación para descubrir quién es!
 
 **Opción B: Obstáculos para la salud.** ¡El objetivo es diseñar una carrera de obstáculos!
 1. Formen equipos. Cada equipo elige algunos objetos que serán sus obstáculos.
@@ -174,7 +174,7 @@ Un juego de movimiento corto.
 3. Con papel, lapiceras y cinta, cada equipo rotula sus obstáculos con un problema.
 4. Los equipos corren las carreras de los otros equipos.
 
-Ejemplo de obstáculos del original: «No recibir suficiente hierro» → «¡Comer más verduras de hoja verde oscuro!»; «No tomar los suplementos indicados» → «¡Tomar los suplementos de hierro y ácido fólico para ponernos fuertes!».
+Ejemplo de obstáculos del original: "No recibir suficiente hierro" → "¡Comer más verduras de hoja verde oscuro!"; "No tomar los suplementos indicados" → "¡Tomar los suplementos de hierro y ácido fólico para ponernos fuertes!".
 
 ### Recurso: Guion del Concurso de Talentos, episodio 3
 *Escenario: el departamento que comparten. Seis personajes: los cuatro adolescentes, el productor y un nutricionista. Los chicos están alrededor del celular de Rojo, con el altavoz puesto; del otro lado está el productor.*
@@ -199,7 +199,7 @@ Ejemplo de obstáculos del original: «No recibir suficiente hierro» → «¡Co
 
 **ZAROOK:** Yo me serví la mayor parte del huevo y las verduras primero, porque en mi familia siempre nos sirven a mi papá y a mí la mejor comida.
 
-**NUTRICIONISTA:** Eso no está bien. Todos ustedes, chicas y chicos, tienen derecho a una buena alimentación. Eso quiere decir que tanto los chicos como las chicas merecen comer un «plato arcoíris», en las cantidades adecuadas. ¿Sabían también que la alimentación de las chicas cambia a lo largo de su vida?
+**NUTRICIONISTA:** Eso no está bien. Todos ustedes, chicas y chicos, tienen derecho a una buena alimentación. Eso quiere decir que tanto los chicos como las chicas merecen comer un "plato arcoíris", en las cantidades adecuadas. ¿Sabían también que la alimentación de las chicas cambia a lo largo de su vida?
 
 **UMMY:** ¡No sabía! ¿Y qué tiene de distinto nuestra alimentación a nuestra edad?
 
@@ -243,27 +243,27 @@ Ejemplo de obstáculos del original: «No recibir suficiente hierro» → «¡Co
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - Se habla de menstruación: hacelo con naturalidad y respeto, sin chistes ni burlas. Nadie tiene que contar nada personal.
 - Obstáculos bajos y estables, sin trepar.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **Sobre los suplementos de hierro:** el original menciona los «suplementos semanales de hierro y ácido fólico» que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: «si tu médico o el centro de salud te los indican, tomalos». La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
-- No hagas «diagnósticos»: el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
+- **Sobre los suplementos de hierro:** el original menciona los "suplementos semanales de hierro y ácido fólico" que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: "si tu médico o el centro de salud te los indican, tomalos". La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
+- No hagas "diagnósticos": el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
 - **Si no se pueden reunir:** que lean el guion y entrevisten a alguien de su familia sobre alimentación.
 - **Si tienen tecnología:** ayudá al grupo a mandarle un correo a un nutricionista de confianza con preguntas sobre su alimentación.
-- La frase de Zarook («nos sirven a mi papá y a mí la mejor comida») es una buena entrada para hablar con los varones del grupo: ¿pasa en sus casas? ¿Qué pueden hacer ellos?
+- La frase de Zarook ("nos sirven a mi papá y a mí la mejor comida") es una buena entrada para hablar con los varones del grupo: ¿pasa en sus casas? ¿Qué pueden hacer ellos?
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades naranja: Plato caliente / Obstáculos para la salud».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad "Actividades naranja: Plato caliente / Obstáculos para la salud".

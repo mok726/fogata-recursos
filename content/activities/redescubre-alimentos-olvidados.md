@@ -177,7 +177,7 @@ Descubrí alimentos tradicionales que tus abuelos comían y que hoy están olvid
 ## Cierre
 - ¿Qué alimentos olvidados descubriste?
 - ¿Dónde se conseguían?
-- ¿Qué compromiso adquieres para redescubrir y valorar estos alimentos?
+- ¿Qué compromiso asumís para redescubrir y valorar estos alimentos?
 
 ---
 ## Texto original completo de la actividad

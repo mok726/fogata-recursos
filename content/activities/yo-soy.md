@@ -4,8 +4,8 @@ title: "Yo Soy"
 duration: "15 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/yo-soy/"
-description: "«Yo soy valiente porque una vez...». Cada protagonista completa una o dos frases y después las cuenta a la ronda. Para fortalecer la autoestima y la comunicación."
-summary: "Completar «Yo soy... porque una vez...» y contarlo."
+description: "\"Yo soy valiente porque una vez...\". Cada protagonista completa una o dos frases y después las cuenta a la ronda. Para fortalecer la autoestima y la comunicación."
+summary: "Completar \"Yo soy... porque una vez...\" y contarlo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -81,7 +81,7 @@ license:
   name: "© Junta de Andalucía – Sin autorización todavía"
   url: "https://www.juntadeandalucia.es/educacion/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el «Proyecto Gades: Acción tutorial en Educación Infantil y Primaria» (José Antonio Pacheco Calvo, coord., Consejería de Educación de la Junta de Andalucía, Sevilla, 2000). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el \"Proyecto Gades: Acción tutorial en Educación Infantil y Primaria\" (José Antonio Pacheco Calvo, coord., Consejería de Educación de la Junta de Andalucía, Sevilla, 2000). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Consejería de Educación de la Junta de Andalucía (Proyecto Gades): autorización solicitada el 19/11/2026, esperando respuesta."
   status: "permiso-pendiente"
@@ -92,7 +92,7 @@ attributions:
     role: "autor de la actividad original"
     year: 2000
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"

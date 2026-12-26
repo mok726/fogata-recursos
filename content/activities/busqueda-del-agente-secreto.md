@@ -158,7 +158,7 @@ rama_rovers:
 # La Búsqueda del Agente Secreto
 
 ## Resumen
-Una búsqueda del tesoro por equipos: hay que descifrar pistas, encontrar objetos o lugares escondidos y resolver un desafío creativo en cada punto. La idea es vivir el «fluir» (esa concentración y disfrute de cuando estamos metidos en algo), además de la observación, la deducción y el compañerismo.
+Una búsqueda del tesoro por equipos: hay que descifrar pistas, encontrar objetos o lugares escondidos y resolver un desafío creativo en cada punto. La idea es vivir el "fluir" (esa concentración y disfrute de cuando estamos metidos en algo), además de la observación, la deducción y el compañerismo.
 
 ## Desarrollo
 1. Escondé pistas en una zona delimitada, como una plaza o un parque.
@@ -177,7 +177,7 @@ Una búsqueda del tesoro por equipos: hay que descifrar pistas, encontrar objeto
 - Armar una minescultura con ramitas y hojas.
 - Encontrar un residuo y tirarlo donde corresponde.
 - Ver un pájaro u otro animal pequeño.
-- «Llevarse» una flor sin cortarla (por ejemplo, en una foto o un dibujo).
+- "Llevarse" una flor sin cortarla (por ejemplo, en una foto o un dibujo).
 - Sacarse la foto grupal más divertida.
 
 ## Cierre

@@ -5,8 +5,8 @@ duration: "2 h 30 min"
 duration_detail: "2 horas y media (123 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-diarios-de-la-calle/"
-description: "Cine-debate con «Diarios de la calle» (Freedom Writers, 2007): una profesora cambia la vida de un curso de adolescentes marginados proponiéndoles escribir un diario."
-summary: "Ver «Diarios de la calle» y charlar sobre cómo un gesto puede cambiar vidas."
+description: "Cine-debate con \"Diarios de la calle\" (Freedom Writers, 2007): una profesora cambia la vida de un curso de adolescentes marginados proponiéndoles escribir un diario."
+summary: "Ver \"Diarios de la calle\" y charlar sobre cómo un gesto puede cambiar vidas."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -29,7 +29,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «Diarios de la calle» (cada Grupo la consigue por su cuenta)
+  - "La película \"Diarios de la calle\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Hojas y lapiceras
 tools: []
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -148,11 +148,11 @@ rama_rovers:
 # Cine Debate: Diarios de la Calle
 
 ## Resumen
-Erin Gruwell es una profesora recién recibida a la que le toca, como primer trabajo, un curso de una escuela de Long Beach (California) con chicos de barrios marginados, que viven la violencia entre pandillas todos los días. Después de un mal arranque, encuentra la forma de acercarse: les habla de Ana Frank y de otros adolescentes que vivieron grandes tragedias y escribieron sobre ellas, y les propone escribir sus propias historias en un diario. Está basada en una historia real, la de «Los escritores de la libertad», a mediados de los años 90.
+Erin Gruwell es una profesora recién recibida a la que le toca, como primer trabajo, un curso de una escuela de Long Beach (California) con chicos de barrios marginados, que viven la violencia entre pandillas todos los días. Después de un mal arranque, encuentra la forma de acercarse: les habla de Ana Frank y de otros adolescentes que vivieron grandes tragedias y escribieron sobre ellas, y les propone escribir sus propias historias en un diario. Está basada en una historia real, la de "Los escritores de la libertad", a mediados de los años 90.
 
 Sirve para ver que un gesto adecuado en el momento adecuado puede cambiarle la vida a otro, y para analizar las causas de la marginalidad y cómo afecta la vida diaria y los estudios.
 
-> **Película:** «Diarios de la calle» (Freedom Writers, Alemania y EE. UU., 2007, 123 min, dirigida por Richard LaGravenese). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
+> **Película:** "Diarios de la calle" (Freedom Writers, Alemania y EE. UU., 2007, 123 min, dirigida por Richard LaGravenese). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
 ## Desarrollo
 - **Erin:** ¿cómo empieza su relación con los chicos? ¿Cómo reacciona ante el mal comienzo? ¿Por qué la historia de Ana Frank les sirve de ejemplo? ¿Cómo reaccionan cuando les propone escribir un diario?
@@ -193,8 +193,8 @@ de acercarse a ellos: les hablará de Ana Frank y otros adolescentes menos
 afortunados que ellos que vivieron grandes tragedias humanas y escribieron
 sobre ellas...
 Diarios de la calle está inspirada en una historia real, la de la profesora de
-un instituto, Erin Gruwell y en los diarios de un grupo de adolescentes «Los
-escritores de la libertad», de Long Beach, California, Estados Unidos, tras los
+un instituto, Erin Gruwell y en los diarios de un grupo de adolescentes "Los
+escritores de la libertad", de Long Beach, California, Estados Unidos, tras los
 disturbios de 1992 por conflictos interraciales. Está ambientada en los alrededores del Instituto Wilson Classical en Long Beach, a mediados de los 90 y
 expone la fuerza creativa y didáctica de una mujer, que deja sus prejuicios y
 técnicas tradicionales para ejercer su tarea con grupo de adolescentes marginales.

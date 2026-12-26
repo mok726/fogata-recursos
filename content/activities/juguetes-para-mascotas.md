@@ -4,7 +4,7 @@ title: "Juguetes para Mascotas"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/juguetes-para-mascotas/"
-description: "Con cartón, tubos y botellas, cada uno fabrica un juguete de «enriquecimiento» para una mascota (pelota con premio para un gato, túnel para un hámster, caja para romper para un perro) y aprende las cinco necesidades de bienestar animal."
+description: "Con cartón, tubos y botellas, cada uno fabrica un juguete de \"enriquecimiento\" para una mascota (pelota con premio para un gato, túnel para un hámster, caja para romper para un perro) y aprende las cinco necesidades de bienestar animal."
 summary: "Fabricar juguetes caseros para mascotas."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Make enrichment toys for pets» (The Scout Association)"
+  - title: "Idea de base: \"Make enrichment toys for pets\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/make-enrichment-toys-for-pets/"
 
 # ========== LICENCIA ==========
@@ -132,7 +132,7 @@ rama_rovers: []
 # Juguetes para Mascotas
 
 ## Resumen
-Las mascotas necesitan jugar para estar sanas y contentas, y para hacer cosas naturales como buscar, perseguir, morder o explorar. Con materiales reciclados, cada uno fabrica un juguete de «enriquecimiento» para su mascota o la de alguien conocido.
+Las mascotas necesitan jugar para estar sanas y contentas, y para hacer cosas naturales como buscar, perseguir, morder o explorar. Con materiales reciclados, cada uno fabrica un juguete de "enriquecimiento" para su mascota o la de alguien conocido.
 
 ## Objetivos
 - Conocer las cinco necesidades de bienestar de un animal.

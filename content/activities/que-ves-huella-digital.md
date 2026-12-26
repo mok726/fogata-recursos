@@ -8,7 +8,7 @@ summary: "Entender qué es la huella digital, qué dice de nosotros y cómo cuid
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Qué ves?» (p. 126-128)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Qué ves?\" (p. 126-128)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -126,7 +126,7 @@ rama_rovers:
 # ¿Qué Ves?
 
 ## Resumen
-Cada vez que nos conectamos con una computadora, un celular, una tablet, un televisor «inteligente», una consola o cualquier aparato que comparte contenido, dejamos rastros de nuestros datos y acciones: esa es nuestra **huella digital**. Si usás internet, tenés una. Y lo que los demás piensan de nosotros a partir de cómo actuamos en línea es nuestra **impresión digital**.
+Cada vez que nos conectamos con una computadora, un celular, una tablet, un televisor "inteligente", una consola o cualquier aparato que comparte contenido, dejamos rastros de nuestros datos y acciones: esa es nuestra **huella digital**. Si usás internet, tenés una. Y lo que los demás piensan de nosotros a partir de cómo actuamos en línea es nuestra **impresión digital**.
 
 ## Objetivos
 - Entender qué es la huella digital y la impresión digital.
@@ -139,7 +139,7 @@ Cada vez que nos conectamos con una computadora, un celular, una tablet, un tele
 
 ## Desarrollo
 1. **Mi huella.** ¿Qué cosas hacen usando internet? Que las escriban dentro de su huella. ¿Cuántas se les ocurren?
-2. Charlen: ¿por qué es importante conocer y cuidar nuestra huella digital? La huella nos sigue a todas partes en internet: cada vez que nos registramos en algo, creamos una cuenta, publicamos, comentamos o damos «me gusta», sumamos información.
+2. Charlen: ¿por qué es importante conocer y cuidar nuestra huella digital? La huella nos sigue a todas partes en internet: cada vez que nos registramos en algo, creamos una cuenta, publicamos, comentamos o damos "me gusta", sumamos información.
 3. **La búsqueda.** En parejas, cada uno busca el nombre del otro en un buscador y en algunas redes. Antes, **cierren sesión** en sus cuentas personales de todas las redes para ver lo que ve un desconocido. Para afinar, pueden sumar al nombre algún dato, como la ciudad.
 4. Busquen: logros, pasatiempos, cómo escriben en los comentarios (jerga, errores, malas palabras, lenguaje ofensivo), fotos, cualquier cosa polémica o ilegal, e información personal (dirección, teléfono, ubicación). Cada cosa que encuentren, al libro de registro.
 
@@ -172,11 +172,11 @@ A diferencia de algo que decimos en voz alta, internet no se olvida de lo que pu
 - Si aparece algo delicado (fotos íntimas, acoso, datos sensibles), no se comenta frente al grupo: hablalo en privado con el chico y, si corresponde, con su familia.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Qué ves?», traducida al rioplatense y adaptada.
-- Para los menores de 13 que no tienen redes, se puede hacer sólo el paso de la huella y buscar a un personaje inventado: ver «Detectives Digitales».
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Qué ves?", traducida al rioplatense y adaptada.
+- Para los menores de 13 que no tienen redes, se puede hacer sólo el paso de la huella y buscar a un personaje inventado: ver "Detectives Digitales".
 - El original recomienda un sitio británico (Net Aware, en inglés) para ver cómo poner privadas las cuentas en cada aplicación. Hoy cada red tiene su centro de ayuda y de privacidad en español.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Qué ves?».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Qué ves?".

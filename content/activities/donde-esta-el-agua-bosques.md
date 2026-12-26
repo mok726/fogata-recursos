@@ -178,7 +178,7 @@ Investigá en qué lugar es posible encontrar agua en un bosque. Dibujá un mapa
 ## Cierre
 - ¿Qué sitios con agua encontraste en el bosque?
 - ¿Cómo usan las plantas y animales estos sitios?
-- ¿Qué compromiso adquieres para proteger las fuentes de agua?
+- ¿Qué compromiso asumís para proteger las fuentes de agua?
 
 ---
 ## Texto original completo de la actividad

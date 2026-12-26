@@ -178,7 +178,7 @@ Creá una lista de hábitos saludables para tu familia y hacé un seguimiento me
 ## Cierre
 - ¿Qué hábitos fueron más fáciles de seguir?
 - ¿Cuáles fueron más difíciles?
-- ¿Qué compromiso adquieres para mantener estos hábitos?
+- ¿Qué compromiso asumís para mantener estos hábitos?
 
 ---
 ## Texto original completo de la actividad

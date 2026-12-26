@@ -183,7 +183,7 @@ Registrá tu patrón de sueño y analizá la calidad de tu descanso para mejorar
 ## Cierre
 - ¿Dormís la cantidad recomendada?
 - ¿Qué factores afectan tu calidad de sueño?
-- ¿Qué compromiso adquieres para dormir mejor?
+- ¿Qué compromiso asumís para dormir mejor?
 
 ---
 ## Texto original completo de la actividad

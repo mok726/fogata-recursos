@@ -153,7 +153,7 @@ La mesa de billar es una bolsa lisa estirada en el suelo parejo, con bastones co
 Un billar improvisado en el campamento, armado con lo que hay a mano.
 
 1. Se busca un pedazo de suelo bien parejo y se extiende encima una bolsa grande y lisa (de arpillera, por ejemplo): esa es la mesa.
-2. Alrededor de la bolsa se acuestan bastones scouts, que hacen de «bandas», es decir, los bordes de la mesa contra los que rebotan las bolas.
+2. Alrededor de la bolsa se acuestan bastones scouts, que hacen de "bandas", es decir, los bordes de la mesa contra los que rebotan las bolas.
 3. En vez de bolas de billar se usan pelotitas de golf viejas.
 4. En vez de taco, cada jugador usa su propio bastón scout para pegarles a las pelotitas.
 5. Con esto armado, se juega como al billar común, con las reglas que conozca el grupo.
@@ -171,10 +171,10 @@ The billiard table consists of a smooth sack placed on a level piece of ground-t
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 9: «Camp Billiards». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 9: "Camp Billiards". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

@@ -11,7 +11,7 @@ summary: "Aprender a ordenar las tareas por prioridad y a saber cuándo pregunta
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 19 — Manejo de prioridades en el trabajo»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 19 — Manejo de prioridades en el trabajo\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -150,29 +150,29 @@ En el trabajo, y en la vida, muchas veces hay que atender varias cosas a la vez.
 - Aplicar el modelo ABC de prioridades a un caso.
 
 ## Preparación
-1. Escribí en un afiche los temas y objetivos de la sesión, y otro con tres columnas: «Las prioridades A son…», «Las B son…», «Las C son…». Colgá el afiche del Puente hacia la Empleabilidad.
+1. Escribí en un afiche los temas y objetivos de la sesión, y otro con tres columnas: "Las prioridades A son…", "Las B son…", "Las C son…". Colgá el afiche del Puente hacia la Empleabilidad.
 2. Tené listas tres pelotas, pero escondé dos para sorprender al grupo. Escondé también el huevo duro hasta el final del juego.
 3. Adaptá las situaciones para priorizar y sacá una copia por pareja.
 
 ## Desarrollo
 **Motivación: malabares (20 minutos)**
-1. En ronda, de pie. «Le voy a tirar la pelota a alguien. Cuando la recibas, decí rápido tu nombre, el trabajo que te gustaría tener y el nombre de la persona a la que se la vas a tirar, mientras se la tirás. Seguimos hasta que diga basta».
+1. En ronda, de pie. "Le voy a tirar la pelota a alguien. Cuando la recibas, decí rápido tu nombre, el trabajo que te gustaría tener y el nombre de la persona a la que se la vas a tirar, mientras se la tirás. Seguimos hasta que diga basta".
 2. A los dos minutos, metés una segunda pelota: ahora circulan dos a la vez, con las mismas reglas. (¡Se van a sorprender y va a haber muchas risas!). Un rato después, la tercera. Un rato después… el huevo duro. Tené presente que en algún momento se va a caer.
-3. A los dos minutos, todos a sus lugares. Preguntá: «¿Cómo se sintieron? ¿Y cuando apareció la segunda pelota? ¿Y la tercera? ¿Qué fue lo más difícil de manejar dos, tres pelotas? ¿Qué sintieron con el huevo? ¿Cambiaron la forma de jugar cuando apareció? ¿Qué se parece esto a trabajar?».
-4. Concluí: a veces el trabajo (y la vida) nos pide responder a varias cosas a la vez, y mantener todas las «pelotas en el aire» y hacerlo bien es difícil. Hay que saber qué es prioritario, en qué enfocarse más o con qué tener más cuidado, como el huevo. Y a veces no somos los mejores para decidirlo: ahí hay que preguntarle al supervisor.
+3. A los dos minutos, todos a sus lugares. Preguntá: "¿Cómo se sintieron? ¿Y cuando apareció la segunda pelota? ¿Y la tercera? ¿Qué fue lo más difícil de manejar dos, tres pelotas? ¿Qué sintieron con el huevo? ¿Cambiaron la forma de jugar cuando apareció? ¿Qué se parece esto a trabajar?".
+4. Concluí: a veces el trabajo (y la vida) nos pide responder a varias cosas a la vez, y mantener todas las "pelotas en el aire" y hacerlo bien es difícil. Hay que saber qué es prioritario, en qué enfocarse más o con qué tener más cuidado, como el huevo. Y a veces no somos los mejores para decidirlo: ahí hay que preguntarle al supervisor.
 
 **Información: el ABC de las prioridades (40 minutos)**
 1. Si alguno ya trabajó, que cuente cómo hacía malabares con las prioridades.
-2. Planteá el caso: «Estás en tu trabajo. Tu jefe te pidió pasar decenas de recibos a un libro de cuentas antes de que vuelva a las 15. Además, querés reorganizar un perchero de ropa para que se vea mejor, que es lo que más te gusta del trabajo. Entra un cliente. Después, otro. Empieza a sonar el teléfono. Mirás la hora: son las 14:45, y seguís atendiendo al cliente, que se impacienta porque estás al teléfono».
-3. «¿Qué harían? ¿Cómo deciden qué es más importante? ¿Atender el teléfono? ¿Ignorarlo para atender a los clientes? ¿Y la hora límite de los recibos?». Hay días en que cuesta manejar todo; por eso hay que tener claras las prioridades.
+2. Planteá el caso: "Estás en tu trabajo. Tu jefe te pidió pasar decenas de recibos a un libro de cuentas antes de que vuelva a las 15. Además, querés reorganizar un perchero de ropa para que se vea mejor, que es lo que más te gusta del trabajo. Entra un cliente. Después, otro. Empieza a sonar el teléfono. Mirás la hora: son las 14:45, y seguís atendiendo al cliente, que se impacienta porque estás al teléfono".
+3. "¿Qué harían? ¿Cómo deciden qué es más importante? ¿Atender el teléfono? ¿Ignorarlo para atender a los clientes? ¿Y la hora límite de los recibos?". Hay días en que cuesta manejar todo; por eso hay que tener claras las prioridades.
 4. Mostrá el afiche: a veces sirve clasificar las tareas en tres grupos. Para cada uno, pedí ideas, anotalas y concluí:
    - **Prioridad A:** las tareas más importantes, las que sí o sí hay que cumplir: críticas, con hora fija, que tienen que pasar muy pronto o tienen un plazo muy corto. También las que sabés que llevan mucho tiempo y esfuerzo, y por eso hay que empezarlas con tiempo.
    - **Prioridad B:** importantes, pero sin la urgencia de las A. Hay que hacerlas, pero sería un error dedicarse a una B dejando una A sin terminar.
    - **Prioridad C:** las menos importantes; suelen poder esperar. Muchas veces son cosas que te gusta hacer o que hacés rápido, así que nunca van antes que una A o una B.
-5. Volvé al caso: «¿Cuál es A?». Escuchá y concluí: atender a los clientes y el teléfono. ¿Se imaginan dejar a los clientes esperando mientras ordenás recibos? El negocio perdería clientes por su mala atención. ¿Y si los clientes no pudieran comunicarse por teléfono? Sería un desastre. Si alguien dice que hay que hacer lo que pidió el jefe, aclarar que los recibos son una A **cuando no hay clientes ni llamadas**; el mismo jefe se sorprendería si estuvieras con los recibos mientras los clientes esperan. Por eso, cuando entra un cliente, los recibos pasan a ser B hasta que se va, y vuelven a ser A. Reorganizar la ropa es C: sería bueno para el negocio, pero no es esencial.
-6. «¿Y si quien llama es tu mamá, para preguntarte si vas a cenar en casa?». Una llamada personal pasa enseguida a ser C.
-7. Lo difícil es que las prioridades no siempre son claras y cambian: una A puede volverse B si aparece algo más importante, y cuando todo está hecho y el local está vacío, ordenar la ropa pasa a ser A. Con el tiempo en un trabajo se decide casi sin pensar, pero al empezar cuesta. «¿Qué conviene hacer los primeros días, semanas o meses?». Concluí: cuando no estés seguro de qué es más importante o qué va primero, **preguntale a tu supervisor o empleador**.
-8. Un error común es pensar «hago todas las C, me las saco de encima y después me concentro en las A». Es mejor arrancar por lo más urgente o difícil (las A); las C se resuelven rápido después.
+5. Volvé al caso: "¿Cuál es A?". Escuchá y concluí: atender a los clientes y el teléfono. ¿Se imaginan dejar a los clientes esperando mientras ordenás recibos? El negocio perdería clientes por su mala atención. ¿Y si los clientes no pudieran comunicarse por teléfono? Sería un desastre. Si alguien dice que hay que hacer lo que pidió el jefe, aclarar que los recibos son una A **cuando no hay clientes ni llamadas**; el mismo jefe se sorprendería si estuvieras con los recibos mientras los clientes esperan. Por eso, cuando entra un cliente, los recibos pasan a ser B hasta que se va, y vuelven a ser A. Reorganizar la ropa es C: sería bueno para el negocio, pero no es esencial.
+6. "¿Y si quien llama es tu mamá, para preguntarte si vas a cenar en casa?". Una llamada personal pasa enseguida a ser C.
+7. Lo difícil es que las prioridades no siempre son claras y cambian: una A puede volverse B si aparece algo más importante, y cuando todo está hecho y el local está vacío, ordenar la ropa pasa a ser A. Con el tiempo en un trabajo se decide casi sin pensar, pero al empezar cuesta. "¿Qué conviene hacer los primeros días, semanas o meses?". Concluí: cuando no estés seguro de qué es más importante o qué va primero, **preguntale a tu supervisor o empleador**.
+8. Un error común es pensar "hago todas las C, me las saco de encima y después me concentro en las A". Es mejor arrancar por lo más urgente o difícil (las A); las C se resuelven rápido después.
 
 **Práctica: practiquemos priorizar (30 minutos)**
 1. De a dos, reciben las situaciones (ver Notas para el educador). Leen cada una, discuten qué tareas son A, B o C, anotan y justifican sus respuestas, y pasan a la siguiente. Tienen 30 minutos.
@@ -193,8 +193,8 @@ Resumí la sesión, pedí que anoten unas líneas en su Plan de acción, present
 - **Situación 4:** trabajás en una chacra. Tenés que preparar una parcela para sembrar, regar las plantas todos los días y arreglar el tractor (sin el tractor no podés salir a las parcelas). La esposa del dueño te pidió que le traigas verduras de la huerta para una cena de esta noche.
 - **Situación 5:** trabajás en una granja de gallinas. Tu supervisor te pidió llevar una carta al centro del pueblo. También sos responsable del inventario de materiales del depósito: hoy llegaron materiales nuevos que hay que registrar. Y, con otros trabajadores, tenés que darles de comer y de beber a las gallinas.
 - Para cada situación: ¿cuál es A?, ¿cuál B?, ¿cuál C?, ¿necesitás más indicaciones de tu supervisor? Escribí y justificá las respuestas. No hay una única respuesta correcta: lo valioso es la justificación.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

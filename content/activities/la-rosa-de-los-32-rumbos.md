@@ -4,7 +4,7 @@ title: "La Brújula"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-rosa-de-los-32-rumbos/"
-description: "«Recitar la brújula»: aprender los 32 rumbos de la rosa de los vientos y jugar a orientarse con ellos."
+description: "\"Recitar la brújula\": aprender los 32 rumbos de la rosa de los vientos y jugar a orientarse con ellos."
 summary: "Aprender los rumbos de la brújula y jugar con ellos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -146,7 +146,7 @@ Una práctica de orientación: aprender de memoria los 32 rumbos de la brújula 
 1. Dibujá en el piso una rosa de los vientos grande, orientada con la brújula, con 8 o 16 puntas marcadas.
 
 ## Desarrollo
-**Qué es.** La brújula marina, o de navegante, muestra dónde está el Norte y todas las demás direcciones. Su rosa de los vientos no tiene solo los cuatro puntos cardinales (Norte, Este, Sur, Oeste): entre ellos están los rumbos intermedios, y entre esos, las «cuartas». En total son 32 rumbos. «Recitar la brújula» (en inglés, *boxing the compass*) es nombrarlos todos en orden, empezando por el Norte y siguiendo en el sentido de las agujas del reloj hasta volver al Norte.
+**Qué es.** La brújula marina, o de navegante, muestra dónde está el Norte y todas las demás direcciones. Su rosa de los vientos no tiene solo los cuatro puntos cardinales (Norte, Este, Sur, Oeste): entre ellos están los rumbos intermedios, y entre esos, las "cuartas". En total son 32 rumbos. "Recitar la brújula" (en inglés, *boxing the compass*) es nombrarlos todos en orden, empezando por el Norte y siguiendo en el sentido de las agujas del reloj hasta volver al Norte.
 
 **Los 32 rumbos, en orden:**
 
@@ -183,7 +183,7 @@ Una práctica de orientación: aprender de memoria los 32 rumbos de la brújula 
 31. Norte cuarta al Oeste
 32. (y se vuelve al) Norte
 
-**Cómo leerlos.** «Cuarta» quiere decir un paso chico desde un rumbo hacia el que sigue: «Norte cuarta al Este» es el Norte, apenas corrido hacia el Este. Fijate que entre cada punto cardinal hay siempre la misma secuencia de siete rumbos, así que si se aprende el primer cuarto de vuelta, el resto sale por el mismo patrón.
+**Cómo leerlos.** "Cuarta" quiere decir un paso chico desde un rumbo hacia el que sigue: "Norte cuarta al Este" es el Norte, apenas corrido hacia el Este. Fijate que entre cada punto cardinal hay siempre la misma secuencia de siete rumbos, así que si se aprende el primer cuarto de vuelta, el resto sale por el mismo patrón.
 
 **Cómo practicarlo.** Cada uno, por turno, recita la brújula en voz alta, de memoria, empezando por el Norte y dando la vuelta completa, mientras los demás siguen la lista y controlan que no se saltee ninguno.
 
@@ -192,7 +192,7 @@ Una práctica de orientación: aprender de memoria los 32 rumbos de la brújula 
 - ¿Qué rumbo es el que queda opuesto al Nornoreste?
 - ¿Dónde aparecen los rumbos en la vida real? (Viento en el pronóstico, mapas, navegación.)
 
-> **Nota para el educador:** la rosa del original está en inglés («North by East»). En español, «Norte cuarta al Este». Para Manada alcanza con los 8 rumbos.
+> **Nota para el educador:** la rosa del original está en inglés ("North by East"). En español, "Norte cuarta al Este". Para Manada alcanza con los 8 rumbos.
 
 > **Opción:** sumá los grados (N = 0°, E = 90°, S = 180°, O = 270°) para Scouts y mayores.
 

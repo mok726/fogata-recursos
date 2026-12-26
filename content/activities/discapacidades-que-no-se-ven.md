@@ -30,7 +30,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Preguntas de verdadero o falso (ejemplos en la ficha)"
-  - "Dos carteles: «VERDADERO» y «FALSO»"
+  - "Dos carteles: \"VERDADERO\" y \"FALSO\""
 tools: []
 responsible:
   - Scouter
@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Non-visible disabilities quiz» (The Scout Association)"
+  - title: "Idea de base: \"Non-visible disabilities quiz\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/non-visible-disabilities-quiz/"
 
 # ========== LICENCIA ==========
@@ -134,7 +134,7 @@ rama_rovers:
 # Discapacidades que No Se Ven
 
 ## Resumen
-Algunas discapacidades no se notan a simple vista. El dirigente lee afirmaciones y cada uno va al cartel «VERDADERO» o «FALSO». Después de cada respuesta, se explica y se charla cómo hacer para que todas las personas puedan participar.
+Algunas discapacidades no se notan a simple vista. El dirigente lee afirmaciones y cada uno va al cartel "VERDADERO" o "FALSO". Después de cada respuesta, se explica y se charla cómo hacer para que todas las personas puedan participar.
 
 ## Objetivos
 - Conocer qué son las discapacidades no visibles.
@@ -157,7 +157,7 @@ Prepará afirmaciones, por ejemplo:
 1. Explicá qué es una discapacidad no visible: una condición que no se nota a simple vista pero que puede afectar cómo una persona se mueve, aprende, se comunica o se siente.
 2. Leé cada afirmación; todos van al cartel que creen.
 3. Después de cada una, explicá la respuesta y preguntá: ¿cómo podemos hacer para que una persona así se sienta bien en nuestras actividades? Por ejemplo, explicar las cosas de varias formas, tener un lugar tranquilo, avisar los cambios con tiempo, no apurar.
-4. Al final, armen juntos una lista de «Cómo hacemos que todos puedan participar».
+4. Al final, armen juntos una lista de "Cómo hacemos que todos puedan participar".
 
 ## Cierre
 - ¿Qué respuesta los sorprendió?
@@ -166,4 +166,4 @@ Prepará afirmaciones, por ejemplo:
 
 ## Notas para el educador
 - Si alguien del grupo vive con una discapacidad y quiere contar su experiencia, puede hacerlo; nadie habla de la discapacidad de otra persona sin su permiso.
-- Usá un lenguaje respetuoso: «persona con discapacidad», «persona sorda», «persona con autismo» (o «persona autista», como prefiera cada uno).
+- Usá un lenguaje respetuoso: "persona con discapacidad", "persona sorda", "persona con autismo" (o "persona autista", como prefiera cada uno).

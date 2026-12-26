@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Stress bucket» (The Scout Association)"
+  - title: "Idea de base: \"Stress bucket\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/stress-bucket/"
 
 # ========== LICENCIA ==========
@@ -132,7 +132,7 @@ rama_rovers:
 # El Balde del Estrés
 
 ## Resumen
-Todos tenemos un «balde» donde se junta el estrés. Hay cosas que lo van llenando y otras que, como una canilla, nos ayudan a vaciarlo. Cada uno dibuja su balde y piensa qué le suma presión y qué lo alivia. La idea no es tener el balde vacío, sino darse cuenta de cuándo se está llenando y saber qué y quién nos ayuda.
+Todos tenemos un "balde" donde se junta el estrés. Hay cosas que lo van llenando y otras que, como una canilla, nos ayudan a vaciarlo. Cada uno dibuja su balde y piensa qué le suma presión y qué lo alivia. La idea no es tener el balde vacío, sino darse cuenta de cuándo se está llenando y saber qué y quién nos ayuda.
 
 ## Objetivos
 - Entender qué es el estrés y que todos lo sentimos.

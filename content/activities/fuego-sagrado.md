@@ -9,11 +9,11 @@ summary: "Un fuego que no se apaga como lugar de charla sobre las grandes pregun
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Feu sacré» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Feu sacré\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/fuego-sagrado.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Naturaleza"
 age: "12-18 años"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/929-feu_sacre"
-    caption: "Ficha original: «Feu sacré» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Feu sacré\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -125,7 +125,7 @@ Al empezar, se enciende un fuego que tiene que quedar prendido hasta el final de
 
 ## Desarrollo
 1. Al comienzo, enciendan el fuego. Tiene que quedar prendido hasta el final.
-2. A lo largo de la actividad, los scouts van y vienen alrededor del fuego para intercambiar, charlar, reflexionar y preguntarse cosas. Los adolescentes se hacen un montón de preguntas «existenciales»: ¿qué es la vida?, ¿y la muerte?, ¿por qué estamos en la Tierra?, ¿qué es el amor?…
+2. A lo largo de la actividad, los scouts van y vienen alrededor del fuego para intercambiar, charlar, reflexionar y preguntarse cosas. Los adolescentes se hacen un montón de preguntas "existenciales": ¿qué es la vida?, ¿y la muerte?, ¿por qué estamos en la Tierra?, ¿qué es el amor?…
 3. Hay un dirigente presente para iniciar las charlas y acompañar el debate. Su objetivo no es dar respuestas, sino guiar sin dirigir: ayudar a cada uno a presentar sus ideas, generar diálogo y preguntas, reformular y volver a lanzar el debate.
 
 La actividad se puede vivir en paralelo con otras.
@@ -143,9 +143,9 @@ Antes de apagar el fuego, pueden hacer una ronda para que cada uno diga con qué
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Feu sacré»
+### Éclaireurs: "Feu sacré"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/929-feu_sacre>
 

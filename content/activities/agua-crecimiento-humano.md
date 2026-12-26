@@ -172,7 +172,7 @@ La escasez de agua está entre los principales problemas que enfrentarán todas 
 
 ### Paso 2: Ejercicio de dibujo
 2. Entregá a cada participante una cartulina grande y pediles que dividan la página en seis secciones iguales usando un lápiz y una regla.
-3. Mientras leés cada uno de los siguientes escenarios, pide a los participantes que dibujen ilustraciones que muestren lo que has indicado en cada una de las seis secciones de su papel. A medida que dibujan las imágenes sucesivas, deben modificar el tamaño y la apariencia del agua y el número de peces en el lago para reflejar los cambios que ocurren.
+3. Mientras leés cada uno de los siguientes escenarios, pide a los participantes que dibujen ilustraciones que muestren lo que indicaste en cada una de las seis secciones de su papel. A medida que dibujan las imágenes sucesivas, deben modificar el tamaño y la apariencia del agua y el número de peces en el lago para reflejar los cambios que ocurren.
 
 **Escenarios:**
 1. Diez peces nadan felices en un lago limpio.

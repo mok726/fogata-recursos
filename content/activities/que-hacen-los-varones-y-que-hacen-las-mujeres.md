@@ -3,14 +3,14 @@ title: "¿Qué Hacen los Varones y Qué Hacen las Mujeres?"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/que-hacen-los-varones-y-que-hacen-las-mujeres/"
-description: "Sacando al azar un encabezado («solo los varones pueden…», «las mujeres son mejores para…») y una acción («lavar los platos», «ser piloto de avión»), cada protagonista arma una frase, dice qué opina y la Manada charla sobre los estereotipos de género."
-summary: "Frases al azar sobre lo que «pueden» varones y mujeres, para charlar y cuestionar estereotipos."
+description: "Sacando al azar un encabezado (\"solo los varones pueden…\", \"las mujeres son mejores para…\") y una acción (\"lavar los platos\", \"ser piloto de avión\"), cada protagonista arma una frase, dice qué opina y la Manada charla sobre los estereotipos de género."
+summary: "Frases al azar sobre lo que \"pueden\" varones y mujeres, para charlar y cuestionar estereotipos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «¿Qué hacen los hombres y qué hacen las mujeres?», área Afectividad, p. 116. Idea original: Central de Coordinación REME, en base a la actividad «Mujeres y hombres: roles sociales» de «Conversemos de sexualidad» (J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"¿Qué hacen los hombres y qué hacen las mujeres?\", área Afectividad, p. 116. Idea original: Central de Coordinación REME, en base a la actividad \"Mujeres y hombres: roles sociales\" de \"Conversemos de sexualidad\" (J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "ESI"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -75,7 +75,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2001
-  - entity: "Idea original: Central de Coordinación REME, en base a la actividad «Mujeres y hombres: roles sociales» de «Conversemos de sexualidad» (J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995)"
+  - entity: "Idea original: Central de Coordinación REME, en base a la actividad \"Mujeres y hombres: roles sociales\" de \"Conversemos de sexualidad\" (J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995)"
     role: "idea original y redacción (según el libro)"
     year: 2001
   - entity: "Mariano S. Cosentino"
@@ -118,7 +118,7 @@ rama_rovers: []
 # ¿Qué Hacen los Varones y Qué Hacen las Mujeres?
 
 ## Resumen
-Con tarjetas al azar, los chicos arman frases sobre lo que «pueden» o «no pueden» hacer varones y mujeres y charlan qué les parecen. Van a reaccionar según los estereotipos de su cultura: la idea es que eso pase, y que ellos mismos lo piensen y lo cuestionen.
+Con tarjetas al azar, los chicos arman frases sobre lo que "pueden" o "no pueden" hacer varones y mujeres y charlan qué les parecen. Van a reaccionar según los estereotipos de su cultura: la idea es que eso pase, y que ellos mismos lo piensen y lo cuestionen.
 
 ## Objetivos
 - Aceptar opiniones distintas.
@@ -126,7 +126,7 @@ Con tarjetas al azar, los chicos arman frases sobre lo que «pueden» o «no pue
 - Tratar con la misma justicia a compañeras y compañeros.
 
 ## Preparación
-- **Encabezados** (tarjetas de un color, de al menos 30 × 15 cm, 4 de cada uno, 24 en total): «solo los varones pueden», «solo las mujeres pueden», «las mujeres son mejores para», «los varones son mejores para», «los varones nunca pueden», «las mujeres nunca pueden».
+- **Encabezados** (tarjetas de un color, de al menos 30 × 15 cm, 4 de cada uno, 24 en total): "solo los varones pueden", "solo las mujeres pueden", "las mujeres son mejores para", "los varones son mejores para", "los varones nunca pueden", "las mujeres nunca pueden".
 - **Acciones** (tarjetas de otro color, de unos 50 × 15 cm, una por acción): lavar los platos, ser piloto de avión, limpiar la casa, coser botones, tener miedo, bailar ballet, decorar la casa, tocar la batería, jugar al fútbol, ser presidente de la Nación, manejar un taxi, tejer y bordar, declarar su amor, arreglar un motor, dirigir una fábrica, dar cariño, bañar a un bebé, ser jefe de policía, cocinar bien, defender a la patria, cuidar enfermos, manejar la plata, educar a los hijos, inventar máquinas.
 - Con más de 24 chicos, sumá acciones (no demasiado obvias, tomadas de la vida de los chicos) y más encabezados. Escribí todo en imprenta.
 - Dos cajas, una para encabezados y otra para acciones, al pie del pizarrón.
@@ -138,7 +138,7 @@ Con tarjetas al azar, los chicos arman frases sobre lo que «pueden» o «no pue
 4. Sigue el próximo, y así.
 
 ## Cierre
-Ayudá a ver qué frases parecían «normales» y por qué, y qué pasa en la vida real (mujeres pilotas y presidentas, varones que cocinan o bailan ballet).
+Ayudá a ver qué frases parecían "normales" y por qué, y qué pasa en la vida real (mujeres pilotas y presidentas, varones que cocinan o bailan ballet).
 
 ## Notas para el educador
 - Dejá que aparezcan los estereotipos sin retar a nadie, y conducí la charla para que los propios chicos los cuestionen.
@@ -146,11 +146,11 @@ Ayudá a ver qué frases parecían «normales» y por qué, y qué pasa en la vi
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «¿Qué hacen los hombres y qué hacen las mujeres?». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "¿Qué hacen los hombres y qué hacen las mujeres?". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¿Qué hacen los hombres y qué hacen las mujeres?» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¿Qué hacen los hombres y qué hacen las mujeres?" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¿QUÉ HACEN LOS HOMBRES
 
@@ -184,7 +184,7 @@ Infancia Media 1. Acepto las opiniones de mis compañeros, aunque yo piense dist
 
 ES?
 
-Idea original: Central de Coordinación REME en base a la actividad «Mujeres y hombres: roles sociales». Conversemos de Sexualidad. Programa para padres, profesores y estudiantes. J. Morin, J, Marfán y B. Icaza. CIDE. Chile. 1995
+Idea original: Central de Coordinación REME en base a la actividad "Mujeres y hombres: roles sociales". Conversemos de Sexualidad. Programa para padres, profesores y estudiantes. J. Morin, J, Marfán y B. Icaza. CIDE. Chile. 1995
 
 raciones que señalen acciones que pueden realizar hombres ciones les generan.
 

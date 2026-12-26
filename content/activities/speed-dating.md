@@ -8,7 +8,7 @@ summary: "Rondas rápidas de preguntas sobre redes sociales."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Speed-dating» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Speed-dating\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/speed-dating.jpg"
@@ -50,7 +50,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1234-speed-dating"
-    caption: "Ficha original: «Speed-dating» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Speed-dating\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -65,7 +65,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -113,7 +113,7 @@ rama_rovers:
 # Speed-Dating
 
 ## Resumen
-Un «speed-dating» de preguntas sobre redes sociales para conocerse mejor y pensar qué hacer si algo sale mal en línea. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar contra el acoso».
+Un "speed-dating" de preguntas sobre redes sociales para conocerse mejor y pensar qué hacer si algo sale mal en línea. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar contra el acoso".
 
 ## Objetivos
 - Conocerse mejor.
@@ -137,15 +137,15 @@ Hacé una ronda para escuchar las reacciones de los scouts.
 Esta actividad puede hacer aparecer situaciones dolorosas, hasta traumáticas, para algunos chicos. Si pasa, escuchalos con calma y, si hace falta, derivalos a profesionales que puedan acompañarlos. En el original, la línea gratuita belga 103 (Écoute enfants/ados); en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Preguntas (opción, no son las del original):** el original trae su propia lista en un anexo. Podés usar preguntas como: ¿Qué red usás más y para qué? ¿Alguna vez publicaste algo de lo que te arrepentiste? ¿Pedís permiso antes de subir una foto de otro? ¿Viste alguna vez a alguien burlarse de otro en un grupo de chat? ¿Qué hiciste? ¿Qué te gusta de las redes? ¿Qué no te gusta? ¿A quién le contarías si algo en línea te hace sentir mal?
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «Speed-dating»
+### Éclaireurs et Pionniers: "Speed-dating"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1234-speed-dating>
 

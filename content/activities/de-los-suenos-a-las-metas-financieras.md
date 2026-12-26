@@ -11,7 +11,7 @@ summary: "Partir un sueño en metas con plazo y saber cuánto cuesta cada una."
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #7: Setting Financial Goals»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #7: Setting Financial Goals\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -31,7 +31,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Afiches, marcadores y cinta de papel"
-  - "Copias de «¿Podés ayudar al viejito?» y de los casos de Manu y Noemí"
+  - "Copias de \"¿Podés ayudar al viejito?\" y de los casos de Manu y Noemí"
   - "Una libreta por participante"
 tools: []
 responsible:
@@ -148,73 +148,73 @@ Los jóvenes tienen sueños, y esta sesión es una oportunidad para partirlos en
 - Ordenar esos pasos en metas de corto, mediano y largo plazo.
 
 ## Preparación
-- Conviene haber hecho antes «¿Lo Necesito o lo Quiero? En Qué Gasto la Plata».
-- Prepará los afiches **«Características de una meta»** y **«Mis metas»** (tablas de abajo).
-- Guardá los ejemplos de gastos que salgan: sirven para «El Presupuesto Personal».
+- Conviene haber hecho antes "¿Lo Necesito o lo Quiero? En Qué Gasto la Plata".
+- Prepará los afiches **"Características de una meta"** y **"Mis metas"** (tablas de abajo).
+- Guardá los ejemplos de gastos que salgan: sirven para "El Presupuesto Personal".
 - Copiá el diálogo del viejito en un afiche si no tenés copias.
 
 ## Desarrollo
 **Motivación: la importancia de ponerse metas (10 minutos)**
-1. Decí: «Bienvenidos a esta nueva reunión. Antes de empezar, cada uno va a recibir una hoja sobre un viejito que parece perdido y confundido. Necesita ayuda. A ver si lo pueden ayudar».
-2. Repartí la hoja (o mostrá el afiche): «Tienen dos minutos para ayudar al viejito. ¿Qué le dirían?».
+1. Decí: "Bienvenidos a esta nueva reunión. Antes de empezar, cada uno va a recibir una hoja sobre un viejito que parece perdido y confundido. Necesita ayuda. A ver si lo pueden ayudar".
+2. Repartí la hoja (o mostrá el afiche): "Tienen dos minutos para ayudar al viejito. ¿Qué le dirían?".
    > **Viejito:** Buenas.
    > **Vos:** Buenas. ¿Lo puedo ayudar?
    > **Viejito:** Sí, por favor. ¿Me dice adónde ir desde acá?
-3. A los dos minutos, frená a todos y preguntá: «¿Qué le dijeron?». (Respuesta esperada: no lo podemos ayudar si no sabe para dónde quiere ir; no tiene rumbo).
-4. Concluí: «Es difícil avanzar si no sabés adónde vas o dónde querés estar al final del camino. Eso es lo que todos querían saber del viejito».
-5. Presentá la reunión: «Es importante saber adónde vas o qué querés lograr. Hoy vamos a aprender a reconocer adónde queremos ir, qué tenemos que lograr para llegar y qué implica eso en plata».
+3. A los dos minutos, frená a todos y preguntá: "¿Qué le dijeron?". (Respuesta esperada: no lo podemos ayudar si no sabe para dónde quiere ir; no tiene rumbo).
+4. Concluí: "Es difícil avanzar si no sabés adónde vas o dónde querés estar al final del camino. Eso es lo que todos querían saber del viejito".
+5. Presentá la reunión: "Es importante saber adónde vas o qué querés lograr. Hoy vamos a aprender a reconocer adónde queremos ir, qué tenemos que lograr para llegar y qué implica eso en plata".
 
 **Información: unir las metas financieras con los sueños personales (20 minutos)**
-1. «Algunas personas tienen muchos sueños para su vida: cosas que quieren lograr en ciertos momentos. Los sueños de los que vamos a hablar hoy son las esperanzas y los deseos que cada uno tiene».
+1. "Algunas personas tienen muchos sueños para su vida: cosas que quieren lograr en ciertos momentos. Los sueños de los que vamos a hablar hoy son las esperanzas y los deseos que cada uno tiene".
 2. En grupos de cuatro:
    a. Charlan sobre sus sueños y eligen uno que tengan en común.
    b. Lo dibujan o describen cómo es.
-   c. Responden: «¿Qué cosas pasan en la vida de esa persona cuando ese sueño se cumple?».
+   c. Responden: "¿Qué cosas pasan en la vida de esa persona cuando ese sueño se cumple?".
 3. Cada grupo presenta su sueño y pega el afiche en la pared (o lo guarda para seguir trabajando).
-4. Concluí: «Los sueños te dicen adónde querés ir en la vida, qué cosas querés hacer. ¿Se acuerdan del viejito? Necesitaban saber adónde quería ir. Ahora veamos qué hay que lograr para cumplir sus sueños».
-5. A los mismos grupos: «¿Qué cosas tienen que lograr para cumplir su sueño?».
+4. Concluí: "Los sueños te dicen adónde querés ir en la vida, qué cosas querés hacer. ¿Se acuerdan del viejito? Necesitaban saber adónde quería ir. Ahora veamos qué hay que lograr para cumplir sus sueños".
+5. A los mismos grupos: "¿Qué cosas tienen que lograr para cumplir su sueño?".
 6. Cada grupo comparte y vos anotás. (Por ahora no te fijes en cómo lo escriben: al final lo van a reescribir como metas alcanzables).
-7. Cerrá la actividad: «En general, las **metas** son cosas que querés lograr en un plazo determinado y que ayudan a cumplir tus sueños. Algunas son **financieras**: cosas que querés lograr en un plazo y que cuestan plata. Otras no tienen que ver con la plata».
+7. Cerrá la actividad: "En general, las **metas** son cosas que querés lograr en un plazo determinado y que ayudan a cumplir tus sueños. Algunas son **financieras**: cosas que querés lograr en un plazo y que cuestan plata. Otras no tienen que ver con la plata".
 8. Pedí a los grupos que miren su lista y marquen lo que cuesta plata.
-9. Después de que compartan: «Así como al principio querían más información del viejito, van a tener que ser más concretos con lo que hay que lograr para cumplir sus sueños. Las metas tienen algunas características».
+9. Después de que compartan: "Así como al principio querían más información del viejito, van a tener que ser más concretos con lo que hay que lograr para cumplir sus sueños. Las metas tienen algunas características".
 10. Pegá el afiche y explicá cada característica, usando todo lo que puedas los ejemplos del grupo:
     - **Concreta:** ¿qué es exactamente lo que querés lograr?
     - **Medible:** ¿cuánto? ¿cuántos? ¿se puede medir?
     - **Alcanzable:** ¿es algo que podés lograr? (por ahora no preguntes cómo).
     - **Realista:** ¿es posible?
     - **Con fecha:** ¿cuándo? ¿cuánto tiempo va a llevar?
-    En cuanto al tiempo, las metas pueden ser de **largo plazo** (más de un año), de **mediano plazo** (de tres meses a un año) o de **corto plazo** (menos de tres meses). Además, las metas financieras tienen un costo: hay que preguntarse «¿Cuánto me va a costar lograr esta meta?» o «¿Cuánto tengo que gastar o separar para lograrla?».
+    En cuanto al tiempo, las metas pueden ser de **largo plazo** (más de un año), de **mediano plazo** (de tres meses a un año) o de **corto plazo** (menos de tres meses). Además, las metas financieras tienen un costo: hay que preguntarse "¿Cuánto me va a costar lograr esta meta?" o "¿Cuánto tengo que gastar o separar para lograrla?".
     - *Ejemplos:* comprarme una bici usada antes de fin de año; completar la inscripción gratuita para ser socio del club del barrio antes del viernes. Preguntá siempre si hay dudas a medida que explicás.
 11. Cada grupo revisa sus ejemplos y reescribe lo que hay que lograr con estas características. Recorré los grupos y ayudá: esta actividad te muestra qué no se entendió.
 
 **Práctica: los sueños y las metas de Manu y de Noemí (30 minutos)**
-1. Armá grupos nuevos de cuatro según a quién quieran ayudar: «¿Quiénes quieren ayudar a nuestro amigo Manu? ¿Quiénes a nuestra amiga Noemí?».
+1. Armá grupos nuevos de cuatro según a quién quieran ayudar: "¿Quiénes quieren ayudar a nuestro amigo Manu? ¿Quiénes a nuestra amiga Noemí?".
 2. Cada grupo recibe el caso que eligió (abajo), lo lee y responde:
    a. ¿Cuál es el sueño de Manu / Noemí y qué cosas pasan en ese sueño?
    b. ¿Qué quiere lograr este año?
    c. ¿Lo que logre lo acerca a su sueño?
-   d. Ayuden a completar la tabla **«Mis metas»**:
+   d. Ayuden a completar la tabla **"Mis metas"**:
 
 | Metas: ¿qué tengo que lograr? | ¿Para cuándo? | ¿Es una meta financiera? Sí o no | ¿Cuánto cuesta, o cuánto tengo que ahorrar? |
 |---|---|---|---|
 | | | | |
 
-3. Compartan como en una feria: uno de cada grupo se queda junto a su afiche para responder las preguntas de los «visitantes», y los demás pasan de grupo en grupo preguntando.
-4. Resumí: «Manu (o Noemí) es una persona inteligente con muchos sueños. Para este sueño en particular, reconoció metas que tiene que lograr este año, y algunas son financieras: le piden gastar o separar plata. Quizás no alcancen para cumplir todo el sueño, pero lo acercan».
-5. «Ya analizamos el sueño y las metas de Manu (o Noemí). Ahora veamos los sueños y las metas de ustedes».
+3. Compartan como en una feria: uno de cada grupo se queda junto a su afiche para responder las preguntas de los "visitantes", y los demás pasan de grupo en grupo preguntando.
+4. Resumí: "Manu (o Noemí) es una persona inteligente con muchos sueños. Para este sueño en particular, reconoció metas que tiene que lograr este año, y algunas son financieras: le piden gastar o separar plata. Quizás no alcancen para cumplir todo el sueño, pero lo acercan".
+5. "Ya analizamos el sueño y las metas de Manu (o Noemí). Ahora veamos los sueños y las metas de ustedes".
 
 **Aplicación: mis sueños y mis metas (30 minutos)**
-1. «Cada uno va a recibir un afiche para describir uno de los sueños que tiene para su vida. También lo pueden dibujar. Después lo vamos a pegar en la pared para que lo vean todos». En el afiche:
+1. "Cada uno va a recibir un afiche para describir uno de los sueños que tiene para su vida. También lo pueden dibujar. Después lo vamos a pegar en la pared para que lo vean todos". En el afiche:
    a. Describí un sueño que tenés para tu vida y qué cosas pasan en ese sueño (podés dibujarlo).
    b. Escribí al menos cuatro metas que tenés que lograr entre ahora y el año que viene y que te acercan a ese sueño (acordate de las características de una meta).
-   c. Completá la tabla «Mis metas» en la libreta.
+   c. Completá la tabla "Mis metas" en la libreta.
 2. Cuando terminan, cuelgan sus sueños en la pared. Recorré el lugar y ayudá, sobre todo a quienes les cueste escribir o dibujar.
 3. Recordales que sean realistas: estas metas se van a usar en todo el ciclo y también les van a servir afuera.
 4. Uno o dos voluntarios comparten su tabla.
 
 ## Cierre
 - De a dos, cada uno le cuenta al otro (15 minutos): a. cómo sus metas lo acercan a su sueño; b. por qué cree que sus metas son realistas y se pueden lograr; c. cuáles son de corto plazo y cuáles de mediano. Pasá por las parejas para escuchar y ayudar.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
@@ -231,16 +231,16 @@ Este año también se propuso dominar la talla y la escultura en piedra. Se dio 
 
 A Manu no le preocupa el trabajo de aprender distintos estilos de escultura, pero sí juntar la plata. Se sumó a una asociación de jóvenes artistas del pueblo. Son 10 socios y decidieron ahorrar juntos con la esperanza de tener, en cinco años, lo suficiente para construir su propio centro de arte. Manu sabe que es un paso importante para su sueño de largo plazo de tener su taller. Cada socio tiene que ahorrar $30 por mes, así que Manu tiene una meta de ahorro de $360 por año.
 
-Preguntas: a. ¿Cuál es el sueño de Manu? b. ¿Qué quiere lograr este año? c. ¿Lo que logre lo acerca a su sueño? d. Ayudá a Manu a completar la tabla «Mis metas».
+Preguntas: a. ¿Cuál es el sueño de Manu? b. ¿Qué quiere lograr este año? c. ¿Lo que logre lo acerca a su sueño? d. Ayudá a Manu a completar la tabla "Mis metas".
 
 ### Caso: las metas de Noemí
 Noemí es una alumna muy buena que está en el último año de la secundaria. Sueña con ser contadora, pero es un sueño de muy largo plazo que puede cambiar. Lo que sí la haría feliz es entrar en la prestigiosa facultad de Ciencias Económicas de la capital: si eso pasa, sería un sueño cumplido. Muchos de los mejores contadores del país se recibieron ahí. Pero el ingreso es muy competitivo.
 
 Para tener más chances de entrar, tiene que aprobar el examen final con la nota más alta. Unos amigos que estudian ahí le contaron que también le conviene tomar clases particulares de matemática. Tiene una beca que le cubre la escuela, pero no las clases particulares: va a tener que pagar $5 por mes hasta fin de año. Noemí está decidida a anotarse en nueve meses de clases de matemática hasta el examen final.
 
-Sus padres la apoyan, aunque les preocupa un poco que «su nena» tenga que mudarse a la capital para ir a la facultad.
+Sus padres la apoyan, aunque les preocupa un poco que "su nena" tenga que mudarse a la capital para ir a la facultad.
 
-Preguntas: a. ¿Cuál es el sueño de Noemí? b. ¿Qué quiere lograr este año? c. ¿Lo que logre la acerca a su sueño? d. Ayudá a Noemí a completar la tabla «Mis metas».
+Preguntas: a. ¿Cuál es el sueño de Noemí? b. ¿Qué quiere lograr este año? c. ¿Lo que logre la acerca a su sueño? d. Ayudá a Noemí a completar la tabla "Mis metas".
 
 ## Texto original completo de la actividad
 

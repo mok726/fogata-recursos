@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -179,7 +179,7 @@ En una región quieren construir una central eléctrica a carbón. En este juego
 2. ¿Cómo se sintieron defendiendo una postura que quizás no comparten?
 3. ¿Qué argumentos eran ciertos y cuáles inventados?
 
-> **Nota para el educador:** el original permite argumentos falsos, siempre que sean creíbles. Por eso conviene cerrar repasando juntos cuáles eran ciertos, para que nadie se quede con un dato falso. Para un debate más abierto sobre energía, ver «Debate Energético»; para juicios simulados con otros temas, «Debate y Juicio Simulado».
+> **Nota para el educador:** el original permite argumentos falsos, siempre que sean creíbles. Por eso conviene cerrar repasando juntos cuáles eran ciertos, para que nadie se quede con un dato falso. Para un debate más abierto sobre energía, ver "Debate Energético"; para juicios simulados con otros temas, "Debate y Juicio Simulado".
 
 ## Texto original completo de la actividad
 

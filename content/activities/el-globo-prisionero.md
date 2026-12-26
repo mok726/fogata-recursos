@@ -3,14 +3,14 @@ title: "El Globo Prisionero"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-globo-prisionero/"
-description: "Las patrullas debaten sobre las «esclavitudes» modernas que nos quitan libertad, las representan con cadenas de cartulina atadas a un globo de papel de seda y, al comprometerse a superarlas, cortan cada cadena hasta que el globo queda libre."
+description: "Las patrullas debaten sobre las \"esclavitudes\" modernas que nos quitan libertad, las representan con cadenas de cartulina atadas a un globo de papel de seda y, al comprometerse a superarlas, cortan cada cadena hasta que el globo queda libre."
 summary: "Cortar las cadenas que nos atan, una a una, hasta liberar el globo."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «El globo prisionero», área Carácter, p. 101. Idea original: Fernando Solari y Alejandro Lorenzetti, Equipo REME Argentina"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"El globo prisionero\", área Carácter, p. 101. Idea original: Fernando Solari y Alejandro Lorenzetti, Equipo REME Argentina"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "ley-scout"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -122,7 +122,7 @@ rama_rovers: []
 # El Globo Prisionero
 
 ## Resumen
-Después de debatir sobre las cadenas o «esclavitudes» que atan a las personas hoy, las patrullas buscan cómo superarlas y, con la liberación de un globo como símbolo, se comprometen a hacerlo.
+Después de debatir sobre las cadenas o "esclavitudes" que atan a las personas hoy, las patrullas buscan cómo superarlas y, con la liberación de un globo como símbolo, se comprometen a hacerlo.
 
 ## Objetivos
 - Reflexionar sobre las acciones o actitudes que limitan la libertad de las personas.
@@ -134,7 +134,7 @@ El Equipo de Unidad arma el globo con anticipación: su aparición tiene que ser
 
 ## Desarrollo
 1. **Motivación (15 a 20 minutos, ágil).** Hace muchos años las personas se esclavizaban entre sí, se compraban y vendían, se separaba a las familias y los chicos trabajaban como adultos. La esclavitud se abolió por ley, pero ¿sigue habiendo esclavos? ¿Cuáles son las esclavitudes modernas? ¿Qué cosas y quiénes nos esclavizan? ¿Cuánto nos damos cuenta?
-2. **Debate en patrulla (30 a 45 minutos).** Cada patrulla conversa sobre las «cadenas» que no dejan a las personas expresarse plenamente. Guía y subguía cuidan que todos opinen. Al final eligen las más significativas.
+2. **Debate en patrulla (30 a 45 minutos).** Cada patrulla conversa sobre las "cadenas" que no dejan a las personas expresarse plenamente. Guía y subguía cuidan que todos opinen. Al final eligen las más significativas.
 3. **Las cadenas.** Por cada esclavitud elegida hacen una cadena de eslabones de cartulina, con su nombre escrito en un eslabón. Cuántas, según el tiempo.
 4. **Aparece el globo.** Las patrullas pegan sus cadenas al globo, como amarras que lo sujetan a tierra. Así como el globo tiene que romper sus amarras para subir, cada uno tiene que superar sus esclavitudes para crecer como persona íntegra y libre.
 5. **Una cadena por vez.** Cada patrulla presenta una esclavitud y explica por qué la eligió (si otra patrulla eligió la misma, también cuenta sus motivos). El Equipo de Unidad abre el debate para buscar cómo superarla, sin estirarlo demasiado, e invita a comprometerse personalmente. Como símbolo, se corta esa cadena. Después la siguiente patrulla, hasta cortar todas.
@@ -150,11 +150,11 @@ Mientras miran el globo, o después, conversen sobre lo vivido. Muchos cambios s
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «El globo prisionero». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "El globo prisionero". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El globo prisionero» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El globo prisionero" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL GLOBO PRISIONERO**
 

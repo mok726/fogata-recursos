@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -145,7 +145,7 @@ Un juego de ronda con pelota: los de afuera tratan de voltear una torre y cuatro
 
 ## Desarrollo
 1. En el centro se arma un trípode liviano (tres palos atados en la punta, parados como una carpa india) que haga de torre.
-2. Cuatro jugadores se ponen alrededor del trípode, cada uno cuidando un lado: son los «guardias».
+2. Cuatro jugadores se ponen alrededor del trípode, cada uno cuidando un lado: son los "guardias".
 3. El resto de los jugadores forma una ronda grande alrededor.
 4. Los de la ronda tratan de voltear el trípode tirándole pelotas de tenis o pateando una pelota de fútbol. Los guardias las frenan y las desvían con el cuerpo, las manos o los pies.
 5. El jugador que voltea el trípode toma el lugar del guardia del lado por donde entró el tiro, y ese guardia pasa a la ronda.
@@ -170,7 +170,7 @@ Cada patrulla defiende la torre por turno. Se cuenta cuánto tiempo aguanta en p
 Players in circle, four others in centre guarding a lightly built tripod, which those outside try to upset by throwing tennis balls or kicking a football. Any player upsetting it takes the place of the “guard” from whose side the successful throw came.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 32, «Tower Ball». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 32, "Tower Ball". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

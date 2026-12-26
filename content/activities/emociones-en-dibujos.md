@@ -167,7 +167,7 @@ Un cuento narrado por el educador sirve para reconocer emociones. El grupo las n
 ## Desarrollo
 1. Contales que van a tener una sesión de arte y que están en un espacio seguro para preguntar, expresar emociones y ser ellos mismos.
 2. Empezá con un cuento en el que el personaje principal atraviesa distintos desafíos y siente distintas emociones. Usá situaciones conocidas: un día en la escuela, una reunión familiar, una reunión scout.
-3. Mientras lo narrás, describí con claridad lo que siente el personaje. Por ejemplo: «María se peleó con su mejor amiga y estaba triste. Quería hablarlo pero no sabía por dónde empezar. Sentía que nadie la entendía». (El grupo va a reconocer tristeza, frustración, confusión).
+3. Mientras lo narrás, describí con claridad lo que siente el personaje. Por ejemplo: "María se peleó con su mejor amiga y estaba triste. Quería hablarlo pero no sabía por dónde empezar. Sentía que nadie la entendía". (El grupo va a reconocer tristeza, frustración, confusión).
 4. Después de cada momento emotivo, frená y preguntá qué emociones reconocen.
 5. Luego, por turnos, representan con mímica escenas del cuento que muestren distintas emociones. Los demás adivinan cuál es.
 6. Cada uno elige la escena con la que más se identifica y la dibuja, expresando las emociones en el dibujo.

@@ -147,9 +147,9 @@ rama_rovers:
 Cada jugador lleva el pañuelo metido suelto en el cinturón, como una cola. El objetivo es sacarle la cola a la mayor cantidad posible de rivales sin perder la propia. B-P la propone como forma de definir cualquier juego de acecho, en vez de golpear los tobillos con el bastón.
 
 ## Desarrollo
-Una forma de definir quién gana en los juegos de exploración: cada scout lleva una «cola» y hay que arrebatársela al rival sin que te vea.
+Una forma de definir quién gana en los juegos de exploración: cada scout lleva una "cola" y hay que arrebatársela al rival sin que te vea.
 
-1. Se usa dentro de cualquier juego de exploración entre dos bandos, en vez del «golpe en el tobillo» con el bastón que usaban muchas tropas, que es peligroso y casi no exige técnica scout.
+1. Se usa dentro de cualquier juego de exploración entre dos bandos, en vez del "golpe en el tobillo" con el bastón que usaban muchas tropas, que es peligroso y casi no exige técnica scout.
 2. Cada scout de los dos bandos se mete el pañuelo suavemente en el cinturón, por detrás, colgando como una cola. Si se prefiere, se pueden usar trozos de tela de colores o pañuelos comunes.
 3. El objetivo de cada bando es capturar la mayor cantidad posible de colas del bando rival.
 4. Para eso hay que acercarse por detrás a un rival, sin que te descubra, y sacarle la cola. Eso pide mucha más cautela y técnica que un golpe con el bastón.
@@ -173,10 +173,10 @@ When engaged in scouting games, many troops make use of " ankle-tapping " with s
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 19: «Tails». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 19: "Tails". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

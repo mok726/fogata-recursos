@@ -150,9 +150,9 @@ Un mensajero tiene que llevar un mensaje a un lugar "sitiado". Lleva una cinta l
 2. Elegí un punto de salida a buena distancia y avisá a los sitiadores la hora y la dirección general.
 
 ## Desarrollo
-Un juego de exploración: un mensajero tiene que llevar un mensaje a un lugar «sitiado» (rodeado por el enemigo) y los demás tratan de interceptarlo.
+Un juego de exploración: un mensajero tiene que llevar un mensaje a un lugar "sitiado" (rodeado por el enemigo) y los demás tratan de interceptarlo.
 
-1. Se elige el lugar sitiado, que es el «cuartel»: un pueblo, una casa o alguien parado en un punto convenido.
+1. Se elige el lugar sitiado, que es el "cuartel": un pueblo, una casa o alguien parado en un punto convenido.
 2. Se elige el punto de salida del mensajero, a un kilómetro y medio, más o menos, del cuartel.
 3. Alrededor del cuartel se marca una zona de unos 300 metros que es de los defensores. El enemigo no puede entrar ahí. Los límites se fijan antes de empezar.
 4. Se elige a un scout como mensajero. Lleva prendido al hombro un trapo de color de al menos 60 cm de largo, y tiene que llegar al cuartel con el trapo en su lugar.
@@ -172,7 +172,7 @@ Con chicos más grandes y adultos acompañando, se puede jugar entre dos casas o
 
 > **Nota de seguridad:** marcá bien los límites del terreno, que nadie juegue solo fuera de la vista de un adulto y contá a todos al terminar.
 
-> **Nota:** el original dice que el mensajero puede usar cualquier disfraz «salvo el de mujer». Esa restricción no tiene sentido hoy y se quitó de la adaptación.
+> **Nota:** el original dice que el mensajero puede usar cualquier disfraz "salvo el de mujer". Esa restricción no tiene sentido hoy y se quitó de la adaptación.
 
 ## Texto original completo de la actividad
 
@@ -184,10 +184,10 @@ A Scout is chosen to carry a dispatch to a besieged place which may be a real vi
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 3: «Dispatch Running». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 3: "Dispatch Running". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). Se sacó la prohibición de «disfrazarse de mujer», que hoy no tiene sentido.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). Se sacó la prohibición de "disfrazarse de mujer", que hoy no tiene sentido.
 
 ---

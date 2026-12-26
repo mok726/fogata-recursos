@@ -159,7 +159,7 @@ Un juego de búsqueda por patrullas: con un mapa en sobre cerrado, cada patrulla
 2. Cuando llega la hora, los guías abren los sobres. Adentro hay un mapa a mano alzada de una zona y estas instrucciones: todos se reúnen en un punto, se forman las patrullas, y cada una va por su propio recorrido hasta el lugar del mapa donde está escondido el dirigente.
 3. Cada sobre trae el recorrido de esa patrulla. Los recorridos tienen que ser de largo parecido, para que ninguna patrulla tenga ventaja. Así cada patrulla siente que trabaja por su cuenta.
 4. El lugar elegido tiene que tener mucha vegetación para esconderse, y no ser demasiado chico, porque si no al dirigente lo encuentran enseguida.
-5. Al llegar, cada patrulla revisa el terreno con cuidado en «orden abierto»: los scouts se separan en una línea, a varios metros uno del otro, y avanzan juntos para no dejar ningún rincón sin mirar.
+5. Al llegar, cada patrulla revisa el terreno con cuidado en "orden abierto": los scouts se separan en una línea, a varios metros uno del otro, y avanzan juntos para no dejar ningún rincón sin mirar.
 6. Si el dirigente sigue escondido media hora después de que llegó la tropa (o el tiempo que se haya acordado), toca el silbato y se termina el juego.
 
 **Cómo se gana:** hay un premio para la primera patrulla que encuentra al dirigente.
@@ -184,10 +184,10 @@ The Patrol-leaders of a troop are each handed a sealed envelope, and being told 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 1: «Seeking the Scoutmaster». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 1: "Seeking the Scoutmaster". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

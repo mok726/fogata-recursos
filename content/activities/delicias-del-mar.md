@@ -184,7 +184,7 @@ Prepará una comida usando ingredientes del océano, asegurándote de que sean d
 ## Cierre
 - ¿Qué ingredientes usaste y de dónde vinieron?
 - ¿Cómo podés asegurarte de que los productos del mar sean sostenibles?
-- ¿Qué compromiso adquieres para consumir productos del mar responsables?
+- ¿Qué compromiso asumís para consumir productos del mar responsables?
 
 ---
 ## Texto original completo de la actividad

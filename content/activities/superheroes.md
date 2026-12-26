@@ -4,12 +4,12 @@ duration: "45 min"
 duration_detail: "Después de una serie de juegos cooperativos; se repite durante el año."
 layout: "layouts/activity.njk"
 permalink: "/activities/superheroes/"
-description: "Después de juegos cooperativos, cada chico arma su superhéroe con todos los «superpoderes» (cualidades) que tiene para cuidar a un compañero, a partir de lo que vio en los juegos y de un banco de cualidades. Con Castores, primero inventan su «Señor» o «Señora» con algo que los caracteriza."
+description: "Después de juegos cooperativos, cada chico arma su superhéroe con todos los \"superpoderes\" (cualidades) que tiene para cuidar a un compañero, a partir de lo que vio en los juegos y de un banco de cualidades. Con Castores, primero inventan su \"Señor\" o \"Señora\" con algo que los caracteriza."
 summary: "Reconocer las propias cualidades armando un superhéroe."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Super-héros» (Baladins et Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Super-héros\" (Baladins et Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/superheroes.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1199-super-heros"
-    caption: "Ficha original: «Super-héros» – Baladins et Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Super-héros\" – Baladins et Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y la herramienta «Feel Good» del Crips Île-de-France; los anexos de terceros (banco de cualidades, cartas de fortalezas) no se reproducen."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y la herramienta \"Feel Good\" del Crips Île-de-France; los anexos de terceros (banco de cualidades, cartas de fortalezas) no se reproducen."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -119,7 +119,7 @@ rama_rovers:
 # Superhéroes contra el Acoso
 
 ## Resumen
-Cada chico arma su superhéroe con todos los «superpoderes» (cualidades) que tiene para cuidar a un compañero, a partir de lo que vio en juegos cooperativos y de un banco de cualidades. Con Castores, antes inventan su propio «Señor» o «Señora» con algo que los caracteriza. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «conocerse», para Baladins (Castores) y lobatos de primer y segundo año.
+Cada chico arma su superhéroe con todos los "superpoderes" (cualidades) que tiene para cuidar a un compañero, a partir de lo que vio en juegos cooperativos y de un banco de cualidades. Con Castores, antes inventan su propio "Señor" o "Señora" con algo que los caracteriza. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "conocerse", para Baladins (Castores) y lobatos de primer y segundo año.
 
 ## Objetivos
 - Presentarse y conocerse.
@@ -130,7 +130,7 @@ Cada chico arma su superhéroe con todos los «superpoderes» (cualidades) que t
 ## Desarrollo
 
 ### Señor y Señora (Castores)
-Cada castor crea su «Señor» o «Señora» (al estilo de los famosos personajes de libros infantiles, como «Señor Cosquillas» o «Señorita Sol») ilustrando algo que lo caracteriza. Son libres de inventarlo, pero podés mostrarles ejemplos. Después cuelguen todo en el local: tienen así un banco de cualidades hecho en casa.
+Cada castor crea su "Señor" o "Señora" (al estilo de los famosos personajes de libros infantiles, como "Señor Cosquillas" o "Señorita Sol") ilustrando algo que lo caracteriza. Son libres de inventarlo, pero podés mostrarles ejemplos. Después cuelguen todo en el local: tienen así un banco de cualidades hecho en casa.
 
 ### Superhéroes (Castores y Manada)
 **Antes de empezar:** hacé esta actividad después de juegos cooperativos, porque a esta edad cuesta reconocer las propias cualidades. Después de una serie de actividades de cooperación es más fácil ver los puntos fuertes de cada uno. Preguntas para guiar la reflexión:
@@ -141,7 +141,7 @@ Cada castor crea su «Señor» o «Señora» (al estilo de los famosos personaje
 - De las cualidades que están colgadas, ¿cuál te parece que es más tuya?
 
 **La actividad:**
-1. Cada chico recibe una silueta de superhéroe y la ilustra escribiendo o dibujando todas las «supercualidades» que tiene para cuidar a un compañero. Se basa en lo que sabe de sí mismo, en lo que escuchó en la puesta en común de los juegos y en el banco de cualidades (los Señores y Señoras, o cualquier otra lista).
+1. Cada chico recibe una silueta de superhéroe y la ilustra escribiendo o dibujando todas las "supercualidades" que tiene para cuidar a un compañero. Se basa en lo que sabe de sí mismo, en lo que escuchó en la puesta en común de los juegos y en el banco de cualidades (los Señores y Señoras, o cualquier otra lista).
 2. En el equipo de dirigentes pueden enriquecer el recurso con un banco de imágenes propio: elijan cualidades y sáquense fotos actuándolas. Queda una herramienta divertida y personalizada.
 3. Cada chico presenta su superhéroe a los demás.
 
@@ -149,15 +149,15 @@ Cada castor crea su «Señor» o «Señora» (al estilo de los famosos personaje
 Repitan la actividad durante el año y en el campamento, sumando palabras al banco, para que los chicos actualicen su superhéroe con nuevas cualidades.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Anexos:** la silueta, un banco de cualidades y unas cartas de 24 fortalezas están en los anexos de la ficha original (en francés). Pueden armar su propio banco de cualidades con palabras simples: valiente, paciente, divertido, generoso, buen compañero, curioso…
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux: «Super-héros»
+### Baladins et Louveteaux: "Super-héros"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1199-super-heros>
 

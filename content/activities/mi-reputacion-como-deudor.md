@@ -8,9 +8,9 @@ summary: "Pensar qué construye una buena o mala reputación al pedir prestado, 
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Building a good borrowing reputation»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Building a good borrowing reputation\""
 original: false
-Origin: "CFPB - Building Blocks «Building a good borrowing reputation»"
+Origin: "CFPB - Building Blocks \"Building a good borrowing reputation\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,7 +53,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/building-good-borrowing-reputation/"
-  caption: "«Building a good borrowing reputation», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Building a good borrowing reputation\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_building-good-borrowing-reputation_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -63,7 +63,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Building a good borrowing reputation»"
+- title: "Building Blocks Teacher Guide: \"Building a good borrowing reputation\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -72,7 +72,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -120,7 +120,7 @@ rama_rovers:
 # Mi Reputación como Deudor
 
 ## Resumen
-A veces, cuando la gente quiere o necesita comprar algo y no tiene toda la plata, se la pide prestada a otro. La plata prestada se llama **préstamo**. Antes de prestar, quien presta mira cómo devolvió la persona otros préstamos. La confianza entre los dos se basa en lo que la persona hizo antes y le dio fama de responsable con la plata. Por eso a quien pidió prestado y no devolvió le puede costar más conseguir otro préstamo, y a quien siempre devolvió le resulta más fácil. En esta actividad el grupo analiza tres casos y piensa en su propia «reputación como deudor».
+A veces, cuando la gente quiere o necesita comprar algo y no tiene toda la plata, se la pide prestada a otro. La plata prestada se llama **préstamo**. Antes de prestar, quien presta mira cómo devolvió la persona otros préstamos. La confianza entre los dos se basa en lo que la persona hizo antes y le dio fama de responsable con la plata. Por eso a quien pidió prestado y no devolvió le puede costar más conseguir otro préstamo, y a quien siempre devolvió le resulta más fácil. En esta actividad el grupo analiza tres casos y piensa en su propia "reputación como deudor".
 
 ## Objetivos
 - Reconocer qué conductas construyen una buena o una mala reputación al pedir prestado.
@@ -161,7 +161,7 @@ Vuelvan a juntarse a compartir lo que pensaron y repasen las preguntas para pens
 
 ## Notas para el educador
 - El préstamo para estudiar de José es típico de EE. UU.; en la Argentina, con universidad pública gratuita, es raro. Podés cambiarlo por las cuotas de otra compra si lo preferís.
-- En la Argentina, los bancos consultan la Central de Deudores del Banco Central, donde figura si una persona pagó o no sus deudas: es la «reputación» de la que habla la actividad. Cualquiera puede consultar la suya gratis en el sitio del BCRA.
+- En la Argentina, los bancos consultan la Central de Deudores del Banco Central, donde figura si una persona pagó o no sus deudas: es la "reputación" de la que habla la actividad. Cualquiera puede consultar la suya gratis en el sitio del BCRA.
 - Encaja con la Ley Scout: el scout es digno de confianza. Devolver lo prestado (plata, herramientas del grupo, el equipo de otra patrulla) es parte de eso.
 
 ## Texto original completo de la actividad
@@ -284,6 +284,6 @@ Reflection questions
 Building a good borrowing reputation
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Building a good borrowing reputation»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/building-good-borrowing-reputation/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Building a good borrowing reputation"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/building-good-borrowing-reputation/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

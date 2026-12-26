@@ -175,7 +175,7 @@ Investigá un animal del bosque de tu área y dónde vive en diferentes épocas 
 ## Cierre
 - ¿Qué aprendiste sobre los movimientos estacionales del animal?
 - ¿Cómo se adapta el animal a diferentes hábitats?
-- ¿Qué compromiso adquieres para proteger su hábitat?
+- ¿Qué compromiso asumís para proteger su hábitat?
 
 ---
 ## Texto original completo de la actividad

@@ -8,9 +8,9 @@ summary: "Imaginarse dentro de diez años y escribirse una carta para pensar las
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Meeting your future self»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Meeting your future self\""
 original: false
-Origin: "CFPB - Building Blocks «Meeting your future self»"
+Origin: "CFPB - Building Blocks \"Meeting your future self\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -52,7 +52,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/meeting-your-future-self/"
-  caption: "«Meeting your future self», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Meeting your future self\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_meeting-your-future-self_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -62,7 +62,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Meeting your future self»"
+- title: "Building Blocks Teacher Guide: \"Meeting your future self\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -144,7 +144,7 @@ Prepará la hoja para cada uno.
 **Una carta de tu yo del futuro**
 > Querido/a [tu nombre]:
 >
-> ¡Hola! Soy tu «yo del futuro» y tengo [1] años. Vos, mi yo más chico, sos muy importante en mi vida aunque nunca nos conocimos. Te escribo para contarte cómo es mi vida. Vivo en [2]. Dos personas con las que me gusta pasar el tiempo son [3]. Trabajo de [4]. Cuando no trabajo, me gusta [5]. Me gusta irme de vacaciones a [6]. Tres palabras que describen mi vida de hoy son [7a], [7b] y [7c]. Algo difícil que tuve que hacer para llegar acá fue [8]. ¡Pero valió la pena! Lo mejor de mi vida hoy es [9]. Antes de despedirme, te quiero dar un consejo: [10].
+> ¡Hola! Soy tu "yo del futuro" y tengo [1] años. Vos, mi yo más chico, sos muy importante en mi vida aunque nunca nos conocimos. Te escribo para contarte cómo es mi vida. Vivo en [2]. Dos personas con las que me gusta pasar el tiempo son [3]. Trabajo de [4]. Cuando no trabajo, me gusta [5]. Me gusta irme de vacaciones a [6]. Tres palabras que describen mi vida de hoy son [7a], [7b] y [7c]. Algo difícil que tuve que hacer para llegar acá fue [8]. ¡Pero valió la pena! Lo mejor de mi vida hoy es [9]. Antes de despedirme, te quiero dar un consejo: [10].
 >
 > Con cariño,
 > Tu yo del futuro
@@ -161,7 +161,7 @@ Prepará la hoja para cada uno.
 Pedí voluntarios que lean su carta al grupo y que compartan sus respuestas a las preguntas para pensar.
 
 ## Notas para el educador
-- El original sugiere además el cuento en video «Sonja Meets Her Future Self» (en inglés).
+- El original sugiere además el cuento en video "Sonja Meets Her Future Self" (en inglés).
 - Encaja muy bien con la progresión personal: la carta se puede guardar y releer al pasar de etapa o al final del año. En Scouts, también como preparación para una charla con su dirigente sobre sus metas.
 - Si alguien la pasa mal imaginándose el futuro (por una situación familiar difícil), no lo fuerces: puede escribirle a su yo de un año más adelante.
 
@@ -312,6 +312,6 @@ Reflection questions
 Meeting your future self
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Meeting your future self»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/meeting-your-future-self/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Meeting your future self"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/meeting-your-future-self/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

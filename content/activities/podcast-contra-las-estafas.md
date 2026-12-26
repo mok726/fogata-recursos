@@ -9,7 +9,7 @@ summary: "Aprender a reconocer las trampas para robarnos datos, contándolas en 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Casting de Spams» (p. 87-89)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Casting de Spams\" (p. 87-89)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -151,13 +151,13 @@ Los delincuentes también trabajan en internet. En esta actividad cada grupo inv
 
 El delito informático es tan ilegal como cualquier otro. Si algo no te da confianza, no respondas, bloquealo y contale a un adulto de confianza.
 
-**Phishing y correos estafa.** Los correos estafa tratan de convencerte de que des información o mandes plata a un desconocido: cuentan una historia tentadora o dramática para que reacciones sin pensar. El *phishing* («pesca») es la estafa que intenta robarte datos haciéndose pasar por una organización en la que confiás. Llega por correo, pero también por llamadas y mensajes, y puede querer que abras un adjunto con virus, entres a una página peligrosa o des datos personales. Desconfiá de:
+**Phishing y correos estafa.** Los correos estafa tratan de convencerte de que des información o mandes plata a un desconocido: cuentan una historia tentadora o dramática para que reacciones sin pensar. El *phishing* ("pesca") es la estafa que intenta robarte datos haciéndose pasar por una organización en la que confiás. Llega por correo, pero también por llamadas y mensajes, y puede querer que abras un adjunto con virus, entres a una página peligrosa o des datos personales. Desconfiá de:
 - correos de gente que no conocés o que no esperabas;
-- correos de un contacto que no suenan como él o te piden cosas raras («Encontré esta oferta», «Hacé clic para ver el video»);
-- mensajes que no te nombran («Estimado cliente»);
+- correos de un contacto que no suenan como él o te piden cosas raras ("Encontré esta oferta", "Hacé clic para ver el video");
+- mensajes que no te nombran ("Estimado cliente");
 - lenguaje dramático o historias increíbles;
-- pedidos de contraseña, de «verificar tu cuenta» o de hacer clic en un enlace;
-- adjuntos inesperados o con nombres y extensiones raras, como «.exe».
+- pedidos de contraseña, de "verificar tu cuenta" o de hacer clic en un enlace;
+- adjuntos inesperados o con nombres y extensiones raras, como ".exe".
 
 Reglas básicas: no hagas clic en enlaces de correos (escribí la dirección vos en el navegador); si sospechás, no contestes, y si dice venir de un amigo, preguntale por otro medio; ante la duda, ¡borralo!
 
@@ -172,14 +172,14 @@ Reglas básicas: no hagas clic en enlaces de correos (escribí la dirección vos
 
 ## Cierre
 - ¿Qué amenaza les pareció más difícil de detectar? ¿Qué consejo se llevan?
-- **Consejo:** nunca hagas clic dentro de una ventana emergente, aunque diga «cerrar» o «cancelar»: cerrala siempre con la cruz de la ventana.
+- **Consejo:** nunca hagas clic dentro de una ventana emergente, aunque diga "cerrar" o "cancelar": cerrala siempre con la cruz de la ventana.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Casting de Spams», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Casting de Spams", traducida al rioplatense y adaptada.
 - El original sugiere ver un video humorístico (en inglés) sobre qué pasa si contestás un correo basura y charlar sobre él. Aunque sea gracioso, recordá que las estafas son serias.
 - Hay alternativas legales y gratuitas para música, películas y libros: plataformas con publicidad, bibliotecas digitales públicas y obras con licencias libres. Es un buen tema para sumar.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Casting de Spams».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Casting de Spams".

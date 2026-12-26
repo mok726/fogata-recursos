@@ -8,9 +8,9 @@ summary: "Debatir decisiones de gasto de la vida real y ver que hay más de una 
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Spending scenarios»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Spending scenarios\""
 original: false
-Origin: "CFPB - Building Blocks «Spending scenarios»"
+Origin: "CFPB - Building Blocks \"Spending scenarios\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -24,7 +24,7 @@ age_group:
 momento: "día o noche"
 materials:
 - "Las ocho situaciones de esta ficha, recortadas en tiras"
-- "Una tarjeta o media hoja por persona con «A» de un lado y «D» del otro"
+- "Una tarjeta o media hoja por persona con \"A\" de un lado y \"D\" del otro"
 tools: []
 responsible:
 - "Dirigente o docente"
@@ -54,14 +54,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/spending-scenarios/"
-  caption: "«Spending scenarios», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Spending scenarios\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_spending-scenarios_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Spending scenarios»"
+- title: "Building Blocks Teacher Guide: \"Spending scenarios\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -119,7 +119,7 @@ rama_rovers:
 # ¿Qué le Recomendarías?
 
 ## Resumen
-Todos los días tomamos decisiones de plata. Saber distinguir **necesidades** de **deseos** ayuda a armar un presupuesto y a decidir el gasto de cada día. Cubrir primero las necesidades y después gastar en los deseos es un hábito sabio. Las necesidades son lo básico para vivir (comida, ropa, techo), lo que hace falta para trabajar (un transporte confiable, las herramientas del oficio) y lo que ayuda a cuidar tu plata y tus cosas para el futuro (un fondo de emergencia, seguros). Los deseos son mejoras y cosas lindas de tener, pero que no hacen falta para vivir, trabajar ni cuidar lo que tenés. Para distinguirlos, preguntate: «¿Necesito esta campera nueva, este videojuego, este café de especialidad, o solo tengo muchas ganas?».
+Todos los días tomamos decisiones de plata. Saber distinguir **necesidades** de **deseos** ayuda a armar un presupuesto y a decidir el gasto de cada día. Cubrir primero las necesidades y después gastar en los deseos es un hábito sabio. Las necesidades son lo básico para vivir (comida, ropa, techo), lo que hace falta para trabajar (un transporte confiable, las herramientas del oficio) y lo que ayuda a cuidar tu plata y tus cosas para el futuro (un fondo de emergencia, seguros). Los deseos son mejoras y cosas lindas de tener, pero que no hacen falta para vivir, trabajar ni cuidar lo que tenés. Para distinguirlos, preguntate: "¿Necesito esta campera nueva, este videojuego, este café de especialidad, o solo tengo muchas ganas?".
 
 ## Objetivos
 - Analizar decisiones de gasto de la vida real y dar recomendaciones.
@@ -150,7 +150,7 @@ Al final de cada situación va la misma pregunta: **según tu experiencia gastan
 Si hay tiempo, pedí que cuenten qué situaciones fueron las más difíciles de decidir y por qué.
 
 ## Notas para el educador
-- El CFPB tiene una versión en castellano de esta actividad (ver la página del original). Esta ficha es una traducción propia, adaptada a la Argentina: se cambiaron los nombres por otros comunes acá y el «noveno grado» por tercer año.
+- El CFPB tiene una versión en castellano de esta actividad (ver la página del original). Esta ficha es una traducción propia, adaptada a la Argentina: se cambiaron los nombres por otros comunes acá y el "noveno grado" por tercer año.
 - La situación 3 (prestarle plata a un amigo) conecta muy bien con las fichas de préstamos de esta colección.
 
 ## Texto original completo de la actividad
@@ -256,6 +256,6 @@ Makayla isn’t sure if she needs to get her first job. Many of her friends have
 Spending scenarios
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Spending scenarios»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/spending-scenarios/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Spending scenarios"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/spending-scenarios/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

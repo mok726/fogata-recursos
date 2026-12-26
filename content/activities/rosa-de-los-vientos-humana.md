@@ -156,7 +156,7 @@ Un juego para aprender los puntos cardinales: los jugadores forman una rosa de l
 
 1. Se ponen ocho bastones en el suelo en forma de estrella, todos saliendo del mismo centro. Uno de ellos tiene que apuntar exactamente al norte (se puede averiguar con una brújula). En el salón, las líneas se pueden dibujar con tiza en el piso.
 2. Un jugador se para en la punta de afuera de cada bastón. Cada uno representa uno de los ocho puntos principales: norte (N), noreste (NE), este (E), sudeste (SE), sur (S), sudoeste (SO), oeste (O) y noroeste (NO).
-3. El dirigente nombra dos puntos cualquiera, por ejemplo «¡Sudeste y norte!». Los dos jugadores que están en esos puntos tienen que cambiar de lugar enseguida.
+3. El dirigente nombra dos puntos cualquiera, por ejemplo "¡Sudeste y norte!". Los dos jugadores que están en esos puntos tienen que cambiar de lugar enseguida.
 4. Para cambiar de lugar no se pueden cruzar los bastones: hay que ir por afuera del círculo de jugadores.
 5. Pierde un punto el que se mueve sin que lo nombren, el que va a un lugar equivocado o, incluso, el que duda.
 6. El que pierde tres puntos sale del juego. Con el tiempo van quedando lugares vacíos, y eso hace todo un poco más difícil para los que quedan.
@@ -181,10 +181,10 @@ Eight staves are arranged in star fashion on the ground all radiating from the c
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 20: «Compass Points». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 20: "Compass Points". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

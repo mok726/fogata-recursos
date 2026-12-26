@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ Un juego ruidoso y muy divertido: dos equipos tienen que comunicarse a los grito
 
 ## Desarrollo
 1. Se arman cuatro equipos y cada uno se ubica en un rincón del salón.
-2. Dos de los equipos, los que están en rincones opuestos en diagonal, son los que se comunican. El que dirige le da a uno de ellos un mensaje simple, por ejemplo una pregunta: «¿A qué hora sale el tren?».
+2. Dos de los equipos, los que están en rincones opuestos en diagonal, son los que se comunican. El que dirige le da a uno de ellos un mensaje simple, por ejemplo una pregunta: "¿A qué hora sale el tren?".
 3. Ese equipo le grita el mensaje al equipo del rincón de enfrente. No se vale hacer señas ni gestos: todo tiene que ser con la voz.
 4. El equipo que recibe el mensaje tiene que entenderlo y gritar una respuesta que tenga sentido.
 5. Mientras tanto, los otros dos equipos hacen con la voz todo el ruido que quieran (gritos, cantos, silbidos, sonidos de animales) para tapar los mensajes.
@@ -165,7 +165,7 @@ Un juego ruidoso y muy divertido: dos equipos tienen que comunicarse a los grito
 Four teams, one in each corner of the room. Two of those diagonally opposite try to shout a simple message from one to the other (no signalling or gestures allowed) and get a sensible answer. The other two teams try by making any vocal noise they like, to stop the messages being audible. Teams succeeding in shortest time win.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 9, «Bawling». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 9, "Bawling". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

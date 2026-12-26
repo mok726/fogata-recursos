@@ -3,12 +3,12 @@ title: "Microcrédito: Historias y Pasos"
 duration: "1 hora 30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/microcredito-historias-y-pasos/"
-description: "El grupo aprende qué es el microcrédito y quién lo inventó; con historias reales arma «historias nuevas» pasando papelitos doblados en ronda, y después ordena en un gráfico de tiempo y esfuerzo los pasos para tratar con un prestamista o un donante."
+description: "El grupo aprende qué es el microcrédito y quién lo inventó; con historias reales arma \"historias nuevas\" pasando papelitos doblados en ronda, y después ordena en un gráfico de tiempo y esfuerzo los pasos para tratar con un prestamista o un donante."
 summary: "Entender qué es el microcrédito y cómo es el camino para pedir y devolver un préstamo."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session FD3: Microcredit»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session FD3: Microcredit\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -70,7 +70,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -149,7 +149,7 @@ Las personas sin trabajo estable o sin historial de crédito tienen problemas pa
    - A los seis meses está mejor porque (una señal de éxito: plata, o simplemente la felicidad de su familia):
    - Ahora planea (qué piensa hacer para estabilizar o agrandar su actividad):
    - La moraleja de la historia es (la lección que cada uno elija):
-4. Cada grupo despliega los papeles y comparte las historias «nuevas», que mezclan datos de las distintas historias. Si hay tiempo, cada grupo cuenta su favorita a los demás.
+4. Cada grupo despliega los papeles y comparte las historias "nuevas", que mezclan datos de las distintas historias. Si hay tiempo, cada grupo cuenta su favorita a los demás.
 
 **Parte 2: la lista de compras para tratar con un donante o un prestamista (45 minutos)**
 1. En grupos chicos, con un afiche cada uno. Dibujan dos líneas con flecha en la punta: la horizontal es el **tiempo** (de izquierda a derecha); la vertical, el **esfuerzo** (de abajo hacia arriba).
@@ -160,16 +160,16 @@ Las personas sin trabajo estable o sin historial de crédito tienen problemas pa
 Todos juntos (10 minutos): cada grupo muestra el orden y el esfuerzo que eligió y, si hay tiempo, explica por qué. ¿Dónde está el mayor esfuerzo? ¿Qué pasa si alguien se saltea un paso, como informar o devolver?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - **Historias de microcrédito del original** (resumidas):
   - **Karnachi** (India, 32 años, dos hijos) armó su microempresa pintando cuadros en la calle. Con un préstamo de 2000 rupias (unos 35 euros) compró más pintura y papel de calcar, y alquiló un puesto cerca de un templo. Hoy tiene un ingreso regular, contrató a su marido y gana unas 100 rupias más por día.
   - **Parbati, Thanu y Mina Karki** (Nepal) pidieron préstamos de 5000 rupias: Parbati compró una vaca y hoy vende leche; Thanu cría cabras; Mina cría vacas y cultiva verduras. Formaron un grupo de mujeres que decide a quién se le presta según cómo usó antes los fondos. Antes dependían de otros hasta para gastos chicos; ahora aportan a la casa.
   - **Fatima Hassan** (Yemen) mantiene a siete personas. Con un préstamo de unos 120 USD compró herramientas y abrió en su casa un taller de artesanías (canastas para el pan, abanicos, escobas). Las vendió a vecinos y negocios y después en una gran exposición. Con otro préstamo de unos 100 USD abrió una peluquería en su casa y dio trabajo a su familia.
-  - **Nijamudeen Arbitha** (Sri Lanka) compró con su primer préstamo (20 000 rupias) una canoa y redes. Lo devolvió, pidió otro de 45 000 y se compró una moto para mover el negocio. Hoy vende pescado seco, gana 1500 rupias o más por día y en 2011 «se recibió» del microcrédito: un banco comercial le prestó 200 000 rupias para comprar botes a motor y alquilarlos.
+  - **Nijamudeen Arbitha** (Sri Lanka) compró con su primer préstamo (20 000 rupias) una canoa y redes. Lo devolvió, pidió otro de 45 000 y se compró una moto para mover el negocio. Hoy vende pescado seco, gana 1500 rupias o más por día y en 2011 "se recibió" del microcrédito: un banco comercial le prestó 200 000 rupias para comprar botes a motor y alquilarlos.
   - **Aruncheyen Annaledsumi** (Sri Lanka), de una familia de siete, quería vender bocaditos típicos pero no tenía estudios ni experiencia. Con un préstamo de 20 000 rupias en 2008 armó un negocio que le dejaba 500 por día; con otro de 25 000 lo agrandó, y en 2011 un banco le prestó 200 000. Hoy gana de 1000 a 1500 rupias por día.
 - El microcrédito también tiene críticas (tasas de interés altas en algunos programas, endeudamiento). Con un grupo grande, vale la pena abrir esa conversación.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session FD3: Microcredit». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session FD3: Microcredit". Traducción y adaptación: Fogata de Recursos.

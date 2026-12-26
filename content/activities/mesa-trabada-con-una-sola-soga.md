@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Friction lock table- one rope» (2006)"
+  - title: "Ropes and Poles, \"Friction lock table- one rope\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/03/friction-lock-table-one-rope.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -81,7 +81,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Friction lock table- one rope» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Friction lock table- one rope\" (CC BY-NC-SA 2.5)"
     year: 2006
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -148,7 +148,7 @@ En el campamento siempre hace falta una mesa. Esta tiene una gracia: no lleva am
 ## Desarrollo
 La mesa usa los ocho palos así: cuatro son las patas, que se cruzan en X, y los otros cuatro son los atravesados que sostienen la tapa. La única soga es el eje de la X.
 
-1. Pongan cuatro palos paralelos en el piso, uno al lado del otro, separados unos 40 cm. Llamemos «de afuera» a los dos de los costados y «del medio» a los dos del centro.
+1. Pongan cuatro palos paralelos en el piso, uno al lado del otro, separados unos 40 cm. Llamemos "de afuera" a los dos de los costados y "del medio" a los dos del centro.
 2. Átenlos entre sí con la soga, que cruza por arriba de los cuatro, en la mitad: hagan un ballestrinque en cada palo, justo en el medio, y dejen la soga bien tirante entre palo y palo. Las puntas que sobran se rematan con medios nudos.
 3. Ahora se paran las patas. Dos chicos levantan los dos palos de afuera por la punta que mira, por ejemplo, hacia el lado del fogón y, al mismo tiempo, otros dos levantan los dos palos del medio por la punta del lado contrario. Los palos giran alrededor de la soga y, mirados de costado, forman una X: los de afuera se inclinan hacia un lado y los del medio hacia el otro. La soga queda en el cruce, por abajo de donde va a ir la tapa.
 4. Apoyen los pies en el suelo y abran las patas hasta que formen más o menos un ángulo recto entre sí (cada palo inclinado unos 45 grados). Arriba del cruce queda una V larga, formada por las puntas de arriba de los cuatro palos.
@@ -163,8 +163,8 @@ La mesa usa los ocho palos así: cuatro son las patas, que se cruzan en X, y los
 
 ## Notas para el educador
 - El autor del blog vio esta mesa en una competencia de balsas en Sudáfrica y la reconstruyó a partir de una foto: no hay una única forma correcta. Dejá que la patrulla pruebe.
-- Para una mesa con amarres, ver «Mesa de Patrulla con Amarre Continuo» en esta misma insignia.
+- Para una mesa con amarres, ver "Mesa de Patrulla con Amarre Continuo" en esta misma insignia.
 - Antes de cualquier construcción: revisá sogas y palos (sin rajaduras ni partes podridas), guantes para los que tiran de sogas, y nadie se sube a nada hasta que un dirigente lo revise.
 
 ---
-**Fuente:** adaptada de la entrada «Friction lock table- one rope» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2006/03/friction-lock-table-one-rope.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Friction lock table- one rope" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2006/03/friction-lock-table-one-rope.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -9,9 +9,9 @@ summary: "Collages con elementos de la naturaleza que cuentan cómo cada uno des
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Un dibujo para Dios», área Espiritualidad, p. 166. Idea original: Beatriz Isela Peña Peláez, México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Un dibujo para Dios\", área Espiritualidad, p. 166. Idea original: Beatriz Isela Peña Peláez, México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "arte"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -131,7 +131,7 @@ En una excursión, los dirigentes invitan a pensar en la presencia de Dios en la
 ## Desarrollo
 1. Durante la excursión, invitá a mirar la naturaleza con atención y a juntar elementos que les gusten o les llamen la atención: hojas, piedras, semillas, plumas, cáscaras de insectos…
 2. Al volver, cada uno hace un collage, una pequeña escultura u otra obra con lo que juntó, tratando de mostrar cómo descubre a Dios en la naturaleza.
-3. Con las obras terminadas, la Manada recorre la muestra y cada «autor» cuenta qué quiso expresar.
+3. Con las obras terminadas, la Manada recorre la muestra y cada "autor" cuenta qué quiso expresar.
 
 ## Cierre
 Chicos y dirigentes dicen una oración para agradecer a Dios la naturaleza que nos regaló y pedirle que nos ayude a cuidarla y respetarla. Las obras se pueden guardar con cuidado para armar, en el local, una muestra para las familias.
@@ -142,11 +142,11 @@ Chicos y dirigentes dicen una oración para agradecer a Dios la naturaleza que n
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Un dibujo para Dios». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Un dibujo para Dios". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Un dibujo para Dios» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Un dibujo para Dios" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 UN DIBUJO PARA DIOS
 
@@ -154,9 +154,9 @@ Idea original: Beatriz Isela Peña Peláez, México
 
 Durante una excursión de Unidad, los dirigentes invitan a lobatos y lobeznas a reflexionar sobre la presencia de Dios en la naturaleza descubriendo y valorando los detalles que revelan esa presencia. Los motiva para que cada uno de ellos recolecte elementos de la naturaleza que le gusten o le llamen la atención: hojas, piedras, flores, caparazones de insectos,…
 
-Al volver de la excursión cada participante confeccionará un collage, una pequeña escultura, etc. utilizando los elementos que recolectó previamente, tratando de reflejar en su creación la forma en que ellos descubren la presencia de Dios en la naturaleza. Cuando las obras estén terminadas, la Unidad recorrerá la exposición que ellas forman y cada «autor» podrá contar a los demás los sentimientos que quiso expresar a través de su trabajo. Para finalizar, niños y dirigentes podrán decir una oración para agradecer a Dios por la maravillosa naturaleza que nos ha regalado y pedirle que nos ayude a protegerla y respetarla.
+Al volver de la excursión cada participante confeccionará un collage, una pequeña escultura, etc. utilizando los elementos que recolectó previamente, tratando de reflejar en su creación la forma en que ellos descubren la presencia de Dios en la naturaleza. Cuando las obras estén terminadas, la Unidad recorrerá la exposición que ellas forman y cada "autor" podrá contar a los demás los sentimientos que quiso expresar a través de su trabajo. Para finalizar, niños y dirigentes podrán decir una oración para agradecer a Dios por la maravillosa naturaleza que nos ha regalado y pedirle que nos ayude a protegerla y respetarla.
 
-Las «obras» pueden guardarse con cuidado para que, una vez de regreso en el lugar de reunión habitual, la Unidad prepare una exposición a la que invite a padres y familiares de los niños y comparta con ellos el trabajo realizado por lobatos y lobeznas.
+Las "obras" pueden guardarse con cuidado para que, una vez de regreso en el lugar de reunión habitual, la Unidad prepare una exposición a la que invite a padres y familiares de los niños y comparta con ellos el trabajo realizado por lobatos y lobeznas.
 
 CONTRIBUYE AL LOGRO DE LOS SIGUIENTES OBJETIVOS EDUCATIVOS Infancia Media
 

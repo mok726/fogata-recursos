@@ -11,7 +11,7 @@ summary: "Completar una solicitud de empleo sin errores y escribir la carta de p
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 17 — Saber aplicar para un empleo»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 17 — Saber aplicar para un empleo\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -155,16 +155,16 @@ La carta de presentación muchas veces es el primer contacto con un empleador, y
 2. Conseguí dos formularios de solicitud de empleo de comercios o empresas de la zona y dos cartas de presentación de ejemplo con el estilo local (o escribilas). Sacá copias para todos.
 3. Hacé los rompecabezas: pegá cada solicitud y cada carta sobre una cartulina (de colores distintos si se parecen mucho) y cortalas en tantas piezas que cada participante tenga una. Con un grupo chico, dos o tres rompecabezas; con uno grande, más. Mezclá todas las piezas en una bolsa.
 4. Escribí en un afiche las partes de una carta de presentación (ver Notas para el educador).
-5. Recordales que traigan el aviso que eligieron en «Encontremos Ofertas de Trabajo».
+5. Recordales que traigan el aviso que eligieron en "Encontremos Ofertas de Trabajo".
 
 ## Desarrollo
 **Motivación: rompecabezas para principiantes (20 minutos)**
-1. Cada uno saca una pieza de la bolsa. «Cuando diga "¡ya!", busquen a los que tienen piezas de su mismo rompecabezas, júntense en una mesa y ármenlo. Cuando terminen, tómense cinco minutos para mirarlo y comentarlo».
-2. En plenario: «¿Qué descubrieron? ¿Vieron alguna vez estos formularios? ¿Completaron alguno? ¿Qué tipo de cartas son estas? ¿Escribieron alguna? ¿Qué tienen que ver con la empleabilidad?».
+1. Cada uno saca una pieza de la bolsa. "Cuando diga '¡ya!', busquen a los que tienen piezas de su mismo rompecabezas, júntense en una mesa y ármenlo. Cuando terminen, tómense cinco minutos para mirarlo y comentarlo".
+2. En plenario: "¿Qué descubrieron? ¿Vieron alguna vez estos formularios? ¿Completaron alguno? ¿Qué tipo de cartas son estas? ¿Escribieron alguna? ¿Qué tienen que ver con la empleabilidad?".
 3. Concluí: son cartas de presentación y solicitudes de empleo, el tema de hoy.
 
 **Información: cartas de presentación (20 minutos)**
-1. Repartí las dos cartas de ejemplo y recorrelas con preguntas que lleven la atención a sus partes más importantes. «¿Para qué sirve una carta de presentación?».
+1. Repartí las dos cartas de ejemplo y recorrelas con preguntas que lleven la atención a sus partes más importantes. "¿Para qué sirve una carta de presentación?".
 2. Concluí: muchas veces es el primer contacto del empleador con vos, así que tiene que dar una buena impresión. Tiene que decir por qué sos la persona indicada para el trabajo y destacar las partes de tu CV que encajan con lo que piden; también tiene que decir que te interesa tener una entrevista y dar tus datos para que te contacten fácil.
 3. Repasá el afiche con las partes de la carta: más tarde cada uno va a escribir la suya.
 
@@ -172,24 +172,24 @@ La carta de presentación muchas veces es el primer contacto con un empleador, y
 1. A algunas empresas les alcanza con la carta y el CV para llamar a entrevista; otras te piden ir a completar una solicitud en el lugar. Igual que el CV, tiene que estar sin errores y prolija.
 2. Repartí las dos solicitudes y repasalas. Tienen 15 minutos para completar las dos, con cuidado de escribir todo bien, ordenado y limpio, para dar la mejor impresión.
 3. De a dos, intercambian las solicitudes y revisan la del otro durante 10 minutos: que esté completa, limpia, ordenada y sin errores. Después, en cinco minutos, se cuentan qué les llamó la atención y qué sugieren mejorar.
-4. En plenario: «¿Qué fue lo más fácil? ¿Qué fue lo más difícil? ¿Tenían toda la información?». Las solicitudes suelen ser simples; a veces lo único difícil es acordarse de un dato, como una fecha o la dirección de una referencia. Que anoten lo que no sabían para tenerlo listo cuando se postulen de verdad. Conviene tener siempre una lista de referencias con todos sus datos junto al CV, para copiarla en una solicitud o entregarla en una entrevista.
+4. En plenario: "¿Qué fue lo más fácil? ¿Qué fue lo más difícil? ¿Tenían toda la información?". Las solicitudes suelen ser simples; a veces lo único difícil es acordarse de un dato, como una fecha o la dirección de una referencia. Que anoten lo que no sabían para tenerlo listo cuando se postulen de verdad. Conviene tener siempre una lista de referencias con todos sus datos junto al CV, para copiarla en una solicitud o entregarla en una entrevista.
 5. Recogé una solicitud de cada uno para revisarla y devolverla; la otra se la quedan como modelo.
 
 **Aplicación: escribir la carta de presentación (40 minutos)**
 1. Que saquen el aviso que eligieron. Van a preparar la carta y el CV para ese trabajo, y al final van a dejar todo en un sobre listo para mandar al empleador: háganlo con mucho cuidado.
 2. Primero revisan su CV comparándolo con el aviso: a veces, al leer una oferta, nos damos cuenta de que podemos ajustar un poco el CV para encajar mejor en el puesto. Dales unos cinco minutos (o más, si hace falta). Si hay computadoras, que lo actualicen e impriman; si no, sugerí lugares públicos con computadoras (una biblioteca popular) o que lo pasen en limpio a mano si es aceptable para ese trabajo.
-3. «¿Se acuerdan para qué sirve la carta y cómo se arma?». Durante unos 15 minutos, cada uno escribe su carta usando el afiche como guía. Recorré ayudando.
+3. "¿Se acuerdan para qué sirve la carta y cómo se arma?". Durante unos 15 minutos, cada uno escribe su carta usando el afiche como guía. Recorré ayudando.
 4. Repartí un sobre a cada uno: escriben la dirección del empleador y la propia como remitente, y guardan la carta y el CV doblados, **sin cerrar el sobre**, porque los vas a revisar antes de enviarlos.
 
 ## Cierre
 Recogé los sobres (o, si van a pasar todo en computadora después, las versiones en limpio en la próxima sesión). Repasá lo aprendido, presentá la próxima sesión y cerrá.
 
 ## Notas para el educador
-- **Partes de una carta de presentación (modelo, adaptalo a las costumbres de tu zona):** saludo (Estimado/a señor/a…:). «Le envío mi CV para el puesto de…, publicado en…». «Como verá en el CV adjunto, mi (destrezas o estudios que encajan con lo que piden el aviso) me hacen un buen candidato para el puesto». «Me encantaría formar parte de su equipo, ya que (cómo se relaciona este trabajo con tus intereses)». «Espero tener la oportunidad de conversar sobre el puesto cuando a usted le quede cómodo. Estoy disponible en cualquier momento en (teléfono o la mejor forma de contactarte)». «Gracias por tener en cuenta mi postulación». «Atentamente», firma y aclaración.
+- **Partes de una carta de presentación (modelo, adaptalo a las costumbres de tu zona):** saludo (Estimado/a señor/a…:). "Le envío mi CV para el puesto de…, publicado en…". "Como verá en el CV adjunto, mi (destrezas o estudios que encajan con lo que piden el aviso) me hacen un buen candidato para el puesto". "Me encantaría formar parte de su equipo, ya que (cómo se relaciona este trabajo con tus intereses)". "Espero tener la oportunidad de conversar sobre el puesto cuando a usted le quede cómodo. Estoy disponible en cualquier momento en (teléfono o la mejor forma de contactarte)". "Gracias por tener en cuenta mi postulación". "Atentamente", firma y aclaración.
 - Hoy casi todas las postulaciones se mandan por mail o se cargan en un sitio: la carta puede ir en el cuerpo del mail y el CV adjunto en PDF. Conviene practicar también esa versión, con un asunto claro y un mail serio.
-- Para trabajar más la carta de presentación, ver también «Contactos y Carta de Presentación» (/activities/contactos-y-carta-de-presentacion/).
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- Para trabajar más la carta de presentación, ver también "Contactos y Carta de Presentación" (/activities/contactos-y-carta-de-presentacion/).
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

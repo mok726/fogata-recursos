@@ -149,7 +149,7 @@ Se imagina que la riqueza mundial son 1000 euros por día para cada 100 adultos.
 
 ## Desarrollo
 1. Dividí la clase en tres grupos según los porcentajes del cuadro del material original (13 %, 34 % y 53 % de la clase). Si el grupo C es muy grande, podés armar dos grupos y dividir también el dinero.
-2. Explicá: «Imaginen que la riqueza mundial son 1000 euros por día para cada 100 personas adultas. Ustedes representan, en porcentaje, a esas 100 personas. Vamos a repartir entre los tres grupos la parte de esa riqueza que les corresponde. Dividan lo que les toca entre las personas de su grupo y comenten cómo vivirían un día con ese dinero. Tengan en cuenta que representan adultos, así que tendrían que sumar a los menores, por ejemplo, a sus hermanos».
+2. Explicá: "Imaginen que la riqueza mundial son 1000 euros por día para cada 100 personas adultas. Ustedes representan, en porcentaje, a esas 100 personas. Vamos a repartir entre los tres grupos la parte de esa riqueza que les corresponde. Dividan lo que les toca entre las personas de su grupo y comenten cómo vivirían un día con ese dinero. Tengan en cuenta que representan adultos, así que tendrían que sumar a los menores, por ejemplo, a sus hermanos".
 3. Dejá un rato para los cálculos. Empezando por el grupo C, que cada uno cuente cuánto dinero le tocó, cómo lo dividió, cómo se sintió y de qué hablaron.
 
 ## Cierre
@@ -204,6 +204,6 @@ Las personas que disponen de más dinero pueden estar contentas con ese reparto,
 Los datos de distribución de la riqueza están calculados para la población adulta mundial. Eso significa que muchas de esas personas tienen menores a su cargo, lo que aumenta el número de personas a compartir esos recursos.
 - ¿Creéis que es necesario hacer un reparto más justo de la riqueza en el mundo? ¿Por qué?
 ---
-**Fuente:** *Reparto de la riqueza*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Reparto de la riqueza*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

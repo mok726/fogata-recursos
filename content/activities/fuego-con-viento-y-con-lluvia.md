@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -177,7 +177,7 @@ Consejos de técnica de campamento para prender fuego cuando el tiempo no ayuda.
 
 > **Nota de seguridad:** el original propone encender el fósforo raspándolo contra los dientes. No se hace. Se llevan fósforos en un frasco hermético o un encendedor de repuesto.
 
-> **Nota para el educador:** Kephart dice que se busque el árbol muerto «que se inclina hacia el sur», porque escribe desde el hemisferio norte. En el hemisferio sur, el lado que recibe el sol es el norte. Lo importante es la cara de abajo del tronco, donde no llega la lluvia.
+> **Nota para el educador:** Kephart dice que se busque el árbol muerto "que se inclina hacia el sur", porque escribe desde el hemisferio norte. En el hemisferio sur, el lado que recibe el sol es el norte. Lo importante es la cara de abajo del tronco, donde no llega la lluvia.
 
 > **Nota ambiental:** la corteza de abedul del original es de árboles del hemisferio norte. No se arranca corteza de árboles vivos: usá astillas resinosas de leña muerta, cáscaras de piña caídas o ramitas secas finas.
 

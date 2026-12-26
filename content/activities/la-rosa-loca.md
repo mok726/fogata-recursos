@@ -11,11 +11,11 @@ summary: "Armar la rosa de los vientos con el norte en cualquier lado."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -61,20 +61,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -131,7 +131,7 @@ rama_rovers:
 # La Rosa Loca
 
 ## Resumen
-Cada jugador es un punto de la rosa de los vientos y lo tiene que defender. El dirigente señala hacia cualquier lado y dice «¡El norte está ahí!». El que es Norte corre a pararse en esa dirección y todos los demás tienen que reacomodarse alrededor del círculo en el orden correcto. El último en ubicarse sale del juego.
+Cada jugador es un punto de la rosa de los vientos y lo tiene que defender. El dirigente señala hacia cualquier lado y dice "¡El norte está ahí!". El que es Norte corre a pararse en esa dirección y todos los demás tienen que reacomodarse alrededor del círculo en el orden correcto. El último en ubicarse sale del juego.
 
 ## Preparación
 1. Marcá un círculo grande en el piso.
@@ -139,14 +139,14 @@ Cada jugador es un punto de la rosa de los vientos y lo tiene que defender. El d
 
 ## Desarrollo
 1. Cada uno sabe qué punto es. Párense en el círculo en el lugar que les toca, con el norte para donde está de verdad.
-2. El dirigente se para en el medio, señala hacia cualquier parte y grita «¡El norte está ahí!».
+2. El dirigente se para en el medio, señala hacia cualquier parte y grita "¡El norte está ahí!".
 3. El Norte corre a pararse en esa dirección del círculo.
 4. Todos los demás corren a su nuevo lugar, mirando dónde quedó el Norte.
 5. El último en acomodarse, o el que queda en un lugar equivocado, sale y ayuda al dirigente a mirar.
 6. Sigue hasta que quedan dos. Esos son los campeones de la rosa.
 
 ### Variante: El desorientado
-Todos quedan quietos en su lugar. El dirigente elige a uno y le dice cinco rumbos seguidos, cada vez más rápido: «¡Sudeste! ¡Oeste! ¡Norte!…». Tiene que ir corriendo a pararse delante del que es ese rumbo. Si no duda, sale del círculo como ganador. Si se equivoca, vuelve a su lugar y se elige a otro.
+Todos quedan quietos en su lugar. El dirigente elige a uno y le dice cinco rumbos seguidos, cada vez más rápido: "¡Sudeste! ¡Oeste! ¡Norte!…". Tiene que ir corriendo a pararse delante del que es ese rumbo. Si no duda, sale del círculo como ganador. Si se equivoca, vuelve a su lugar y se elige a otro.
 
 ## Cierre
 - ¿Qué truco usaron para encontrar su lugar rápido?
@@ -156,4 +156,4 @@ Todos quedan quietos en su lugar. El dirigente elige a uno y le dice cinco rumbo
 - Primero jueguen con el norte real (con brújula). La versión loca es para cuando ya se saben la rosa.
 
 ---
-**Fuente:** inspirada en el juego «Rosa Loca» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Rosa Loca" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

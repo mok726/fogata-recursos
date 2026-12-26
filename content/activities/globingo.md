@@ -31,7 +31,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Una copia de la planilla «Encontrá a alguien que…» por lobato
+  - "Una copia de la planilla \"Encontrá a alguien que…\" por lobato"
   - Lápices
   - Un planisferio, alfileres de colores e hilo
 tools: []
@@ -84,7 +84,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente Edualter (www.pangea.org/edualter). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente Edualter (www.pangea.org/edualter). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso a Edualter (edualter.org)."
   status: "permiso-pendiente"
@@ -95,7 +95,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -153,13 +153,13 @@ A partir de dónde vienen las cosas que nos rodean, los lobatos descubren que vi
 - Conocerse más entre los integrantes del grupo.
 
 ## Desarrollo
-1. Cada lobato recibe la planilla **«Encontrá a alguien que…»** y tiene que llenar todos los casilleros que pueda preguntándoles a sus compañeros. Anota el nombre y el país. Cada nombre puede aparecer una sola vez.
+1. Cada lobato recibe la planilla **"Encontrá a alguien que…"** y tiene que llenar todos los casilleros que pueda preguntándoles a sus compañeros. Anota el nombre y el país. Cada nombre puede aparecer una sola vez.
 2. Cada vez que alguien completa una fila, grita **¡Globingo!**
 3. Conversen sobre lo que descubrieron y agrupen los tipos de conexión: comercio, medios, migraciones.
 4. En un planisferio (mejor si es de proyección de Peters), marquen los países que aparecieron y únanlos con hilo a la ciudad donde viven.
 
 ### Variantes
-- «Un mundo en la alacena»: ver de dónde vienen los productos de la heladera de casa.
+- "Un mundo en la alacena": ver de dónde vienen los productos de la heladera de casa.
 - Una visita al supermercado para mirar el origen de los productos.
 
 ## La planilla: encontrá a alguien que…

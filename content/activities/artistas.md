@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ Un juego de mesa, tranquilo, para entrenar la observación: hay que copiar un di
 
 ## Desarrollo
 1. Los jugadores se sientan alrededor de una mesa, cada uno con papel y lápiz.
-2. Uno de ellos es el «artista» principal. Dibuja algo común, como una figura o una cabeza, con trazos separados y bien marcados.
+2. Uno de ellos es el "artista" principal. Dibuja algo común, como una figura o una cabeza, con trazos separados y bien marcados.
 3. El truco es que hace los trazos en un orden raro, para que durante un buen rato nadie se dé cuenta de qué está dibujando.
 4. Cada jugador mira lo que dibuja el que tiene a su derecha y lo copia, trazo por trazo. Así el dibujo va pasando de uno a otro alrededor de la mesa.
 5. Cuando el artista termina su dibujo, se comparan todas las copias con el original.

@@ -8,9 +8,9 @@ summary: "Pensar cómo decidimos qué hacer con la plata y quién influye en esa
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Bouncing ball spending game»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Bouncing ball spending game\""
 original: false
-Origin: "CFPB - Building Blocks «Bouncing ball spending game»"
+Origin: "CFPB - Building Blocks \"Bouncing ball spending game\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -52,14 +52,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-spending-game/"
-  caption: "«Bouncing ball spending game», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Bouncing ball spending game\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_bouncing-ball-spending-game_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Bouncing ball spending game»"
+- title: "Building Blocks Teacher Guide: \"Bouncing ball spending game\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -132,7 +132,7 @@ Hay gente que prefiere ahorrar y gente que prefiere gastar. Algunos piensan much
    - **Ahorrar:** guardar algo, como plata, para usarlo más adelante.
    - **Gastar:** usar plata para comprar bienes o servicios.
 2. **El juego.** Hagan una ronda. Mostrá la pelota y explicá que al agarrarla cada uno dice el primer número que ve y responde esa pregunta. Las preguntas se pueden repetir y **no hay respuestas correctas ni incorrectas**.
-3. Cada uno tiene hasta 30 segundos. Podés ayudar con repreguntas y sumar lo de la columna «Para ampliar». Después devuelve la pelota. Seguí hasta que se termine el tiempo o hayan jugado todos.
+3. Cada uno tiene hasta 30 segundos. Podés ayudar con repreguntas y sumar lo de la columna "Para ampliar". Después devuelve la pelota. Seguí hasta que se termine el tiempo o hayan jugado todos.
 
 | N.º | Pregunta | Para ampliar |
 |---|---|---|
@@ -143,7 +143,7 @@ Hay gente que prefiere ahorrar y gente que prefiere gastar. Algunos piensan much
 | 5 | Hay gente que prefiere ahorrar y gente que prefiere gastar. ¿Vos qué preferís? ¿Por qué? | Cada uno tiene su idea sobre qué es importante. Sirve tener presente qué es importante para vos mientras armás tus hábitos con la plata. |
 | 6 | ¿Quién es alguien de tu vida que influye en cómo pensás sobre gastar plata? | Padres, abuelos, hermanos y amigos influyen en lo que pensamos y sentimos sobre la plata. |
 | 7 | ¿En qué cosa te pueden convencer tus amigos o tu familia de gastar plata? | Familia y amigos pueden cambiar cómo gastamos. A veces nos ayuda y a veces nos desvía. Conviene recordar qué es importante para vos. |
-| 8 | Dá un ejemplo de algo que la gente necesita. | Necesitamos lo que hace falta para vivir: comida, ropa y un lugar donde vivir. Para distinguir, preguntate: «¿Esto lo necesito o solo lo quiero mucho?». |
+| 8 | Dá un ejemplo de algo que la gente necesita. | Necesitamos lo que hace falta para vivir: comida, ropa y un lugar donde vivir. Para distinguir, preguntate: "¿Esto lo necesito o solo lo quiero mucho?". |
 | 9 | Dá un ejemplo de algo que querés pero no necesitás. | Lo que queremos son cosas que disfrutamos pero sin las que podemos vivir: un juguete nuevo, un videojuego, una golosina. |
 | 10 | Antes de gastar plata, ¿en qué conviene pensar? | Cuánta plata tenés, si necesitás lo que vas a comprar y si hay otra opción que cueste menos. |
 
@@ -275,6 +275,6 @@ It’s a good idea to think carefully about what you’re buying before you spen
 Bouncing ball spending game
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Bouncing ball spending game»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-spending-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Bouncing ball spending game"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-spending-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

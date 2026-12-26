@@ -177,7 +177,7 @@ Creá un álbum sobre los diferentes usos del océano y los productos que provie
 ## Cierre
 - ¿Qué usos del océano descubriste?
 - ¿Qué productos del océano usás a diario?
-- ¿Qué compromiso adquieres para usar los recursos del océano de manera responsable?
+- ¿Qué compromiso asumís para usar los recursos del océano de manera responsable?
 
 ---
 ## Texto original completo de la actividad

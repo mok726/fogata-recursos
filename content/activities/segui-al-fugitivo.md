@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -144,7 +144,7 @@ Un juego de rastreo: un jugador escapa dejando un rastro de granos y los demás 
 
 ## Desarrollo
 1. Se elige a un jugador para que sea el fugitivo. Lleva en la mano una bolsita con granos de maíz o arvejas secas.
-2. Antes de salir, el árbitro, que hace de «cómplice» del fugitivo, le dice en secreto a qué lugar tiene que llegar. Ahí lo espera el árbitro.
+2. Antes de salir, el árbitro, que hace de "cómplice" del fugitivo, le dice en secreto a qué lugar tiene que llegar. Ahí lo espera el árbitro.
 3. El fugitivo sale corriendo o caminando, y cada tres pasos deja caer un grano. Esos granos son el rastro.
 4. Un minuto después salen los demás jugadores, los perseguidores, siguiendo los granos para encontrarlo.
 5. Los perseguidores tratan de alcanzarlo y tocarlo antes de que llegue a destino.

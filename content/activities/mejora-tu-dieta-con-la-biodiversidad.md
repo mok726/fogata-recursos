@@ -182,7 +182,7 @@ Descubrí y prueba diferentes variedades de frutas y verduras para diversificar 
 ## Cierre
 - ¿Qué variedades de alimentos encontraste?
 - ¿Cómo beneficia la biodiversidad a tu dieta?
-- ¿Qué compromiso adquieres para diversificar tu alimentación?
+- ¿Qué compromiso asumís para diversificar tu alimentación?
 
 ---
 ## Texto original completo de la actividad

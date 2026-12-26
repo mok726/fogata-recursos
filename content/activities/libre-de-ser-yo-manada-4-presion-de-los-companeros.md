@@ -67,7 +67,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -137,20 +137,20 @@ No es justo que a algunas personas las carguen o las dejen afuera por su aspecto
 ## Desarrollo
 ### Calentamiento (15 min)
 1. Recordá los mensajes de las sesiones 2 y 3: los estándares de belleza en los medios y la trampa de la comparación. Hoy van a ver cómo defender a cualquier persona a la que hacen sentir mal por su aspecto.
-2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta «¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?». Explicá que, al decirla en voz alta, se ayudan a sí mismos y a los demás.
-3. En parejas, uno frente al otro: uno hace formas con el cuerpo y el otro lo copia, como en un espejo. A los pocos minutos, cada pareja comparte su frase del desafío «Mi espejo». Después cambian de rol y repiten.
+2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta "¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?". Explicá que, al decirla en voz alta, se ayudan a sí mismos y a los demás.
+3. En parejas, uno frente al otro: uno hace formas con el cuerpo y el otro lo copia, como en un espejo. A los pocos minutos, cada pareja comparte su frase del desafío "Mi espejo". Después cambian de rol y repiten.
 
 ### Actividad 1: Presión de los compañeros (20 min)
 1. Leé la historia:
-   > En la escuela, la maestra pide que armen grupos para una actividad muy divertida. Hana corre a sumarse a un grupo que ya está completo. Les sonríe, pero le dan la espalda. Escucha que alguien susurra: «Es medio rara, hagan como que no la vieron». Hana se queda parada en el medio del aula sin saber qué hacer.
+   > En la escuela, la maestra pide que armen grupos para una actividad muy divertida. Hana corre a sumarse a un grupo que ya está completo. Les sonríe, pero le dan la espalda. Escucha que alguien susurra: "Es medio rara, hagan como que no la vieron". Hana se queda parada en el medio del aula sin saber qué hacer.
 2. Preguntá: ¿cómo se sintió Hana y por qué? *Triste y sola, porque la dejaron afuera por su aspecto.*
 3. Explicá con cuidado: no es justo burlarse de alguien por su aspecto (el tamaño o la forma del cuerpo, la piel). Las burlas lastiman, hacen pensar que uno tiene que cambiar y hacen perder tiempo y energía tratando de alcanzar los estándares de belleza. ¡Los Aliados no se burlan de nadie por cómo se ve!
 4. Preguntá: ¿qué podemos hacer o decir si vemos que cargan o dejan afuera a alguien por su aspecto? Juntá ideas y destapá los consejos:
 
 **Consejos para frenar las burlas**
-- Defender a la persona: «Eso es cruel, por favor sé bueno».
+- Defender a la persona: "Eso es cruel, por favor sé bueno".
 - Ayudar a quien cargan: incluirlo y decirle por qué nos cae bien.
-- Proponer una «zona libre de burlas».
+- Proponer una "zona libre de burlas".
 - Hablar menos, en general, del aspecto de los demás.
 - Contarle a un adulto de confianza.
 
@@ -161,11 +161,11 @@ No es justo que a algunas personas las carguen o las dejen afuera por su aspecto
 
 **Escenas injustas**
 - **Rosa:** en el comedor de la escuela, escucha a un grupo detrás de ella que se ríe porque sus dientes no son derechos ni blancos.
-- **Alex:** espera al costado de la cancha para entrar al partido. Uno del equipo dice: «Alex no, es muy flaco para ser defensor».
+- **Alex:** espera al costado de la cancha para entrar al partido. Uno del equipo dice: "Alex no, es muy flaco para ser defensor".
 - **Afza:** en su primera clase de baile, le sonríe a un grupo de chicas que no conoce. Una la señala y se ríe del velo que usa.
-- **Blessing:** recibe un mensaje de su hermano mayor: «Te olvidaste la tarea. Esos anteojos no te sirven para nada, ¡bicho raro!».
-- **Nishi:** se está preparando para un casamiento y su mamá entra al cuarto: «No te pongas eso, querida, esto tapa mejor tus cicatrices».
-- **Dos chicas:** sentadas en un banco, una dice: «¿Viste lo que engordaron Diana y David en las vacaciones?».
+- **Blessing:** recibe un mensaje de su hermano mayor: "Te olvidaste la tarea. Esos anteojos no te sirven para nada, ¡bicho raro!".
+- **Nishi:** se está preparando para un casamiento y su mamá entra al cuarto: "No te pongas eso, querida, esto tapa mejor tus cicatrices".
+- **Dos chicas:** sentadas en un banco, una dice: "¿Viste lo que engordaron Diana y David en las vacaciones?".
 
 ### Reflexión (5 min)
 Cada uno escribe o dibuja en el diario qué hace un buen Aliado de la Confianza en la Apariencia Física: *defiende a los demás, sabe cómo incluir, ayuda a quien se siente mal, escucha.*
@@ -174,16 +174,16 @@ Cada uno escribe o dibuja en el diario qué hace un buen Aliado de la Confianza 
 **Desafío para casa: Mi promesa.** Elegir una de las promesas del diario para ayudar a otras personas a sentirse bien con su cuerpo, cumplirla y prepararse para contar cómo les fue en la próxima sesión.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
 - **Importante:** los chicos no tienen que decir en voz alta ningún ejemplo de burla, ni siquiera al actuar. Esos comentarios los dice sólo quien coordina; así no se refuerzan los estándares de belleza.
 - Lo ideal es tener un adulto por grupo chico, para que se mantengan enfocados y usen los consejos que están a la vista.
 - Si a alguien le costó el desafío del espejo, preguntá por qué a veces cuesta decir cosas buenas de nuestro aspecto, y explicá que hay que practicarlo para contrarrestar el mensaje de que no somos suficientes: tener confianza no es ser creído ni vanidoso.
-- Si alguien dice «pero está bueno elogiar a la gente», preguntá si elogia sólo el aspecto o también la forma de ser, y explicá que es importante que nadie piense que su aspecto es lo único que importa.
+- Si alguien dice "pero está bueno elogiar a la gente", preguntá si elogia sólo el aspecto o también la forma de ser, y explicá que es importante que nadie piense que su aspecto es lo único que importa.
 - Si hace falta, ayudá con preguntas: ¿qué le podríamos decir a quien se burla? ¿Qué podríamos hacer para que la persona se sienta bien?
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), «Sesión 4: Presión de los Compañeros / Defender a las Demás».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), "Sesión 4: Presión de los Compañeros / Defender a las Demás".

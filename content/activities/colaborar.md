@@ -18,7 +18,7 @@ original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "Falta identificar el origen de «Juegos de educación en el desarrollo para Scouts» y pedir permiso"
+motivo_estado: "Falta identificar el origen de \"Juegos de educación en el desarrollo para Scouts\" y pedir permiso"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,9 +82,9 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Juegos de educación en el desarrollo para Scouts». La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Juegos de educación en el desarrollo para Scouts\". La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Identificar la publicación «Juegos de educación en el desarrollo para Scouts» (posiblemente OMMS) y pedir permiso."
+  pending: "Identificar la publicación \"Juegos de educación en el desarrollo para Scouts\" (posiblemente OMMS) y pedir permiso."
   status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
@@ -93,7 +93,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -154,7 +154,7 @@ Pensá una palabra o frase relacionada con la vida de la colonia que tenga tanta
 ## Desarrollo
 1. Un dirigente ayuda a cada castor a escribir una letra en su globo. Nadie sabe la palabra completa.
 2. Inflan los globos y se los muestran de a dos: cada uno conoce solo dos letras. Para descubrir la palabra hace falta que colaboren todos.
-3. Aparece otro dirigente que invita a reventar los globos de los demás. Enseguida llega un tercero, el conciliador, que explica que era solo un juego y que lo importante es colaborar para formar la palabra. Cuidá que la «pelea» entre dirigentes no asuste a nadie.
+3. Aparece otro dirigente que invita a reventar los globos de los demás. Enseguida llega un tercero, el conciliador, que explica que era solo un juego y que lo importante es colaborar para formar la palabra. Cuidá que la "pelea" entre dirigentes no asuste a nadie.
 4. **El ovillo.** En ronda, el dirigente le pasa el ovillo a un castor y le pide que diga algo que le guste. El castor, sin soltar la punta, se lo tira a otro, y así hasta que todos lo hayan agarrado la misma cantidad de veces. Queda una telaraña que solo se sostiene si nadie suelta.
 5. Conversen: ¿qué pasaría si alguien no pintaba su letra, no decía su letra, no quería tirar el ovillo o lo soltaba?
 

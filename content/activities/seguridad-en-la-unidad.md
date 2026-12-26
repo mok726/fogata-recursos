@@ -4,14 +4,14 @@ duration: "2 semanas"
 duration_detail: "Una o dos semanas de inspección, una reunión de presentaciones y el tiempo para arreglar lo encontrado."
 layout: "layouts/activity.njk"
 permalink: "/activities/seguridad-en-la-unidad/"
-description: "Una vez al año, las patrullas se convierten en «agentes de seguridad»: inspeccionan el local por rubros (higiene, electricidad, iluminación, accesos), denuncian cada problema con un informe creativo (video, diario mural, historieta, radio) y después llevan adelante las soluciones."
+description: "Una vez al año, las patrullas se convierten en \"agentes de seguridad\": inspeccionan el local por rubros (higiene, electricidad, iluminación, accesos), denuncian cada problema con un informe creativo (video, diario mural, historieta, radio) y después llevan adelante las soluciones."
 summary: "Agentes de seguridad: detectar riesgos en el local, contarlos y arreglarlos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Seguridad en la Unidad», área Corporalidad, p. 28. Idea original: Central de Coordinación REME, a partir de una propuesta de Lilian G. Zurieta, Equipo REME Bolivia"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Seguridad en la Unidad\", área Corporalidad, p. 28. Idea original: Central de Coordinación REME, a partir de una propuesta de Lilian G. Zurieta, Equipo REME Bolivia"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "inspeccion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -130,7 +130,7 @@ El objetivo es una Unidad segura, tanto en sus lugares de reunión como en sus a
 - **Estar preparados para socorrer:** saber qué hacer, tener a mano lo necesario y cuidar que la ayuda no deje otras áreas peligrosas sin cubrir.
 
 ## Desarrollo
-1. Una vez al año, durante una o dos semanas, las patrullas se convierten en «agentes de seguridad» e inspeccionan el local para detectar problemas en las instalaciones de las patrullas o de la Unidad.
+1. Una vez al año, durante una o dos semanas, las patrullas se convierten en "agentes de seguridad" e inspeccionan el local para detectar problemas en las instalaciones de las patrullas o de la Unidad.
 2. Repártanse los rubros para no repetir y cubrir todo: higiene (limpieza de baños, manejo de residuos), seguridad física (conexiones eléctricas, iluminación, accesos, salidas), y lo que se les ocurra.
 3. **La denuncia.** Por cada problema, la patrulla prepara un informe con el riesgo que implica y la solución que propone, de manera atractiva: video, diario mural, programa de radio, historieta, fotonovela, revista. Ojo: que el envase no se coma al contenido.
 4. **Las soluciones.** Es la parte más importante. De común acuerdo, las patrullas se reparten el trabajo, los materiales y los plazos. Según lo que haya que hacer, puede dar lugar a especialidades, con los contactos y asesorías que hagan falta.
@@ -143,11 +143,11 @@ Revisen lo que quedó resuelto y lo que falta, y agenden la próxima inspección
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Seguridad en la Unidad». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Seguridad en la Unidad". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Seguridad en la Unidad» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Seguridad en la Unidad" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 SEGURIDAD
 

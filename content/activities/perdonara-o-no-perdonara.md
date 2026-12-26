@@ -3,12 +3,12 @@ title: "¿Perdonará o No Perdonará?"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/perdonara-o-no-perdonara/"
-description: "Situaciones de la vida de un adolescente (un celular rayado, una trampa en un examen, una amiga que falta al cumpleaños) en las que cada uno se ubica en «sí perdonaría», «no» o «depende». Después, la historia de Nelson Mandela abre el debate sobre un perdón extraordinario."
+description: "Situaciones de la vida de un adolescente (un celular rayado, una trampa en un examen, una amiga que falta al cumpleaños) en las que cada uno se ubica en \"sí perdonaría\", \"no\" o \"depende\". Después, la historia de Nelson Mandela abre el debate sobre un perdón extraordinario."
 summary: "Situaciones para decidir si perdonaríamos y el ejemplo de Mandela."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Pardonnera, pardonnera pas ?» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Pardonnera, pardonnera pas ?\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/perdonara-o-no-perdonara.jpg"
@@ -23,7 +23,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Un afiche o una hoja grande"
-  - "Tres carteles: «Sí», «No» y «Depende»"
+  - "Tres carteles: \"Sí\", \"No\" y \"Depende\""
   - "Hojas y lapiceras"
   - "Música tranquila"
 tools: []
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/889-pardonnera_pardonnera_pas_"
-    caption: "Ficha original: «Pardonnera, pardonnera pas ?» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Pardonnera, pardonnera pas ?\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,14 +117,14 @@ rama_rovers:
 # ¿Perdonará o No Perdonará?
 
 ## Resumen
-Una reflexión y un debate sobre el perdón a partir de situaciones y de un texto. Frente a situaciones de la vida diaria, cada uno se ubica en «sí perdonaría», «no perdonaría» o «depende». Después, la historia de Nelson Mandela abre la charla sobre un perdón extraordinario. Es la ficha 3 de Sens'Action, de Les Scouts (Bélgica), versión Éclaireurs (Scouts).
+Una reflexión y un debate sobre el perdón a partir de situaciones y de un texto. Frente a situaciones de la vida diaria, cada uno se ubica en "sí perdonaría", "no perdonaría" o "depende". Después, la historia de Nelson Mandela abre la charla sobre un perdón extraordinario. Es la ficha 3 de Sens'Action, de Les Scouts (Bélgica), versión Éclaireurs (Scouts).
 
 ## Objetivos
 - Hacer surgir lo que cada uno entiende por perdón y debatirlo.
 - Pensar en qué hace difícil perdonar y qué ventajas o desventajas tiene.
 
 ## Desarrollo
-1. **Lluvia de ideas (5 min).** Idealmente, en grupos de hasta 10 (según los dirigentes que haya). Hacen una lluvia de ideas sobre «el perdón» en una hoja grande, para que aparezca lo que cada uno entiende por perdón.
+1. **Lluvia de ideas (5 min).** Idealmente, en grupos de hasta 10 (según los dirigentes que haya). Hacen una lluvia de ideas sobre "el perdón" en una hoja grande, para que aparezca lo que cada uno entiende por perdón.
 2. **¿Se puede perdonar? (25 min).** Marcá tres zonas bien separadas: SÍ (sí, perdonaría), NO (no perdonaría) y DEPENDE. Leé situaciones; en cada una, cada uno se ubica en una zona. Después comparten:
    - ¿Cómo reaccionarían en el lugar de la víctima? ¿Y en el lugar del otro?
    - ¿Por qué se ubicaron en esa zona?
@@ -152,7 +152,7 @@ Una reflexión y un debate sobre el perdón a partir de situaciones y de un text
    Lo importante es que haya debate y que todos puedan hablar. No importa que las opiniones sean distintas: el objetivo es escuchar otros puntos de vista y respetarlos.
 
 ## Cierre
-**Reflexión personal (10 min).** Cada uno piensa en una vez que perdonó a alguien. Para que se metan en el clima, se acuestan, cierran los ojos y suena música tranquila (el original sugiere «Comptine d'un autre été», de la película «Amélie»). ¿Cómo se sintieron después de perdonar? ¿Fue difícil?
+**Reflexión personal (10 min).** Cada uno piensa en una vez que perdonó a alguien. Para que se metan en el clima, se acuestan, cierran los ojos y suena música tranquila (el original sugiere "Comptine d'un autre été", de la película "Amélie"). ¿Cómo se sintieron después de perdonar? ¿Fue difícil?
 
 ## Notas para el educador
 - **Sobre la historia de Mandela:** es un resumen. Para ser precisos: Frederik de Klerk fue el presidente sudafricano que liberó a Mandela en 1990 y negoció con él el fin del apartheid; los dos compartieron el Premio Nobel de la Paz en 1993, y Mandela fue presidente entre 1994 y 1999.
@@ -160,9 +160,9 @@ Una reflexión y un debate sobre el perdón a partir de situaciones y de un text
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Pardonnera, pardonnera pas ?»
+### Éclaireurs: "Pardonnera, pardonnera pas ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/889-pardonnera_pardonnera_pas_>
 
@@ -172,7 +172,7 @@ A partir de situations et de textes, réflexion et débat autour de la notion du
 
 Cette activité se vit idéalement en groupes de maximum 10 participants. Organise les petits groupes en fonction du nombre d’animateurs disponibles.
 
-Les participants commencent par réaliser un brainstorming sur « le pardon ». Celui-ci permet d’introduire l’activité et de faire émerger les représentations des participants sur le pardon.
+Les participants commencent par réaliser un brainstorming sur "le pardon". Celui-ci permet d’introduire l’activité et de faire émerger les représentations des participants sur le pardon.
 
 Tu peux réaliser celui-ci sur une grande feuille A3 (ou autre support visible par tous les participants).
 

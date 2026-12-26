@@ -1,11 +1,11 @@
 ---
 title: "La Mariquita Rita"
-summary: "Cuento en verso de Manos Unidas que acompaña la actividad «La Mariquita Rita»."
+summary: "Cuento en verso de Manos Unidas que acompaña la actividad \"La Mariquita Rita\"."
 category: cuento
 origin: "Manos Unidas, recursos educativos"
 age: "3-6 años"
 reading_time: "3 minutos"
-educator_note: "<p>Texto original de Manos Unidas, sin cambios, en castellano de España. Al leerlo en voz alta podés pasarlo al uso argentino: «vosotros/os» por «ustedes/les», «cole» por «escuela», «coger» por «agarrar», etc. En los textos en verso, cuidá que se mantenga la rima.</p><p>El PDF original trae las ilustraciones del cuento: conviene mostrarlas mientras leés. <a href=\"https://www.manosunidas.org/sites/default/files/2026-08/La%20mariquita%20Rita%20castellano.pdf\">Ver el PDF de Manos Unidas</a>.</p>"
+educator_note: "<p>Texto original de Manos Unidas, sin cambios, en castellano de España. Al leerlo en voz alta podés pasarlo al uso argentino: \"vosotros/os\" por \"ustedes/les\", \"cole\" por \"escuela\", \"coger\" por \"agarrar\", etc. En los textos en verso, cuidá que se mantenga la rima.</p><p>El PDF original trae las ilustraciones del cuento: conviene mostrarlas mientras leés. <a href=\"https://www.manosunidas.org/sites/default/files/2026-08/La%20mariquita%20Rita%20castellano.pdf\">Ver el PDF de Manos Unidas</a>.</p>"
 source:
   author: "Manos Unidas"
   title: "La Mariquita Rita"

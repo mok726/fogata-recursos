@@ -4,14 +4,14 @@ duration: "1 día"
 duration_detail: "Medio día o un día completo; talleres de 45 minutos a una hora y media. La organización lleva al menos dos meses."
 layout: "layouts/activity.njk"
 permalink: "/activities/feria-de-especialidades/"
-description: "Varias Unidades o un Distrito organizan una feria de talleres prácticos a cargo de «expertos» (familias, profesionales, artesanos, exscouts) agrupados por áreas de especialidades, para que chicos y chicas descubran nuevos intereses."
-summary: "Talleres con «expertos» para descubrir especialidades nuevas."
+description: "Varias Unidades o un Distrito organizan una feria de talleres prácticos a cargo de \"expertos\" (familias, profesionales, artesanos, exscouts) agrupados por áreas de especialidades, para que chicos y chicas descubran nuevos intereses."
+summary: "Talleres con \"expertos\" para descubrir especialidades nuevas."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Feria de especialidades», área Creatividad, p. 92. Idea original: Héctor O. Carrer, Equipo OSI"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Feria de especialidades\", área Creatividad, p. 92. Idea original: Héctor O. Carrer, Equipo OSI"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "intereses"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -120,7 +120,7 @@ rama_rovers: []
 # Feria de Especialidades
 
 ## Resumen
-Para que los chicos conozcan y amplíen sus intereses en las especialidades que podrían desarrollar, esta propuesta los invita a organizar una feria donde distintos «expertos» comparten lo que saben.
+Para que los chicos conozcan y amplíen sus intereses en las especialidades que podrían desarrollar, esta propuesta los invita a organizar una feria donde distintos "expertos" comparten lo que saben.
 
 ## Desarrollo
 1. **Escala.** Para que sea atractiva necesita muchos participantes y muchos expertos: mejor organizarla con otras Unidades o a nivel de Distrito. Así puede ofrecer talleres para distintas edades, de Manada a Rovers.
@@ -138,11 +138,11 @@ Un pequeño festejo para compartir la alegría de estar juntos y el trabajo bien
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Feria de especialidades». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Feria de especialidades". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Feria de especialidades» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Feria de especialidades" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 FERIA DE ESPECIALIDADES
 

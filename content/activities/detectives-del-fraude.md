@@ -8,9 +8,9 @@ summary: "Reconocer los tipos más comunes de estafa y robo de identidad en situ
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Investigating types of fraud and identity theft»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Investigating types of fraud and identity theft\""
 original: false
-Origin: "CFPB - Building Blocks «Investigating types of fraud and identity theft»"
+Origin: "CFPB - Building Blocks \"Investigating types of fraud and identity theft\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -55,7 +55,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/types-fraud-identity-theft/"
-  caption: "«Investigating types of fraud and identity theft», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Investigating types of fraud and identity theft\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_types-fraud-identity-theft_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -65,7 +65,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Investigating types of fraud and identity theft»"
+- title: "Building Blocks Teacher Guide: \"Investigating types of fraud and identity theft\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -125,7 +125,7 @@ rama_rovers:
 # Detectives del Fraude
 
 ## Resumen
-Un **fraude** es un delito: alguien trata de engañarte para quedarse con tus datos personales y tu plata. El **robo de identidad** puede pasar por teléfono, respondiendo preguntas personales, o por internet, haciendo clic en enlaces sospechosos, respondiendo «tests» en redes que piden datos personales o abriendo correos de desconocidos en la compu o el celular. Las empresas serias suelen tener claves u otros métodos para proteger tus datos, como la **verificación en dos pasos**, que pide dos formas de identificarte para entrar a una cuenta y se lo hace más difícil a los delincuentes. Pero los delincuentes también pueden robar datos de las empresas. Saber reconocer el fraude y el robo de identidad te ayuda a proteger tu plata.
+Un **fraude** es un delito: alguien trata de engañarte para quedarse con tus datos personales y tu plata. El **robo de identidad** puede pasar por teléfono, respondiendo preguntas personales, o por internet, haciendo clic en enlaces sospechosos, respondiendo "tests" en redes que piden datos personales o abriendo correos de desconocidos en la compu o el celular. Las empresas serias suelen tener claves u otros métodos para proteger tus datos, como la **verificación en dos pasos**, que pide dos formas de identificarte para entrar a una cuenta y se lo hace más difícil a los delincuentes. Pero los delincuentes también pueden robar datos de las empresas. Saber reconocer el fraude y el robo de identidad te ayuda a proteger tu plata.
 
 ## Objetivos
 - Conocer los tipos más comunes de fraude y robo de identidad.
@@ -137,7 +137,7 @@ Prepará una copia de la lista y de las situaciones. Si querés, hacé un afiche
 **Tipos de fraude y robo de identidad**
 - **a. Estafa por carta:** cartas que parecen reales pero traen promesas falsas. Señal típica: te piden que mandes plata o datos ya para recibir algo valioso después.
 - **b. Suplantación de identidad:** alguien se hace pasar por una persona o institución de confianza (la policía, un organismo del Estado, un familiar, una ONG) para que le mandes plata.
-- **c. Phishing:** te piden datos personales por correo o mensaje, muchas veces haciéndose pasar por una empresa o un organismo. Es como «pescar» información confidencial.
+- **c. Phishing:** te piden datos personales por correo o mensaje, muchas veces haciéndose pasar por una empresa o un organismo. Es como "pescar" información confidencial.
 - **d. Robo de identidad:** usar tus datos personales (nombre, DNI, número de tarjeta) sin tu permiso.
 - **e. Fraude por transferencia:** engañar a alguien para que transfiera plata. Un ejemplo es el **cuento del tío**: alguien que se hace pasar por un nieto o un amigo del nieto llama diciendo que está en problemas y necesita plata ya.
 - **f. Robo de identidad fiscal:** alguien usa tu CUIL o CUIT para hacer trámites impositivos a tu nombre.
@@ -171,9 +171,9 @@ Palabra general: **estafa**, una trampa deshonesta para quitarle a alguien algo 
 Compartan y charlen las respuestas. Si hay tiempo, pediles que digan qué tipos de fraude creen que pueden enfrentar ahora o en el futuro, y por qué.
 
 ## Notas para el educador
-- Se adaptaron los términos de EE. UU.: el número de Seguro Social pasó a DNI y CUIL, el IRS al organismo de impuestos (en la Argentina, ARCA, ex AFIP), el *sheriff* a la comisaría y la ejecución hipotecaria al remate. El «cuento del tío» es el nombre local del *grandparent scam*.
+- Se adaptaron los términos de EE. UU.: el número de Seguro Social pasó a DNI y CUIL, el IRS al organismo de impuestos (en la Argentina, ARCA, ex AFIP), el *sheriff* a la comisaría y la ejecución hipotecaria al remate. El "cuento del tío" es el nombre local del *grandparent scam*.
 - En la Argentina, los fraudes se pueden denunciar en la policía o la fiscalía, y los problemas con bancos, en el BCRA. Buscá los canales actualizados de tu zona antes de la actividad.
-- En Fogata hay otra ficha sobre el tema, más de juego: «Cazadores de Estafas».
+- En Fogata hay otra ficha sobre el tema, más de juego: "Cazadores de Estafas".
 - Cuidado con la situación 8: si alguien cuenta un caso real en su familia, escuchalo y retomalo después en privado.
 
 ## Texto original completo de la actividad
@@ -325,6 +325,6 @@ Investigating types of fraud and identity theft
 Investigating types of fraud and identity theft
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Investigating types of fraud and identity theft»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/types-fraud-identity-theft/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Investigating types of fraud and identity theft"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/types-fraud-identity-theft/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

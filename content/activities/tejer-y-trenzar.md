@@ -156,7 +156,7 @@ Una charla de B-P para los lobatos sobre por qué vale la pena aprender a tejer,
 
 **Lo que cuenta B-P:**
 1. Los hombres de Shackleton, el explorador de las expediciones a los polos, sabían tejerse sus propias medias y guantes. Y él conoció a muchos viajeros, cazadores y soldados, sobre todo escoceses, que se tejían sus medias.
-2. Trenzar también sirve. Cuando viajó por Cachemira, en la India, las laderas eran tan empinadas y resbaladizas que con sus botas no podía subir. Tuvo que hacer como la gente del lugar y usar «chaplis», unas sandalias tejidas con pasto. Agarraban tan bien que sentía que podía caminar por la pared y el techo como una mosca.
+2. Trenzar también sirve. Cuando viajó por Cachemira, en la India, las laderas eran tan empinadas y resbaladizas que con sus botas no podía subir. Tuvo que hacer como la gente del lugar y usar "chaplis", unas sandalias tejidas con pasto. Agarraban tan bien que sentía que podía caminar por la pared y el techo como una mosca.
 3. Pero las sandalias de pasto duran poco: hacía falta un par nuevo cada dos o tres días. Así que aprendió a hacérselas él mismo. Mientras caminaba, trenzaba una soga larga de pasto, se la iba enrollando en el cuello y después, con ella, armaba las sandalias.
 4. También le sirvió mucho saber hacer canastos. En el campo no hay negocios donde comprar bolsos, y hace falta algo para llevar la comida, el pescado, la fruta o lo que se junte. Hay ramitas y juncos por todos lados; lo que hay que saber es tejerlos. Es fácil de aprender y muy lindo de hacer.
 

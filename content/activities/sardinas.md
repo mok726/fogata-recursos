@@ -68,15 +68,15 @@ references:
   - title: "Gilcraft's Book of Games: edición digital (versión alternativa en línea)"
     author: "The Canadian Sea Scouts Homeport"
     url: "http://www.seascouts.ca/"
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Las Sardinas» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"Las Sardinas\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «El Loco (variante de Las Sardinas: el escondido grita «¡Locooo!» y puede cambiar de lugar)» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"El Loco (variante de Las Sardinas: el escondido grita '¡Locooo!' y puede cambiar de lugar)\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
-  - title: "Juegos de noche: «Las sardinas» (versión parecida del mismo juego)"
+  - title: "Juegos de noche: \"Las sardinas\" (versión parecida del mismo juego)"
     author: "Ágora Marianista"
     url: "https://www.marianistas.org/"
 
@@ -85,7 +85,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -171,7 +171,7 @@ Una variante de la escondida, pero al revés: se esconde uno solo, y los que lo 
 One player goes and hides, the rest try to find him, and each as he does so hides in the same place alongside him. Game continues till all are in the one spot. Variation of Hide-and-Seek.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, «Sardines». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, "Sardines". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

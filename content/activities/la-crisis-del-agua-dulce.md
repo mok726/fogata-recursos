@@ -4,12 +4,12 @@ duration: "60 a 90 minutos"
 duration_detail: "Manada: 60 min. Scouts: 90 min. Caminantes y Rovers: 80 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/la-crisis-del-agua-dulce/"
-description: "Una canción y un juego de persecución donde no alcanza el agua para todos; un juego de negociación en el que cuatro equipos con recursos desiguales «fabrican» gotas de agua, seguido de la construcción de un recolector de lluvia; y un juego de roles en un pueblo donde una fábrica, una campesina, una vecina y un político se disputan el agua."
+description: "Una canción y un juego de persecución donde no alcanza el agua para todos; un juego de negociación en el que cuatro equipos con recursos desiguales \"fabrican\" gotas de agua, seguido de la construcción de un recolector de lluvia; y un juego de roles en un pueblo donde una fábrica, una campesina, una vecina y un político se disputan el agua."
 summary: "Jugar a competir por el agua para entender cómo el cambio climático la vuelve escasa."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «La crisis del agua dulce: ¿Hay agua suficiente?» (Para niñas de 7 a 10 años); «La crisis del agua dulce: Competencia por el agua» (Para niñas de 11 a 15 años); «La crisis del agua dulce: ¿Hay agua suficiente? (juego de roles)» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"La crisis del agua dulce: ¿Hay agua suficiente?\" (Para niñas de 7 a 10 años); \"La crisis del agua dulce: Competencia por el agua\" (Para niñas de 11 a 15 años); \"La crisis del agua dulce: ¿Hay agua suficiente? (juego de roles)\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -97,7 +97,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -151,7 +151,7 @@ rama_rovers:
 # La Crisis del Agua Dulce
 
 ## Resumen
-El cambio climático trae sequías más largas e inundaciones que contaminan el agua limpia. Cuando hay menos agua, las personas compiten entre sí y con la naturaleza por ella, y quienes tienen menos poder salen perdiendo. Estas propuestas lo hacen vivir en juegos de competencia y negociación, y buscan soluciones como recolectar agua de lluvia. Pertenece al subtema «Agua» de la etapa «Explora los problemas».
+El cambio climático trae sequías más largas e inundaciones que contaminan el agua limpia. Cuando hay menos agua, las personas compiten entre sí y con la naturaleza por ella, y quienes tienen menos poder salen perdiendo. Estas propuestas lo hacen vivir en juegos de competencia y negociación, y buscan soluciones como recolectar agua de lluvia. Pertenece al subtema "Agua" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender cómo el cambio climático y la contaminación reducen el agua limpia disponible.
@@ -174,12 +174,12 @@ El cambio climático trae sequías más largas e inundaciones que contaminan el 
 ### Manada: ¿Hay agua para todos? (60 min)
 1. **El agua y el cambio climático (10 min).** Recuerden qué es el cambio climático. ¿Cómo puede afectar al agua? Trae sequías más largas e intensas, y hay menos agua limpia para personas y animales, que tienen que competir por ella; y trae inundaciones que mezclan el agua limpia con la contaminada.
 2. **Una canción del agua (15 min).** Inventen juntos una canción corta o una rima sobre el agua limpia.
-3. **¿Quién necesita agua? (10 min).** Tres equipos: **agua** (el más chico), **personas** y **naturaleza**. Agua: ¿para qué usamos agua cada día, incluidas las cosas «escondidas»? Personas: ¿para qué necesita agua la gente? Naturaleza: ¿qué seres vivos necesitan agua? Cada uno elige uno en el que se va a convertir. Usamos agua para tomar, lavarnos, cocinar, el inodoro, lavar la ropa, regar y darles a los animales, y mucha agua «escondida» para producir comida, energía y las cosas que compramos: ¡hacen falta unos 2.700 litros para fabricar una remera!
-4. **La carrera del agua (20 min).** Personas y naturaleza se sientan en ronda; el equipo agua queda afuera. Mientras todos cantan la canción, los de la ronda cierran los ojos y cada gota de agua toca la cabeza de uno. Al terminar la canción, los que no fueron tocados se paran y salen de la ronda. Pueden volver si persiguen a una gota, la tocan y gritan «¡AGUA!»: sólo el primero en lograrlo vuelve; los demás que siguen parados quedan eliminados, y la gota tocada también sale. Jueguen hasta que quede uno solo en la ronda o no queden gotas. ¡Gana el último (o los últimos) en la ronda!
+3. **¿Quién necesita agua? (10 min).** Tres equipos: **agua** (el más chico), **personas** y **naturaleza**. Agua: ¿para qué usamos agua cada día, incluidas las cosas "escondidas"? Personas: ¿para qué necesita agua la gente? Naturaleza: ¿qué seres vivos necesitan agua? Cada uno elige uno en el que se va a convertir. Usamos agua para tomar, lavarnos, cocinar, el inodoro, lavar la ropa, regar y darles a los animales, y mucha agua "escondida" para producir comida, energía y las cosas que compramos: ¡hacen falta unos 2.700 litros para fabricar una remera!
+4. **La carrera del agua (20 min).** Personas y naturaleza se sientan en ronda; el equipo agua queda afuera. Mientras todos cantan la canción, los de la ronda cierran los ojos y cada gota de agua toca la cabeza de uno. Al terminar la canción, los que no fueron tocados se paran y salen de la ronda. Pueden volver si persiguen a una gota, la tocan y gritan "¡AGUA!": sólo el primero en lograrlo vuelve; los demás que siguen parados quedan eliminados, y la gota tocada también sale. Jueguen hasta que quede uno solo en la ronda o no queden gotas. ¡Gana el último (o los últimos) en la ronda!
 5. **Charla (5 min).** ¿Quién ganó, las personas o la naturaleza? ¿Qué seres? ¿Cómo se relaciona con la vida real? ¿Escucharon de gente que no tiene agua suficiente o que no es segura para tomar? ¿Qué podemos hacer para que haya agua limpia para todos?
 
 ### Scouts: Competencia por el agua (90 min)
-1. **El juego de las gotas (20 min).** Cuatro equipos iguales. La tarea es «producir agua»: recortar gotas de papel con los materiales y plantillas recibidos y llevárselas al **banquero** (quien coordina). Cada gota tiene que ser idéntica a la plantilla y estar recortada con tijera, si no, no se acepta. Cada equipo tiene recursos distintos y puede negociar e intercambiar con los demás; nombra a un negociador y a alguien que lleva las gotas. El banquero acepta o rechaza y lleva la cuenta; su decisión no se discute. Jueguen 15 minutos y, en los últimos cinco, anunciá que las gotas nuevas valen el doble.
+1. **El juego de las gotas (20 min).** Cuatro equipos iguales. La tarea es "producir agua": recortar gotas de papel con los materiales y plantillas recibidos y llevárselas al **banquero** (quien coordina). Cada gota tiene que ser idéntica a la plantilla y estar recortada con tijera, si no, no se acepta. Cada equipo tiene recursos distintos y puede negociar e intercambiar con los demás; nombra a un negociador y a alguien que lleva las gotas. El banquero acepta o rechaza y lleva la cuenta; su decisión no se discute. Jueguen 15 minutos y, en los últimos cinco, anunciá que las gotas nuevas valen el doble.
 2. **Charla (10 min).** ¿Cómo fueron las negociaciones? Cada equipo cuenta su agua. ¿A quién le fue mejor y por qué? ¿Quién ganó? Seguramente digan que el que juntó más agua. Ahí explicá que nunca dijiste que ganaba quien tuviera más: ¡lo supusieron! Si hubieran colaborado, podrían haber producido más o menos lo mismo y asegurado agua para todos.
 3. **La competencia por el agua (15 min).** Leé la explicación sobre el agua y el cambio climático. ¿Escucharon o vivieron una competencia por el agua? Latinoamérica tiene mucha agua, pero mal repartida: hay competencia entre vecinos, entre ciudades y entre regiones, y en una misma ciudad hay barrios con agua de sobra y otros sin agua corriente. ¿Cómo empeora esto el cambio climático? ¿Cómo complica la vida de las mujeres y las chicas? Como suelen ser las encargadas de conseguir el agua de la casa, si hay menos tienen que ir más lejos o hacer largas filas, y les queda menos tiempo para estudiar, trabajar o divertirse. ¿Qué podemos hacer para que todos tengan acceso al agua?
 4. **Un recolector de lluvia (30 min).** Una forma de reducir la competencia es ahorrar agua, por ejemplo, **cosechando** (juntando y guardando) agua de lluvia para regar, para la casa y, filtrada, hasta para tomar. Aunque tengamos agua, ahorrarla ayuda a que alcance para quienes más la necesitan. En equipos de 3 o 4, construyan una casita con un sistema para juntar agua de lluvia. Para probarlos, salpicá unas gotas o echá muy despacio un poquito de agua sobre cada casa (¡sin desperdiciarla!): ¿es impermeable? ¿El techo junta el agua? ¿Alcanza el recipiente? Gana el mejor sistema.
@@ -189,9 +189,9 @@ El cambio climático trae sequías más largas e inundaciones que contaminan el 
 1. **¿Para qué necesitamos agua? (10 min).** En ronda, uno tras otro nombran un uso del agua (cocinar, limpiar, tomar, cultivar, criar animales, fabricar ropa o tecnología, turismo, energía). Quien tarda más de dos segundos o repite, sale. ¡Mantengan el ritmo! Gana el último.
 2. **El cambio climático y el agua (10 min).** En equipos de 4 o 5, ordenen los usos por categorías (casa, campo, industria…) y piensen cómo el cambio climático afecta el agua de cada una: la sequía perjudica los cultivos; una tormenta puede contaminar el agua de las casas con las cloacas.
 3. **Juego de roles (40 min).** Cada equipo tiene cuatro personajes: una **campesina**, la **directora de una empresa**, un **político local** y una **vecina** (si sobran personas, sumá campesinas y vecinas). Cada uno lee su tarjeta en secreto y trata de cumplir su meta sin revelarla.
-   - Anunciá: «Bienvenidos a Aguavieja. Son vecinos de este pueblo; algunos viven acá desde siempre y otros son nuevos. Todos quieren vivir felices y cumplir sus sueños. Preséntense». Dales cinco minutos para presentarse con un nombre inventado y su rol (la primera línea de la tarjeta).
-   - Anunciá: «Ahora que se conocen, veamos por qué estamos reunidos. Una gran empresa va a construir una fábrica en la zona, y eso puede afectarlos a todos. Ya pueden intentar cumplir su meta».
-   - A los 15 minutos: «La región de Aguavieja sufre el cambio climático. Los científicos anuncian sequías cada vez más frecuentes, y el agua del pueblo va a tener que compartirse con otros parajes. Eso aumenta la presión y hace más importante cumplir su meta». Dales otros 15 minutos.
+   - Anunciá: "Bienvenidos a Aguavieja. Son vecinos de este pueblo; algunos viven acá desde siempre y otros son nuevos. Todos quieren vivir felices y cumplir sus sueños. Preséntense". Dales cinco minutos para presentarse con un nombre inventado y su rol (la primera línea de la tarjeta).
+   - Anunciá: "Ahora que se conocen, veamos por qué estamos reunidos. Una gran empresa va a construir una fábrica en la zona, y eso puede afectarlos a todos. Ya pueden intentar cumplir su meta".
+   - A los 15 minutos: "La región de Aguavieja sufre el cambio climático. Los científicos anuncian sequías cada vez más frecuentes, y el agua del pueblo va a tener que compartirse con otros parajes. Eso aumenta la presión y hace más importante cumplir su meta". Dales otros 15 minutos.
 
    **Tarjetas de personajes**
    - **Campesina:** necesitás agua para tus cultivos, para comer y vender. La fábrica está tan cerca de tu campo que sus químicos pueden filtrarse al río y contaminar tu agua, y las inundaciones del cambio climático lo pueden empeorar al mezclar agua sucia con limpia. *Tu meta: que la directora te garantice que vas a seguir teniendo agua limpia para tus cultivos.*
@@ -205,11 +205,11 @@ El cambio climático trae sequías más largas e inundaciones que contaminan el 
 - **Para llevar a casa:** contar lo aprendido en casa y en la escuela. Scouts: tratar de convencer a la familia o a los docentes de juntar agua de lluvia. Caminantes y Rovers: averiguar qué puede hacer un ciudadano para ayudar a su comunidad a cuidar el agua y compartirlo.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
-- El original llama al pueblo «Aguatitlán», un nombre de sabor mexicano; lo cambiamos por «Aguavieja». Usá el nombre que quieras.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- El original llama al pueblo "Aguatitlán", un nombre de sabor mexicano; lo cambiamos por "Aguavieja". Usá el nombre que quieras.
 - El dato de los 2.700 litros por remera es el que da el cuadernillo original (algodón cultivado con riego incluido).
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «La crisis del agua dulce: ¿Hay agua suficiente?» (Para niñas de 7 a 10 años); «La crisis del agua dulce: Competencia por el agua» (Para niñas de 11 a 15 años); «La crisis del agua dulce: ¿Hay agua suficiente? (juego de roles)» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "La crisis del agua dulce: ¿Hay agua suficiente?" (Para niñas de 7 a 10 años); "La crisis del agua dulce: Competencia por el agua" (Para niñas de 11 a 15 años); "La crisis del agua dulce: ¿Hay agua suficiente? (juego de roles)" (Para niñas de 16+ años).

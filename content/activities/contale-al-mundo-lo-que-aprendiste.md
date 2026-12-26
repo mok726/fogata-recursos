@@ -4,12 +4,12 @@ duration: "30 minutos"
 duration_detail: "Manada: 30 min. Scouts: 30 min. Caminantes y Rovers: 30 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/contale-al-mundo-lo-que-aprendiste/"
-description: "Una obra de arte sobre lo que más queremos proteger de la naturaleza; un mapa de empatía (decir, pensar, hacer, sentir) para adaptar un mensaje a quien queremos convencer; y un debate en «pecera» contra escépticos del clima."
+description: "Una obra de arte sobre lo que más queremos proteger de la naturaleza; un mapa de empatía (decir, pensar, hacer, sentir) para adaptar un mensaje a quien queremos convencer; y un debate en \"pecera\" contra escépticos del clima."
 summary: "Aprender a compartir lo que sabemos del cambio climático para que otros también actúen."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Dibujos de la naturaleza» (Para niñas de 7 a 10 años); «Mensajes de empatía» (Para niñas de 11 a 15 años); «Los escépticos del clima» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Dibujos de la naturaleza\" (Para niñas de 7 a 10 años); \"Mensajes de empatía\" (Para niñas de 11 a 15 años); \"Los escépticos del clima\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -96,7 +96,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -153,7 +153,7 @@ rama_rovers:
 # Contale al Mundo lo que Aprendiste
 
 ## Resumen
-Cada uno puede actuar contra el cambio climático, pero juntos tenemos más poder. Una de las mejores formas de sumar gente es **compartir lo que aprendimos**: con arte, con un mensaje pensado para quien lo va a escuchar, o con buenos argumentos frente a quien no está convencido. Esta actividad es de la etapa «Comparte el conocimiento» de «Todas por el Planeta».
+Cada uno puede actuar contra el cambio climático, pero juntos tenemos más poder. Una de las mejores formas de sumar gente es **compartir lo que aprendimos**: con arte, con un mensaje pensado para quien lo va a escuchar, o con buenos argumentos frente a quien no está convencido. Esta actividad es de la etapa "Comparte el conocimiento" de "Todas por el Planeta".
 
 ## Objetivos
 - Conectar con la naturaleza y usar el arte para contar por qué hay que protegerla.
@@ -189,11 +189,11 @@ Cada uno puede actuar contra el cambio climático, pero juntos tenemos más pode
 - **Para llevar a casa:** Manada, mostrarle la obra de arte al menos a una persona antes de la próxima reunión y contarle por qué proteger la naturaleza es importante. Scouts, Caminantes y Rovers: antes de la próxima reunión, intentar convencer a dos personas conocidas de que el cambio climático es real y de que todos tenemos que actuar, usando lo practicado. Si el grupo viene armando su plan de acción por el planeta, sumen ahí estas ideas para compartir el mensaje.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En la pecera, cuidá que el debate sea sobre ideas y no sobre personas. Quien hace de escéptico está jugando un papel: aclaralo al empezar y al terminar.
 - El original propone una versión en línea: sólo los cuatro de la pecera tienen la cámara prendida; quien quiere entrar prende la suya y escribe en el chat a quién reemplaza.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Dibujos de la naturaleza» (Para niñas de 7 a 10 años); «Mensajes de empatía» (Para niñas de 11 a 15 años); «Los escépticos del clima» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Dibujos de la naturaleza" (Para niñas de 7 a 10 años); "Mensajes de empatía" (Para niñas de 11 a 15 años); "Los escépticos del clima" (Para niñas de 16+ años).

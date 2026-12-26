@@ -3,12 +3,12 @@ title: "La Cadena de Opiniones"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-cadena-de-opiniones/"
-description: "Se lee una afirmación y cada uno se ubica en una soga que va de «totalmente de acuerdo» a «totalmente en desacuerdo». Después se escuchan las razones y cada uno ve si cambió de lugar. Para aprender a escuchar con respeto y opinar."
+description: "Se lee una afirmación y cada uno se ubica en una soga que va de \"totalmente de acuerdo\" a \"totalmente en desacuerdo\". Después se escuchan las razones y cada uno ve si cambió de lugar. Para aprender a escuchar con respeto y opinar."
 summary: "Ubicarse en una línea de acuerdo y desacuerdo para escuchar y opinar con respeto."
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 27, «Explorar puntos de vista y valores: Cadena de opiniones»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 27, \"Explorar puntos de vista y valores: Cadena de opiniones\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://www.oxfam.org.uk/education/resources/global-citizenship-in-the-classroom-a-guide-for-teachers"
-  caption: "Material completo en que se basa: Oxfam, «Global Citizenship in the Classroom: A guide for teachers» (2015), p. 16"
+  caption: "Material completo en que se basa: Oxfam, \"Global Citizenship in the Classroom: A guide for teachers\" (2015), p. 16"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Oxfam, «Global Citizenship in the Classroom: A guide for teachers» (2015), p. 16"
+- title: "Oxfam, \"Global Citizenship in the Classroom: A guide for teachers\" (2015), p. 16"
   url: "https://www.oxfam.org.uk/education/resources/global-citizenship-in-the-classroom-a-guide-for-teachers"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Explorar puntos de vista y valores: Cadena de opiniones», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, «Global Citizenship in the Classroom: A guide for teachers» (2015), p. 16; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Explorar puntos de vista y valores: Cadena de opiniones\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, \"Global Citizenship in the Classroom: A guide for teachers\" (2015), p. 16; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -124,10 +124,10 @@ Una actividad para aprender a escuchar con respeto, tener en cuenta otros puntos
 
 ## Preparación
 Estirá una soga larga (o marcá una línea) con cinco puntos: totalmente de acuerdo, de acuerdo, neutral, en desacuerdo y totalmente en desacuerdo. Pensá algunas afirmaciones. Por ejemplo:
-- «La policía no tendría que cumplir las mismas leyes que el resto».
-- «Los chicos tendrían que ser los que hacen las normas del grupo».
-- «La gente de nuestro barrio respeta las leyes».
-- «Los ladrones tendrían que quedar presos toda la vida».
+- "La policía no tendría que cumplir las mismas leyes que el resto".
+- "Los chicos tendrían que ser los que hacen las normas del grupo".
+- "La gente de nuestro barrio respeta las leyes".
+- "Los ladrones tendrían que quedar presos toda la vida".
 
 ## Desarrollo
 1. Leé una afirmación.
@@ -143,7 +143,7 @@ Charlen sobre qué los hizo cambiar (o no) de lugar y cómo se sintieron al escu
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 27):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 27):**
 
 **Explorar puntos de vista y valores: Cadena de opiniones**
 
@@ -177,10 +177,10 @@ Después, el profesor pide a los alumnos que consideren si han cambiado de postu
 **Consejos / Piense sobre esto**
 
 Se trata de una actividad preparatoria muy útil para numerosas clases o actividades de clubes. Algunas de las preguntas relacionadas con el estado de derecho que pueden plantearse a los alumnos son:
-«La policía no debería estar sometida a las mismas leyes que el resto del mundo».
-«Los alumnos deberían ser quienes elaboren las normas de la escuela».
-«Los habitantes de nuestra ciudad respetan las leyes».
-«Los ladrones deberían quedarse en la cárcel de por vida».
+"La policía no debería estar sometida a las mismas leyes que el resto del mundo".
+"Los alumnos deberían ser quienes elaboren las normas de la escuela".
+"Los habitantes de nuestra ciudad respetan las leyes".
+"Los ladrones deberían quedarse en la cárcel de por vida".
 
 Fuente: Basado en Oxfam. 2015a. Global Citizenship in the Classroom: A guide for teachers.
 Oxford, Oxfam Education and Youth, p. 16. Puede consultarse la información completa sobre este material en la dirección: https://www.oxfam.org.uk/education/resources/global-citizenship-in-the-classroom-a-guide-for-teachers

@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Una carrera de postas de paciencia: hay que llevar porotos de a uno y después volver a juntarlos.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida.
 2. Delante de cada equipo se dibuja en el piso una fila de circulitos, separados unos 90 cm entre sí. Justo delante del primer jugador se dibuja un círculo más grande, con tantos porotos adentro como circulitos haya.
@@ -169,7 +169,7 @@ Teams in file; in front of each team a row of small circles about 3 feet apart, 
 As many saucers as there are teams are put at equal distances one from the next (if 4 teams in the form of a square; 5, pentagon, etc.). In each saucer are as many beans as there are players in each team. Each team races to remove the beans one by one into the next saucer to their right. No player may touch more than one bean at a time, and they must be carried, not thrown. A team may form a chain. Team with fewest beans in its saucer at end of allotted time wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, «Bean Relay» y n.º 18, «Square Bean Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, "Bean Relay" y n.º 18, "Square Bean Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

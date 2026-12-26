@@ -69,7 +69,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Everyday emergencies» (The Scout Association)"
+  - title: "Idea de base: \"Everyday emergencies\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/everyday-emergencies/"
 
 # ========== LICENCIA ==========
@@ -160,7 +160,7 @@ Cada equipo piensa en una actividad que hace de verdad (una salida en bici, coci
 3. Escriben también **cómo se podría haber evitado**.
 
 ### Reunión 2: representar y reaccionar
-1. Un equipo arma su escena y otro equipo «llega» y tiene que reaccionar con la cadena de ayuda:
+1. Un equipo arma su escena y otro equipo "llega" y tiene que reaccionar con la cadena de ayuda:
    - **Proteger:** mirar si hay peligro para el que ayuda y para la persona (tránsito, fuego, cables) y alejarlo si se puede.
    - **Avisar:** pedir ayuda a un adulto y llamar al 107 o al 911 si es grave.
    - **Socorrer:** acompañar, hablar con la persona, abrigarla y no moverla si no hace falta, hasta que llegue alguien que sepa.

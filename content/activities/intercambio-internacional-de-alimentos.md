@@ -181,7 +181,7 @@ Juego de cartas que simula el comercio internacional de alimentos, mostrando las
 ## Cierre
 - ¿Qué países tuvieron más dificultades para obtener alimentos?
 - ¿Cómo refleja el juego la realidad del comercio internacional?
-- ¿Qué compromiso adquieres para apoyar el comercio justo?
+- ¿Qué compromiso asumís para apoyar el comercio justo?
 
 ---
 ## Texto original completo de la actividad

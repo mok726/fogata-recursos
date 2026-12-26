@@ -11,7 +11,7 @@ summary: "Ubicar la menor cantidad de heladerías para todo el pueblo."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Tourist Town (Dominating Sets)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Tourist Town (Dominating Sets)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -74,11 +74,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Tourist Town (Dominating Sets)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Tourist Town (Dominating Sets)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/dominating-sets/unpluggedTeachersSupplement2012-draft-v1-dominatingSets.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Dominating Sets»"
+  - title: "Classic CS Unplugged, página de la actividad \"Dominating Sets\""
     url: "https://classic.csunplugged.org/activities/dominating-sets/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -155,7 +155,7 @@ El Pueblo Turístico está en un lugar muy caluroso, y en verano los carritos de
 
 ## Preparación
 1. Imprimí el mapa del Pueblo Turístico del PDF original (tiene 26 esquinas y la solución mínima es de 6 carritos).
-2. O armá tu propio mapa con el mismo truco del original: dibujá primero varios «barrios» chiquitos, cada uno con una esquina central unida a dos o tres esquinas de alrededor (cada barrio necesita un solo carrito, en el centro). Después uní esos barrios entre sí con muchas calles, pero solo entre las esquinas de alrededor, nunca entre las centrales. Así nadie se da cuenta de dónde está la solución.
+2. O armá tu propio mapa con el mismo truco del original: dibujá primero varios "barrios" chiquitos, cada uno con una esquina central unida a dos o tres esquinas de alrededor (cada barrio necesita un solo carrito, en el centro). Después uní esos barrios entre sí con muchas calles, pero solo entre las esquinas de alrededor, nunca entre las centrales. Así nadie se da cuenta de dónde está la solución.
 
 ## Desarrollo
 1. Contá la historia y repartí un mapa y fichas a cada patrulla.
@@ -171,10 +171,10 @@ El Pueblo Turístico está en un lugar muy caluroso, y en verano los carritos de
 - ¿Dónde aparece este problema en la vida real? Ubicar buzones, bocas de incendio, cuarteles de bomberos, salitas de primeros auxilios.
 
 ## Notas para el educador
-- Probar todas las combinaciones (el método de «fuerza bruta») es lentísimo: con 26 esquinas, cada una con o sin carrito, hay más de 67 millones de posibilidades. Si probar cada una tomara un segundo, se tardaría unos dos años. Y con cada esquina que se agrega, el tiempo se duplica.
-- El método «goloso» que funcionaba en La Ciudad Embarrada (agarrar siempre lo que parece mejor) acá no da la solución mínima.
-- Un acertijo fácil de inventar y muy difícil de resolver (salvo para quien lo inventó) es una «función de una vía». Ese tipo de funciones es la base de la criptografía que protege los datos en internet.
-- En informática este problema se llama «conjunto dominante».
+- Probar todas las combinaciones (el método de "fuerza bruta") es lentísimo: con 26 esquinas, cada una con o sin carrito, hay más de 67 millones de posibilidades. Si probar cada una tomara un segundo, se tardaría unos dos años. Y con cada esquina que se agrega, el tiempo se duplica.
+- El método "goloso" que funcionaba en La Ciudad Embarrada (agarrar siempre lo que parece mejor) acá no da la solución mínima.
+- Un acertijo fácil de inventar y muy difícil de resolver (salvo para quien lo inventó) es una "función de una vía". Ese tipo de funciones es la base de la criptografía que protege los datos en internet.
+- En informática este problema se llama "conjunto dominante".
 
 ---
-**Fuente:** traducción y adaptación de «Tourist Town (Dominating Sets)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/dominating-sets/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/dominating-sets/unpluggedTeachersSupplement2012-draft-v1-dominatingSets.pdf).
+**Fuente:** traducción y adaptación de "Tourist Town (Dominating Sets)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/dominating-sets/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/dominating-sets/unpluggedTeachersSupplement2012-draft-v1-dominatingSets.pdf).

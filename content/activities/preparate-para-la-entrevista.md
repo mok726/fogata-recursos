@@ -4,7 +4,7 @@ title: "Preparate para la Entrevista"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/preparate-para-la-entrevista/"
-description: "El clan inventa puestos de trabajo y simula entrevistas: unos entrevistan, otros se postulan y un grupo de «expertos» observa la comunicación verbal y no verbal."
+description: "El clan inventa puestos de trabajo y simula entrevistas: unos entrevistan, otros se postulan y un grupo de \"expertos\" observa la comunicación verbal y no verbal."
 summary: "Simular entrevistas de trabajo para llegar preparados."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 permiso_opcional:
   - wagggs
 
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -151,12 +151,12 @@ Una simulación de entrevistas de trabajo: el clan inventa puestos, se reparte l
 ## Desarrollo
 1. Repasen lo que conviene y no conviene hacer en una entrevista.
 2. Entre todos, inventen varios puestos de trabajo bien distintos.
-3. Cada uno responde las «Cinco preguntas antes de la entrevista»: ¿qué pide el puesto? ¿Qué tengo y qué no? ¿Cómo puedo mejorar? ¿Cuál es mi objetivo profesional? ¿Qué le puedo aportar a la empresa?
+3. Cada uno responde las "Cinco preguntas antes de la entrevista": ¿qué pide el puesto? ¿Qué tengo y qué no? ¿Cómo puedo mejorar? ¿Cuál es mi objetivo profesional? ¿Qué le puedo aportar a la empresa?
 4. Simulen las entrevistas: uno es responsable de recursos humanos y otro, postulante. El entrevistador usa las preguntas de ejemplo del anexo.
-5. Un grupo de «expertos» observa la comunicación verbal y no verbal con las recomendaciones del anexo.
+5. Un grupo de "expertos" observa la comunicación verbal y no verbal con las recomendaciones del anexo.
 6. Después de cada entrevista, devolución entre todos.
 
-> **Nota para el educador:** una variante, con la idea de la sesión «Preparing for and attending an interview» del programa «Fit for Work, Fit for Life» de la AMGS (2014): en vez de inventar solo los puestos, cada equipo hace de empleador (un restaurante chico, un hotel, una empresa de informática), decide a quién necesita contratar y escribe el perfil del puesto (experiencia, capacidades, habilidades y tareas), para que se postulen solo quienes encajan y sepan qué se espera de ellos. Los postulantes eligen dos entrevistas según el puesto que más les interese, y el equipo decide si contrata o no. Para reírse y aprender lo que NO hay que hacer, un voluntario puede hacer a propósito la peor entrevista posible. Si podés, invitá a algún comerciante o empresario del barrio a sumar su experiencia.
+> **Nota para el educador:** una variante, con la idea de la sesión "Preparing for and attending an interview" del programa "Fit for Work, Fit for Life" de la AMGS (2014): en vez de inventar solo los puestos, cada equipo hace de empleador (un restaurante chico, un hotel, una empresa de informática), decide a quién necesita contratar y escribe el perfil del puesto (experiencia, capacidades, habilidades y tareas), para que se postulen solo quienes encajan y sepan qué se espera de ellos. Los postulantes eligen dos entrevistas según el puesto que más les interese, y el equipo decide si contrata o no. Para reírse y aprender lo que NO hay que hacer, un voluntario puede hacer a propósito la peor entrevista posible. Si podés, invitá a algún comerciante o empresario del barrio a sumar su experiencia.
 
 > **Nota para el educador:** el anexo es de 2001. Algunas preguntas sobre estado civil, hijos o trabajo del cónyuge hoy son discriminatorias y en muchos países no se pueden hacer (en Argentina, por ejemplo, las prohíbe la normativa antidiscriminatoria). Usalas para practicar cómo responder, o no responder, a una pregunta improcedente. Sumá también las entrevistas por videollamada, hoy muy comunes.
 

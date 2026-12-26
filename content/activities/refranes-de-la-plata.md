@@ -3,14 +3,14 @@ title: "Refranes de la Plata"
 duration: "45-60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/refranes-de-la-plata/"
-description: "En grupos, los participantes analizan refranes sobre la plata («la plata no crece en los árboles», «guardar para las vacas flacas»): qué dicen al pie de la letra, qué quieren decir y qué enseñan para manejar mejor la plata."
+description: "En grupos, los participantes analizan refranes sobre la plata (\"la plata no crece en los árboles\", \"guardar para las vacas flacas\"): qué dicen al pie de la letra, qué quieren decir y qué enseñan para manejar mejor la plata."
 summary: "Descubrir qué enseñan sobre la plata los refranes y dichos populares."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Using idioms to promote saving»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Using idioms to promote saving\""
 original: false
-Origin: "CFPB - Building Blocks «Using idioms to promote saving»"
+Origin: "CFPB - Building Blocks \"Using idioms to promote saving\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,7 +53,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/using-idioms-promote-saving/"
-  caption: "«Using idioms to promote saving», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Using idioms to promote saving\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_using-idioms-promote-savings_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -63,7 +63,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Using idioms to promote saving»"
+- title: "Building Blocks Teacher Guide: \"Using idioms to promote saving\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -72,7 +72,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -121,7 +121,7 @@ rama_rovers:
 # Refranes de la Plata
 
 ## Resumen
-Cada idioma tiene sus dichos y frases sabias que dan consejos sobre la vida o transmiten valores. Por ejemplo, «el que mucho abarca poco aprieta» nos advierte que no tomemos más de lo que podemos manejar. Es un **refrán** o **modismo**: una expresión común que usa lenguaje figurado, en la que las palabras se usan de forma creativa y lo que quiere decir puede ser muy distinto de lo que dicen las palabras al pie de la letra. Los refranes ayudan a entender el idioma y las miradas que comparte una cultura, y también pueden explicar ideas útiles sobre la plata y el ahorro. Ahorrar requiere planificar, ponerse metas y poder dejar lo que querés ahora por algo mejor después. Es un hábito que ayuda al **bienestar financiero**: poder cubrir tus necesidades, afrontar imprevistos y elegir para disfrutar la vida.
+Cada idioma tiene sus dichos y frases sabias que dan consejos sobre la vida o transmiten valores. Por ejemplo, "el que mucho abarca poco aprieta" nos advierte que no tomemos más de lo que podemos manejar. Es un **refrán** o **modismo**: una expresión común que usa lenguaje figurado, en la que las palabras se usan de forma creativa y lo que quiere decir puede ser muy distinto de lo que dicen las palabras al pie de la letra. Los refranes ayudan a entender el idioma y las miradas que comparte una cultura, y también pueden explicar ideas útiles sobre la plata y el ahorro. Ahorrar requiere planificar, ponerse metas y poder dejar lo que querés ahora por algo mejor después. Es un hábito que ayuda al **bienestar financiero**: poder cubrir tus necesidades, afrontar imprevistos y elegir para disfrutar la vida.
 
 ## Objetivos
 - Diferenciar el sentido literal y el figurado de un refrán.
@@ -131,21 +131,21 @@ Cada idioma tiene sus dichos y frases sabias que dan consejos sobre la vida o tr
 Prepará la lista y la hoja de análisis (refrán; sentido literal, palabra por palabra; sentido figurado; en qué se parecen y en qué se diferencian; lo que anotan de los otros grupos; pregunta para pensar).
 
 **Refranes de la plata** (y lo que suelen querer decir, para vos):
-1. **«Guardar para cuando vengan las vacas flacas»** (en inglés, *saving for a rainy day*): apartar plata para un momento de necesidad.
-2. **«Peso ahorrado, peso ganado»** (*a penny saved is a penny earned*): ahorrar es tan útil como ganar.
-3. **«Las mejores cosas de la vida son gratis»**: la plata no compra lo que no tiene precio, como el amor o un atardecer, así que no hay que poner las cosas por encima de las relaciones y las experiencias.
-4. **«Al tonto la plata le dura poco»** (*a fool and his money are soon parted*): quien es imprudente gasta sin cuidado y es fácil de engañar, así que es más probable que lo pierda todo.
-5. **«La plata no crece en los árboles»**: la plata no aparece sola, hay que trabajar para ganarla; y como es limitada, hay que cuidar cuánto gastamos.
-6. **«El dinero es la raíz de todos los males»**: la codicia, las ganas desmedidas de tener plata o hacerse rico, es una de las razones más comunes por las que la gente se hace daño.
+1. **"Guardar para cuando vengan las vacas flacas"** (en inglés, *saving for a rainy day*): apartar plata para un momento de necesidad.
+2. **"Peso ahorrado, peso ganado"** (*a penny saved is a penny earned*): ahorrar es tan útil como ganar.
+3. **"Las mejores cosas de la vida son gratis"**: la plata no compra lo que no tiene precio, como el amor o un atardecer, así que no hay que poner las cosas por encima de las relaciones y las experiencias.
+4. **"Al tonto la plata le dura poco"** (*a fool and his money are soon parted*): quien es imprudente gasta sin cuidado y es fácil de engañar, así que es más probable que lo pierda todo.
+5. **"La plata no crece en los árboles"**: la plata no aparece sola, hay que trabajar para ganarla; y como es limitada, hay que cuidar cuánto gastamos.
+6. **"El dinero es la raíz de todos los males"**: la codicia, las ganas desmedidas de tener plata o hacerse rico, es una de las razones más comunes por las que la gente se hace daño.
 
 ## Desarrollo
 1. **Introducción.** Preguntá si alguien sabe qué es un refrán o un modismo. Dejá que varios aporten. Asegurate de que entiendan que es una expresión común cuyo significado puede ser distinto del de las palabras sueltas, un tipo de lenguaje figurado que usamos para expresar ideas.
-2. **Un ejemplo entre todos.** Escribí en el pizarrón: **«Fue la gota que rebalsó el vaso»**.
+2. **Un ejemplo entre todos.** Escribí en el pizarrón: **"Fue la gota que rebalsó el vaso"**.
    - ¿Qué dice al pie de la letra? Que una sola gota hizo que el agua se desbordara.
    - ¿Qué quiere decir? Que después de varias cosas malas, una última, aunque sea chiquita, terminó causando un problema grande.
    - Comparen los dos sentidos. Después imaginen cómo pudo haber nacido la expresión: ¿por qué esas palabras? ¿Cómo trabajan juntas para crear el sentido? Analícenlo como si fuera un poema: nadie diría que una gota sola desborda un vaso, pero cuando se acumulan muchas cosas chiquitas, el peso se vuelve demasiado.
    - ¿Qué enseña? Que hay que mirar el cuadro completo y no subestimar el efecto de las cosas chiquitas.
-   Si hace falta practicar más, usá otro: «No pongas todos los huevos en la misma canasta».
+   Si hace falta practicar más, usá otro: "No pongas todos los huevos en la misma canasta".
 3. **En grupos.** Armá grupos de cuatro a seis y dale un refrán distinto a cada uno. Trabajan juntos, pero cada uno completa su hoja: sentido literal, sentido figurado y en qué se parecen y en qué se diferencian. Recorré los grupos y dales pistas si se traban.
 4. Cada uno responde la pregunta para pensar: **¿cómo te puede ayudar tu refrán a tener una mejor relación con la plata, mejores hábitos o tomar mejores decisiones?**
 
@@ -153,8 +153,8 @@ Prepará la lista y la hoja de análisis (refrán; sentido literal, palabra por 
 Cada grupo cuenta el sentido de su refrán y los demás lo anotan. Después, pedí voluntarios que compartan cómo entender su refrán los puede ayudar con la plata, con sus hábitos o con sus decisiones.
 
 ## Notas para el educador
-- Los refranes del original están en inglés. Se usaron los equivalentes que se dicen acá; donde no había uno exacto, se tradujo («al tonto la plata le dura poco»). Los ejemplos del pizarrón («la gota que rebalsó el vaso», en lugar de la paja que rompió el lomo del camello) también se cambiaron por los que se usan acá.
-- Se pueden sumar refranes que traigan los chicos de sus casas o de sus abuelos: «no hay mal que dure cien años», «el vivo vive del zonzo», «guardá pan para mayo». Son una buena puerta para hablar de las costumbres de la familia con la plata.
+- Los refranes del original están en inglés. Se usaron los equivalentes que se dicen acá; donde no había uno exacto, se tradujo ("al tonto la plata le dura poco"). Los ejemplos del pizarrón ("la gota que rebalsó el vaso", en lugar de la paja que rompió el lomo del camello) también se cambiaron por los que se usan acá.
+- Se pueden sumar refranes que traigan los chicos de sus casas o de sus abuelos: "no hay mal que dure cien años", "el vivo vive del zonzo", "guardá pan para mayo". Son una buena puerta para hablar de las costumbres de la familia con la plata.
 
 ## Texto original completo de la actividad
 
@@ -318,6 +318,6 @@ How can your assigned idiom help you have a better relationship with money, deve
 Using idioms to promote saving
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Using idioms to promote saving»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/using-idioms-promote-saving/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Using idioms to promote saving"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/using-idioms-promote-saving/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

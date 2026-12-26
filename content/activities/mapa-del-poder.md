@@ -8,7 +8,7 @@ summary: "Descubrir quién toma las decisiones sobre nuestro problema y cómo ll
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «7. Mapeo del poder (Conozcan a los tomadores de decisiones)» (p. 56-57)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"7. Mapeo del poder (Conozcan a los tomadores de decisiones)\" (p. 56-57)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -140,7 +140,7 @@ Una parte importante de la incidencia es saber a quién dirigirse y conseguir qu
    - organizaciones o instituciones (escuelas, municipio…).
    Pueden escribir nombres y cargos en notas autoadhesivas para que sea concreto. El mapa no tiene que ser literal: sean creativos.
 3. Cada grupo presenta su mapa y explica:
-   - ¿A quiénes consideran «poderosos»? ¿Por qué?
+   - ¿A quiénes consideran "poderosos"? ¿Por qué?
    - ¿Hubo algo sorprendente?
 4. Entre todos, respondan (pueden agregarlo al mapa con otro color):
    - ¿Cómo pueden llegar a cada uno?
@@ -154,11 +154,11 @@ Una parte importante de la incidencia es saber a quién dirigirse y conseguir qu
 Exploren cómo se relacionan entre sí: ¿quién los influye? ¿A quién escuchan? ¿Quién los financia o los nombra? ¿A quién temen molestar? Por ejemplo, la directora de la escuela decide, pero la influyen las familias, el ministerio y el centro de estudiantes. Usen flechas, colores y líneas más gruesas para las relaciones más fuertes.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «7. Mapeo del poder (Conozcan a los tomadores de decisiones)», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "7. Mapeo del poder (Conozcan a los tomadores de decisiones)", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «7. Mapeo del poder (Conozcan a los tomadores de decisiones)».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "7. Mapeo del poder (Conozcan a los tomadores de decisiones)".

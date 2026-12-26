@@ -4,12 +4,12 @@ duration: "1-2 horas"
 duration_detail: "Una reunión para probar los experimentos y otra para la feria abierta a la comunidad."
 layout: "layouts/activity.njk"
 permalink: "/activities/feria-de-ciencias-para-romper-estereotipos/"
-description: "Las chicas suelen quedar afuera de las ciencias porque se las considera «cosas de varones». El grupo prepara experimentos sencillos (agua y aceite, electricidad estática, gusto y olfato, plantas que crecen, agua fría y caliente) y organiza una feria de ciencias abierta a la comunidad."
+description: "Las chicas suelen quedar afuera de las ciencias porque se las considera \"cosas de varones\". El grupo prepara experimentos sencillos (agua y aceite, electricidad estática, gusto y olfato, plantas que crecen, agua fría y caliente) y organiza una feria de ciencias abierta a la comunidad."
 summary: "Organizar una feria de ciencias para desafiar el estereotipo de que la ciencia es de varones."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: «Science Fair»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: \"Science Fair\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2017)"
 version: "DRAFT"
@@ -80,7 +80,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2017» (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2017\" (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -140,10 +140,10 @@ rama_rovers:
 # Feria de Ciencias para Romper Estereotipos
 
 ## Resumen
-A las chicas muchas veces se las deja afuera de las áreas científicas, o están poco representadas, porque se las considera «materias de varones». Para desafiar ese estereotipo, el grupo organiza una feria de ciencias. Cada visitante tiene que poder probar cada experimento.
+A las chicas muchas veces se las deja afuera de las áreas científicas, o están poco representadas, porque se las considera "materias de varones". Para desafiar ese estereotipo, el grupo organiza una feria de ciencias. Cada visitante tiene que poder probar cada experimento.
 
 ## Objetivos
-- Aprender temas básicos de ciencia y animarse a áreas «poco tradicionales».
+- Aprender temas básicos de ciencia y animarse a áreas "poco tradicionales".
 - Desafiar los estereotipos sobre las chicas y las ciencias.
 
 ## Desarrollo
@@ -154,7 +154,7 @@ A las chicas muchas veces se las deja afuera de las áreas científicas, o está
 **Experimentos divertidos** (del original)
 - **Agua y aceite.** Hay líquidos que no se mezclan. Poné colorante en agua (una gota de tinta o de colorante de cocina) y agregá un poco de aceite en un vaso o frasco. Agitalo y mirá qué pasa: ¡el agua y el aceite no se mezclan! Después agregá un poco de detergente y mirá: el aceite se integra con el agua. Así limpia el detergente las ollas sucias: separa la grasa de la comida y la lleva al agua.
 - **Electricidad estática.** Frotando ciertos materiales se genera electricidad estática. Inflá un globo y atalo. Frotalo contra un pulóver de lana o un trapo. Acercalo a la cabeza y mirá qué le pasa al pelo: ¡lo atrae! También podés probar pegarlo a la pared.
-- **¿Gusto u olfato?** Pelá una manzana y una papa y cortalas en cubitos iguales. Alguien del grupo, con la nariz tapada, come un cubito (quien hace el experimento sabe cuál es) y tiene que adivinar si es manzana o papa. ¡Es casi imposible! Eso muestra que también «saboreamos» con la nariz.
+- **¿Gusto u olfato?** Pelá una manzana y una papa y cortalas en cubitos iguales. Alguien del grupo, con la nariz tapada, come un cubito (quien hace el experimento sabe cuál es) y tiene que adivinar si es manzana o papa. ¡Es casi imposible! Eso muestra que también "saboreamos" con la nariz.
 - **Mirar crecer las plantas.** Llená un frasco de vidrio con tierra. Poné una semilla (de zapallo, poroto, etcétera) contra el vidrio, para verla. Mantené la tierra húmeda, sin regar de más. Observá cómo crece la vida desde una semillita. Se puede probar con distinta cantidad de agua y de luz y ver qué efecto tiene.
 - **Caliente es rápido, frío es lento.** Las moléculas de los líquidos calientes se mueven más rápido que las de los fríos. Llená un vaso con agua caliente (no hirviendo) y otro con la misma cantidad de agua fría. Con cuidado, poné una gota de tinta o colorante en cada uno y mirá: el color se dispersa muy rápido en el agua caliente y despacio en la fría. Eso muestra qué tan rápido se mueven las moléculas del agua.
 
@@ -167,11 +167,11 @@ A las chicas muchas veces se las deja afuera de las áreas científicas, o está
 - Antes de la prueba de gusto, preguntá por alergias.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - Si quieren sumar más experimentos, en Fogata hay muchas fichas de la categoría Ciencia.
 - Es una actividad extra del paquete #TeamGirl 2017.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: «Science Fair». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: "Science Fair". Traducción y adaptación: Fogata de Recursos.

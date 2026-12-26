@@ -4,14 +4,14 @@ duration: "2-3 horas"
 duration_detail: "Más el tiempo previo de armado de la escenografía, que es lo más trabajoso."
 layout: "layouts/activity.njk"
 permalink: "/activities/viaje-al-interior-del-cuerpo-humano/"
-description: "Achicados por una poción mágica, los «cuerponautas» recorren una escenografía que simula el interior del cuerpo humano, superando pruebas en cada órgano para conocer cómo funciona, qué lo enferma y cómo cuidarlo."
+description: "Achicados por una poción mágica, los \"cuerponautas\" recorren una escenografía que simula el interior del cuerpo humano, superando pruebas en cada órgano para conocer cómo funciona, qué lo enferma y cómo cuidarlo."
 summary: "Un recorrido de aventura por una escenografía del cuerpo humano, con pruebas en cada órgano."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Viaje al interior del cuerpo humano», área Corporalidad, p. 30. Idea original: Matthieu Pommiers, Francia, y Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Viaje al interior del cuerpo humano\", área Corporalidad, p. 30. Idea original: Matthieu Pommiers, Francia, y Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -26,7 +26,7 @@ momento: "día"
 materials:
   - "Escenografía que simule órganos o sistemas del cuerpo (cartón, telas, luces, sonidos)"
   - "Elementos para las pruebas de cada estación"
-  - "Disfraces simples de «cuerponautas» (opcional)"
+  - "Disfraces simples de \"cuerponautas\" (opcional)"
 tools: []
 responsible:
   - "Dirigente de Manada"
@@ -54,7 +54,7 @@ tags:
   - "marco-simbolico"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -133,28 +133,28 @@ Gracias a una poción mágica, la Manada se achica y entra al cuerpo humano. En 
 - Pensá una prueba para cada estación.
 
 ## Desarrollo
-1. Contá la historia de la poción y repartí los roles de «cuerponautas».
+1. Contá la historia de la poción y repartí los roles de "cuerponautas".
 2. Las seisenas recorren el circuito. En cada órgano, un dirigente caracterizado cuenta qué pasa ahí y plantea una prueba (una pregunta, un desafío físico, una adivinanza).
 3. Las pruebas giran en torno a cómo funciona ese órgano, qué lo enferma y qué podemos hacer para cuidarlo.
-4. Antes de que «se termine la poción», tienen que encontrar la salida.
+4. Antes de que "se termine la poción", tienen que encontrar la salida.
 
 ## Cierre
-Ya «de tamaño normal», cada seisena cuenta qué órgano le pareció más sorprendente y qué cuidado se compromete a tener.
+Ya "de tamaño normal", cada seisena cuenta qué órgano le pareció más sorprendente y qué cuidado se compromete a tener.
 
 ## Seguridad
 - Si hay túneles, que sean cortos, amplios y bien ventilados; nadie entra si no quiere.
 - Ojo con luces, cables y velas: mejor linternas.
 
 ## Notas para el educador
-- Es una «idea»: el libro la presenta breve. El detalle de las estaciones depende de tu equipo.
+- Es una "idea": el libro la presenta breve. El detalle de las estaciones depende de tu equipo.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Viaje al interior del cuerpo humano». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Viaje al interior del cuerpo humano". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Viaje al interior del cuerpo humano» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Viaje al interior del cuerpo humano" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 VIAJE AL INTERIOR
 

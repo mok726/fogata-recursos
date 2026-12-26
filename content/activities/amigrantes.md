@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -91,7 +91,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -162,7 +162,7 @@ Un juego de simulación para trabajar la migración y la solidaridad. Cada equip
 
 > **Adaptación:** el juego original está pensado para España: migrantes africanos que cruzan el Estrecho en patera y se enfrentan a la Guardia Civil y a la oficina del DNI. Acá los roles son genéricos para que lo puedas ubicar en tu país. En la Argentina, por ejemplo, la mayoría de las personas migrantes llegan de países vecinos y de Venezuela, y la ley reconoce la migración como un derecho humano: podés jugar con esa realidad o con la de otra región del mundo.
 
-> **Nota para el educador:** cuidá que el manual de cada país no caiga en estereotipos («allá todo es guerra y hambre»). Contá también la cultura, la historia y lo que la gente deja atrás. Si en el grupo hay chicos migrantes o hijos de migrantes, hablalo antes con ellos o con sus familias.
+> **Nota para el educador:** cuidá que el manual de cada país no caiga en estereotipos ("allá todo es guerra y hambre"). Contá también la cultura, la historia y lo que la gente deja atrás. Si en el grupo hay chicos migrantes o hijos de migrantes, hablalo antes con ellos o con sus familias.
 
 ## Preparación
 - Elegí los países de origen y prepará un manual para cada equipo: reglas, objetivo, información del país, fotos de su gente, qué se van a encontrar.
@@ -189,9 +189,9 @@ Un juego de simulación para trabajar la migración y la solidaridad. Cada equip
 5. En el cuaderno de viaje anotan lo que sienten y lo que les pasa.
 6. El objetivo es que, al final, **todos** tengan papeles y hayan conseguido vales para cenar y dormir. No hay un ganador: se valora el cuaderno y la caracterización.
 
-Si un equipo no tiene plata para pagar, puede cambiarla por una prueba: cruzar un «río» remando con palos, armar una pirámide humana, inflar y reventar globos, adivinar una palabra.
+Si un equipo no tiene plata para pagar, puede cambiarla por una prueba: cruzar un "río" remando con palos, armar una pirámide humana, inflar y reventar globos, adivinar una palabra.
 
-> **Nota de seguridad:** el original propone una «pelea de bates» para cruzar en la barca y una «prueba de alcoholemia» con globo. Reemplazalas por pruebas sin riesgo como las de arriba. La pirámide humana va sobre piso blando y con dirigentes al lado.
+> **Nota de seguridad:** el original propone una "pelea de bates" para cruzar en la barca y una "prueba de alcoholemia" con globo. Reemplazalas por pruebas sin riesgo como las de arriba. La pirámide humana va sobre piso blando y con dirigentes al lado.
 
 ## Cierre
 Durante el juego, anotá lo que veas para no cortarlo. Después lean los cuadernos de viaje y que cada equipo explique lo que escribió.
@@ -204,7 +204,7 @@ Llevá el debate a la situación de las personas migrantes en tu país, con mira
 > **Autoría:** el juego es del Grupo Scout Amaranto 370 (ASDE-Exploradores de Castilla y León).
 
 ## Notas para el educador
-- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #10 «On the run», propone una simulación parecida: identidades y pasaportes nuevos, familias, un recorrido con personajes que ayudan o ponen trabas (contrabandear plata, memorizar el pasaporte, cruzar un río sin que te vea la frontera, ayudar a otro refugiado a hacer fuego o a curar una herida) y la llegada a un campamento de refugiados con un «paquete de supervivencia». Sugiere preguntas antes y después: ¿cómo creen que es ser refugiado? ¿Qué haría falta para que ustedes dejaran su casa? ¿A dónde irían?
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #10 "On the run", propone una simulación parecida: identidades y pasaportes nuevos, familias, un recorrido con personajes que ayudan o ponen trabas (contrabandear plata, memorizar el pasaporte, cruzar un río sin que te vea la frontera, ayudar a otro refugiado a hacer fuego o a curar una herida) y la llegada a un campamento de refugiados con un "paquete de supervivencia". Sugiere preguntas antes y después: ¿cómo creen que es ser refugiado? ¿Qué haría falta para que ustedes dejaran su casa? ¿A dónde irían?
 
 ## Texto original completo de la actividad
 

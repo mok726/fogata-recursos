@@ -150,13 +150,13 @@ rama_rovers:
 Un juego para aprender a leer el semáforo, el alfabeto de señales que se hace con los brazos (o con dos banderines), con mucha atención y poco cansancio.
 
 ## Desarrollo
-Se basa en un juego viejo llamado «Correo general», en el que el que dirige nombra a dos jugadores y esos dos tienen que cambiar de lugar corriendo.
+Se basa en un juego viejo llamado "Correo general", en el que el que dirige nombra a dos jugadores y esos dos tienen que cambiar de lugar corriendo.
 
 1. Juegan unos doce lobatos, no más. Cada uno elige una letra del alfabeto, distinta de las de los demás. Se escribe en grande en una tarjeta y se le prende en el pecho.
 2. En un campo o un lugar abierto, a cada uno se le da un lugar para pararse. Todos forman un gran semicírculo frente al dirigente, de modo que todos lo vean bien. La distancia la ajusta el dirigente según lo que sepan leer los lobatos.
 3. El dirigente transmite en semáforo dos letras, por ejemplo A y P.
 4. Los dos lobatos que tienen esas letras salen corriendo y cruzan el campo para ocupar uno el lugar del otro.
-5. Cada lobato tiene cinco «vidas». Pierde una si sale cuando no mandaron su letra. También pierde una si no salió antes de que el dirigente cuente hasta seis después de transmitir la segunda letra.
+5. Cada lobato tiene cinco "vidas". Pierde una si sale cuando no mandaron su letra. También pierde una si no salió antes de que el dirigente cuente hasta seis después de transmitir la segunda letra.
 6. Durante todo el juego está prohibido hablar.
 
 **Cómo se gana:** después de un tiempo fijado, ganan los que perdieron menos vidas.

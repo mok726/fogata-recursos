@@ -156,7 +156,7 @@ rama_rovers:
 # ¡Conservación Práctica!
 
 ## Resumen
-Comprométete en la conservación de la biodiversidad. Únete a una organización de conservación. Visitá un centro de rescate de animales salvajes y ofrecete a ayudar en el centro durante un periodo de tiempo. Informá a tu grupo acerca de tus actividades, sobre lo que te interesa y cómo tus esfuerzos están ayudando a la biodiversidad.
+Comprometete en la conservación de la biodiversidad. Sumate a una organización de conservación. Visitá un centro de rescate de animales salvajes y ofrecete a ayudar en el centro durante un periodo de tiempo. Informá a tu grupo acerca de tus actividades, sobre lo que te interesa y cómo tus esfuerzos están ayudando a la biodiversidad.
 
 ## Preparación
 1. Identificá una organización de conservación local.
@@ -166,7 +166,7 @@ Comprométete en la conservación de la biodiversidad. Únete a una organizació
 > **Nota para el educador:** los centros de rescate de fauna suelen exigir mayoría de edad para el voluntariado; con los más chicos, hagan una visita guiada. No toquen fauna silvestre. En Argentina, por ejemplo, Temaikèn o Güirá Oga.
 
 ## Desarrollo
-1. Únete a la organización de conservación.
+1. Sumate a la organización de conservación.
 2. Visitá el centro de rescate de animales.
 3. Ofrecé tu ayuda durante un periodo de tiempo.
 4. Aprendé sobre las actividades de conservación.

@@ -11,7 +11,7 @@ summary: "Descubrir quién es la computadora con preguntas."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Conversations with Computers (The Turing Test)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Conversations with Computers (The Turing Test)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,7 +33,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "La lista de preguntas a la vista de todos (afiche o fotocopias)"
-  - "La lista de respuestas de la «computadora» (para quien hace ese papel)"
+  - "La lista de respuestas de la \"computadora\" (para quien hace ese papel)"
   - "Papel y lápiz para los dos mensajeros"
   - "Una moneda"
 tools: []
@@ -41,7 +41,7 @@ responsible:
   - "Scouter"
 prep_time: "10 min"
 participants: "5-40"
-participants_detail: "Cuatro actores (dos mensajeros, una persona y una «computadora») y el resto como público."
+participants_detail: "Cuatro actores (dos mensajeros, una persona y una \"computadora\") y el resto como público."
 momento: "día o noche"
 location: "Interior"
 space_required: "Una sala principal y dos lugares separados donde esconder a los que contestan"
@@ -74,11 +74,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Conversations with Computers (The Turing Test)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Conversations with Computers (The Turing Test)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/the-turing-test/unplugged-20-the_turing_test_0.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «The Turing Test»"
+  - title: "Classic CS Unplugged, página de la actividad \"The Turing Test\""
     url: "https://classic.csunplugged.org/activities/the-turing-test/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -152,13 +152,13 @@ rama_rovers:
 # ¿Persona o Computadora?
 
 ## Resumen
-¿Las computadoras pueden ser inteligentes? Alan Turing, un matemático británico, propuso en 1950 una prueba: si al hacerle preguntas no podemos distinguir una computadora de una persona, la computadora pasó la prueba. En este juego el público trata de descubrir, solo con preguntas, cuál de los dos escondidos es la «computadora».
+¿Las computadoras pueden ser inteligentes? Alan Turing, un matemático británico, propuso en 1950 una prueba: si al hacerle preguntas no podemos distinguir una computadora de una persona, la computadora pasó la prueba. En este juego el público trata de descubrir, solo con preguntas, cuál de los dos escondidos es la "computadora".
 
 ## Preparación
 1. Elegí cuatro actores y explicales en privado su papel:
    - **Persona:** contesta las preguntas con sus propias palabras, de forma corta, correcta y sincera.
    - **Computadora:** contesta leyendo la lista de respuestas de abajo. Donde dice algo entre corchetes, tiene que hacer eso.
-   - **Dos mensajeros:** cada uno lleva las preguntas a uno de los escondidos y trae la respuesta. Nunca dicen a quién le preguntaron ni dan pistas como «ella dijo…». Anotan las respuestas largas.
+   - **Dos mensajeros:** cada uno lleva las preguntas a uno de los escondidos y trae la respuesta. Nunca dicen a quién le preguntaron ni dan pistas como "ella dijo…". Anotan las respuestas largas.
 2. La persona y la computadora se esconden en lugares separados, sin que el público sepa quién está dónde.
 3. Prepará el afiche con las preguntas.
 
@@ -192,16 +192,16 @@ rama_rovers:
 Con solo tres: un mensajero le lleva la pregunta a la persona, anota su respuesta, busca la de la computadora en la lista, y vuelve con las dos marcadas como A y B.
 
 ## Cierre
-- ¿Qué respuestas delataron a la computadora? Nadie recita la raíz de dos con veinte decimales. Las respuestas «Sí, me gusta…» parecen normales de a una, pero juntas muestran que hay una fórmula.
+- ¿Qué respuestas delataron a la computadora? Nadie recita la raíz de dos con veinte decimales. Las respuestas "Sí, me gusta…" parecen normales de a una, pero juntas muestran que hay una fórmula.
 - ¿Qué tendría que saber una computadora para contestar bien todas las preguntas? ¿Qué otras preguntas habrían hecho?
 - Hoy existen programas de inteligencia artificial que conversan mucho mejor que esta lista. ¿Cómo nos damos cuenta de si estamos hablando con una persona? ¿Importa saberlo?
 
 ## Notas para el educador
-- La «computadora» de la lista contesta como los programas de conversación de hace décadas: respuestas vagas pero seguras, «no sé», repetir la pregunta, demorarse a propósito en una cuenta o equivocarse para parecer humana.
-- En la década de 1960, un programa llamado Eliza simulaba ser un psicoterapeuta usando trucos simples: respuestas armadas, repetir lo que decía el usuario y reaccionar a palabras clave como «mamá» o «familia». Algunas personas creyeron que hablaban con alguien de verdad.
-- La prueba original de Turing era un poco distinta (el «juego de la imitación»); la versión de esta actividad es la que proponen los autores para trabajar con chicos.
+- La "computadora" de la lista contesta como los programas de conversación de hace décadas: respuestas vagas pero seguras, "no sé", repetir la pregunta, demorarse a propósito en una cuenta o equivocarse para parecer humana.
+- En la década de 1960, un programa llamado Eliza simulaba ser un psicoterapeuta usando trucos simples: respuestas armadas, repetir lo que decía el usuario y reaccionar a palabras clave como "mamá" o "familia". Algunas personas creyeron que hablaban con alguien de verdad.
+- La prueba original de Turing era un poco distinta (el "juego de la imitación"); la versión de esta actividad es la que proponen los autores para trabajar con chicos.
 - Los programas de inteligencia artificial actuales generan texto muy convincente sin que eso resuelva la pregunta de fondo: ¿imitar la conversación es lo mismo que pensar, entender o sentir? Es un buen tema para charlar con Caminantes y Rovers, y para hablar de cómo usarlos con criterio.
 - Cambios respecto del original: Roald Dahl → María Elena Walsh; los años bisiestos de ejemplo se actualizaron.
 
 ---
-**Fuente:** traducción y adaptación de «Conversations with Computers (The Turing Test)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/the-turing-test/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/the-turing-test/unplugged-20-the_turing_test_0.pdf).
+**Fuente:** traducción y adaptación de "Conversations with Computers (The Turing Test)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/the-turing-test/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/the-turing-test/unplugged-20-the_turing_test_0.pdf).

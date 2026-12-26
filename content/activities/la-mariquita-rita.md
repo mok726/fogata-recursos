@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, La mariquita Rita"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,10 +28,10 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La mariquita Rita» (en Material de apoyo)"
+  - "El cuento \"La mariquita Rita\" (en Material de apoyo)"
   - "Plantilla de la mariquita Rita para colorear (en el PDF)"
   - "Fibras o crayones"
-  - "La canción «Solo distinta» (enlace en el PDF)"
+  - "La canción \"Solo distinta\" (enlace en el PDF)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -155,16 +155,16 @@ rama_rovers:
 Primero, un juego de ronda para descubrir cuánto tenemos en común con los demás. Después, el cuento de Rita, una mariquita verde con lunares amarillos que llega a una escuela de mariquitas rojas con lunares negros: solo Elia se le acerca y descubre que es una gran voladora. Al final todas se animan a jugar con ella y pintan sus lunares con sus colores favoritos. Cada protagonista colorea su mariquita y se arma una exposición.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«La Mariquita Rita»](../../material/cuento-la-mariquita-rita/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["La Mariquita Rita"](../../material/cuento-la-mariquita-rita/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### ¿Nos conocemos?
 1. Pedí que se sienten en ronda. Vas a hacer preguntas a cada uno, por turno (una comida o fruta que le gusta o no, una canción o cantante, una afición, el color preferido…). Los demás prestan atención y, cuando la respuesta coincide con la suya, levantan la mano.
 2. Contá las manos que se levantan y mostrá cuántos coinciden con el que respondió. Si en alguna afición no coincide nadie, guardá ese ejemplo para la charla.
-3. Al terminar la ronda, conversen: ¿coincidieron en muchas cosas con otros chicos?, ¿se dan cuenta de cuánto tenemos en común? Si alguien no coincidió con casi nadie: «¿Conocían esa afición? ¿Quieren saber más? Pueden acercarse a preguntarle».
+3. Al terminar la ronda, conversen: ¿coincidieron en muchas cosas con otros chicos?, ¿se dan cuenta de cuánto tenemos en común? Si alguien no coincidió con casi nadie: "¿Conocían esa afición? ¿Quieren saber más? Pueden acercarse a preguntarle".
 4. Expliquen que todos somos diferentes (altos, bajos, con ojos azules o marrones, con anteojos…) pero todos igual de importantes en el grupo. Al ser distintos, cada uno tiene cosas diferentes para aportar: si alguien hace muy bien algo, puede ayudar a quien le cuesta.
 
 ### Lectura del cuento
-1. Leé a los protagonistas «La mariquita Rita».
+1. Leé a los protagonistas "La mariquita Rita".
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:
    - Rita tiene el cuerpo rojo y los lunares negros como las demás.
    - Todas querían jugar con Rita en el recreo.
@@ -175,13 +175,13 @@ Primero, un juego de ronda para descubrir cuánto tenemos en común con los dem�
    - Gracias a Elia aprendieron que no hay que dejar de lado a nadie solo por ser diferente.
    - Todas pintaron sus lunares con sus colores favoritos.
 3. Conversen: ¿qué pasa cuando llega Rita?, ¿está bien cómo reaccionan las otras mariquitas?, ¿cómo se sentirían si nadie quisiera jugar con ustedes?, ¿quién se portó mejor?, ¿qué aprendieron las demás?
-4. Recordá el final: «Desde entonces nunca nadie excluida se sintió, porque para ser amigas no hay que mirar el color».
+4. Recordá el final: "Desde entonces nunca nadie excluida se sintió, porque para ser amigas no hay que mirar el color".
 
 ### Mariquitas de todos los colores
 1. Entregá a cada protagonista una plantilla de Rita y pedile que la coloree con los colores que más le gusten.
 2. Reservá un lugar para colgar los dibujos y expónganlos cuando terminen.
 3. Mirando todos los dibujos, reflexionen sobre la importancia de valorar la diversidad y de no excluir a nadie por ser diferente.
-4. Para terminar, escuchen la canción «Solo distinta» para reforzar lo trabajado.
+4. Para terminar, escuchen la canción "Solo distinta" para reforzar lo trabajado.
 
 ## Cierre
 - ¿Qué pasaría si todos fuéramos iguales?
@@ -342,6 +342,6 @@ solo es distinta.
 Pero muy… distinta.
 
 ---
-**Fuente:** *La mariquita Rita*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *La mariquita Rita*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

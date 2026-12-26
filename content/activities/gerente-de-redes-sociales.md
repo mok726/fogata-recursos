@@ -9,7 +9,7 @@ summary: "Aprender a usar las redes sociales para comunicar algo positivo, manej
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Gerente de redes sociales» (p. 140)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Gerente de redes sociales\" (p. 140)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -127,7 +127,7 @@ rama_rovers:
 # Gerente de Redes Sociales
 
 ## Resumen
-Si les gustan las redes, ¿por qué no probar ser gerentes de redes sociales? Seguramente el grupo tiene presencia en redes para mostrar lo que hace y difundir el movimiento. La propuesta es «tomar el control» de la cuenta por un tiempo, con ayuda y guía de un educador, para publicar sobre sus actividades de un modo que le interese a gente de su edad.
+Si les gustan las redes, ¿por qué no probar ser gerentes de redes sociales? Seguramente el grupo tiene presencia en redes para mostrar lo que hace y difundir el movimiento. La propuesta es "tomar el control" de la cuenta por un tiempo, con ayuda y guía de un educador, para publicar sobre sus actividades de un modo que le interese a gente de su edad.
 
 ## Objetivos
 - Aprender a usar las redes sociales para comunicar de forma positiva.
@@ -161,9 +161,9 @@ Si les gustan las redes, ¿por qué no probar ser gerentes de redes sociales? Se
 - Nunca publiquen nombres completos, ubicaciones en tiempo real ni fotos de chicos sin permiso de sus familias.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Gerente de redes sociales», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Gerente de redes sociales", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Gerente de redes sociales».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Gerente de redes sociales".

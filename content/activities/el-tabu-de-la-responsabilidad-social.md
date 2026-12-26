@@ -4,12 +4,12 @@ duration: "50 minutos"
 duration_detail: "5 minutos para la lista de palabras, 15 para hacer las tarjetas, 20 de juego y 10 para la redacción final."
 layout: "layouts/activity.njk"
 permalink: "/activities/el-tabu-de-la-responsabilidad-social/"
-description: "Los grupos arman tarjetas «tabú» con palabras sobre la responsabilidad social de las empresas y después juegan a hacer adivinar cada palabra sin decir las tres prohibidas. Al final, cada equipo escribe un texto corto que una todas las palabras que ganó."
+description: "Los grupos arman tarjetas \"tabú\" con palabras sobre la responsabilidad social de las empresas y después juegan a hacer adivinar cada palabra sin decir las tres prohibidas. Al final, cada equipo escribe un texto corto que una todas las palabras que ganó."
 summary: "Jugar al tabú con conceptos de responsabilidad social empresaria y unirlos en un texto."
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 36-37 y 63-67"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 36-37 y 63-67"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -61,7 +61,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -70,7 +70,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -157,7 +157,7 @@ Es el clásico juego del tabú: hay que hacer adivinar una palabra sin usar una 
 ## Desarrollo
 1. **Introducción.** Explicá brevemente qué es la RSC.
 2. **Lista de palabras (5 min).** Dividí al grupo en equipos de 3 o 4, lo más variados posible. Entre todos arman en el pizarrón una lista con las palabras clave que recuerden de la explicación (por ejemplo: ambiente, sociedad, salarios, trabajadores, economía de mercado, explotación laboral, globalización, proveedores, calidad, beneficios, multinacional, empresa).
-3. **Tarjetas (15 min).** Asigná varias palabras a cada equipo. Para cada una arman una «tarjeta tabú» con tres palabras relacionadas que no se van a poder decir durante el juego.
+3. **Tarjetas (15 min).** Asigná varias palabras a cada equipo. Para cada una arman una "tarjeta tabú" con tres palabras relacionadas que no se van a poder decir durante el juego.
 4. **El juego (20 min).**
    - Los equipos intercambian sus tarjetas.
    - Cada equipo elige un representante.
@@ -168,7 +168,7 @@ Es el clásico juego del tabú: hay que hacer adivinar una palabra sin usar una 
    - Gana el equipo que tenga más tarjetas al final.
 
 ## Cierre
-Cada equipo escribe una redacción muy breve con las palabras de las tarjetas que ganó, uniendo unas ideas con otras y relacionándolas con la RSC (10 min). Ejemplo con las tarjetas «economía de mercado», «explotación laboral» y «beneficios»: «En las economías de mercado actuales se les da mucha libertad a las empresas, y eso puede traer riesgos como la explotación laboral. Hoy es frecuente, sobre todo en los países del Sur, el abuso de los trabajadores para que los beneficios de las empresas aumenten a toda costa». Lean las redacciones en voz alta.
+Cada equipo escribe una redacción muy breve con las palabras de las tarjetas que ganó, uniendo unas ideas con otras y relacionándolas con la RSC (10 min). Ejemplo con las tarjetas "economía de mercado", "explotación laboral" y "beneficios": "En las economías de mercado actuales se les da mucha libertad a las empresas, y eso puede traer riesgos como la explotación laboral. Hoy es frecuente, sobre todo en los países del Sur, el abuso de los trabajadores para que los beneficios de las empresas aumenten a toda costa". Lean las redacciones en voz alta.
 
 ## Notas para el educador
 - Algunas palabras de reserva son más fáciles que otras: mezclalas para que todos los equipos tengan alguna difícil.
@@ -176,7 +176,7 @@ Cada equipo escribe una redacción muy breve con las palabras de las tarjetas qu
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 36-37 y Anexo II, pp. 63-67):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 36-37 y Anexo II, pp. 63-67):**
 
 **Actividad 8. El tabú de la responsabilidad social corporativa**
 
@@ -212,4 +212,4 @@ Para finalizar la actividad, cada equipo deberá elaborar una redacción muy bre
 **Anexo II. Tarjetas** (palabra / palabras prohibidas): Economía de mercado (capitalismo, sistema económico, EEUU); Explotación laboral (abuso, trabajadores, derechos humanos); Beneficios (ganancia, dinero, pérdidas); Salarios (trabajadores, dinero, renta); Sociedad (personas, sociología, asociaciones); Medioambiente (naturaleza, protección, contaminación); Trabajadores (capital humano, empresa, personas); Países pobres (país, pobreza, sur); Calidad (producción, satisfacción, resultado); Multinacional (empresa, países, internacional); Precio (dinero, valor, coste); Costes de producción (producir, factores productivos, materias primas); Legislación (leyes, normas, derecho); Consumidores (clientes, producto, comprar); Dividendos (beneficios, reparto, accionistas); Proveedores (materias primas, comprar, suministradores); Globalización (fronteras, intercambio, liberalización); Deslocalización (empresa, domicilio social, país); Grupos de interés (accionistas, clientes, sociedad); Empresa (compañía, producción, bienes y servicios).
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

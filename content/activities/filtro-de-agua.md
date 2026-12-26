@@ -178,7 +178,7 @@ Recolectá una muestra de agua de un arroyo o estanque, examinala con un microsc
 - ¿Por qué el filtro no alcanza para que el agua sea potable?
 
 ## Notas para el educador
-- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #14 «Clean water», arma el filtro con una bolsa colgada, con capas de carbón molido, arena, ripio y piedras, y lo prueba echando café: si pasa rápido, las capas son muy finas. Recuerda que el filtro saca partículas pero no bacterias: hay que hervir. Para los más chicos, propone una carrera de obstáculos llevando un vaso de agua del «río» a la «aldea» sin derramar.
+- **Referencia alternativa:** *Build a Better World* (Guías y Scouts de Dinamarca, 2018), actividad #14 "Clean water", arma el filtro con una bolsa colgada, con capas de carbón molido, arena, ripio y piedras, y lo prueba echando café: si pasa rápido, las capas son muy finas. Recordá que el filtro saca partículas pero no bacterias: hay que hervir. Para los más chicos, propone una carrera de obstáculos llevando un vaso de agua del "río" a la "aldea" sin derramar.
 
 ## Texto original completo de la actividad
 

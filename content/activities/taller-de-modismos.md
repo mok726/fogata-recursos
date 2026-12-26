@@ -8,9 +8,9 @@ summary: "Planificar y dar un taller sobre los modismos de un país."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Taller de modismos»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Taller de modismos\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -123,26 +123,26 @@ rama_rovers: []
 - Practicar cómo preparar y dar un taller.
 
 ## Desarrollo
-1. Con el dirigente, decidan qué modismos van a enseñar: los del país donde viven (en la Argentina, por ejemplo, «che», «re», «bondi», «laburo», «chabón», «hacer la previa») y los de otros países.
+1. Con el dirigente, decidan qué modismos van a enseñar: los del país donde viven (en la Argentina, por ejemplo, "che", "re", "bondi", "laburo", "chabón", "hacer la previa") y los de otros países.
 2. Inviten a amigos de otros países, o pídanles ayuda para preparar los suyos.
 3. Armen el taller: cómo empieza, qué ejemplos van a dar, algún juego para practicar (adivinar el significado, usar el modismo en una frase).
 4. Denlo en la reunión de Unidad (el original sugiere unos 30 minutos).
 
 ## Cierre
-¿Qué modismos tienen significados distintos según el país? ¿Alguno puede resultar ofensivo sin querer? Anoten los más divertidos en un «diccionario de la Unidad».
+¿Qué modismos tienen significados distintos según el país? ¿Alguno puede resultar ofensivo sin querer? Anoten los más divertidos en un "diccionario de la Unidad".
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Formativas», nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Formativas", nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Taller de modismos». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Taller de modismos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Taller de modismos» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Taller de modismos" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 2 TALLER DE
 

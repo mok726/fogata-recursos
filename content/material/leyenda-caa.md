@@ -6,7 +6,7 @@ origin: "Leyenda guaraní"
 region: "Misiones y Paraguay"
 age: "9 años en adelante"
 reading_time: "8 minutos"
-educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. La leyenda propiamente dicha empieza en «A Yací (la luna)…»; antes hay un ensayo del autor sobre el culto de la yerba. Ideal para una ronda de mate con los mayores.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
+educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. La leyenda propiamente dicha empieza en \"A Yací (la luna)…\"; antes hay un ensayo del autor sobre el culto de la yerba. Ideal para una ronda de mate con los mayores.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
 source:
   author: "Ernesto Morales"
   title: "Leyendas guaraníes"

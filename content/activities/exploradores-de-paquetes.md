@@ -57,10 +57,10 @@ tags:
 - "salud"
 link:
 - url: "https://www.educ.ar/recursos/157307/toma-la-voz"
-  caption: "«Tomá la voz» en educ.ar (ficha del recurso y licencia)"
+  caption: "\"Tomá la voz\" en educ.ar (ficha del recurso y licencia)"
   icon: "link"
 - url: "https://www.educ.ar/recursos/adjuntos/descarga/48385/toma-la-voz?disposition=inline"
-  caption: "«Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo» (PDF, 2021)"
+  caption: "\"Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo\" (PDF, 2021)"
   icon: "pdf"
 files: []
 references:
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA (Ministerio de Educación de la Nación, educ.ar)"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Tomá la voz» (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
+  note: "Actividad tomada de \"Tomá la voz\" (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Ministerio de Educación de la Nación"
@@ -172,17 +172,17 @@ Con lo aprendido, cada grupo arma una campaña para ayudar a decidir qué compra
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, «Tomá la voz», 2021, Capítulo 3. Propuestas de enseñanza):**
+**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, "Tomá la voz", 2021, Capítulo 3. Propuestas de enseñanza):**
 
 **Eje 3. ¿Qué ves cuando me ves?: representaciones sobre infancias, juventudes, sustancias y consumidores (Nivel Primario)**
 
-Una característica particular de la sociedad de consumo es el lugar que se le asigna a las infancias. Niñas y niños pasan a ser pensados como consumidores y las personas adultas como proveedoras de las demandas infantiles. Estas propuestas, en articulación con las actividades planteadas en el «Eje 2» de este apartado, se presentan en referencia al caso de la industria alimentaria: identificar las estrategias de marketing y comercialización que hacen a la disponibilidad de estos productos y a la interpelación de niñas y niños como potenciales compradores permanentes.
+Una característica particular de la sociedad de consumo es el lugar que se le asigna a las infancias. Niñas y niños pasan a ser pensados como consumidores y las personas adultas como proveedoras de las demandas infantiles. Estas propuestas, en articulación con las actividades planteadas en el "Eje 2" de este apartado, se presentan en referencia al caso de la industria alimentaria: identificar las estrategias de marketing y comercialización que hacen a la disponibilidad de estos productos y a la interpelación de niñas y niños como potenciales compradores permanentes.
 
 **Actividad 1. Exploradoras y exploradores de paquetes**
 
 Se invita a los chicos y a las chicas que traigan al aula diferentes envases y productos de alimentos que se puedan conseguir en los mercados locales o que consuman habitualmente en las casas: pueden ser postres lácteos, paquetes de galletitas. La idea es hacer un análisis de los paquetes y embolsados de aquellos productos que se consumen habitualmente y que son muy fáciles de conseguir en los comercios. Luego generar un espacio de debate con las siguientes preguntas que pueden funcionar como disparadoras:
 
-¿Cómo son esos envases? ¿Cuentan con personajes, dibujos? ¿Por qué creen que se presentan así? ¿Traen algún regalo o «sorpresa»? ¿A quiénes creen que atraen?
+¿Cómo son esos envases? ¿Cuentan con personajes, dibujos? ¿Por qué creen que se presentan así? ¿Traen algún regalo o "sorpresa"? ¿A quiénes creen que atraen?
 
 La propuesta es observar e identificar cómo los productos ultraprocesados tienen muchas veces recursos para ser atractivos para niñas y niños. Los personajes, los colores, la inclusión de juguetes, etiquetas, sorpresas, hacen que estén destinados específicamente a ese público. Se trata de una estrategia de las distintas empresas para poder vender en mayor cantidad los productos y mantener la fidelidad a una marca en particular. Por medio de la lectura de los envases y paquetes profundizamos en cómo la industria piensa a las niñas y los niños como potenciales consumidores y consumidoras. Uno de sus objetivos es tentarlas y tentarlos para que luego las familias compren aquello que ellas y ellos desean. Podemos indagar también en si alguna vez una persona adulta les dijo que no a la compra de estos productos u otros similares y cuál fue su reacción.
 

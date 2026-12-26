@@ -178,7 +178,7 @@ Investigá alimentos prohibidos en diferentes religiones y culturas, y su impact
 ## Cierre
 - ¿Qué alimentos están prohibidos en otras culturas?
 - ¿Cómo afecta esto a la nutrición?
-- ¿Qué compromiso adquieres para respetar las diferencias culturales?
+- ¿Qué compromiso asumís para respetar las diferencias culturales?
 
 ---
 ## Texto original completo de la actividad

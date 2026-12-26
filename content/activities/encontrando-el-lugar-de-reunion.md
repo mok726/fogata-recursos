@@ -11,7 +11,7 @@ summary: "Llegar a la reunión siguiendo rumbos con la brújula."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -77,7 +77,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -136,7 +136,7 @@ Cada seisena llega a la reunión al aire libre por un camino distinto, siguiendo
 
 ## Desarrollo
 1. Si planearon hacer la reunión de Manada al aire libre, en un parque, un campo o una plaza cercana, organicen que cada seisena llegue por un lugar diferente, acompañada por un Viejo Lobo.
-2. Dejen notas como esta: «Al salir del local, la Manada tiene que ir hacia el norte y seguir caminando hasta encontrar el primer buzón. Ahora doblá hacia el este y seguí hasta encontrar un jardín a la derecha con un álamo en el medio. De espaldas a la puerta del jardín, ¿hacia qué rumbo estás mirando? Seguí en esa dirección…», etc.
+2. Dejen notas como esta: "Al salir del local, la Manada tiene que ir hacia el norte y seguir caminando hasta encontrar el primer buzón. Ahora doblá hacia el este y seguí hasta encontrar un jardín a la derecha con un álamo en el medio. De espaldas a la puerta del jardín, ¿hacia qué rumbo estás mirando? Seguí en esa dirección…", etc.
 3. Dejen que los lobatos manejen la brújula ellos mismos.
 
 ## Cierre
@@ -145,7 +145,7 @@ Cada seisena llega a la reunión al aire libre por un camino distinto, siguiendo
 
 ## Notas para el educador
 - Usen referencias que existan hoy en el barrio (una plaza, un kiosco, un árbol grande): los buzones casi no quedan.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -154,6 +154,6 @@ Cada seisena llega a la reunión al aire libre por un camino distinto, siguiendo
 Si ha planeado celebrar su reunión de Manada al aire libre en un parque, campo o jardín cercano, haga los arreglos para que cada Seisena llegue por diferentes lugares (acompañados por el Viejo Lobo). Notas como estas pueden ser dejadas: “Al dejar el cuartel la Manada debe tomar hacia el rumbo Norte y siga caminando hasta encontrar el primer buzón de correos. Ahora doble hacia el Este y continúe hasta que encuentre un jardín a la derecha con un álamo en su centro; con la espalda hacia la puerta del jardín, a que rumbo está usted mirando? Siga en esa dirección...,etc. Deje que los Lobatos manejen la brújula ellos mismos.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 4.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 4.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

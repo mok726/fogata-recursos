@@ -11,7 +11,7 @@ summary: "Repasar lo aprendido sobre empleabilidad, medir el avance y fijar meta
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 13 — Repasemos»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 13 — Repasemos\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,8 +33,8 @@ materials:
   - "Afiches, marcadores y cinta (o pizarrón y tiza)"
   - "Un cartón de bingo por participante y las tarjetas con las definiciones"
   - "Una bolsa o caja para las tarjetas"
-  - "Cuatro afiches de «Completá el puente»"
-  - "Copias de la prueba de entrevista y de la carta «Te cuento una novedad»"
+  - "Cuatro afiches de \"Completá el puente\""
+  - "Copias de la prueba de entrevista y de la carta \"Te cuento una novedad\""
   - "Una bolsa con tarjetas de preguntas de entrevista"
   - "Dos sobres grandes"
   - "Las autoevaluaciones de la primera sesión"
@@ -157,14 +157,14 @@ A mitad del curso conviene frenar, mirar lo aprendido y medir el avance. El grup
 ## Preparación
 1. Escribí en un afiche los temas y objetivos de la sesión, y otro con los temas de las sesiones que quedan.
 2. Sacá copias de los cartones de bingo (cada uno con las mismas palabras en distinto orden: empleador, experiencia, CV, lenguaje corporal, entrevista de trabajo, empleabilidad, educación, visión, pasantía) y prepará las tarjetas con las definiciones (ver Notas para el educador) en una bolsa.
-3. Armá cuatro estaciones con su cartel de instrucciones y sus materiales: cuatro puentes chicos (dos afiches unidos cada uno, con la pregunta «¿Cómo puedo conseguir empleo?»), la prueba de entrevista y un sobre, la bolsa de preguntas de entrevista, y la carta «Te cuento una novedad» y otro sobre.
+3. Armá cuatro estaciones con su cartel de instrucciones y sus materiales: cuatro puentes chicos (dos afiches unidos cada uno, con la pregunta "¿Cómo puedo conseguir empleo?"), la prueba de entrevista y un sobre, la bolsa de preguntas de entrevista, y la carta "Te cuento una novedad" y otro sobre.
 4. Esta vez **sacá** el afiche del Puente hacia la Empleabilidad de la pared.
 5. Tené a mano las autoevaluaciones de la primera sesión.
 
 ## Desarrollo
 **Motivación: bingo de la empleabilidad (20 minutos)**
 1. Contá que hoy repasan lo que hicieron juntos. Repartí los cartones y lapiceras; en este juego compiten, así que no se pasan información.
-2. «Voy a leer una definición. Si corresponde a una palabra de tu cartón, la marcás. El primero que marca cinco seguidas, gana». Sacá las tarjetas al azar.
+2. "Voy a leer una definición. Si corresponde a una palabra de tu cartón, la marcás. El primero que marca cinco seguidas, gana". Sacá las tarjetas al azar.
 3. Repasen las palabras que salieron y dá el premio.
 
 **Información: las estaciones (20 minutos)**
@@ -177,13 +177,13 @@ A mitad del curso conviene frenar, mirar lo aprendido y medir el avance. El grup
 
 **Práctica: rondas por las estaciones (45 minutos)**
 1. Cada 10 minutos, sonás la campana, el tambor o aplaudís, y los grupos pasan a la estación siguiente. Fijate que los puentes estén tapados antes de que llegue cada grupo.
-2. Después de 40 minutos, en plenario: «¿Qué les pareció? ¿Qué estación fue más interesante? ¿Cuál fácil? ¿Cuál fue un desafío? ¿Qué es lo más importante que aprendieron hasta ahora?».
+2. Después de 40 minutos, en plenario: "¿Qué les pareció? ¿Qué estación fue más interesante? ¿Cuál fácil? ¿Cuál fue un desafío? ¿Qué es lo más importante que aprendieron hasta ahora?".
 
 **Aplicación: volvemos a la autoevaluación (35 minutos)**
-1. La carta los ayudó a ver cuánto crecieron. Devolvé las autoevaluaciones: las vuelven a responder marcando la columna del medio («a mitad del curso»). Hasta 10 minutos.
-2. En plenario: «¿Qué cambió desde el comienzo? ¿Qué casillas pueden marcar ahora? ¿En qué área aprendieron más? ¿En cuál quieren mejorar?».
+1. La carta los ayudó a ver cuánto crecieron. Devolvé las autoevaluaciones: las vuelven a responder marcando la columna del medio ("a mitad del curso"). Hasta 10 minutos.
+2. En plenario: "¿Qué cambió desde el comienzo? ¿Qué casillas pueden marcar ahora? ¿En qué área aprendieron más? ¿En cuál quieren mejorar?".
 3. Deciles cuánto te impresiona su avance y repasá los temas que faltan.
-4. «Si tuvieran que elegir dos metas para el resto del curso, ¿cuáles serían?». Las escriben en el dorso de la autoevaluación y en su Plan de acción. Algunos las comparten. Recogé las autoevaluaciones.
+4. "Si tuvieran que elegir dos metas para el resto del curso, ¿cuáles serían?". Las escriben en el dorso de la autoevaluación y en su Plan de acción. Algunos las comparten. Recogé las autoevaluaciones.
 
 ## Cierre
 1. Felicitá al grupo por todo lo logrado.
@@ -191,12 +191,12 @@ A mitad del curso conviene frenar, mirar lo aprendido y medir el avance. El grup
 3. Pedí que anoten unas líneas en su Plan de acción y cerrá.
 
 ## Notas para el educador
-- **Definiciones del bingo (adaptalas a las palabras que usaste en tu curso):** una presentación escrita de tu educación, experiencia y capacidades para un empleo (CV). Comunicarse sin palabras (lenguaje corporal). Trabajar sin sueldo para ganar experiencia (pasantía, voluntariado, práctica por observación). Tener las destrezas y habilidades para conseguir y mantener un trabajo (empleabilidad). Una reunión con un posible empleador en la que presentás tus destrezas y capacidades para conseguir el empleo (entrevista de trabajo). Una imagen del futuro que te gustaría tener (visión). Ya trabajaste en un empleo parecido, así que tenés… (experiencia). Alguien que te puede dar trabajo (empleador). La sección de «escuela» de tu CV (educación).
-- **Prueba de lo que sí y lo que no:** «Marcos va a una entrevista en una empresa del barrio y está tan nervioso que no se acuerda qué hacer. Ayudalo: marcá con una X lo que no corresponde en una entrevista». Pedir usar el teléfono del entrevistador. Saludar dando la mano. Llevar comida y café a la entrevista. Llevar una copia de los certificados. Preparar preguntas antes de llegar. Preguntar cuánto se paga. Atender el celular durante la entrevista. Dar como referencias a amigos y familiares. Llevar una copia limpia del CV. Agradecer al final. Gastar todos los ahorros en ropa nueva. Llegar tarde. Apagar el celular antes de llegar. Decir «no sé» cuando no sabés la respuesta. Hacer preguntas sobre el trabajo.
-- **Carta «Te cuento una novedad»:** «Querido/a…: hace mucho que no hablamos. Estuve muy ocupado y tengo una buena noticia: estoy haciendo un curso sobre el mundo del trabajo. ¡Es buenísimo! Se trata de… (para qué sirve). Lo quise hacer porque… Con mis compañeros aprendimos sobre…, … y… (tres cosas). Una de las mejores cosas que aprendí es… Al principio del curso estaba… pero ahora me siento… (cómo te sentís con el curso y tu desarrollo). Bueno, ¡tengo más trabajo por hacer! Hablamos pronto. (Firma)».
+- **Definiciones del bingo (adaptalas a las palabras que usaste en tu curso):** una presentación escrita de tu educación, experiencia y capacidades para un empleo (CV). Comunicarse sin palabras (lenguaje corporal). Trabajar sin sueldo para ganar experiencia (pasantía, voluntariado, práctica por observación). Tener las destrezas y habilidades para conseguir y mantener un trabajo (empleabilidad). Una reunión con un posible empleador en la que presentás tus destrezas y capacidades para conseguir el empleo (entrevista de trabajo). Una imagen del futuro que te gustaría tener (visión). Ya trabajaste en un empleo parecido, así que tenés… (experiencia). Alguien que te puede dar trabajo (empleador). La sección de "escuela" de tu CV (educación).
+- **Prueba de lo que sí y lo que no:** "Marcos va a una entrevista en una empresa del barrio y está tan nervioso que no se acuerda qué hacer. Ayudalo: marcá con una X lo que no corresponde en una entrevista". Pedir usar el teléfono del entrevistador. Saludar dando la mano. Llevar comida y café a la entrevista. Llevar una copia de los certificados. Preparar preguntas antes de llegar. Preguntar cuánto se paga. Atender el celular durante la entrevista. Dar como referencias a amigos y familiares. Llevar una copia limpia del CV. Agradecer al final. Gastar todos los ahorros en ropa nueva. Llegar tarde. Apagar el celular antes de llegar. Decir "no sé" cuando no sabés la respuesta. Hacer preguntas sobre el trabajo.
+- **Carta "Te cuento una novedad":** "Querido/a…: hace mucho que no hablamos. Estuve muy ocupado y tengo una buena noticia: estoy haciendo un curso sobre el mundo del trabajo. ¡Es buenísimo! Se trata de… (para qué sirve). Lo quise hacer porque… Con mis compañeros aprendimos sobre…, … y… (tres cosas). Una de las mejores cosas que aprendí es… Al principio del curso estaba… pero ahora me siento… (cómo te sentís con el curso y tu desarrollo). Bueno, ¡tengo más trabajo por hacer! Hablamos pronto. (Firma)".
 - **Preguntas para la bolsa:** contame sobre vos y tu experiencia; ¿qué destrezas y habilidades aportarías?; ¿cuáles son tus metas a largo plazo?; ¿por qué querés trabajar acá?; ¿cuál es tu mayor fortaleza?; ¿cuál es tu mayor debilidad o en qué querés mejorar?; contame algún rol de liderazgo que hayas tenido; ¿por qué deberíamos contratarte?
 - Si no hiciste todo el curso, armá el repaso solo con las sesiones que diste.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

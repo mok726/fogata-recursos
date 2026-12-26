@@ -3,7 +3,7 @@ title: "¡La IA Nos Tiene Rodeados!"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-ia-nos-tiene-rodeados/"
-description: "Juego de «guiá al robot» en parejas: con los ojos cerrados y siguiendo toques en la espalda, cada robot busca las tres hojas que explican una herramienta de inteligencia artificial que usamos todos los días."
+description: "Juego de \"guiá al robot\" en parejas: con los ojos cerrados y siguiendo toques en la espalda, cada robot busca las tres hojas que explican una herramienta de inteligencia artificial que usamos todos los días."
 summary: "Descubrir jugando dónde aparece la IA en la vida cotidiana."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -57,7 +57,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -73,7 +73,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -120,7 +120,7 @@ rama_rovers:
 # ¡La IA Nos Tiene Rodeados!
 
 ## Resumen
-La inteligencia artificial (IA) no son sólo robots o películas de ciencia ficción: ya está detrás de muchas cosas que usamos todos los días. En este juego, una persona hace de «robot» con los ojos cerrados y su pareja la guía sin hablar, sólo con toques, para encontrar las hojas que explican una herramienta de IA. Es la primera actividad del paquete #AINeedsHer de la AMGS.
+La inteligencia artificial (IA) no son sólo robots o películas de ciencia ficción: ya está detrás de muchas cosas que usamos todos los días. En este juego, una persona hace de "robot" con los ojos cerrados y su pareja la guía sin hablar, sólo con toques, para encontrar las hojas que explican una herramienta de IA. Es la primera actividad del paquete #AINeedsHer de la AMGS.
 
 ## Objetivos
 - Reconocer que la IA ya forma parte de muchas herramientas cotidianas.
@@ -128,8 +128,8 @@ La inteligencia artificial (IA) no son sólo robots o películas de ciencia ficc
 
 ## Preparación
 - De la tabla de abajo, elegí suficientes herramientas para que cada pareja tenga al menos una (si hay más parejas que herramientas, repetí).
-- Para cada herramienta elegida, escribí cuatro hojas: «Herramienta cotidiana», «Característica de IA», «Qué hace» y «Ejemplo». Por ejemplo: *Spotify* / *recomendaciones de música* / *sugiere música según lo que escuchás* / *si escuchás mucho pop, empiezan a aparecer canciones parecidas*.
-- Repartí las hojas de «Característica», «Qué hace» y «Ejemplo» por todo el salón. Sacá todo lo que pueda hacer tropezar.
+- Para cada herramienta elegida, escribí cuatro hojas: "Herramienta cotidiana", "Característica de IA", "Qué hace" y "Ejemplo". Por ejemplo: *Spotify* / *recomendaciones de música* / *sugiere música según lo que escuchás* / *si escuchás mucho pop, empiezan a aparecer canciones parecidas*.
+- Repartí las hojas de "Característica", "Qué hace" y "Ejemplo" por todo el salón. Sacá todo lo que pueda hacer tropezar.
 
 **Tabla de herramientas**
 | Herramienta | Característica de IA | Qué hace | Ejemplo |
@@ -145,17 +145,17 @@ La inteligencia artificial (IA) no son sólo robots o películas de ciencia ficc
 | TikTok | Recomendaciones de videos | Sugiere videos según lo que mirás | Mirás videos graciosos y te aparecen más |
 | Amazon o Mercado Libre | Sugerencias de productos | Sugiere cosas que te podrían interesar | Buscás una mochila y te sugiere bolsos parecidos |
 | YouTube | Recomendaciones de videos | Sugiere videos que podrías querer ver | Mirás videos de cocina y te recomienda más |
-| Buscador de Google | Predicción de búsqueda | Adivina lo que estás buscando | Escribís «cómo hacer p…» y te sugiere «cómo hacer pizza» |
+| Buscador de Google | Predicción de búsqueda | Adivina lo que estás buscando | Escribís "cómo hacer p…" y te sugiere "cómo hacer pizza" |
 
 ## Desarrollo
-1. Preguntá: «¿Dónde creen que aparece la IA en su vida de todos los días?». Juntá algunas respuestas rápidas sin adelantar mucho.
+1. Preguntá: "¿Dónde creen que aparece la IA en su vida de todos los días?". Juntá algunas respuestas rápidas sin adelantar mucho.
 2. Armá parejas y dale a cada una el nombre de una herramienta.
-3. Explicá el juego **«Guiá al robot»**: en cada pareja, uno cierra los ojos y es el robot; el otro es su guía y sólo se comunica con toques, sin hablar:
+3. Explicá el juego **"Guiá al robot"**: en cada pareja, uno cierra los ojos y es el robot; el otro es su guía y sólo se comunica con toques, sin hablar:
    - un toque en el centro de la espalda: avanzar;
    - un toque en el hombro derecho: girar a la derecha;
    - un toque en el hombro izquierdo: girar a la izquierda;
-   - dos toques rápidos en los dos hombros: «¡alto, acá hay una hoja!».
-4. El robot ya sabe cuál es su herramienta. La guía tiene que llevarlo por el salón hasta encontrar las tres hojas que le corresponden («Característica», «Qué hace» y «Ejemplo»). Cuando llega a una, el robot la levanta y sigue.
+   - dos toques rápidos en los dos hombros: "¡alto, acá hay una hoja!".
+4. El robot ya sabe cuál es su herramienta. La guía tiene que llevarlo por el salón hasta encontrar las tres hojas que le corresponden ("Característica", "Qué hace" y "Ejemplo"). Cuando llega a una, el robot la levanta y sigue.
 5. Antes de empezar, chequeá que todos estén cómodos con que les toquen la espalda y los hombros. Las parejas que prefieran no hacerlo pueden dar golpecitos en el piso cerca de los pies del robot.
 6. ¡A jugar! Gana la primera pareja que junte sus tres hojas. Si preferís que no sea carrera, dejá que todas terminen y comparen.
 
@@ -166,10 +166,10 @@ La inteligencia artificial (IA) no son sólo robots o películas de ciencia ficc
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - No importa cuántas respuestas acierten: lo valioso es sorprenderse de todos los lugares donde aparece la IA.
 - Si el espacio es chico, poné las hojas sobre mesas y que los robots estiren el brazo para alcanzarlas en vez de caminar.
-- Con los más grandes, después del juego pregunten qué información usa cada herramienta para decidir. Por ejemplo: «¿Cómo decide Instagram qué mostrarte?».
+- Con los más grandes, después del juego pregunten qué información usa cada herramienta para decidir. Por ejemplo: "¿Cómo decide Instagram qué mostrarte?".
 - Con los más chicos, usá menos herramientas y acortá la distancia entre hojas.
 
 ## Seguridad
@@ -180,9 +180,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 1: ¡La IA nos tiene rodeadas!».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 1: ¡La IA nos tiene rodeadas!".

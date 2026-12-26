@@ -5,8 +5,8 @@ duration: "2 h 30 min"
 duration_detail: "2 horas y media (116 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-en-el-mundo-a-cada-rato/"
-description: "Cine-debate con «En el mundo a cada rato» (2004), cinco historias de chicos y chicas de India, Guinea Ecuatorial, Argentina, Perú y Senegal sobre las prioridades de UNICEF y los derechos de la infancia."
-summary: "Ver «En el mundo a cada rato» y charlar sobre los derechos de la infancia."
+description: "Cine-debate con \"En el mundo a cada rato\" (2004), cinco historias de chicos y chicas de India, Guinea Ecuatorial, Argentina, Perú y Senegal sobre las prioridades de UNICEF y los derechos de la infancia."
+summary: "Ver \"En el mundo a cada rato\" y charlar sobre los derechos de la infancia."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «En el mundo a cada rato» (cada Grupo la consigue por su cuenta)
+  - "La película \"En el mundo a cada rato\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Hojas y lapiceras
   - Un planisferio (opcional)
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -152,7 +152,7 @@ Cinco directores (Patricia Ferreira, Pere Joan Ventura, Chus Gutiérrez, Javier 
 
 Sirve para conocer las duras condiciones de vida de chicos de otros países, entender sus dificultades diarias, valorar lo que sienten y hacen los personajes, reconocer los prejuicios racistas y pensar críticamente sobre el problema.
 
-> **Película:** «En el mundo a cada rato» (España, 2004, 116 min). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
+> **Película:** "En el mundo a cada rato" (España, 2004, 116 min). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
 ## Las cinco historias
 - **El secreto mejor guardado** (India): Ravi es un chico huérfano que vive con su abuela. Sueña con comprarse un traje para ir al baile de la escuela con su mejor amiga, Krishnaveni. Para eso tiene que trabajar, y caminar lejos hasta una escuela donde lo aceptan.
@@ -172,7 +172,7 @@ Sirve para conocer las duras condiciones de vida de chicos de otros países, ent
 - ¿Se parece la imagen de estos países que da la película a la que muestran los noticieros?
 - ¿Qué derechos tenemos protegidos nosotros que ellos no?
 - ¿Cómo podemos estar atentos a cualquier forma de intolerancia y de discriminación?
-- «Las siete alcantarillas» transcurre en Argentina: ¿conocen realidades parecidas cerca de ustedes?
+- "Las siete alcantarillas" transcurre en Argentina: ¿conocen realidades parecidas cerca de ustedes?
 
 > **Nota para el educador:** la película dura casi dos horas. Si se hace larga, pueden ver dos o tres historias y dejar el resto para otra reunión.
 

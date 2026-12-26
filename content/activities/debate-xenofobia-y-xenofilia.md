@@ -8,9 +8,9 @@ summary: "Debate en cuatro grupos sobre xenofobia y xenofilia, con jurado migran
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Creando un ambiente de reflexión»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Creando un ambiente de reflexión\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -133,26 +133,26 @@ Para plantear, exponer y conocer distintas posturas sobre la **xenofobia** (odio
 ## Desarrollo
 1. Dividan al grupo en dos: a uno le toca la xenofobia y al otro la xenofilia. Cada uno se divide otra vez en dos: a favor y en contra.
 2. Cada integrante dice dos argumentos (tres si el grupo tiene menos de tres integrantes). Cada grupo tiene que incluir al menos un argumento de cada país de origen presente.
-3. Después de los argumentos, ronda de preguntas: por ejemplo, el grupo «a favor de la xenofobia» le pregunta al grupo «en contra» cuando termina de exponer.
+3. Después de los argumentos, ronda de preguntas: por ejemplo, el grupo "a favor de la xenofobia" le pregunta al grupo "en contra" cuando termina de exponer.
 4. Tres jurados (guías o scouts migrantes) siguen el debate.
 
 ## Cierre
 Los jurados eligen a los dos ganadores (con un premio que la Comunidad organizó antes) y explican por qué ganaron. Después, ya sin roles, una ronda: ¿qué argumentos les costó defender?, ¿qué aprendieron?
 
 ## Notas para el educador
-- Defender «a favor de la xenofobia» es un ejercicio para entender de dónde vienen esos discursos y poder refutarlos, no para validarlos. Explicalo antes y cuidá que nadie se sienta atacado, sobre todo los participantes migrantes. Si lo ves riesgoso para tu grupo, debatan solo «xenofobia: causas y consecuencias».
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Xenofobia y xenofilia», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Defender "a favor de la xenofobia" es un ejercicio para entender de dónde vienen esos discursos y poder refutarlos, no para validarlos. Explicalo antes y cuidá que nadie se sienta atacado, sobre todo los participantes migrantes. Si lo ves riesgoso para tu grupo, debatan solo "xenofobia: causas y consecuencias".
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Xenofobia y xenofilia", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Creando un ambiente de reflexión». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Creando un ambiente de reflexión". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Creando un ambiente de reflexión» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Creando un ambiente de reflexión" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 CREANDO UN AMBIENTE h DE REFLEXIÓN
 

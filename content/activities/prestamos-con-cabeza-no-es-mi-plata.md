@@ -11,7 +11,7 @@ summary: "Saber cuándo conviene un préstamo, cuánto cuesta y cómo planear su
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #10: Wise Use of Loans—It Is Not My Money!»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #10: Wise Use of Loans—It Is Not My Money!\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -31,7 +31,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Afiches y marcadores"
-  - "Los afiches «Preguntas antes de pedir un préstamo», «¿Ahorrar o pedir prestado?» y «Definiciones»"
+  - "Los afiches \"Preguntas antes de pedir un préstamo\", \"¿Ahorrar o pedir prestado?\" y \"Definiciones\""
   - "Hojas y lapiceras"
 tools: []
 responsible:
@@ -149,73 +149,73 @@ La sesión da la oportunidad de analizar las situaciones en que hace falta un pr
 - Distinguir entre un préstamo y un ahorro.
 
 ## Preparación
-- Conviene haber hecho antes «Ahorrar: ¡Pagate a Vos Primero!». Releé «El Tiempo Es Plata», sobre todo lo del interés y por qué a veces se busca plata de afuera en vez de ahorrar.
-- Fijate qué palabras se usan en el lugar: hay quien dice «crédito» y quien dice «préstamo». En algunos lados son lo mismo; en otros, «préstamo» incluye también lo informal (entre personas o con grupos), y «crédito» es lo formal con una entidad financiera. Usá las que correspondan.
-- Prepará los afiches **«Preguntas antes de pedir un préstamo»**, **«¿Ahorrar o pedir prestado?»** y **«Definiciones»** (textos abajo).
+- Conviene haber hecho antes "Ahorrar: ¡Pagate a Vos Primero!". Releé "El Tiempo Es Plata", sobre todo lo del interés y por qué a veces se busca plata de afuera en vez de ahorrar.
+- Fijate qué palabras se usan en el lugar: hay quien dice "crédito" y quien dice "préstamo". En algunos lados son lo mismo; en otros, "préstamo" incluye también lo informal (entre personas o con grupos), y "crédito" es lo formal con una entidad financiera. Usá las que correspondan.
+- Prepará los afiches **"Preguntas antes de pedir un préstamo"**, **"¿Ahorrar o pedir prestado?"** y **"Definiciones"** (textos abajo).
 
 ## Desarrollo
 **Motivación: ¿qué es un préstamo y por qué la gente pide prestado? (20 minutos)**
-1. Decí: «La vez pasada hablamos del ahorro, la plata que separás. Hoy vamos a hablar del **préstamo**: la plata que te presta una persona o una institución, con la obligación de devolverla».
-2. «Si alguna vez pidieron plata prestada, párense. Si alguna vez le prestaron plata a un amigo o a alguien de la familia, levanten la mano». (Asegurate de que todos puedan hacerlo; si no, cambiá la actividad. Tené en cuenta a las personas con discapacidad).
-3. Armá grupos de cuatro, con al menos uno que se haya parado o haya levantado la mano en cada grupo: «¿Pueden escribir tres razones por las que un joven como ustedes podría pedir un préstamo?».
+1. Decí: "La vez pasada hablamos del ahorro, la plata que separás. Hoy vamos a hablar del **préstamo**: la plata que te presta una persona o una institución, con la obligación de devolverla".
+2. "Si alguna vez pidieron plata prestada, párense. Si alguna vez le prestaron plata a un amigo o a alguien de la familia, levanten la mano". (Asegurate de que todos puedan hacerlo; si no, cambiá la actividad. Tené en cuenta a las personas con discapacidad).
+3. Armá grupos de cuatro, con al menos uno que se haya parado o haya levantado la mano en cada grupo: "¿Pueden escribir tres razones por las que un joven como ustedes podría pedir un préstamo?".
 4. Cada grupo presenta. Anotá las razones y preguntá si las pueden agrupar en categorías (podés dar un ejemplo: emergencias, gastos de todos los días, invertir en un emprendimiento).
-5. Resumí: «Los jóvenes piden prestado por distintas razones, pero hay tres grandes categorías: 1) para emergencias; 2) para cubrir gastos de todos los días; y 3) para invertir en una oportunidad que va a dar frutos más adelante (un emprendimiento, el estudio, etc.). Vamos a ver lo bueno y lo malo de un préstamo y cómo devolverlo».
+5. Resumí: "Los jóvenes piden prestado por distintas razones, pero hay tres grandes categorías: 1) para emergencias; 2) para cubrir gastos de todos los días; y 3) para invertir en una oportunidad que va a dar frutos más adelante (un emprendimiento, el estudio, etc.). Vamos a ver lo bueno y lo malo de un préstamo y cómo devolverlo".
 
 **Información (60 minutos)**
 
 *A. Lo bueno y las limitaciones de un préstamo*
-1. «¿Qué se les viene a la cabeza cuando escuchan la palabra préstamo?». Anotá las respuestas.
-2. Resumí: «Un préstamo es una **deuda**: una cantidad que le debés a una persona o a una organización por plata que te prestó, con la obligación de devolverla en ciertas condiciones o plazos acordados».
-3. «¿Cuáles son algunas de las condiciones para pedir plata prestada en este lugar?». Recordá lo del interés de «El Tiempo Es Plata».
+1. "¿Qué se les viene a la cabeza cuando escuchan la palabra préstamo?". Anotá las respuestas.
+2. Resumí: "Un préstamo es una **deuda**: una cantidad que le debés a una persona o a una organización por plata que te prestó, con la obligación de devolverla en ciertas condiciones o plazos acordados".
+3. "¿Cuáles son algunas de las condiciones para pedir plata prestada en este lugar?". Recordá lo del interés de "El Tiempo Es Plata".
 4. Armá grupos según las categorías (emergencia, gastos de todos los días, invertir en estudio o en un emprendimiento). Cada grupo busca tres ejemplos concretos. Recorré los grupos y pasá lo que hacen a un afiche: **Categoría | Ejemplos 1, 2, 3**.
 5. Cuando todos los grupos tienen ejemplos y todos los conocen, dale a cada grupo una categoría distinta de la que trabajó. Que escriban en un afiche lo bueno y lo malo, si lo hay, de pedir prestado para esa categoría.
-6. «Con los ejemplos, completen este afiche. Escriban claro, porque vamos a hacer una feria donde van a presentar sus ideas»: **¿Qué cosas buenas pasan cuando pedís plata prestada para [categoría]? | ¿Qué cosas que no te gustan pueden pasar cuando pedís plata prestada para [categoría]?**
-7. **La feria:** cuando todos terminaron, uno de cada grupo se queda junto a su afiche y los demás visitan los otros puestos. El que se queda explica y responde preguntas. Vos «inaugurás» la feria «cortando la cinta» y recorrés los puestos con todos.
-8. Resumí lo que viste: «Pedir prestado tiene ventajas y limitaciones. Algunas limitaciones: a) devolver más de lo que te prestaron; lo que pagás de más se llama **interés**; b) dar una **garantía**: algo de valor que quien pide prestado le da o le promete a quien presta por si no devuelve el préstamo».
-9. «Hablemos del interés. ¿Quién escuchó antes esta palabra?». (Recordá que la usaron en «El Tiempo Es Plata»).
-10. «Quien presta cobra por el uso de su plata. El interés es lo que pagás de más sobre la plata que te prestaron, y se calcula como un porcentaje de lo prestado».
-11. «Digamos que te prestan $100 a una tasa de interés del 2 % por mes y tenés que devolverlo a fin de mes. A fin de mes vas a devolver $102». En el afiche de definiciones: **capital** (lo que te prestaron) = $100; tasa de interés = 2 % por mes; interés total = 100 × 2/100 = $2; total a pagar a fin de mes = 100 + 2 = $102; **plazo** del préstamo = un mes.
+6. "Con los ejemplos, completen este afiche. Escriban claro, porque vamos a hacer una feria donde van a presentar sus ideas": **¿Qué cosas buenas pasan cuando pedís plata prestada para [categoría]? | ¿Qué cosas que no te gustan pueden pasar cuando pedís plata prestada para [categoría]?**
+7. **La feria:** cuando todos terminaron, uno de cada grupo se queda junto a su afiche y los demás visitan los otros puestos. El que se queda explica y responde preguntas. Vos "inaugurás" la feria "cortando la cinta" y recorrés los puestos con todos.
+8. Resumí lo que viste: "Pedir prestado tiene ventajas y limitaciones. Algunas limitaciones: a) devolver más de lo que te prestaron; lo que pagás de más se llama **interés**; b) dar una **garantía**: algo de valor que quien pide prestado le da o le promete a quien presta por si no devuelve el préstamo".
+9. "Hablemos del interés. ¿Quién escuchó antes esta palabra?". (Recordá que la usaron en "El Tiempo Es Plata").
+10. "Quien presta cobra por el uso de su plata. El interés es lo que pagás de más sobre la plata que te prestaron, y se calcula como un porcentaje de lo prestado".
+11. "Digamos que te prestan $100 a una tasa de interés del 2 % por mes y tenés que devolverlo a fin de mes. A fin de mes vas a devolver $102". En el afiche de definiciones: **capital** (lo que te prestaron) = $100; tasa de interés = 2 % por mes; interés total = 100 × 2/100 = $2; total a pagar a fin de mes = 100 + 2 = $102; **plazo** del préstamo = un mes.
 
 *B. ¿Ahorrar o pedir prestado?*
 1. Los grupos vuelven a sus razones para pedir prestado y eligen un ejemplo de cada una:
    a. Discuten si para cada ejemplo conviene ahorrar o pedir prestado.
    b. Completan el cuadro con una razón para cada ejemplo: **Razón para pedir prestado | Ejemplo | ¿Pedir prestado o ahorrar? | ¿Por qué?** (Emergencia / Gastos de todos los días / Invertir en un emprendimiento).
 2. Recorré los grupos para aclarar.
-3. Cuando terminan: cada grupo da un ejemplo (el siguiente, uno distinto). Preguntá: «¿Quién pensó en necesidades y deseos para decidir sobre los "gastos de todos los días"? ¡Felicitaciones a ese grupo!».
-4. Cerrá: «En "¿Lo Necesito o lo Quiero?" vimos que conviene darles más importancia a las necesidades que a los deseos. Como pedir prestado siempre te va a terminar costando más plata, para decidir sobre los gastos de todos los días es importante separar necesidades de deseos. **No conviene pedir prestado para los deseos.** Si ahorrás para tus deseos en vez de pedir prestado, no pagás de más por ellos».
+3. Cuando terminan: cada grupo da un ejemplo (el siguiente, uno distinto). Preguntá: "¿Quién pensó en necesidades y deseos para decidir sobre los 'gastos de todos los días'? ¡Felicitaciones a ese grupo!".
+4. Cerrá: "En '¿Lo Necesito o lo Quiero?' vimos que conviene darles más importancia a las necesidades que a los deseos. Como pedir prestado siempre te va a terminar costando más plata, para decidir sobre los gastos de todos los días es importante separar necesidades de deseos. **No conviene pedir prestado para los deseos.** Si ahorrás para tus deseos en vez de pedir prestado, no pagás de más por ellos".
 
 *C. ¡Hora de devolver!*
-1. «Pedir un préstamo a veces es una opción entre otras. Pero **devolverlo es una necesidad** de la que no te podés escapar ni postergar sin consecuencias. Como con cualquier necesidad, la devolución se maneja mejor si estás preparado; en este caso, necesitás un plan».
-2. En grupos de cuatro: «Piensen en algún joven del barrio que pidió plata prestada a un amigo o a una organización. ¿Qué acuerdos hacen los jóvenes para devolver lo que les prestan sus amigos? Piensen en cuánto terminan devolviendo y qué pasa si no pagan».
+1. "Pedir un préstamo a veces es una opción entre otras. Pero **devolverlo es una necesidad** de la que no te podés escapar ni postergar sin consecuencias. Como con cualquier necesidad, la devolución se maneja mejor si estás preparado; en este caso, necesitás un plan".
+2. En grupos de cuatro: "Piensen en algún joven del barrio que pidió plata prestada a un amigo o a una organización. ¿Qué acuerdos hacen los jóvenes para devolver lo que les prestan sus amigos? Piensen en cuánto terminan devolviendo y qué pasa si no pagan".
 3. Cada grupo presenta su caso.
-4. A partir de lo que digan, leé el afiche: «Cuando pedís un préstamo, es importante charlar estas preguntas con la persona o la institución que te presta:
+4. A partir de lo que digan, leé el afiche: "Cuando pedís un préstamo, es importante charlar estas preguntas con la persona o la institución que te presta:
    1. ¿Cuánto necesito pedir? (Solo lo justo, no todo lo que quisieras).
    2. ¿Cuánto voy a pagar? ¿Lo mismo, o más por el interés?
    3. Si es más de lo que me prestaron, ¿cuánto más?
    4. ¿Para cuándo tengo que terminar de devolverlo?
-   5. ¿Puedo pagar de a poco, en fechas fijas (por día, semana o mes)? ¿De cuánto va a ser cada cuota, con capital e interés? (Conviene acordar el monto y el plazo y no esperar a devolver todo de golpe. Pagá de a poco y con regularidad, y poné la cuota como un gasto obligatorio en tu presupuesto)».
-5. «Estas cinco preguntas son tu **plan de devolución**: el calendario y los montos que acordaste para devolver la plata que te prestaron».
-6. «A veces las personas o las entidades de crédito te piden que dejes algo de valor como respaldo, como una bici o un terreno, antes de prestarte. Eso se llama **garantía**. Si no devolvés, se quedan con la garantía». (Acá podés hacer un recreo de 10 minutos).
+   5. ¿Puedo pagar de a poco, en fechas fijas (por día, semana o mes)? ¿De cuánto va a ser cada cuota, con capital e interés? (Conviene acordar el monto y el plazo y no esperar a devolver todo de golpe. Pagá de a poco y con regularidad, y poné la cuota como un gasto obligatorio en tu presupuesto)".
+5. "Estas cinco preguntas son tu **plan de devolución**: el calendario y los montos que acordaste para devolver la plata que te prestaron".
+6. "A veces las personas o las entidades de crédito te piden que dejes algo de valor como respaldo, como una bici o un terreno, antes de prestarte. Eso se llama **garantía**. Si no devolvés, se quedan con la garantía". (Acá podés hacer un recreo de 10 minutos).
 
 **Práctica: ¿ahorrar o pedir prestado? (30 minutos)**
-1. En grupos de cuatro: «Un amigo se quiere comprar un jean nuevo que cuesta $12. Es un modelo nuevo del que hablan todos los chicos del barrio. No tiene la plata ahora, pero puede pedirla prestada o ahorrar para comprarlo más adelante».
-2. «**Pedir prestado:** si pide prestado, se compra el jean ahora y va a la fiesta del barrio este fin de semana. Pero va a tener que devolver $18 en nueve meses, pagando $2 por mes. ¿Cuál es el capital y cuánto es el interés?».
-3. «**Ahorrar:** haciendo algunos sacrificios, puede ahorrar $3 por mes y comprarse el jean a $12 en cuatro meses».
-4. «¿Qué le aconsejan: ahorrar o pedir prestado, y por qué? Usen las cinco preguntas para decidir».
+1. En grupos de cuatro: "Un amigo se quiere comprar un jean nuevo que cuesta $12. Es un modelo nuevo del que hablan todos los chicos del barrio. No tiene la plata ahora, pero puede pedirla prestada o ahorrar para comprarlo más adelante".
+2. "**Pedir prestado:** si pide prestado, se compra el jean ahora y va a la fiesta del barrio este fin de semana. Pero va a tener que devolver $18 en nueve meses, pagando $2 por mes. ¿Cuál es el capital y cuánto es el interés?".
+3. "**Ahorrar:** haciendo algunos sacrificios, puede ahorrar $3 por mes y comprarse el jean a $12 en cuatro meses".
+4. "¿Qué le aconsejan: ahorrar o pedir prestado, y por qué? Usen las cinco preguntas para decidir".
 5. Cada grupo presenta su decisión y las consecuencias.
    - *Notas:* no hay respuesta correcta o incorrecta; lo importante es comparar el plan de préstamo con el de ahorro y ver las consecuencias de cada uno. Al cerrar, recordá la diferencia entre necesidades y deseos (el jean es un deseo). **Préstamo:** paga $6 de interés, la mitad de lo que cuesta un jean nuevo, y queda atado a pagarle a otro $2 por mes durante nueve meses; pero tiene el jean antes. **Ahorro:** sacrifica otros deseos para ahorrar para este; separa plata que también le puede servir en una emergencia; paga el precio real sin recargos ni interés; pero tiene el jean más tarde.
-6. Resumí lo bueno y lo malo de cada opción y concluí: «Cada decisión de plata tiene consecuencias. Cuando quieras pedir un préstamo, hacete las cinco preguntas y comparalo también con tus otras necesidades. Acordate de que devolver un préstamo es una necesidad, algo que tenés que hacer todos los meses o semanas. Es mejor pedir prestado para una necesidad o para algo que te va a dar ingresos que para un deseo».
+6. Resumí lo bueno y lo malo de cada opción y concluí: "Cada decisión de plata tiene consecuencias. Cuando quieras pedir un préstamo, hacete las cinco preguntas y comparalo también con tus otras necesidades. Acordate de que devolver un préstamo es una necesidad, algo que tenés que hacer todos los meses o semanas. Es mejor pedir prestado para una necesidad o para algo que te va a dar ingresos que para un deseo".
 
 **Aplicación: cómo funciona un préstamo (25 minutos)**
-1. «Describan una situación en que ustedes, un amigo o alguien de la familia pidió plata prestada. Usen las cinco preguntas para describirla».
-2. «Mirando para atrás, ¿podrían haber ahorrado para esa compra en vez de pedir prestado? ¿Cuánto tendrían que haber ahorrado por semana o por mes, y durante cuánto tiempo?».
+1. "Describan una situación en que ustedes, un amigo o alguien de la familia pidió plata prestada. Usen las cinco preguntas para describirla".
+2. "Mirando para atrás, ¿podrían haber ahorrado para esa compra en vez de pedir prestado? ¿Cuánto tendrían que haber ahorrado por semana o por mes, y durante cuánto tiempo?".
 3. Algunos voluntarios comparten.
-4. Resumí: «**Un préstamo no es tu plata.** Es plata que te prestaron con la obligación de devolverla. A veces devolvés más de lo que te prestaron por el interés. Por eso tenés que comparar lo bueno y lo malo de un préstamo con otras opciones, como ahorrar para cubrir tus gastos o para invertir. Cuando pidas un préstamo, pensá cuánto vas a pagar en total, con lo que pagás de más, y cuánto vas a tardar en devolverlo».
+4. Resumí: "**Un préstamo no es tu plata.** Es plata que te prestaron con la obligación de devolverla. A veces devolvés más de lo que te prestaron por el interés. Por eso tenés que comparar lo bueno y lo malo de un préstamo con otras opciones, como ahorrar para cubrir tus gastos o para invertir. Cuando pidas un préstamo, pensá cuánto vas a pagar en total, con lo que pagás de más, y cuánto vas a tardar en devolverlo".
 
 ## Cierre
 - **Desafiarse** (15 minutos): de a dos, cada uno prepara dos preguntas (con sus respuestas) para hacerle al otro. Se turnan, de a una pregunta. Gana el que responde bien más preguntas (pueden ganar los dos). Dales tiempo para pensar las preguntas. Algunas posibles: ¿Qué es un préstamo? ¿Qué es el interés? ¿Por qué quien presta cobra interés? ¿Qué desventajas tienen los préstamos? Nombrá dos razones por las que los jóvenes del barrio piden préstamos. Nombrá tres preguntas que hay que hacerse antes de pedir un préstamo. Recorré las parejas para ayudar o hacer de árbitro.
 - Al final, los ganadores se paran y el grupo los felicita.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

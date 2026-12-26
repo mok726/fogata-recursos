@@ -8,7 +8,7 @@ summary: "Un comité del Nobel de la Paz para conocer a mujeres que construyeron
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Women Peacebuilders»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Women Peacebuilders\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -25,7 +25,7 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "Tarjetas «Mujeres que inspiran», una por persona (descarga del original o hechas por el grupo)"
+  - "Tarjetas \"Mujeres que inspiran\", una por persona (descarga del original o hechas por el grupo)"
 tools: []
 responsible:
   - Docente o Scouter
@@ -60,7 +60,7 @@ link:
     caption: "Día Mundial del Pensamiento (World Thinking Day) en el sitio de la AMGS / WAGGGS, con los paquetes de actividades de cada año (en inglés)"
     icon: "link"
   - url: "https://bit.ly/3hdu5YH"
-    caption: "Tarjetas «Inspiring Women» de la AMGS (enlace del original, en inglés)"
+    caption: "Tarjetas \"Inspiring Women\" de la AMGS (enlace del original, en inglés)"
     icon: "pdf"
   - url: "https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/"
     caption: "Lista oficial de mujeres premiadas con el Nobel (Fundación Nobel, en inglés)"
@@ -70,7 +70,7 @@ references:
   - title: "Women Peacebuilders"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -130,14 +130,14 @@ rama_rovers:
 # Mujeres Constructoras de Paz
 
 ## Resumen
-Cada integrante saca una tarjeta con una mujer que trabajó por la paz. Como si fueran el comité del Premio Nobel de la Paz, cada uno tiene 45 segundos para convencer al resto de que su candidata merece el premio, y al final votan. Es una actividad de la etapa «De Pie».
+Cada integrante saca una tarjeta con una mujer que trabajó por la paz. Como si fueran el comité del Premio Nobel de la Paz, cada uno tiene 45 segundos para convencer al resto de que su candidata merece el premio, y al final votan. Es una actividad de la etapa "De Pie".
 
 ## Objetivos
 - Reconocer lo que las mujeres aportaron a la construcción de la paz.
 - Practicar cómo presentar y defender una idea en poco tiempo.
 
 ## Preparación
-- Imprimí las tarjetas «Mujeres que inspiran» de la AMGS (enlace en la ficha) o mostralas en pantalla. También pueden armar tarjetas propias para contar la historia de mujeres de su país.
+- Imprimí las tarjetas "Mujeres que inspiran" de la AMGS (enlace en la ficha) o mostralas en pantalla. También pueden armar tarjetas propias para contar la historia de mujeres de su país.
 - Funciona mejor en grupos de hasta cinco personas.
 
 ## Desarrollo
@@ -156,16 +156,16 @@ Cada integrante saca una tarjeta con una mujer que trabajó por la paz. Como si 
 - **Dato:** el Premio Nobel de la Paz se da a quien hizo un gran trabajo por la paz entre países, por reducir los ejércitos o por crear organizaciones de paz. Según el original (2020), de las 107 personas que lo recibieron hasta entonces, sólo 17 eran mujeres.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Si no conseguís las tarjetas, armalas con mujeres que recibieron el Nobel de la Paz (por ejemplo, Bertha von Suttner, Jane Addams, Rigoberta Menchú, Wangari Maathai, Leymah Gbowee, Malala Yousafzai o Nadia Murad; la lista completa está en el sitio de la Fundación Nobel, enlazado en la ficha) y con mujeres de tu país que trabajaron por la paz y los derechos humanos.
 
 ## Texto original completo de la actividad
 
-Actividad «Women Peacebuilders» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Women Peacebuilders" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 WOMEN PEACEBUILDERS Recognise the contribution that women have made to peacebuilding. BE PREPARED YOU WILL NEED Print a copy of the Inspiring Women cards or view them using the QR code below. You can also make your own cards to add to the pack, to share the stories of inspiring women in your own country. This activity works best in groups of up to five people. A copy of Inspiring Women cards, one card per person. ACTIVITY STEPS 1. Select a card at random, this person is now a Noble Peace Prize nominee. If this woman has already won a Noble Peace Prize, pretend she has not. 2. Imagine you are a member of the Noble Peace Prize committee. The committee tries to all agree on the selection of the Peace Prize Laureate. When there is not a unanimous decision, the selection is decided by a majority vote. 3. You must convince your fellow committee members (everyone else in your group) that the person on your card deserves this Prize. Spend time preparing your pitch. 4. Each person in your group will have 45 seconds to convince the committee members to vote for the person on their card. Look at your card and think about: • The steps they made to build a more peaceful world • The barriers and obstacles they overcame • The difference they made in world • How they inspire you 5. Now that you have heard everyone’s pitch, vote on which woman you feel, should be the next Peace Prize Laureate. Of the 107 individuals awarded the Nobel Peace Prize, 17 are women. https://bit.ly/3hdu5YH The Noble Peace Prize is an award given to someone who has done great work in; building peace between countries, reducing standing armies, or creating peace organisations. Download your Inspiring Women cards here: D N A ST R E H T E G TO We will Stand Together to support peacebuilding and create spaces that champion equality and promote peace. Stand Together activities will help Girl Guides and Girl Scouts to: • Make choices rooted in their values • Consider the ripple effect of their actions, and how they may impact different groups • Take action towards creating a more welcoming and peaceful society
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Women Peacebuilders». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Women Peacebuilders". London: WAGGGS.

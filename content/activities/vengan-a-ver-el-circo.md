@@ -9,9 +9,9 @@ summary: "La Unidad arma un circo, con números, talleres y función."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «¡Vengan a ver el circo!», área Creatividad, p. 93. Idea original: Héctor O. Carrer, Equipo OSI"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"¡Vengan a ver el circo!\", área Creatividad, p. 93. Idea original: Héctor O. Carrer, Equipo OSI"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -26,7 +26,7 @@ momento: "día"
 materials:
   - "Elementos de malabares, zancos, maquillaje y vestuario"
   - "Música e iluminación"
-  - "Lona o decoración para la «carpa»"
+  - "Lona o decoración para la \"carpa\""
   - "Afiches de promoción"
 tools: []
 responsible:
@@ -54,7 +54,7 @@ tags:
   - "arte"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -129,7 +129,7 @@ Porque alguna vez nos sentamos en sus gradas de madera, porque vimos o nos conta
 1. Organícenlo con tiempo, en paralelo con otras actividades.
 2. **Organización general:** fecha, público, permisos. Repartan esas tareas entre las patrullas.
 3. **Los números:** payasos, ilusionistas, malabaristas, domadores (de mentira), zanquistas, magos, acróbatas. Cada uno elige según sus gustos y capacidades; el Equipo de Unidad puede traer una lista o pedirles propuestas.
-4. **Tareas de la función:** iluminación, música y músicos, presentador, arreglo de la «carpa» o del lugar, promoción.
+4. **Tareas de la función:** iluminación, música y músicos, presentador, arreglo de la "carpa" o del lugar, promoción.
 5. **Talleres:** para aprender la técnica de cada disciplina, practicar e intercambiar ideas. Mejor si los dan adultos que se dedican a eso: además del aprendizaje, conocen gente de otros ambientes.
 6. El Equipo de Unidad cuida los plazos y apoya a las patrullas y a cada uno.
 7. Cuando todo esté listo, ¡función!
@@ -143,11 +143,11 @@ Si sale bien y hay ganas, se pueden dar funciones especiales, por ejemplo en un 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «¡Vengan a ver el circo!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "¡Vengan a ver el circo!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¡Vengan a ver el circo!» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¡Vengan a ver el circo!" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¡VENGAN A VER EL CIRCO!
 

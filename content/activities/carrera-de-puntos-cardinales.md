@@ -152,16 +152,16 @@ Cómo enseñarles a los lobatos los puntos cardinales y un juego de corridas par
 
 ## Desarrollo
 **Lo que se explica primero:**
-1. Cuando a un scout lo mandan con un mensaje, muchas veces le dicen «andá hacia el norte» o «andá hacia el este». Así se orientan los marineros, los soldados y los scouts, por eso hay que saber los puntos cardinales.
+1. Cuando a un scout lo mandan con un mensaje, muchas veces le dicen "andá hacia el norte" o "andá hacia el este". Así se orientan los marineros, los soldados y los scouts, por eso hay que saber los puntos cardinales.
 2. La brújula es como un reloj chiquito, pero con una sola aguja, que siempre apunta al norte. Si mirás hacia donde apunta la aguja, estás mirando al norte. Si das media vuelta, mirás al sur. El este y el oeste también son opuestos. Mirando al norte, el este queda a tu derecha y el oeste a tu izquierda.
-3. Sin brújula, el sol ayuda. El original trae un versito: «De todos los astros del cielo, el Sol es el mejor: sale por el Este y se pone por el Oeste». Si te levantás temprano y ves por dónde sale, sabés dónde está el este.
+3. Sin brújula, el sol ayuda. El original trae un versito: "De todos los astros del cielo, el Sol es el mejor: sale por el Este y se pone por el Oeste". Si te levantás temprano y ves por dónde sale, sabés dónde está el este.
 4. Al mediodía, en Argentina, el sol está hacia el norte. (B-P escribía en Inglaterra, en el hemisferio norte, donde al mediodía el sol está hacia el sur.)
 5. Entre los cuatro puntos principales hay otros cuatro, fáciles de recordar: noreste (NE), sureste (SE), suroeste (SO) y noroeste (NO).
 
 **El juego:**
 1. Se marca un círculo grande en el suelo y, sobre él, los ocho puntos cardinales. El norte se marca con una punta de flecha.
-2. Se pone un lobato en cada punto, y uno más queda «afuera», sin lugar.
-3. El Akela grita dos puntos, por ejemplo «¡Noreste y Sur!».
+2. Se pone un lobato en cada punto, y uno más queda "afuera", sin lugar.
+3. El Akela grita dos puntos, por ejemplo "¡Noreste y Sur!".
 4. Los dos lobatos que están en esos puntos tienen que cambiarse de lugar corriendo.
 5. Mientras tanto, el que está afuera trata de llegar antes a uno de esos dos lugares libres. El original no dice qué pasa después; una opción es que, si lo logra, el que se quedó sin lugar pase a estar afuera para la ronda siguiente.
 

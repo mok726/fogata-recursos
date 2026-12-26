@@ -3,12 +3,12 @@ title: "Internet de las Cosas"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/internet-de-las-cosas/"
-description: "En equipos, cada uno elige un aparato «inteligente» de la casa (heladera, cerradura, cámara, luces, calefón) y el equipo representa en mímica cómo se conectan entre sí. Los demás adivinan. Después charlan sobre ventajas, riesgos de privacidad y cómo estos aparatos pueden usarse para controlar a otros."
+description: "En equipos, cada uno elige un aparato \"inteligente\" de la casa (heladera, cerradura, cámara, luces, calefón) y el equipo representa en mímica cómo se conectan entre sí. Los demás adivinan. Después charlan sobre ventajas, riesgos de privacidad y cómo estos aparatos pueden usarse para controlar a otros."
 summary: "Entender qué es la internet de las cosas, cómo nos simplifica la vida y qué riesgos trae."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Internet de las cosas (IdC)» (p. 145-147)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Internet de las cosas (IdC)\" (p. 145-147)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -159,13 +159,13 @@ Charlen:
 - *Dependencia:* si el sistema falla, los riesgos son altos, y desconectarse va a ser cada vez más difícil.
 - *Brechas digitales:* se agranda la distancia entre quienes tienen acceso a la tecnología y quienes no.
 
-**Un riesgo menos visible:** medidores, cerraduras y cámaras «inteligentes» se pueden usar para controlar a otra persona: limitar su libertad, vigilar qué hace, a dónde va o con quién habla. Por eso los que desarrollan estos aparatos tienen que pensar en el mal uso posible, y las víctimas deben poder recibir orientación y ayuda.
+**Un riesgo menos visible:** medidores, cerraduras y cámaras "inteligentes" se pueden usar para controlar a otra persona: limitar su libertad, vigilar qué hace, a dónde va o con quién habla. Por eso los que desarrollan estos aparatos tienen que pensar en el mal uso posible, y las víctimas deben poder recibir orientación y ayuda.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Internet de las cosas (IdC)», traducida al rioplatense y adaptada.
-- La parte sobre violencia doméstica puede tocar experiencias personales. Si notás que alguien se angustia, acompañalo en privado y tené a mano los datos de la línea de ayuda de tu país (ver «Mano Amiga»).
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Internet de las cosas (IdC)", traducida al rioplatense y adaptada.
+- La parte sobre violencia doméstica puede tocar experiencias personales. Si notás que alguien se angustia, acompañalo en privado y tené a mano los datos de la línea de ayuda de tu país (ver "Mano Amiga").
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Internet de las cosas (IdC)».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Internet de las cosas (IdC)".

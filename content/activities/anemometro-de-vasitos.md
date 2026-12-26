@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -143,7 +143,7 @@ rama_rovers: []
 # Anemómetro de Vasitos
 
 ## Resumen
-El viento no se ve, pero se puede medir. Cada patrulla arma un anemómetro con cuatro vasitos que giran con el viento. Cuentan cuántas vueltas da en 30 segundos y, con una tabla sencilla, deciden si es una «brisa suave» o un «viento fuerte». Repetido varios días, es el primer instrumento de una estación meteorológica de patrulla.
+El viento no se ve, pero se puede medir. Cada patrulla arma un anemómetro con cuatro vasitos que giran con el viento. Cuentan cuántas vueltas da en 30 segundos y, con una tabla sencilla, deciden si es una "brisa suave" o un "viento fuerte". Repetido varios días, es el primer instrumento de una estación meteorológica de patrulla.
 
 ## Objetivos
 - Construir un instrumento de medición simple.
@@ -156,7 +156,7 @@ El viento no se ve, pero se puede medir. Cada patrulla arma un anemómetro con c
 3. Elegí el lugar de medición: abierto, lejos de paredes y árboles, a la misma altura cada vez.
 
 ## Desarrollo
-1. **La cruz:** crucen los dos sorbetes en forma de «+» y péguenlos en el centro con cinta.
+1. **La cruz:** crucen los dos sorbetes en forma de "+" y péguenlos en el centro con cinta.
 2. **Los vasitos:** peguen un vasito acostado en cada punta, con la boca de todos mirando hacia el mismo sentido de giro (como las aspas de un molinete).
 3. **El eje:** claven la chinche en el centro de la cruz, hasta la goma del lápiz. Tiene que girar libre: si roza, agranden un poco el agujero.
 4. **La base:** claven el lápiz en un bollo de plastilina o en una botella con arena.
@@ -182,4 +182,4 @@ El viento no se ve, pero se puede medir. Cada patrulla arma un anemómetro con c
 
 > **Nota para el educador:** la escala de la tabla es para comparar días, no es una medición exacta. Para los más grandes, pueden calibrar el anemómetro sacando la mano por la ventanilla de un auto que va a velocidad conocida (con un adulto manejando y el anemómetro bien sujeto), o comparar con el viento que informa el Servicio Meteorológico Nacional (en Argentina, el SMN; en otros países, el servicio meteorológico nacional).
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie "Estación meteorológica de patrulla":** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

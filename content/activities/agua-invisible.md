@@ -154,7 +154,7 @@ rama_rovers:
 # ¡Agua Invisible!
 
 ## Resumen
-Todos usamos agua todos los días, por ejemplo, para lavarnos los dientes o para preparar una sopa. Pero, ¿cuánta agua has usado hoy que no podés ver?
+Todos usamos agua todos los días, por ejemplo, para lavarnos los dientes o para preparar una sopa. Pero, ¿cuánta agua usaste hoy que no podés ver?
 
 ## Preparación
 1. Prepará una cartulina grande para el cartel del grupo.

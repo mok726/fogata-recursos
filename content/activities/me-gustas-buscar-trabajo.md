@@ -5,7 +5,7 @@ duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/me-gustas-buscar-trabajo/"
 description: "De a dos, los caminantes escriben la historia de cómo convencer a alguien difícil. Al leerlas, el resto las escucha como si fueran historias de búsqueda de trabajo, y de ahí salen las claves para buscar empleo."
-summary: "Una historia de «conquista» para descubrir las claves de la búsqueda de trabajo."
+summary: "Una historia de \"conquista\" para descubrir las claves de la búsqueda de trabajo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -83,7 +83,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente el curso «Cómo moverse en la selva del empleo» de la Escuela de Animación y Educación Juvenil de la Comunidad de Madrid (1993). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente el curso \"Cómo moverse en la selva del empleo\" de la Escuela de Animación y Educación Juvenil de la Comunidad de Madrid (1993). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso a la Escuela de Animación y Educación Juvenil (Comunidad de Madrid)."
   status: "permiso-pendiente"
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -151,7 +151,7 @@ Una actividad para analizar las cualidades y aptitudes para buscar trabajo, y la
 - Entender qué es la orientación para el empleo.
 - Descubrir las claves de una búsqueda de trabajo.
 
-> **Adaptación:** el original propone escribir «Historia de una seducción difícil». Para no llevarlo al terreno de la conquista romántica (y para no presentar como válidas estrategias como «provocar encuentros espontáneos»), proponemos «Historia de cómo convencer a alguien difícil»: un club que no te quiere en el equipo, un vecino que no te presta la cancha, una banda que no te deja tocar.
+> **Adaptación:** el original propone escribir "Historia de una seducción difícil". Para no llevarlo al terreno de la conquista romántica (y para no presentar como válidas estrategias como "provocar encuentros espontáneos"), proponemos "Historia de cómo convencer a alguien difícil": un club que no te quiere en el equipo, un vecino que no te presta la cancha, una banda que no te deja tocar.
 
 ## Desarrollo
 1. **Escribir.** De a dos, escriben una historia corta: cómo convencer a alguien difícil. Imaginen todos los recursos posibles.
@@ -174,7 +174,7 @@ Una actividad para analizar las cualidades y aptitudes para buscar trabajo, y la
 3. Movete: es más fácil conseguir trabajo estando activo.
 4. Sumate y colaborá: el voluntariado también da experiencia (experiencia no es lo mismo que experiencia paga).
 5. Además de los cursos, hay otras formas de aprender: buscalas.
-6. No te pongas límites: «yo no sirvo para esto».
+6. No te pongas límites: "yo no sirvo para esto".
 7. Un trabajo no es para siempre: aprovechá las oportunidades aunque no sean ideales.
 
 ## Cierre

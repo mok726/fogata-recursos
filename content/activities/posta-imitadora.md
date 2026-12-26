@@ -1,6 +1,6 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Posta de «Hacé Esto»"
+title: "Posta de \"Hacé Esto\""
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/posta-imitadora/"
@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -131,13 +131,13 @@ rama_rovers:
   - 2   # Disfruto y participo de las actividades recreativas, lúdicas, físicas y deportivas, buscando mi bienestar integral.
 ---
 
-# Posta de «Hacé Esto»
+# Posta de "Hacé Esto"
 
 ## Resumen
 Una carrera de postas de atención y memoria: hay que copiar exactamente lo que hizo el que dirige.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Delante de cada equipo, a cierta distancia, se marca un lugar (con una tiza, un pañuelo o una piedra).
 2. El que dirige, delante de todos, hace una acción bastante simple o una serie corta de acciones: por ejemplo, se sienta en el piso, cruza las piernas y se rasca la cabeza.
@@ -159,7 +159,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 Leader does some fairly simple action (e.g. sit on floor, cross legs, scratch head). Each player in turn runs to a prearranged spot, does exactly the same action, and returns to send off the next player.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 10, «Do This Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 10, "Do This Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

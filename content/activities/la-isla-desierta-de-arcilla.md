@@ -11,7 +11,7 @@ summary: "Hacer con arcilla los utensilios para sobrevivir en la isla."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -143,7 +143,7 @@ Las seisenas naufragaron en una isla desierta con agua, caza y leña, pero sin o
 
 ## Notas para el educador
 - Sirve como introducción a cómo vivían los pueblos que hacían su propia alfarería.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -152,6 +152,6 @@ Las seisenas naufragaron en una isla desierta con agua, caza y leña, pero sin o
 Con anticipación Akela deberá preparar una cantidad de arcilla para cada Seisena. Akela dice a los Lobatos que han naufragado en una isla desierta, que hay agua de manantial para beber, vida silvestre, carne, leña para fogatas y para construir, pero no hay ollas, sartenes, etc. Entonces cada Seisena debe hacer con la arcilla una colección de utensilios.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 92.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 92.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

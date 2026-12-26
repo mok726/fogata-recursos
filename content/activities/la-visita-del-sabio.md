@@ -9,9 +9,9 @@ summary: "Un sabio llegado del pasado y una Manada que investiga las religiones 
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «La visita del sabio...», área Espiritualidad, p. 151. Idea original: Equipo REME Chile y Germán Rocha, REME Bolivia. Redacción y edición: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"La visita del sabio...\", área Espiritualidad, p. 151. Idea original: Equipo REME Chile y Germán Rocha, REME Bolivia. Redacción y edición: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -25,7 +25,7 @@ age_group:
   - "manada"
 momento: "día"
 materials:
-  - "Un «mensaje» del sabio (una piedra pintada, un pergamino con escritura extraña)"
+  - "Un \"mensaje\" del sabio (una piedra pintada, un pergamino con escritura extraña)"
   - "Ropa para caracterizar al sabio"
   - "Pliegos de papel madera"
   - "Lápices de colores, plasticola, tijeras, papeles de colores y revistas"
@@ -57,7 +57,7 @@ tags:
   - "afiches"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -131,7 +131,7 @@ Con un mensaje extraño y la visita de un sabio de otro tiempo, la Manada invest
 - Desarrollar habilidades de investigación y creatividad para presentar lo aprendido.
 
 ## Preparación
-- **En la reunión anterior**, contá que recibieron una carta enigmática de un tal «sabio…» que anuncia su visita. Sorprende más si el mensaje viene en una piedra, un pergamino con una escritura desconocida u otro objeto. El visitante puede ser un sabio de alguna cultura originaria del país, de América o del mundo.
+- **En la reunión anterior**, contá que recibieron una carta enigmática de un tal "sabio…" que anuncia su visita. Sorprende más si el mensaje viene en una piedra, un pergamino con una escritura desconocida u otro objeto. El visitante puede ser un sabio de alguna cultura originaria del país, de América o del mundo.
 - En la carta, el sabio anuncia que vendrá a la próxima reunión y pide ayuda para su misión: averiguar si su religión sobrevivió al tiempo y si está entre las más grandes del mundo.
 - Para ayudarlo, la Manada se divide en grupos y cada uno investiga durante la semana una religión con muchos fieles hoy (judaísmo, cristianismo en sus distintas iglesias, hinduismo, budismo, islam…), con una pauta: dónde se practica, cuántos fieles tiene más o menos, sus ideas centrales, sus celebraciones, personajes que la vivieron con fidelidad. El anexo del texto original sirve de punto de partida (ver Notas).
 - Los dirigentes acompañan el trabajo de los grupos, preparan los materiales y consiguen un adulto amigo de la Manada que haga de sabio, ayudándolo con la ropa y la información.
@@ -147,17 +147,17 @@ Con un mensaje extraño y la visita de un sabio de otro tiempo, la Manada invest
 Antes de irse, el sabio agradece la ayuda. Bien llevado, ese momento sirve para evaluar la actividad con los chicos. Unas semanas después, la Manada puede recibir, por vías misteriosas, un paquete con los trabajos devueltos y el agradecimiento del pueblo del sabio.
 
 ## Notas para el educador
-- El anexo «Los caminos hacia Dios» (en el texto original) es de 2001: las cifras de fieles están desactualizadas y tiene errores (por ejemplo, el islam surge en el siglo VII, no en el VI). Usalo como punto de partida y contrastá con fuentes actuales.
+- El anexo "Los caminos hacia Dios" (en el texto original) es de 2001: las cifras de fieles están desactualizadas y tiene errores (por ejemplo, el islam surge en el siglo VII, no en el VI). Usalo como punto de partida y contrastá con fuentes actuales.
 - Que cada religión se presente desde lo que sus fieles creen y viven, sin compararlas ni juzgarlas. Si hay en la comunidad familias o referentes de esas religiones, invitalos.
 - Si en la Manada hay chicos de distintas religiones, o de familias sin religión, adaptá el lenguaje para que todos puedan participar desde lo que creen, sin presiones: nadie está obligado a rezar ni a leer en voz alta.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «La visita del sabio...». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "La visita del sabio...". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «La visita del sabio...» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "La visita del sabio..." del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LA VISITA DEL SABIO...**
 

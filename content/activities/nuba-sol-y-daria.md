@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Nuba, Sol y Daria"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Nuba, Sol y Daria» (o su video, en el material original)"
+  - "El cuento \"Nuba, Sol y Daria\" (o su video, en el material original)"
   - "Hojas y fibras o crayones"
 tools: []
 responsible:
@@ -153,7 +153,7 @@ rama_rovers:
 Se lee la historia de Nuba, una nube que riega el Bosque del Norte y un día viaja al Desierto Marrón, donde conoce a dos plantas, Sol y Daria, que necesitan un poco de agua. Nuba convence a las demás nubes de que repartir el agua es ser solidarias. Luego conversan sobre la historia y dibujan al personaje que más los marcó.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«Nuba, Sol y Daria»](../../material/cuento-nuba-sol-y-daria/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["Nuba, Sol y Daria"](../../material/cuento-nuba-sol-y-daria/). El PDF de Manos Unidas trae además las ilustraciones.
 
 1. Leé el cuento a los protagonistas o mostrá el video del material original.
 2. Para ver si siguieron la historia, decí estas frases y pedí que respondan si son verdaderas o falsas:
@@ -272,6 +272,6 @@ Al principio sólo unas cuantas nubes se unieron, pero muy pronto fueron muchas 
 El monstruo del Desierto Marrón sigue intentando avanzar tragándose las plantas y árboles que encuentre a su paso, pero, gracias a la solidaridad de todas, no lo conseguirá.
 
 ---
-**Fuente:** *Nuba, Sol y Daria*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Nuba, Sol y Daria*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

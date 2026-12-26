@@ -8,7 +8,7 @@ summary: "Un juego de preguntas sobre energía y agua para descubrir el impacto 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Citizenship brings Impact»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Citizenship brings Impact\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -63,7 +63,7 @@ references:
   - title: "Citizenship brings Impact"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -123,7 +123,7 @@ rama_rovers:
 # El Desafío Eco de Our Chalet
 
 ## Resumen
-Our Chalet, el Centro Mundial de la AMGS en Suiza, tiene una «Eco Hut» llena de juegos ambientales. Con su desafío ecológico, los equipos ponen a prueba sus conocimientos de ciudadanía global y descubren el impacto de las personas en el ambiente. Es una actividad de las **Dos Estrellas**, la parte del paquete para practicar las habilidades que hacen falta para generar un cambio positivo.
+Our Chalet, el Centro Mundial de la AMGS en Suiza, tiene una "Eco Hut" llena de juegos ambientales. Con su desafío ecológico, los equipos ponen a prueba sus conocimientos de ciudadanía global y descubren el impacto de las personas en el ambiente. Es una actividad de las **Dos Estrellas**, la parte del paquete para practicar las habilidades que hacen falta para generar un cambio positivo.
 
 ## Objetivos
 - Descubrir el impacto de las personas en el ambiente.
@@ -150,18 +150,18 @@ Our Chalet, el Centro Mundial de la AMGS en Suiza, tiene una «Eco Hut» llena d
 - **Para seguir:** pueden hacer [Dejar y Empezar](/activities/dejar-y-empezar/).
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Los datos son los del paquete (2017) y vienen del juego de Our Chalet. Algunos pueden haber cambiado: las LED de hoy convierten en luz bastante menos que el 80 % de la energía (aunque igual son mucho más eficientes que las lamparitas viejas). Usalo para charlar cómo verificar un dato.
 - Se puede adaptar con preguntas de la propia casa o del local scout.
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Citizenship brings Impact» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Citizenship brings Impact" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 4. CITIZENSHIP BRINGS IMPACT For more info: www.ourchalet.ch Learning outcome: Discover the impact humans have on the environment. Did you know? Our Chalet (located in Switzerland) has an Eco Hut full of environmental games and a hangout space. Preparations: pencil and paper. Test your global citizenship knowledge and play the Our Chalet eco-challenge. Split your group into two or more smaller teams and compare their knowledge of the environment. The team that has the most correct answers wins. 1. A PC monitor left on overnight wastes… a. Enough energy to print 800 A4 pages b. Uses a little energy to keep the screen warm ready for the next day c. Doesn’t use much energy at all 2. What is the most effective way to save water in the laundry? a. Line-dry your clothes instead of tumble drying b. Fill the washing machine to maximum capacity c. Use energy efficient appliances d. Reuse rinse water from the washing machine 3. Which of the following products requires the most water to create it? a. One cotton T-shirt b. One hamburger c. One microchip d. One cup of coffee 4. In the bathroom, you can save water by: a. Taking a shorter shower b. Turning off the tap while brushing your teeth c. Using the “little button” when flushing d. All of the above 23 5. Roughly what quantity of pages does the average office worker print annually? a. 10,000 pages b. 7,500 pages c. 5,000 pages d. 2,000 pages 6. How much can you save on your heating bills by turning down your thermostat by 1˚C? a. 1% b. 7% c. 10% d. 50% 7. When it comes to LED (Light Emitting Diode) light bulbs, what percent of the energy they consume is used to create visible light? a. 80%; only 20% is wasted heat b. 0%; LED bulbs are not very efficient c. 40% d.100% 8. What can all Our Chalet guests and you do at home to reduce energy wastage? a. Turn off lights when leaving a room b. Keep windows and doors shut c. Unplug phone chargers when the phone is fully charged d. All of the above Discuss with your group: Humans are having a big impact on the environment. What are you doing as a group to be more environmentally friendly world citizens? Take it further: If you want to continue on the environmental theme, you can also do the activity on page 29 from the Compass section. Share with WAGGGS and Our Chalet via social media what you do to reduce energy waste! @wagggs_world | @OurChalet wagggs | ourchalet #ThisIsImpact | #WTD2018 24 Correct Answers: 1a, 2c, 3b, 4d, 5a, 6b, 7a, 8d.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Citizenship brings Impact». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Citizenship brings Impact". London: WAGGGS.

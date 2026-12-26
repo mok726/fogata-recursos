@@ -88,7 +88,7 @@ references:
     year: 2011
     series: "Serie de Insignias de la YUNGA"
     url: "https://www.fao.org/3/i1885s/i1885s.pdf"
-  - title: "Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible): «Una buena tierra, el hogar de Choyu» (referencia alternativa)"
+  - title: "Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible): \"Una buena tierra, el hogar de Choyu\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2020
     url: "https://guiasyscoutsdechile.org/planeta-sostenible/"
@@ -186,7 +186,7 @@ Aprendé acerca del compost (elaboración de abono orgánico). ¿Qué es? ¿Cuá
 3. Pregunta final: ¿Cómo ayuda el compostaje a la biodiversidad?
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó una versión en 8 pasos (abonera en recipiente, en un pozo o sobre el suelo, con capas de restos vegetales, restos de cocina y tierra negra) para preparar el sustrato de la primera siembra, con el título «Una buena tierra, el hogar de Choyu», en «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020); enlace en las referencias.
+- Guías y Scouts de Chile publicó una versión en 8 pasos (abonera en recipiente, en un pozo o sobre el suelo, con capas de restos vegetales, restos de cocina y tierra negra) para preparar el sustrato de la primera siembra, con el título "Una buena tierra, el hogar de Choyu", en "Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)" (2020); enlace en las referencias.
 
 ## Texto original completo de la actividad
 C.14 Aprende acerca del compost (elaboración de abono orgánico). ¿Qué es? ¿Cuáles criaturas son las trabajadoras en el compost? ¿Qué puedes y qué no puedes poner en un compostador? ¿Cuáles son los beneficios del compostaje? Intenta fabricar tu compost, con un vermicompostador (con la ayuda de lombrices), un cubo compostador en tu patio trasero o en un recipiente compostador.

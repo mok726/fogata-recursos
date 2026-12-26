@@ -182,7 +182,7 @@ Investigá trabajos donde las personas necesitan trepar árboles. Compartí tus 
 ## Cierre
 - ¿Qué trabajos requieren trepar árboles y por qué?
 - ¿Qué medidas de seguridad son importantes?
-- ¿Qué compromiso adquieres para practicar la seguridad?
+- ¿Qué compromiso asumís para practicar la seguridad?
 
 ---
 ## Texto original completo de la actividad

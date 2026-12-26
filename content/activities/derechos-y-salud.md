@@ -34,7 +34,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Lista de afirmaciones sobre derechos y salud (para el educador)"
-  - "2 canastas o cajas, una con el cartel «De acuerdo» y otra con «En desacuerdo»"
+  - "2 canastas o cajas, una con el cartel \"De acuerdo\" y otra con \"En desacuerdo\""
   - "Pelotitas de ping-pong (una por persona y por afirmación, o se reparten de nuevo en cada ronda)"
 tools: []
 responsible:
@@ -187,8 +187,8 @@ Afirmaciones posibles:
 - Las personas tienen derecho a decidir sobre su propio cuerpo.
 
 ## Desarrollo
-1. **Presentación:** reunilos en ronda y contales que van a hacer una actividad corta llamada «Derechos y Salud» para explorar distintos derechos humanos vinculados a la salud.
-2. **Reglas:** vas a leer afirmaciones y todos, vos incluido, tienen que decidir si están de acuerdo o no. Cada uno pone su pelotita en la canasta «De acuerdo» o en la de «En desacuerdo».
+1. **Presentación:** reunilos en ronda y contales que van a hacer una actividad corta llamada "Derechos y Salud" para explorar distintos derechos humanos vinculados a la salud.
+2. **Reglas:** vas a leer afirmaciones y todos, vos incluido, tienen que decidir si están de acuerdo o no. Cada uno pone su pelotita en la canasta "De acuerdo" o en la de "En desacuerdo".
 3. **Ronda:** leé las afirmaciones de a una.
 4. **Decisión:** después de cada una, dales (y date) unos segundos para decidir y poner la pelotita en la canasta.
 5. **Conversación:** pedí voluntarios que cuenten por qué decidieron lo que decidieron, dejando lugar al diálogo y a las distintas miradas.
@@ -201,7 +201,7 @@ Resumí por qué es importante conocer y respetar los derechos vinculados a la s
 
 ## Notas para el educador
 - **Nota para el educador:** es una forma de abrir una conversación difícil. Puede que no estés de acuerdo con las elecciones de todos, o que haya desacuerdos en el grupo: todos tenemos derecho a opinar distinto y hay que hacerlo con respeto. Antes de empezar, conviene acordar las reglas de un buen diálogo (por ejemplo, con la ficha [Los 10 Principios del Diálogo](/activities/los-10-principios-del-dialogo/)).
-- **Nota para el educador:** algunas afirmaciones (vacunación obligatoria, medicina alternativa, restricciones en emergencias) son temas de debate público. La idea no es dar una respuesta «correcta», sino escuchar argumentos. Si surgen datos falsos sobre salud, aclaralos con información de fuentes oficiales de salud.
+- **Nota para el educador:** algunas afirmaciones (vacunación obligatoria, medicina alternativa, restricciones en emergencias) son temas de debate público. La idea no es dar una respuesta "correcta", sino escuchar argumentos. Si surgen datos falsos sobre salud, aclaralos con información de fuentes oficiales de salud.
 - **Nota para el educador:** en el original, la actividad figura como parte de la iniciativa de Salud y Bienestar de la OMMS, junto con Mind Builders.
 
 ## Texto original completo de la actividad

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -151,7 +151,7 @@ Un juego de noche para entrenar el oído y la vista: unos hacen de centinelas y 
 
 ## Desarrollo
 1. El que dirige pone algunos centinelas en distintos puntos. Pueden quedarse parados o caminar por su lugar. Cada uno tiene un silbato; si no hay, da la alarma con la voz.
-2. Los demás scouts hacen de «enemigos»: salen a acercarse a los centinelas a escondidas, arrastrándose o caminando en silencio.
+2. Los demás scouts hacen de "enemigos": salen a acercarse a los centinelas a escondidas, arrastrándose o caminando en silencio.
 3. Si un centinela oye un ruido, toca el silbato o llama en voz alta. En ese momento todos los que se están acercando tienen que quedarse quietos, acostados en el suelo, donde estén.
 4. El árbitro va hasta el centinela y le pregunta de qué lado vino el ruido. Si acierta la dirección, gana el centinela.
 5. Si uno de los que se acercan logra llegar a unos 15 metros del centinela sin que lo descubran, deja ahí en el suelo algún objeto suyo, por ejemplo un pañuelo, y se vuelve arrastrando sin ser oído.

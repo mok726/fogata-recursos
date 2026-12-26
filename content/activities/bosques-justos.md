@@ -174,7 +174,7 @@ Discutí cómo se puede proteger el derecho de acceso y distribución de benefic
 ## Cierre
 - ¿Qué aprendiste sobre la justicia en la gestión forestal?
 - ¿Cómo podemos garantizar el acceso justo a los bosques?
-- ¿Qué compromiso adquieres para promover la justicia social?
+- ¿Qué compromiso asumís para promover la justicia social?
 
 ---
 ## Texto original completo de la actividad

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/la-hora-del-planeta-energia.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -166,7 +166,7 @@ La Hora del Planeta es un evento global de concientización sobre el cambio clim
 ## Desarrollo
 
 ### Parte I - Planificar
-Si ya hay un evento en tu comunidad, únete. Si no, ¡planea el tuyo!
+Si ya hay un evento en tu comunidad, sumate. Si no, ¡organizá el tuyo!
 
 **Podés celebrarlo:**
 - El día oficial de La Hora del Planeta

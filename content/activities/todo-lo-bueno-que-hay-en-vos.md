@@ -4,7 +4,7 @@ title: "Todo lo Bueno Que Hay en Vos"
 duration: "30 a 45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/todo-lo-bueno-que-hay-en-vos/"
-description: "«Dentro de ti hay una estrella»: los castores aprenden una poesía, la charlan y escriben en una estrella un propósito para que brille más durante el año."
+description: "\"Dentro de ti hay una estrella\": los castores aprenden una poesía, la charlan y escriben en una estrella un propósito para que brille más durante el año."
 summary: "Una poesía y una estrella con un propósito para el año."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pastoral-la-salle
 
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -92,7 +92,7 @@ attributions:
     role: "autora de las actividades originales"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -149,7 +149,7 @@ rama_rovers:
 Una actividad para trabajar la interioridad: conocerse a uno mismo, valorarse para poder valorar a los demás.
 
 ## Desarrollo
-1. **La poesía.** Escuchen y aprendan la poesía «Dentro de ti hay una estrella» (está en el texto original, al pie). Habla de la estrella que cada uno tiene adentro, de recordar a quienes nos ayudaron y las cosas buenas que sabemos hacer, y de despedir los errores viejos.
+1. **La poesía.** Escuchen y aprendan la poesía "Dentro de ti hay una estrella" (está en el texto original, al pie). Habla de la estrella que cada uno tiene adentro, de recordar a quienes nos ayudaron y las cosas buenas que sabemos hacer, y de despedir los errores viejos.
 2. **Charla en asamblea:** ¿quién es el protagonista? ¿Qué cualidades tenemos? ¿Qué hacemos cuando nos equivocamos? ¿Qué tenemos todos adentro? ¿Qué puede representar esa estrella?
 3. **Mi estrella.** Cada castor recibe una estrella de cartulina y escribe en ella un propósito para que su estrella brille más durante el año. Los dirigentes ayudan a quienes todavía no escriben.
 4. **El mural.** En un papel afiche largo, dibujen acciones buenas, que se ganan una estrella, y otras que no.

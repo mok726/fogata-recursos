@@ -175,7 +175,7 @@ Construí un barrilete (cometa) decorado con un deseo para acabar con el hambre 
 > **Nota de seguridad:** remonten el barrilete en un espacio abierto, lejos de cables eléctricos, antenas, rutas y árboles. Si se engancha en un cable, no intenten bajarlo.
 
 ## Desarrollo
-1. **Construcción** (15 min): Ata los palos en forma de cruz.
+1. **Construcción** (15 min): Atá los palos en forma de cruz.
 2. **Cubierta** (10 min): Extendé papel o tela sobre la cruz.
 3. **Decoración** (15 min): Decorá con un deseo para acabar con el hambre.
 4. **Vuelo** (15 min): Hacé volar tu barrilete para difundir tu mensaje.
@@ -183,7 +183,7 @@ Construí un barrilete (cometa) decorado con un deseo para acabar con el hambre 
 ## Cierre
 - ¿Qué deseo escribiste en tu barrilete?
 - ¿Cómo te sentiste al ver volar tu mensaje?
-- ¿Qué compromiso adquieres para seguir difundiendo tu mensaje?
+- ¿Qué compromiso asumís para seguir difundiendo tu mensaje?
 
 ---
 ## Texto original completo de la actividad

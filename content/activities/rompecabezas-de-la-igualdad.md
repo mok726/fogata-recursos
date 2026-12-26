@@ -144,7 +144,7 @@ rama_rovers:
 # Rompecabezas de la Igualdad
 
 ## Resumen
-Seis rompecabezas, uno por tema: violencia, salud, identidad, educación, trabajo y participación ciudadana. Al armar cada uno aparece una situación cotidiana, como una mujer acosada en la calle, un chico al que le dicen que «los hombres no lloran» o una chica a la que no dejan postularse en el centro de estudiantes. El equipo responde las preguntas, lee datos sobre el tema y conoce la historia real de alguien que enfrentó esa desigualdad.
+Seis rompecabezas, uno por tema: violencia, salud, identidad, educación, trabajo y participación ciudadana. Al armar cada uno aparece una situación cotidiana, como una mujer acosada en la calle, un chico al que le dicen que "los hombres no lloran" o una chica a la que no dejan postularse en el centro de estudiantes. El equipo responde las preguntas, lee datos sobre el tema y conoce la historia real de alguien que enfrentó esa desigualdad.
 
 ## Objetivos
 - Tomar conciencia de los desafíos que muchas personas enfrentan a diario por su género.
@@ -155,14 +155,14 @@ Seis rompecabezas, uno por tema: violencia, salud, identidad, educación, trabaj
 1. Para cada tema, prepará un rompecabezas con una situación y sus preguntas:
    - **Violencia.** Una mujer vuelve del trabajo y un hombre empieza a decirle cosas vulgares; ella le pide que pare y él sigue. ¿Qué piensan de lo que hizo el hombre? ¿Y de lo que hizo la mujer? ¿Cómo podría haber sido distinto?
    - **Salud (A).** Una mujer embarazada se siente muy mal, pero el único obstetra está a 25 kilómetros y no tiene fuerzas para caminar hasta allá. ¿Cuál es el problema? ¿Qué soluciones se les ocurren?
-   - **Salud (B).** Un chico pasa un momento difícil en su casa; cuando intenta hablar con sus amigos de lo que siente, le dicen que «se haga hombre», que «los hombres no lloran». ¿Qué tiene de malo esta situación? ¿Cómo podrían ayudarlo sus amigos?
+   - **Salud (B).** Un chico pasa un momento difícil en su casa; cuando intenta hablar con sus amigos de lo que siente, le dicen que "se haga hombre", que "los hombres no lloran". ¿Qué tiene de malo esta situación? ¿Cómo podrían ayudarlo sus amigos?
    - **Identidad.** Él quiere ser enfermero y ella, bombera, pero los estereotipos les hacen difícil seguir su sueño. ¿Deberían seguirlo? ¿Se les ocurren estereotipos parecidos sobre chicas o chicos?
    - **Educación.** Dos mellizos de 11 años: él va a la escuela desde los siete; ella tuvo que quedarse en casa a ayudar con las tareas domésticas. ¿Es justo? ¿Qué papel tiene la educación?
    - **Trabajo.** Dos personas hacen el mismo trabajo, en la misma empresa y con la misma formación, pero ella cobra mucho menos que él. ¿En qué lugar les gustaría estar? ¿Es justo?
    - **Participación ciudadana.** Una alumna brillante quiere postularse a la presidencia del centro de estudiantes, pero compañeros y profesores la desaniman y le ponen trabas por ser mujer. ¿Qué debería hacer? ¿Por qué la desaniman?
    En todos los rompecabezas va la misma última pregunta: ¿se les ocurre una situación parecida que les haya pasado a ustedes, a una amiga, un amigo o un familiar?
-2. Prepará para cada tema una tarjeta de «¿Sabías que…?» con datos actuales (ver Notas para el educador).
-3. Buscá para cada tema una historia real breve. El kit original usa las historias de la serie «Desde mi lugar» (*From where I stand*) de ONU Mujeres, de personas de Malí, Islandia, Camboya, Uganda, Jordania y Nigeria; también podés buscar historias de la Argentina o de tu país.
+2. Prepará para cada tema una tarjeta de "¿Sabías que…?" con datos actuales (ver Notas para el educador).
+3. Buscá para cada tema una historia real breve. El kit original usa las historias de la serie "Desde mi lugar" (*From where I stand*) de ONU Mujeres, de personas de Malí, Islandia, Camboya, Uganda, Jordania y Nigeria; también podés buscar historias de la Argentina o de tu país.
 
 ## Desarrollo
 1. Presentá la actividad de una forma divertida: por ejemplo, escondé las piezas o entregalas como premio de una posta.

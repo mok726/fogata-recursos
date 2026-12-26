@@ -4,7 +4,7 @@ title: "Cazadores de Barreras"
 duration: "90 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cazadores-de-barreras/"
-description: "Salida a una plaza, un centro comercial o una biblioteca del barrio para «cazar» barreras y buenas prácticas de accesibilidad, con fotos y notas, y una propuesta para el municipio o el lugar."
+description: "Salida a una plaza, un centro comercial o una biblioteca del barrio para \"cazar\" barreras y buenas prácticas de accesibilidad, con fotos y notas, y una propuesta para el municipio o el lugar."
 summary: "Salir al barrio a buscar barreras de accesibilidad."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -71,7 +71,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Accessibility barriers scavenger hunt» (The Scout Association)"
+  - title: "Idea de base: \"Accessibility barriers scavenger hunt\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/accessibility-barriers-scavenger-hunt/"
 
 # ========== LICENCIA ==========

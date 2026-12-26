@@ -12,12 +12,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Repensar el mundo. Educación para la Paz y el Desarrollo (2003)
-  - "Basada en «Nesteja la roba d'injustícies. Proposta didàctica per a l'educació en el lleure», de la Campanya Roba Neta coordinada por Setem"
+  - "Basada en \"Nesteja la roba d'injustícies. Proposta didàctica per a l'educació en el lleure\", de la Campanya Roba Neta coordinada por Setem"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - setem-catalunya
 
@@ -88,7 +88,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Repensar el mundo. Educación para la Paz y el Desarrollo» (2003) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Nesteja la roba d'injustícies. Proposta didàctica per a l'educació en el lleure», de la Campanya Roba Neta coordinada por Setem; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Repensar el mundo. Educación para la Paz y el Desarrollo\" (2003) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Nesteja la roba d'injustícies. Proposta didàctica per a l'educació en el lleure\", de la Campanya Roba Neta coordinada por Setem; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -97,7 +97,7 @@ attributions:
     role: "autoría del material original"
     year: 2003
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Repensar el mundo. Educación para la Paz y el Desarrollo»"
+    role: "adaptación y edición en \"Repensar el mundo. Educación para la Paz y el Desarrollo\""
     year: 2003
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -157,7 +157,7 @@ Un juego de simulación sobre la globalización económica: los participantes ge
 - Entender qué es deslocalizar (mudar una empresa o actividad a otro país) y sus consecuencias.
 - Comprender el papel de las multinacionales en la economía mundial y el daño que pueden causar en los países pobres.
 - Analizar las consecuencias sociales de las decisiones económicas.
-- Analizar las relaciones «Norte-Sur».
+- Analizar las relaciones "Norte-Sur".
 - Conectar nuestro consumo con lo que pasa en otros países.
 
 > **Nota de actualización:** la ficha es de 2003. Sus datos, campañas y sitios web pueden haber cambiado. Buscá información reciente en fuentes confiables antes de la actividad.
@@ -182,10 +182,10 @@ Prepará también la hoja de trabajo de la empresa, una textil inventada, con su
 ## Desarrollo
 1. Dividí el clan en grupos de 3 a 5: cada grupo gestiona una multinacional textil. Su objetivo es ganar lo más posible, ubicando cada departamento de la empresa donde le resulte más rentable.
 2. Cada grupo escribe sus departamentos en tarjetas verdes y las pega en el planisferio (unos 20 minutos).
-3. **«Primer congreso de gestión y eficiencia»:** cada multinacional explica y defiende sus decisiones (unos 15 minutos).
+3. **"Primer congreso de gestión y eficiencia":** cada multinacional explica y defiende sus decisiones (unos 15 minutos).
 4. Planteá que esas decisiones tienen consecuencias sociales para la gente de esos lugares. Los grupos dejan de ser gestores y pasan a ser observatorios de derechos humanos en distintas regiones del planeta (por ejemplo, uno por continente).
 5. Cada observatorio escribe en tarjetas rojas las consecuencias de la deslocalización en su región y las pega en el mapa (unos 20 minutos).
-6. **«Primer congreso de igualdad y justicia»:** cada observatorio presenta lo que encontró (unos 15 minutos).
+6. **"Primer congreso de igualdad y justicia":** cada observatorio presenta lo que encontró (unos 15 minutos).
 7. Orientá el debate hacia las soluciones y hacia nuestras conductas: ¿qué papel tenemos como consumidores de productos de multinacionales?
 
 > **Nota:** las características de los países de la ficha son de 2003 y están vistas desde Europa. Podés actualizarlas o sumar un país de América del Sur (por ejemplo, uno que exporta materias primas como algodón o soja, o que tiene talleres textiles informales) para conectar el juego con nuestra región.

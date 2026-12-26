@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Darío y el concurso de dibujo"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Darío y el concurso de dibujo» (en Material de apoyo)"
+  - "El cuento \"Darío y el concurso de dibujo\" (en Material de apoyo)"
   - "Papel continuo (o varios pliegos pegados)"
   - "Lápices y pinturas"
 tools: []
@@ -152,10 +152,10 @@ rama_rovers:
 A Darío, el mejor dibujante de la clase, le piden que haga solo el dibujo que representará a la escuela en un concurso. Pero él prefiere hacerlo con todos. Pintan un mural entre todos, no ganan el primer premio, pero descubren que el verdadero premio es la amistad. Después, el grupo hace su propio mural sobre lo mejor de tener amigos.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«Darío y el Concurso de Dibujo»](../../material/cuento-dario-y-el-concurso-de-dibujo/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["Darío y el Concurso de Dibujo"](../../material/cuento-dario-y-el-concurso-de-dibujo/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Lectura del cuento
-1. Leé a los protagonistas «Darío y el concurso de dibujo».
+1. Leé a los protagonistas "Darío y el concurso de dibujo".
 2. Para ver si siguieron la historia, preguntales si estas frases son verdaderas o falsas:
    - A Darío no le gustaba dibujar.
    - A Darío lo eligieron para hacer el dibujo que representaría a la escuela en el concurso.
@@ -165,7 +165,7 @@ A Darío, el mejor dibujante de la clase, le piden que haga solo el dibujo que r
    - Aprendieron que lo más importante es divertirse y hacer cosas en equipo.
    - Toda la clase descubrió que el mejor premio es el de la amistad.
 3. Conversen: ¿cómo les gusta más hacer las cosas, solos o en equipo?, ¿qué diferencias hay? (por ejemplo, nos pueden ayudar los que ya saben). Darío dibuja mejor que el resto: si lo hubiera hecho solo, ¿habría ganado el primer premio? ¿Qué creen que pudo aportar cada uno al mural?
-4. Recordá la rima final: «Un premio ganamos porque en grupo dibujamos. Compartimos, nos divertimos y disfrutamos. Nos merecemos el premio más grande que se puede ganar: ¡el del trabajo en equipo y celebrar la AMISTAD!».
+4. Recordá la rima final: "Un premio ganamos porque en grupo dibujamos. Compartimos, nos divertimos y disfrutamos. Nos merecemos el premio más grande que se puede ganar: ¡el del trabajo en equipo y celebrar la AMISTAD!".
 5. Preguntá: cuando algo nos sale mal y estamos tristes, ¿podemos consolarnos solos? ¿Qué nos gusta tener en esos momentos? Y cuando nos sale bien, ¿cómo son mejores las celebraciones, solos o con otras personas?
 
 ### El mural de la amistad
@@ -179,7 +179,7 @@ A Darío, el mejor dibujante de la clase, le piden que haga solo el dibujo que r
 - ¿Qué aporta cada uno a nuestro grupo?
 
 ## Notas para el educador
-- El objetivo es profundizar en el «proceso» de la amistad, desde conocer al otro hasta la unión del grupo, y celebrar los logros en equipo.
+- El objetivo es profundizar en el "proceso" de la amistad, desde conocer al otro hasta la unión del grupo, y celebrar los logros en equipo.
 
 
 ## Texto original completo de la actividad
@@ -262,6 +262,6 @@ Desarrollo
 - Cuando esté terminado, colgarlo en la clase y celebrar todos y todas juntas que es una obra en equipo y que representa la amistad.
 
 ---
-**Fuente:** *Darío y el concurso de dibujo*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Darío y el concurso de dibujo*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

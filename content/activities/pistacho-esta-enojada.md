@@ -8,7 +8,7 @@ summary: "Un cuento y tarjetas con ideas para pedir perdón y reparar."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Pistache est fâchée» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Pistache est fâchée\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/pistacho-esta-enojada.jpg"
@@ -22,7 +22,7 @@ age_group:
   - "manada"
 momento: "día o noche"
 materials:
-  - "Un cuento sobre un enojo entre amigos (el original usa «Le cadeau», de la «Légende des Baladins» de Les Scouts)"
+  - "Un cuento sobre un enojo entre amigos (el original usa \"Le cadeau\", de la \"Légende des Baladins\" de Les Scouts)"
   - "Música tranquila"
   - "Hojas, lápices y tarjetas de cartulina"
 tools: []
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/885-pistache_est_fachee"
-    caption: "Ficha original: «Pistache est fâchée» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Pistache est fâchée\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -124,7 +124,7 @@ Una charla sobre el perdón y la reparación a partir de un cuento: Pistacho se 
 - Juntar ideas concretas para pedir perdón y hacer las paces.
 
 ## Desarrollo
-1. **Primera lectura (10 min).** Empezá el cuento («El regalo», en el original) y cortá en el momento en que Pistacho se enoja (solo la primera página). Preguntá: ¿Por qué está enojada Pistacho? ¿Por qué sus amigos miraron su dibujo? ¿Lo hicieron para que se pusiera mal? ¿Y vos, cómo reaccionarías en su lugar?
+1. **Primera lectura (10 min).** Empezá el cuento ("El regalo", en el original) y cortá en el momento en que Pistacho se enoja (solo la primera página). Preguntá: ¿Por qué está enojada Pistacho? ¿Por qué sus amigos miraron su dibujo? ¿Lo hicieron para que se pusiera mal? ¿Y vos, cómo reaccionarías en su lugar?
 2. **Un ejemplo de verdad (20 min).** Cada uno se acuesta y cierra los ojos, con música tranquila para que haya un clima sereno. Cada uno recuerda una vez que hizo enojar o entristecer a alguien:
    - ¿Qué pasó?
    - ¿Te perdonaron? ¿Qué dijiste o hiciste para que te perdonen, para disculparte?
@@ -141,13 +141,13 @@ Las tarjetas se pueden colgar en el local y usar en el campamento o en las reuni
 
 ## Notas para el educador
 - **Grupos chicos:** es mejor hacer la actividad en grupos chicos, para que las explicaciones no se hagan demasiado largas.
-- **El cuento:** «Le cadeau» es parte de la «Légende des Baladins», el marco simbólico de los Castores de Les Scouts (Gribou, Boulon y Pistacho son personajes de ese libro). Si no lo consiguen, sirve cualquier cuento en el que un personaje se enoja con sus amigos y después hacen las paces: cortenlo en el momento del enojo.
+- **El cuento:** "Le cadeau" es parte de la "Légende des Baladins", el marco simbólico de los Castores de Les Scouts (Gribou, Boulon y Pistacho son personajes de ese libro). Si no lo consiguen, sirve cualquier cuento en el que un personaje se enoja con sus amigos y después hacen las paces: cortenlo en el momento del enojo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Pistache est fâchée»
+### Baladins: "Pistache est fâchée"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/885-pistache_est_fachee>
 

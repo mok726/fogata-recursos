@@ -181,7 +181,7 @@ Prepará un reporte de investigación sobre un bosque de tu área. Presentá tus
 ## Cierre
 - ¿Qué aprendiste sobre el bosque de tu área?
 - ¿Cómo podemos proteger su valor biológico, cultural y económico?
-- ¿Qué compromiso adquieres para cuidar el bosque local?
+- ¿Qué compromiso asumís para cuidar el bosque local?
 
 ---
 ## Texto original completo de la actividad

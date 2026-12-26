@@ -8,7 +8,7 @@ summary: "Un juego de colas con ventajas desparejas para hablar de desigualdad y
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 55, «Coge la cola [Pique-rabo]»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 55, \"Coge la cola [Pique-rabo]\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -23,7 +23,7 @@ age_group:
 - "scouts"
 momento: "día"
 materials:
-- "«Colas» hechas con bolsas de plástico, tiras de diario o soga"
+- "\"Colas\" hechas con bolsas de plástico, tiras de diario o soga"
 tools: []
 responsible:
 - "Scouter o docente"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://promundoglobal.org/resources/education-sports-equality-activity-guide-practicing-sports-winning-life-project/"
-  caption: "Material completo en que se basa: Instituto Promundo, «Educação e esporte para a igualdade» (2016), pp. 12-13"
+  caption: "Material completo en que se basa: Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), pp. 12-13"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Instituto Promundo, «Educação e esporte para a igualdade» (2016), pp. 12-13"
+- title: "Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), pp. 12-13"
   url: "https://promundoglobal.org/resources/education-sports-equality-activity-guide-practicing-sports-winning-life-project/"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Coge la cola [Pique-rabo]», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Instituto Promundo, «Educação e esporte para a igualdade» (2016), pp. 12-13; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Coge la cola [Pique-rabo]\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), pp. 12-13; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -124,8 +124,8 @@ Un juego de persecución con colas que permite vivir situaciones de desigualdad 
 - Desarrollar valores y actitudes que permiten convivir en paz.
 
 ## Desarrollo
-1. Dale una «cola» a cada uno (se la cuelgan de la cintura, atrás). La consigna es conservarla durante un minuto. Si alguien trata de sacarle la cola a otro en ese minuto, aprovechá para remarcar la importancia de respetar las reglas.
-2. Después, sacale la cola a la mitad del grupo y pediles a todos que traten de tener una cola antes de que digas «¡Se terminó el tiempo!». Todos van a intentar sacarse las colas.
+1. Dale una "cola" a cada uno (se la cuelgan de la cintura, atrás). La consigna es conservarla durante un minuto. Si alguien trata de sacarle la cola a otro en ese minuto, aprovechá para remarcar la importancia de respetar las reglas.
+2. Después, sacale la cola a la mitad del grupo y pediles a todos que traten de tener una cola antes de que digas "¡Se terminó el tiempo!". Todos van a intentar sacarse las colas.
 3. Por último, armá parejas de tamaño y habilidad parecidos y volvé a desafiarlos: ¿quién de cada pareja conserva la cola?
 
 ## Cierre
@@ -138,7 +138,7 @@ Guiá una charla sobre el juego: ¿qué los llevó a querer sacarle la cola a ot
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 55):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 55):**
 
 **Agarra la cola**
 
@@ -153,7 +153,7 @@ Primer ciclo de educación primaria Ciclo superior de educación primaria
 30 minutos
 
 **Materiales necesarios:**
-Materiales para hacer las «colas» (bolsas de plástico, tiras de periódico, cuerda)
+Materiales para hacer las "colas" (bolsas de plástico, tiras de periódico, cuerda)
 
 **Palabras clave:**
 - deportes
@@ -163,8 +163,8 @@ Materiales para hacer las «colas» (bolsas de plástico, tiras de periódico, c
 **Descripción de la actividad**
 
 Este juego diseñado por Instituto Promundo (2016) permite a los alumnos experimentar situaciones de desigualdad y relaciones de poder.
-El profesor proporciona una «cola» a todos los alumnos. Posteriormente, les da instrucciones para que mantengan la cola durante un minuto. Si los alumnos tratan de agarrar la cola de otro compañero durante dicho minuto, el profesor puede aprovechar la oportunidad para reforzar la importancia de seguir las normas.
-A continuación, el profesor agarra la cola de la mitad de los alumnos y les pide a todos que traten de tener una cola antes de que él diga «¡Se acabó el tiempo!». Todos los alumnos tratarán de quitarse las colas. Por último, el profesor empareja a cada alumno con otro que tenga un tamaño y habilidades similares y los volverá a retar para ver quién de cada pareja puede conservar la cola.
+El profesor proporciona una "cola" a todos los alumnos. Posteriormente, les da instrucciones para que mantengan la cola durante un minuto. Si los alumnos tratan de agarrar la cola de otro compañero durante dicho minuto, el profesor puede aprovechar la oportunidad para reforzar la importancia de seguir las normas.
+A continuación, el profesor agarra la cola de la mitad de los alumnos y les pide a todos que traten de tener una cola antes de que él diga "¡Se acabó el tiempo!". Todos los alumnos tratarán de quitarse las colas. Por último, el profesor empareja a cada alumno con otro que tenga un tamaño y habilidades similares y los volverá a retar para ver quién de cada pareja puede conservar la cola.
 Después, el profesor dirige a los alumnos en un debate de reflexión sobre el juego.
 Deben considerar qué les hizo intentar agarrar la cola de otro compañero, qué tipos de desigualdades o diferencias de poder se produjeron y cómo se relacionan con las situaciones en la vida diaria. Este material didáctico anima al profesor a dirigir el debate hacia cuestiones específicas de desigualdad o justicia social relevantes para sus alumnos.
 

@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -145,7 +145,7 @@ Un juego de confianza y comunicación: cada equipo es un barco que navega a cieg
 1. Con dos sillas se arma la boca del puerto: un paso angosto por donde hay que pasar.
 2. Cada equipo se forma en fila india, uno detrás del otro, con las manos en los hombros del de adelante y los ojos vendados. Ese es el barco.
 3. El guía de cada equipo no está vendado y se queda a cierta distancia de su barco.
-4. A la orden de empezar, cada guía le da órdenes a su barco para pilotearlo: «adelante», «más a la izquierda», «despacio», «paren». Los barcos tienen que avanzar hasta pasar entre las dos sillas.
+4. A la orden de empezar, cada guía le da órdenes a su barco para pilotearlo: "adelante", "más a la izquierda", "despacio", "paren". Los barcos tienen que avanzar hasta pasar entre las dos sillas.
 5. Como todos los guías hablan a la vez, cada equipo tiene que prestar mucha atención para seguir la voz del suyo.
 
 **Cómo se gana:** gana el primer equipo que pasa completo por la boca del puerto.
@@ -155,7 +155,7 @@ Un juego de confianza y comunicación: cada equipo es un barco que navega a cieg
 **Obstáculos en la niebla (variante del original):** se ponen varias sillas desparramadas por el salón como obstáculos, y se marca una meta en una punta. Cada equipo, por turno, sale con los ojos vendados desde la otra punta y trata de llegar a la meta. Si un jugador toca un obstáculo, tiene que dar tres vueltas alrededor de él antes de seguir. Se fija un tiempo para cada equipo, y gana el que logra hacer llegar más jugadores a la meta en ese tiempo. Hay que cuidar que no haya ninguna luz fuerte, como una ventana o una lámpara, que les dé una pista de para dónde ir.
 
 ## Cierre
-- ¿Qué instrucciones servían y cuáles no? ¿Qué significa «a la derecha» si el barco está de frente?
+- ¿Qué instrucciones servían y cuáles no? ¿Qué significa "a la derecha" si el barco está de frente?
 - ¿Cómo se sintieron confiando en la voz del capitán?
 
 ## Notas para el educador
@@ -177,7 +177,7 @@ Variation.-Leader may not address his team by name but must rely on his voice be
 A number of chairs as obstacles are placed about the room, and a goal marked at the end. Each team in turn starts at the other end, blindfold, and tries to get to the goal. If a player touches an obstacle he must walk round it three times before going on. Team getting most through in the specified time wins. Care must be taken that there is no bright light to give a hint as to the right direction.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, «Ships in a Fog» y n.º 17, «Obstacles in a Fog». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, "Ships in a Fog" y n.º 17, "Obstacles in a Fog". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

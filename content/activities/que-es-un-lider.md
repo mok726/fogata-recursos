@@ -6,13 +6,13 @@ duration_detail: "Motivación 10 min, información 45 min, práctica 45 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/que-es-un-lider/"
 description: "Los protagonistas cuentan hasta 20 sin turnos ni señales, descubren cualidades de un buen líder a partir de frases célebres, eligen e intercambian los nombres de los líderes que admiran y dramatizan dos estilos de liderazgo según la situación."
-summary: "Primera sesión de la unidad de liderazgo del Cuerpo de Paz: «Contar en grupo», «Frases de liderazgo» (lista de cualidades), «Los mejores líderes» (intercambio de nombres y afiche por grupo) y «Liderazgo según la situación», con dramatizaciones sobre una frase de Theodore Roosevelt y otra de Séneca."
+summary: "Primera sesión de la unidad de liderazgo del Cuerpo de Paz: \"Contar en grupo\", \"Frases de liderazgo\" (lista de cualidades), \"Los mejores líderes\" (intercambio de nombres y afiche por grupo) y \"Liderazgo según la situación\", con dramatizaciones sobre una frase de Theodore Roosevelt y otra de Séneca."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 4, Session 1: What is a Leader?»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 4, Session 1: What is a Leader?\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,7 +35,7 @@ materials:
   - "Papelitos o tarjetas del tamaño de un cuarto de hoja (cuatro por protagonista)"
   - "Lapiceras o lápices"
   - "Papel de papelógrafo, fibras o crayones"
-  - "Papelógrafos «Consignas» y «Nuestros líderes»"
+  - "Papelógrafos \"Consignas\" y \"Nuestros líderes\""
   - "Hoja 1: Frases de liderazgo, recortada en tiras (una por protagonista)"
   - "Hoja 2: Liderar en distintas situaciones, cortada a la mitad (varias copias)"
 tools: []
@@ -149,7 +149,7 @@ image_prompt: "Teenagers standing in a circle in a community hall with eyes half
 # ¿Qué Es un Líder?
 
 ## Resumen
-Reconocer y valorar las cualidades de liderazgo es una fortaleza del desarrollo. Los jóvenes que describen o muestran cualidades de liderazgo tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta primera sesión de la unidad «Liderazgo», los protagonistas descubren con un juego que se puede liderar sin tener el cargo de líder, arman una lista de cualidades de un buen líder a partir de frases célebres, eligen a los líderes que más admiran y comparan dos estilos de liderazgo según la situación.
+Reconocer y valorar las cualidades de liderazgo es una fortaleza del desarrollo. Los jóvenes que describen o muestran cualidades de liderazgo tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta primera sesión de la unidad "Liderazgo", los protagonistas descubren con un juego que se puede liderar sin tener el cargo de líder, arman una lista de cualidades de un buen líder a partir de frases célebres, eligen a los líderes que más admiran y comparan dos estilos de liderazgo según la situación.
 
 ## Objetivos
 - En una actividad grupal, cada protagonista identifica al menos tres ejemplos de líderes de su país o comunidad y enumera al menos tres cualidades de un buen líder.
@@ -158,19 +158,19 @@ Reconocer y valorar las cualidades de liderazgo es una fortaleza del desarrollo.
 ## Preparación
 1. Copiá la Hoja 1 y recortá las frases en tiras, para que cada protagonista tenga una.
 2. Copiá la Hoja 2 y cortala a la mitad (el grupo A recibe la mitad de arriba y el B la de abajo).
-3. Prepará los papelógrafos «Consignas» y «Nuestros líderes» (ver abajo).
+3. Prepará los papelógrafos "Consignas" y "Nuestros líderes" (ver abajo).
 4. Probá el juego de la motivación con algunos colegas para ver cómo funciona. Vos también podés jugar con el grupo.
 
 ## Desarrollo
 ### 1. Motivación: Contar en grupo (10 minutos)
 Los protagonistas prueban qué es ser líder y qué es ser seguidor.
-1. En ronda, mirándose: «Empecemos con un juego simple que creo que les va a resultar bastante difícil. Vamos a contar hasta 20 en grupo, diciendo los números por turnos distintos. Las reglas son:
+1. En ronda, mirándose: "Empecemos con un juego simple que creo que les va a resultar bastante difícil. Vamos a contar hasta 20 en grupo, diciendo los números por turnos distintos. Las reglas son:
    - Solo una persona puede hablar a la vez. Si hablan dos o más, volvemos a empezar desde "uno".
    - Pueden decir todos los números que quieran, pero no dos o más seguidos. Si la misma persona dice dos números seguidos, volvemos a empezar.
    - Los turnos son al azar. No vale ir en orden por la ronda, armar un sistema ni que alguien haga señas para indicar quién sigue.
    - Si hay que volver a empezar, alguien simplemente arranca de nuevo con "uno".
-   ¿Listos? Arrancamos cuando alguien diga "uno"». Jugá vos también.
-2. Ayudá a que recuerden las reglas: lo más simple es decir «uno» para avisar que hay que volver a empezar. La mayoría de los grupos necesitan muchos intentos. Si al grupo le cuesta mucho, que hagan una pausa y propongan cómo mejorar (ir más despacio, cerrar los ojos, escuchar con atención). Si sigue costando, bajá la meta a 15 o incluso a 10 para que lo logren.
+   ¿Listos? Arrancamos cuando alguien diga "uno"". Jugá vos también.
+2. Ayudá a que recuerden las reglas: lo más simple es decir "uno" para avisar que hay que volver a empezar. La mayoría de los grupos necesitan muchos intentos. Si al grupo le cuesta mucho, que hagan una pausa y propongan cómo mejorar (ir más despacio, cerrar los ojos, escuchar con atención). Si sigue costando, bajá la meta a 15 o incluso a 10 para que lo logren.
 3. Sentados en ronda, conversen (la primera, la segunda y las tres últimas son las más importantes):
    - ¿Qué hizo difícil el juego? (Algunos querían ir muy rápido; no se respetaban los turnos; había impaciencia; algunos son atropellados y otros tímidos).
    - ¿Qué nos ayudó a lograrlo? (Fuimos más despacio; mirábamos más al grupo; algunos no dijeron ningún número; algunos dejaron que otros tuvieran su turno).
@@ -179,25 +179,25 @@ Los protagonistas prueban qué es ser líder y qué es ser seguidor.
    - ¿Qué relación tiene este juego con el liderazgo? (A veces no está claro quién es el líder o qué tiene que hacer; cada uno puede liderar aportando en el momento justo).
    - ¿Qué hicimos para poder jugar? (Animarnos; arriesgarnos; esperar para dejar que otro tuviera su turno).
    - ¿Qué cosas importantes de ser seguidor aparecieron en el juego? (Hacen falta seguidores; no todos pueden ocupar un rol de liderazgo).
-4. Cerrá: «En este juego vemos que, aun sin un líder formal, al final pudimos lograrlo. También vimos que ser un buen seguidor tiene ventajas. Para ganar teníamos que incluir a todos. Aunque alguien no hubiera hablado nunca, habría hecho un aporte importante dejando "espacio" para que otros dijeran un número en el momento justo. Hoy vamos a aprender más sobre el liderazgo y sobre cómo podemos ser líderes aunque no tengamos un cargo formal».
+4. Cerrá: "En este juego vemos que, aun sin un líder formal, al final pudimos lograrlo. También vimos que ser un buen seguidor tiene ventajas. Para ganar teníamos que incluir a todos. Aunque alguien no hubiera hablado nunca, habría hecho un aporte importante dejando 'espacio' para que otros dijeran un número en el momento justo. Hoy vamos a aprender más sobre el liderazgo y sobre cómo podemos ser líderes aunque no tengamos un cargo formal".
 
 ### 2. Información: Frases de liderazgo (45 minutos)
 Los protagonistas definen las cualidades de un buen liderazgo.
-1. «Uno de los objetivos de estos encuentros es ayudarlos a desarrollar su capacidad de liderazgo. Por eso es importante que tengan una idea clara de qué es un líder. ¿Qué cualidades dirían que tiene un buen líder?». Escuchá algunas respuestas.
-2. Repartí al azar al menos una frase de la Hoja 1 a cada uno: «Hay muchas cualidades de los buenos líderes y muchos ejemplos de grandes líderes. A cada uno le di un papelito con una frase sobre el liderazgo de alguien famoso. Párense y caminen por el lugar. Muestren su frase a varias personas y lean las de ellos. Si encuentran una que les guste más, pueden cambiarla. Si prefieren la suya, quédense con ella, pero pidan opiniones sobre por qué es especialmente buena».
-3. Armá grupos de tres a cinco, con papel de papelógrafo y fibras. Señalá el papelógrafo «Consignas»: «En su grupo hagan tres cosas: 1) que todos compartan su frase; 2) estudien todas las frases, y 3) hagan una lista de las cualidades de un buen líder. Seguramente tengan que adivinar un poco, pero usen las frases como guía. Por ejemplo, con una frase como la de Napoleón, "Un líder es un comerciante de esperanza", podrían decir que un líder tiene que tener esperanza, o un sueño, o contarle a la gente su sueño. Cualquier cualidad que encuentren está bien. Pueden escribir la lista o hacer dibujos».
+1. "Uno de los objetivos de estos encuentros es ayudarlos a desarrollar su capacidad de liderazgo. Por eso es importante que tengan una idea clara de qué es un líder. ¿Qué cualidades dirían que tiene un buen líder?". Escuchá algunas respuestas.
+2. Repartí al azar al menos una frase de la Hoja 1 a cada uno: "Hay muchas cualidades de los buenos líderes y muchos ejemplos de grandes líderes. A cada uno le di un papelito con una frase sobre el liderazgo de alguien famoso. Párense y caminen por el lugar. Muestren su frase a varias personas y lean las de ellos. Si encuentran una que les guste más, pueden cambiarla. Si prefieren la suya, quédense con ella, pero pidan opiniones sobre por qué es especialmente buena".
+3. Armá grupos de tres a cinco, con papel de papelógrafo y fibras. Señalá el papelógrafo "Consignas": "En su grupo hagan tres cosas: 1) que todos compartan su frase; 2) estudien todas las frases, y 3) hagan una lista de las cualidades de un buen líder. Seguramente tengan que adivinar un poco, pero usen las frases como guía. Por ejemplo, con una frase como la de Napoleón, 'Un líder es un comerciante de esperanza', podrían decir que un líder tiene que tener esperanza, o un sueño, o contarle a la gente su sueño. Cualquier cualidad que encuentren está bien. Pueden escribir la lista o hacer dibujos".
 4. A los 25 minutos, que cada grupo comparta una cualidad mientras la anotás en un papelógrafo a la vista. Cuando todos hayan compartido una, den otra vuelta o dos hasta tener todas las cualidades en un solo papelógrafo. **Guardalo**: se vuelve a usar en la próxima sesión, [Liderazgo en Equipo](/activities/liderazgo-en-equipo/), y en [Mi Rol de Liderazgo](/activities/mi-rol-de-liderazgo/).
-5. Cerrá: «Hay muchas formas de pensar el liderazgo y muchas cualidades de los buenos líderes. Vamos a hablar más de ellas mirando lo que hacen algunos líderes que ustedes conocen».
+5. Cerrá: "Hay muchas formas de pensar el liderazgo y muchas cualidades de los buenos líderes. Vamos a hablar más de ellas mirando lo que hacen algunos líderes que ustedes conocen".
 
-> **Nota para el educador:** si te preocupa que a algunos les cueste leer, leé cada frase en voz alta antes de entregarla, o que trabajen en parejas para ayudarse. Otra opción: leé las frases en voz alta (si querés, también escritas en un papelógrafo) y que «voten con los pies», yendo a un sector del lugar si les gusta la frase y a otro si no; después conversen brevemente la votación.
+> **Nota para el educador:** si te preocupa que a algunos les cueste leer, leé cada frase en voz alta antes de entregarla, o que trabajen en parejas para ayudarse. Otra opción: leé las frases en voz alta (si querés, también escritas en un papelógrafo) y que "voten con los pies", yendo a un sector del lugar si les gusta la frase y a otro si no; después conversen brevemente la votación.
 
 ### 3. Práctica: Los mejores líderes (45 minutos)
 Los protagonistas identifican líderes que encarnan las cualidades de la lista.
-1. Repartí cuatro papelitos y lápices: «Piensen en personas que conozcan y que consideren buenos líderes. Pueden ser de su país (políticos, deportistas, militares, figuras sociales), de su comunidad (el intendente, comerciantes, gente de organizaciones sociales), de la escuela (el director, orientadores, docentes, entrenadores, alumnos), de su comunidad religiosa (el sacerdote, pastor, rabino o imán, un laico referente, un dirigente juvenil) o de su familia (un padre, un hermano mayor, una tía). Traten de pensar en cuatro y escriban un nombre en cada papelito. Al lado agreguen una o dos palabras sobre quién es, como "mi hermano mayor" o "la dirigente del grupo juvenil", por si otros no la conocen. Escriban claro, porque otros van a leer sus papeles».
-2. Juntá los papelitos, mezclalos y repartí tres a cada uno al azar. Desparramá los que sobren en una mesa o en el piso, a la vista. «Les di tres papelitos con nombres de líderes. Ordénenlos, con el que les parezca mejor líder arriba». Puede pasar que a alguien le toque alguien que no conoce, o que ninguno le parezca buen líder: está bien, para eso es el paso siguiente.
-3. «Quizás tengan un nombre que escribieron ustedes y otros que no. Algunos pueden ser de líderes que no conocen. Seguramente algunos les parezcan buenos y otros mejores. Quiero que consigan tres papelitos con personas que les parezcan líderes excepcionales. Cuando dé la señal, caminen y miren los nombres que tienen los demás. Cambien sus papelitos por otros de personas que les parezcan mejores líderes. Tienen que hacer al menos un cambio, aunque ya les gusten todos. Si no encuentran con quién cambiar, pueden cambiar con los de la mesa (o el piso)».
-4. Dales varios minutos para intercambiar. Después: «Formen un grupo de tres a seis. Miren todos los líderes que tienen y elijan tres en los que todos estén de acuerdo en que son los mejores».
-5. Repartí papel de papelógrafo y fibras y mostrá «Nuestros líderes»: «Para cada uno de los tres que eligieron, escriban el nombre, algo que ayudó a lograr como líder y sus cualidades de liderazgo más fuertes. Pueden usar la lista de antes o escribir cualidades nuevas que descubran».
+1. Repartí cuatro papelitos y lápices: "Piensen en personas que conozcan y que consideren buenos líderes. Pueden ser de su país (políticos, deportistas, militares, figuras sociales), de su comunidad (el intendente, comerciantes, gente de organizaciones sociales), de la escuela (el director, orientadores, docentes, entrenadores, alumnos), de su comunidad religiosa (el sacerdote, pastor, rabino o imán, un laico referente, un dirigente juvenil) o de su familia (un padre, un hermano mayor, una tía). Traten de pensar en cuatro y escriban un nombre en cada papelito. Al lado agreguen una o dos palabras sobre quién es, como 'mi hermano mayor' o 'la dirigente del grupo juvenil', por si otros no la conocen. Escriban claro, porque otros van a leer sus papeles".
+2. Juntá los papelitos, mezclalos y repartí tres a cada uno al azar. Desparramá los que sobren en una mesa o en el piso, a la vista. "Les di tres papelitos con nombres de líderes. Ordénenlos, con el que les parezca mejor líder arriba". Puede pasar que a alguien le toque alguien que no conoce, o que ninguno le parezca buen líder: está bien, para eso es el paso siguiente.
+3. "Quizás tengan un nombre que escribieron ustedes y otros que no. Algunos pueden ser de líderes que no conocen. Seguramente algunos les parezcan buenos y otros mejores. Quiero que consigan tres papelitos con personas que les parezcan líderes excepcionales. Cuando dé la señal, caminen y miren los nombres que tienen los demás. Cambien sus papelitos por otros de personas que les parezcan mejores líderes. Tienen que hacer al menos un cambio, aunque ya les gusten todos. Si no encuentran con quién cambiar, pueden cambiar con los de la mesa (o el piso)".
+4. Dales varios minutos para intercambiar. Después: "Formen un grupo de tres a seis. Miren todos los líderes que tienen y elijan tres en los que todos estén de acuerdo en que son los mejores".
+5. Repartí papel de papelógrafo y fibras y mostrá "Nuestros líderes": "Para cada uno de los tres que eligieron, escriban el nombre, algo que ayudó a lograr como líder y sus cualidades de liderazgo más fuertes. Pueden usar la lista de antes o escribir cualidades nuevas que descubran".
 6. Que cada grupo presente uno de sus líderes y su cualidad, y sigan por turnos hasta presentar todos, o hasta que queden unos 7 a 10 minutos para conversar. Conversen (la segunda, la tercera y la cuarta son las más importantes):
    - ¿Qué personas les sorprende ver en la lista de líderes?
    - ¿Qué cualidades de liderazgo tienen en común?
@@ -205,13 +205,13 @@ Los protagonistas identifican líderes que encarnan las cualidades de la lista.
    - ¿Qué líderes les inspiran más y por qué?
    - Si pudieran hacerle una pregunta a alguno de estos líderes, ¿qué le preguntarían?
 7. Si hay tiempo, que piensen en silencio dos minutos qué cualidades de liderazgo tienen hoy y cuáles les gustaría fortalecer. Preguntá si uno o dos quieren compartir.
-8. Cerrá: «Es muy importante identificar las cualidades de un buen liderazgo para aprender a usarlas en nuestras propias situaciones. Conocer ejemplos de líderes y cómo usan sus mejores cualidades nos ayuda a liderar mejor. Y cuando tengan una oportunidad de liderar, pueden preguntarse: "¿Qué haría mi líder favorito?"».
+8. Cerrá: "Es muy importante identificar las cualidades de un buen liderazgo para aprender a usarlas en nuestras propias situaciones. Conocer ejemplos de líderes y cómo usan sus mejores cualidades nos ayuda a liderar mejor. Y cuando tengan una oportunidad de liderar, pueden preguntarse: '¿Qué haría mi líder favorito?'".
 
 ### 4. Aplicación: Liderazgo según la situación (20 minutos)
 Los protagonistas identifican situaciones que piden distintas formas de liderar.
-1. «Hablamos de las cualidades del liderazgo e identificaron personas que las ponen en práctica. Ahora quiero que piensen si hay cualidades que funcionan mejor en algunas situaciones que en otras».
-2. Dividí al grupo en dos mitades, A y B, y dale a cada una su mitad de la Hoja 2: «Cada grupo tiene una frase de un líder exitoso. Son muy distintas, pero las dos dan consejos importantes para quien lidera. ¿Alguien de cada grupo la lee en voz alta?». Explicá qué significa «llevar un gran garrote» (tener fuerza y dejar en claro que podés usarla) y aclarado cualquier otra duda.
-3. «Cada frase representa un estilo distinto de pensar el liderazgo. Las dos tienen algo de verdad, según la situación. Conversen en su grupo: ¿qué significa para ustedes la frase? ¿Cuándo sería una forma efectiva de liderar? ¿En qué situación querrían que alguien los liderara así? Después presenten una dramatización muy corta, de 2 o 3 minutos, que muestre una situación en la que ese tipo de liderazgo sea efectivo. Tienen unos 8 minutos para conversar y prepararla».
+1. "Hablamos de las cualidades del liderazgo e identificaron personas que las ponen en práctica. Ahora quiero que piensen si hay cualidades que funcionan mejor en algunas situaciones que en otras".
+2. Dividí al grupo en dos mitades, A y B, y dale a cada una su mitad de la Hoja 2: "Cada grupo tiene una frase de un líder exitoso. Son muy distintas, pero las dos dan consejos importantes para quien lidera. ¿Alguien de cada grupo la lee en voz alta?". Explicá qué significa "llevar un gran garrote" (tener fuerza y dejar en claro que podés usarla) y aclarado cualquier otra duda.
+3. "Cada frase representa un estilo distinto de pensar el liderazgo. Las dos tienen algo de verdad, según la situación. Conversen en su grupo: ¿qué significa para ustedes la frase? ¿Cuándo sería una forma efectiva de liderar? ¿En qué situación querrían que alguien los liderara así? Después presenten una dramatización muy corta, de 2 o 3 minutos, que muestre una situación en la que ese tipo de liderazgo sea efectivo. Tienen unos 8 minutos para conversar y prepararla".
 4. Recorré los grupos respondiendo dudas. Que cada grupo presente su dramatización. Conversen (las tres primeras son las más importantes):
    - ¿En qué otras situaciones querrían un líder más directo, como en la frase del grupo A? (Cuando hace falta actuar rápido, como en una emergencia; cuando se probó negociar y no funcionó; cuando sabés que tenés razón; cuando creés que otros también podrían usar la fuerza).
    - ¿En qué otras situaciones querrían un líder menos directo, como en la frase del grupo B? (Cuando hay que incluir las ideas de mucha gente; cuando hay tiempo para conversar, planificar, pensar y organizarse; cuando hay que atender a una coalición, un grupo grande de personas muy distintas con necesidades distintas).
@@ -221,9 +221,9 @@ Los protagonistas identifican situaciones que piden distintas formas de liderar.
    - ¿En qué situaciones usaron ustedes alguno de estos tipos de liderazgo?
 
 ## Cierre
-«Hoy hablamos de lo básico de ser líder. Con el juego del principio aprendimos que hay momentos en que podemos tener un rol de liderazgo aunque no tengamos el título de líder. Elegimos nuestras frases favoritas e identificamos las cualidades de los buenos líderes (señalá el papelógrafo del grupo y destacá algunas cualidades clave). Después identificamos líderes que conocemos y sus cualidades. Por último, hablamos de dos tipos distintos de liderazgo y aprendimos que su efectividad a veces depende de la situación. Tengan en cuenta que todos los líderes de los que hablamos empezaron como ustedes. Se hicieron buenos líderes aprendiendo de sus experiencias y descubriendo cómo usar sus habilidades de forma distinta en distintas situaciones. En el próximo encuentro vamos a hablar más del liderazgo y de cómo trabajar mejor con todas las personas distintas de un equipo».
+"Hoy hablamos de lo básico de ser líder. Con el juego del principio aprendimos que hay momentos en que podemos tener un rol de liderazgo aunque no tengamos el título de líder. Elegimos nuestras frases favoritas e identificamos las cualidades de los buenos líderes (señalá el papelógrafo del grupo y destacá algunas cualidades clave). Después identificamos líderes que conocemos y sus cualidades. Por último, hablamos de dos tipos distintos de liderazgo y aprendimos que su efectividad a veces depende de la situación. Tengan en cuenta que todos los líderes de los que hablamos empezaron como ustedes. Se hicieron buenos líderes aprendiendo de sus experiencias y descubriendo cómo usar sus habilidades de forma distinta en distintas situaciones. En el próximo encuentro vamos a hablar más del liderazgo y de cómo trabajar mejor con todas las personas distintas de un equipo".
 
-La evaluación va integrada en la sesión: los ejemplos de líderes se evalúan en la conversación de «Los mejores líderes»; las cualidades, en el paso 4 de «Frases de liderazgo»; los estilos con sus ventajas y desventajas, en la conversación de «Liderazgo según la situación».
+La evaluación va integrada en la sesión: los ejemplos de líderes se evalúan en la conversación de "Los mejores líderes"; las cualidades, en el paso 4 de "Frases de liderazgo"; los estilos con sus ventajas y desventajas, en la conversación de "Liderazgo según la situación".
 
 ### Papelógrafo: Consignas
 1. Que todos compartan su frase.
@@ -235,41 +235,41 @@ Para cada uno de sus tres líderes: **Nombre** / **Un logro importante** / **Cua
 
 ### Hoja 1: Frases de liderazgo
 Recortá las frases en tiras, una por protagonista. Si hay más protagonistas que frases, repetí algunas; si hay más frases que protagonistas, asegurate de incluir frases de distintas culturas.
-- «Liderar es el arte de lograr que otro haga lo que querés que se haga porque él quiere hacerlo». Dwight D. Eisenhower
-- «Es mejor liderar desde atrás y poner a otros adelante, sobre todo cuando se celebra una victoria o pasan cosas buenas. Cuando hay peligro, te ponés en la primera línea. Así la gente va a valorar tu liderazgo». Nelson Mandela
-- «Supongo que alguna vez liderar significaba tener músculos; pero hoy significa llevarse bien con la gente». Mahatma Gandhi
-- «No podés ser líder y pedirle a otros que te sigan si no sabés también seguir». Sam Rayburn
-- «No se lidera señalando y diciéndole a la gente adónde ir. Se lidera yendo a ese lugar y mostrando por qué vale la pena». Ken Kesey
-- «Si tus acciones inspiran a otros a soñar más, aprender más, hacer más y ser más, sos un líder». John Quincy Adams
-- «El liderazgo debería nacer de entender las necesidades de quienes se verán afectados por él». Marian Anderson
-- «Un líder es quien conoce el camino, recorre el camino y muestra el camino». John C. Maxwell
-- «Un líder es mejor cuando la gente apenas sabe que existe; cuando su obra está hecha y su objetivo cumplido, dirán: lo hicimos nosotros». Lao Tse
-- «Liderar y aprender son indispensables el uno para el otro». John Fitzgerald Kennedy
-- «Nada prueba tanto la capacidad de alguien para liderar a otros como lo que hace día a día para liderarse a sí mismo». Thomas J. Watson padre
-- «Quien no sabe obedecer no sabe mandar». Benjamin Franklin
-- «Un líder es un comerciante de esperanza». Napoleón Bonaparte
-- «El liderazgo no siempre lleva el arnés del compromiso». Woodrow Wilson
-- «Para nosotros, en Jemez [un pueblo originario de Nuevo México], somos líderes entre iguales… En algún momento te llaman y te dan ciertas responsabilidades como líder. La gente lo respeta. Pero cuando termina tu tiempo, volvés a estar entre iguales». Benny Shendo
-- «El liderazgo se da en todos los niveles de una organización, y nadie puede eludir esa responsabilidad». Jerry Junkins
-- «Nada es tan poderoso como la influencia silenciosa de un buen ejemplo». James Kent
-- «Cooperar con los demás. Percepción, experiencia, tenacidad. Saber cuándo liderar y cuándo seguir». Deng Ming-Dao
-- «El líder es un maestro que triunfa sin llevarse el mérito. Y, como no se lo lleva, lo recibe». Lao Tse
-- «Si él trabaja para vos, vos trabajás para él». Proverbio japonés
-- «El camino al liderazgo es el servicio». Proverbio samoano
+- "Liderar es el arte de lograr que otro haga lo que querés que se haga porque él quiere hacerlo". Dwight D. Eisenhower
+- "Es mejor liderar desde atrás y poner a otros adelante, sobre todo cuando se celebra una victoria o pasan cosas buenas. Cuando hay peligro, te ponés en la primera línea. Así la gente va a valorar tu liderazgo". Nelson Mandela
+- "Supongo que alguna vez liderar significaba tener músculos; pero hoy significa llevarse bien con la gente". Mahatma Gandhi
+- "No podés ser líder y pedirle a otros que te sigan si no sabés también seguir". Sam Rayburn
+- "No se lidera señalando y diciéndole a la gente adónde ir. Se lidera yendo a ese lugar y mostrando por qué vale la pena". Ken Kesey
+- "Si tus acciones inspiran a otros a soñar más, aprender más, hacer más y ser más, sos un líder". John Quincy Adams
+- "El liderazgo debería nacer de entender las necesidades de quienes se verán afectados por él". Marian Anderson
+- "Un líder es quien conoce el camino, recorre el camino y muestra el camino". John C. Maxwell
+- "Un líder es mejor cuando la gente apenas sabe que existe; cuando su obra está hecha y su objetivo cumplido, dirán: lo hicimos nosotros". Lao Tse
+- "Liderar y aprender son indispensables el uno para el otro". John Fitzgerald Kennedy
+- "Nada prueba tanto la capacidad de alguien para liderar a otros como lo que hace día a día para liderarse a sí mismo". Thomas J. Watson padre
+- "Quien no sabe obedecer no sabe mandar". Benjamin Franklin
+- "Un líder es un comerciante de esperanza". Napoleón Bonaparte
+- "El liderazgo no siempre lleva el arnés del compromiso". Woodrow Wilson
+- "Para nosotros, en Jemez [un pueblo originario de Nuevo México], somos líderes entre iguales… En algún momento te llaman y te dan ciertas responsabilidades como líder. La gente lo respeta. Pero cuando termina tu tiempo, volvés a estar entre iguales". Benny Shendo
+- "El liderazgo se da en todos los niveles de una organización, y nadie puede eludir esa responsabilidad". Jerry Junkins
+- "Nada es tan poderoso como la influencia silenciosa de un buen ejemplo". James Kent
+- "Cooperar con los demás. Percepción, experiencia, tenacidad. Saber cuándo liderar y cuándo seguir". Deng Ming-Dao
+- "El líder es un maestro que triunfa sin llevarse el mérito. Y, como no se lo lleva, lo recibe". Lao Tse
+- "Si él trabaja para vos, vos trabajás para él". Proverbio japonés
+- "El camino al liderazgo es el servicio". Proverbio samoano
 
 ### Hoja 2: Liderar en distintas situaciones
 Imprimí varias copias y cortalas a la mitad; no hace falta una por protagonista.
 
 **Grupo A.** Conversen sobre la frase. ¿Cuándo sería una forma efectiva de liderar? ¿En qué situación querrían que alguien los liderara así? Presenten una dramatización corta, de 2 a 3 minutos, que muestre cuándo sería efectivo este tipo de liderazgo. Tienen 8 minutos para prepararla.
-> «Hablá suave y llevá un gran garrote: vas a llegar lejos». Theodore Roosevelt, presidente de Estados Unidos
+> "Hablá suave y llevá un gran garrote: vas a llegar lejos". Theodore Roosevelt, presidente de Estados Unidos
 
 **Grupo B.** Las mismas consignas.
-> «Quien tiene un gran poder debería usarlo con suavidad». Séneca, filósofo romano
+> "Quien tiene un gran poder debería usarlo con suavidad". Séneca, filósofo romano
 
 ## Notas para el educador
 - Sé sensible a las diferencias culturales sobre qué es un líder. Muchos ejemplos y frases de liderazgo vienen de culturas occidentales: sumá todos los ejemplos que puedas de otras culturas y de la tuya. Pedile al grupo ejemplos de buen liderazgo de su propia cultura e incorporalos a la sesión (en Argentina, por ejemplo, referentes de la comunidad, del barrio, del deporte o de los pueblos originarios).
 - Si querés más frases, la sesión sugiere buscarlas en sitios de citas sobre liderazgo.
-- En el movimiento scout, «Contar en grupo» y «Los mejores líderes» encajan muy bien en un consejo de patrulla o de equipo.
+- En el movimiento scout, "Contar en grupo" y "Los mejores líderes" encajan muy bien en un consejo de patrulla o de equipo.
 
 ## Texto original completo de la actividad
 

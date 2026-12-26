@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "The PeaceJam Foundation"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Your Unique Potential»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Your Unique Potential\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -63,13 +63,13 @@ references:
   - title: "Your Unique Potential"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo «Compassion in Action» de The PeaceJam Foundation, incluida por la AMGS en su paquete."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo \"Compassion in Action\" de The PeaceJam Foundation, incluida por la AMGS en su paquete."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -77,7 +77,7 @@ attributions:
     role: "autora y titular de los derechos de autor"
     year: 2020
   - entity: "The PeaceJam Foundation"
-    role: "autora de la actividad original (currículo «Compassion in Action»), incluida por la AMGS en su paquete"
+    role: "autora de la actividad original (currículo \"Compassion in Action\"), incluida por la AMGS en su paquete"
   - entity: "Mariano S. Cosentino"
     role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
@@ -124,7 +124,7 @@ rama_rovers:
 # Mi Potencial Único
 
 ## Resumen
-Cada uno piensa qué aporta a los demás, el grupo le escribe palabras sobre lo que aporta y después lo actúan sin sonido. Así se valora lo que cada persona suma al mundo y se piensa cómo usarlo para construir paz. Es una actividad de la etapa «Firmes».
+Cada uno piensa qué aporta a los demás, el grupo le escribe palabras sobre lo que aporta y después lo actúan sin sonido. Así se valora lo que cada persona suma al mundo y se piensa cómo usarlo para construir paz. Es una actividad de la etapa "Firmes".
 
 ## Objetivos
 - Reconocer el valor propio y el de cada integrante del grupo.
@@ -133,11 +133,11 @@ Cada uno piensa qué aporta a los demás, el grupo le escribe palabras sobre lo 
 ## Preparación
 - Leé la definición de paz y construcción de paz (abajo). Necesitás pared o piso para pegar hojas.
 
-**Para leer en voz alta: qué es la paz y qué es construir paz.** «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía.»
+**Para leer en voz alta: qué es la paz y qué es construir paz.** "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía."
 
 ## Desarrollo
-1. Leé en voz alta: «Cada uno tiene habilidades y una forma de ver el mundo únicas: cada uno tiene un potencial único. Vamos a explorar parte de ese potencial y cómo podemos usarlo para armar una comunidad que incluya a todos, adentro y afuera de los scouts.»
-2. Cada uno piensa tres cosas buenas que la gente diría que aporta. ¿Cómo completaría cada uno de estos grupos la frase «Con (tu nombre) siempre podemos contar para ___, ___ y ___»?
+1. Leé en voz alta: "Cada uno tiene habilidades y una forma de ver el mundo únicas: cada uno tiene un potencial único. Vamos a explorar parte de ese potencial y cómo podemos usarlo para armar una comunidad que incluya a todos, adentro y afuera de los scouts."
+2. Cada uno piensa tres cosas buenas que la gente diría que aporta. ¿Cómo completaría cada uno de estos grupos la frase "Con (tu nombre) siempre podemos contar para ___, ___ y ___"?
    - Tus primeros amigos, cuando tenías unos cinco años.
    - Tus dirigentes scouts.
    - Tus amigos y compañeros de la escuela o del club.
@@ -152,16 +152,16 @@ En los equipos, charlen dos preguntas, una de cada grupo:
 - ¿Por qué es importante valorar las distintas formas en que la gente aporta al mundo? ¿Cómo pueden usar su potencial único para construir paz en su barrio?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Pedí que las palabras sean siempre positivas y revisá las hojas antes de devolverlas.
 
 ## Texto original completo de la actividad
 
-Actividad «Your Unique Potential» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Your Unique Potential" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 YOUR UNIQUE POTENTIAL Feel empowered by recognising your personal value to the world. BE PREPARED Read the definition of peace and peacebuilding on page eight., you will need wall or floor space for writing. YOU WILL NEED A pen and paper. IDEA PROVIDED BY The PeaceJam Foundation ACTIVITY STEPS 1. Read aloud We all have unique skills and perspective (ways of seeing the world). In other words, we each have unique potential. We are going to explore some of the unique potential that each of us offers and how we can use this potential to create an inclusive community inside and outside of Girl Guiding and Girl Scouting. 2. Think about three positive things that people would say you contribute. How would each of the following groups would answer this question about you: “We can always count on (YOUR NAME) for ______, _____, and _____.” Your first friends when you were about five years old Your Girl Guide or Girl Scout leaders. Your friends and classmates in school or teammates in a sports club. 3. Now think about the unique potential of the others in your group. Write your name in the middle of a piece of paper and put it on the floor or the wall. 4. You will have 90 seconds to write one word on other people’s pieces of paper to describe their contributions. 5. Divide in teams of three to five. Choose one of the contributions you think best describes you and act it out without using any sound. 6. Have your team guess what contribution it is. 7. Let’s reflect Reflect on two questions in your small teams. Choose 1 question from this section: Were the contributions you came up with for yourself easy to think of? Why do think that is? How are your three contributions reflective of your unique potential, what do they say about you? Which of these contributions are most valued by your group? Community? Society in general? Why do you think that is? Choose 1 question from this section: Why is it important to value the different ways people contribute to the world? How can you use your unique potential to build peace in your local area? This activity is from the PeaceJam Foundation Compassion in Action curriculum
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Your Unique Potential». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Your Unique Potential". London: WAGGGS.

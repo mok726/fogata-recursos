@@ -4,7 +4,7 @@ title: "Gran Debate de las Redes"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/gran-debate-de-las-redes/"
-description: "Debate en equipos a favor y en contra de una afirmación sobre redes sociales (por ejemplo, «las redes mejoraron la forma en que nos comunicamos»), con investigación previa y conclusiones."
+description: "Debate en equipos a favor y en contra de una afirmación sobre redes sociales (por ejemplo, \"las redes mejoraron la forma en que nos comunicamos\"), con investigación previa y conclusiones."
 summary: "Debatir si las redes nos acercan o nos alejan."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «The big social media debate» (The Scout Association)"
+  - title: "Idea de base: \"The big social media debate\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/the-big-social-media-debate/"
 
 # ========== LICENCIA ==========

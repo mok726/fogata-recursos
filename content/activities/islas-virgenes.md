@@ -5,7 +5,7 @@ duration: "5 días"
 duration_detail: "Cinco días seguidos: dos sesiones de 50 a 60 minutos y tres de 30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/islas-virgenes/"
-description: "Con bidones cortados, tierra, piedras y lentejas germinadas, cada patrulla arma tres islas: una de roca, una de tierra desnuda y una con «bosque». Durante cinco días les hace llover y anota qué pasa con el suelo."
+description: "Con bidones cortados, tierra, piedras y lentejas germinadas, cada patrulla arma tres islas: una de roca, una de tierra desnuda y una con \"bosque\". Durante cinco días les hace llover y anota qué pasa con el suelo."
 summary: "Fabricar islas en bidones para ver en una semana cómo se pierde el suelo."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -13,12 +13,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996)"
+  - "Basada en \"Guía de actividades para la educación ambiental\", Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - ceneam
 
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Fichas de actividades para las ramas/secciones educativas\" (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Guía de actividades para la educación ambiental\", Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -146,7 +146,7 @@ rama_rovers:
 # Islas Vírgenes
 
 ## Resumen
-Una experiencia para «fabricar» islas, con plantas y todo, y simular cómo se forma el suelo, cómo se erosiona y cómo se desertifica.
+Una experiencia para "fabricar" islas, con plantas y todo, y simular cómo se forma el suelo, cómo se erosiona y cómo se desertifica.
 
 ## Objetivos
 - Conocer los efectos de la erosión del agua.
@@ -162,19 +162,19 @@ Un explorador que recorrió medio mundo se enamoró de un archipiélago de tres 
 2. **Rocas:** en el fondo del embudo, dos o tres piedras grandes y después grava.
 3. **Suelo:** dos de las tres islas llevan tierra negra encima de la grava. Cada centímetro de suelo tarda cientos de años en formarse.
 4. **Vegetación:** el día anterior se ponen las lentejas en remojo. Se cubren con ellas **solo una** de las islas con tierra.
-5. **Clima:** cada botella tiene la tapa agujereada y marcas cada 200 ml, y lleva el nombre de una isla. Una vez por día se hace «llover» despacio 200 ml sobre cada isla.
+5. **Clima:** cada botella tiene la tapa agujereada y marcas cada 200 ml, y lleva el nombre de una isla. Una vez por día se hace "llover" despacio 200 ml sobre cada isla.
 
 ## Desarrollo
 1. **Día 1:** cada patrulla recibe su material, arma su archipiélago en un lugar con sol y le pone nombre a cada isla.
 2. **Días 2 a 4:** cada día hacen llover y anotan en la ficha: cuánto tarda el agua en llegar al mar, hasta dónde llega y de qué color está.
 3. **Día 5:** resumen los cambios, escriben conclusiones y recomendaciones, y un vocero las presenta.
-4. Conversen: ¿en qué isla vivirían y por qué? ¿Qué pasa con las otras? ¿Cómo conseguirían comida? ¿Qué harían para conservar el suelo de la isla pelada? ¿Qué pasaría si talaran el «bosque»?
+4. Conversen: ¿en qué isla vivirían y por qué? ¿Qué pasa con las otras? ¿Cómo conseguirían comida? ¿Qué harían para conservar el suelo de la isla pelada? ¿Qué pasaría si talaran el "bosque"?
 
 > **Dato:** hacen falta entre 100 y 2.500 años para formar 2,5 cm de suelo, y alcanzan 10 años para perderlo si no se cuida.
 
 ### Variantes
 - Hacer llover mucho de golpe y comparar.
-- Evaporar el agua del «mar» y pesar la tierra que arrastró.
+- Evaporar el agua del "mar" y pesar la tierra que arrastró.
 - Seguir en las noticias los problemas de suelo de tu zona: incendios, inundaciones, desmontes, asfalto.
 
 > **Nota de seguridad:** cortar los bidones con supervisión adulta.

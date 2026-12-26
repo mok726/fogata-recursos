@@ -9,7 +9,7 @@ summary: "Escuchar la historia de Amrita y crear un jardín para valorar lo que 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future» (2023): «Create Your Own Garden»"
+  - "AMGS – World Thinking Day 2023 Activity Pack: \"Our World, Our Peaceful Future\" (2023): \"Create Your Own Garden\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2023"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Create Your Own Garden"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2022
-    series: "World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»"
+    series: "World Thinking Day 2023 Activity Pack: \"Our World, Our Peaceful Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -149,7 +149,7 @@ Después de ver la paz que nace de la armonía natural y la importancia del equi
    - Cuiden un jardín que ya exista y denle un poco de cariño.
    - Armen una maqueta en 3D de un jardín con materiales reciclados.
    - Hagan un collage de jardín con figuras recortadas (el original trae láminas en el anexo).
-   - Hagan flores de origami y «plántenlas» en la sala de reunión.
+   - Hagan flores de origami y "plántenlas" en la sala de reunión.
    - Usen la tecnología para crear la imagen digital de un jardín.
 3. Busquen inspiración en jardines de distintas partes del mundo.
 
@@ -159,19 +159,19 @@ Después de ver la paz que nace de la armonía natural y la importancia del equi
 - Final del cuento: gracias a todos los jardines, a la mañana siguiente el bosque es todavía más grande y hermoso. Miku, arrepentida, recorre el mundo contando cómo la gente protegió la naturaleza, y cómo la puso en peligro, para que el ambiente esté siempre a salvo.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2023 de la AMGS («Nuestro Mundo, Nuestro Futuro en Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2023 de la AMGS ("Nuestro Mundo, Nuestro Futuro en Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - La historia de Amrita se basa en un relato de Rajastán (India) sobre una mujer real que defendió lo que creía. Se parece a la historia de **Amrita Devi**, de la comunidad bishnoi, que en el siglo XVIII murió abrazada a un árbol para protegerlo. Su ejemplo inspiró el movimiento Chipko de los años setenta. El paquete la ubica en los años 1300: si cuentan la historia real, aclaren que hay versiones distintas.
 - El original invita a compartir fotos de los jardines con WAGGGS y con la etiqueta #WTD2023. Antes de publicar fotos de menores, pidan permiso a las familias.
-- La actividad final del paquete, «Walk the World» (caminar juntando donaciones para el Fondo del Día Mundial del Pensamiento), es una colecta y no se incluyó.
-- **El cuento del paquete 2023:** todo el paquete sigue «La búsqueda de Miku». Miku le pide tanto al bosque que este desaparece, y el grupo tiene que viajar por el mundo arreglando lo que se rompió. Cada parte del cuento se inspira en relatos de distintas regiones: Estonia (Miku), el pueblo zuñi de América del Norte (las Doncellas del Maíz), un cuento nigeriano sobre el *ubuntu* (el ratón y la trampa), la mitología árabe (Bahamut, el pez gigante que sostiene la tierra) y Rajastán, en India (Amrita). En cada parte se elige una actividad. Si algún concepto de esos relatos es distinto de la cultura del grupo, conviene explicarlo.
+- La actividad final del paquete, "Walk the World" (caminar juntando donaciones para el Fondo del Día Mundial del Pensamiento), es una colecta y no se incluyó.
+- **El cuento del paquete 2023:** todo el paquete sigue "La búsqueda de Miku". Miku le pide tanto al bosque que este desaparece, y el grupo tiene que viajar por el mundo arreglando lo que se rompió. Cada parte del cuento se inspira en relatos de distintas regiones: Estonia (Miku), el pueblo zuñi de América del Norte (las Doncellas del Maíz), un cuento nigeriano sobre el *ubuntu* (el ratón y la trampa), la mitología árabe (Bahamut, el pez gigante que sostiene la tierra) y Rajastán, en India (Amrita). En cada parte se elige una actividad. Si algún concepto de esos relatos es distinto de la cultura del grupo, conviene explicarlo.
 
 ## Texto original completo de la actividad
 
-Actividad «Create Your Own Garden» del paquete *World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Create Your Own Garden" del paquete *World Thinking Day 2023 Activity Pack: "Our World, Our Peaceful Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Now you have completed your activity, with a happy sigh, the earth became quiet and still. Brilliant! Now people can comfortably live with nature, looking after any plants and animals who need their help. Amrita Luckily, you're not the only people trying to rebuild the environment. There's one more hero to meet - Amrita! Her forest has regrown thanks to your actions so far, but it's not safe yet. Like Miku, people around the world keep demanding too much of nature, including the king of Amrita's country. He looked at the giant trees in his forest and imagined huge buildings for all his subjects, so he sent his wood cutters to cut down the whole wood. Amrita grabbed a tree and hugged it tightly, but the wood cutters escaped to other trees and began to chop them to pieces! Amrita saw her friends hug each other with fear, and the animals and birds that lived in the forest ran away frightened. As night fell and the wood cutters stopped, she knew she had just hours to find a peaceful solution - or her home would be gone forever! There had to be another solution to the problem, and she was determined to find it. Maybe she could grow even more plants to show the king and his wood cutters the beauty that they were destroying by their greed. Amrita needs your help to accomplish her goal in such a short time. Now it's time for you to act to support nature - help Amrita rebuild the missing parts of the forest by creating a miniature garden from plants, objects, or even on your computer. Then continue to the final section of the story. Sangam Sangam was first imagined at the 1956 WAGGGS International Commissioners’ meeting in New Delhi. The name Sangam was chosen for its meaning in the ancient language of Sanskrit: ‘Coming Together’. ACTIVITY 3 Create Your Own Garden Now that you have seen the peace that can come from natural harmony and learned about the importance of balance in the natural world, make your own world a little brighter by creating a garden. Your garden can take whatever format suits you best, just focus on creating something that will help you and others appreciate what nature provides for us all. You can create an individual garden or build one together with your unit or a small group. Preparation & Materials This will vary based on which of the options you choose to build your garden. The wood cutters couldn't move for peaceful plants, beautiful views, or people carefully looking after the lost animals. They put down their axes and told the king it was no use - they couldn't stop the forest growing, and they didn't want to either. The king agreed and decided to share his palace with his subjects instead of taking land from the forest. Everyone could have a beautiful view of the trees! Share your efforts with the world! Take a picture of your garden and use our hashtags #WTD2023 to share with others, or send your pictures directly to WAGGGS at wtd@wagggs.org Choose one of the following options: Go outside and find a piece of land where you can grow something Make a zen garden Decorate a window box or a flowerpot and plant a seed Draw or paint your dream garden Tend a garden that already exists and give it some love Create a 3D diorama of a garden using repurposed materials Cut out some of the pictures found in the appendix of this pack and arrange them into a garden collage Make origami flowers and “plant” them around your meeting room Use technology to create a digital picture of a garden Thanks to all the beautiful gardens that you and Amrita have created the next morning everyone - the wood cutters, the people, the king - woke up to find the forest was even bigger and more beautiful than before! Find inspiration for your garden or simply learn about gardens around the world by visiting here If you want more activity ideas, check out the World Centres website for some of the favorite outdoor activities of Kusafiri, Sangam, Pax Lodge, Our Cabana, and Our Chalet. Our Cabaña Our Cabaña is located in the “City of Eternal Spring”, Cuernavaca, Mexico. Since opening in 1957, Our Cabaña has welcomed guests from all around the world and offered a range of activities and programmes from environmental activism to girls’ leadership.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2022. *World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»*. «Create Your Own Garden». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2022. *World Thinking Day 2023 Activity Pack: "Our World, Our Peaceful Future"*. "Create Your Own Garden". London: WAGGGS.

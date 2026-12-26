@@ -179,7 +179,7 @@ Investigá etiquetas de sostenibilidad en productos y promové el consumo respon
 ## Cierre
 - ¿Qué etiquetas de sostenibilidad encontraste?
 - ¿Cómo podés animar a tu familia a elegir estos productos?
-- ¿Qué compromiso adquieres para consumir de manera más sostenible?
+- ¿Qué compromiso asumís para consumir de manera más sostenible?
 
 ---
 ## Texto original completo de la actividad

@@ -79,7 +79,7 @@ references:
     year: 2021
     series: "AMGS – Girl Powered Nutrition (GPN 2.0)"
     url: "https://www.wagggs.org/documents/5040/"
-  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «Baile feliz» (referencia alternativa)"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: \"Baile feliz\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2025
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -175,11 +175,11 @@ Un juego de movimiento corto.
 4. Para armar la búsqueda, escondé cada pista junto a un objeto distinto. Después dale a cada grupo la segunda copia de una pista, ¡y a buscar!
 
 **Pistas de ejemplo** (colgalas en grande para inspirar):
-- «Suelo ser redondo y hondo, y me usás para comer. Encontrame y dibujame.» (bol)
-- «Tomá y sorbé de mí, soy más feliz con agua limpia adentro.» (taza)
-- «Con mi espuma te lavás lo que trajo el día.» (jabón)
-- «Suave y cómoda para tu cabeza, casi siempre me encontrás en tu cama.» (almohada)
-- «Algo que usás para estudiar.» (libro) · «Algo que usás cuando estás enfermo.» (botiquín) · «Algo que usás para hacer ejercicio.» (zapatillas) · «Algo que usás para limpiar tu pieza.» (escoba)
+- "Suelo ser redondo y hondo, y me usás para comer. Encontrame y dibujame." (bol)
+- "Tomá y sorbé de mí, soy más feliz con agua limpia adentro." (taza)
+- "Con mi espuma te lavás lo que trajo el día." (jabón)
+- "Suave y cómoda para tu cabeza, casi siempre me encontrás en tu cama." (almohada)
+- "Algo que usás para estudiar." (libro) · "Algo que usás cuando estás enfermo." (botiquín) · "Algo que usás para hacer ejercicio." (zapatillas) · "Algo que usás para limpiar tu pieza." (escoba)
 
 ### Recurso: Guion del Concurso de Talentos, episodio 1
 *Escenario: un estudio de televisión. Cinco personajes: cuatro amigos adolescentes (Rio, una chica; Zarook, un chico; Rojo, una chica; Ummy, una chica) y el productor de televisión. Todos están sentados en fila en sillas, esperando junto a una puerta.*
@@ -194,7 +194,7 @@ Un juego de movimiento corto.
 
 **UMMY:** ¡Esa soy yo! Bueno, nos vemos después. ¡Deséenme suerte!
 
-*Todos dicen «¡Suerte!». Ummy sale por la puerta.*
+*Todos dicen "¡Suerte!". Ummy sale por la puerta.*
 
 **ROJO:** Si todos llegamos a actuar en el concurso, ¡los nervios van a haber valido la pena!
 
@@ -220,7 +220,7 @@ Un juego de movimiento corto.
 
 **TODOS:** ¡De acuerdo!
 
-*El productor entra: «Tomamos una decisión».*
+*El productor entra: "Tomamos una decisión".*
 
 ## Cierre
 **Reflexión (15 min).** Presentá el Rastreador del Parche. Cada uno pinta la sección verde y escribe lo que aprendió hoy. Ayudalos con los mensajes clave y estas preguntas:
@@ -234,25 +234,25 @@ Un juego de movimiento corto.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - Al esconder los objetos, nada en lugares altos, peligrosos o fuera del lugar de reunión.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
 - **Si no se pueden reunir:** que lean el guion y diseñen una búsqueda del tesoro para su familia con las ocho cosas que necesitamos.
-- **Si tienen tecnología:** graben videos de las «audiciones» y compártanlos de forma segura.
+- **Si tienen tecnología:** graben videos de las "audiciones" y compártanlos de forma segura.
 - Las horas de sueño del guion (8 a 10) son las recomendadas para adolescentes.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades verdes: Baile feliz / Búsqueda saludable».
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Baile feliz», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad "Actividades verdes: Baile feliz / Búsqueda saludable".
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Baile feliz", en "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación" (2025); enlace en las referencias.

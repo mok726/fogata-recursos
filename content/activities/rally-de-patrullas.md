@@ -9,9 +9,9 @@ summary: "Cada patrulla arma su carrito y corre un rally con mapa y pruebas."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Rally de patrullas», área Corporalidad, p. 7. Idea original: David Amador, Equipo REME México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Rally de patrullas\", área Corporalidad, p. 7. Idea original: David Amador, Equipo REME México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "carrera"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -135,7 +135,7 @@ Una actividad que ayuda a definir los roles dentro de cada patrulla, pone a prue
 
 ## Preparación
 - **Recorrido.** En la visita previa al lugar de campamento, el Consejo de Unidad define el recorrido. Adaptalo siempre a lo que la Unidad puede hacer.
-- **Vehículo.** Contactá a alguien que sepa (un mecánico, un herrero, un padre o madre con taller) para asesorar a las patrullas. El anexo del texto original trae un modelo con dirección, frenos y protección para el piloto. Hay que construirlo **antes** del campamento, porque necesita herramientas que allá no hay. Las «peculiaridades» de cada patrulla (banderas, colores, adornos) se deciden antes y se agregan en campamento.
+- **Vehículo.** Contactá a alguien que sepa (un mecánico, un herrero, un padre o madre con taller) para asesorar a las patrullas. El anexo del texto original trae un modelo con dirección, frenos y protección para el piloto. Hay que construirlo **antes** del campamento, porque necesita herramientas que allá no hay. Las "peculiaridades" de cada patrulla (banderas, colores, adornos) se deciden antes y se agregan en campamento.
 - Si quieren practicar reparaciones de emergencia o navegación, organizalo con tiempo.
 
 ## Desarrollo
@@ -146,7 +146,7 @@ Una actividad que ayuda a definir los roles dentro de cada patrulla, pone a prue
    - En el camino hay pruebas variadas, equivalentes para todas, que dan puntos.
    - Hay que respetar los horarios de comida y descanso: no hacerlo resta puntos.
    - Si dura más de un día, las patrullas acampan en un lugar convenido, igual para todas y con dirigentes.
-4. **¡Largaron!** En el punto de partida: revisión final de vehículos y equipo (herramientas, ropa adecuada, agua y comida), entrega de mapas con el recorrido, puntos de descanso, lugares de prueba, encuentros, cruces importantes y paradas «SOS», y las últimas instrucciones.
+4. **¡Largaron!** En el punto de partida: revisión final de vehículos y equipo (herramientas, ropa adecuada, agua y comida), entrega de mapas con el recorrido, puntos de descanso, lugares de prueba, encuentros, cruces importantes y paradas "SOS", y las últimas instrucciones.
 5. Los dirigentes se mantienen cerca durante todo el rally; si tienen cómo moverse rápido (auto, bicis), mejor.
 
 ## Cierre
@@ -159,11 +159,11 @@ Cuando vuelven todas, una bebida caliente o una comida especial. Es el momento d
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Rally de patrullas». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Rally de patrullas". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Rally de patrullas» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Rally de patrullas" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **RALLY DE PATRULLAS**
 

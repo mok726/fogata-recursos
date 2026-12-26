@@ -180,7 +180,7 @@ Aprendé sobre dos poblaciones indígenas que construyen casas en el bosque. Con
 ## Cierre
 - ¿Qué aprendiste sobre los pueblos indígenas que viven en los árboles?
 - ¿Qué relación tienen estas comunidades con el bosque?
-- ¿Qué compromiso adquieres para respetar y valorar las culturas indígenas?
+- ¿Qué compromiso asumís para respetar y valorar las culturas indígenas?
 
 ---
 ## Texto original completo de la actividad

@@ -3,7 +3,7 @@ title: "Lista de Compras o Garabatos de Alimentos"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/lista-de-compras-o-garabatos-de-alimentos/"
-description: "Segunda etapa del parche Girl Powered Nutrition para 6 a 10 años: Rebecca y sus amigas descubren el «plato arcoíris» y el grupo juega a ordenar las compras por grupos de alimentos o a dibujar y adivinar alimentos."
+description: "Segunda etapa del parche Girl Powered Nutrition para 6 a 10 años: Rebecca y sus amigas descubren el \"plato arcoíris\" y el grupo juega a ordenar las compras por grupos de alimentos o a dibujar y adivinar alimentos."
 summary: "Aprender los grupos de alimentos y el plato equilibrado con la guía alimentaria."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -131,12 +131,12 @@ rama_rovers: []
 # Lista de Compras o Garabatos de Alimentos
 
 ## Resumen
-Segunda etapa (amarilla) del parche *Girl Powered Nutrition*. En la escuela, Rebecca y sus amigas se aburren de comer siempre lo mismo y la señora Bupe, la maestra de ciencias, les explica los grupos de alimentos y el «plato arcoíris». Después se elige una actividad: correr a **ordenar la lista de compras** de la familia de Rebecca por grupos de alimentos, o dibujar y adivinar alimentos con las **tarjetas de grupos** (los «garabatos de alimentos»).
+Segunda etapa (amarilla) del parche *Girl Powered Nutrition*. En la escuela, Rebecca y sus amigas se aburren de comer siempre lo mismo y la señora Bupe, la maestra de ciencias, les explica los grupos de alimentos y el "plato arcoíris". Después se elige una actividad: correr a **ordenar la lista de compras** de la familia de Rebecca por grupos de alimentos, o dibujar y adivinar alimentos con las **tarjetas de grupos** (los "garabatos de alimentos").
 
 ## Objetivos
 Mensajes clave:
 - Para comer sano es importante seguir la guía alimentaria de nuestro país:
-  - Comer comidas equilibradas: una variedad de alimentos de todos los grupos y en las cantidades adecuadas (estas comidas coloridas también se llaman «plato arcoíris»).
+  - Comer comidas equilibradas: una variedad de alimentos de todos los grupos y en las cantidades adecuadas (estas comidas coloridas también se llaman "plato arcoíris").
   - Comer menos alimentos procesados: no ayudan a que el cuerpo crezca ni a que se mantenga sano.
 - Comer sano ayuda al cuerpo a crecer y a combatir los gérmenes. Si no lo hacemos, podemos sufrir una enfermedad grave llamada malnutrición.
 
@@ -155,14 +155,14 @@ Un juego de movimiento corto.
 ### Entrada (15 min)
 1. Repasá el capítulo 1 de la historia de Rebecca.
 2. Leé el capítulo 2 (abajo), con sus preguntas.
-3. Mostrá la gráfica de la alimentación diaria y preguntá: ¿qué significa un «plato arcoíris»? ¿Por qué es importante comer sano?
+3. Mostrá la gráfica de la alimentación diaria y preguntá: ¿qué significa un "plato arcoíris"? ¿Por qué es importante comer sano?
 
 ### Plato principal (30 min): elijan una opción
 **Opción A: Lista de compras.** ¡El objetivo es ordenar las compras de la familia de Rebecca!
 1. Todos empiezan parados en el medio. Gritá un producto de tu lista. El grupo corre al cartel del grupo de alimentos al que pertenece. (Si es un procesado, todos se quedan en el medio y vos lo marcás en la lista.)
 2. Si aciertan, un voluntario dibuja o escribe el alimento en el cartel.
 3. Al final, mostrá la gráfica de la alimentación diaria. El grupo ordena los carteles desde el grupo del que más necesitamos hasta el que menos.
-4. Leé los procesados que marcaste y preguntá: «¿Qué le dice la señora Bupe a Rebecca sobre los alimentos procesados?».
+4. Leé los procesados que marcaste y preguntá: "¿Qué le dice la señora Bupe a Rebecca sobre los alimentos procesados?".
 
 **Opción B: Garabatos de alimentos.** ¡El objetivo es adivinar el alimento que se dibuja!
 1. Formen grupos chicos, cada uno con un juego de tarjetas de grupos de alimentos boca abajo en el medio. El primer jugador saca una tarjeta y no la muestra.
@@ -187,15 +187,15 @@ La señora Bupe dice: —Tienen que comer alimentos de todos los grupos, pero m�
 
 *Preguntá: Mirando nuestra guía alimentaria, ¿de qué grupos tenemos que comer más y de cuáles menos?* Corregí confusiones.
 
-La señora Bupe explica: —Casi todos los países del mundo tienen «guías alimentarias» hechas por especialistas en nutrición. Nos muestran cuánto comer de cada grupo. A la nuestra la llamamos «plato arcoíris».
+La señora Bupe explica: —Casi todos los países del mundo tienen "guías alimentarias" hechas por especialistas en nutrición. Nos muestran cuánto comer de cada grupo. A la nuestra la llamamos "plato arcoíris".
 
 *Pedí a un voluntario que dibuje un plato grande en un papel afiche y que dibuje lo que escuche a continuación.*
 
-La señora Bupe describe la guía de su país: —Más o menos la mitad del plato son verduras y frutas, después hay bastante arroz, un poco de pescado y yogur. Y un vaso grande de agua. Ven que el plato es colorido: por eso a las comidas sanas muchas veces les decimos «plato arcoíris». Pero un plato arcoíris no es solo colorido: tiene que tener todos los grupos de alimentos en las cantidades adecuadas. Y además hay que ir cambiando lo que comemos, ¡no coman siempre lo mismo! —Grace pregunta—: ¿Entonces la comida de la escuela tendría que ser distinta cada día? —¡Sí! —dice la señora Bupe—. ¡Sin duda!
+La señora Bupe describe la guía de su país: —Más o menos la mitad del plato son verduras y frutas, después hay bastante arroz, un poco de pescado y yogur. Y un vaso grande de agua. Ven que el plato es colorido: por eso a las comidas sanas muchas veces les decimos "plato arcoíris". Pero un plato arcoíris no es solo colorido: tiene que tener todos los grupos de alimentos en las cantidades adecuadas. Y además hay que ir cambiando lo que comemos, ¡no coman siempre lo mismo! —Grace pregunta—: ¿Entonces la comida de la escuela tendría que ser distinta cada día? —¡Sí! —dice la señora Bupe—. ¡Sin duda!
 
 La señora Bupe agrega: —Si el cuerpo no recibe los nutrientes y la energía que necesita, se pueden cansar, enfermar y es más fácil que sufran malnutrición. La malnutrición es cuando el cuerpo no recibe los nutrientes y la energía que necesita, o recibe más energía de la que necesita (y no hace suficiente ejercicio). Mucha gente en el mundo sufre malnutrición. ¡Así que tenemos que cuidar el cuerpo!
 
-Las chicas le agradecen todos los consejos y se van. —Me di cuenta de que en el «plato arcoíris» no había galletitas, ni gaseosas, ni helado —dice Mary. La señora Bupe la escucha y les grita: —¡Así es! Los alimentos procesados (con mucha azúcar, sal y grasa) no ayudan a que el cuerpo crezca ni a que se mantenga sano. ¡Coman menos!
+Las chicas le agradecen todos los consejos y se van. —Me di cuenta de que en el "plato arcoíris" no había galletitas, ni gaseosas, ni helado —dice Mary. La señora Bupe la escucha y les grita: —¡Así es! Los alimentos procesados (con mucha azúcar, sal y grasa) no ayudan a que el cuerpo crezca ni a que se mantenga sano. ¡Coman menos!
 
 Grace las mira a los ojos: —Somos Guías, así que hagamos una promesa entre nosotras: la promesa de mejorar lo que comemos. La vamos a llamar la **Promesa del Ananá**. ¡Se la podemos contar a Ummy, nuestra dirigente, la semana que viene!
 
@@ -213,23 +213,23 @@ Grace las mira a los ojos: —Somos Guías, así que hagamos una promesa entre n
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
 - **Si no se pueden reunir:** que lean la historia con un adulto y ordenen los alimentos de la alacena de su casa en los distintos grupos.
-- **Si tienen tecnología:** miren videos de almuerzos escolares del mundo y dibujen un almuerzo escolar que sea un «plato arcoíris» con alimentos locales y baratos.
+- **Si tienen tecnología:** miren videos de almuerzos escolares del mundo y dibujen un almuerzo escolar que sea un "plato arcoíris" con alimentos locales y baratos.
 - La gráfica argentina es un círculo, no un plato, pero la idea es la misma: la mitad son verduras y frutas, y los opcionales (dulces y grasas) quedan afuera, aparte.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad «Actividades amarillas: Lista de compras / Doodle de alimentos».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Más Jóvenes (6 a 10 años)*. Actividad "Actividades amarillas: Lista de compras / Doodle de alimentos".

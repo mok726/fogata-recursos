@@ -3,13 +3,13 @@ title: "Pasar la Paz"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pasar-la-paz/"
-description: "Cada uno escribe o dibuja en el dorso de un trébol mundial un mensaje sobre cómo los scouts pueden construir paz juntos, y graban un video cortito en el que se «pasan» el trébol de mano en mano por la pantalla."
+description: "Cada uno escribe o dibuja en el dorso de un trébol mundial un mensaje sobre cómo los scouts pueden construir paz juntos, y graban un video cortito en el que se \"pasan\" el trébol de mano en mano por la pantalla."
 summary: "Un mensaje de paz en un trébol que se pasa de mano en mano, en vivo o en video."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "Tropa 500, Tropa Sikatuna, Girl Scouts of the Philippines"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Pass the Peace»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Pass the Peace\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Pass the Peace"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -129,7 +129,7 @@ rama_rovers:
 # Pasar la Paz
 
 ## Resumen
-Después de trabajar qué es construir paz, cada uno escribe o dibuja en el dorso de un trébol mundial un mensaje sobre cómo los scouts pueden construir paz juntos. Después se lo «pasan» de mano en mano, en vivo o en un video corto. Es una actividad de la etapa «Juntos».
+Después de trabajar qué es construir paz, cada uno escribe o dibuja en el dorso de un trébol mundial un mensaje sobre cómo los scouts pueden construir paz juntos. Después se lo "pasan" de mano en mano, en vivo o en un video corto. Es una actividad de la etapa "Juntos".
 
 ## Objetivos
 - Comprometerse a construir paz en la propia comunidad, como parte de un movimiento mundial.
@@ -145,24 +145,24 @@ Después de trabajar qué es construir paz, cada uno escribe o dibuja en el dors
    - ¿Qué pueden hacer para entender mejor a quienes son distintos?
    - ¿Cómo pueden resolver los conflictos de su comunidad antes de que se vuelvan un problema?
 3. Escriban o dibujen en el dorso en blanco del trébol un mensaje sobre cómo los scouts pueden construir paz juntos.
-4. Graben un video de 20 segundos como máximo: cada uno, con su uniforme, muestra su dibujo o lee su mensaje, da vuelta el trébol para mostrar el emblema y se lo «pasa» al siguiente fuera de cuadro (arriba, abajo, a la derecha o a la izquierda).
+4. Graben un video de 20 segundos como máximo: cada uno, con su uniforme, muestra su dibujo o lee su mensaje, da vuelta el trébol para mostrar el emblema y se lo "pasa" al siguiente fuera de cuadro (arriba, abajo, a la derecha o a la izquierda).
 5. Si quieren, compartan el video en las redes de su grupo.
 
 ## Cierre
 - Peguen todos los tréboles en una pared, con el mensaje a la vista, como compromiso del grupo.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - El original propone mandar los videos a la AMGS y compartirlos con los hashtags del Día Mundial del Pensamiento. Antes de publicar imágenes de chicos, pedí el permiso de las familias y no incluyas datos personales.
-- Sin celular, el «pase» se hace en vivo, en ronda: cada uno lee su mensaje, da vuelta el trébol y se lo pasa al de al lado.
+- Sin celular, el "pase" se hace en vivo, en ronda: cada uno lee su mensaje, da vuelta el trébol y se lo pasa al de al lado.
 
 ## Texto original completo de la actividad
 
-Actividad «Pass the Peace» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Pass the Peace" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 PASS THE PEACE Commit to supporting peacebuilding locally as part of a global Movement. YOU WILL NEED A printed copy of the World Badge for each Girl Guide/Girl Scout in your group (the WAGGGS trefoil) from page 61 or make one yourself. Approx 20cm by 20cm. One side of this must be blank. IDEA PROVIDED BY Troop 500, Troop Sikatuna, Girl Scouts of the Philippines. ACTIVITY STEPS 1. Now that you have a better understanding of what peacebuilding is, how conflicts arise and how you can resolve this, how do you think Girl Guides and Girl Scouts should build peace? 2. If you are in a group, talk about how Girl Guides and Girl Scouts can contribute to peace building. Questions to think about: • How can you include and welcome people into your community? • What can you do to better understand people who are different to you? • How can you resolve conflicts in your community before they become issues? 3. Write or draw a message about how Girl Guides and Girl Scouts can shape peace together on the blank side of your trefoil. 4. Record a video (maximum of 20 seconds) of you showing your drawing or reading your message for peacebuilding in your Girl Guide or Girl Scout uniform and then turn the message around to show the world trefoil and then pass the trefoil off screen. 5. You can pass the trefoil above you, below you, to the right or to the left. 6. Send this to WAGGGS at WTD@wagggs.org or share this on social media using the hashtag #WTD2020 #WorldThinking Day #StandTogetherForPeace. Share your photos and ideas and see what Girl Guides and Girl Scouts around the world are doing too. #WTD2020 #WorldThinking Day #StandTogetherForPeace @WAGGGSworld
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Pass the Peace». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Pass the Peace". London: WAGGGS.

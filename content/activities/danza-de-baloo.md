@@ -151,12 +151,12 @@ Una danza corta de la Manada en la que todos imitan a Baloo, el oso, mientras re
 **El personaje:** en *El libro de la selva*, Baloo es el oso que le enseñaba a Mowgli la Ley de la Selva. Era un viejo bonachón y grandote, muy parecido a un policía corpulento.
 
 1. La Manada forma el Círculo de Parada, la ronda grande en la que se forma para las ceremonias. Uno hace de guía.
-2. Cuando se da la orden «¡Baloo!», todos giran a la derecha y siguen al guía.
+2. Cuando se da la orden "¡Baloo!", todos giran a la derecha y siguen al guía.
 3. Marchan muy despacio y tiesos, orgullosos como un pavo real: la panza para adelante, los codos para afuera, el mentón en alto, mirando a izquierda y derecha con aire de importancia.
-4. Mientras marchan, dicen en voz alta las dos partes de la Ley del Lobato, para que todos las conozcan: «El lobato escucha al Viejo Lobo; el lobato no se escucha a sí mismo».
+4. Mientras marchan, dicen en voz alta las dos partes de la Ley del Lobato, para que todos las conozcan: "El lobato escucha al Viejo Lobo; el lobato no se escucha a sí mismo".
 5. Cuando el dirigente da la señal u orden de alto, todos se detienen enseguida, giran hacia el centro y vuelven a ser ellos mismos: se quedan firmes, en posición de alerta, hasta recibir la próxima orden.
 
-Si se quiere, se puede acompañar con música; el original sugiere «The Teddy Bears' Picnic» o el «Coro de los policías» de la opereta *Los piratas de Penzance*.
+Si se quiere, se puede acompañar con música; el original sugiere "The Teddy Bears' Picnic" o el "Coro de los policías" de la opereta *Los piratas de Penzance*.
 
 ## Cierre
 - ¿Quién era Baloo y qué le enseñaba a Mowgli?

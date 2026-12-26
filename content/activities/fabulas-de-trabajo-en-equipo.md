@@ -144,7 +144,7 @@ Creá una historia colaborativa sobre cómo se forma el suelo, incorporando los 
 
 ## Preparación
 - Aprendé sobre los factores que forman el suelo: el clima, la roca o material de origen, el relieve, los seres vivos y el tiempo.
-- Siéntate en círculo con tu grupo.
+- Sentate en círculo con tu grupo.
 
 ## Desarrollo
 1. **Aprendizaje** (10 min): Revisá los factores de formación del suelo.

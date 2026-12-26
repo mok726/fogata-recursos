@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -142,7 +142,7 @@ Un juego para aprender a describir con detalle.
 ## Desarrollo
 1. El que dirige pone dos objetos chicos sobre una silla, por ejemplo dos tornillos.
 2. Pregunta a todos qué hay en la silla.
-3. Al principio la respuesta va a ser «Dos tornillos». Con la práctica tiene que mejorar, hasta llegar a algo así: «Dos tornillos: uno de bronce, de unos 4 cm de largo, con la cabeza grande y la rosca gruesa; el otro, de unos 2 cm de largo y muy oxidado».
+3. Al principio la respuesta va a ser "Dos tornillos". Con la práctica tiene que mejorar, hasta llegar a algo así: "Dos tornillos: uno de bronce, de unos 4 cm de largo, con la cabeza grande y la rosca gruesa; el otro, de unos 2 cm de largo y muy oxidado".
 4. Se repite con otros objetos, cada vez pidiendo más detalles.
 
 **Cómo se gana:** gana la descripción más completa y exacta. El nivel tiene que mejorar muy rápido de una vuelta a otra.
@@ -164,7 +164,7 @@ Un juego para aprender a describir con detalle.
 Two small objects are placed on a chair, all are asked what is on the chair (say 2 screws). At first the answer is “Two screws.” Later it will improve to (say) “Two screws, one brass about 1¾ inches long with a large head and coarse thread; the other about ¾ inch long and very rusty.” The standard should improve very quickly.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 52, «Observation Game». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 52, "Observation Game". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

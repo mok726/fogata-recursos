@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -75,7 +75,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -155,7 +155,7 @@ Investigá qué hace tu país para reducir las pérdidas y el desperdicio de ali
 3. Diseñen una infografía comparativa con propuestas concretas.
 4. Envíenla a la autoridad ambiental (municipal, provincial o nacional).
 
-> **Nota para el educador:** en Argentina, por ejemplo, hay normas como la Ley 27.454 (Plan Nacional de Reducción de Pérdidas y Desperdicios de Alimentos) y la llamada «Ley Donal» de donación de alimentos. Revisen qué hay en su país.
+> **Nota para el educador:** en Argentina, por ejemplo, hay normas como la Ley 27.454 (Plan Nacional de Reducción de Pérdidas y Desperdicios de Alimentos) y la llamada "Ley Donal" de donación de alimentos. Revisen qué hay en su país.
 
 ## Cierre
 - ¿Qué diferencias encontraron?

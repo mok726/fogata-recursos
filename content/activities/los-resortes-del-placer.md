@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -95,16 +95,16 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en las «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en «Aprendiendo a ser II» (2011, CC BY-NC 3.0)."
+  note: "Basado en las \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en \"Aprendiendo a ser II\" (2011, CC BY-NC 3.0)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0. ASDE - Scouts de España: su traducción y edición (CC BY-NC 3.0)."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
-    role: "autora de las «Fiches Sensaction» en las que se basa la actividad (adaptada con permiso)"
+    role: "autora de las \"Fiches Sensaction\" en las que se basa la actividad (adaptada con permiso)"
     year: 2006
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -164,7 +164,7 @@ rama_rovers:
 # Los Resortes del Placer
 
 ## Resumen
-Un juego de pistas para identificar qué nos da placer, ver que hay muchos tipos de placer y que cada persona disfruta cosas distintas. En la publicación se llama «Los muelles del placer».
+Un juego de pistas para identificar qué nos da placer, ver que hay muchos tipos de placer y que cada persona disfruta cosas distintas. En la publicación se llama "Los muelles del placer".
 
 ## Objetivos
 - Identificar qué nos da placer.
@@ -200,7 +200,7 @@ Por seisenas o patrullas, con un plano que lleva a cada base. A lo largo del rec
 11. Un chico le hace un regalo a sus papás. ¿Qué diferencia de sentimientos encontrás con el sobre anterior? ¿Cómo te sentirías si fueras vos?
 
 ### Parte 3: explicarle a un marciano
-Al terminar el juego de pistas, cada seisena o patrulla trata de explicarle a un «marciano» (un personaje de afuera, designado de antemano, que puede ir disfrazado) qué es el placer.
+Al terminar el juego de pistas, cada seisena o patrulla trata de explicarle a un "marciano" (un personaje de afuera, designado de antemano, que puede ir disfrazado) qué es el placer.
 
 ### Conclusión del sabio
 El sabio vuelve para una conclusión general. Por ejemplo, para decir que muchas veces, en el momento en que disfrutamos algo, no nos damos cuenta de cuánto lo estamos disfrutando.

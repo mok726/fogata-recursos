@@ -9,9 +9,9 @@ summary: "Un recorrido fotográfico por el barrio buscando los derechos del niñ
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Una foto a mis derechos», área Sociabilidad, p. 139. Idea original: Denisse Canales, REME Perú, y Héctor Carrer, Oficina Scout Interamericana"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Una foto a mis derechos\", área Sociabilidad, p. 139. Idea original: Denisse Canales, REME Perú, y Héctor Carrer, Oficina Scout Interamericana"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "observacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -131,7 +131,7 @@ Después de trabajar los derechos del niño, las seisenas recorren el barrio o u
 ## Preparación
 - **Primera reunión.** La Manada trabaja los derechos del niño (que ya conoce de su cuadernillo de progresión). Sumá datos: cuándo y quién los aprobó, qué países se comprometieron a respetarlos.
 - Explicá la actividad, mostrá los recorridos, presentá a los adultos que acompañan a cada seisena (idealmente dos) y dá la información práctica de la salida. **Avisá a las familias y pedí las autorizaciones.**
-- En la misma reunión, lo básico de fotografía (mejor si viene alguien que sepa): el «objeto» es lo que se quiere fotografiar; mirarlo bien para elegir el mejor ángulo; que tenga buena luz, con el sol a la espalda del fotógrafo y sin tapar el objeto con la propia sombra; la luz de la mañana suele ser la mejor; enfocar es lograr que la imagen se vea nítida; encuadrar es centrarla.
+- En la misma reunión, lo básico de fotografía (mejor si viene alguien que sepa): el "objeto" es lo que se quiere fotografiar; mirarlo bien para elegir el mejor ángulo; que tenga buena luz, con el sol a la espalda del fotógrafo y sin tapar el objeto con la propia sombra; la luz de la mañana suele ser la mejor; enfocar es lograr que la imagen se vea nítida; encuadrar es centrarla.
 
 ## Desarrollo
 1. El día de la salida, cada seisena hace su recorrido con sus adultos y fotografía situaciones donde, a su juicio, los derechos del niño se respetan o no.
@@ -148,11 +148,11 @@ Con las fotos tituladas arman un libro (que pueden llevar por turnos a sus casas
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Una foto a mis derechos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Una foto a mis derechos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Una foto a mis derechos» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Una foto a mis derechos" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 UNA FOTO
 
@@ -166,7 +166,7 @@ En una primera reunión, la Manada trabaja sobre la Declaración Universal de lo
 
 Además del texto de dicha declaración, que lobatos y lobeznas conocen pues forma parte del contenido de sus Cartillas, los dirigentes pueden aportar nueva información: año en que fue dada a conocer dicha Declaración, organismo que la redactó, países que han firmado el compromiso de hacerla respetar, etc. A continuación explican a los participantes la actividad que realizarán, escogen o dan a conocer los lugares en que se realizarán los recorridos, presentan a los adultos que acompañarán a cada seisena (idealmente dos adultos por seisena) y entregan la información práctica que dice relación con esta salida. Los dirigentes no pueden olvidar avisar a los padres sobre esta actividad y obtener de su parte las autorizaciones correspondientes.
 
-Durante esta misma reunión, los dirigentes entregan información básica sobre la técnica fotográfica. Lo ideal en este caso es que cuenten con la ayuda de un especialista en el tema pero, en caso que esto no sea posible, los dirigentes deberán explicar a los participantes los siguientes aspectos: • «Objeto» es la persona, grupo, cosa o fragmento de algo que se desea fotografiar. • Es necesario observar con detenimiento el objeto que se desea retratar para escoger su mejor ángulo. • El objeto elegido debe recibir suficiente luz, y el fotógrafo ubicarse dando la espalda al sol evitando proyectar su sombra sobre el objeto. • Para tomar fotografías siempre es mejor la luz de la mañana. • Enfocar es hacer que la imagen del objeto se recoja con claridad en el visor de la cámara fotográfica. • Encuadrar es centrar en el visor de la cámara fotográfica la imagen del objeto elegido.
+Durante esta misma reunión, los dirigentes entregan información básica sobre la técnica fotográfica. Lo ideal en este caso es que cuenten con la ayuda de un especialista en el tema pero, en caso que esto no sea posible, los dirigentes deberán explicar a los participantes los siguientes aspectos: • "Objeto" es la persona, grupo, cosa o fragmento de algo que se desea fotografiar. • Es necesario observar con detenimiento el objeto que se desea retratar para escoger su mejor ángulo. • El objeto elegido debe recibir suficiente luz, y el fotógrafo ubicarse dando la espalda al sol evitando proyectar su sombra sobre el objeto. • Para tomar fotografías siempre es mejor la luz de la mañana. • Enfocar es hacer que la imagen del objeto se recoja con claridad en el visor de la cámara fotográfica. • Encuadrar es centrar en el visor de la cámara fotográfica la imagen del objeto elegido.
 
 El dia programado, las seisenas y los adultos que las acompañan realizan el recorrido fotografiando situaciones que, según la opinión de los participantes, dicen relación con los Derechos del Niño, ya sea porque se respetan o se transgreden dichos derechos. No es necesario que todos los integrantes posean una cámara fotográfica. Lo fundamental es que se cuente con una cámara por seisena y que todos los participantes tengan la oportunidad de tomar fotografías.
 

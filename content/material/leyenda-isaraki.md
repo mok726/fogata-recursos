@@ -6,7 +6,7 @@ origin: "Leyenda guaraní"
 region: "Litoral y Misiones"
 age: "9 años en adelante"
 reading_time: "9 minutos"
-educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. Empieza con un ensayo del autor sobre el lobisón y otras creencias de transformación; la historia arranca en «He aquí la historia de Isarakí».</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
+educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. Empieza con un ensayo del autor sobre el lobisón y otras creencias de transformación; la historia arranca en \"He aquí la historia de Isarakí\".</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
 source:
   author: "Ernesto Morales"
   title: "Leyendas guaraníes"

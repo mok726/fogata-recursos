@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -145,7 +145,7 @@ rama_rovers:
 Un duelo de a dos: cada uno tiene que hacer una margarita en su punta de la soga mientras el otro tira.
 
 ## Desarrollo
-1. La margarita es un nudo que sirve para acortar una soga sin cortarla: se hacen dos pliegues en la soga, formando una especie de «S», y cada punta del pliegue se asegura con una vuelta.
+1. La margarita es un nudo que sirve para acortar una soga sin cortarla: se hacen dos pliegues en la soga, formando una especie de "S", y cada punta del pliegue se asegura con una vuelta.
 2. Dos jugadores agarran una soga, cada uno de una punta, como en una cinchada.
 3. A la orden, cada uno trata de hacer una margarita en su lado de la soga antes que el otro.
 4. Se vale tirar, aflojar, sacudir la soga y todo lo que haga falta para que al otro le cueste hacer su nudo.
@@ -168,7 +168,7 @@ Un duelo de a dos: cada uno tiene que hacer una margarita en su punta de la soga
 Two players hold either end of a rope, each tries to tie a sheepshank in his end before the other. Any amount of pulling, etc., is allowed.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 13, «Sheepshank Tug-of-war». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 13, "Sheepshank Tug-of-war". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

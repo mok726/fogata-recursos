@@ -4,14 +4,14 @@ title: "El Tiempo Es Plata: Interés y Costo de Oportunidad"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-tiempo-es-plata-interes-y-costo-de-oportunidad/"
-description: "Con un juego de elegir «cobrar ahora» o «cobrar después», el grupo descubre por qué la plata de hoy vale más que la misma plata mañana; aprende qué son el interés y el costo de oportunidad, ayuda a Noemí a decidir a qué amigo prestarle y lo aplica a préstamos reales que conoce."
+description: "Con un juego de elegir \"cobrar ahora\" o \"cobrar después\", el grupo descubre por qué la plata de hoy vale más que la misma plata mañana; aprende qué son el interés y el costo de oportunidad, ayuda a Noemí a decidir a qué amigo prestarle y lo aplica a préstamos reales que conoce."
 summary: "Entender que la plata de hoy vale más que la de mañana, y qué es el interés."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #4: Time Value of Money: Time Is Money!»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #4: Time Value of Money: Time Is Money!\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -30,9 +30,9 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Papelitos que digan «Plata», «Tiempo = Ahora» y «Tiempo = Después»"
+  - "Papelitos que digan \"Plata\", \"Tiempo = Ahora\" y \"Tiempo = Después\""
   - "Afiches y marcadores"
-  - "Copias de «La decisión de Noemí»"
+  - "Copias de \"La decisión de Noemí\""
   - "Hojas y lapiceras"
 tools: []
 responsible:
@@ -148,67 +148,67 @@ Los participantes aprenden que el tiempo cambia el valor de la plata: la plata q
 - Analizar las consecuencias de hacer o recibir un pago a tiempo o tarde.
 
 ## Preparación
-- Conviene haber hecho antes «¡Hablemos de Plata! Para Qué Sirve el Dinero».
-- Prepará papelitos del tamaño de un autoadhesivo, según cuántos sean: con la palabra **«Plata»** para la mitad del grupo; **«Tiempo = Ahora»** para un cuarto; **«Tiempo = Después»** para el otro cuarto.
-- Prepará los afiches: **fórmula del juego** («Plata elige Tiempo = Ahora: cobra ahora. Plata elige Tiempo = Después: va a cobrar después») y **definición de interés** («El interés es la plata que quien pide prestado le paga a quien presta, además de lo que le prestaron. Depende de muchas cosas: cuánto tarda en devolverse, el riesgo de que no se pague a tiempo y la cantidad prestada»).
+- Conviene haber hecho antes "¡Hablemos de Plata! Para Qué Sirve el Dinero".
+- Prepará papelitos del tamaño de un autoadhesivo, según cuántos sean: con la palabra **"Plata"** para la mitad del grupo; **"Tiempo = Ahora"** para un cuarto; **"Tiempo = Después"** para el otro cuarto.
+- Prepará los afiches: **fórmula del juego** ("Plata elige Tiempo = Ahora: cobra ahora. Plata elige Tiempo = Después: va a cobrar después") y **definición de interés** ("El interés es la plata que quien pide prestado le paga a quien presta, además de lo que le prestaron. Depende de muchas cosas: cuánto tarda en devolverse, el riesgo de que no se pague a tiempo y la cantidad prestada").
 
 ## Desarrollo
 **Motivación: el tiempo y la plata (20 minutos)**
-1. Repartí los papelitos y dividí al grupo en dos: **Plata** y **Tiempo**. Los de Tiempo se sientan en fila (unos con «Ahora» y otros con «Después»).
-2. Explicá: «Hay dos grupos, Plata y Tiempo. Cada uno de Plata elige a una persona de Tiempo; no importa si dos eligen a la misma. Elegir a alguien quiere decir que esa persona de Plata va a cobrar ahora o después, según si eligió a "Tiempo = Ahora" o a "Tiempo = Después"». Escribí la fórmula en el afiche.
+1. Repartí los papelitos y dividí al grupo en dos: **Plata** y **Tiempo**. Los de Tiempo se sientan en fila (unos con "Ahora" y otros con "Después").
+2. Explicá: "Hay dos grupos, Plata y Tiempo. Cada uno de Plata elige a una persona de Tiempo; no importa si dos eligen a la misma. Elegir a alguien quiere decir que esa persona de Plata va a cobrar ahora o después, según si eligió a 'Tiempo = Ahora' o a 'Tiempo = Después'". Escribí la fórmula en el afiche.
 3. Los de Plata eligen. Cuando están armados los equipos, preguntales por qué eligieron a esa persona.
-4. Preguntá también a los que nadie eligió (seguramente los de «Después») por qué creen que no los eligieron.
+4. Preguntá también a los que nadie eligió (seguramente los de "Después") por qué creen que no los eligieron.
 5. Anotá las razones.
-6. Resumí: «En general, la gente prefiere cobrar ahora que más adelante. En las próximas actividades vamos a ver por qué, y qué quiere decir decidir cobrar o pagar ahora o después».
+6. Resumí: "En general, la gente prefiere cobrar ahora que más adelante. En las próximas actividades vamos a ver por qué, y qué quiere decir decidir cobrar o pagar ahora o después".
 
 **Información: el interés y el costo de oportunidad (30 minutos)**
-1. «De a dos, escriban cinco cosas que están de acuerdo en que necesitan comprar o pagar a principio del mes que viene (no después de la primera semana) con $20». Usan esta tabla: **Cosas que necesito comprar o pagar | Monto | Total** (el total tiene que dar 20).
+1. "De a dos, escriban cinco cosas que están de acuerdo en que necesitan comprar o pagar a principio del mes que viene (no después de la primera semana) con $20". Usan esta tabla: **Cosas que necesito comprar o pagar | Monto | Total** (el total tiene que dar 20).
    - *Nota:* si 20 es mucho o poco, ajustá el monto para que alcance para las necesidades básicas de la mayoría de los chicos del lugar.
-2. Cuando terminan, recorré el lugar mirando los totales y decí: «Ahora imagínense que tienen solo $5 para pagar todo eso. Pero un amigo que les debe $10 les propone:
+2. Cuando terminan, recorré el lugar mirando los totales y decí: "Ahora imagínense que tienen solo $5 para pagar todo eso. Pero un amigo que les debe $10 les propone:
    a. Te pago $10 ahora.
    b. O te pago $15 a fin del mes que viene.
    c. O te pago $20 dentro de dos meses.
-   ¿Aceptan $10 ahora, $15 a fin del mes que viene o $20 en dos meses?».
+   ¿Aceptan $10 ahora, $15 a fin del mes que viene o $20 en dos meses?".
 3. Juntá a los que eligieron lo mismo y pediles sus razones con esta tabla: **Lo bueno de cobrar (1) ahora, (2) a fin del mes que viene o (3) en dos meses** | **Lo que nos perdemos o no podemos hacer por cobrar (1) ahora, (2) a fin del mes que viene o (3) en dos meses** (la misma opción en las dos columnas).
 4. Todas las parejas comparten sus razones.
-5. A partir de lo que digan: «Vemos que algunas cosas van a tener que esperar, así que se sacrifican cosas que querían hacer. A esto se lo llama **costo de oportunidad**: es el valor de no hacer algo que querías hacer o comprar».
-6. Elegí algo que haya «sacrificado» alguna pareja (mejor si tiene una consecuencia económica o social) y decí: «Al sacrificar esto, la pareja se perdió una oportunidad o puede terminar pagando más en el futuro».
-7. «¿Hay más ejemplos de cosas que se sacrificaron? ¿Cómo se sintieron al decidirlo?».
-8. Después de escuchar: «Algunos dijeron que iban a cobrar más después. Para compensar lo que te perdés por no tener la plata ahora, y para cubrir algunos riesgos (por ejemplo, no estar seguro de que te la devuelvan), los pagos futuros tienen que "equivaler" a los de hoy. Para eso hay que sumar una cantidad extra, que se llama **interés**. El interés depende de muchas cosas: cuánto hay que esperar, el riesgo (de que no paguen a tiempo) y la cantidad. También influye cuánta gente esté pidiendo préstamos».
-9. Preguntá: «¿Dónde o cuándo vieron u oyeron la palabra "interés"?».
-10. Después de escuchar: «Muchas veces oímos "porcentaje" junto con interés. La gente dice "saqué un préstamo al 4 % anual", que quiere decir que si lo devuelve en un año, va a devolver un 4 % más de lo que le prestaron. Lo mismo cuando alguien dice que lo que ahorra le rinde un 3 % al año: como no va a poder usar esa plata durante ese año, está haciendo un sacrificio, y el interés es lo que le pagan por dejarle al banco su ahorro durante ese tiempo. Por ejemplo, si tenés $100 y los ponés en el banco, y el banco paga un 4 % por año, en un año vas a tener $4 de interés, o sea $104 en total». Hacé la cuenta en el afiche: ahorro $100; el banco paga 4 % anual: 100 × 4/100 = $4; total 100 + 4 = $104. Explicá que 4 % es otra forma de decir «por cada $100, el banco suma $4».
-11. «El interés es lo que quien pide prestado le paga a quien presta, además de lo que le prestaron».
-12. Resumí: «La idea básica del valor del dinero en el tiempo es que **la plata que se recibe hoy vale más que la misma cantidad recibida en el futuro**».
+5. A partir de lo que digan: "Vemos que algunas cosas van a tener que esperar, así que se sacrifican cosas que querían hacer. A esto se lo llama **costo de oportunidad**: es el valor de no hacer algo que querías hacer o comprar".
+6. Elegí algo que haya "sacrificado" alguna pareja (mejor si tiene una consecuencia económica o social) y decí: "Al sacrificar esto, la pareja se perdió una oportunidad o puede terminar pagando más en el futuro".
+7. "¿Hay más ejemplos de cosas que se sacrificaron? ¿Cómo se sintieron al decidirlo?".
+8. Después de escuchar: "Algunos dijeron que iban a cobrar más después. Para compensar lo que te perdés por no tener la plata ahora, y para cubrir algunos riesgos (por ejemplo, no estar seguro de que te la devuelvan), los pagos futuros tienen que 'equivaler' a los de hoy. Para eso hay que sumar una cantidad extra, que se llama **interés**. El interés depende de muchas cosas: cuánto hay que esperar, el riesgo (de que no paguen a tiempo) y la cantidad. También influye cuánta gente esté pidiendo préstamos".
+9. Preguntá: "¿Dónde o cuándo vieron u oyeron la palabra 'interés'?".
+10. Después de escuchar: "Muchas veces oímos 'porcentaje' junto con interés. La gente dice 'saqué un préstamo al 4 % anual', que quiere decir que si lo devuelve en un año, va a devolver un 4 % más de lo que le prestaron. Lo mismo cuando alguien dice que lo que ahorra le rinde un 3 % al año: como no va a poder usar esa plata durante ese año, está haciendo un sacrificio, y el interés es lo que le pagan por dejarle al banco su ahorro durante ese tiempo. Por ejemplo, si tenés $100 y los ponés en el banco, y el banco paga un 4 % por año, en un año vas a tener $4 de interés, o sea $104 en total". Hacé la cuenta en el afiche: ahorro $100; el banco paga 4 % anual: 100 × 4/100 = $4; total 100 + 4 = $104. Explicá que 4 % es otra forma de decir "por cada $100, el banco suma $4".
+11. "El interés es lo que quien pide prestado le paga a quien presta, además de lo que le prestaron".
+12. Resumí: "La idea básica del valor del dinero en el tiempo es que **la plata que se recibe hoy vale más que la misma cantidad recibida en el futuro**".
 
 **Práctica: ayudemos a Noemí a decidir (20 minutos)**
-1. Repartí «La decisión de Noemí» (abajo): «Lean la historia y ayuden a Noemí a decidir a quién prestarle».
-2. «Primero hagan las cuentas con esta tabla:»
+1. Repartí "La decisión de Noemí" (abajo): "Lean la historia y ayuden a Noemí a decidir a quién prestarle".
+2. "Primero hagan las cuentas con esta tabla:"
 
 | Le presta a | Monto que le devuelven | Diferencia entre lo prestado y lo que recibe | Cuánto le queda a Noemí después de prestar | Días antes del viaje en que le pagan |
 |---|---|---|---|---|
 | Alicia: $15 | $20 | | | |
 | Bruno: $10 | $12 | | | |
 
-   «Después, piensen lo bueno que puede pasar y lo que Noemí se puede perder si le presta a cada uno:» **Si Noemí le presta a… | Lo bueno que podría pasar | Lo que Noemí se puede perder** (Alicia / Bruno).
-   - *Notas:* podés copiar las tablas en un afiche y que ellos las copien en la libreta; explicá cada columna. La columna «cuánto le queda» muestra el costo de oportunidad y el riesgo que corre ante un imprevisto. La de «días antes del viaje» muestra el riesgo según el tiempo que queda: si Alicia paga un día antes del viaje, el riesgo es más alto; si Bruno paga una semana antes, es más bajo (le da tiempo a Noemí a conseguir la plata si Bruno no le paga).
+   "Después, piensen lo bueno que puede pasar y lo que Noemí se puede perder si le presta a cada uno:" **Si Noemí le presta a… | Lo bueno que podría pasar | Lo que Noemí se puede perder** (Alicia / Bruno).
+   - *Notas:* podés copiar las tablas en un afiche y que ellos las copien en la libreta; explicá cada columna. La columna "cuánto le queda" muestra el costo de oportunidad y el riesgo que corre ante un imprevisto. La de "días antes del viaje" muestra el riesgo según el tiempo que queda: si Alicia paga un día antes del viaje, el riesgo es más alto; si Bruno paga una semana antes, es más bajo (le da tiempo a Noemí a conseguir la plata si Bruno no le paga).
 3. Recorré el lugar para explicar si hace falta.
 4. Cuando terminan, separá al grupo según si eligieron a Bruno o a Alicia.
 5. Algunos voluntarios de cada grupo explican su decisión.
-6. Concluí: «No hay respuestas correctas. Pero fíjense que la plata que tenés hoy vale más que la misma cantidad en el futuro: con el tiempo, la plata pierde valor. Por eso a veces se paga un poco más después de un tiempo, para compensar la diferencia. Y elegir cobrar o pagar en una fecha tiene consecuencias: a. podés ganar más después de un tiempo, pero quizás no puedas hacer ciertas cosas ahora porque no tenés la plata; o b. podés hacer o comprar cosas ahora, pero tener menos o nada en el futuro».
+6. Concluí: "No hay respuestas correctas. Pero fíjense que la plata que tenés hoy vale más que la misma cantidad en el futuro: con el tiempo, la plata pierde valor. Por eso a veces se paga un poco más después de un tiempo, para compensar la diferencia. Y elegir cobrar o pagar en una fecha tiene consecuencias: a. podés ganar más después de un tiempo, pero quizás no puedas hacer ciertas cosas ahora porque no tenés la plata; o b. podés hacer o comprar cosas ahora, pero tener menos o nada en el futuro".
 
 **Aplicación: pagar a tiempo o después (30 minutos)**
-1. En grupos de cuatro: «Piensen en una situación real en que alguien que conocen (puede ser alguien del grupo) tuvo que pedir plata prestada y devolver más después de un tiempo. a. ¿Cuánto tardó en devolverla? b. ¿Pueden explicar ahora por qué tuvo que devolver más?».
-2. «¿Ustedes o alguien que conocen prestó o ahorró plata esperando recuperarla después de un tiempo? a. ¿Por cuánto tiempo? b. ¿A qué renunciaron por no tener esa plata para usar? c. ¿Les devolvieron lo mismo o más? Si fue más, ¿por qué?».
+1. En grupos de cuatro: "Piensen en una situación real en que alguien que conocen (puede ser alguien del grupo) tuvo que pedir plata prestada y devolver más después de un tiempo. a. ¿Cuánto tardó en devolverla? b. ¿Pueden explicar ahora por qué tuvo que devolver más?".
+2. "¿Ustedes o alguien que conocen prestó o ahorró plata esperando recuperarla después de un tiempo? a. ¿Por cuánto tiempo? b. ¿A qué renunciaron por no tener esa plata para usar? c. ¿Les devolvieron lo mismo o más? Si fue más, ¿por qué?".
 3. Los grupos comparten sus respuestas. Aprovechá cada ocasión para remarcar las ideas de interés y costo de oportunidad.
 
 ## Cierre
 - De a dos, discuten y escriben: a. una consecuencia de recibir la misma plata dentro de un año en vez de hoy; b. una razón para cobrar interés por un pago atrasado. Cada pareja lo cuenta al grupo (20 minutos).
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
 - **Montos:** el original usa dólares de 2012. Los pasé a pesos con los mismos números para no cambiar las cuentas; si querés que suenen reales, multiplicalos todos por el mismo número y ajustalos a los precios de hoy.
-- **Inflación:** en la Argentina el valor del dinero en el tiempo se nota todavía más, porque los precios suben. Es un buen ejemplo para el cierre: «¿qué se compraba con 1.000 pesos hace un año y qué se compra hoy?». Ojo: los porcentajes de interés del ejemplo (3 y 4 % anual) son los del original y pueden sonar irreales; sirven para entender la cuenta.
+- **Inflación:** en la Argentina el valor del dinero en el tiempo se nota todavía más, porque los precios suben. Es un buen ejemplo para el cierre: "¿qué se compraba con 1.000 pesos hace un año y qué se compra hoy?". Ojo: los porcentajes de interés del ejemplo (3 y 4 % anual) son los del original y pueden sonar irreales; sirven para entender la cuenta.
 - El original advierte que esta sesión puede no ser adecuada en comunidades que siguen estrictamente las reglas de las finanzas islámicas, que prohíben cobrar o pagar interés.
 
 ### La decisión de Noemí

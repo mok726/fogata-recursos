@@ -8,7 +8,7 @@ summary: "Mimar emociones y adivinarlas para aprender a leer a los demás."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Reflet» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Reflet\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/reflejo.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1216-reflet"
-    caption: "Ficha original: «Reflet» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Reflet\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -116,7 +116,7 @@ rama_rovers:
 # Reflejo
 
 ## Resumen
-De a dos, uno mima una emoción y el otro trata de adivinarla. Una forma de expresar emociones con el cuerpo, darse cuenta de que no todos las expresamos igual y practicar cómo leer las emociones de los demás. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+De a dos, uno mima una emoción y el otro trata de adivinarla. Una forma de expresar emociones con el cuerpo, darse cuenta de que no todos las expresamos igual y practicar cómo leer las emociones de los demás. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -125,9 +125,9 @@ De a dos, uno mima una emoción y el otro trata de adivinarla. Una forma de expr
 - Practicar cómo leer las emociones.
 
 ## Desarrollo
-1. Se forman parejas: un «mimo» y un «adivino».
+1. Se forman parejas: un "mimo" y un "adivino".
    - El mimo saca o elige una tarjeta de emociones y la mima de la forma más natural posible (sin caricaturizar).
-   - El adivino propone qué emoción es (una emoción precisa o una familia: alegría, tristeza, enojo, miedo). Si no acierta, el mimo vuelve a intentarlo y el adivino prueba de nuevo. Para ayudar, el mimo puede decir una frase, como «Ya fue, no hay nada que hacer» si tiene que mimar la desesperación. Si igual no acierta, el mimo dice qué emoción era.
+   - El adivino propone qué emoción es (una emoción precisa o una familia: alegría, tristeza, enojo, miedo). Si no acierta, el mimo vuelve a intentarlo y el adivino prueba de nuevo. Para ayudar, el mimo puede decir una frase, como "Ya fue, no hay nada que hacer" si tiene que mimar la desesperación. Si igual no acierta, el mimo dice qué emoción era.
    - Después cambian los roles.
    - El juego dura de 5 a 10 minutos.
 2. El dirigente reúne al grupo y propone pensar:
@@ -142,15 +142,15 @@ El dirigente cierra insistiendo en dos ideas:
 - Igual hay constantes universales en el lenguaje no verbal de las emociones que ayudan a leerlas: los gestos y las caras del miedo van hacia atrás; los del enojo, hacia adelante; los de la tristeza, hacia abajo, y los de la alegría, hacia arriba.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Tarjetas de emociones:** Les Scouts usa su propio juego de «cartes Émotions-Besoins» (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
+- **Tarjetas de emociones:** Les Scouts usa su propio juego de "cartes Émotions-Besoins" (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Reflet»
+### Éclaireurs: "Reflet"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1216-reflet>
 
@@ -192,7 +192,7 @@ Activité
 1. Les participants forment des duos composés d’un "mime" et un "devineur".
 
 - Le mime pioche/choisit une carte Émotions dans la pile de cartes et la mime :-) de la façon la plus naturelle possible (sans caricature).
-- Le devineur émet une hypothèse sur l’émotion mimée (émotion précise ou famille d’émotions : joie, tristesse, colère, peur). Si le reflet de l’émotion est incorrect, le mime recommence et le devineur tente à nouveau de trouver l’émotion. Pour alimenter la réflexion, le mime peut éventuellement dire une phrase comme « Les carottes sont cuites. » s’il doit mimer le désespoir par exemple. Si l’hypothèse est encore incorrecte, le mime dit l’émotion qu’il a mimé.
+- Le devineur émet une hypothèse sur l’émotion mimée (émotion précise ou famille d’émotions : joie, tristesse, colère, peur). Si le reflet de l’émotion est incorrect, le mime recommence et le devineur tente à nouveau de trouver l’émotion. Pour alimenter la réflexion, le mime peut éventuellement dire une phrase comme "Les carottes sont cuites." s’il doit mimer le désespoir par exemple. Si l’hypothèse est encore incorrecte, le mime dit l’émotion qu’il a mimé.
 - Ensuite, les rôles sont inversés.
 - Le jeu se termine après 5 à 10 minutes.
 

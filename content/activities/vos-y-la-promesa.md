@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -144,9 +144,9 @@ Una reunión para descubrir la relación entre la Promesa y los propios valores,
 - Profundizar en lo que implica comprometerse con la comunidad.
 
 ## Desarrollo
-1. Abrí con esta idea, que la Conferencia Scout Mundial usó para definir el compromiso con la comunidad: «La esencia del compromiso con la comunidad es la aceptación del concepto de responsabilidad por parte de los ciudadanos que la componen».
+1. Abrí con esta idea, que la Conferencia Scout Mundial usó para definir el compromiso con la comunidad: "La esencia del compromiso con la comunidad es la aceptación del concepto de responsabilidad por parte de los ciudadanos que la componen".
 2. En grupos de 4, respondan:
-   - ¿Qué entienden por «comprometido con la comunidad»?
+   - ¿Qué entienden por "comprometido con la comunidad"?
    - ¿Cómo aplicarían ese compromiso en su vida? Den un ejemplo concreto.
    - Piensen en alguien cuya forma de vida admiren. ¿Qué cualidades suyas se relacionan con su compromiso con la comunidad?
    - Piensen en problemas de su barrio o su país. ¿Qué pueden hacer, en concreto, frente a cada uno?

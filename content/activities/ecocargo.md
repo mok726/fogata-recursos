@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -87,7 +87,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -159,7 +159,7 @@ El Ecocargo es una comisión del Grupo Scout Chan 292 que se ocupa todo el año 
 
 ## Objetivo 1: reducir el impacto del Grupo en todas sus actividades
 - **Local:** pequeños cambios en luces, canillas e inodoros. Para decidir cuáles, hicieron una [Ecoauditoría del Local Scout](https://mok726.github.io/fogata-recursos/activities/ecoauditoria-del-local-scout/) con los chicos.
-- **Transporte («auto compartido»):** encuesta sobre cómo llega cada uno a la reunión. Casi todos venían en auto con sus padres y solo dos familias compartían viaje. Publicaron los resultados en la cartelera, mandaron una carta a las familias y armaron una planilla para compartir el auto. Repiten la encuesta a fin de año para ver si mejoró.
+- **Transporte ("auto compartido"):** encuesta sobre cómo llega cada uno a la reunión. Casi todos venían en auto con sus padres y solo dos familias compartían viaje. Publicaron los resultados en la cartelera, mandaron una carta a las familias y armaron una planilla para compartir el auto. Repiten la encuesta a fin de año para ver si mejoró.
 - **Acampadas:** pesaron la basura de una acampada de tres días y la compararon con el promedio de una casa en la ciudad. Salió menos, pero vieron que lo más barato suele traer más envases. Revisar las compras sin encarecer la actividad es difícil.
 - **Campamento:**
   - Cargadores solares para los celulares de los dirigentes.
@@ -170,7 +170,7 @@ El Ecocargo es una comisión del Grupo Scout Chan 292 que se ocupa todo el año 
 ## Objetivo 2: que los chicos tomen conciencia y participen
 - Ecoauditoría en los locales, con una evaluación en la segunda mitad del año.
 - Actividades cortas durante el año, como el [Gran Juego del Agua Potable](https://mok726.github.io/fogata-recursos/activities/gran-juego-del-agua-potable/).
-- Carteles fijos en el local: una muestra con fotos sobre el estado del planeta y pósteres de «¿Sabías que…?» (cuánta agua gasta una canilla abierta, cuánto se ahorra con una ducha en vez de un baño).
+- Carteles fijos en el local: una muestra con fotos sobre el estado del planeta y pósteres de "¿Sabías que…?" (cuánta agua gasta una canilla abierta, cuánto se ahorra con una ducha en vez de un baño).
 - Cálculo del CO₂ de los autos y peso de la basura.
 - Pendiente: estudiar las especies invasoras del lugar de campamento.
 
@@ -180,7 +180,7 @@ El Ecocargo es una comisión del Grupo Scout Chan 292 que se ocupa todo el año 
 3. Repartan tareas, pongan fechas y midan antes y después.
 4. Cuenten los resultados a todo el Grupo y a las familias.
 
-> **Nota para el educador:** «Ecocargo» es el nombre que le dio ese Grupo; en el tuyo puede ser un cargo rotativo, una comisión o un proyecto de Rovers. Para la trampa de grasa, consulten cómo se gestiona el aceite usado en su localidad.
+> **Nota para el educador:** "Ecocargo" es el nombre que le dio ese Grupo; en el tuyo puede ser un cargo rotativo, una comisión o un proyecto de Rovers. Para la trampa de grasa, consulten cómo se gestiona el aceite usado en su localidad.
 
 ## Texto original completo de la actividad
 

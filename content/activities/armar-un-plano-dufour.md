@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación del «Manual básico de Orientación» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación del \"Manual básico de Orientación\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -152,11 +152,11 @@ rama_rovers:
 # ¡Armar un Plano Dufour!
 
 ## Resumen
-Esta vez son ustedes quienes preparan la ruta. Recorren el camino, anotan cada cruce y cada referencia del terreno, y dibujan un plano Dufour para que otra patrulla, o la Unidad Scout, haga la marcha. Es el complemento de «Marcha Dufour».
+Esta vez son ustedes quienes preparan la ruta. Recorren el camino, anotan cada cruce y cada referencia del terreno, y dibujan un plano Dufour para que otra patrulla, o la Unidad Scout, haga la marcha. Es el complemento de "Marcha Dufour".
 
 ## Preparación
 1. Elijan la ruta en un mapa. Tiene que tener cruces, si no el plano no tiene gracia.
-2. Repasen los signos convencionales del plano Dufour (ver «Marcha Dufour»).
+2. Repasen los signos convencionales del plano Dufour (ver "Marcha Dufour").
 
 ## Desarrollo
 1. **Recorrido de relevamiento:** caminen la ruta y anoten todas las referencias del terreno: caminos, sendas, rutas, y señales características como árboles llamativos o rocas.

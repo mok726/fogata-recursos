@@ -4,7 +4,7 @@ title: "La Araña y la Mosca"
 duration: "90 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-arana-y-la-mosca/"
-description: "Gran juego de Baden-Powell: la patrulla «araña» se esconde en un área y la patrulla «mosca» tiene que encontrarla."
+description: "Gran juego de Baden-Powell: la patrulla \"araña\" se esconde en un área y la patrulla \"mosca\" tiene que encontrarla."
 summary: "Una patrulla se esconde y otra la busca en un área grande."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -145,7 +145,7 @@ rama_rovers:
 # La Araña y la Mosca
 
 ## Resumen
-Un juego de rastreo y escondite en un terreno grande: un equipo, la «araña», se esconde, y el otro, la «mosca», tiene que encontrarlo antes de que se acabe el tiempo.
+Un juego de rastreo y escondite en un terreno grande: un equipo, la "araña", se esconde, y el otro, la "mosca", tiene que encontrarlo antes de que se acabe el tiempo.
 
 ## Preparación
 1. Elegí el área (la "telaraña"), explicá sus límites y fijá la hora de fin.
@@ -153,7 +153,7 @@ Un juego de rastreo y escondite en un terreno grande: un equipo, la «araña», 
 3. Si podés, asigná un adulto a cada bando.
 
 ## Desarrollo
-1. El que dirige elige un sector del campo o del barrio de alrededor de un kilómetro y medio de lado. Ese sector es la «telaraña»: se explican bien sus límites a todos y se fija la hora exacta en que termina el juego.
+1. El que dirige elige un sector del campo o del barrio de alrededor de un kilómetro y medio de lado. Ese sector es la "telaraña": se explican bien sus límites a todos y se fija la hora exacta en que termina el juego.
 2. Se arman dos bandos: una patrulla (o media patrulla) es la araña y la otra es la mosca. Los dos bandos se tienen que poder distinguir de lejos, con colores distintos o vestidos de otra manera (por ejemplo, un bando con buzo y el otro sin buzo).
 3. Con cada bando va un árbitro, que acompaña y controla lo que pasa.
 4. Sale primero la araña y elige un lugar dentro de la telaraña para esconderse.

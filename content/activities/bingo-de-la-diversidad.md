@@ -171,7 +171,7 @@ Trabaja los requisitos **Escuchar** y **Responder** del desafío Diálogo para l
 2. Repartí un cartón por persona.
 3. Los protagonistas conversan con los demás y piden la firma o las iniciales de alguien que cumpla la condición de cada casillero.
 4. Que hablen con muchas personas distintas: idealmente, nadie firma más de dos veces el mismo cartón.
-5. El primero que completa el cartón grita «¡BINGO!».
+5. El primero que completa el cartón grita "¡BINGO!".
 6. Cuando todos entendieron la dinámica, das la largada.
 7. El ganador cuenta los nombres y los datos curiosos que juntó. Si al verificarlos alguno no es correcto, el juego sigue.
 8. Podés ajustar la cantidad de firmas según la edad y el tiempo disponible.

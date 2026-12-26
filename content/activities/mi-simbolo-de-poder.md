@@ -4,12 +4,12 @@ duration: "45 minutos"
 duration_detail: "De 10 minutos a una hora de caminata, según la edad y la creatividad del grupo, más el dibujo y la puesta en común."
 layout: "layouts/activity.njk"
 permalink: "/activities/mi-simbolo-de-poder/"
-description: "En una caminata por el barrio o el monte, cada uno dibuja cosas que le recuerdan el «poder» (como una hormiga que carga más que su tamaño). Después crea su símbolo de poder y entre todos arman un símbolo común del impacto del grupo."
+description: "En una caminata por el barrio o el monte, cada uno dibuja cosas que le recuerdan el \"poder\" (como una hormiga que carga más que su tamaño). Después crea su símbolo de poder y entre todos arman un símbolo común del impacto del grupo."
 summary: "Dibujar lo que nos da fuerza en una caminata y unir los símbolos en uno del grupo."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Impact in Me»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Impact in Me\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Impact in Me"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -136,7 +136,7 @@ Una caminata con cuaderno para entender qué es el impacto: el poder y el cambio
 - Lápices de colores y hojas o cuadernos para todos. Funciona mejor en una caminata corta por el barrio o una salida al aire libre.
 
 ## Desarrollo
-1. Invitá a los participantes a llevar su cuaderno a una caminata por el barrio o una salida. Que dibujen cualquier cosa que les recuerde el «poder»: objetos, animales o plantas. Por ejemplo, alguien puede dibujar una hormiga porque, aunque es chiquita, carga cosas mucho más grandes que ella. Puede llevar de 10 minutos a una hora, según la edad y la creatividad del grupo.
+1. Invitá a los participantes a llevar su cuaderno a una caminata por el barrio o una salida. Que dibujen cualquier cosa que les recuerde el "poder": objetos, animales o plantas. Por ejemplo, alguien puede dibujar una hormiga porque, aunque es chiquita, carga cosas mucho más grandes que ella. Puede llevar de 10 minutos a una hora, según la edad y la creatividad del grupo.
 2. Al terminar la caminata, cada uno toma una hoja y dibuja su **símbolo de poder**, inspirándose en sus dibujos del cuaderno. Explicá que cada símbolo es importante y único, y que tiene que significar algo para quien lo dibuja. Puede representar:
    - cosas que lo hacen sentir fuerte y poderoso;
    - cosas que lo inspiran a marcar una diferencia;
@@ -149,18 +149,18 @@ Una caminata con cuaderno para entender qué es el impacto: el poder y el cambio
 - ¿Cuál podría ser nuestro impacto colectivo en la comunidad?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Para seguir:** inspírense en los símbolos o en el dibujo del grupo para hacer un mural para la comunidad (ver [El Mural del Impacto](/activities/el-mural-del-impacto/)).
-- El original sugiere combinarla con «Commitment brings Impact» (juntar basura en la caminata).
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- El original sugiere combinarla con "Commitment brings Impact" (juntar basura en la caminata).
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Impact in Me» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Impact in Me" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 1.IMPACT IN ME Learning outcome: Understand the meaning of impact, the power and positive change you can bring. Preparation: Enough coloured pencils and papers or journals for all you members. This activity works best during a short walk in your neighbourhood or a hike outdoors. Step 1. Invite your participants to bring their journals on a walk in the neighbourhood or on a hike. Ask them to draw anything that reminds them of ‘power’: objects, animals or plants, For example, someone could draw an ant because despite being small, it can carry objects much larger than its size. This can take from 10 minutes up to an hour depending on the participants’ ages and their creativity. Step 2. Once the walk or hike is complete, ask participants to take a piece of paper and draw their ‘Power Symbol’ taking inspiration from any of their journal drawings. Explain that each symbol is important and unique; they should draw a ‘Power Symbol’ that is meaningful to them. It can represent: • things that make them feel strong and powerful, or • things that inspire them to make a difference, or • things that they are passionate about. When everyone has finished, invite the participants to share their ‘Power Symbol’ with the rest of the group. 10 Step 3. Ask everyone to start collecting all their symbols together to create one unified picture. They can display their symbols individually, or they can create a group symbol. Explain that this unified symbol represents the collective change that Girl Guides and Girl Scouts working together can create in the community. This unified Girl Guide and Girl Scout power can have a great impact! This year’s World Thinking Day celebrates this impact. Discuss with your group: What could their collective impact be on their community? Take it further: You can get inspired by the designs of the individual symbols or the group picture and create a wall mural for your community. Take a photo and share this as part of the last section of this pack Share #ThisIsImpact Combine activities: You can easily combine this activity with Activity 1 from the Two Stars section (page 19) 11
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Impact in Me». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Impact in Me". London: WAGGGS.

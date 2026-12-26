@@ -4,16 +4,16 @@ duration: "1 h"
 duration_detail: "Castores: 1 h a 1 h 20 (según cómo hagan el marco). Manada: 1 h 10."
 layout: "layouts/activity.njk"
 permalink: "/activities/el-museo-salvaje/"
-description: "Con un marco de cartón, de palitos o con las manos, cada uno sale al bosque a «enmarcar» lo que le parece más lindo y convierte la naturaleza en un museo. Después visitan las obras entre todos y charlan sobre los gustos y sobre de dónde vienen tantas maravillas."
+description: "Con un marco de cartón, de palitos o con las manos, cada uno sale al bosque a \"enmarcar\" lo que le parece más lindo y convierte la naturaleza en un museo. Después visitan las obras entre todos y charlan sobre los gustos y sobre de dónde vienen tantas maravillas."
 summary: "Enmarcar maravillas de la naturaleza y visitar el museo entre todos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Le musée sauvage» (Baladins); «Le musée sauvage» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Le musée sauvage\" (Baladins); \"Le musée sauvage\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-museo-salvaje.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Naturaleza"
 age: "6-12 años"
@@ -53,10 +53,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/882-musee_sauvage_baladins_fiche_1"
-    caption: "Ficha original: «Le musée sauvage» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le musée sauvage\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/892-musee_sauvage"
-    caption: "Ficha original: «Le musée sauvage» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le musée sauvage\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -75,7 +75,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -126,7 +126,7 @@ rama_rovers:
 # El Museo Salvaje
 
 ## Resumen
-Con un marco, una cosa común (una nube, una pelota, una corteza) se vuelve una obra de arte. Cada protagonista arma su marco, sale a recorrer el bosque, elige lo que le parece más lindo y lo «enmarca». Después visitan juntos el museo salvaje que se armó y charlan sobre los gustos de cada uno y sobre de dónde vienen tantas maravillas. Es la ficha 1 de Sens'Action, de Les Scouts (Bélgica), con versión para Baladins (Castores) y Louveteaux (Manada).
+Con un marco, una cosa común (una nube, una pelota, una corteza) se vuelve una obra de arte. Cada protagonista arma su marco, sale a recorrer el bosque, elige lo que le parece más lindo y lo "enmarca". Después visitan juntos el museo salvaje que se armó y charlan sobre los gustos de cada uno y sobre de dónde vienen tantas maravillas. Es la ficha 1 de Sens'Action, de Les Scouts (Bélgica), con versión para Baladins (Castores) y Louveteaux (Manada).
 
 ## Objetivos
 - Observar la naturaleza y sus maravillas.
@@ -139,7 +139,7 @@ Con un marco, una cosa común (una nube, una pelota, una corteza) se vuelve una 
    - **Manada (20 min):** cuatro palitos unidos con amarres (o tres, para un marco triangular); al menos cuatro palitos de helado pegados (cuantos más, más grande el marco); un rectángulo dibujado en una cartulina, recortado, quedándose solo con el borde; o, para un marco redondo, una tira de cartón con las puntas pegadas.
 3. **Observar la naturaleza (5 min).** Cada uno pasea por el bosque con su marco y se divierte mirando las maravillas que lo rodean.
 4. **La obra de arte (5 min).** Cada uno crea su propia obra eligiendo algo que le parezca especialmente lindo y deja el marco en ese lugar. Algunos van a destacar un detalle (una flor), otros algo más grande (un árbol o hasta un paisaje).
-   - **Manada:** además, le pone un nombre a su obra. Aclará que el título puede ser otra cosa que «pedazo de corteza»: una palabra o una frase que se le ocurra al verla, el nombre de algo a lo que se parece… en fin, lo que pensó o sintió al elegir enmarcarla.
+   - **Manada:** además, le pone un nombre a su obra. Aclará que el título puede ser otra cosa que "pedazo de corteza": una palabra o una frase que se le ocurra al verla, el nombre de algo a lo que se parece… en fin, lo que pensó o sintió al elegir enmarcarla.
 5. **La visita al museo (15 a 20 min).** En grupos chicos con un dirigente, agrupados según dónde quedaron sus obras, recorren el museo. Por turno, cada uno presenta su obra, ubicando el marco para que el grupo vea lo que eligió destacar. La atención está puesta en lo que hay dentro del marco, no en el marco. Cuidá que haya un clima de escucha y felicitá a cada uno después de su presentación.
 
 ## Cierre
@@ -147,7 +147,7 @@ Con un marco, una cosa común (una nube, una pelota, una corteza) se vuelve una 
 
 ### ¿Qué obra les gustó? (Castores)
 - ¿Qué obra de arte te pareció linda? Cada uno nombra una que le gustó mucho de las presentadas en su grupo.
-- ¿Todos eligieron la misma obra? ¿Por qué? Hacé notar que no todos tenemos los mismos gustos: lo que a uno le parece lindo no necesariamente se lo parece a otro, y es totalmente normal. Como dice el refrán, «sobre gustos no hay nada escrito».
+- ¿Todos eligieron la misma obra? ¿Por qué? Hacé notar que no todos tenemos los mismos gustos: lo que a uno le parece lindo no necesariamente se lo parece a otro, y es totalmente normal. Como dice el refrán, "sobre gustos no hay nada escrito".
 
 ### ¿Qué me asombra? Sobre gustos… (Manada)
 - ¿Te gustaría poder llevarte esa imagen y ponerla en tu cuarto?
@@ -164,14 +164,14 @@ Invitalos a compartir su opinión, aunque sean distintas: lo importante es respe
 ## Notas para el educador
 - **Tranquilos:** hablar con los chicos del origen del mundo es menos complicado de lo que parece. Saben mucho más de lo que creemos. Cada uno es libre de pensar o creer lo que quiera. ¿Una pregunta que no sabés responder? Preguntale al grupo: juntos van a encontrar la respuesta perfecta.
 - **Si alguien no logra elegir una obra:** proponele cerrar los ojos, sostener el marco con los brazos estirados a la altura de los hombros, abrir los ojos y contarte qué hay de lindo en ese marco (puede moverlo según lo que quiera ver). Si igual no encuentra nada, que se sume con un compañero.
-- **La máxima:** la versión de Manada empieza con la máxima de Hathi, «Cazá para comer y no por placer, porque el río está para beber de él y no para ensuciarlo». Si su Manada usa otras máximas, usen la que corresponda.
-- **Para ir más lejos con Castores:** Les Scouts sugiere trabajar la diferencia con el cuento «Des petits, des gros et des moyens» de su «Légende des Baladins».
+- **La máxima:** la versión de Manada empieza con la máxima de Hathi, "Cazá para comer y no por placer, porque el río está para beber de él y no para ensuciarlo". Si su Manada usa otras máximas, usen la que corresponda.
+- **Para ir más lejos con Castores:** Les Scouts sugiere trabajar la diferencia con el cuento "Des petits, des gros et des moyens" de su "Légende des Baladins".
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Le musée sauvage»
+### Baladins: "Le musée sauvage"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/882-musee_sauvage_baladins_fiche_1>
 
@@ -224,7 +224,7 @@ Chaque enfant mentionne une œuvre d’art qu’il a particulièrement aimée pa
 
 - Est-ce que tout le monde a choisi la même œuvre d’art ? Pourquoi ?
 
-Fais remarquer que tout le monde n’a pas forcément les mêmes goûts. Ce qui est joli pour un enfant, ne l’est pas spécialement pour un autre et c’est tout à fait normal car « tous les goûts sont dans la nature » comme on dit !
+Fais remarquer que tout le monde n’a pas forcément les mêmes goûts. Ce qui est joli pour un enfant, ne l’est pas spécialement pour un autre et c’est tout à fait normal car "tous les goûts sont dans la nature" comme on dit !
 
 - D’où viennent toutes ces merveilles ? À ton avis, à qui ou à quoi doit-on ce qui nous entoure ?
 
@@ -258,7 +258,7 @@ Si option 2 :
 - Mise à jour le : 06/10/2022
 - Auteur : Les Scouts
 
-### Louveteaux: «Le musée sauvage»
+### Louveteaux: "Le musée sauvage"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/892-musee_sauvage>
 
@@ -266,7 +266,7 @@ Observation et discussion sur la nature et ses merveilles.
 
 - Maître-mot d’Hathi
 
-« Chasse pour ta faim et non pour ton plaisir, car la rivière est là pour y boire et non pour la salir. »
+"Chasse pour ta faim et non pour ton plaisir, car la rivière est là pour y boire et non pour la salir."
 
 Étape 1 : C’est quoi ce musée ? (10min)
 

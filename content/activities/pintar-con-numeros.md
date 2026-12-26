@@ -64,7 +64,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Colour by numbers»"
+  - title: "CS Unplugged, \"Colour by numbers\""
     url: "https://www.csunplugged.org/en/topics/image-representation/colour-by-numbers/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -138,7 +138,7 @@ rama_rovers:
 # Pintar con Números
 
 ## Resumen
-Si mirás muy de cerca una pantalla, ves que está hecha de cuadraditos de colores: los píxeles. La computadora no guarda «un gato»: guarda una lista de números que dicen qué color va en cada cuadradito. Lo probamos con papel cuadriculado: cada fila del dibujo se escribe como números, y otro tiene que pintar el dibujo sin haberlo visto.
+Si mirás muy de cerca una pantalla, ves que está hecha de cuadraditos de colores: los píxeles. La computadora no guarda "un gato": guarda una lista de números que dicen qué color va en cada cuadradito. Lo probamos con papel cuadriculado: cada fila del dibujo se escribe como números, y otro tiene que pintar el dibujo sin haberlo visto.
 
 ## Preparación
 1. Prepará algunos dibujos sencillos en cuadrícula (una estrella, una taza, una flor de lis) y escribí sus números: en cada fila, 0 = blanco y 1 = negro.
@@ -167,4 +167,4 @@ Usen más números para más colores: 0 blanco, 1 negro, 2 rojo, 3 verde.
 - Para Manada, usar dibujos chiquitos de 8 × 8; para Scouts, más grandes.
 
 ---
-**Fuente:** adaptada de la lección «Colour by numbers» de [CS Unplugged](https://www.csunplugged.org/en/topics/image-representation/colour-by-numbers/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Colour by numbers" de [CS Unplugged](https://www.csunplugged.org/en/topics/image-representation/colour-by-numbers/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

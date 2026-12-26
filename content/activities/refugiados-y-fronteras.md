@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -67,7 +67,7 @@ link:
     caption: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España, 2001 (PDF)"
     icon: "pdf"
   - url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
-    caption: "«Refugiados y refugiadas por un día», en «Scouts por la Paz» (Federación de Escultismo en España, 2022): la misma actividad, versión más reciente (PDF)"
+    caption: "\"Refugiados y refugiadas por un día\", en \"Scouts por la Paz\" (Federación de Escultismo en España, 2022): la misma actividad, versión más reciente (PDF)"
     icon: "pdf"
 files: []
 
@@ -77,7 +77,7 @@ references:
     author: "ASDE - Scouts de España"
     year: 2001
     url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
-  - title: "Scouts por la Paz («Refugiados y refugiadas por un día», actividad para Tropa)"
+  - title: "Scouts por la Paz (\"Refugiados y refugiadas por un día\", actividad para Tropa)"
     author: "Federación de Escultismo en España (FEE) y ASDE - Scouts de España"
     year: 2022
     url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
@@ -87,7 +87,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -165,11 +165,11 @@ Contá algunos datos y algún caso real. Después, en grupos de cuatro o cinco, 
 Pongan en común lo que charlaron.
 
 ### Segunda parte
-1. Armá grupos de seis a ocho, cada uno es un **país** con un color. Cada integrante recibe un papelito doblado de su color. En uno de cada grupo dice «refugiado».
+1. Armá grupos de seis a ocho, cada uno es un **país** con un color. Cada integrante recibe un papelito doblado de su color. En uno de cada grupo dice "refugiado".
 2. Asigná a cada país una situación (dictadura, guerra, desastre natural, democracia estable) y colgá los carteles a la vista.
-3. Explicá que en cada país hay un «refugiado en potencia», alguien que no está de acuerdo con la situación y quiere irse. El grupo decide si lo deja ir o se lo impide.
+3. Explicá que en cada país hay un "refugiado en potencia", alguien que no está de acuerdo con la situación y quiere irse. El grupo decide si lo deja ir o se lo impide.
 4. Dales 15 minutos para meterse en su situación.
-5. Si el refugiado se va, elige otro país e intenta entrar. Ese país decide si lo recibe o lo rechaza. El refugiado puede negociar o intentar entrar «a escondidas». Una vez adentro, no lo pueden echar. Un país no puede tener más de diez habitantes.
+5. Si el refugiado se va, elige otro país e intenta entrar. Ese país decide si lo recibe o lo rechaza. El refugiado puede negociar o intentar entrar "a escondidas". Una vez adentro, no lo pueden echar. Un país no puede tener más de diez habitantes.
 6. Cada país decide cómo vive el recién llegado: si se integra del todo o queda de lado, qué trabajos le tocan.
 7. Al final, refugiados y países cuentan su historia y lo que sintieron.
 
@@ -187,7 +187,7 @@ Para crear clima, llevá al grupo sin explicación a un lugar incómodo (poca lu
 
 > **Inspiración:** la ficha de ASDE se inspira en una actividad de Christian Aid (Londres).
 
-> **Otra versión:** el manual «Scouts por la Paz» (Federación de Escultismo en España, 2022) trae la misma actividad como «Refugiados y refugiadas por un día», casi sin cambios. Agrega una lista de recursos de ACNUR para preparar la introducción (datos de personas refugiadas, cómo es un campo de refugiados, historias de vida).
+> **Otra versión:** el manual "Scouts por la Paz" (Federación de Escultismo en España, 2022) trae la misma actividad como "Refugiados y refugiadas por un día", casi sin cambios. Agrega una lista de recursos de ACNUR para preparar la introducción (datos de personas refugiadas, cómo es un campo de refugiados, historias de vida).
 
 ## Texto original completo de la actividad
 

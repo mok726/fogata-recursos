@@ -178,7 +178,7 @@ Leé poemas, historias u obras de teatro sobre los bosques. Compartí tus respue
 ## Cierre
 - ¿Qué aprendiste sobre la representación literaria de los bosques?
 - ¿Cómo te inspiró la naturaleza para tu creación?
-- ¿Qué compromiso adquieres para seguir explorando la literatura y la naturaleza?
+- ¿Qué compromiso asumís para seguir explorando la literatura y la naturaleza?
 
 ---
 ## Texto original completo de la actividad

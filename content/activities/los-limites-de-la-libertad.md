@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -144,8 +144,8 @@ rama_rovers:
 
 ## Desarrollo
 1. Presenten las frases:
-   - «Hombre libre es aquel que puede prometer, y aquel que puede traicionar» (Gabriel Marcel).
-   - «El libre albedrío y la libertad son ilusiones necesarias» (Jorge Luis Borges).
+   - "Hombre libre es aquel que puede prometer, y aquel que puede traicionar" (Gabriel Marcel).
+   - "El libre albedrío y la libertad son ilusiones necesarias" (Jorge Luis Borges).
 2. Lean y charlen los límites naturales de la libertad que propone la publicación:
    - **Mi cuerpo:** no puedo cambiarlo por otro; vengo a la vida con él.
    - **Mi pasado:** no puedo borrarlo. Soy quien soy gracias a lo que fui.
@@ -156,7 +156,7 @@ rama_rovers:
 ## Cierre
 ¿Les costó imaginar límites de la libertad? ¿Qué aprendimos? ¿Lo podemos usar en nuestra vida?
 
-> **Nota de adaptación:** el original dice «no puedo dejar de haber nacido uruguayo». Usen el país de cada protagonista.
+> **Nota de adaptación:** el original dice "no puedo dejar de haber nacido uruguayo". Usen el país de cada protagonista.
 
 ## Texto original completo de la actividad
 

@@ -11,7 +11,7 @@ summary: "Un teatro de sombras con una sábana y una luz."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -77,7 +77,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -145,7 +145,7 @@ Con una sábana vieja colgada y una luz atrás, los lobatos arman su teatro de s
 
 ## Notas para el educador
 - La lámpara, lejos de la sábana y de las telas, y con un adulto a cargo del enchufe.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -154,6 +154,6 @@ Con una sábana vieja colgada y una luz atrás, los lobatos arman su teatro de s
 Durante el invierno cuando oscurece más temprano se puede variar las actuaciones con un Show de sombras. Para esto se necesita una sábana vieja colgada a un extremo del local y una luz eléctrica brillando atrás. Los actores pueden confeccionar su propio equipo: como coronas de cartón, espadas, etc. Y se darán cuenta que para estos la forma del objeto tiene mayor importancia que los detalles. Se puede aprovechar cualquier tipo de historietas para el “Show de Sombras” y es algo que con un poco de práctica se puede hacer en una fiesta del grupo o una noche con los padres.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 58.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 58.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

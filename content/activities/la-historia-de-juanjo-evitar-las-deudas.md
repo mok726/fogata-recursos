@@ -8,9 +8,9 @@ summary: "Entender qué es una deuda, cuándo se vuelve un problema y cómo evit
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Avoiding debt»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Avoiding debt\""
 original: false
-Origin: "CFPB - Building Blocks «Avoiding debt»"
+Origin: "CFPB - Building Blocks \"Avoiding debt\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -51,7 +51,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/avoiding-debt/"
-  caption: "«Avoiding debt», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Avoiding debt\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_avoiding-debt_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -64,7 +64,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Avoiding debt»"
+- title: "Building Blocks Teacher Guide: \"Avoiding debt\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -122,7 +122,7 @@ rama_rovers:
 ## Resumen
 Cuando le pedís plata prestada a alguien, tenés una **deuda**. La deuda puede ser un problema cuando debés plata que no podés devolver: si no la devolvés, los próximos que te puedan prestar no van a confiar en vos, y hasta podés tener problemas legales. Antes de pedir prestado para comprar algo, conviene asegurarte de que de verdad lo necesitás y de no pedir más de lo que vas a poder devolver con lo que ganes. Elegir con cuidado cómo gastar y cuánto pedir prestado ayuda a no endeudarse. Otra manera de evitar las deudas o salir de ellas es hacer un **presupuesto**, un plan para seguir cuánto gastás: te ayuda a buscar dónde gastar menos, a ahorrar y, si pedís prestado, a asegurarte de que vas a poder pagar.
 
-A veces endeudarse vale la pena. Pedir prestado para estudiar y conseguir un título o una certificación puede ayudarte a tener un trabajo mejor pago: es una «deuda buena», pero solo si terminás de estudiar y lo que ganes después alcanza para devolver lo que pediste. Pedir prestado para tener un auto confiable para ir a trabajar puede ser otro ejemplo, si las cuotas entran en tu presupuesto.
+A veces endeudarse vale la pena. Pedir prestado para estudiar y conseguir un título o una certificación puede ayudarte a tener un trabajo mejor pago: es una "deuda buena", pero solo si terminás de estudiar y lo que ganes después alcanza para devolver lo que pediste. Pedir prestado para tener un auto confiable para ir a trabajar puede ser otro ejemplo, si las cuotas entran en tu presupuesto.
 
 ## Objetivos
 - Entender qué es una deuda y cuándo se vuelve un problema.
@@ -163,7 +163,7 @@ Vuelvan a juntarse y compartan las respuestas sobre Juanjo. Abrí una charla sob
 ## Notas para el educador
 - La historia original es de un jugador de béisbol universitario que espera entrar a las Grandes Ligas; se pasó al fútbol argentino (inferiores, ascenso, primera) sin cambiar lo que pasa.
 - En la historia original, lo del médico es porque en EE. UU. la atención es cara. Acá podés sumar la pregunta: ¿qué opciones tenía Juanjo para atenderse igual? (hospital público, obra social del club).
-- El original trae un material de lectura aparte, «What is debt?»; con el resumen de esta ficha alcanza.
+- El original trae un material de lectura aparte, "What is debt?"; con el resumen de esta ficha alcanza.
 
 ## Texto original completo de la actividad
 
@@ -266,6 +266,6 @@ What choices could you make to avoid getting into debt in your own future?
 Avoiding debt
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Avoiding debt»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/avoiding-debt/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Avoiding debt"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/avoiding-debt/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -146,7 +146,7 @@ rama_rovers:
 # El Viejo Cara Manchada
 
 ## Resumen
-Un juego para entrenar la vista de lejos: hay que copiar un dibujo de puntos desde la mayor distancia posible. Su nombre en inglés, «Old Spotty-Face», se refiere al cartón lleno de manchas negras que hay que mirar.
+Un juego para entrenar la vista de lejos: hay que copiar un dibujo de puntos desde la mayor distancia posible. Su nombre en inglés, "Old Spotty-Face", se refiere al cartón lleno de manchas negras que hay que mirar.
 
 ## Preparación
 1. Dibujá una cuadrícula de 12 casilleros en un cartón grande (casilleros de unos 7 cm si es al aire libre, de 4 o 5 cm si es en un salón).

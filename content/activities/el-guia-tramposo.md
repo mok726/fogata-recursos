@@ -4,18 +4,18 @@ title: "El Guía Tramposo"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-guia-tramposo/"
-description: "El dirigente «se perdió» y necesita que lo saquen del monte. Por turnos, cada jugador guía al grupo con la brújula, mientras el dirigente trata de confundirlo con órdenes engañosas."
+description: "El dirigente \"se perdió\" y necesita que lo saquen del monte. Por turnos, cada jugador guía al grupo con la brújula, mientras el dirigente trata de confundirlo con órdenes engañosas."
 summary: "Guiar al grupo con la brújula sin dejarse confundir."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -63,20 +63,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -135,7 +135,7 @@ rama_rovers:
 # El Guía Tramposo
 
 ## Resumen
-En medio del monte, el dirigente dice que se perdió y que tiene que llegar a un punto del mapa. Primero, cada uno le dice en secreto dónde cree que están. Después, por turnos, cada jugador es el guía y lleva al grupo un tramo con la brújula. El dirigente va controlando el rumbo y grita «¡Falta!» si el guía se desvía. Además, de vez en cuando, hace de «guía tramposo»: da una orden nueva de rumbo y después trata de confundir al guía con tono de malo («¡Ahora al nor-noroeste! ¿O era al sur?»). La orden vale y hay que cumplirla; lo que viene después es la trampa, y no se obedece.
+En medio del monte, el dirigente dice que se perdió y que tiene que llegar a un punto del mapa. Primero, cada uno le dice en secreto dónde cree que están. Después, por turnos, cada jugador es el guía y lleva al grupo un tramo con la brújula. El dirigente va controlando el rumbo y grita "¡Falta!" si el guía se desvía. Además, de vez en cuando, hace de "guía tramposo": da una orden nueva de rumbo y después trata de confundir al guía con tono de malo ("¡Ahora al nor-noroeste! ¿O era al sur?"). La orden vale y hay que cumplirla; lo que viene después es la trampa, y no se obedece.
 
 ## Preparación
 1. Elegí una zona conocida con un punto de llegada claro en el mapa.
@@ -143,17 +143,17 @@ En medio del monte, el dirigente dice que se perdió y que tiene que llegar a un
 
 ## Desarrollo
 1. En el lugar de partida, cada uno le dice al dirigente en voz baja dónde cree que están en el mapa. El primero que acierta gana 3 puntos.
-2. El primer guía toma la brújula. El dirigente, que lleva el mapa, le dice en voz alta el rumbo del primer tramo (por ejemplo, «rumbo 120 grados» o «al sudeste»). El guía lo marca en la brújula y lleva al grupo en esa dirección.
-3. Si hay un obstáculo, el guía avisa «¡Obstáculo!», lo rodea y cuando retoma el rumbo dice «¡En rumbo!».
-4. Si el guía se desvía, el dirigente grita «¡Falta!» y el guía tiene que corregir. Si después de tres correcciones no lo logra, pasa el siguiente.
-5. Cada tanto, el dirigente da en voz alta una orden nueva de rumbo («¡Ahora al nor-noroeste!») y enseguida trata de confundir al guía: duda en voz alta, pone tono de malo o dice otro rumbo como pregunta («¿O era al sur?»). La orden que vale es siempre la primera, la que empieza con «¡Ahora...!». El guía tiene que cumplirla bien y sin dudar, sin hacerle caso a la trampa.
+2. El primer guía toma la brújula. El dirigente, que lleva el mapa, le dice en voz alta el rumbo del primer tramo (por ejemplo, "rumbo 120 grados" o "al sudeste"). El guía lo marca en la brújula y lleva al grupo en esa dirección.
+3. Si hay un obstáculo, el guía avisa "¡Obstáculo!", lo rodea y cuando retoma el rumbo dice "¡En rumbo!".
+4. Si el guía se desvía, el dirigente grita "¡Falta!" y el guía tiene que corregir. Si después de tres correcciones no lo logra, pasa el siguiente.
+5. Cada tanto, el dirigente da en voz alta una orden nueva de rumbo ("¡Ahora al nor-noroeste!") y enseguida trata de confundir al guía: duda en voz alta, pone tono de malo o dice otro rumbo como pregunta ("¿O era al sur?"). La orden que vale es siempre la primera, la que empieza con "¡Ahora...!". El guía tiene que cumplirla bien y sin dudar, sin hacerle caso a la trampa.
 6. Al final del tramo, el dirigente le da el rumbo del tramo siguiente al nuevo guía, y sigue el juego igual.
 7. Cada jugador lleva su propio puntaje, que el dirigente anota en la libreta.
 
 **Puntaje:**
 - 3 puntos para el primero que acierta dónde están, en el paso 1.
 - 1 punto por cada orden nueva de rumbo que el guía cumple bien; medio punto si la cumple pero duda.
-- Puntos en contra por cada «¡Falta!», según cuánto se desvió del rumbo: desvío chico (menos de 30 grados), un punto; mediano (de 30 a 90 grados), dos puntos; grande (más de 90 grados), tres puntos.
+- Puntos en contra por cada "¡Falta!", según cuánto se desvió del rumbo: desvío chico (menos de 30 grados), un punto; mediano (de 30 a 90 grados), dos puntos; grande (más de 90 grados), tres puntos.
 
 Al final se suman los puntos a favor y se restan los puntos en contra. Gana el que tiene más.
 
@@ -168,8 +168,8 @@ Si después de todos los guías no llegaron, se pide un voluntario para el últi
 - ¿Qué hace un buen guía cuando no está seguro?
 
 ## Notas para el educador
-- El «guía tramposo» es actuado y en broma: que se note que es un personaje.
+- El "guía tramposo" es actuado y en broma: que se note que es un personaje.
 - El grupo camina siempre junto, detrás del guía.
 
 ---
-**Fuente:** inspirada en el juego «Caravana Perdida / Maldito Guía» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Caravana Perdida / Maldito Guía" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

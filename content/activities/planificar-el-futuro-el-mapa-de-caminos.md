@@ -4,14 +4,14 @@ title: "Planificar el Futuro: el Mapa de Caminos"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/planificar-el-futuro-el-mapa-de-caminos/"
-description: "Una carrera de postas en la que cada equipo ordena las tarjetas de los pasos para ir al mercado abre la sesión; después el grupo dibuja entre todos el «mapa» de caminos, puertas y obstáculos de Emma para entrar a una fábrica y, de a dos, cada uno arma el mapa de su propia búsqueda de trabajo."
+description: "Una carrera de postas en la que cada equipo ordena las tarjetas de los pasos para ir al mercado abre la sesión; después el grupo dibuja entre todos el \"mapa\" de caminos, puertas y obstáculos de Emma para entrar a una fábrica y, de a dos, cada uno arma el mapa de su propia búsqueda de trabajo."
 summary: "Dividir una meta laboral en pasos, opciones y obstáculos con un mapa de planificación."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 8 — Planificación del futuro»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 8 — Planificación del futuro\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -157,21 +157,21 @@ Lograr una meta a largo plazo implica partirla en pasos más cortos y alcanzable
 ## Desarrollo
 **Motivación: ¿qué va primero? Carrera de postas (20 minutos)**
 1. Armá los equipos, que cada uno se ponga un nombre y se forme en fila detrás de su línea.
-2. Mostrá un mazo: «Estas tarjetas tienen los pasos que da una persona para ir al mercado, pero están mezclados. Al final del juego, cada equipo tiene que tenerlos todos en el orden correcto. Cuando diga "¡ya!", el primero de la fila corre al espacio de su equipo, da vuelta una tarjeta, la deja y vuelve corriendo al final de la fila. El siguiente da vuelta otra y la ubica antes o después de la primera, según corresponda. Cada tarjeta nueva tiene que quedar en la secuencia correcta. ¡No se puede hablar, aunque sí reírse!».
+2. Mostrá un mazo: "Estas tarjetas tienen los pasos que da una persona para ir al mercado, pero están mezclados. Al final del juego, cada equipo tiene que tenerlos todos en el orden correcto. Cuando diga '¡ya!', el primero de la fila corre al espacio de su equipo, da vuelta una tarjeta, la deja y vuelve corriendo al final de la fila. El siguiente da vuelta otra y la ubica antes o después de la primera, según corresponda. Cada tarjeta nueva tiene que quedar en la secuencia correcta. ¡No se puede hablar, aunque sí reírse!".
 3. El primer equipo que tiene todas las tarjetas en orden gana un premio chico. Antes de declararlo ganador, revisá el orden; si algo está mal, que siga mandando gente a corregir. Si hay empate, hagan un desempate o repartan el premio.
 4. Leé el orden correcto y aclará que **algunos pasos son intercambiables**.
-5. Preguntá: «¿Qué les llamó la atención? ¿Qué tiene que ver este juego con planificar el futuro? Algunos pasos se podían cambiar de lugar: ¿cómo se relaciona eso con planificar?». Concluí: sirve partir la planificación en pasos chicos para tener un «mapa» hacia nuestras metas; algunos pasos tienen un orden fijo y otros no.
+5. Preguntá: "¿Qué les llamó la atención? ¿Qué tiene que ver este juego con planificar el futuro? Algunos pasos se podían cambiar de lugar: ¿cómo se relaciona eso con planificar?". Concluí: sirve partir la planificación en pasos chicos para tener un "mapa" hacia nuestras metas; algunos pasos tienen un orden fijo y otros no.
 
 **Información: el mapa para planificar tu futuro (30 minutos)**
 1. Así como el Puente hacia la Empleabilidad tiene una meta final, un plan también necesita una: el trabajo ideal o el trabajo que te gustaría tener ahora. Pedí que recuerden los trabajos que eligieron en la sesión anterior.
-2. En un afiche grande, escribí arriba a la derecha «Conseguir y mantener el trabajo que quiero», con una línea de llegada. Abajo a la izquierda dibujá a Emma.
-3. Inventen la historia juntos: «Esta es Emma. ¿Cuántos años tiene? ¿Dónde vive? ¿Es buena alumna? ¿Dónde quiere trabajar? Digamos que en el pueblo hay una fábrica grande y quiere entrar ahí». Dibujá la fábrica junto a la meta. «¿Tiene experiencia laboral? ¿No? ¿Qué puede hacer?».
+2. En un afiche grande, escribí arriba a la derecha "Conseguir y mantener el trabajo que quiero", con una línea de llegada. Abajo a la izquierda dibujá a Emma.
+3. Inventen la historia juntos: "Esta es Emma. ¿Cuántos años tiene? ¿Dónde vive? ¿Es buena alumna? ¿Dónde quiere trabajar? Digamos que en el pueblo hay una fábrica grande y quiere entrar ahí". Dibujá la fábrica junto a la meta. "¿Tiene experiencia laboral? ¿No? ¿Qué puede hacer?".
 4. Dibujá el mapa mientras preguntan y construyen la historia. Cada casilla es una puerta que se abre o se cierra; cada **X** es un obstáculo. Por ejemplo:
-   - «Emma decide postularse en la fábrica» (casilla «solicitud»). «La puede completar en internet o en papel» (dos casillas). «No tiene computadora en casa: un obstáculo (X). ¿Qué puede hacer?».
-   - «Una amiga que trabaja en un cíber le ofrece ayudarla a completarla en internet»: el obstáculo se resuelve; línea de «en internet» a «fábrica».
-   - «La manda y espera. Pasa una semana y nadie la llama. Otra semana. Otro obstáculo. ¿Qué puede hacer?» (llamar o ir a la fábrica, preguntarle a alguien que trabaja ahí, rendirse, postularse en otro lado). «Llama y descubre que su solicitud nunca llegó por un problema del sistema. ¡Qué mala suerte! Pero al menos ahora sabe y puede volver a mandarla. ¿Qué hubiera pasado si no llamaba? Ese camino la hubiera dejado ahí».
-   - «Esta vez completa la solicitud en papel y la entrega en mano. A las dos semanas recibe una carta: no la toman porque no sabe computación. ¿Cómo se siente? (desanimada, frustrada, triste, enojada) ¿Tiene que rendirse? ¿Qué más puede hacer?» (hacer un curso de computación, pedirle ayuda a un amigo, postularse en otro trabajo).
-5. Seguí preguntando y dibujando hasta completar el mapa. Después: «Si cada línea es parte del camino de Emma, ¿cuál es el mejor camino ahora? ¿El más ancho? ¿El más fácil?» (el más corto, el más rápido, el más fácil). Resumí: a veces la mejor decisión es la más fácil, la de menos pasos, pero no siempre.
+   - "Emma decide postularse en la fábrica" (casilla "solicitud"). "La puede completar en internet o en papel" (dos casillas). "No tiene computadora en casa: un obstáculo (X). ¿Qué puede hacer?".
+   - "Una amiga que trabaja en un cíber le ofrece ayudarla a completarla en internet": el obstáculo se resuelve; línea de "en internet" a "fábrica".
+   - "La manda y espera. Pasa una semana y nadie la llama. Otra semana. Otro obstáculo. ¿Qué puede hacer?" (llamar o ir a la fábrica, preguntarle a alguien que trabaja ahí, rendirse, postularse en otro lado). "Llama y descubre que su solicitud nunca llegó por un problema del sistema. ¡Qué mala suerte! Pero al menos ahora sabe y puede volver a mandarla. ¿Qué hubiera pasado si no llamaba? Ese camino la hubiera dejado ahí".
+   - "Esta vez completa la solicitud en papel y la entrega en mano. A las dos semanas recibe una carta: no la toman porque no sabe computación. ¿Cómo se siente? (desanimada, frustrada, triste, enojada) ¿Tiene que rendirse? ¿Qué más puede hacer?" (hacer un curso de computación, pedirle ayuda a un amigo, postularse en otro trabajo).
+5. Seguí preguntando y dibujando hasta completar el mapa. Después: "Si cada línea es parte del camino de Emma, ¿cuál es el mejor camino ahora? ¿El más ancho? ¿El más fácil?" (el más corto, el más rápido, el más fácil). Resumí: a veces la mejor decisión es la más fácil, la de menos pasos, pero no siempre.
 
 **Práctica: el mapa de mi búsqueda (40 minutos)**
 1. Trabajan de a dos: unos 20 minutos en el mapa de uno y después 20 en el del otro, con el mismo método.
@@ -180,7 +180,7 @@ Lograr una meta a largo plazo implica partirla en pasos más cortos y alcanzable
 
 **Aplicación: compartimos los mapas (25 minutos)**
 1. Peguen los mapas en el salón y recórranlos durante 10 a 15 minutos.
-2. En plenario: «¿Cómo fue planificar con el mapa? ¿En qué los ayudó? ¿Qué pasos pueden hacer solos y para cuáles necesitan ayuda? ¿Cuántos pusieron pasantías o voluntariados como paso? ¿Cómo los ayudan a llegar a la meta? ¿Qué obstáculos fueron los más difíciles? ¿Qué estrategias van a usar? ¿Por qué es importante tomarse tiempo para planificar la búsqueda de trabajo?».
+2. En plenario: "¿Cómo fue planificar con el mapa? ¿En qué los ayudó? ¿Qué pasos pueden hacer solos y para cuáles necesitan ayuda? ¿Cuántos pusieron pasantías o voluntariados como paso? ¿Cómo los ayudan a llegar a la meta? ¿Qué obstáculos fueron los más difíciles? ¿Qué estrategias van a usar? ¿Por qué es importante tomarse tiempo para planificar la búsqueda de trabajo?".
 3. Que en los últimos 5 a 10 minutos copien los pasos de su mapa en el Plan de acción: les sirven como plan para conseguir trabajo.
 
 ## Cierre
@@ -189,8 +189,8 @@ Resumí la sesión, pedí que repasen su Plan de acción, presentá la próxima 
 ## Notas para el educador
 - **Pasos de ejemplo para ordenar (ir al mercado):** 1) Vestirse según el clima. 2) Llevar la plata para las compras. 3) Ir caminando, en auto o en colectivo. 4) Elegir los productos. 5) Pagar. 6) Agarrar el vuelto, si hay. 7) Guardar las compras en la bolsa. 8) Charlar con amigos que te cruzás. 9) Volver caminando, en auto o en colectivo. 10) Desempacar las compras. 11) Guardarlas en la alacena o la heladera. Podés elegir otro proceso conocido por todos, con pasos claros.
 - Si el espacio es chico, en lugar de correr pueden caminar rápido; cuidá que no haya obstáculos en el recorrido.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

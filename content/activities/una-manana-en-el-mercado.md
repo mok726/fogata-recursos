@@ -4,14 +4,14 @@ duration: "2 reuniones"
 duration_detail: "Parte de dos reuniones, al cambiar de ciclo de programa."
 layout: "layouts/activity.njk"
 permalink: "/activities/una-manana-en-el-mercado/"
-description: "Para elegir las actividades del próximo ciclo de programa, las seisenas arman puestos en un mercado y «venden» sus propuestas; cada uno compra con billetes de dos colores y las actividades que más «venden» entran en el calendario."
+description: "Para elegir las actividades del próximo ciclo de programa, las seisenas arman puestos en un mercado y \"venden\" sus propuestas; cada uno compra con billetes de dos colores y las actividades que más \"venden\" entran en el calendario."
 summary: "Un mercado de actividades para que la Manada elija democráticamente su próximo ciclo de programa."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Una mañana en el mercado», área Carácter, p. 93. Idea original: Central de Coordinación REME. Redacción: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Una mañana en el mercado\", área Carácter, p. 93. Idea original: Central de Coordinación REME. Redacción: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "consejo-de-la-roca"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -121,7 +121,7 @@ rama_rovers: []
 # Una Mañana en el Mercado
 
 ## Resumen
-Una forma de elegir las actividades del próximo ciclo de programa: la Manada se convierte en un mercado donde las seisenas «venden» sus propuestas como productos frescos. Las que más se «venden» son las que el equipo de dirigentes incorpora al calendario.
+Una forma de elegir las actividades del próximo ciclo de programa: la Manada se convierte en un mercado donde las seisenas "venden" sus propuestas como productos frescos. Las que más se "venden" son las que el equipo de dirigentes incorpora al calendario.
 
 ## Objetivos
 - Elegir actividades para el próximo ciclo de programa.
@@ -140,7 +140,7 @@ Una forma de elegir las actividades del próximo ciclo de programa: la Manada se
 2. Todos recorren el mercado para ver qué se ofrece.
 3. Los dirigentes son el **Comité de Defensa del Consumidor**: pueden retirar productos que no respondan al énfasis del ciclo, que sean muy riesgosos o que no se puedan hacer (por ejemplo, por costo). Sin abusar de este poder.
 4. Todos reciben la misma cantidad de dinero, en dos colores y en distinta proporción: con los billetes del color que reciben en mayor cantidad **solo** pueden comprar a otras seisenas; con los del otro color, a otras seisenas o a la propia. Así ninguna seisena gasta todo en sus propias ideas.
-5. ¡Arranca el mercado! («¡Actividades frescas, casera!»). Por turnos, para no dejar el puesto solo, cada uno sale a comprar. Al comprar, escribe el nombre de la actividad en el billete.
+5. ¡Arranca el mercado! ("¡Actividades frescas, casera!"). Por turnos, para no dejar el puesto solo, cada uno sale a comprar. Al comprar, escribe el nombre de la actividad en el billete.
 6. Al cierre, los vendedores cuentan lo recaudado y se ve cuánto juntó cada actividad.
 7. Los dirigentes ordenan las actividades según la demanda, arman el calendario del ciclo y lo presentan para su aprobación en el Consejo de la Roca.
 
@@ -153,11 +153,11 @@ Charlen sobre el mercado: qué salió bien, qué cambiarían. La misma mecánica
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Una mañana en el mercado». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Una mañana en el mercado". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Una mañana en el mercado» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Una mañana en el mercado" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **UNA MAÑANA EN EL MERCADO**
 

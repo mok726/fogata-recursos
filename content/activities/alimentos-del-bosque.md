@@ -185,7 +185,7 @@ Investigá alimentos silvestres del bosque y prepará una comida con ellos. Apre
 ## Cierre
 - ¿Qué aprendiste sobre los alimentos del bosque?
 - ¿Cómo podemos aprovechar los alimentos del bosque de manera sostenible?
-- ¿Qué compromiso adquieres para valorar y cuidar la biodiversidad?
+- ¿Qué compromiso asumís para valorar y cuidar la biodiversidad?
 
 ---
 ## Texto original completo de la actividad

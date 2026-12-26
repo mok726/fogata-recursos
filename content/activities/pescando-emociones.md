@@ -4,7 +4,7 @@ title: "Pescando Emociones"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pescando-emociones/"
-description: "Un juego de cartas al estilo de «la pesca»: hay que juntar las cuatro cartas de una emoción y, para sumar el punto, contar una situación en la que la sentiste o la viste."
+description: "Un juego de cartas al estilo de \"la pesca\": hay que juntar las cuatro cartas de una emoción y, para sumar el punto, contar una situación en la que la sentiste o la viste."
 summary: "Juntá las cuatro cartas de una emoción… y contá cuándo la sentiste."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -150,16 +150,16 @@ rama_rovers:
 # Pescando Emociones
 
 ## Resumen
-Un juego de cartas para reconocer y ponerle nombre a lo que sentimos. Se juega como «la pesca»: hay que juntar las cuatro cartas de una misma emoción. Para ganar el punto, hay que contar una vez en la que sentiste (o viste a alguien sentir) esa emoción.
+Un juego de cartas para reconocer y ponerle nombre a lo que sentimos. Se juega como "la pesca": hay que juntar las cuatro cartas de una misma emoción. Para ganar el punto, hay que contar una vez en la que sentiste (o viste a alguien sentir) esa emoción.
 
 ## Preparación
 Armá un mazo de 48 cartas: 12 emociones con 4 cartas cada una. Las emociones son: Felicidad, Entusiasmo, Miedo, Tristeza, Enojo, Sorpresa, Confusión, Vergüenza, Orgullo, Curiosidad, Celos, Amor. Las cartas las pueden dibujar los propios protagonistas.
 
 ## Desarrollo
 1. Repartí cinco cartas a cada jugador.
-2. El resto va boca abajo en el centro de la mesa: es el «estanque».
-3. Empieza el más chico (A): le pide a otro jugador (B) todas sus cartas de una emoción, por ejemplo: «¡Dame Felicidad!».
-4. Si B tiene cartas de esa emoción, se las da. Si no, le dice «¡Sacá una emoción!» y A saca una carta del estanque.
+2. El resto va boca abajo en el centro de la mesa: es el "estanque".
+3. Empieza el más chico (A): le pide a otro jugador (B) todas sus cartas de una emoción, por ejemplo: "¡Dame Felicidad!".
+4. Si B tiene cartas de esa emoción, se las da. Si no, le dice "¡Sacá una emoción!" y A saca una carta del estanque.
 5. Cuando alguien junta las cuatro cartas de una emoción, las pone boca arriba sobre la mesa.
 6. Para sumar el punto, cuenta un episodio, un ejemplo o una situación en la que sintió esa emoción.
 7. Sigue el turno del siguiente jugador.

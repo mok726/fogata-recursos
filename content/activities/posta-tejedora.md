@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ Una carrera de postas en ronda: cada corredor da la vuelta pasando en zigzag ent
 
 ## Desarrollo
 1. Dos o más equipos forman una sola ronda, mirando hacia adentro, con más o menos un metro entre jugador y jugador. Cada equipo se ubica junto, sus jugadores seguidos, sin mezclarse con los de otro equipo. Los jugadores de cada equipo se numeran: n.º 1, n.º 2, etc.
-2. A la orden de «¡Ya!», el n.º 1 de cada equipo sale corriendo alrededor de la ronda hacia su derecha, pasando en zigzag entre todos los demás jugadores: por delante de uno, por detrás del siguiente, y así.
+2. A la orden de "¡Ya!", el n.º 1 de cada equipo sale corriendo alrededor de la ronda hacia su derecha, pasando en zigzag entre todos los demás jugadores: por delante de uno, por detrás del siguiente, y así.
 3. Cuando completa la vuelta y llega a su lugar, toca al n.º 2, que sale a hacer lo mismo. Y así hasta que corren todos.
 4. No se permite obstruir ni trabar a los corredores de los otros equipos.
 
@@ -168,7 +168,7 @@ As for No. 4, except that players sit on floor, holding hands, and those racing 
 Variation.-As above, but going over and under the hands.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, «Weaver's Relay» y n.º 10, «Jumping Hands Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, "Weaver's Relay" y n.º 10, "Jumping Hands Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

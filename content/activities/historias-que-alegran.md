@@ -165,7 +165,7 @@ Cada uno cuenta una historia alegre de su vida. Con los elementos que dieron ale
 
 ## Desarrollo
 1. Reunilos en ronda y presentá la actividad.
-2. Dá una consigna (por ejemplo, «Contanos una vez en que te sentiste muy feliz») y animá a cada uno a contar su historia alegre.
+2. Dá una consigna (por ejemplo, "Contanos una vez en que te sentiste muy feliz") y animá a cada uno a contar su historia alegre.
 3. Después de cada historia, conversen sobre qué fue lo que le dio alegría.
 4. Entre todos, elijan algunos elementos alegres de cada historia y piensen ideas para una obra corta que los incluya.
 5. Dividilos en grupos pequeños y asigná a cada uno una escena basada en esos elementos.

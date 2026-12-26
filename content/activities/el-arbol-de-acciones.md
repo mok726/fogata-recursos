@@ -8,7 +8,7 @@ summary: "Un árbol dibujado para planear acciones contra un problema que preocu
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 33, «Árbol de actuaciones»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 33, \"Árbol de actuaciones\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (secundaria), en español (PDF)"
   icon: "pdf"
 - url: "https://www.oxfam.org.uk/education/resources/get-global"
-  caption: "Material completo en que se basa: Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 45"
+  caption: "Material completo en que se basa: Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 45"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300125-1, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Secondary_School_Teachers_Spanish.pdf"
-- title: "Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 45"
+- title: "Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 45"
   url: "https://www.oxfam.org.uk/education/resources/get-global"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Árbol de actuaciones», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 45; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Árbol de actuaciones\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 45; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -117,7 +117,7 @@ rama_rovers:
 # El Árbol de Acciones
 
 ## Resumen
-Los chicos proponen ideas para enfrentar un tema que les preocupa. Puede ser algo general, como «la violencia en la escuela», o concreto, como «A sufre acoso de parte de B».
+Los chicos proponen ideas para enfrentar un tema que les preocupa. Puede ser algo general, como "la violencia en la escuela", o concreto, como "A sufre acoso de parte de B".
 
 ## Objetivos
 - Analizar las causas de fondo de la injusticia (violencia, conflicto, pobreza, discriminación).
@@ -143,7 +143,7 @@ Ayudalos a ver la relación entre los efectos locales y globales de cada acción
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria», 2019, p. 33):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria", 2019, p. 33):**
 
 **Árbol de actuaciones**
 
@@ -167,8 +167,8 @@ Papel de gran tamaño, rotuladores (opcional)
 
 **Descripción de la actividad**
 
-En este ejercicio elaborado por Oxfam (2003), los alumnos proponen ideas sobre medidas para abordar una cuestión preocupante. Pueden escogerse cuestiones para que se adecuen a cualquier contexto. Pueden tratarse de temas generales, como la «violencia en las escuelas», o específicas, como «el alumno A está siendo acosado por el alumno B».
-El profesor prepara previamente una imagen de un árbol grande, con espacio para escribir o dibujar en el tronco, las ramas, las raíces y la zona alrededor del árbol. Los alumnos eligen la «cuestión» que va a abordarse y la escriben en el tronco. Después, trabajan todos juntos o divididos en grupos pequeños para identificar posibles acciones, las formas de llevarlas a cabo y los recursos necesarios. En el tronco se escribe la cuestión abordada, en la fruta se pueden escribir posibles medidas y en las ramas, la forma de llevarlas a cabo. En la raíz se pueden escribir los recursos necesarios para poner en marcha el plan.
+En este ejercicio elaborado por Oxfam (2003), los alumnos proponen ideas sobre medidas para abordar una cuestión preocupante. Pueden escogerse cuestiones para que se adecuen a cualquier contexto. Pueden tratarse de temas generales, como la "violencia en las escuelas", o específicas, como "el alumno A está siendo acosado por el alumno B".
+El profesor prepara previamente una imagen de un árbol grande, con espacio para escribir o dibujar en el tronco, las ramas, las raíces y la zona alrededor del árbol. Los alumnos eligen la "cuestión" que va a abordarse y la escriben en el tronco. Después, trabajan todos juntos o divididos en grupos pequeños para identificar posibles acciones, las formas de llevarlas a cabo y los recursos necesarios. En el tronco se escribe la cuestión abordada, en la fruta se pueden escribir posibles medidas y en las ramas, la forma de llevarlas a cabo. En la raíz se pueden escribir los recursos necesarios para poner en marcha el plan.
 Los alumnos todos juntos ponen en común y debaten lo que han escrito en el árbol para continuar con la planificación. El profesor ayuda a los alumnos a realizar conexiones entre los efectos locales y mundiales de cada acción, quién tiene el poder y cómo se puede influir en esas personas.
 
 **Consejos / Piense sobre esto**

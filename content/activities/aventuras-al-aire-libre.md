@@ -181,7 +181,7 @@ Investigá actividades recreativas en el bosque. Elegí tres actividades y creá
 ## Cierre
 - ¿Qué actividades recreativas te gustaron más?
 - ¿Cómo influye el bosque en estas actividades?
-- ¿Qué compromiso adquieres para seguir explorando la naturaleza?
+- ¿Qué compromiso asumís para seguir explorando la naturaleza?
 
 ---
 ## Texto original completo de la actividad

@@ -56,13 +56,13 @@ tags:
 - "proyecto"
 link:
 - url: "https://www.educ.ar/recursos/157307/toma-la-voz"
-  caption: "«Tomá la voz» en educ.ar (ficha del recurso y licencia)"
+  caption: "\"Tomá la voz\" en educ.ar (ficha del recurso y licencia)"
   icon: "link"
 - url: "https://www.educ.ar/recursos/adjuntos/descarga/48385/toma-la-voz?disposition=inline"
-  caption: "«Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo» (PDF, 2021)"
+  caption: "\"Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo\" (PDF, 2021)"
   icon: "pdf"
 - url: "http://bit.ly/seguimosproblematico"
-  caption: "«¿Qué es lo problemático de los consumos problemáticos?», Seguimos Educando, desde el minuto 35 (video sugerido por la fuente)"
+  caption: "\"¿Qué es lo problemático de los consumos problemáticos?\", Seguimos Educando, desde el minuto 35 (video sugerido por la fuente)"
   icon: "youtube"
 files: []
 references:
@@ -75,7 +75,7 @@ license:
   name: "Creative Commons BY-NC-SA (Ministerio de Educación de la Nación, educ.ar)"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Tomá la voz» (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
+  note: "Actividad tomada de \"Tomá la voz\" (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Ministerio de Educación de la Nación"
@@ -154,7 +154,7 @@ Muchas campañas de prevención de consumos hablan de los jóvenes, pero pocas l
    - ¿Qué recursos usan para llamar la atención? ¿En qué soportes están?
    - ¿Qué alcances y limitaciones tienen? ¿Pueden cambiar conductas? ¿Qué obstáculos encuentran?
    - ¿Qué lugar ocupan los jóvenes? ¿Qué críticas se les podrían hacer?
-2. En la puesta en común, señalá que muchas veces las campañas reducen el consumo a las sustancias, sobre todo a las ilegales, responsabilizan solo a la persona y «demonizan» la sustancia, como si los objetos tuvieran poderes propios.
+2. En la puesta en común, señalá que muchas veces las campañas reducen el consumo a las sustancias, sobre todo a las ilegales, responsabilizan solo a la persona y "demonizan" la sustancia, como si los objetos tuvieran poderes propios.
 
 ### Segunda parte: nuestra campaña
 Cada grupo diseña una campaña sobre un tema de cuidado de la salud que le parezca importante, que trabaje prácticas de cuidado y, en especial, la prevención de los consumos problemáticos:
@@ -172,12 +172,12 @@ Cada grupo diseña una campaña sobre un tema de cuidado de la salud que le pare
 ## Notas para el educador
 - La campaña puede convertirse en un proyecto de servicio de la Comunidad Caminante o del Clan.
 - Cuidá que los mensajes no estigmaticen a quienes consumen: el foco es el cuidado, no el miedo ni la culpa.
-- La fuente sugiere complementar el análisis con un fragmento del capítulo «¿Qué es lo problemático de los consumos problemáticos?» de Seguimos Educando, desde el minuto 35 (enlace en los recursos de la ficha).
+- La fuente sugiere complementar el análisis con un fragmento del capítulo "¿Qué es lo problemático de los consumos problemáticos?" de Seguimos Educando, desde el minuto 35 (enlace en los recursos de la ficha).
 - La línea de atención de SEDRONAR en la Argentina es el 141, gratuita, anónima y las 24 horas: puede ser un dato útil para incluir en la campaña.
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, «Tomá la voz», 2021, Capítulo 3. Propuestas de enseñanza):**
+**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, "Tomá la voz", 2021, Capítulo 3. Propuestas de enseñanza):**
 
 **Eje 3. ¿Qué ves cuando me ves?: representaciones sobre infancias, juventudes, sustancias y consumidores (Nivel Secundario). Actividad 2. Análisis y producción de campañas preventivas**
 

@@ -8,7 +8,7 @@ summary: "¿Dónde termina la cargada y empieza el acoso?"
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Taquiner ? Harceler ?» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Taquiner ? Harceler ?\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/cargar-o-acosar.jpg"
@@ -48,7 +48,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1235-taquiner_harceler_"
-    caption: "Ficha original: «Taquiner ? Harceler ?» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Taquiner ? Harceler ?\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el dossier sobre ciberacoso de Child Focus."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el dossier sobre ciberacoso de Child Focus."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # ¿Cargar? ¿Acosar?
 
 ## Resumen
-Con tarjetas de límite, los protagonistas evalúan situaciones de la vida real y en línea, y descubren que el límite entre una cargada y el acoso no es el mismo para todos. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar contra el acoso».
+Con tarjetas de límite, los protagonistas evalúan situaciones de la vida real y en línea, y descubren que el límite entre una cargada y el acoso no es el mismo para todos. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar contra el acoso".
 
 ## Objetivos
 - Entender la diferencia entre cargar y acosar, y que ese límite puede cambiar según la persona.
@@ -126,7 +126,7 @@ Con tarjetas de límite, los protagonistas evalúan situaciones de la vida real 
 - Pensar estrategias para resolver el problema.
 
 ## Preparación
-Cada participante recibe cuatro «tarjetas de límite»:
+Cada participante recibe cuatro "tarjetas de límite":
 - Esta situación me parece bien.
 - Me incomoda, pero nada más.
 - Esto es pasarse, pero no reacciono porque…
@@ -138,19 +138,19 @@ Se sientan en ronda para que todos se vean. Presentá las situaciones: las lee u
 - Cuando todos levantaron una, recorré la ronda y preguntale a algunos por qué la eligieron. Los dirigentes también participan y dan sus argumentos.
 - Quien quiera puede cambiar de tarjeta después de escuchar a los demás, y explicar por qué cambió.
 
-Algunas situaciones son dobles: primero un hecho de la vida real y después su versión «en línea». Trabajalas en dos tiempos: que opinen sobre la situación real y después sumá la parte en línea. ¿La evalúan distinto? ¿Por qué?
+Algunas situaciones son dobles: primero un hecho de la vida real y después su versión "en línea". Trabajalas en dos tiempos: que opinen sobre la situación real y después sumá la parte en línea. ¿La evalúan distinto? ¿Por qué?
 
 ### Situaciones
 - En un fin de semana de rama, en el tiempo libre, Agutí y Bengali se mueren de risa. Fueron en puntas de pie hasta los baños, Bengali le hizo pie a Agutí para que espiara por arriba de la puerta a Coatí, que quedó muy avergonzado en el inodoro. (Vida privada)
   - Parte 2: Agutí le sacó una foto a Coatí con el celular, la subió a las redes y lo etiquetó. (Derecho a la propia imagen)
 - Búho e Isatis eran las mejores amigas del mundo. Pero desde que Isatis le sacó el novio a Búho, están en guerra. Cuando eran amigas, Isatis le había dado la contraseña de su correo: el nombre de su perro. Para vengarse, Búho entra al correo de Isatis y le escribe al novio que la relación terminó, con una lista de todos sus peores defectos, y que nunca lo quiso. ¡Así aprende! (Difamación)
-- Lisa usa silla de ruedas. No es un problema para nadie: su escuela hizo las adaptaciones necesarias, juega al básquet en silla de ruedas, es scout desde chica y tiene muchos amigos y amigas. También tiene un perfil en redes donde, como todos, sube fotos suyas. ¡En silla de ruedas, claro! Porque Lisa no se avergüenza de su discapacidad. Una noche encuentra un mensaje de hey_you68: «Sos genéticamente infame. Sos inferior. Demasiado vaga para caminar». Lisa responde: «No sabés lo que decís. ¡No me conocés! ¡Dejá de molestarme!». Una hora después, hey_you68 ya contestó: «Nunca paro. Con vos voy a ir más lejos todavía». (Ciberacoso)
-- Gaviota no es, por decirlo amablemente, de los chicos más flacos de la rama. No le molesta: hasta se ríe un poco. A veces los demás le dicen «el gordo», pero a Gaviota no parece importarle. (Sensibilidad e intención)
-  - Parte 2: Kodiak recibe de su prima una foto graciosa de un pingüino gordo que se cayó de espaldas y no se puede levantar; le hace acordar a Gaviota. Se la reenvía a sus amigos con el asunto «Esto pasa cuando Gaviota se cae…». (Sensibilidad e intención)
-- Ñandú, la nueva dirigente, es muy dura. Es súper estricta: no se puede decir una palabra en la formación sin recibir un castigo, y es muy rígida en los juegos. Un scout de la rama creó una página «Ñandú la sargenta», con fotos trucadas y un video donde alguien la imita. Todos los scouts de la rama recibieron una invitación para hacerse fans de la página. (Ciberacoso)
+- Lisa usa silla de ruedas. No es un problema para nadie: su escuela hizo las adaptaciones necesarias, juega al básquet en silla de ruedas, es scout desde chica y tiene muchos amigos y amigas. También tiene un perfil en redes donde, como todos, sube fotos suyas. ¡En silla de ruedas, claro! Porque Lisa no se avergüenza de su discapacidad. Una noche encuentra un mensaje de hey_you68: "Sos genéticamente infame. Sos inferior. Demasiado vaga para caminar". Lisa responde: "No sabés lo que decís. ¡No me conocés! ¡Dejá de molestarme!". Una hora después, hey_you68 ya contestó: "Nunca paro. Con vos voy a ir más lejos todavía". (Ciberacoso)
+- Gaviota no es, por decirlo amablemente, de los chicos más flacos de la rama. No le molesta: hasta se ríe un poco. A veces los demás le dicen "el gordo", pero a Gaviota no parece importarle. (Sensibilidad e intención)
+  - Parte 2: Kodiak recibe de su prima una foto graciosa de un pingüino gordo que se cayó de espaldas y no se puede levantar; le hace acordar a Gaviota. Se la reenvía a sus amigos con el asunto "Esto pasa cuando Gaviota se cae…". (Sensibilidad e intención)
+- Ñandú, la nueva dirigente, es muy dura. Es súper estricta: no se puede decir una palabra en la formación sin recibir un castigo, y es muy rígida en los juegos. Un scout de la rama creó una página "Ñandú la sargenta", con fotos trucadas y un video donde alguien la imita. Todos los scouts de la rama recibieron una invitación para hacerse fans de la página. (Ciberacoso)
 - En un tiempo libre, Ocelote le sacó el pañuelo a Puma. Se lo tira a Quokka, que se lo tira a Zorrito. Durante cinco minutos el pañuelo pasa de uno a otro y Puma corre detrás para recuperarlo. (Sensibilidad e intención)
   - Parte 2: Quokka filmó la escena con el celular. A la noche les manda el video a Ocelote, Puma y Zorrito. (Derecho a la propia imagen)
-- Saimirí y Tamia se pelearon fuerte hoy en la reunión. Saimirí le dijo de todo a Tamia y ella no se quedó atrás. La pelea seguía en la formación de cierre. A la noche, Tamia se conecta y, menos de dos minutos después, Saimirí le escribe: la vuelve a insultar y la amenaza con «darle una lección» en la próxima reunión. (Ciberacoso)
+- Saimirí y Tamia se pelearon fuerte hoy en la reunión. Saimirí le dijo de todo a Tamia y ella no se quedó atrás. La pelea seguía en la formación de cierre. A la noche, Tamia se conecta y, menos de dos minutos después, Saimirí le escribe: la vuelve a insultar y la amenaza con "darle una lección" en la próxima reunión. (Ciberacoso)
 
 ## Cierre
 Aunque cada uno tiene derecho a su opinión, algunas situaciones necesitan que los dirigentes pongan un marco, con calidez: hay límites que marca la ley y otros que marca la sensibilidad de cada uno, porque lo que a uno le causa gracia a otro lo puede lastimar.
@@ -159,16 +159,16 @@ Aunque cada uno tiene derecho a su opinión, algunas situaciones necesitan que l
 Esta actividad puede hacer aparecer situaciones dolorosas, hasta traumáticas, para algunos chicos. Si pasa, escuchalos con calma y, si hace falta, derivalos a profesionales que puedan acompañarlos. En el original, la línea gratuita belga 103 (Écoute enfants/ados); en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Puntos de referencia:** antes de la actividad, cada dirigente tiene que (re)leer las pautas de su organización scout nacional sobre vida privada, derecho a la propia imagen, ciberacoso y protección de datos. Los dirigentes tienen que reaccionar si los chicos consideran aceptable una situación que viola la ley o la intimidad de alguien. Entre paréntesis se indica el tema de cada situación, para ayudarte a reaccionar.
-- **Nombres:** en los scouts belgas se usan «totems» (nombres de animales); por eso los personajes se llaman así.
+- **Nombres:** en los scouts belgas se usan "totems" (nombres de animales); por eso los personajes se llaman así.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «Taquiner ? Harceler ?»
+### Éclaireurs et Pionniers: "Taquiner ? Harceler ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1235-taquiner_harceler_>
 
@@ -207,7 +207,7 @@ Objectifs
 
 Activité
 
-Les scouts s’asseyent en cercle de manière à ce que tout le monde se voie. Chacun reçoit quatre « cartes de limite » :
+Les scouts s’asseyent en cercle de manière à ce que tout le monde se voie. Chacun reçoit quatre "cartes de limite" :
 
 - Je trouve cette situation Ok.
 - Cela me met mal à l’aise mais c’est tout.
@@ -234,10 +234,10 @@ Situations :
 - Pendant un weekend de section, lors des temps libres, Agouti et Bengali sont tordus de rire. Ils se sont glissés sur la pointe des pieds jusqu’aux toilettes, Bengali a fait la courte échelle à Agouti de sorte que ce dernier puisse regarder par-dessus la porte et regarder Coati qui s’est retrouvé tout gêné sur les toilettes. (Vie privée)
 - Partie 2 : Agouti a pris une photo de Coati avec son smartphone, l’a envoyé sur les réseaux sociaux et a tagué Coati. (Droit à l’image)
 - Harfang et Isatis sont les meilleures amies du monde. Ou plutôt... étaient les meilleures amies du monde. Car depuis qu’Isatis a piqué le petit ami d’Harfang, c’est la guerre entre les deux. Quand elles étaient encore amies, Isatis lui a confié le mot de passe de sa boite e-mail : le nom de son chien. Pour se venger, Harfang se connecte sur la messagerie d’Isatis, écrit un e-mail à son petit ami, dans lequel elle lui annonce que leur relation est terminée, elle y fait la liste de tous ses pires défauts et lui dit qu’elle ne l’a jamais aimé. Ça lui apprendra ! (Diffamation)
-- Lisa est une jeune fille porteuse de handicap : elle se déplace en chaise roulante. Mais ce n’est un problème pour personne : son école a réalisé les adaptations nécessaires, elle fait du basket en chaise roulante, est scoute depuis son enfance et a beaucoup d’amis et d’amies. Elle a également un profil sur les réseaux sociaux où, comme tout le monde, elle publie des photos d’elle. En chaise roulante, bien sûr ! Car Lisa n’a pas honte de son handicap. Elle est comme ça et voilà tout. Un soir, alors qu’elle se connecte sur son compte, elle remarque qu’il y a un nouveau message de hey_you68 dans son livre d’or. « Tu es génétiquement infâme. Tu es inférieure. Trop paresseuse pour marcher ». Lisa répond : « Tu ne sais pas ce que tu dis. Tu ne me connais pas ! Arrête de m’embêter ! » Une heure plus tard, hey_you68 a déjà répondu : « Je n’arrête jamais. Pour toi, je vais même passer à la vitesse supérieure ». (Cyberharcèlement)
-- Pour le dire gentiment, Goéland ne fait pas partie des garçons les plus minces de la section. Cela ne lui pose pas de problème : il en rit même un peu. Parfois, les autres l‘appellent « le gros », mais Goéland ne semble pas trouver cela grave. (Sensibilité et Intention)
-- Partie 2 : Kodiak reçoit de sa cousine une photo rigolote d’un gros pingouin qui est tombé sur le dos et n’arrive plus à se redresser ; la photo lui fait penser à Goéland. Elle transfère la photo à ses potes, avec comme sujet « Voilà ce qui arrive lorsque Goéland tombe... ». (Sensibilité et Intention)
-- Nandou, la nouvelle animatrice est vraiment dure. Elle est super sévère. Il est interdit de dire le moindre mot au rassemblement, sous peine de se prendre directement une punition et elle est super stricte lors de jeux. Un scout de la section a créé une page « Nandou le sergent-chef ». Sur le profil, des photos truquées de Nandou et une petite vidéo où quelqu’un l’imite ont été publiées. Tous les scouts de la section ont reçu une invitation pour devenir fan de cette page. (Cyberharcèlement)
+- Lisa est une jeune fille porteuse de handicap : elle se déplace en chaise roulante. Mais ce n’est un problème pour personne : son école a réalisé les adaptations nécessaires, elle fait du basket en chaise roulante, est scoute depuis son enfance et a beaucoup d’amis et d’amies. Elle a également un profil sur les réseaux sociaux où, comme tout le monde, elle publie des photos d’elle. En chaise roulante, bien sûr ! Car Lisa n’a pas honte de son handicap. Elle est comme ça et voilà tout. Un soir, alors qu’elle se connecte sur son compte, elle remarque qu’il y a un nouveau message de hey_you68 dans son livre d’or. "Tu es génétiquement infâme. Tu es inférieure. Trop paresseuse pour marcher". Lisa répond : "Tu ne sais pas ce que tu dis. Tu ne me connais pas ! Arrête de m’embêter !" Une heure plus tard, hey_you68 a déjà répondu : "Je n’arrête jamais. Pour toi, je vais même passer à la vitesse supérieure". (Cyberharcèlement)
+- Pour le dire gentiment, Goéland ne fait pas partie des garçons les plus minces de la section. Cela ne lui pose pas de problème : il en rit même un peu. Parfois, les autres l‘appellent "le gros", mais Goéland ne semble pas trouver cela grave. (Sensibilité et Intention)
+- Partie 2 : Kodiak reçoit de sa cousine une photo rigolote d’un gros pingouin qui est tombé sur le dos et n’arrive plus à se redresser ; la photo lui fait penser à Goéland. Elle transfère la photo à ses potes, avec comme sujet "Voilà ce qui arrive lorsque Goéland tombe...". (Sensibilité et Intention)
+- Nandou, la nouvelle animatrice est vraiment dure. Elle est super sévère. Il est interdit de dire le moindre mot au rassemblement, sous peine de se prendre directement une punition et elle est super stricte lors de jeux. Un scout de la section a créé une page "Nandou le sergent-chef". Sur le profil, des photos truquées de Nandou et une petite vidéo où quelqu’un l’imite ont été publiées. Tous les scouts de la section ont reçu une invitation pour devenir fan de cette page. (Cyberharcèlement)
 - Pendant un temps libre, Ocelot a piqué le foulard de Puma. Elle la lance à Quokka, qui à son tour l’envoie à Renardeau. Pendant cinq bonnes minutes, le foulard passe ainsi de l’un à l’autre. Et Puma court derrière eux pour tenter de le récupérer. (Sensibilité et Intention)
 - Partie 2 : Quokka a filmé la scène avec son smartphone. Le soir, il envoie la vidéo à Ocelot, Puma et Renardeau. (Droit à l’image)
 - Saïmiri et Tamia se sont violemment disputées aujourd’hui à la réunion. Saïmiri a traité Tamia de tous les noms et cette dernière ne s’est pas privée de lui répondre. La dispute était loin d’être terminée lors du rassemblement de fin de réunion. Le soir, Tamia se connecte sur sa messagerie. Moins de deux minutes plus tard, Saïmiri commence une discussion. Elle traite à nouveau Tamia de tous les noms et menace de lui donner une bonne leçon à la prochaine réunion. (Cyberharcèlement)

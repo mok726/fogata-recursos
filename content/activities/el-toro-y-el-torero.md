@@ -158,7 +158,7 @@ Un juego de exhibición que imita una corrida de toros, sin ningún animal: un j
 - 4 chulos, los ayudantes del torero;
 - 6 portadores de pañuelos.
 
-El resto de los scouts forma la «arena»: se paran en ronda, uno al lado del otro, «haciendo cerco».
+El resto de los scouts forma la "arena": se paran en ronda, uno al lado del otro, "haciendo cerco".
 
 **Primera parte:**
 1. El toro entra en la arena con cuatro o cinco tiras de papel de unos 15 cm prendidas en la espalda.
@@ -193,10 +193,10 @@ PART II. When all the, strips are off, or all the Chulos killed, the arena is cl
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 4: «The Bull Fight». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 4: "The Bull Fight". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

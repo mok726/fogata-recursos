@@ -9,7 +9,7 @@ summary: "Jugar a ser animales y ecosistemas para ver cómo el cambio climático
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Animales y plantas de tierra: Hábitat, agua, comida» (Para niñas de 7 a 10 años); «Animales y plantas de tierra: Ricki la lagartija» (Para niñas de 11 a 15 años); «Animales y plantas de tierra: Ricki la lagartija» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Animales y plantas de tierra: Hábitat, agua, comida\" (Para niñas de 7 a 10 años); \"Animales y plantas de tierra: Ricki la lagartija\" (Para niñas de 11 a 15 años); \"Animales y plantas de tierra: Ricki la lagartija\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -95,7 +95,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -148,7 +148,7 @@ rama_rovers:
 # Ricki la Lagartija
 
 ## Resumen
-Cada ser vivo necesita un **hábitat** con espacio, agua, comida y refugio. Cuando el cambio climático y el daño humano alteran los ecosistemas, los animales y las plantas se quedan sin hogar, y las personas también lo sentimos. Estas propuestas lo muestran jugando. Pertenece al subtema «Animales y plantas» de la etapa «Explora los problemas».
+Cada ser vivo necesita un **hábitat** con espacio, agua, comida y refugio. Cuando el cambio climático y el daño humano alteran los ecosistemas, los animales y las plantas se quedan sin hogar, y las personas también lo sentimos. Estas propuestas lo muestran jugando. Pertenece al subtema "Animales y plantas" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender qué es un hábitat, un ecosistema y la biodiversidad.
@@ -168,10 +168,10 @@ Cada ser vivo necesita un **hábitat** con espacio, agua, comida y refugio. Cuan
 ### Manada: Hábitat, agua, comida (60 min)
 1. **¿Qué es un hábitat? (10 min)** ¿Qué creen que es? ¿Qué necesitan los seres vivos en su hábitat? El cambio climático desordena el tiempo: algunas plantas, animales e insectos no sobreviven porque su hábitat se vuelve demasiado caluroso, frío o lluvioso, y las tormentas e incendios destruyen los hábitats. Eso también le pasa a la gente: con menos plantas y animales hay menos comida, y las tormentas pueden destruir casas. El cambio climático afecta lo que comemos, el agua que tomamos y el lugar que llamamos hogar.
 2. **El juego (20 min).** Un tercio del grupo son **animales herbívoros** y el resto son **hábitats**. Practiquen las señas: **refugio** = manos en forma de techo sobre la cabeza; **agua** = olas con los brazos; **comida** = manos en la panza. Los animales eligen un herbívoro de la zona (una liebre, un carpincho, un guanaco). Animales y hábitats forman dos filas, espalda con espalda.
-   - **Ronda 1:** a la cuenta de tres, todos hacen una seña sin darse vuelta: cada animal elige lo que necesita y cada hábitat elige lo que ofrece. A la siguiente cuenta de tres se dan vuelta (sin cambiar la seña). Cuando digas «¡Encontrá tu hábitat!», cada animal busca un hábitat con su misma seña y se lo lleva a su lado. El animal que no encuentra lo que necesita se enferma y pasa a ser hábitat. ¡Cuanto más dramática la enfermedad, mejor!
-   - **Ronda 2, sin comida:** decile en secreto a los hábitats: «No queda comida porque las personas arruinaron el hábitat». Sólo pueden hacer agua o refugio. Al terminar, los animales hambrientos se enferman.
-   - **Ronda 3, sin agua:** «No queda agua porque las personas la contaminaron». Sólo pueden hacer refugio.
-   - **Ronda 4, sin refugio:** «No hay refugio porque las personas talaron todos los árboles y plantas». Los hábitats se quedan sentados en silencio y, cuando los animales se dan vuelta, sólo sonríen y saludan. Todos los animales se enferman.
+   - **Ronda 1:** a la cuenta de tres, todos hacen una seña sin darse vuelta: cada animal elige lo que necesita y cada hábitat elige lo que ofrece. A la siguiente cuenta de tres se dan vuelta (sin cambiar la seña). Cuando digas "¡Encontrá tu hábitat!", cada animal busca un hábitat con su misma seña y se lo lleva a su lado. El animal que no encuentra lo que necesita se enferma y pasa a ser hábitat. ¡Cuanto más dramática la enfermedad, mejor!
+   - **Ronda 2, sin comida:** decile en secreto a los hábitats: "No queda comida porque las personas arruinaron el hábitat". Sólo pueden hacer agua o refugio. Al terminar, los animales hambrientos se enferman.
+   - **Ronda 3, sin agua:** "No queda agua porque las personas la contaminaron". Sólo pueden hacer refugio.
+   - **Ronda 4, sin refugio:** "No hay refugio porque las personas talaron todos los árboles y plantas". Los hábitats se quedan sentados en silencio y, cuando los animales se dan vuelta, sólo sonríen y saludan. Todos los animales se enferman.
 
    Si todos los animales se enferman antes, pasen a la charla.
 3. **Charla (10 min).** ¿Qué tiene que ver con la vida real? Si talamos un árbol o contaminamos un río, no sólo dañamos ese árbol o ese río sino a muchos otros seres vivos, porque todo está conectado. ¿Cómo afecta el cambio climático los hábitats de animales y personas?
@@ -181,7 +181,7 @@ Cada ser vivo necesita un **hábitat** con espacio, agua, comida y refugio. Cuan
 1. **Debate sobre biodiversidad (10 min).** Tres equipos: **plantas**, **animales** y **humanos** (este último de dos personas como máximo).
    - Plantas: ¿en qué nos benefician las plantas? ¿Y nosotros a ellas?
    - Animales: ¿en qué nos benefician los animales? ¿Y nosotros a ellos?
-   - Humanos: nombren todas las plantas y animales que usamos o con los que nos relacionamos cada día (árboles, campos, peces…), incluidas las cosas «ocultas»: remedios que vienen de plantas, plantas que alimentan a animales que nos ayudan, bosques donde paseamos, productos animales que usamos.
+   - Humanos: nombren todas las plantas y animales que usamos o con los que nos relacionamos cada día (árboles, campos, peces…), incluidas las cosas "ocultas": remedios que vienen de plantas, plantas que alimentan a animales que nos ayudan, bosques donde paseamos, productos animales que usamos.
 2. **La pirámide del ecosistema (15 min).** Marquen un gran círculo en el piso: es el ecosistema, y todos están adentro. Armen juntos la pirámide humana de tres pisos más firme que puedan y bájense con mucho cuidado. Los humanos salen del círculo y, durante unos 30 segundos, persiguen a los demás: quien es tocado se sienta afuera. Vuelvan a armar la pirámide sin ellos. Repitan pirámide y persecución hasta que ya no se pueda armar una de tres pisos.
 3. **Charla (10 min).** ¿Qué le pasó a la pirámide al ir sacando plantas y animales? Llega un momento en que es imposible armarla: ¿se parece a lo que pasa en los ecosistemas reales? ¿Qué pasaría si sacáramos tantos seres vivos que los demás se quedaran sin agua, sin comida o sin protección ante los desastres?
 4. **Las aventuras de Ricki (15 min).** Ricki es una lagartija que busca un buen lugar para su casa: necesita una rama ancha en un árbol, agua limpia y al menos 20 bichitos por día. Cada equipo recibe en secreto una situación y tiene 10 minutos para preparar una actuación de cómo Ricki busca su lugar; los demás adivinan la situación.
@@ -212,10 +212,10 @@ Cada ser vivo necesita un **hábitat** con espacio, agua, comida y refugio. Cuan
 - La pirámide humana se arma sobre pasto o colchonetas, con los más grandes y fuertes abajo, y se desarma con cuidado. Si no es segura para tu grupo, reemplazala por la telaraña de lana de Caminantes y Rovers.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En el original, Ricki es un anolis, una lagartija del Caribe. Podés cambiarla por un lagarto o una lagartija de tu zona.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Animales y plantas de tierra: Hábitat, agua, comida» (Para niñas de 7 a 10 años); «Animales y plantas de tierra: Ricki la lagartija» (Para niñas de 11 a 15 años); «Animales y plantas de tierra: Ricki la lagartija» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Animales y plantas de tierra: Hábitat, agua, comida" (Para niñas de 7 a 10 años); "Animales y plantas de tierra: Ricki la lagartija" (Para niñas de 11 a 15 años); "Animales y plantas de tierra: Ricki la lagartija" (Para niñas de 16+ años).

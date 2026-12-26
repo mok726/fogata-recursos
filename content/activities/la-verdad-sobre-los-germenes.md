@@ -178,7 +178,7 @@ Investigá qué son los gérmenes, cómo se propagan y cómo protegernos de enfe
 ## Cierre
 - ¿Qué enfermedades infecciosas son más comunes?
 - ¿Cómo se propagan los gérmenes?
-- ¿Qué compromiso adquieres para protegerte de los gérmenes?
+- ¿Qué compromiso asumís para protegerte de los gérmenes?
 
 ---
 ## Texto original completo de la actividad

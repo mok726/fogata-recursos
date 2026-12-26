@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/cinchada-de-tres.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -69,7 +69,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -137,14 +137,14 @@ rama_rovers:
 # Cinchada Circular
 
 ## Resumen
-Se unen las puntas de una soga para formar un círculo y la agarran tres jugadores, a la misma distancia uno del otro. Detrás de cada uno, fuera de su alcance, se pone una pesa, un guante de boxeo o un pañuelo scout. Los tres tensan la soga y, a la voz de «¡Ya!», tiran cada uno para su lado. El primero que levanta su objeto, gana.
+Se unen las puntas de una soga para formar un círculo y la agarran tres jugadores, a la misma distancia uno del otro. Detrás de cada uno, fuera de su alcance, se pone una pesa, un guante de boxeo o un pañuelo scout. Los tres tensan la soga y, a la voz de "¡Ya!", tiran cada uno para su lado. El primero que levanta su objeto, gana.
 
 ## Desarrollo
 1. Unan las puntas de la soga con un nudo firme para formar un círculo.
 2. Tres jugadores la agarran, a la misma distancia uno del otro.
 3. Detrás de cada uno, fuera de su alcance, se pone un objeto: un pañuelo scout, una pesa chica, un guante de boxeo, etc.
 4. Los tres tensan la soga.
-5. A la voz de «¡Ya!», tiran cada uno para su lado.
+5. A la voz de "¡Ya!", tiran cada uno para su lado.
 6. El primero que levanta su objeto, gana.
 
 ### Variante: De a cuatro
@@ -167,8 +167,8 @@ Se juega igual, con cuatro jugadores que forman un cuadrado. Si juegan cuatro pa
 A rope is joined to make a circle, and held by three boys at equal distances. A dumb-bell, or boxing-glove, or Scout scarf, etc., is placed behind each boy and out of his reach. The boys take the strain of the rope, and on the word – Go, pull against each other. First boy to pick up the dumb-bell, or other article, wins.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Circular Tug-of-War». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Circular Tug-of-War". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Cooperación"
 image: "/imagenes/actividades/cooperacion-regar-los-arboles.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -165,7 +165,7 @@ Cada participante hace dos bolitas de papel azul (gotas) y trata de tirarlas des
 - ¿Qué cosas logramos mejor cuando cooperamos?
 
 ## Notas para el educador
-- El material original recuerda que el trabajo en equipo se basa en las «5C»: complementariedad, coordinación, comunicación, confianza y compromiso.
+- El material original recuerda que el trabajo en equipo se basa en las "5C": complementariedad, coordinación, comunicación, confianza y compromiso.
 
 
 ## Texto original completo de la actividad
@@ -227,6 +227,6 @@ Reflexionar sobre lo ocurrido a partir de preguntas como éstas:
 - ¿Qué hemos hecho diferente esta segunda vez?
 - ¿Qué hemos aprendido con esta actividad?
 ---
-**Fuente:** *Cooperación*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Cooperación*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -152,7 +152,7 @@ translation_notice:
 # Bingo Verde
 
 ## Resumen
-Producir alimentos usa muchísimos recursos: cerca del 30 % de la energía del mundo, el 70 % del agua y alrededor del 38 % de la superficie de la Tierra. Cuando se pierde o se desperdicia comida, también se desperdicia todo eso. En este «bingo», cada uno tira el dado tres veces sobre el tablero y tiene que cumplir esas tres acciones durante las tres semanas siguientes.
+Producir alimentos usa muchísimos recursos: cerca del 30 % de la energía del mundo, el 70 % del agua y alrededor del 38 % de la superficie de la Tierra. Cuando se pierde o se desperdicia comida, también se desperdicia todo eso. En este "bingo", cada uno tira el dado tres veces sobre el tablero y tiene que cumplir esas tres acciones durante las tres semanas siguientes.
 
 ## Desarrollo
 1. **Tres por tres:** cada participante tira el dado 3 veces sobre su tablero. Donde cae, esa es una de sus acciones para las próximas 3 semanas.
@@ -164,7 +164,7 @@ Producir alimentos usa muchísimos recursos: cerca del 30 % de la energía del m
 |---|---|---|---|---|
 | 1. Llevate a casa lo que sobró de la vianda | 2. Guardá bien la comida para que no se eche a perder | 3. Explicale las etiquetas a alguien de tu familia | 4. Sumate a una campaña en redes contra el desperdicio | 5. Ayudá como voluntario en un comedor o banco de alimentos |
 | 6. Empezá un compost con restos de comida | 7. Planificá las comidas de una semana | 8. Comprá en la feria del barrio en vez del súper | 9. Probá porciones más chicas si solés dejar comida | 10. Cultivá una verdura en casa |
-| 11. Compartí consejos contra el desperdicio en redes | 12. Compartí con un vecino lo que te sobró de la huerta o la compra | 13. Ordená la heladera con el sistema PEPS | 14. Comprá y comé una fruta o verdura «fea» | 15. Sumate a una aplicación para compartir comida en tu zona |
+| 11. Compartí consejos contra el desperdicio en redes | 12. Compartí con un vecino lo que te sobró de la huerta o la compra | 13. Ordená la heladera con el sistema PEPS | 14. Comprá y comé una fruta o verdura "fea" | 15. Sumate a una aplicación para compartir comida en tu zona |
 | 16. Usá sobras para hacer comidas nuevas tres veces por semana | 17. Hacé crecer comida a partir de restos | 18. Llevá un táper al restaurante para traer lo que sobra | 19. Congelá la comida que sobra para comerla después | 20. Sumate a una huerta comunitaria |
 | 21. Llevá en la vianda solo lo que vas a comer | 22. Invitá a tu familia a una comida a la canasta con sobras | 23. Buscá remedios caseros con restos de comida (por ejemplo, máscaras de yogur y palta) | 24. ¡Te tocó una fácil! Sonreí, valorá y agradecé antes de cada comida de hoy | 25. Probá hacer conservas o encurtidos con alimentos que se están por pasar |
 

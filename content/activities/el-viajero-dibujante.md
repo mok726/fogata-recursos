@@ -11,11 +11,11 @@ summary: "Dibujar un croquis con signos a partir de un viaje dictado."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -62,20 +62,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -131,7 +131,7 @@ rama_rovers:
 # El Viajero Dibujante
 
 ## Resumen
-Primero se repasan los signos convencionales que se usan en los croquis (camino, sendero, arroyo, puente, casa, monte, alambrado). Después, cada uno marca una cruz abajo a la izquierda de su hoja: ahí arranca el viajero. El dirigente dicta el viaje en tramos rectos: «Sale hacia el noreste, 500 metros por un camino de tierra. Cruza un arroyo por un puente. A la izquierda hay una casa…». Cada uno lo va dibujando con los signos. Al final se compara con el croquis del dirigente.
+Primero se repasan los signos convencionales que se usan en los croquis (camino, sendero, arroyo, puente, casa, monte, alambrado). Después, cada uno marca una cruz abajo a la izquierda de su hoja: ahí arranca el viajero. El dirigente dicta el viaje en tramos rectos: "Sale hacia el noreste, 500 metros por un camino de tierra. Cruza un arroyo por un puente. A la izquierda hay una casa…". Cada uno lo va dibujando con los signos. Al final se compara con el croquis del dirigente.
 
 ## Preparación
 1. Dibujá vos primero el croquis del viaje y anotá el texto que vas a dictar.
@@ -157,7 +157,7 @@ Además del croquis, cada jugador sigue el recorrido sobre un mapa real de la zo
 - ¿Se parecen los croquis entre sí? ¿Por qué cada uno quedó distinto?
 
 ## Notas para el educador
-- Antes de jugar, sirve ver la ficha «Croquis con Signos Convencionales» de esta misma insignia.
+- Antes de jugar, sirve ver la ficha "Croquis con Signos Convencionales" de esta misma insignia.
 
 ---
-**Fuente:** inspirada en el juego «El Viajero» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "El Viajero" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

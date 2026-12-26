@@ -5,14 +5,14 @@ duration: "1 hora"
 duration_detail: "1 hora (más el tiempo del juego si se usa como práctica)"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-rueda-del-buen-uso-de-la-plata/"
-description: "Reunión de repaso del ciclo: cada grupo dibuja qué le aconsejaría a un amigo para usar mejor la plata y lo muestra como en una feria; después arman entre todos la «rueda del buen uso de la plata» (metas, ahorro, gastar con cuidado, presupuesto y registros), explican por qué sirve cada parte y cada uno decide qué va a cambiar."
+description: "Reunión de repaso del ciclo: cada grupo dibuja qué le aconsejaría a un amigo para usar mejor la plata y lo muestra como en una feria; después arman entre todos la \"rueda del buen uso de la plata\" (metas, ahorro, gastar con cuidado, presupuesto y registros), explican por qué sirve cada parte y cada uno decide qué va a cambiar."
 summary: "Repasar las cuatro prácticas clave para manejar bien la plata y decidir qué cambiar."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #18: How to Use Money Effectively (Optional Summary/Review Session)»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #18: How to Use Money Effectively (Optional Summary/Review Session)\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -150,41 +150,41 @@ Reunión opcional de resumen y repaso: los participantes identifican formas efic
 
 ## Preparación
 - Es un repaso de todo el ciclo de educación financiera (sirve después de las fichas anteriores de esta sección). Si no se hace como reunión aparte, la rueda se puede usar al final del ciclo.
-- Prepará los afiches **«La rueda del buen uso de la plata»** y **«Preguntas de cierre»** (textos abajo).
-- Para la práctica se usa **«El Juego de Manejar la Plata»**: podés hacerlo a continuación o en otra reunión.
+- Prepará los afiches **"La rueda del buen uso de la plata"** y **"Preguntas de cierre"** (textos abajo).
+- Para la práctica se usa **"El Juego de Manejar la Plata"**: podés hacerlo a continuación o en otra reunión.
 
 ## Desarrollo
 **Motivación: ¿cómo uso mi plata? (5 minutos)**
-1. Decí: «¡Bienvenidos! Hoy vamos a charlar formas de usar bien la plata. También vamos a jugar un juego en el que van a tener que manejar plata. Pero antes, unas preguntas».
-2. Cada uno piensa y responde: «¿Qué hacen para usar bien su plata?».
+1. Decí: "¡Bienvenidos! Hoy vamos a charlar formas de usar bien la plata. También vamos a jugar un juego en el que van a tener que manejar plata. Pero antes, unas preguntas".
+2. Cada uno piensa y responde: "¿Qué hacen para usar bien su plata?".
    - *Nota:* las respuestas te muestran quiénes aplican lo que vieron en el ciclo: metas, presupuesto, necesidades y gustos, ahorro, etc.
 3. Algunos voluntarios cuentan sus respuestas.
-4. «En esta reunión vamos a charlar qué hace la gente para usar bien la plata, y después lo vamos a practicar».
+4. "En esta reunión vamos a charlar qué hace la gente para usar bien la plata, y después lo vamos a practicar".
 
 **Información (30 minutos)**
 
 *A. Formas de usar bien la plata*
-1. En grupos de tres: «Aprendimos muchas cosas sobre la plata en este ciclo. Quiero que aconsejen a un amigo que no participó respondiendo esta pregunta: ¿qué puede hacer un joven como ustedes para usar su plata con más responsabilidad que antes?».
+1. En grupos de tres: "Aprendimos muchas cosas sobre la plata en este ciclo. Quiero que aconsejen a un amigo que no participó respondiendo esta pregunta: ¿qué puede hacer un joven como ustedes para usar su plata con más responsabilidad que antes?".
 2. Hacen un dibujo en un afiche que represente sus respuestas.
 3. Cuando terminan, se presentan como en una feria donde los vendedores muestran sus productos: una persona del grupo se queda junto al afiche y el resto recorre los otros afiches haciendo preguntas.
-4. Felicitá a los grupos y destacá a quienes mencionaron cosas como «me pongo metas financieras», «hago un presupuesto», «ahorro», «priorizo necesidades y gustos, y decido».
-5. Presentá la rueda: «Hay cuatro cosas que ayudan a usar bien la plata. Las puse en esta rueda: ponerse metas financieras, ahorrar, gastar con cuidado, y presupuesto y registros».
+4. Felicitá a los grupos y destacá a quienes mencionaron cosas como "me pongo metas financieras", "hago un presupuesto", "ahorro", "priorizo necesidades y gustos, y decido".
+5. Presentá la rueda: "Hay cuatro cosas que ayudan a usar bien la plata. Las puse en esta rueda: ponerse metas financieras, ahorrar, gastar con cuidado, y presupuesto y registros".
 
 *B. Explicar la rueda*
 1. Armá cuatro grupos (de no más de cinco; si son más de 20, dos grupos pueden trabajar la misma parte) y asigná a cada uno una parte de la rueda.
-2. «Usando lo que aprendieron en el ciclo, nombren al menos dos razones por las que su parte ayuda a usar mejor la plata».
+2. "Usando lo que aprendieron en el ciclo, nombren al menos dos razones por las que su parte ayuda a usar mejor la plata".
 3. Dibujá una rueda grande dividida en cuatro, con una parte en cada sector. Cada grupo escribe sus razones en su sector.
 4. Cada grupo explica sus razones.
 5. Algunos voluntarios resumen cómo la rueda ayuda a usar bien la plata. Agradeceles.
-6. Cerrá con la rueda preparada y la que armó el grupo (si lo que escribieron es correcto, alcanza con la de ellos): «La plata nos ayuda a lograr cosas importantes. Practicar estos cuatro puntos les va a permitir usarla bien:
+6. Cerrá con la rueda preparada y la que armó el grupo (si lo que escribieron es correcto, alcanza con la de ellos): "La plata nos ayuda a lograr cosas importantes. Practicar estos cuatro puntos les va a permitir usarla bien:
    1) **Ponerse metas financieras:** las metas te dan dirección para cumplir tus sueños y te dicen cuánta plata necesitás para lograr cosas importantes. Con metas, sabés en qué gastaste y para qué ahorrás.
    2) **Gastar con cuidado:** siempre gastamos. Es importante gastar con cuidado, distinguiendo necesidades (lo que no podés dejar de tener) de gustos (lo que te gustaría pero podés vivir sin eso), haciendo una lista de gastos prioritarios y no gastando más de lo que podés.
    3) **Ahorrar:** el ahorro te ayuda a cumplir metas, a estar preparado para emergencias y a aprovechar oportunidades, como invertir o pagar gastos que hoy no podés. Por eso conviene seguir estas reglas: ahorrá cada vez que recibas un ingreso; gastá menos de lo que ganás; ahorrá, porque ningún monto es demasiado chico.
-   4) **Presupuesto y registros:** para usar mejor la plata hay que saber en qué se va a gastar, en qué la estás gastando, cuánto ahorraste y cómo vas con tus metas. Eso es lo que te ayudan a hacer el presupuesto y los registros».
+   4) **Presupuesto y registros:** para usar mejor la plata hay que saber en qué se va a gastar, en qué la estás gastando, cuánto ahorraste y cómo vas con tus metas. Eso es lo que te ayudan a hacer el presupuesto y los registros".
 7. Preguntá si hay dudas.
 
 **Práctica: ¡a jugar!**
-- Para practicar, jugá «El Juego de Manejar la Plata» (otra ficha de esta colección).
+- Para practicar, jugá "El Juego de Manejar la Plata" (otra ficha de esta colección).
 
 **Aplicación: qué significa para mí (15 minutos)**
 1. Cada uno responde en su cuaderno:
@@ -197,7 +197,7 @@ Reunión opcional de resumen y repaso: los participantes identifican formas efic
 ## Cierre
 - Cada uno responde (10 minutos): a. Nombrá al menos cuatro cosas que te ayudan a manejar tu plata. b. ¿Qué puede pasar si no usás bien tu plata? Recorré para asegurarte de que todos respondan.
   - *Respuestas esperadas:* a) ponerse metas financieras, separar necesidades de gustos, hacer un presupuesto y llevar registros, ahorrar; b) quizás no cumplas tus metas, quizás no puedas pagar tus deudas.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

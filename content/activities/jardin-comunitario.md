@@ -145,7 +145,7 @@ rama_rovers:
 # ¡Jardín Comunitario!
 
 ## Resumen
-Empezá un jardín comunitario en tu escuela, terraza o únete a uno existente.
+Empezá un jardín comunitario en tu escuela, terraza o sumate a uno existente.
 
 ## Preparación
 1. Encontrá un espacio para el jardín.

@@ -11,13 +11,13 @@ summary: "Dibujar el mapa de rutas secretas hasta el tesoro."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Treasure Hunt (Finite-State Automata)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Treasure Hunt (Finite-State Automata)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/los-barcos-piratas.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -41,7 +41,7 @@ participants: "8-30"
 participants_detail: "7 chicos hacen de islas; el resto navega con su mapa."
 momento: "día"
 location: "Interior o exterior"
-space_required: "Un patio, un parque o el local grande, para repartir 7 «islas»"
+space_required: "Un patio, un parque o el local grande, para repartir 7 \"islas\""
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
 sdgs:
@@ -71,11 +71,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Treasure Hunt (Finite-State Automata)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Treasure Hunt (Finite-State Automata)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/finite-state-automata/unplugged-11-finite_state_automata.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Finite State Automata»"
+  - title: "Classic CS Unplugged, página de la actividad \"Finite State Automata\""
     url: "https://classic.csunplugged.org/activities/finite-state-automata/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -174,19 +174,19 @@ Las computadoras usan este tipo de mapas, llamados autómatas finitos, para proc
 ## Cierre
 - ¿Cuál es la ruta más corta? (En el mapa de esta ficha: B, B, A, A.) ¿Y una muy larga?
 - ¿Alguien quedó dando vueltas en círculo? Algunas rutas tienen vueltas que se repiten y aun así llegan.
-- ¿Dónde vieron algo parecido? Por ejemplo, en un contestador: «Marque 1 para… marque 2 para…». Cada tecla te lleva a otro «lugar». Si el sistema te hace dar vueltas sin salida, está mal diseñado.
+- ¿Dónde vieron algo parecido? Por ejemplo, en un contestador: "Marque 1 para… marque 2 para…". Cada tecla te lleva a otro "lugar". Si el sistema te hace dar vueltas sin salida, está mal diseñado.
 
 ### Para expertos: Hacé tu propio mapa
 Cada patrulla diseña su mapa de islas secretas y arma sus carteles. ¿Qué tan difícil pueden esconder el tesoro? Prueben darle a otra patrulla una secuencia de letras (por ejemplo, ABBA) y vean si llega a la isla correcta.
 
 ### Para expertos: La moneda misteriosa
-Un juego de «cara o ceca» de un celular parece justo, pero en cada grupo de tres tiradas, las dos primeras siempre salen iguales. Dale a la patrulla una lista larga de resultados generados así y pedile que descubra el patrón y dibuje el mapa (tiene solo cuatro islas).
+Un juego de "cara o ceca" de un celular parece justo, pero en cada grupo de tres tiradas, las dos primeras siempre salen iguales. Dale a la patrulla una lista larga de resultados generados así y pedile que descubra el patrón y dibuje el mapa (tiene solo cuatro islas).
 
 ## Notas para el educador
 - Mandá a los navegantes de a uno, con un minuto de diferencia, para que no se copien las rutas.
 - Las islas no muestran su cartel de rutas: solo dicen adónde va el barco que les pidieron.
 - Los informáticos dibujan estos mapas con círculos numerados y marcan la isla final con un doble círculo. Con ellos, una computadora puede decidir si una secuencia (de letras, de teclas, de palabras) es válida.
-- En la década de 1960, un programa llamado Eliza mantenía «conversaciones» usando reglas simples de este tipo, y algunas personas creyeron que hablaban con un terapeuta de verdad.
+- En la década de 1960, un programa llamado Eliza mantenía "conversaciones" usando reglas simples de este tipo, y algunas personas creyeron que hablaban con un terapeuta de verdad.
 
 ---
-**Fuente:** traducción y adaptación de «Treasure Hunt (Finite-State Automata)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/finite-state-automata/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/finite-state-automata/unplugged-11-finite_state_automata.pdf).
+**Fuente:** traducción y adaptación de "Treasure Hunt (Finite-State Automata)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/finite-state-automata/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/finite-state-automata/unplugged-11-finite_state_automata.pdf).

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -75,7 +75,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -152,7 +152,7 @@ Durante una semana, registrá las sobras de tu familia. ¿Cuánta comida se guar
 1. Después de cada comida, anotá qué sobró y cuánto.
 2. Seguí cada sobra: ¿se comió?, ¿cuándo?, ¿se tiró?
 3. Al final de la semana, mirá qué se olvida más.
-4. Diseñá un sistema: etiquetas con fecha en los tápers, un estante solo para sobras, una planilla en la heladera, «la noche de las sobras».
+4. Diseñá un sistema: etiquetas con fecha en los tápers, un estante solo para sobras, una planilla en la heladera, "la noche de las sobras".
 
 ## Cierre
 - ¿Qué porcentaje de sobras se comió?

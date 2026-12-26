@@ -188,7 +188,7 @@ Visitá un bosque de tu área y buscá basura y otros tipos de desechos. Pensá 
 ## Cierre
 - ¿Qué tipos de basura encontraste y cuáles te sorprendieron más?
 - ¿Cómo podemos reducir la cantidad de basura que termina en los bosques?
-- ¿Qué compromiso adquieres para ayudar a mantener limpios los espacios naturales?
+- ¿Qué compromiso asumís para ayudar a mantener limpios los espacios naturales?
 
 ---
 ## Texto original completo de la actividad

@@ -8,7 +8,7 @@ summary: "Evaluar un proyecto en una H: lo que cambió, lo que costó y cómo me
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Impact in Whatever You Do!»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Impact in Whatever You Do!\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Impact in Whatever You Do!"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -147,18 +147,18 @@ Una herramienta muy simple, para chicos y grandes, para explorar el impacto de u
 - ¿Qué fue lo más importante que cambió? ¿Qué idea de mejora vamos a aplicar primero, y quién se encarga?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Con los más chicos, se puede hacer con dibujos en vez de palabras.
 - Sirve para evaluar cualquier proyecto, campamento o actividad del año.
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Impact in Whatever You Do!» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Impact in Whatever You Do!" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 6. IMPACT IN WHATEVER YOU DO! Learning Outcome: Understand and evaluate the change we create through the Girl Guiding and Girl Scouting experience, and what we offer to our members and the community. Preparation: Markers and a large piece of paper. This is a very simple tool that younger and older members can use to explore the impact of a programme or project you run with your group, and evaluate how to improve it. You can run this activity at the end of the World Thinking Day celebrations to see the impact you made! Make an H in the middle of a large sheet of flipchart paper (see diagram below) and write the following headings: Name of the programme/project Positive change that the programme or project made ‫٭‬ Challenges we faced Suggestions on how to improve Positive change that the programme or project made Name of the programme/project ‫ ٭‬Suggestions on Challenges we faced how to improve • • • • Ask your group to fill in the name of the programme or project that is being evaluated in the top middle panel. Under the smiley face symbol, , ask the group to consider all the positive changes they experienced while taking part in the programme, and make a list. Did they learn something new? Encourage them to discuss and share success examples, and why these examples indicate a change. Under the sad face symbol , ask them to list the challenges they faced while doing the programme Under the star symbol, , ask participants to share and list their suggestions for how this programme can improve Discuss as a group what they’ve written. ‫٭‬ You can take a photo of this or and share it with WAGGGS! www.wagggs.org | www.worldthinkingday.org @wagggs_world wagggs wtd@wagggs.org 35
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Impact in Whatever You Do!». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Impact in Whatever You Do!". London: WAGGGS.

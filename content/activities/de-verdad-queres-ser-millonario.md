@@ -4,12 +4,12 @@ duration: "50 minutos"
 duration_detail: "5 minutos para formar los equipos, 30 de juego competitivo y 15 de reflexión y propuesta cooperativa."
 layout: "layouts/activity.njk"
 permalink: "/activities/de-verdad-queres-ser-millonario/"
-description: "Unos pocos «privilegiados» eligen sobres con premios fabulosos (celulares nuevos cada año, nafta gratis, ropa baratísima), pero cada premio tiene un costo en el reverso que pagan los «silenciados», que van quedando afuera del juego. Al final, devolver los premios hace que todos vuelvan a jugar."
+description: "Unos pocos \"privilegiados\" eligen sobres con premios fabulosos (celulares nuevos cada año, nafta gratis, ropa baratísima), pero cada premio tiene un costo en el reverso que pagan los \"silenciados\", que van quedando afuera del juego. Al final, devolver los premios hace que todos vuelvan a jugar."
 summary: "Un juego de premios para pocos y castigos para muchos que termina en un juego cooperativo."
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 50-51 y 73-76"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 50-51 y 73-76"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -63,7 +63,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -72,7 +72,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -125,7 +125,7 @@ rama_rovers:
 # ¿De Verdad Querés Ser Millonario?
 
 ## Resumen
-Un grupo chico de «privilegiados» decide qué sobres abrir y se lleva premios ficticios fabulosos. Pero cada premio tiene, del otro lado de la tarjeta, un precio que pagan los «silenciados», un grupo mucho más grande que no decide nada y va quedando afuera del juego. Al final, el grupo piensa qué pasó y los privilegiados pueden devolver los premios: así todos vuelven a jugar y el juego competitivo se vuelve cooperativo.
+Un grupo chico de "privilegiados" decide qué sobres abrir y se lleva premios ficticios fabulosos. Pero cada premio tiene, del otro lado de la tarjeta, un precio que pagan los "silenciados", un grupo mucho más grande que no decide nada y va quedando afuera del juego. Al final, el grupo piensa qué pasó y los privilegiados pueden devolver los premios: así todos vuelven a jugar y el juego competitivo se vuelve cooperativo.
 
 ## Objetivos
 - Generar conciencia crítica sobre los propios hábitos, el consumo y los deseos.
@@ -138,7 +138,7 @@ Prepará las cinco tarjetas de dos caras y meté cada una en un sobre:
 
 1. **Cara A:** Ganaron un celular que pueden cambiar todos los años por uno nuevo, una computadora nueva cada dos años, auriculares inalámbricos, una consola de videojuegos para cada uno y diez tablets último modelo…
    **Cara B:** …pero para tener tantos aparatos electrónicos hace falta muchísimo coltán: diez integrantes del grupo de los silenciados tienen que dejar el juego para ir a trabajar a la mina.
-2. **Cara A:** ¿Quieren que sus autos funcionen con combustibles hechos con alimentos como la soja, la palma o el maíz, y así «dejar de depender del petróleo»? ¡Ya es suyo!
+2. **Cara A:** ¿Quieren que sus autos funcionen con combustibles hechos con alimentos como la soja, la palma o el maíz, y así "dejar de depender del petróleo"? ¡Ya es suyo!
    **Cara B:** …pero para producir esos biocombustibles hay que destinar muchas tierras a cultivarlos, muchos litros de agua, y que los alimentos vayan al tanque de sus autos en lugar de a las personas. Por eso, a tres compañeros del grupo de los silenciados no les llega comida y tienen que dejar el juego.
 3. **Cara A:** ¿Les gustan los autos? Acaban de ganar un vale para cargar nafta todas las veces que quieran…
    **Cara B:** …pero sus autos van a largar tantos gases contaminantes que el aire se va a ensuciar: un compañero del grupo de los silenciados se enferma y tiene que dejar el juego. Además, el desierto avanza y otro compañero tiene que dejar su tierra para buscar una tierra fértil donde quedarse.
@@ -151,8 +151,8 @@ Prepará las cinco tarjetas de dos caras y meté cada una en un sobre:
 1. **Equipos (5 min).** Preguntá quiénes quieren ser millonarios. Entre los que dicen que sí, elegí un grupo de no más de cinco: los **privilegiados**. Aunque son pocos, son los que deciden qué sobres abrir y se llevan los premios, pero su estrategia tiene un precio. El resto forma el grupo de los **silenciados**: aunque son muchos más, no deciden nada, y van a tener que dejar el juego a medida que les caiga encima el peso de los premios de los privilegiados.
 2. **Primera fase: juego competitivo (30 min).**
    - Los privilegiados tienen que elegir tres sobres de los cinco. Deciles que eviten la tarjeta de bancarrota si no quieren perderlo todo (en realidad ningún sobre la tiene).
-   - Van abriendo sobres y ganando premios. Pero en el reverso de cada tarjeta, por cada premio para los privilegiados hay un «castigo» para los silenciados, que se van sentando a un costado.
-   - Explicá el porqué de cada reverso y qué refleja del mundo real. Alentá las protestas de los silenciados y preguntá a los privilegiados si siguen jugando, si «de verdad quieren comprar todo eso que desean».
+   - Van abriendo sobres y ganando premios. Pero en el reverso de cada tarjeta, por cada premio para los privilegiados hay un "castigo" para los silenciados, que se van sentando a un costado.
+   - Explicá el porqué de cada reverso y qué refleja del mundo real. Alentá las protestas de los silenciados y preguntá a los privilegiados si siguen jugando, si "de verdad quieren comprar todo eso que desean".
    - La fase termina cuando los privilegiados eligieron sus tres tarjetas: ellos están llenos de premios y la mayoría de los silenciados tuvo que sentarse, porque dejaron sus tierras, sus alimentos se volvieron biocombustible o se enfermaron de cosas evitables.
 3. **Segunda fase: reflexión y propuesta cooperativa (15 min).** Con todos, analicen qué pasó (ver Cierre).
 
@@ -171,7 +171,7 @@ Hablen del papel que cada uno tiene en lo que pasa en el mundo, es decir, de nue
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 50-51 y Anexo IV, pp. 73-76):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 50-51 y Anexo IV, pp. 73-76):**
 
 **Actividad 13. ¿De verdad quieres ser millonario?**
 
@@ -201,7 +201,7 @@ Para terminar, se propondrá la devolución de las tarjetas, en definitiva, la d
 
 **Materiales necesarios:** cinco tarjetas con textos en el anverso y reverso.
 
-**Anexo IV. Tarjetas «¿De verdad quieres ser millonario?»**
+**Anexo IV. Tarjetas "¿De verdad quieres ser millonario?"**
 
 1. *Cara A:* Habéis ganado un móvil que podéis cambiar cada año por uno nuevo, un ordenador nuevo cada dos años, dos iPods, una Xbox para cada uno y diez MP4 de último diseño… *Cara B:* … sin embargo, para que tengáis tal cantidad de productos electrónicos, son necesarias grandes cantidades de coltán, por lo que diez integrantes del grupo de los silenciados tendrán que abandonar el juego y ponerse a trabajar y extraer en la mina.
 2. *Cara A:* ¿Queréis que vuestros coches funcionen con combustibles sacados de alimentos como la soja, la palma o el maíz y así "dejar de depender del petróleo"? ¡¡Ya es vuestro!! *Cara B:* … sin embargo, para que producir estos agrocombustibles tenéis que destinar muchas tierras para su cultivo, muchos litros de agua y que los alimentos en vez de ir destinados a personas vayan directos al depósito de vuestros coches. Por todo esto, tres compañeros del grupo de los silenciados verán cómo no llegan alimentos para ellos, y tendrán que abandonar el juego.
@@ -210,4 +210,4 @@ Para terminar, se propondrá la devolución de las tarjetas, en definitiva, la d
 5. *Cara A:* ¿Te gustaría poder dejar todas las luces, la tele y el portátil encendido todo el día? ¡¡Nosotros te pagamos la factura la luz!! *Cara B:* … sin embargo, el precio de tener todo encendido no sólo se paga con la factura. El planeta no es infinito y para que todo el mundo pudiera vivir como vosotros necesitaríamos dos planetas para el 2030. El desperdicio de energía tiene consecuencias ambientales y sociales, que deberán pagar tres compañeros del grupo de silenciados dejando de jugar.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

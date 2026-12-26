@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -198,7 +198,7 @@ Festejen a quien más lo redujo, como el grupo decida. Conversen también sobre 
 
 > **Nota de seguridad (del original):** la comida tiene que ser siempre segura para comer. Si hay dudas (olor raro, textura extraña, moho), no se come. Lávense las manos antes de cocinar o manipular alimentos.
 
-> **Nota para el educador:** como la comida en casa la deciden los adultos, conviene valorar también el esfuerzo y las ideas, no solo quién «ganó».
+> **Nota para el educador:** como la comida en casa la deciden los adultos, conviene valorar también el esfuerzo y las ideas, no solo quién "ganó".
 
 ## Texto original completo de la actividad
 

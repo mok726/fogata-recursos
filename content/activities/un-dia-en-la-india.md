@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -168,7 +168,7 @@ En Calcuta muchas familias viven en la calle porque no pueden pagar el alquiler 
 5. Con la lista de precios de Calcuta, la familia decide en qué gastar lo que ganó en el día.
 6. Cada familia cuenta cuánto ganó y en qué lo va a gastar.
 
-> **Nota para el educador:** el almacenero puede ser exigente y rechazar bolsas mal hechas: es parte de la experiencia. Cuidá que no se convierta en humillación. Hablá también de que en la India viven personas de muchas religiones: en el original dice «familia hindú», pero hindú es una religión, no una nacionalidad.
+> **Nota para el educador:** el almacenero puede ser exigente y rechazar bolsas mal hechas: es parte de la experiencia. Cuidá que no se convierta en humillación. Hablá también de que en la India viven personas de muchas religiones: en el original dice "familia hindú", pero hindú es una religión, no una nacionalidad.
 
 ## Charla
 Partí de lo que sintieron y de cómo reaccionaron los grupos, y después llevalo a la realidad: ¿por qué pasa esto? ¿Pasa algo parecido en la Argentina, por ejemplo con el trabajo infantil o con quienes viven del cartón? ¿Qué causas tiene?

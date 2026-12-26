@@ -3,12 +3,12 @@ title: "¿Hay Alguien que…?"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/hay-alguien-que/"
-description: "Juego de correr al «sí» o al «no» con preguntas sobre cómo usa internet cada uno («¿Hay alguien que juegue con desconocidos en línea?»), para descubrir qué le interesa y qué le preocupa al grupo y elegir por dónde seguir."
+description: "Juego de correr al \"sí\" o al \"no\" con preguntas sobre cómo usa internet cada uno (\"¿Hay alguien que juegue con desconocidos en línea?\"), para descubrir qué le interesa y qué le preocupa al grupo y elegir por dónde seguir."
 summary: "Descubrir jugando cómo usa internet el grupo y qué quiere aprender."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Hay alguien que…» (p. 36-37)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Hay alguien que…\" (p. 36-37)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -28,7 +28,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Lista de preguntas (en la ficha)"
-  - "Dos marcas en el piso o la pared: «Sí» y «No»"
+  - "Dos marcas en el piso o la pared: \"Sí\" y \"No\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -125,7 +125,7 @@ rama_rovers:
 # ¿Hay Alguien que…?
 
 ## Resumen
-Un juego rápido para ver de qué maneras usa internet cada miembro del grupo y qué le interesaría aprender con Surf Smart. Vos hacés preguntas que empiezan con «¿Hay alguien que…?» y cada uno corre al lado del «sí» o del «no».
+Un juego rápido para ver de qué maneras usa internet cada miembro del grupo y qué le interesaría aprender con Surf Smart. Vos hacés preguntas que empiezan con "¿Hay alguien que…?" y cada uno corre al lado del "sí" o del "no".
 
 ## Objetivos
 - Reflexionar sobre cómo usamos internet y qué problemas podemos encontrar.
@@ -133,11 +133,11 @@ Un juego rápido para ver de qué maneras usa internet cada miembro del grupo y 
 
 ## Preparación
 - Revisá la lista de preguntas de abajo y ajustala a la edad y la experiencia de tu grupo. Todas tienen que poder contestarse con sí o no.
-- Marcá un lugar para el «sí» y otro para el «no».
+- Marcá un lugar para el "sí" y otro para el "no".
 
 ## Desarrollo
 1. Contá que van a descubrir cómo usa internet cada uno y qué les gustaría aprender.
-2. Mostrá el lado del «sí» y el del «no». Según el espacio y el grupo, también pueden responder de otra forma: tocarse la cabeza, saltar bien alto o dar un paso al frente.
+2. Mostrá el lado del "sí" y el del "no". Según el espacio y el grupo, también pueden responder de otra forma: tocarse la cabeza, saltar bien alto o dar un paso al frente.
 3. Pediles que contesten con sinceridad corriendo al lugar que corresponde (o con el gesto que eligieron).
 4. ¡A jugar! Anotá las respuestas: te van a servir para preguntar más a fondo y para entender en qué conviene que se enfoque el grupo, o alguien en particular.
 
@@ -172,9 +172,9 @@ Un juego rápido para ver de qué maneras usa internet cada miembro del grupo y 
 - Algunas preguntas tocan temas sensibles (acoso, desconocidos). Nadie tiene que dar explicaciones de su respuesta delante de todos. Si alguien contesta que sufrió acoso o que algo lo incomodó, buscá un momento para hablar con esa persona a solas.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Hay alguien que…», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Hay alguien que…", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Hay alguien que…».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Hay alguien que…".

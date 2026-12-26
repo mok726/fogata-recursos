@@ -8,11 +8,11 @@ summary: "Tres llaves para manejar la incertidumbre: mirarla, conectarse y elegi
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Appréhender l'incertitude» (Adultes)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Appréhender l'incertitude\" (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/enfrentar-la-incertidumbre.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Salud"
 age: "18+ años"
@@ -55,7 +55,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1111-apprehender_incertitude"
-    caption: "Ficha original: «Appréhender l'incertitude» – Adultes (Les Scouts, en francés)"
+    caption: "Ficha original: \"Appréhender l'incertitude\" – Adultes (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -137,7 +137,7 @@ Dos opciones:
 1. Los dirigentes identifican antes uno o varios temas que pueden generar incertidumbre en el grupo: un hecho de actualidad (una pandemia, atentados, una crisis económica…) o una etapa de la vida que anuncia grandes cambios (el final de los años como dirigente o de los estudios…).
 2. Al empezar, cada participante anota en un papelito lo incierto que hay hoy en su vida. Eso guía la reflexión de toda la actividad.
 
-Lo ideal es tener un salón para los momentos de todos juntos y otros espacios para los grupos chicos. Escondé por el salón 20 papelitos con las letras de «CREAR OPCIONES ALINEADAS» (en el original, «CRÉER DES CHOIX ALIGNÉS»: 20 letras). Para simplificar, escribí las letras de cada palabra en un color distinto.
+Lo ideal es tener un salón para los momentos de todos juntos y otros espacios para los grupos chicos. Escondé por el salón 20 papelitos con las letras de "CREAR OPCIONES ALINEADAS" (en el original, "CRÉER DES CHOIX ALIGNÉS": 20 letras). Para simplificar, escribí las letras de cada palabra en un color distinto.
 
 ## Desarrollo
 
@@ -162,10 +162,10 @@ Anotan lo principal en su hoja de ruta, que van a ir completando. Es personal: n
 
 ### 3. Conectarse con las propias necesidades y valores (35 min)
 **3.1. La segunda llave (todos).** Antes de volver a los grupos, el dirigente explica que la segunda llave se basa en dos elementos fundamentales y lee listas de palabras para adivinarlos:
-- para «necesidades»: tranquilidad, equilibrio, cooperación, armonía, respeto, creatividad, justicia, reconocimiento, amistad… (si no sale, nombrá las necesidades básicas: comer, dormir, respirar…);
-- para «valores»: acogida, confianza, curiosidad, compromiso, realización personal, equidad, optimismo, respeto, solidaridad… (si no sale, aclarales que están en la Ley Scout).
+- para "necesidades": tranquilidad, equilibrio, cooperación, armonía, respeto, creatividad, justicia, reconocimiento, amistad… (si no sale, nombrá las necesidades básicas: comer, dormir, respirar…);
+- para "valores": acogida, confianza, curiosidad, compromiso, realización personal, equidad, optimismo, respeto, solidaridad… (si no sale, aclarales que están en la Ley Scout).
 
-Preguntarse «¿qué es importante para mí y qué necesito para sentirme bien?» es la segunda llave: acercarse a lo que nos importa, conectarse con los valores profundos e identificar lo que nos hace sentir bien con nosotros mismos.
+Preguntarse "¿qué es importante para mí y qué necesito para sentirme bien?" es la segunda llave: acercarse a lo que nos importa, conectarse con los valores profundos e identificar lo que nos hace sentir bien con nosotros mismos.
 
 **3.2. Definir la necesidad (grupo chico).** Cada uno recuerda la emoción que identificó. Positiva o negativa, está ligada a una necesidad satisfecha o no. Cada uno elige, de una lista a la vista, su necesidad principal, cubierta o no.
 
@@ -186,9 +186,9 @@ Preguntarse «¿qué es importante para mí y qué necesito para sentirme bien?�
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes: «Appréhender l'incertitude»
+### Adultes: "Appréhender l'incertitude"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1111-apprehender_incertitude>
 
@@ -247,8 +247,8 @@ Les différents groupes se rassemblent dans la salle principale. Quatre feuilles
 
 Avant que chaque petit groupe rejoigne son espace, l’animateur propose de découvrir la deuxième clé. Il explique que celle-ci se base sur deux éléments fondamentaux et que pour les découvrir, il va lire une liste de mots :
 
-- Pour deviner le mot « besoins » : tranquillité, équilibre, coopération, harmonie, respect, créativité, justice, reconnaissance, amitié… (Si le groupe ne trouve pas, lister les besoins primaires : se nourrir, dormir, respirer…)
-- Pour deviner le mot « valeurs » : accueil, confiance, curiosité, engagement, épanouissement, équité, optimisme, respect, solidarité… (Si le groupe ne trouve pas, préciser que ce sont des éléments qui sont présents dans la Loi scoute.)
+- Pour deviner le mot "besoins" : tranquillité, équilibre, coopération, harmonie, respect, créativité, justice, reconnaissance, amitié… (Si le groupe ne trouve pas, lister les besoins primaires : se nourrir, dormir, respirer…)
+- Pour deviner le mot "valeurs" : accueil, confiance, curiosité, engagement, épanouissement, équité, optimisme, respect, solidarité… (Si le groupe ne trouve pas, préciser que ce sont des éléments qui sont présents dans la Loi scoute.)
 
 L’animateur explique donc que se poser la question “Qu’est-ce qui est important pour moi et de quoi ai-je besoin pour me sentir bien ?” sera la deuxième clé pour mieux gérer l’incertitude. Il est primordial de se rapprocher de ce qui est important pour soi, de se connecter avec ses valeurs profondes et d’identifier ce qui nous permet de nous sentir bien avec nous-mêmes.
 

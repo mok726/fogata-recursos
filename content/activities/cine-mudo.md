@@ -3,14 +3,14 @@ title: "Cine Mudo"
 duration: "3 reuniones"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-mudo/"
-description: "La Manada aprende las técnicas del cine mudo y del mimo con ejercicios de lenguaje corporal; después, en grupos, prepara historias sin palabras y las presenta a las familias en una función de «cine mudo en vivo»."
+description: "La Manada aprende las técnicas del cine mudo y del mimo con ejercicios de lenguaje corporal; después, en grupos, prepara historias sin palabras y las presenta a las familias en una función de \"cine mudo en vivo\"."
 summary: "Ejercicios de expresión corporal y una función de cine mudo en vivo para las familias."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Cine mudo», área Creatividad, p. 43. Idea original: Leonardo Sanhueza, REME Chile. Redacción: Carolina Carrasco. Anexos: Guillermo Calderón y Trinidad González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Cine mudo\", área Creatividad, p. 43. Idea original: Leonardo Sanhueza, REME Chile. Redacción: Carolina Carrasco. Anexos: Guillermo Calderón y Trinidad González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "velada"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -120,7 +120,7 @@ rama_rovers: []
 # Cine Mudo
 
 ## Resumen
-Hasta 1927 el cine era mudo: los actores tenían que contar todo con el cuerpo, la cara y los gestos, como Chaplin, Buster Keaton o el Gordo y el Flaco. La Manada aprende esas técnicas con ejercicios simples, prepara historias sin palabras y las presenta en una función de «cine mudo en vivo».
+Hasta 1927 el cine era mudo: los actores tenían que contar todo con el cuerpo, la cara y los gestos, como Chaplin, Buster Keaton o el Gordo y el Flaco. La Manada aprende esas técnicas con ejercicios simples, prepara historias sin palabras y las presenta en una función de "cine mudo en vivo".
 
 ## Objetivos
 - Aprender técnicas básicas de lenguaje corporal y puesta en escena.
@@ -128,14 +128,14 @@ Hasta 1927 el cine era mudo: los actores tenían que contar todo con el cuerpo, 
 - Ejercitar la expresión corporal.
 
 ## Preparación
-- Estudiá los ejercicios del anexo «Lenguaje corporal y puesta en escena» y elegí historias del anexo «Historias para representar» (los dos están completos en el texto original).
+- Estudiá los ejercicios del anexo "Lenguaje corporal y puesta en escena" y elegí historias del anexo "Historias para representar" (los dos están completos en el texto original).
 - Si podés, conseguí un fragmento de una película muda clásica para mostrar y, mejor todavía, la ayuda de alguien que haga teatro.
 
 ## Desarrollo
 1. **Primera reunión: aprender.** Motivá a valorar el cuerpo como forma de comunicar y mostrá un fragmento de cine mudo. Armá el espacio como escenario (público de un lado, actores enfrente) y hacé los ejercicios en orden, como juego, sin competencia y sin dejar que nadie se burle de otro. Después de cada uno, charlen para qué sirvió:
-   - **Hablar sin palabras.** Dos chicos actúan con palabras: «¡Llegás tarde!» «Es que me caí y me golpeé la rodilla.» «¿Y por qué?» «Porque me venía corriendo un perro.» (Salen corriendo asustados.) Después la repiten sin hablar ni mover los labios. ¿Se entendió? ¿Cómo mostrar mejor cada momento? (La espera, mirando el reloj; el perro, el mismo actor transformado.) Otras parejas la repiten.
+   - **Hablar sin palabras.** Dos chicos actúan con palabras: "¡Llegás tarde!" "Es que me caí y me golpeé la rodilla." "¿Y por qué?" "Porque me venía corriendo un perro." (Salen corriendo asustados.) Después la repiten sin hablar ni mover los labios. ¿Se entendió? ¿Cómo mostrar mejor cada momento? (La espera, mirando el reloj; el perro, el mismo actor transformado.) Otras parejas la repiten.
    - **Crear personajes.** De a uno, cada 30 segundos, caminan por el escenario como un personaje: policía, abuelo, ladrón, gato, millonario, rey, futbolista, bebé…
-   - **Comunicar emociones.** Un chico muestra con cuerpo y cara alegría, tristeza, enojo, amor y miedo; el grupo opina hasta acordar la forma más clara. Después todos actúan mientras narrás: «Tomás juega a la pelota (alegría). La pelota cae en el patio del vecino (tristeza). Entra con cuidado y un perro lo echa (miedo). Tomás patea el suelo (enojo). Una chica sale con la pelota (alegría), se la da y le da un beso en la mejilla (amor).»
+   - **Comunicar emociones.** Un chico muestra con cuerpo y cara alegría, tristeza, enojo, amor y miedo; el grupo opina hasta acordar la forma más clara. Después todos actúan mientras narrás: "Tomás juega a la pelota (alegría). La pelota cae en el patio del vecino (tristeza). Entra con cuidado y un perro lo echa (miedo). Tomás patea el suelo (enojo). Una chica sale con la pelota (alegría), se la da y le da un beso en la mejilla (amor)."
    - **Crear lugares y objetos.** En secreto, cada uno representa un lugar u objeto (el colectivo, el aula, la playa, un paraguas, una bici, una lamparita) y el grupo adivina.
 2. Se arman grupos de 5 o 6 y cada uno recibe una historia del anexo (El parque de diversiones, Jugo de naranja, El monito que quiere comer, Los ladrones del museo, El ladrón de relojes, Mi amigo el león, El aro perdido, El profesor de canto). También pueden inventar otras: una anécdota de la Manada, un hecho histórico, una leyenda o un pasaje de *El libro de las tierras vírgenes*.
 3. Cada grupo lee su historia, ve cómo actuarla, reparte personajes y tareas y elige la música. Para la próxima reunión juntan maquillaje, vestuario, música, escenografía e iluminación (pueden compartir lo mismo entre grupos).
@@ -148,16 +148,16 @@ En la reunión siguiente, charlen sobre cómo actuaron, cómo se organizaron, qu
 
 ## Notas para el educador
 - **Puesta en escena** (del anexo): maquillaje neutro de mimo (cara blanca, cejas y párpados negros, labios rojos); ropa lisa oscura y descalzos; escenario vacío con tela negra de fondo; público a oscuras y escenario iluminado; música solo instrumental, de principio a fin (piano rápido para lo cómico, violín para lo triste o romántico).
-- La lista original de personajes incluye «borracho, cojo, obeso, ciego, jorobado, mendigo» y «persona del otro sexo»: hoy conviene evitarlos para no reírse de nadie por su cuerpo, una discapacidad o su género.
-- En «Los ladrones del museo» los guardias pinchan con alfileres a las «estatuas»: que los alfileres sean imaginarios. En todas las historias, los golpes nunca son reales.
+- La lista original de personajes incluye "borracho, cojo, obeso, ciego, jorobado, mendigo" y "persona del otro sexo": hoy conviene evitarlos para no reírse de nadie por su cuerpo, una discapacidad o su género.
+- En "Los ladrones del museo" los guardias pinchan con alfileres a las "estatuas": que los alfileres sean imaginarios. En todas las historias, los golpes nunca son reales.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Cine mudo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Cine mudo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Cine mudo» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Cine mudo" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CINE MUDO**
 
@@ -421,19 +421,19 @@ ANEXO TÉCNICO
 
 Existen muchas historias típicas de la representación sin sonido. Todas ellas hacen uso de la capacidad interpretativa de los actores y de su facilidad de expresión con el cuerpo, los gestos y los elementos materiales de los que disponen.
 
-Las historias que a continuación se presentan, permiten desplegar al máximo los recursos expresivos propuestos en el anexo técnico «Lenguaje Corporal y Puesta en Escena».
+Las historias que a continuación se presentan, permiten desplegar al máximo los recursos expresivos propuestos en el anexo técnico "Lenguaje Corporal y Puesta en Escena".
 
 Los implementos necesarios para cada caso se encuentran especificados implícitamente dentro de cada historia y pueden ser confeccionados u obtenidos libremente, tomando la precaución de que todos ellos sean visibles para los espectadores.
 
 1.
 
-«El parque de diversiones»
+"El parque de diversiones"
 
 Tres niños están sobre la montaña rusa de un parque de diversiones.
 
 Luego bajan y compran un simpático helado, un gran helado para los tres.
 
-Disfrutando de su helado, deciden entrar al juego de «La casa embrujada»(1).
+Disfrutando de su helado, deciden entrar al juego de "La casa embrujada"(1).
 
 A bordo de un pequeño automóvil recorren los misteriosos pasillos de la casa; en cada esquina un monstruo distinto los asusta (2).
 
@@ -465,7 +465,7 @@ En el viaje a buscar las naranjas puede tomar un bus, cruzar nadando un río, et
 
 Las naranjas puede sacarlas de un árbol, comprarlas en un almacén, etc.
 
-«Jugo de naranjas»
+"Jugo de naranjas"
 
 Dos niños exprimen naranjas sobre un mesón. Uno de los niños se bebe todo el jugo y el otro se enoja, obligando a su amigo a ir en busca de más naranjas, mientras él lo espera durmiendo.
 
@@ -487,7 +487,7 @@ Caminan como personas muy gordas.
 
 3.
 
-«Un monito quiere comer»
+"Un monito quiere comer"
 
 En medio de la selva (1) dos cazadores (2) se detienen para comer.
 
@@ -527,7 +527,7 @@ Los dos hombres quedan desconcertados viendo cómo padre e hijo se alejan felice
 
 4.
 
-«Los ladrones del museo» (1)
+"Los ladrones del museo" (1)
 
 Los números pueden indicarse con los dedos de las manos.
 
@@ -553,7 +553,7 @@ Cuando se preparan para escapar, son detenidos por los dos primeros ladrones que
 
 (5)
 
-La pelea puede ser en «cámara lenta».
+La pelea puede ser en "cámara lenta".
 
 (6)
 
@@ -571,7 +571,7 @@ Cada pinchazo puede ser recibido con un salto.
 
 5.
 
-«El ladrón de relojes»
+"El ladrón de relojes"
 
 Un millonario camina por la calle, mira la hora en un reloj muy fino que saca de su bolsillo y, sin darse cuenta, lo deja caer al suelo.
 
@@ -623,7 +623,7 @@ Puede agradecerle parándose en las manos, caminando como bailarina, etc.
 
 Agacharse y tapar el rostro con las manos significa estar escondido.
 
-«Mi amigo león»
+"Mi amigo león"
 
 Un joven sale de su casa feliz porque va al circo, pero apenas ha cruzado el portón, el agresivo perro de su vecino lo sorprende mordiéndolo por detrás. Es un perro pequeño, pero muy molestoso. El joven huye asustado mientras el perro celebra su travesura (1).
 
@@ -639,7 +639,7 @@ Cuando han llegado cerca de la casa del joven, éste hace una seña al león par
 
 7.
 
-«El aro perdido»
+"El aro perdido"
 
 En una familia muy adinerada se celebra el segundo cumpleaños del niño de la casa. Están presentes el padre, la madre, un tío y una tía. La madre pone la torta frente al niño quien sopla las velas oscureciendo el salón (1).
 
@@ -661,7 +661,7 @@ Puede despertarla tirándole un vaso de agua.
 
 Los golpes jamás deben ser reales.
 
-En «cámara lenta».
+En "cámara lenta".
 
 (1)
 
@@ -697,7 +697,7 @@ El padre, al ser culpado se enfurece y comienza entre todos una confusa persecuc
 
 Todos ríen, menos el detective que se va molesto del
 
-«El profesor de canto»
+"El profesor de canto"
 
 Una familia compuesta por el padre, la madre, la abuela y un niño esperan ansiosos la llegada del nuevo profesor de canto. Cuando él llega, lo llenan de atenciones y lo invitan a tomar el té (1).
 

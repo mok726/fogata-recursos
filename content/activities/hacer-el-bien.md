@@ -3,12 +3,12 @@ title: "Hacer el Bien"
 duration: "30 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/hacer-el-bien/"
-description: "¿Qué necesitamos cuando estamos tristes, enojados o cansados? Cada chico propone una acción simple para sentirse mejor o hacer sentir bien a otro, y entre todos llenan una «caja del bienestar». Cuando alguien lo necesita, se saca una tarjeta y se hace lo que dice."
+description: "¿Qué necesitamos cuando estamos tristes, enojados o cansados? Cada chico propone una acción simple para sentirse mejor o hacer sentir bien a otro, y entre todos llenan una \"caja del bienestar\". Cuando alguien lo necesita, se saca una tarjeta y se hace lo que dice."
 summary: "Una caja con ideas para sentirnos bien juntos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Faire le bien» (Baladins et Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Faire le bien\" (Baladins et Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/hacer-el-bien.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1219-faire_bien"
-    caption: "Ficha original: «Faire le bien» – Baladins et Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Faire le bien\" – Baladins et Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio «Papa Positive»."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio \"Papa Positive\"."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -119,7 +119,7 @@ rama_rovers:
 # Hacer el Bien
 
 ## Resumen
-Entre todos llenan una «caja del bienestar» con ideas concretas para sentirse bien juntos. Cuando un chico necesita cargarse de emociones agradables, o el grupo necesita recuperar las ganas de colaborar, se saca una tarjeta y se hace lo que dice. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+Entre todos llenan una "caja del bienestar" con ideas concretas para sentirse bien juntos. Cuando un chico necesita cargarse de emociones agradables, o el grupo necesita recuperar las ganas de colaborar, se saca una tarjeta y se hace lo que dice. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -127,7 +127,7 @@ Entre todos llenan una «caja del bienestar» con ideas concretas para sentirse 
 
 ## Desarrollo
 1. Generá un clima tranquilo y reuní a los chicos. Explicales que van a armar entre todos una caja del bienestar, llena de ideas concretas para sentirse bien juntos.
-2. Preguntales qué necesitan cuando están tristes, enojados, cansados o metidos en un problema. Podés empezar con un cuento sobre las emociones y las necesidades (por ejemplo, «El monstruo de colores», de Anna Llenas, o, en el original, historias de la «Légende des Baladins» o de «El libro de la selva»).
+2. Preguntales qué necesitan cuando están tristes, enojados, cansados o metidos en un problema. Podés empezar con un cuento sobre las emociones y las necesidades (por ejemplo, "El monstruo de colores", de Anna Llenas, o, en el original, historias de la "Légende des Baladins" o de "El libro de la selva").
 3. Cada chico dibuja o escribe en un papel esa necesidad o lo que hace para sentirse mejor. También puede elegir la tarjeta de necesidades que más le hable.
 4. Cuando cada uno tiene al menos una idea de una acción simple, la comparte con el grupo, que puede mejorarla. Cuidá que el grupo reciba cada idea con amabilidad, respetando que cada uno funciona distinto.
 5. Quien propuso la acción la escribe o dibuja en un papel y la pone en la caja.
@@ -138,15 +138,15 @@ Entre todos llenan una «caja del bienestar» con ideas concretas para sentirse 
 Cuando un chico necesita cargarse de emociones agradables, o el grupo necesita recuperar el espíritu de colaboración, se saca una tarjeta y se hace la acción que dice.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Los abrazos:** siempre con el consentimiento del otro. Si alguien no quiere, hay muchas otras formas de demostrar cariño.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux: «Faire le bien»
+### Baladins et Louveteaux: "Faire le bien"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1219-faire_bien>
 
@@ -185,7 +185,7 @@ Activité
 
 1. Instaure une ambiance calme et réunis les scouts. Explique-leur que vous allez constituer, tous ensemble, une boite Bienêtre dans laquelle se trouveront des tas d’idées concrètes pour se sentir bien ensemble.
 
-2. Demande-leur ce dont ils ont besoin quand ils sont tristes, en colère, fatigués, coincés dans une situation problématique… Tu peux bien évidemment introduire cette étape par une histoire de La Légende des Baladins (comme « Le cadeau » ou « Des petits, des gros et des moyens ») ou du Jungle à la meute (comme « Les frères de Mowgli ») ou tout autre livre qui traite du sujet des émotions et besoins, comme « La couleur des émotions » ou « Gaston la licorne » par exemple.
+2. Demande-leur ce dont ils ont besoin quand ils sont tristes, en colère, fatigués, coincés dans une situation problématique… Tu peux bien évidemment introduire cette étape par une histoire de La Légende des Baladins (comme "Le cadeau" ou "Des petits, des gros et des moyens") ou du Jungle à la meute (comme "Les frères de Mowgli") ou tout autre livre qui traite du sujet des émotions et besoins, comme "La couleur des émotions" ou "Gaston la licorne" par exemple.
 
 3. Demande à chaque enfant de dessiner ou de noter sur un papier ce besoin ou l’action qu’il fait pour se sentir mieux. Chacun pourrait aussi choisir la carte Besoins qui lui parle le plus.
 

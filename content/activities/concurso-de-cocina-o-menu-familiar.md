@@ -3,7 +3,7 @@ title: "Concurso de Cocina o Menú Familiar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/concurso-de-cocina-o-menu-familiar/"
-description: "Quinta etapa del parche Girl Powered Nutrition para 16 años o más: dos chefs cocinan en la radio para las adolescentes y desarman el mito de que «los varones no cocinan»; el grupo hace un concurso de cocina o planifica un menú semanal familiar con presupuesto limitado y alimentos ricos en hierro."
+description: "Quinta etapa del parche Girl Powered Nutrition para 16 años o más: dos chefs cocinan en la radio para las adolescentes y desarman el mito de que \"los varones no cocinan\"; el grupo hace un concurso de cocina o planifica un menú semanal familiar con presupuesto limitado y alimentos ricos en hierro."
 summary: "Planificar y preparar comidas sanas, ricas, baratas y ricas en hierro."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -141,7 +141,7 @@ rama_rovers:
 # Concurso de Cocina o Menú Familiar
 
 ## Resumen
-Quinta etapa (azul) del parche *Girl Powered Nutrition* para mayores. En el programa de la 1, dos chefs cocinan comidas y colaciones para adolescentes y le responden a quien dice que «los varones no cocinan». Después se elige una actividad: un **concurso de cocina** (real o actuado) o un **menú familiar** para una semana que, a mitad de camino, cambia: la familia tiene una adolescente y el presupuesto es limitado.
+Quinta etapa (azul) del parche *Girl Powered Nutrition* para mayores. En el programa de la 1, dos chefs cocinan comidas y colaciones para adolescentes y le responden a quien dice que "los varones no cocinan". Después se elige una actividad: un **concurso de cocina** (real o actuado) o un **menú familiar** para una semana que, a mitad de camino, cambia: la familia tiene una adolescente y el presupuesto es limitado.
 
 ## Objetivos
 Mensajes clave:
@@ -165,7 +165,7 @@ Un juego de movimiento corto.
 ### Entrada (15 min)
 1. Repasen la tanda de las 11:55.
 2. El grupo elige cómo presentar el guion: actuarlo, grabarlo como pódcast o leerlo en grupos chicos.
-3. Preguntá: ¿qué le contestarían a alguien que dice «los varones no cocinan»? ¿Qué colación de las que propusieron les gustó más?
+3. Preguntá: ¿qué le contestarían a alguien que dice "los varones no cocinan"? ¿Qué colación de las que propusieron les gustó más?
 4. Voluntarios muestran cómo lavarse bien las manos con jabón.
 
 ### Plato principal (30 min): elijan una opción
@@ -254,21 +254,21 @@ Un juego de movimiento corto.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - Si cocinan de verdad: un adulto responsable a cargo del fuego, cuchillos en buen estado y lugar ventilado; respeten la cadena de frío de carnes y lácteos.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **Sobre los suplementos de hierro:** el original menciona los «suplementos semanales de hierro y ácido fólico» que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: «si tu médico o el centro de salud te los indican, tomalos». La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
-- No hagas «diagnósticos»: el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
+- **Sobre los suplementos de hierro:** el original menciona los "suplementos semanales de hierro y ácido fólico" que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: "si tu médico o el centro de salud te los indican, tomalos". La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
+- No hagas "diagnósticos": el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
 - **Si no se pueden reunir:** que lean el guion y preparen para sus amigos una comida o colación sana, rica y barata.
 - **Si tienen tecnología:** miren un video de una *boodle fight* filipina (comida compartida sobre hojas de banano) y planeen y preparen juntos una versión sana, rica y barata.
 - Para el menú familiar, usen precios reales de la zona (folletos de supermercado, la feria) y comparen con el valor de la canasta básica alimentaria del INDEC: hace muy concreto el tema del presupuesto.
@@ -276,4 +276,4 @@ Un juego de movimiento corto.
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad «Actividades azules: Concurso de cocina / Menú familiar».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad "Actividades azules: Concurso de cocina / Menú familiar".

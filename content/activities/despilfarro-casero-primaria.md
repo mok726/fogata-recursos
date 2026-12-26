@@ -161,7 +161,7 @@ Cada participante anota durante una semana qué alimentos se tiran a la basura e
 2. Pasada la semana, formá grupos de 4 o 5 y comparan: qué alimentos se desperdician más (con recuento) y cuáles son los motivos principales.
 3. Cada grupo expone y anotás en la pizarra para ver coincidencias.
 4. Reflexionen: ¿fue difícil investigar? ¿Qué llamó más la atención de lo que se desperdició en sus casas? ¿Sorprenden los resultados? ¿Se parecen unos hogares a otros?
-5. Cierren viendo los videos propuestos y pasen a «Haciendo campaña».
+5. Cierren viendo los videos propuestos y pasen a "Haciendo campaña".
 
 ## Cierre
 - ¿Qué comida se tira más en nuestros hogares y por qué?
@@ -219,6 +219,6 @@ Para terminar, ver alguno o todos los vídeos propuestos, deteniéndose cuando s
 Con los resultados de esta actividad, incluyendo la reflexión, pasamos a las actividades “Haciendo campaña 1 y 2”.  
 Plantilla de investigación Cantidad DÍA          Alimentos desperdiciados          Motivo *                     Lugar aproximada Lunes Martes Miércoles Jueves Viernes Sábado Domingo * Motivos: A Ha caducado, B Se ha estropeado, C Sobra (por hacer mucho) de la mesa D Sobra (por no comerse) de la mesa E Otros (especificar)
 ---
-**Fuente:** *Despilfarro casero*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Despilfarro casero*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -164,7 +164,7 @@ rama_rovers:
 # ¡Diario de Alimentos!
 
 ## Resumen
-Registrá lo que comés durante cinco días. ¿Cuántas cosas diferentes comiste? ¿De qué animales y plantas obtuviste tu comida? Al final de la semana, ayuda a preparar una comida que use mucha biodiversidad. Compártela con tu familia y tus amigos. Durante la comida, hablen sobre la biodiversidad en cada plato.
+Registrá lo que comés durante cinco días. ¿Cuántas cosas diferentes comiste? ¿De qué animales y plantas obtuviste tu comida? Al final de la semana, ayuda a preparar una comida que use mucha biodiversidad. Compartila con tu familia y tus amigos. Durante la comida, hablen sobre la biodiversidad en cada plato.
 
 ## Preparación
 1. Prepará un cuaderno para el diario.
@@ -176,7 +176,7 @@ Registrá lo que comés durante cinco días. ¿Cuántas cosas diferentes comiste
 2. Contá cuántas cosas diferentes comiste.
 3. Identificá de qué animales y plantas proviene tu comida.
 4. Prepará una comida que use mucha biodiversidad.
-5. Compártela con tu familia y amigos.
+5. Compartila con tu familia y amigos.
 
 ## Cierre
 1. Durante la comida, hablen sobre la biodiversidad en cada plato.

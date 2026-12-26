@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,7 +71,7 @@ tags:
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/12935/carpetadefichasdeactividades2001_cmp.pdf"
-    caption: "Variante «Kim» de ASDE - Scouts de España, Carpeta de fichas 2001, sección Igualdad e Integración (PDF)"
+    caption: "Variante \"Kim\" de ASDE - Scouts de España, Carpeta de fichas 2001, sección Igualdad e Integración (PDF)"
     icon: "pdf"
 files: []
 
@@ -159,7 +159,7 @@ El juego de memoria y observación más conocido del escultismo. Se llama así p
 
 ## Desarrollo
 1. El que dirige pone unos 20 o 30 objetos chicos sobre una bandeja, una mesa o el piso: por ejemplo, dos o tres tipos de botones, lápices, corchos, trapitos de colores, nueces, piedras, piolín, fotos, lo que encuentre. Los tapa con un paño o una campera.
-2. Antes de jugar, arma una planilla: una lista con todos los objetos, uno por renglón, y al lado una columna para cada jugador, con su nombre arriba. Conviene anotar los objetos con detalle («botón negro», «trapo rojo», «trapo amarillo», «nudo de piolín», «piolín liso»), porque los parecidos son los que más cuestan.
+2. Antes de jugar, arma una planilla: una lista con todos los objetos, uno por renglón, y al lado una columna para cada jugador, con su nombre arriba. Conviene anotar los objetos con detalle ("botón negro", "trapo rojo", "trapo amarillo", "nudo de piolín", "piolín liso"), porque los parecidos son los que más cuestan.
 3. Destapa los objetos durante un minuto, medido con el reloj o contando hasta sesenta a ritmo parejo. Después los vuelve a tapar.
 4. Llama a cada jugador por separado, y el jugador le dice en voz baja todos los objetos que recuerda. El que dirige los va marcando en la columna de ese jugador.
 

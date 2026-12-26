@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -161,8 +161,8 @@ Durante un mes vas a planificar las comidas de cada semana, junto con tu familia
 Algunas formas de desperdiciar menos en casa:
 - Planificar las comidas de la semana para usar todo lo que hay.
 - Aplicar **PEPS** (primero en entrar, primero en salir; en inglés, FIFO): usar primero lo que vence antes.
-- Comprar solo lo que se necesita y desconfiar de las ofertas «2 × 1», porque gran parte de lo que se compra así termina en la basura.
-- Comprar frutas y verduras «feas», que están perfectas para comer.
+- Comprar solo lo que se necesita y desconfiar de las ofertas "2 × 1", porque gran parte de lo que se compra así termina en la basura.
+- Comprar frutas y verduras "feas", que están perfectas para comer.
 - Pensarlo dos veces antes de tirar algo: ¿todavía se puede comer?, ¿se puede guardar?, ¿se puede transformar en otra comida?, ¿alguien lo querría?
 - Hacer compost con los restos.
 

@@ -150,7 +150,7 @@ rama_rovers:
 Cinco grupos reciben una situación sobre hogares sin agua (sin agua potable para beber y cocinar, sin agua para lavarse, sin lluvia suficiente, con el agua a kilómetros, con el río contaminado) y buscan, justificándolas, sus consecuencias positivas y negativas. Ayudas: enfermedades, infecciones, limpieza, producción agrícola y ganadera, horas de escuela perdidas.
 
 ## Desarrollo
-1. Dividí la clase en cinco grupos. Si trabajás con los más chicos, proyectá antes un video sobre el agua. Escribí el cuadro «¿Qué nos pasaría si…?» en la pizarra y aclará los conceptos que no se entiendan.
+1. Dividí la clase en cinco grupos. Si trabajás con los más chicos, proyectá antes un video sobre el agua. Escribí el cuadro "¿Qué nos pasaría si…?" en la pizarra y aclará los conceptos que no se entiendan.
 2. Cada grupo busca consecuencias, buenas y malas, de las situaciones, y siempre las justifica. Las ayudas para pensar son: enfermedades, infecciones, limpieza y desinfección, producción agrícola y ganadera y pérdida de horas de escuela.
 3. Para la puesta en común, cada grupo visibiliza una de las situaciones y explica las consecuencias que planteó. Si otro grupo tiene otras, las agrega.
 4. Reflexionen: ¿fue fácil sacar las conexiones? ¿Qué llamó más la atención? ¿Eran conscientes de las relaciones de causa y efecto del agua y de su importancia en nuestras vidas?
@@ -205,6 +205,6 @@ Como ayudas a la reflexión en la búsqueda de las consecuencias,
 tenemos estos elementos.  
 A. Enfermedades B. Infecciones C. Limpieza y desinfección D. Producción agrícola y ganadera E. Pérdida de horas de escuela
 ---
-**Fuente:** *Agua, ¿derecho universal?*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Agua, ¿derecho universal?*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

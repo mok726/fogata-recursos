@@ -4,14 +4,14 @@ duration: "1 reunión"
 duration_detail: "Una reunión de Comunidad y algunas reuniones de equipo durante la semana previa a la campaña."
 layout: "layouts/activity.njk"
 permalink: "/activities/un-dia-de-elecciones/"
-description: "Para elegir las actividades del próximo ciclo de programa, la Comunidad simula una elección parlamentaria: los equipos presentan actividades «candidatas», hacen campaña, un tribunal electoral organiza la votación secreta y proclama a las ganadoras."
+description: "Para elegir las actividades del próximo ciclo de programa, la Comunidad simula una elección parlamentaria: los equipos presentan actividades \"candidatas\", hacen campaña, un tribunal electoral organiza la votación secreta y proclama a las ganadoras."
 summary: "Elegir el programa de la Comunidad con campaña, urnas y tribunal electoral."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Un día de elecciones», área Sociabilidad, p. 93. Idea original: Germán Rocha (Bolivia), Carlos Hernández (Perú) y Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Un día de elecciones\", área Sociabilidad, p. 93. Idea original: Germán Rocha (Bolivia), Carlos Hernández (Perú) y Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "campana"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -125,7 +125,7 @@ rama_rovers:
 # Un Día de Elecciones
 
 ## Resumen
-Simulando una elección de legisladores o de un gobierno local, los equipos eligen las actividades del próximo ciclo de programa: presentan «candidatas» (las actividades propuestas), hacen campaña y votan. Termina cuando el Tribunal Electoral proclama a las ganadoras. Sirve también para votar otros temas, y con pocos cambios se puede usar en otras ramas.
+Simulando una elección de legisladores o de un gobierno local, los equipos eligen las actividades del próximo ciclo de programa: presentan "candidatas" (las actividades propuestas), hacen campaña y votan. Termina cuando el Tribunal Electoral proclama a las ganadoras. Sirve también para votar otros temas, y con pocos cambios se puede usar en otras ramas.
 
 ## Objetivos
 - Elegir las actividades del próximo ciclo de programa.
@@ -138,9 +138,9 @@ Simulando una elección de legisladores o de un gobierno local, los equipos elig
 - Prepará fichas y libros de actividades en la línea de los énfasis del ciclo.
 
 ## Desarrollo
-1. **Preparando las elecciones.** Explicá que las actividades propuestas serán «candidatas» a una banca. Presentá los énfasis del ciclo y entregá a cada equipo materiales para armar sus propuestas.
+1. **Preparando las elecciones.** Explicá que las actividades propuestas serán "candidatas" a una banca. Presentá los énfasis del ciclo y entregá a cada equipo materiales para armar sus propuestas.
 2. Se forma el **Tribunal Electoral**, con un representante por equipo: fija el período de campaña, convoca, define el día de votación, establece las reglas y las hace cumplir, prepara votos y urnas, organiza la elección, cuenta y proclama.
-3. Durante la semana, cada equipo, convertido en «comité de campaña», prepara sus actividades y su campaña, con el acompañamiento de los dirigentes para que respondan a los intereses de la Comunidad y a los énfasis.
+3. Durante la semana, cada equipo, convertido en "comité de campaña", prepara sus actividades y su campaña, con el acompañamiento de los dirigentes para que respondan a los intereses de la Comunidad y a los énfasis.
 4. **¡Empieza la campaña!** Cada comité inscribe sus candidatas y el tribunal abre la campaña. Afiches, cartas, actos y todo lo que se les ocurra, dentro de las reglas acordadas, que quedan a la vista de todos. Mientras, el tribunal arma el lugar de votación. Al cierre, se retira la propaganda.
 5. **La elección.** Cada elector recibe una papeleta marcada con el símbolo de su equipo y vota en secreto hasta un máximo de actividades (un poco más que las que entran en el ciclo), de una lista a la vista. Son nulos los votos con más preferencias que el máximo y los que votan actividades del propio equipo: así se aprende a valorar las propuestas de otros.
 6. El tribunal abre las urnas delante de todos, cuenta y proclama a las electas.
@@ -153,11 +153,11 @@ Las actividades elegidas se ordenan en el calendario del ciclo y la Comunidad lo
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Un día de elecciones». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Un día de elecciones". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Un día de elecciones» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Un día de elecciones" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **UN DÍA DE ELECCIONES**
 

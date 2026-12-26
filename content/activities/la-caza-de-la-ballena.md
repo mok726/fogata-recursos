@@ -4,7 +4,7 @@ title: "Una Caza de Ballenas"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-caza-de-la-ballena/"
-description: "Juego náutico de Baden-Powell: dos botes salen a «arponear» un tronco-ballena y llevarlo a su puerto, en una cinchada sobre el agua."
+description: "Juego náutico de Baden-Powell: dos botes salen a \"arponear\" un tronco-ballena y llevarlo a su puerto, en una cinchada sobre el agua."
 summary: "Dos botes compiten por arponear un tronco y remolcarlo a su puerto."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -31,7 +31,7 @@ age_group:
 materials:
   - Dos botes a remo
   - Un tronco grande con forma de ballena
-  - Dos «arpones» (bichero o gancho con soga)
+  - "Dos \"arpones\" (bichero o gancho con soga)"
   - Chalecos salvavidas para todos
 tools: []
 responsible:
@@ -146,7 +146,7 @@ rama_rovers:
 # Una Caza de Ballenas
 
 ## Resumen
-Un juego de remo en el que dos botes compiten por llevar una «ballena» (un tronco) a su propio puerto. Sirve, sobre todo, para mostrar el valor de la disciplina en un equipo.
+Un juego de remo en el que dos botes compiten por llevar una "ballena" (un tronco) a su propio puerto. Sirve, sobre todo, para mostrar el valor de la disciplina en un equipo.
 
 ## Desarrollo
 1. **La ballena:** es un tronco grande, al que se le da una forma tosca de cabeza y de cola para que parezca una ballena.
@@ -154,13 +154,13 @@ Un juego de remo en el que dos botes compiten por llevar una «ballena» (un tro
 3. **Los puertos:** cada bote tiene su puerto, un punto fijo de la orilla. Los dos puertos están a un kilómetro y medio, más o menos, uno del otro.
 4. El árbitro lleva la ballena y la suelta en el agua a mitad de camino entre los dos puertos.
 5. A una señal, los dos botes salen remando a toda velocidad hacia la ballena.
-6. El arponero que primero llega a la distancia justa le engancha el «arpón» (un gancho atado a una soga), y el bote da la vuelta enseguida y empieza a remolcar la ballena hacia su puerto.
+6. El arponero que primero llega a la distancia justa le engancha el "arpón" (un gancho atado a una soga), y el bote da la vuelta enseguida y empieza a remolcar la ballena hacia su puerto.
 7. El otro bote lo persigue. Cuando lo alcanza, su arponero también engancha la ballena, el bote da la vuelta y trata de remolcarla hacia su propio puerto.
 8. Así los dos botes quedan haciendo una cinchada en el agua.
 
 **Cómo se gana:** gana el bote que logra llevar la ballena a su puerto; a veces el mejor bote termina arrastrando también al bote rival.
 
-**Consejo del original:** la disciplina, el silencio total y la atención a las órdenes del capitán son lo que más ayuda a ganar. B-P aclara que el juego se parece a uno que describe Ernest Thompson Seton en su libro sobre los «Indios del Bosque» (*The Birchbark Roll of the Woodcraft Indians*).
+**Consejo del original:** la disciplina, el silencio total y la atención a las órdenes del capitán son lo que más ayuda a ganar. B-P aclara que el juego se parece a uno que describe Ernest Thompson Seton en su libro sobre los "Indios del Bosque" (*The Birchbark Roll of the Woodcraft Indians*).
 
 ## Cierre
 - ¿Cómo se coordinaron los remos? ¿Qué pasó cuando todos hablaban a la vez?

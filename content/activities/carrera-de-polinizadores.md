@@ -4,7 +4,7 @@ title: "Carrera de Polinizadores"
 duration: "30-45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/carrera-de-polinizadores/"
-description: "Juego en movimiento: cada participante es un polinizador distinto y tiene que llevar el «polen» (pelotitas) por una pista de obstáculos hasta la flor de su equipo, usando solo la parte del cuerpo que le toca."
+description: "Juego en movimiento: cada participante es un polinizador distinto y tiene que llevar el \"polen\" (pelotitas) por una pista de obstáculos hasta la flor de su equipo, usando solo la parte del cuerpo que le toca."
 summary: "Ser colibrí, abeja o murciélago y llevar el polen a la flor."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - Pelotitas de ping-pong o pelotitas plásticas livianas (muchas, de un color por equipo si es posible)
-  - Una canasta, balde o caja por equipo (la «flor»)
+  - "Una canasta, balde o caja por equipo (la \"flor\")"
   - Tarjetas con el nombre o el dibujo de cada polinizador
   - Una cuchara plástica por persona que haga de colibrí
   - Cinta de embalar ancha
@@ -136,7 +136,7 @@ rama_rovers: []
 # Carrera de Polinizadores
 
 ## Resumen
-Es la versión de cuerpo entero de [Sé un Polinizador](/activities/se-un-polinizador/). Surgió porque necesitábamos una actividad en movimiento. Cada participante recibe una tarjeta con un polinizador y lo tiene que actuar. Recorre una pista de obstáculos, junta el «polen» (pelotitas de ping-pong) y lo lleva a la flor de su equipo. Hay una trampa: cada polinizador solo puede llevar el polen de una forma, como pasa en la naturaleza. Gana el equipo que junta más polen.
+Es la versión de cuerpo entero de [Sé un Polinizador](/activities/se-un-polinizador/). Surgió porque necesitábamos una actividad en movimiento. Cada participante recibe una tarjeta con un polinizador y lo tiene que actuar. Recorre una pista de obstáculos, junta el "polen" (pelotitas de ping-pong) y lo lleva a la flor de su equipo. Hay una trampa: cada polinizador solo puede llevar el polen de una forma, como pasa en la naturaleza. Gana el equipo que junta más polen.
 
 ## Objetivos
 - Conocer distintos tipos de polinizadores, no solo las abejas.
@@ -176,4 +176,4 @@ Para hacerlo más difícil (y más divertido en días de calor), uno o dos adult
 
 > **Nota de seguridad:** el colibrí camina rápido, pero no corre con la cuchara en la boca; usen cucharas plásticas, una por persona, y no se comparten. La cinta se pega sobre la ropa, no sobre la piel. Los obstáculos tienen que ser bajos y estables. Con la variante de agua, el piso se pone resbaloso: hacela al aire libre, sobre pasto.
 
-> **Nota para el educador:** las tarjetas pueden tener un dibujo y un dato del polinizador (por ejemplo, «los murciélagos polinizan el cardón y el agave»). Así, el cierre sirve para presentar los polinizadores de tu región.
+> **Nota para el educador:** las tarjetas pueden tener un dibujo y un dato del polinizador (por ejemplo, "los murciélagos polinizan el cardón y el agave"). Así, el cierre sirve para presentar los polinizadores de tu región.

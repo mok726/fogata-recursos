@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -153,7 +153,7 @@ Con varios talleres, los lobatos aprenden a darle otros usos a cosas que creían
 Empezá explicando que un **residuo** es cualquier cosa que dejamos de usar y tiramos porque ya no le damos valor. Antes de tirar algo, muchas veces se le puede encontrar otro uso. Después, los talleres:
 
 1. **Móvil de CD.** Un dirigente les hace un agujero a los CD con un punzón o un clavo caliente. Con lapiceras gastadas o cartón se arma la estructura y se cuelgan los CD con hilo o lana. Se pueden pintar o convertir en caras con lana, botones y recortes.
-2. **Jardín de tulipanes.** Cada hueco de un maple de huevos es un tulipán: se recorta y se pinta. El tallo es papel de diario bien enrollado. La maceta, una caja, una lata o un frasco decorado, con «tierra» de papel picado.
+2. **Jardín de tulipanes.** Cada hueco de un maple de huevos es un tulipán: se recorta y se pinta. El tallo es papel de diario bien enrollado. La maceta, una caja, una lata o un frasco decorado, con "tierra" de papel picado.
 3. **Lapicero.** Un frasco de vidrio decorado con témperas o fibras indelebles sirve para lápices, clips o monedas. Hay que dejarlo secar unas horas.
 4. **Títeres.** Con medias y guantes viejos, más cartulina, botones, telas y lana, inventan el personaje que quieran: un lobo con orejas de cartulina, ojos de botón y lengua de tela.
 

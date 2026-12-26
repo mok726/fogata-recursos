@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Digital detectives» (The Scout Association)"
+  - title: "Idea de base: \"Digital detectives\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/digital-detectives/"
 
 # ========== LICENCIA ==========
@@ -145,12 +145,12 @@ Cada equipo recibe el perfil de redes sociales de una persona inventada, con fot
 - Pensar antes de publicar.
 
 ## Preparación
-Armá dos o tres perfiles inventados, con nombre, foto de perfil y unas ocho publicaciones. Escondé datos en los detalles. Ejemplo, «Lucía, 13 años»:
+Armá dos o tres perfiles inventados, con nombre, foto de perfil y unas ocho publicaciones. Escondé datos en los detalles. Ejemplo, "Lucía, 13 años":
 - Foto con el uniforme de la escuela y el escudo bien visible.
-- «¡Feliz cumple a mí! 13 💜» con la fecha.
+- "¡Feliz cumple a mí! 13 💜" con la fecha.
 - Foto en la puerta de su casa, se ve el número.
-- «Nos vamos dos semanas a la costa, ¡la casa queda sola!».
-- Foto con el perro: «Toby, mi mejor amigo» (¿será su contraseña?).
+- "Nos vamos dos semanas a la costa, ¡la casa queda sola!".
+- Foto con el perro: "Toby, mi mejor amigo" (¿será su contraseña?).
 - Check-in en el club todos los martes a las 18.
 
 ## Desarrollo

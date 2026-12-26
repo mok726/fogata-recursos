@@ -11,7 +11,7 @@ summary: "Pulir el propio CV: formato prolijo, sin errores y con verbos que mues
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 11 — Saber Presentarse: Elaboración de un Currículo/CV, Parte 2»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 11 — Saber Presentarse: Elaboración de un Currículo/CV, Parte 2\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -143,7 +143,7 @@ image_prompt: "Two teenagers sitting side by side at a table in a community hall
 # Saber Presentarse: Armar tu CV (Parte 2)
 
 ## Resumen
-Con tanta gente buscando trabajo, el CV tiene que destacarse. El grupo arranca con una carrera de armar palabras con letras mezcladas, corrige de a dos un CV lleno de errores, aprende a contar su experiencia con **verbos de acción** («brindé atención al público» en lugar de «ayudé a los clientes»), pasa en limpio su propio CV y lo revisa con un compañero con una lista de control.
+Con tanta gente buscando trabajo, el CV tiene que destacarse. El grupo arranca con una carrera de armar palabras con letras mezcladas, corrige de a dos un CV lleno de errores, aprende a contar su experiencia con **verbos de acción** ("brindé atención al público" en lugar de "ayudé a los clientes"), pasa en limpio su propio CV y lo revisa con un compañero con una lista de control.
 
 ## Objetivos
 - Entregar para su revisión un CV que destaque sus destrezas y habilidades.
@@ -156,21 +156,21 @@ Con tanta gente buscando trabajo, el CV tiene que destacarse. El grupo arranca c
 
 ## Desarrollo
 **Motivación: armá la palabra (20 minutos)**
-1. En equipos de seis o más, cada equipo recibe un juego de letras mezcladas que forman una palabra. Cuando digas «¡ya!», cada integrante agarra una tarjeta y entre todos tienen que descubrir la palabra y ordenarse para deletrearla bien. El primer equipo que la arma gana un punto; después pasan a la siguiente palabra.
+1. En equipos de seis o más, cada equipo recibe un juego de letras mezcladas que forman una palabra. Cuando digas "¡ya!", cada integrante agarra una tarjeta y entre todos tienen que descubrir la palabra y ordenarse para deletrearla bien. El primer equipo que la arma gana un punto; después pasan a la siguiente palabra.
 2. Jueguen varias rondas y, si decidiste, dá el premio.
-3. «¿Qué tiene que ver este juego con la empleabilidad?» (todas las palabras son del curso; es importante escribirlas bien en un CV).
+3. "¿Qué tiene que ver este juego con la empleabilidad?" (todas las palabras son del curso; es importante escribirlas bien en un CV).
 
 **Información (45 minutos)**
 
 *A. El CV perfecto (35 minutos)*
 1. Así como en el juego, para un buen CV hay que usar las palabras adecuadas y escribirlas bien. Hoy van a pulir el CV cuidando el lenguaje y que no tenga errores de ortografía, redacción ni puntuación.
-2. Leé el aviso de trabajo: «¿Cuánta gente creen que se va a postular? Levanten la mano si creen que 10. ¿Y más de 25?».
-3. «Con tanta gente buscando trabajo, hay que destacarse. ¿Cómo?» (mucha experiencia, buenos certificados, un CV escrito en computadora y prolijo, experiencias interesantes). Concluí: hay que presentarse lo mejor posible en persona (con el lenguaje corporal y la ropa adecuados) y en papel, con el CV.
+2. Leé el aviso de trabajo: "¿Cuánta gente creen que se va a postular? Levanten la mano si creen que 10. ¿Y más de 25?".
+3. "Con tanta gente buscando trabajo, hay que destacarse. ¿Cómo?" (mucha experiencia, buenos certificados, un CV escrito en computadora y prolijo, experiencias interesantes). Concluí: hay que presentarse lo mejor posible en persona (con el lenguaje corporal y la ropa adecuados) y en papel, con el CV.
 4. De a dos, durante 10 minutos, leen el CV con errores y marcan todo lo que se puede mejorar: información incompleta, puntuación, cómo está distribuido en la página. Anotan directamente sobre el CV.
-5. En plenario, repasen los errores (ver Notas para el educador). Después hablen del contenido: «¿Qué mejoraría la sección de educación? ¿Y la de experiencia? ¿Qué les parecen las palabras que eligió para describir su experiencia? ¿Conviene poner intereses personales? ¿Pueden diferenciarte para bien?».
+5. En plenario, repasen los errores (ver Notas para el educador). Después hablen del contenido: "¿Qué mejoraría la sección de educación? ¿Y la de experiencia? ¿Qué les parecen las palabras que eligió para describir su experiencia? ¿Conviene poner intereses personales? ¿Pueden diferenciarte para bien?".
 
 *B. Verbos de acción (10 minutos)*
-1. Algunas palabras son más fuertes que otras. En el ejemplo dice «ayudé a los clientes» e «hice inventario». ¿Cómo se puede decir lo mismo de forma más convincente? (brindé atención al público, resolví consultas de clientes; organicé y controlé el inventario).
+1. Algunas palabras son más fuertes que otras. En el ejemplo dice "ayudé a los clientes" e "hice inventario". ¿Cómo se puede decir lo mismo de forma más convincente? (brindé atención al público, resolví consultas de clientes; organicé y controlé el inventario).
 2. Repartí la lista de verbos de acción para que la repasen.
 
 **Práctica: escribí tu CV (20 minutos)**
@@ -180,7 +180,7 @@ Con tanta gente buscando trabajo, el CV tiene que destacarse. El grupo arranca c
 **Aplicación: revisión entre compañeros (30 minutos)**
 1. Una vez terminado, conviene que lo revise alguien de confianza: ve errores que uno no ve y puede sugerir mejores palabras para contar la experiencia.
 2. Repartí la lista de control. De a dos, intercambian los CV y cada uno revisa el del otro durante 10 minutos con la lista. Después se los devuelven y cada uno dedica unos cinco minutos a comentar las sugerencias que recibió.
-3. En plenario: «¿Qué les pareció lo más efectivo o interesante del CV de su compañero? ¿Qué verbos de acción usaron? ¿Qué sugerencia les sirvió más? ¿Qué tan seguros se sienten con su CV? Si hoy apareciera el trabajo perfecto, ¿lo podrían entregar?».
+3. En plenario: "¿Qué les pareció lo más efectivo o interesante del CV de su compañero? ¿Qué verbos de acción usaron? ¿Qué sugerencia les sirvió más? ¿Qué tan seguros se sienten con su CV? Si hoy apareciera el trabajo perfecto, ¿lo podrían entregar?".
 4. Sugerí que lo pasen en computadora si pueden. Recogé los CV (o los Planes de acción) para revisarlos antes de la próxima sesión: devolvelos con lo que más te gustó y sugerencias para mejorar el contenido y la presentación.
 
 ## Cierre
@@ -189,12 +189,12 @@ Resumí la sesión, pedí que anoten unas líneas en su Plan de acción, present
 ## Notas para el educador
 - **Palabras para armar:** CV, META, VISIÓN, ACCIÓN, INGENIO (podés sumar otras del curso: PUENTE, DESTREZA, ENTREVISTA).
 - **CV con errores (del original, adaptado):** *Davis Wright*, calle y ciudad en una misma línea mal separada; mail: smartguy@hotmail.com. *Educación:* licenciado, Universidad de las Indias Occidentales. diploma, Escuela Secundaria Río Bueno. Junio 2007 Junio 2007. *EXPERIENCIA* Vendedor. Quick Market. • Ayudé a los clientes. Hice inventario. Cadete, Quick Market. Abril-enero de 2006. • Entregué comida a la gente del barrio. También atendí el teléfono cuando llamaba la gente. *DESTREZAS ESPECIALES* Danza folclórica, programación de computadoras.
-- **Errores para encontrar:** el encabezado tiene formato inconsistente (los datos de contacto deberían ir todos alineados a la izquierda o centrados) y la dirección está mal puntuada; el mail no es serio (conviene abrir uno con el propio nombre) y falta el teléfono; en la licenciatura falta qué estudió, la fecha y los premios, y la mayúscula; «diploma» va con mayúscula y tiene otro formato que el resto; la fecha está repetida; los títulos de sección no tienen el mismo formato (unos en negrita y subrayados, otros en mayúsculas); en los trabajos faltan el lugar y las fechas (y «abril-enero» no se entiende); no hay verbos de acción y cada trabajo está descripto con un formato distinto; ¿la danza folclórica viene al caso para el puesto? (depende del lugar y del trabajo, y es opinable).
+- **Errores para encontrar:** el encabezado tiene formato inconsistente (los datos de contacto deberían ir todos alineados a la izquierda o centrados) y la dirección está mal puntuada; el mail no es serio (conviene abrir uno con el propio nombre) y falta el teléfono; en la licenciatura falta qué estudió, la fecha y los premios, y la mayúscula; "diploma" va con mayúscula y tiene otro formato que el resto; la fecha está repetida; los títulos de sección no tienen el mismo formato (unos en negrita y subrayados, otros en mayúsculas); en los trabajos faltan el lugar y las fechas (y "abril-enero" no se entiende); no hay verbos de acción y cada trabajo está descripto con un formato distinto; ¿la danza folclórica viene al caso para el puesto? (depende del lugar y del trabajo, y es opinable).
 - **Verbos de acción:** *comunicación:* aconsejar, asistir, capacitar, desarrollar, explicar, persuadir, difundir, convocar, hablar en público, traducir, redactar. *Finanzas y oficina:* analizar, saldar, presupuestar, calcular, catalogar, cobrar, recopilar, controlar, inspeccionar. *Creatividad:* actuar, crear, diseñar, desarrollar, dirigir, fundar, ilustrar, inventar. *Organización:* analizar, coordinar, demostrar, mejorar, aumentar, organizar, planificar, producir, representar, supervisar.
 - **Lista de control del CV (sí / no / qué cambiar):** ¿Cómo se ve? ¿Tiene un formato claro y fácil de leer? ¿Están bien escritas todas las palabras? (marcá las que no). ¿La puntuación es correcta? (marcá los errores). ¿Falta información? ¿Cuál? ¿Usa verbos de acción? ¿Qué otros recomendarías? ¿Está listo para mostrárselo a un empleador? ¿Qué consejo le darías?
-- Si querés un ejercicio complementario, «Los Secretos del CV» (/activities/los-secretos-del-cv/) trae otro CV con errores y uno bien hecho.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- Si querés un ejercicio complementario, "Los Secretos del CV" (/activities/los-secretos-del-cv/) trae otro CV con errores y uno bien hecho.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

@@ -3,12 +3,12 @@ title: "¿Cool o No Cool?"
 duration: "45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/cool-o-no-cool/"
-description: "Situaciones reales y en redes sociales (contar la orientación sexual de alguien en pleno consejo, mostrar fotos de un ex, publicar fotos de la reunión) y cada uno se para en la zona «cool», «no cool» o «prefiero no opinar» y defiende su postura."
+description: "Situaciones reales y en redes sociales (contar la orientación sexual de alguien en pleno consejo, mostrar fotos de un ex, publicar fotos de la reunión) y cada uno se para en la zona \"cool\", \"no cool\" o \"prefiero no opinar\" y defiende su postura."
 summary: "Debate en movimiento: ¿es cool o no?"
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Cool ou pas cool ?» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Cool ou pas cool ?\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/cool-o-no-cool.jpg"
@@ -49,7 +49,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1233-cool_ou_pas_cool_"
-    caption: "Ficha original: «Cool ou pas cool ?» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Cool ou pas cool ?\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -58,7 +58,7 @@ link:
     caption: "Dossier pedagógico sobre ciberacoso (Child Focus, en francés)"
     icon: "pdf"
   - url: "https://www.et-toi.be/les-thematiques/reseaux-sociaux/"
-    caption: "«Réseaux sociaux» (et-toi.be, en francés)"
+    caption: "\"Réseaux sociaux\" (et-toi.be, en francés)"
     icon: "link"
 files: []
 references:
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes el dossier sobre ciberacoso de Child Focus, el sitio et-toi.be y el Crips Île-de-France."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes el dossier sobre ciberacoso de Child Focus, el sitio et-toi.be y el Crips Île-de-France."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -120,7 +120,7 @@ rama_rovers:
 # ¿Cool o No Cool?
 
 ## Resumen
-Los protagonistas opinan sobre distintas situaciones diciendo «cool», «no cool» o «prefiero no opinar», y defienden su postura. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar contra el acoso».
+Los protagonistas opinan sobre distintas situaciones diciendo "cool", "no cool" o "prefiero no opinar", y defienden su postura. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar contra el acoso".
 
 ## Objetivos
 - Entender la diferencia entre una broma y el acoso.
@@ -134,7 +134,7 @@ Los protagonistas opinan sobre distintas situaciones diciendo «cool», «no coo
 
 El dirigente lleva el debate pidiendo que cada uno argumente su respuesta. Durante el debate, se puede cambiar de zona o de tarjeta si cambia la opinión.
 
-### Situaciones «en la vida real»
+### Situaciones "en la vida real"
 - Ara contó en pleno consejo que Bengali es lesbiana. (Vida privada y protección de datos personales)
 - Todos se rieron mucho cuando Zorrito imitó a Sahi explicando el juego de pistas. (Sensibilidad e intención)
 - Una noche, en el fogón, Kinkajú mostró fotos de su ex a todos los que estaban. (Intención)
@@ -155,16 +155,16 @@ Retomá las situaciones donde hubo más diferencias y dejá claro lo que marca l
 Esta actividad puede hacer aparecer situaciones dolorosas, hasta traumáticas, para algunos chicos. Si pasa, escuchalos con calma y, si hace falta, derivalos a profesionales que puedan acompañarlos. En el original, la línea gratuita belga 103 (Écoute enfants/ados); en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Puntos de referencia:** antes de la actividad, cada dirigente tiene que (re)leer las pautas de su organización scout nacional sobre vida privada, derecho a la propia imagen, ciberacoso y protección de datos. Los dirigentes tienen que reaccionar si los chicos consideran aceptable una situación que viola la ley o la intimidad de alguien. Entre paréntesis se indica el tema de cada situación, para ayudarte a reaccionar.
-- **Nombres:** en los scouts belgas se usan «totems» (nombres de animales); por eso los personajes se llaman así.
+- **Nombres:** en los scouts belgas se usan "totems" (nombres de animales); por eso los personajes se llaman así.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «Cool ou pas cool ?»
+### Éclaireurs et Pionniers: "Cool ou pas cool ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1233-cool_ou_pas_cool_>
 
@@ -203,7 +203,7 @@ Objectifs
 
 Activité
 
-Les scouts sont invités à donner leur avis sur différentes situations proposées en affirmant : « Cool», « Pas cool» ou « Je préfère ne pas me positionner. ».
+Les scouts sont invités à donner leur avis sur différentes situations proposées en affirmant : "Cool", "Pas cool" ou "Je préfère ne pas me positionner.".
 
 - Idéalement, l’activité se déroule dans un espace assez grand où l’animateur prédéfinit et identifie trois zones dans l’espace (correspondant aux trois réponses proposées). Il demandera alors aux scouts de se déplacer vers la zone de son choix.
 - L’activité peut également se dérouler sous forme de tables de discussion, où chaque scout brandirait une carte verte, rouge ou blanche selon qu’il trouverait ça cool, pas cool ou qu’il préférerait ne pas se positionner par rapport à la situation évoquée.
@@ -214,7 +214,7 @@ Point d’attention
 
 Avant l’activité, chaque animateur (re)lit l’annexe “Points de repère” pour s’imprégner de son contenu (tu trouves le lien dans le contexte donné ci-dessus). En effet, le staff doit réagir si les scouts considèrent comme “Cool” une situation qui transgresse la loi en portant atteinte à la vie privée par exemple. Pour t’aider à réagir, nous avons identifié la thématique visée dans les parenthèses.
 
-Situations « dans la vraie vie »
+Situations "dans la vraie vie"
 
 - Ara a annoncé en plein conseil que Bengali est homosexuelle. (Respect de la vie privée et Protection des données personnelles)
 - Tout le monde a bien rigolé quand Renardeau a imité Sahi expliquant le jeu de piste qu’on allait faire. (Sensibilité et Intention)

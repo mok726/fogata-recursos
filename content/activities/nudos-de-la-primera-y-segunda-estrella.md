@@ -163,7 +163,7 @@ Un texto de B-P para los lobatos que explica por qué hay que saber hacer bien l
 2. Cuando alguien ya se cree un experto, que pruebe hacerlos a oscuras o con los ojos vendados. Seguramente descubre que no es tan bueno como creía. Y no siempre hay luz cuando hace falta un nudo: a la noche se puede caer una carpa, se puede soltar un caballo o puede hacer falta achicar la vela de un barco.
 3. Es difícil aprender un nudo leyendo un libro si nunca hiciste uno, así que lo mejor es pedirle a Akela (el dirigente de la manada) o al seisenero que lo muestre.
 
-**Primera Estrella:** dos nudos muy útiles. Según los epígrafes de los dibujos del original, son el **nudo llano**, para atar paquetes y vendas, y la **vuelta de escota**, para unir dos cuerdas o para atar una cuerda a una gaza. También aparece el **nudo simple**, que sirve para hacer una gaza grande, pero B-P avisa que es un «nudo de torpe»: muy fácil de hacer y muy difícil de desatar.
+**Primera Estrella:** dos nudos muy útiles. Según los epígrafes de los dibujos del original, son el **nudo llano**, para atar paquetes y vendas, y la **vuelta de escota**, para unir dos cuerdas o para atar una cuerda a una gaza. También aparece el **nudo simple**, que sirve para hacer una gaza grande, pero B-P avisa que es un "nudo de torpe": muy fácil de hacer y muy difícil de desatar.
 
 **Segunda Estrella:** dos nudos más, que no son difíciles pero conviene que te los muestren: el **ballestrinque** y el **as de guía**.
 

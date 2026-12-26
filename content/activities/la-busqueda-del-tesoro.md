@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -31,7 +31,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Un «tesoro» (algo para compartir)
+  - "Un \"tesoro\" (algo para compartir)"
   - Tarjetas de pistas
   - Cintas o lanas de colores
   - Brújulas
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/29558"
   image: ""
-  note: "«Boy Scouts Handbook» se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Boy Scouts Handbook\" se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -161,17 +161,17 @@ Un juego de observación y rastreo en el que hay que llegar a un tesoro escondid
 ## Desarrollo
 **1. Pistas escritas en cadena.**
 1. Se esconde el tesoro. Los scouts saben qué es lo que buscan.
-2. Se les da la primera pista, y cada pista lleva a la siguiente. Por ejemplo: en un poste de tranquera dice «Andá al oeste y revisá la tercera tranquera del lado norte del arroyo»; en esa tranquera hay una señal scout que apunta a un cartel donde dice «Seguí rumbo sur-sudeste hasta el poste de luz número 28», y así.
+2. Se les da la primera pista, y cada pista lleva a la siguiente. Por ejemplo: en un poste de tranquera dice "Andá al oeste y revisá la tercera tranquera del lado norte del arroyo"; en esa tranquera hay una señal scout que apunta a un cartel donde dice "Seguí rumbo sur-sudeste hasta el poste de luz número 28", y así.
 3. Las pistas tienen que estar escritas de modo que haga falta pensar un poco para entenderlas, y los puntos tienen que estar lejos unos de otros, que no se vea uno desde el otro.
 4. Se puede jugar como competencia entre patrullas, haciéndolas salir cada diez minutos. Para que las de atrás no sigan simplemente a la primera, en alguna pista se puede dejar una orden distinta para cada patrulla.
 
 **2. Rastro de maderitas de colores.**
 1. Se atan trocitos de madera pintada a tranqueras, cercos, ramas, etc., cada 3 metros más o menos, marcando un camino.
 2. Donde se terminan las marcas, los jugadores ya saben que el tesoro está escondido a no más de tantos metros de ahí.
-3. Para que no sea solo «seguir al que va adelante», se pueden hacer varios rastros que lleguen al mismo punto, y también rastros falsos que dan la vuelta y vuelven al principio.
+3. Para que no sea solo "seguir al que va adelante", se pueden hacer varios rastros que lleguen al mismo punto, y también rastros falsos que dan la vuelta y vuelven al principio.
 
 **3. Descripción del camino.**
-1. A cada jugador o patrulla se le da por escrito la descripción de un camino, y cada uno puede ser un poco distinto. Por ejemplo: «Andá al árbol más alto de tal campo, de ahí caminá cien metros al norte y después andá derecho hacia la torre de la iglesia, que te va a quedar a la izquierda».
+1. A cada jugador o patrulla se le da por escrito la descripción de un camino, y cada uno puede ser un poco distinto. Por ejemplo: "Andá al árbol más alto de tal campo, de ahí caminá cien metros al norte y después andá derecho hacia la torre de la iglesia, que te va a quedar a la izquierda".
 2. La descripción tiene que obligar a pasar por cada punto en orden, para que nadie corte camino.
 3. Todos los caminos tienen que ser igual de largos y terminar en el mismo lugar, donde está el tesoro.
 4. El primero que llega no tiene que dejar que los demás se den cuenta de que ese es el lugar: tiene que buscar el tesoro de la forma más disimulada posible.

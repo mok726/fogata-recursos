@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación del «Manual básico de Orientación» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación del \"Manual básico de Orientación\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -155,7 +155,7 @@ rama_rovers:
 El plano Dufour no es un método de orientación, sino una forma muy simple de seguir una ruta preparada de antemano. Es una línea recta, que se lee de abajo hacia arriba, con los cruces del camino como ramas a los costados y signos para las referencias del terreno: casas, árboles, ríos, puentes. Lo inventó el general suizo Guillaume-Henri Dufour para guiar a sus soldados, y es una técnica clásica de raid y de hike.
 
 ## Preparación
-1. El equipo de dirigentes recorre la ruta y arma el plano Dufour (ver «Armar un Plano Dufour»).
+1. El equipo de dirigentes recorre la ruta y arma el plano Dufour (ver "Armar un Plano Dufour").
 2. Antes de salir, enseñen los signos convencionales:
    - **Carretera:** dos líneas paralelas gruesas.
    - **Camino de tierra o huella:** dos líneas paralelas más finas y más juntas.

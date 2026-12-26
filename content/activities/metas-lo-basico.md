@@ -6,13 +6,13 @@ duration_detail: "Motivación 15 min, información 30 min, práctica 30 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/metas-lo-basico/"
 description: "Los protagonistas sienten con una gomita la tensión entre su vida de hoy y lo que los hace felices, imaginan cómo serán en tres años y de adultos, dibujan su sueño y arman la línea de tiempo de su vida con sus altibajos."
-summary: "Primera sesión de la unidad de metas del Cuerpo de Paz: «Estirar la realidad» con una gomita, una visualización guiada del futuro, el afiche «Mi sueño» (intelectual, social, emocional, físico y espiritual; en tres años y de adulto), la línea de tiempo «Buenos momentos y desafíos» y «espalda con espalda, cara a cara»."
+summary: "Primera sesión de la unidad de metas del Cuerpo de Paz: \"Estirar la realidad\" con una gomita, una visualización guiada del futuro, el afiche \"Mi sueño\" (intelectual, social, emocional, físico y espiritual; en tres años y de adulto), la línea de tiempo \"Buenos momentos y desafíos\" y \"espalda con espalda, cara a cara\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 3, Session 1: Goal Setting, the Basics»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 3, Session 1: Goal Setting, the Basics\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -36,7 +36,7 @@ materials:
   - "Papel de papelógrafo para cada protagonista"
   - "Fibras o crayones"
   - "Revistas, pegamento o cinta para collage"
-  - "Papelógrafos: «Decidir» (de la sesión «Tomar Decisiones»), «Mi sueño» y «Ejemplo de línea de tiempo»"
+  - "Papelógrafos: \"Decidir\" (de la sesión \"Tomar Decisiones\"), \"Mi sueño\" y \"Ejemplo de línea de tiempo\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -148,7 +148,7 @@ image_prompt: "Teenagers sitting in a circle in a community hall stretching larg
 # Ponerse Metas: lo Básico
 
 ## Resumen
-Ponerse metas, planear y saber elegir son fortalezas internas del desarrollo. Los jóvenes que pueden describir o mostrar estas habilidades tienen más probabilidades de elegir conductas positivas y constructivas. En esta primera sesión de la unidad «Metas», los protagonistas descubren que la tensión entre cómo es su vida hoy y lo que los hace felices puede empujarlos hacia adelante, imaginan y dibujan su sueño para dentro de tres años y para cuando sean adultos, y miran los altibajos de su pasado para ver cómo influyen (sin decidir) su futuro.
+Ponerse metas, planear y saber elegir son fortalezas internas del desarrollo. Los jóvenes que pueden describir o mostrar estas habilidades tienen más probabilidades de elegir conductas positivas y constructivas. En esta primera sesión de la unidad "Metas", los protagonistas descubren que la tensión entre cómo es su vida hoy y lo que los hace felices puede empujarlos hacia adelante, imaginan y dibujan su sueño para dentro de tres años y para cuando sean adultos, y miran los altibajos de su pasado para ver cómo influyen (sin decidir) su futuro.
 
 ## Objetivos
 - Después de una visualización guiada, cada protagonista define su visión o sueño personal del futuro: cómo se ve en tres años y como adulto.
@@ -156,86 +156,86 @@ Ponerse metas, planear y saber elegir son fortalezas internas del desarrollo. Lo
 
 ## Preparación
 1. Conseguí una gomita elástica por protagonista, mejor grande (evitá las muy chicas). Si no hay, sirve elástico de costura. Si no alcanzan para todos, mostralo vos al frente con un elástico de pantalón deportivo, una banda elástica de gimnasia o una tira de cámara de bicicleta (los pulpos elásticos pueden ser peligrosos si se escapan de la mano).
-2. Prepará el papelógrafo «Mi sueño» con una figura de palitos y el de «Decidir» de [Tomar Decisiones](/activities/tomar-decisiones/) (cabeza, corazón, manos y esperanza).
+2. Prepará el papelógrafo "Mi sueño" con una figura de palitos y el de "Decidir" de [Tomar Decisiones](/activities/tomar-decisiones/) (cabeza, corazón, manos y esperanza).
 3. Armá tu propia línea de tiempo en un papelógrafo para mostrar cómo hacerla (ver el ejemplo abajo).
 
 ## Desarrollo
 ### 1. Motivación: Estirar la realidad (15 minutos)
 Los protagonistas relacionan su realidad de hoy con lo que esperan del futuro.
-1. En ronda, dale una gomita a cada uno. Mostrá con la tuya: «Pasen la gomita entre las manos y estírenla, una mano arriba de la otra. Quédense así un rato». A los 30 o 40 segundos: «Cuanto más tiempo mantienen una mano arriba de la otra, ¿qué notan?» (Se me cansan los brazos; me duelen las manos; la gomita está tirante).
-2. «Ahora estírenla lo más que puedan sin romperla y quédense así. ¿Qué sienten?» (Mucha tensión; la gomita me corta la piel). «Cuando sentimos esa tensión, dan ganas de aflojarla, ¿no? ¿Quieren juntar las manos? ¿Hacerlo más fácil?».
-3. «Estírenla una vez más, pero ahora imaginen que la mano de abajo es su vida hoy, y la de arriba, lo que los hace felices: estar con amigos, hacer deporte, leer un buen libro, hacer o construir algo que eligieron, tener novio o novia, lo que sea. Cuando suben la mano de la "felicidad" por encima de la de "hoy" y sienten la tensión, ¿qué pueden hacer para aflojarla?» (Subir la mano de «hoy»; bajar la de la «felicidad»).
+1. En ronda, dale una gomita a cada uno. Mostrá con la tuya: "Pasen la gomita entre las manos y estírenla, una mano arriba de la otra. Quédense así un rato". A los 30 o 40 segundos: "Cuanto más tiempo mantienen una mano arriba de la otra, ¿qué notan?" (Se me cansan los brazos; me duelen las manos; la gomita está tirante).
+2. "Ahora estírenla lo más que puedan sin romperla y quédense así. ¿Qué sienten?" (Mucha tensión; la gomita me corta la piel). "Cuando sentimos esa tensión, dan ganas de aflojarla, ¿no? ¿Quieren juntar las manos? ¿Hacerlo más fácil?".
+3. "Estírenla una vez más, pero ahora imaginen que la mano de abajo es su vida hoy, y la de arriba, lo que los hace felices: estar con amigos, hacer deporte, leer un buen libro, hacer o construir algo que eligieron, tener novio o novia, lo que sea. Cuando suben la mano de la 'felicidad' por encima de la de 'hoy' y sienten la tensión, ¿qué pueden hacer para aflojarla?" (Subir la mano de "hoy"; bajar la de la "felicidad").
 4. Conversen cómo se relaciona su vida de hoy con la que quisieran tener, y completá lo que no surja:
-   - Si una forma de aflojar es bajar la mano de la «felicidad», ¿qué podría representar? (Elegir otras cosas que nos hagan felices; tener menos cosas que nos hagan felices; ser felices menos seguido).
-   - Otra forma es subir la mano de «hoy». ¿Qué podría representar en la vida real? (Cambiar algo hoy para que la felicidad sea más posible mañana; saber qué te hace feliz puede inspirarte a cambiar cosas hoy).
+   - Si una forma de aflojar es bajar la mano de la "felicidad", ¿qué podría representar? (Elegir otras cosas que nos hagan felices; tener menos cosas que nos hagan felices; ser felices menos seguido).
+   - Otra forma es subir la mano de "hoy". ¿Qué podría representar en la vida real? (Cambiar algo hoy para que la felicidad sea más posible mañana; saber qué te hace feliz puede inspirarte a cambiar cosas hoy).
    - A veces las manos estaban más separadas y había más tensión. ¿Qué podría representar en la vida de una persona? (Muy poca tensión es como no tener interés, no preocuparse, que no te importe; demasiada es como frustrarse porque nunca vas a tener lo que querés; la tensión justa inspira y te mueve hacia la felicidad).
-5. Cerrá: «Para ser felices en el futuro tenemos que tener claro qué queremos, pero también cómo es nuestra vida hoy. Hoy vamos a hablar de la importancia de tener metas que guíen nuestro camino, y van a poder pensar en algunas propias».
+5. Cerrá: "Para ser felices en el futuro tenemos que tener claro qué queremos, pero también cómo es nuestra vida hoy. Hoy vamos a hablar de la importancia de tener metas que guíen nuestro camino, y van a poder pensar en algunas propias".
 
 ### 2. Información: ¿Cuál es tu sueño? (30 minutos)
 Los protagonistas identifican cosas que les gustaría tener en su vida de adultos.
-1. Tantea qué piensan sobre el futuro y cuánto creen que pueden influir en él: «¿Cuánto piensan en el futuro? ¿Dirían que el futuro está en manos de Dios, o es cuestión de destino? ¿Puede una persona influir en cómo va a ser su vida? ¿Qué papel juega la "suerte" en lo que te pasa?».
-2. «En algunas culturas la gente cree que puede influir en su futuro: por ejemplo, en Estados Unidos la mayoría cree que puede hacer su vida más feliz trabajando duro, aprendiendo a ser mejor persona o comunicándose mejor. Hoy quiero que piensen qué les gustaría para su futuro. Aunque les parezca una idea rara, por lo menos piensen qué los hace felices. Va a ser como estirar la gomita: vamos a crear un poco de tensión entre su mano de "hoy" y su mano "feliz" (su futuro), y ver qué ideas nuevas surgen».
-3. Empezá la visualización. Hacé una pausa después de cada grupo de frases para que imaginen: «Siéntense cómodos en la silla o en el piso. Cierren los ojos. Respiren hondo tres veces y suelten el aire despacio…
+1. Tantea qué piensan sobre el futuro y cuánto creen que pueden influir en él: "¿Cuánto piensan en el futuro? ¿Dirían que el futuro está en manos de Dios, o es cuestión de destino? ¿Puede una persona influir en cómo va a ser su vida? ¿Qué papel juega la 'suerte' en lo que te pasa?".
+2. "En algunas culturas la gente cree que puede influir en su futuro: por ejemplo, en Estados Unidos la mayoría cree que puede hacer su vida más feliz trabajando duro, aprendiendo a ser mejor persona o comunicándose mejor. Hoy quiero que piensen qué les gustaría para su futuro. Aunque les parezca una idea rara, por lo menos piensen qué los hace felices. Va a ser como estirar la gomita: vamos a crear un poco de tensión entre su mano de 'hoy' y su mano 'feliz' (su futuro), y ver qué ideas nuevas surgen".
+3. Empezá la visualización. Hacé una pausa después de cada grupo de frases para que imaginen: "Siéntense cómodos en la silla o en el piso. Cierren los ojos. Respiren hondo tres veces y suelten el aire despacio…
    - Imaginen que pasaron tres años. Después de este curso, hicieron muchas cosas que antes no esperaban. Están muy contentos con su vida. Tómense un momento para sentir qué es estar así de felices…
    - Piensen en su mente y en lo que aprendieron. ¿Qué capacidades intelectuales que siempre quisieron tener tienen ahora? Quizás escriben bien, o son buenos en matemática, en lectura o en dibujo…
    - Piensen en su vida social. ¿Qué amigos tienen? ¿Cómo es su relación con sus padres o con quienes los cuidan, y con el resto de la familia? ¿Tienen novio o novia? ¿Cómo es esa relación?…
    - Piensen en sus emociones. ¿Están contentos? ¿Se sienten seguros de sí? ¿Pueden manejar las dificultades y los contratiempos?…
    - Imaginen cómo están físicamente. ¿Están fuertes y sanos? ¿Tienen la comida, el techo y la ropa que necesitan?…
-   - ¿Cómo es su vida espiritual? ¿Tienen esperanza en las situaciones difíciles? ¿Cómo es su relación con Dios (o con algo más grande)? ¿Les preocupa la muerte o el futuro?…».
-4. Dejá un silencio largo después de la última pregunta y decí suavemente: «Abran los ojos despacio y respiren hondo tres veces. Quédense un momento en silencio pensando en sus ideas para el futuro».
-5. «Después de esta actividad, algunos sienten que viajaron a otro lugar. Sus ideas sobre el futuro son muy especiales y son suyas. No hace falta que cuenten nada concreto, pero me gustaría escuchar algunas ideas generales». Conversen (las dos primeras y la cuarta son las más importantes):
+   - ¿Cómo es su vida espiritual? ¿Tienen esperanza en las situaciones difíciles? ¿Cómo es su relación con Dios (o con algo más grande)? ¿Les preocupa la muerte o el futuro?…".
+4. Dejá un silencio largo después de la última pregunta y decí suavemente: "Abran los ojos despacio y respiren hondo tres veces. Quédense un momento en silencio pensando en sus ideas para el futuro".
+5. "Después de esta actividad, algunos sienten que viajaron a otro lugar. Sus ideas sobre el futuro son muy especiales y son suyas. No hace falta que cuenten nada concreto, pero me gustaría escuchar algunas ideas generales". Conversen (las dos primeras y la cuarta son las más importantes):
    - ¿Qué tan fácil o difícil fue pensar en su futuro dentro de tres años?
    - ¿Qué les entusiasmó más pensar: su felicidad intelectual, social, emocional, física o espiritual?
-   - ¿Cuánto «estiraron la gomita»? ¿Hubo mucha diferencia entre cómo se ven hoy y cómo podrían ser?
+   - ¿Cuánto "estiraron la gomita"? ¿Hubo mucha diferencia entre cómo se ven hoy y cómo podrían ser?
    - ¿Hasta qué punto se limitaron pensando solo en lo que creían posible?
    - ¿Cómo cambiaría su visualización si no hubiera límites para lo que pueden llegar a ser?
    - ¿En qué se parece a otras actividades de creatividad que hicimos?
-6. Cerrá: «Una visualización así permite tener una idea de algunas de nuestras esperanzas y sueños. Cuando tenemos claro qué queremos para el futuro, se crea una tensión positiva, como con la gomita, que nos tira hacia el futuro que deseamos».
+6. Cerrá: "Una visualización así permite tener una idea de algunas de nuestras esperanzas y sueños. Cuando tenemos claro qué queremos para el futuro, se crea una tensión positiva, como con la gomita, que nos tira hacia el futuro que deseamos".
 
 ### 3. Práctica: ¿Cuál es tu sueño?, segunda parte (30 minutos)
 Los protagonistas afinan su visión personal.
-1. Mostrá el papelógrafo «Decidir»: «Cuanto más claro tengan qué les gustaría para su futuro, más van a ver cosas que pueden hacer hoy para lograrlo. Se acuerdan de que usamos una figura humana para decidir: la cabeza (la lógica), el corazón (las emociones), las manos (lo social) y la esperanza (las metas). Decidir y planear el futuro se parecen: las decisiones de todos los días nos acercan a lo que queremos».
-2. Repartí papel de papelógrafo y fibras. Mostrá «Mi sueño»: «Hoy vamos a usar otra figura humana para pensar el futuro que imaginaron. Usamos partes parecidas, pero sumamos lo "físico" y cambiamos la "esperanza" por lo "espiritual". Dibujen una figura de palitos bien grande en el medio de su hoja y márquenle carteles: intelectual, social, emocional, físico y espiritual».
-3. Señalá las dos zonas del papelógrafo, «Dentro de tres años» y «De adulto»: «Usen palabras o dibujos para describir el futuro que imaginaron. Por ahora, completen solo la parte "Dentro de tres años"».
-4. Dales al menos 10 minutos, recorriendo, mostrando interés y respondiendo dudas. Cuando la mayoría termine, que cada uno elija una pareja con la que se sienta cómodo y le cuente su afiche: «Usen bien las habilidades de escucha. ¿Cuáles podrían usar?» (Alentar, nombrar los sentimientos, aclarar, preguntar, resumir; ver [Escucha Activa](/activities/escucha-activa/)).
-5. A los cinco minutos: «Ahora ayúdense a completar la última parte, "De adulto", más lejos en el futuro. Ayuden a su compañero a pensar cómo podría cambiar y crecer en lo intelectual, social, emocional, físico y espiritual al hacerse adulto, y agreguen palabras o dibujos que lo muestren».
+1. Mostrá el papelógrafo "Decidir": "Cuanto más claro tengan qué les gustaría para su futuro, más van a ver cosas que pueden hacer hoy para lograrlo. Se acuerdan de que usamos una figura humana para decidir: la cabeza (la lógica), el corazón (las emociones), las manos (lo social) y la esperanza (las metas). Decidir y planear el futuro se parecen: las decisiones de todos los días nos acercan a lo que queremos".
+2. Repartí papel de papelógrafo y fibras. Mostrá "Mi sueño": "Hoy vamos a usar otra figura humana para pensar el futuro que imaginaron. Usamos partes parecidas, pero sumamos lo 'físico' y cambiamos la 'esperanza' por lo 'espiritual'. Dibujen una figura de palitos bien grande en el medio de su hoja y márquenle carteles: intelectual, social, emocional, físico y espiritual".
+3. Señalá las dos zonas del papelógrafo, "Dentro de tres años" y "De adulto": "Usen palabras o dibujos para describir el futuro que imaginaron. Por ahora, completen solo la parte 'Dentro de tres años'".
+4. Dales al menos 10 minutos, recorriendo, mostrando interés y respondiendo dudas. Cuando la mayoría termine, que cada uno elija una pareja con la que se sienta cómodo y le cuente su afiche: "Usen bien las habilidades de escucha. ¿Cuáles podrían usar?" (Alentar, nombrar los sentimientos, aclarar, preguntar, resumir; ver [Escucha Activa](/activities/escucha-activa/)).
+5. A los cinco minutos: "Ahora ayúdense a completar la última parte, 'De adulto', más lejos en el futuro. Ayuden a su compañero a pensar cómo podría cambiar y crecer en lo intelectual, social, emocional, físico y espiritual al hacerse adulto, y agreguen palabras o dibujos que lo muestren".
 6. Cuando terminen, quienes quieran muestran su afiche a todos: cada uno lo sostiene mientras su compañero cuenta lo más importante de su futuro. Puede ser optativo si algunos prefieren no compartir o no hay tiempo; buscá después un momento para que te lo cuenten a solas.
-7. Cerrá: «Fíjense que estos afiches se parecen al de la cabeza, el corazón, las manos y la esperanza para decidir. En muchos sentidos, las decisiones que tomamos ahora van a influir en cómo evolucionan nuestros sueños. Ahora vamos a ver cómo el pasado influyó en nuestro presente, y en las próximas sesiones, los pequeños pasos que nos llevan al futuro».
+7. Cerrá: "Fíjense que estos afiches se parecen al de la cabeza, el corazón, las manos y la esperanza para decidir. En muchos sentidos, las decisiones que tomamos ahora van a influir en cómo evolucionan nuestros sueños. Ahora vamos a ver cómo el pasado influyó en nuestro presente, y en las próximas sesiones, los pequeños pasos que nos llevan al futuro".
 
 ### 4. Aplicación: Buenos momentos y desafíos (30 minutos)
 Los protagonistas descubren que el pasado influye en el futuro, pero no lo decide.
-1. «Vimos cómo usar el pensamiento creativo para encontrar más opciones, con los jóvenes de Chicago y los autos abandonados. Hoy quiero que piensen en lo que pasó en su vida. Después vamos a usar esas técnicas creativas para ver cómo lo que pasó puede influir en las metas o sueños que persiguen y en quiénes van a ser».
-2. Repartí papel (puede ser el dorso de hojas usadas) y fibras: «Tracen una línea recta horizontal en el medio de la hoja. En una punta escriban el año en que nacieron y en la otra, "Hoy". Arriba escriban "Cosas buenas" y abajo, "Desafíos"».
-3. Mostrá cómo con tu línea de tiempo: «Vamos a hacer un gráfico de cómo fue su vida hasta ahora, con los momentos altos, positivos y felices, y los bajos, negativos y tristes. La línea horizontal es cuando todo está bien, no pasa nada especial y la vida sigue normal. Pongan puntos arriba de la línea para las cosas buenas o que los hicieron felices, y abajo para las difíciles, desafortunadas o que los pusieron tristes. Por ejemplo, cuando tenía unos 13 años (contá algo tuyo: una mudanza, un primer noviazgo, un logro en la escuela) me sentí (bien o mal), así que pongo un punto acá. Cuando tenía 17… (otro hecho, otro punto, después del primero). Cuanto más lejos de la línea, mejor o peor se sintieron. Pongan todos los detalles y hechos que quieran, en orden y con la distancia según lo fuerte que fue».
+1. "Vimos cómo usar el pensamiento creativo para encontrar más opciones, con los jóvenes de Chicago y los autos abandonados. Hoy quiero que piensen en lo que pasó en su vida. Después vamos a usar esas técnicas creativas para ver cómo lo que pasó puede influir en las metas o sueños que persiguen y en quiénes van a ser".
+2. Repartí papel (puede ser el dorso de hojas usadas) y fibras: "Tracen una línea recta horizontal en el medio de la hoja. En una punta escriban el año en que nacieron y en la otra, 'Hoy'. Arriba escriban 'Cosas buenas' y abajo, 'Desafíos'".
+3. Mostrá cómo con tu línea de tiempo: "Vamos a hacer un gráfico de cómo fue su vida hasta ahora, con los momentos altos, positivos y felices, y los bajos, negativos y tristes. La línea horizontal es cuando todo está bien, no pasa nada especial y la vida sigue normal. Pongan puntos arriba de la línea para las cosas buenas o que los hicieron felices, y abajo para las difíciles, desafortunadas o que los pusieron tristes. Por ejemplo, cuando tenía unos 13 años (contá algo tuyo: una mudanza, un primer noviazgo, un logro en la escuela) me sentí (bien o mal), así que pongo un punto acá. Cuando tenía 17… (otro hecho, otro punto, después del primero). Cuanto más lejos de la línea, mejor o peor se sintieron. Pongan todos los detalles y hechos que quieran, en orden y con la distancia según lo fuerte que fue".
 4. Que unan los puntos en orden, del año en que nacieron hasta hoy. Pueden dejarlo así, ponerles nombre a los puntos o ilustrarlo como quieran. Tranquilizalos: no tienen que contarle a nadie cuáles fueron sus momentos altos y bajos. El objetivo es ver que lo que nos pasa se va sumando en nuestro desarrollo, pero que el pasado no predice nuestro camino.
 5. Contá lo principal de tu línea de tiempo y cómo algunos hechos te llevaron a decisiones importantes o a cumplir tu sueño (por ejemplo, qué te llevó a ser dirigente o educador). Que cada uno elija una pareja con la que se sienta cómodo. Hacé estas preguntas de a una, con unos dos minutos entre cada una para que conversen (sin contar detalles; las preguntas 1, 4 y 7 son las más importantes):
    - De los momentos altos y bajos, ¿cuáles dependieron de vos (elecciones tuyas) y cuáles no (elecciones de otros, desastres naturales, etc.)?
    - Algunas personas reconocen uno o dos hechos muy importantes que las marcaron; otras ven que crecieron por muchos hechos más chicos que se fueron sumando. ¿Cuál es tu caso?
    - ¿Qué hecho, quizás chico, te influyó más de lo que esperabas?
-   - Mirando tus «Desafíos», ¿cuáles terminaron siendo buenos porque te acercaron a algo que querías?
+   - Mirando tus "Desafíos", ¿cuáles terminaron siendo buenos porque te acercaron a algo que querías?
    - ¿Qué hecho, bueno o malo, todavía no sabés si a largo plazo va a ser bueno?
    - ¿Qué aprendiste de vos mirando tu pasado así?
    - Con todo lo que te pasó, ¿qué te mantuvo fuerte, quién te ayudó y cómo pudiste con los momentos difíciles?
-6. Cerrá: «Lo que nos pasó ya es parte de nuestra historia y no se puede cambiar. Lo que importa es qué hacemos con nuestra historia. ¿Dejamos que nos frene? ¿Nos inspira? ¿Nos enseña algo útil para seguir adelante? Ahora vamos a mirar el futuro; ojalá esta mirada al pasado nos dé ideas nuevas».
+6. Cerrá: "Lo que nos pasó ya es parte de nuestra historia y no se puede cambiar. Lo que importa es qué hacemos con nuestra historia. ¿Dejamos que nos frene? ¿Nos inspira? ¿Nos enseña algo útil para seguir adelante? Ahora vamos a mirar el futuro; ojalá esta mirada al pasado nos dé ideas nuevas".
 
 ## Cierre
 ### Espalda con espalda, cara a cara (15 minutos)
-1. Cada uno busca una pareja de su altura y se paran espalda con espalda (si son impares, sumate vos): «Les voy a hacer una pregunta. De espaldas, piensen la respuesta; cuando diga "cara a cara", dense vuelta y compártanla brevemente, los dos. Primera pregunta: ¿Qué meta o cosa te gustaría lograr en los próximos tres años?». Que las respuestas sean completas pero breves: es un repaso, no una charla larga.
-2. Pausa, «cara a cara», y al minuto y medio: «Espalda con espalda: ¿Qué meta o cosa querés lograr cuando seas adulto?».
-3. Pausa, «cara a cara», minuto y medio: «Espalda con espalda: ¿De qué forma tu pasado influyó en quién sos hoy?».
-4. Pausa, «cara a cara», minuto y medio: «Espalda con espalda: Pensando en tu línea de tiempo, ¿qué te mantuvo fuerte en el pasado?». Pausa, «cara a cara», minuto y medio, y cortá.
-5. Cerrá: «Hablamos de lo importante que es saber qué nos hace felices. Con la gomita vimos que comparar cómo están las cosas hoy con cómo nos gustaría que estén crea una tensión que nos tira hacia la meta. Imaginamos nuestros sueños y vimos que podemos tener metas distintas según pensemos en lo intelectual, social, emocional, físico o espiritual. Y con la línea de tiempo vimos que el pasado influye en el futuro, pero no lo decide. La próxima vez vamos a aprender más sobre cómo ponernos metas y planear el futuro».
+1. Cada uno busca una pareja de su altura y se paran espalda con espalda (si son impares, sumate vos): "Les voy a hacer una pregunta. De espaldas, piensen la respuesta; cuando diga 'cara a cara', dense vuelta y compártanla brevemente, los dos. Primera pregunta: ¿Qué meta o cosa te gustaría lograr en los próximos tres años?". Que las respuestas sean completas pero breves: es un repaso, no una charla larga.
+2. Pausa, "cara a cara", y al minuto y medio: "Espalda con espalda: ¿Qué meta o cosa querés lograr cuando seas adulto?".
+3. Pausa, "cara a cara", minuto y medio: "Espalda con espalda: ¿De qué forma tu pasado influyó en quién sos hoy?".
+4. Pausa, "cara a cara", minuto y medio: "Espalda con espalda: Pensando en tu línea de tiempo, ¿qué te mantuvo fuerte en el pasado?". Pausa, "cara a cara", minuto y medio, y cortá.
+5. Cerrá: "Hablamos de lo importante que es saber qué nos hace felices. Con la gomita vimos que comparar cómo están las cosas hoy con cómo nos gustaría que estén crea una tensión que nos tira hacia la meta. Imaginamos nuestros sueños y vimos que podemos tener metas distintas según pensemos en lo intelectual, social, emocional, físico o espiritual. Y con la línea de tiempo vimos que el pasado influye en el futuro, pero no lo decide. La próxima vez vamos a aprender más sobre cómo ponernos metas y planear el futuro".
 
 ## Papelógrafos
-**Mi sueño**: una figura de palitos grande con carteles en cinco partes (intelectual, social, emocional, físico y espiritual) y dos zonas: «Dentro de tres años» y «De adulto». Contrastala con la figura de «Decidir» (cabeza, corazón, manos y esperanza).
+**Mi sueño**: una figura de palitos grande con carteles en cinco partes (intelectual, social, emocional, físico y espiritual) y dos zonas: "Dentro de tres años" y "De adulto". Contrastala con la figura de "Decidir" (cabeza, corazón, manos y esperanza).
 
-**Ejemplo de línea de tiempo** (la del autor del manual; armá la tuya): una línea desde el año de nacimiento hasta «Hoy». Arriba («Cosas buenas»): entró al equipo de natación; ganó una competencia; conoció a su mejor amigo; terminó la secundaria; terminó la facultad; consiguió trabajo; conoció a su pareja; se anotó como voluntario. Abajo («Desafíos»): se rompió un brazo; se mudó a otra ciudad; un primer año de facultad difícil; una tormenta dañó la casa de su familia.
+**Ejemplo de línea de tiempo** (la del autor del manual; armá la tuya): una línea desde el año de nacimiento hasta "Hoy". Arriba ("Cosas buenas"): entró al equipo de natación; ganó una competencia; conoció a su mejor amigo; terminó la secundaria; terminó la facultad; consiguió trabajo; conoció a su pareja; se anotó como voluntario. Abajo ("Desafíos"): se rompió un brazo; se mudó a otra ciudad; un primer año de facultad difícil; una tormenta dañó la casa de su familia.
 
 ## Notas para el educador
 - Cada cultura entiende el futuro de una forma distinta: algunas creen que está predeterminado, en manos de Dios o del destino; otras, como la mayoría en Estados Unidos, que cada uno puede influir en su futuro con lo que hace hoy. Usá la charla para conocer cómo lo ven tus protagonistas. Podés compartir tu mirada; no tienen que estar de acuerdo, pero podés pedirles que por lo menos la consideren y se queden con lo que les sirva.
-- La visualización puede ser difícil para quienes empiecen a pensar en un futuro que les parece imposible: pueden aparecer emociones fuertes, mal humor o llanto. Si pasa, reconocé lo importante de la actividad sin señalar a nadie: «Quizás esta actividad hizo que algunos se sintieran tristes, enojados o frustrados. Con gusto hablo a solas con quien quiera después. Por ahora, es importante saber que nuestras emociones nos ayudan a ver qué es lo más importante para nosotros. Si sienten algo fuerte, traten de entender por qué, y úsenlo para descubrir qué les importa más. Quizás así encuentren cómo conseguirlo. Las otras actividades de hoy los van a ayudar con eso». También podés hacer una pausa o mandarlos cinco minutos a tomar aire mientras te quedás disponible para quien quiera hablar.
+- La visualización puede ser difícil para quienes empiecen a pensar en un futuro que les parece imposible: pueden aparecer emociones fuertes, mal humor o llanto. Si pasa, reconocé lo importante de la actividad sin señalar a nadie: "Quizás esta actividad hizo que algunos se sintieran tristes, enojados o frustrados. Con gusto hablo a solas con quien quiera después. Por ahora, es importante saber que nuestras emociones nos ayudan a ver qué es lo más importante para nosotros. Si sienten algo fuerte, traten de entender por qué, y úsenlo para descubrir qué les importa más. Quizás así encuentren cómo conseguirlo. Las otras actividades de hoy los van a ayudar con eso". También podés hacer una pausa o mandarlos cinco minutos a tomar aire mientras te quedás disponible para quien quiera hablar.
 - En la línea de tiempo, estate atento a historias traumáticas (personas refugiadas, desplazadas, en situación de calle). Podés proponerles hacer la línea de tiempo de su comunidad o su país, para que no tengan que contar sus dificultades personales. En culturas que leen de derecha a izquierda o de arriba abajo, adaptá el sentido de la línea.
-- La presentación de los afiches sirve para evaluar el primer objetivo; la charla en parejas sobre la línea de tiempo, el segundo; y «espalda con espalda», los dos. Guardá los afiches «Mi sueño»: se usan en [Metas SMART](/activities/metas-smart/) y [Pasos para la Acción](/activities/pasos-para-la-accion/).
+- La presentación de los afiches sirve para evaluar el primer objetivo; la charla en parejas sobre la línea de tiempo, el segundo; y "espalda con espalda", los dos. Guardá los afiches "Mi sueño": se usan en [Metas SMART](/activities/metas-smart/) y [Pasos para la Acción](/activities/pasos-para-la-accion/).
 
 ## Texto original completo de la actividad
 

@@ -3,12 +3,12 @@ title: "Cosas que Puedo Cambiar"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cosas-que-puedo-cambiar/"
-description: "Cada uno elige un problema de su barrio que impide la paz y lo analiza en un «cuadro del cambio» (problema, causa, situación ideal, obstáculo). Los demás le dejan ideas de acción, que después se ordenan de fáciles a difíciles."
+description: "Cada uno elige un problema de su barrio que impide la paz y lo analiza en un \"cuadro del cambio\" (problema, causa, situación ideal, obstáculo). Los demás le dejan ideas de acción, que después se ordenan de fáciles a difíciles."
 summary: "Un cuadro del cambio para ver qué está en nuestras manos para construir paz en el barrio."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Things I Can Change»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Things I Can Change\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -28,7 +28,7 @@ materials:
   - "Un cronómetro"
   - "Lapiceras"
   - "Papelitos o notas autoadhesivas"
-  - "Una copia del «cuadro del cambio» por persona (en la ficha)"
+  - "Una copia del \"cuadro del cambio\" por persona (en la ficha)"
 tools: []
 responsible:
   - Docente o Scouter
@@ -70,7 +70,7 @@ references:
   - title: "Things I Can Change"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -131,7 +131,7 @@ rama_rovers:
 # Cosas que Puedo Cambiar
 
 ## Resumen
-Cada uno elige un problema de su barrio que impide que sea tan igualitario y pacífico como podría, y lo analiza en un «cuadro del cambio». Los demás le dejan ideas de acción, y al final las ordenan de fáciles a difíciles. Es una actividad de la etapa «Juntos».
+Cada uno elige un problema de su barrio que impide que sea tan igualitario y pacífico como podría, y lo analiza en un "cuadro del cambio". Los demás le dejan ideas de acción, y al final las ordenan de fáciles a difíciles. Es una actividad de la etapa "Juntos".
 
 ## Objetivos
 - Reflexionar sobre lo que impide la paz en la comunidad.
@@ -160,23 +160,23 @@ Cada uno elige un problema de su barrio que impide que sea tan igualitario y pac
 8. Hay muchas cosas que influyen en nuestra vida, y algunas son más fáciles de cambiar que otras. Ordenen las acciones en una escala: fácil, intermedia, difícil.
 9. Cuando terminen, miren dónde quedó cada acción.
 
-**Para leer en voz alta: qué es la paz y qué es construir paz.** «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía.»
+**Para leer en voz alta: qué es la paz y qué es construir paz.** "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía."
 
 ## Cierre
-- ¿Qué tienen en común las acciones «fáciles»? ¿Hay algo que les parezca imposible de cambiar? ¿Por qué?
+- ¿Qué tienen en común las acciones "fáciles"? ¿Hay algo que les parezca imposible de cambiar? ¿Por qué?
 - ¡Tienen el poder de construir paz y generar cambios! Guarden el cuadro: ¿están listos para actuar sobre el problema que eligieron?
 - **Para ir más allá:** con Caminantes y Rovers, el problema elegido puede ser el punto de partida de un proyecto de servicio.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 
 ## Texto original completo de la actividad
 
-Actividad «Things I Can Change» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Things I Can Change" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 THINGS I CAN CHANGE Reflect on things that are preventing peace and understand things we can control. BE PREPARED Start this activity working individually, then work with the group. Use a timer to keep the group on track. YOU WILL NEED A timer, a pen, a few post-it notes/small slips of paper and a copy of the Change Picture template on page 62 for each person. ACTIVITY STEPS 1. Take a five-minute walk or look outside of the door or window. Think about the people and places in your community. What issues stop your community being as equal and peaceful as it could be? 2. Read the definition of peace and peacebuilding on page eight. 3. Spend five minutes exploring deeper and answer these questions in the Change Picture template: a. What one issue did you feel most strongly about? b. What do you think causes this issue? c. What would your ideal and peaceful solution look like? d. What obstacles make it hard to reach that solution? 4. Spread out everyone’s Change Pictures around your space. 5. Take your slips of paper and pen, start a five-minute timer and run to a different Change Picture. 6. What actions could they take to remove the obstacle or resolve the issue? Write one action idea on each slip of paper and put them next to the Change Picture. 7. Return to your Change Picture, where somebody should have left you some action ideas! Add any other you can think of. 8. There are many things that impact our lives and some are easier to change than others. Arrange the actions on a scale of easy, medium, hard. 9. Once you have sorted all the action ideas, look at where they are on the scale. You have power to build peace and create change! Keep your Change Picture. Are you ready to act on the issue you identified? Remember it when you think about your global promise at the end What do the ‘easy’ actions have in common? Is there anything you think is impossible to change? Why? Want to take it further? https://bit.ly/3lYSPr0 Be the Change 2030 is a programme that older years can use to create a social change project from start to finish. https://bit.ly/3lZqwZH The “Speak Out for Her world” Toolkit will help you understand how you can ‘speak out for your world’ and develop your own advocacy campaigns.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Things I Can Change». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Things I Can Change". London: WAGGGS.

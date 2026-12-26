@@ -185,7 +185,7 @@ Visitá un mercado de pescado local para investigar la procedencia y sostenibili
 ## Cierre
 - ¿Qué tipos de pescado encontraste?
 - ¿Son productos sostenibles?
-- ¿Qué compromiso adquieres para consumir productos del mar de manera responsable?
+- ¿Qué compromiso asumís para consumir productos del mar de manera responsable?
 
 ---
 ## Texto original completo de la actividad

@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/acampada-bajo-impacto.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ translation_notice:
 # ¡Acampada de Bajo Impacto!
 
 ## Resumen
-Planificá una acampada con conciencia energética para tu grupo. Minimiza las emisiones de gases de efecto invernadero en tu salida: piensa en cómo llegar, qué comer, cómo desechar residuos y qué actividades hacer.
+Planificá una acampada con conciencia energética para tu grupo. Reducí las emisiones de gases de efecto invernadero en tu salida: pensá en cómo llegar, qué comer, cómo desechar residuos y qué actividades hacer.
 
 ## Preparación
 1. Leé la información sobre acampada sostenible.
@@ -177,7 +177,7 @@ Planificá cada aspecto:
 
 **Residuos:** ¿Cómo desecharán la basura? Llevá bolsas para reciclaje.
 
-**Actividades:** Elige actividades que no requieran energía.
+**Actividades:** Elegí actividades que no requieran energía.
 
 ### Parte II - Ejecutar
 Andá a la acampada y poné en práctica tu plan.

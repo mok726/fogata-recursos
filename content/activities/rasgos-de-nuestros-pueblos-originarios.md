@@ -8,9 +8,9 @@ summary: "Rayuela con pruebas sobre datos, cantos y palabras de pueblos originar
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Rasgos de nuestras etnias»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Rasgos de nuestras etnias\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -128,7 +128,7 @@ rama_rovers: []
 
 ## Preparación
 - Prepará tarjetas con pruebas: un dato curioso de un pueblo, una palabra en su lengua para adivinar o repetir, un canto o un baile para imitar. Cada tarjeta, con su puntaje.
-- Dibujá una rayuela («luche», en Chile) en el piso.
+- Dibujá una rayuela ("luche", en Chile) en el piso.
 
 ## Desarrollo
 1. Por turnos, cada uno tira el dado (o la piedra) y salta hasta la casilla.
@@ -139,19 +139,19 @@ rama_rovers: []
 Comenten: ¿qué dato les pareció más sorprendente?
 
 ## Notas para el educador
-- En los anexos del original se sugiere una página con «15 etnias del mundo» como fuente de ideas. Para pueblos de la Argentina conviene usar material del INAI o de organizaciones de los propios pueblos.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Etnias ancestrales», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- En los anexos del original se sugiere una página con "15 etnias del mundo" como fuente de ideas. Para pueblos de la Argentina conviene usar material del INAI o de organizaciones de los propios pueblos.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Etnias ancestrales", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Rasgos de nuestras etnias». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Rasgos de nuestras etnias". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Rasgos de nuestras etnias» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Rasgos de nuestras etnias" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 RAZGOS DE
 

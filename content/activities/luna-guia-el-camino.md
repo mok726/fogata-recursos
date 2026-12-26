@@ -3,12 +3,12 @@ title: "Luna Guía el Camino"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/luna-guia-el-camino/"
-description: "En 2124, un eclipse deja sin tecnología a la clase de Luna, bisnieta de Miku. Con carteles de los puntos cardinales en la sala, el grupo sigue consignas («viene una ola del este: corran al oeste») para practicar la orientación sin aparatos."
+description: "En 2124, un eclipse deja sin tecnología a la clase de Luna, bisnieta de Miku. Con carteles de los puntos cardinales en la sala, el grupo sigue consignas (\"viene una ola del este: corran al oeste\") para practicar la orientación sin aparatos."
 summary: "Un juego de consignas con los puntos cardinales para orientarse sin tecnología."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future» (2024): «Luna Leads the Way»"
+  - "AMGS – World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\" (2024): \"Luna Leads the Way\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2024"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Luna Leads the Way"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2023
-    series: "World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»"
+    series: "World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -164,18 +164,18 @@ Si se puede, que sean ellos quienes encuentren con la brújula el norte, el nore
 - ¿Sabían que las estrellas sirven para orientarse de noche? Pueden hacer sus propias constelaciones agujereando una cartulina y poniéndola delante de una linterna. Averigüen qué estrellas se ven desde su país y cómo ayudan a orientarse.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS («Nuestro Mundo, Nuestro Futuro Próspero»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS ("Nuestro Mundo, Nuestro Futuro Próspero"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - En el hemisferio sur, la Cruz del Sur sirve para encontrar el sur: es un buen tema para seguir.
 - Otros juegos de puntos cardinales: [¿Norte, Sur, Este u Oeste?](/activities/mira-al-norte/), [Puntos Cardinales](/activities/rosa-de-los-vientos-humana/) y [Carrera de Puntos Cardinales](/activities/carrera-de-puntos-cardinales/).
-- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió «caminar el mundo» contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
+- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió "caminar el mundo" contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
 
 ## Texto original completo de la actividad
 
-Actividad «Luna Leads the Way» del paquete *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Luna Leads the Way" del paquete *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Luna Leads the Way ACTIVITY TYPE: MATERIALS Active Paper, pens, compass (older years) 20 Mins OBJECTIVE: Use your Girl Guiding and Girl Scouting skills to help Luna’s class navigate their way back to safety. The year is 2124 and Miku’s great-grand daughter, Luna, is on a school trip with her class. Luna’s world has been plunged into darkness from a solar eclipse. This occurs when the Moon moves between the Sun and the Earth, blocking out the Sun’s light. Luna’s class has lost their teacher and her friends don’t know how to find their way. Navigation is dependent on technology but as everything runs on solar power, they can’t use it. Luckily, Luna is a member of her local Girl Guiding and Girl Scouting group and she has learnt lots of useful skills to share with you today! Luna will need to know the compass points of north, south, east, and west to navigate. We are going to play a game to practise using these directions. Many people come up with an acronym to remember these directions. Can you create your own? What challenges would the class face when navigating the local area? Is it very hilly or easy to lose your way in the forest or bush? Put signs saying North, South, East, and West around your meeting space. Explain or remind the group of the concept of compass points before starting. 1 2 Participants must move around the room randomly. The leader must read out the following statement and participants must follow the instructions to develop their directional skills and help Luna’s friends. YOUNGER YEARS MIDDLE YEARS OLDER YEARS The leader must explain the compass points north, east, south, west and point them out in the space so everyone is clear where they are located. Check the participants understand the four compass points. Explain northeast, northwest, southeast and southwest. Add these signs around your meeting space and use them for the game. If possible, have your participants use a compass to work out north, northeast, east and so on, then put the signs up before playing the game. Statements • There is a big wave coming from the east, run west to get to higher ground. Statements • There are dangerous animals coming, head northwest to get away. • There is a grizzly bear in the south, run east to escape it. • Your friends are waiting for you in the southeast. Wave to them. • There is clean water in the north, skip there to have a drink. • There’s a party happening in the northeast. Dance your way over. Did you know? Stars are a great tool to find your way in the dark? You can create your own constellations by poking holes in a piece of card and holding it over a torch. Find out what stars can be seen from your country and how they can help people navigate. • The trees are fruiting in the south, go pick some for a yummy snack. • There are fish in the southwestern lagoon, head that way to catch dinner. • There is a swarm of bees in the trees. Run east to escape them. • You walk into some spiky plants. Hop west to avoid any more. • Be creative and make up your own statements! 46 • Be creative and make up your own statements! Take it further: Play it as an elimination game so the last one there is out.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»*. «Luna Leads the Way». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"*. "Luna Leads the Way". London: WAGGGS.

@@ -12,7 +12,7 @@ summary: "Pasar un día acompañando a alguien en el trabajo que te interesa par
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 15 — Práctica Laboral por Imitación»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 15 — Práctica Laboral por Imitación\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -143,7 +143,7 @@ image_prompt: "A teenager with a small notebook closely watching and taking note
 # Un Día a la Sombra de un Trabajador
 
 ## Resumen
-Seguir a alguien durante un día típico de trabajo («a la sombra», como se dice en inglés *job shadowing*) es una de las mejores formas de conocer cómo es de verdad un trabajo, qué destrezas pide, si es para vos, y de hacer contactos. El grupo entrena la observación con un juego, piensa qué quiere preguntar y averiguar durante la jornada, aprende a escribir notas de agradecimiento (primero para sus entrevistadores de práctica) y sale a pasar un día en un lugar de trabajo.
+Seguir a alguien durante un día típico de trabajo ("a la sombra", como se dice en inglés *job shadowing*) es una de las mejores formas de conocer cómo es de verdad un trabajo, qué destrezas pide, si es para vos, y de hacer contactos. El grupo entrena la observación con un juego, piensa qué quiere preguntar y averiguar durante la jornada, aprende a escribir notas de agradecimiento (primero para sus entrevistadores de práctica) y sale a pasar un día en un lugar de trabajo.
 
 ## Objetivos
 - En grupo, explicar para qué sirve acompañar a alguien en su trabajo.
@@ -162,25 +162,25 @@ Esta sesión pide bastante organización: **buscá los lugares de trabajo con al
 **Motivación: ¡prestá atención! (15 minutos)**
 1. De a dos, frente a frente, se miran bien durante un minuto. Se dan vuelta, de espaldas, y cada uno cambia tres cosas de su apariencia (arremangarse, sacarse un zapato, sacarse un collar). Tienen un minuto.
 2. Se dan vuelta y tratan de descubrir los cambios del otro. Repitan una vez más.
-3. En plenario: «¿Qué cambiaron? ¿Descubrieron todos los cambios? ¿En qué ronda fue más fácil?» (en la segunda) «¿Por qué?» (entendíamos mejor la tarea, sabíamos que había que mirar con atención).
-4. Presentá el tema: acompañar a alguien durante un día típico de trabajo para conocer de cerca un trabajo y su realidad cotidiana. «¿Qué tiene que ver con el juego?». Concluí: como en la segunda ronda, hay que prestar mucha atención, enfocarse en lo que ves y darle sentido.
+3. En plenario: "¿Qué cambiaron? ¿Descubrieron todos los cambios? ¿En qué ronda fue más fácil?" (en la segunda) "¿Por qué?" (entendíamos mejor la tarea, sabíamos que había que mirar con atención).
+4. Presentá el tema: acompañar a alguien durante un día típico de trabajo para conocer de cerca un trabajo y su realidad cotidiana. "¿Qué tiene que ver con el juego?". Concluí: como en la segunda ronda, hay que prestar mucha atención, enfocarse en lo que ves y darle sentido.
 
 **Información: ¿de qué se trata acompañar a alguien en su trabajo? (20 minutos)**
-1. «¿Qué es esto de pasar un día a la sombra de un trabajador?». Anotá las ideas. Concluí: es una oportunidad de pasar tiempo, por lo general una jornada completa, con alguien que tiene el tipo de trabajo que te interesa.
-2. «¿Para qué sirve?». Concluí: para ver cómo es de verdad el trabajo, entender qué destrezas pide, evaluar si es para vos, hacer contactos y relaciones con gente del rubro (lo que puede llevar a un trabajo), preguntar y pedir consejos.
-3. «Imagínense que pasan un día así. ¿Cómo tienen que comportarse?». Lo que sí y lo que no de la entrevista sirve también para esta jornada: que lo repasen antes. Ya se prepararon con las entrevistas, y esta experiencia les da más libertad para explorar, preguntar y aprender.
+1. "¿Qué es esto de pasar un día a la sombra de un trabajador?". Anotá las ideas. Concluí: es una oportunidad de pasar tiempo, por lo general una jornada completa, con alguien que tiene el tipo de trabajo que te interesa.
+2. "¿Para qué sirve?". Concluí: para ver cómo es de verdad el trabajo, entender qué destrezas pide, evaluar si es para vos, hacer contactos y relaciones con gente del rubro (lo que puede llevar a un trabajo), preguntar y pedir consejos.
+3. "Imagínense que pasan un día así. ¿Cómo tienen que comportarse?". Lo que sí y lo que no de la entrevista sirve también para esta jornada: que lo repasen antes. Ya se prepararon con las entrevistas, y esta experiencia les da más libertad para explorar, preguntar y aprender.
 
 **Práctica (45 minutos)**
 
 *A. Preparamos la jornada (20 minutos)*
 1. Así como en la segunda ronda del juego, hay que ir preparado. De a dos, durante 15 minutos, piensan **10 cosas** que quieren preguntar o averiguar durante la jornada, y las anotan en su Plan de acción.
 2. En plenario, cada pareja comparte una pregunta por turno; anotala y coméntenla, hasta recorrer todas.
-3. Tus anfitriones también te van a preguntar cosas. «¿Qué les podrían preguntar?» (¿de dónde sos?, ¿qué trabajo te interesa?, ¿por qué querés trabajar en algo así?, ¿cuáles son tus metas?). Anotalas.
+3. Tus anfitriones también te van a preguntar cosas. "¿Qué les podrían preguntar?" (¿de dónde sos?, ¿qué trabajo te interesa?, ¿por qué querés trabajar en algo así?, ¿cuáles son tus metas?). Anotalas.
 
 *B. Notas de agradecimiento (25 minutos)*
 1. Después de la jornada hay que escribirle una nota de agradecimiento al anfitrión. Y también después de cualquier entrevista: te muestra profesional y amable, y refuerza tu interés en el trabajo. Para practicar, hoy escriben una para sus entrevistadores de práctica.
 2. Pedí ideas de qué poner, mostrá el modelo de nota para entrevistas y repásenlo. Repartí papel y dales unos 15 minutos para escribirla (en computadora, si hay). Recogelas: las revisás y se las hacés llegar a cada entrevistador.
-3. «¿En qué se parece y en qué cambia una nota para quien te recibió un día entero?». Mostrá el segundo modelo, que lo copien en el Plan de acción: la nota para el anfitrión es su tarea después de la jornada, y la traen a la próxima sesión.
+3. "¿En qué se parece y en qué cambia una nota para quien te recibió un día entero?". Mostrá el segundo modelo, que lo copien en el Plan de acción: la nota para el anfitrión es su tarea después de la jornada, y la traen a la próxima sesión.
 
 **Aplicación: la jornada (15 minutos en la reunión, más una jornada de trabajo)**
 1. Contá que buscaste para cada uno un lugar acorde a lo que le interesa (aclarando que no siempre fue posible, pero que cualquier jornada deja lecciones). Repartí las tarjetas y dejá que las comenten.
@@ -192,12 +192,12 @@ Resumí, avisá cuándo se vuelven a juntar, deseales una buena jornada y cerrá
 
 ## Notas para el educador
 - **Cómo organizar las jornadas:** si ya hiciste entrevistas de práctica, podés trabajar con las mismas personas. Lo ideal es un lugar por participante, según sus destrezas, intereses y metas. Reuní a los anfitriones (o hablá con cada uno) para contar las metas, lo que se espera y la logística, y dejales una hoja informativa. Llamá o visitá cada lugar el día anterior para confirmar. Después, agradeceles en persona, además de entregarles las notas de los participantes. Si los participantes son menores de edad, pedí autorización a sus familias.
-- **Hoja para los anfitriones:** «Gracias por dejar que uno de nuestros participantes lo acompañe en su día de trabajo. Esta experiencia lo ayuda a entender cómo es el día a día del trabajo; cómo consiguió usted este trabajo y qué estudios, experiencia y recursos aporta; recibir consejos sobre cómo mejorar sus destrezas y cómo conseguir trabajo en este rubro; preguntar sobre el trabajo y otros temas de empleabilidad, y decidir si este trabajo es para él. Va a traer sus propias preguntas, pero le pedimos que también le cuente: ¿qué hace su organización? ¿Cómo planifica las actividades del día, del mes y del año? ¿Qué destrezas pide el trabajo (leer, escribir, matemática, escuchar, comunicarse, planificar y organizarse)?». Agregá los datos de logística y si esperás una devolución.
+- **Hoja para los anfitriones:** "Gracias por dejar que uno de nuestros participantes lo acompañe en su día de trabajo. Esta experiencia lo ayuda a entender cómo es el día a día del trabajo; cómo consiguió usted este trabajo y qué estudios, experiencia y recursos aporta; recibir consejos sobre cómo mejorar sus destrezas y cómo conseguir trabajo en este rubro; preguntar sobre el trabajo y otros temas de empleabilidad, y decidir si este trabajo es para él. Va a traer sus propias preguntas, pero le pedimos que también le cuente: ¿qué hace su organización? ¿Cómo planifica las actividades del día, del mes y del año? ¿Qué destrezas pide el trabajo (leer, escribir, matemática, escuchar, comunicarse, planificar y organizarse)?". Agregá los datos de logística y si esperás una devolución.
 - **Modelo de nota para entrevistas:** saludo (Estimado/a señor/a…); una frase para agradecerle el tiempo de conocerte; una frase sobre lo que aprendiste y tu interés en el trabajo; una frase diciendo que esperás volver a encontrarte; cierre y firma.
-- **Modelo de nota para la jornada:** saludo; una frase para agradecerle el tiempo de pasar el día con vos y responder tus preguntas; una frase con una a tres cosas que aprendiste; una frase sobre lo valiosa que fue la experiencia y que esperás volver a encontrarte; «Atentamente» y firma.
+- **Modelo de nota para la jornada:** saludo; una frase para agradecerle el tiempo de pasar el día con vos y responder tus preguntas; una frase con una a tres cosas que aprendiste; una frase sobre lo valiosa que fue la experiencia y que esperás volver a encontrarte; "Atentamente" y firma.
 - **Seguridad:** elegí anfitriones de confianza y lugares de trabajo sin riesgos para alguien sin experiencia. El participante observa y pregunta: no opera máquinas ni hace tareas peligrosas.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

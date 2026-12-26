@@ -176,7 +176,7 @@ Aprendé sobre dos agencias de las Naciones Unidas que trabajan por los bosques.
 ## Cierre
 - ¿Qué aprendiste sobre el trabajo de la ONU en temas forestales?
 - ¿Cómo pueden las agencias internacionales ayudar a proteger los bosques?
-- ¿Qué compromiso adquieres para involucrarte en iniciativas internacionales?
+- ¿Qué compromiso asumís para involucrarte en iniciativas internacionales?
 
 ---
 ## Texto original completo de la actividad

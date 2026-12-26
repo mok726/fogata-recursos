@@ -165,7 +165,7 @@ translation_notice:
 # ¡Promesa del Agua!
 
 ## Resumen
-¿Has pensado cómo se distribuye el agua de nuestro planeta? El 97,5 por ciento es agua salada y solo el 2,5 por ciento es agua dulce. Además, el agua dulce atrapada en glaciares y casquetes polares es del 2,2 por ciento, dejando solo el 0,8 por ciento del agua total de la Tierra disponible para el uso humano diario. El agua disponible para los humanos debe ser compartida por todos en el mundo, y por eso es importante no desperdiciarla. En esta actividad, los participantes reflexionan sobre el uso del agua y crean una promesa grupal para conservarla.
+¿Pensaste cómo se distribuye el agua de nuestro planeta? El 97,5 por ciento es agua salada y solo el 2,5 por ciento es agua dulce. Además, el agua dulce atrapada en glaciares y casquetes polares es del 2,2 por ciento, dejando solo el 0,8 por ciento del agua total de la Tierra disponible para el uso humano diario. El agua disponible para los humanos debe ser compartida por todos en el mundo, y por eso es importante no desperdiciarla. En esta actividad, los participantes reflexionan sobre el uso del agua y crean una promesa grupal para conservarla.
 
 ## Preparación
 1. Prepará el papel grande para el cartel y los materiales de arte.

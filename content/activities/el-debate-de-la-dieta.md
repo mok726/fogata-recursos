@@ -178,7 +178,7 @@ Debatí sobre la influencia de los medios de comunicación en los trastornos ali
 ## Cierre
 - ¿Son los medios de comunicación los culpables?
 - ¿O es la gente responsable de informarse?
-- ¿Qué compromiso adquieres para promover una imagen corporal saludable?
+- ¿Qué compromiso asumís para promover una imagen corporal saludable?
 
 ---
 ## Texto original completo de la actividad

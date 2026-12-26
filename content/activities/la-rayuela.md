@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ La **rayuela** se dibuja con tiza en el piso: una fila de casilleros numerados d
 6. Pierde el turno si pisa una línea, apoya los dos pies en un casillero simple o se cae. Cuando vuelve a jugar, sigue desde el casillero donde falló.
 
 ### Paso 2: Inventar una rayuela
-2. Cada grupo inventa su propia rayuela: en espiral, con casilleros «trampa» o con pruebas en el cielo (por ejemplo, decir un refrán). Después juegan en la de otro grupo.
+2. Cada grupo inventa su propia rayuela: en espiral, con casilleros "trampa" o con pruebas en el cielo (por ejemplo, decir un refrán). Después juegan en la de otro grupo.
 
 ## Cierre
 

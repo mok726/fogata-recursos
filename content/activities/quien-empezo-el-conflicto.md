@@ -4,11 +4,11 @@ duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/quien-empezo-el-conflicto/"
 description: "Tres narradores cuentan la misma historia de un conflicto, cada uno desde el punto de vista de otra persona de la historia. Después de cada versión, el grupo decide quién tuvo la culpa, y ve cómo cambia su opinión."
-summary: "Contar el mismo conflicto desde tres puntos de vista y ver cómo cambia quién «tiene la culpa»."
+summary: "Contar el mismo conflicto desde tres puntos de vista y ver cómo cambia quién \"tiene la culpa\"."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Who Caused The Conflict?»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Who Caused The Conflict?\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -63,7 +63,7 @@ references:
   - title: "Who Caused The Conflict?"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -123,7 +123,7 @@ rama_rovers:
 # ¿Quién Empezó el Conflicto?
 
 ## Resumen
-Tres narradores cuentan la misma historia de un conflicto, cada uno desde los ojos de otra persona que participó. Después de cada versión el grupo decide, en diez segundos, quién causó el conflicto. Es una actividad de la etapa «De Pie».
+Tres narradores cuentan la misma historia de un conflicto, cada uno desde los ojos de otra persona que participó. Después de cada versión el grupo decide, en diez segundos, quién causó el conflicto. Es una actividad de la etapa "De Pie".
 
 ## Objetivos
 - Ponerse en el lugar de los demás y mirar un conflicto desde distintas perspectivas.
@@ -148,16 +148,16 @@ Tres narradores cuentan la misma historia de un conflicto, cada uno desde los oj
 - Si todos en la historia hubieran pensado en las otras perspectivas, ¿cómo podría haber cambiado la situación?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Pedí que las historias no involucren a otras personas del grupo, para que nadie quede expuesto.
 
 ## Texto original completo de la actividad
 
-Actividad «Who Caused The Conflict?» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Who Caused The Conflict?" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 WHO CAUSED THE CONFLICT? Get inside the world of others and view conflict situations from different perspectives. BE PREPARED This activity works best in groups of up to five people. YOU WILL NEED Pens and paper optional. ACTIVITY STEPS 1. Choose three storytellers. 2. The first storyteller has 90 seconds to tell a story about themselves involving conflict. It can be as simple as something that happened to them today. The story needs to include interactions with other people. Everyone has ten seconds to decide who caused the conflict. 3. Now the second storyteller has 90 seconds to tell the same story, but from the point of view of one of the other people in the story. Do not be afraid to invent a back story for the people you play! Everyone has ten seconds to decide who caused the conflict (you can change your mind). 4. Now the third storyteller has 90 seconds to tell the story from the point of view of a different character in the story. Everyone has ten seconds to decide who caused the conflict. Have you changed your minds again? 5. Let’s reflect • Did telling the story from different points of view help you think about the situation differently? • If everyone in the story thought about the different perspectives, how do you think the situation may have changed? If you are having trouble thinking of a story you can choose to use the suggestion cards on page 60.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Who Caused The Conflict?». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Who Caused The Conflict?". London: WAGGGS.

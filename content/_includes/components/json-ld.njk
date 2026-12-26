@@ -2,7 +2,7 @@
    WebSite en la portada, LearningResource en cada ficha. #}
 {% set ld = page | jsonLd({
   title: title,
-  description: pageDescription | trim,
+  description: (description or site.description) | trim,
   image: ogImage if ogType == "article" else "",
   author: author,
   age: age,

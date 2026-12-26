@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -138,19 +138,19 @@ rama_rovers:
 - Jugar sin excluir a nadie.
 
 ## Preparación
-1. Elegí dos chicos para hacer el puente. Cada uno elige, sin que los demás escuchen, una palabra secreta: por ejemplo, uno es «pera» y el otro «manzana» (pueden ser colores, animales o lo que quieran).
+1. Elegí dos chicos para hacer el puente. Cada uno elige, sin que los demás escuchen, una palabra secreta: por ejemplo, uno es "pera" y el otro "manzana" (pueden ser colores, animales o lo que quieran).
 
 ## Desarrollo
 
 ### Paso 1: El puente y la canción
 1. Los dos del puente se toman de las manos con los brazos en alto.
 2. El resto, en fila y tomado de la cintura o de los hombros, pasa por debajo cantando el diálogo tradicional:
-   - Fila: «Martín pescador, ¿me dejará pasar?»
-   - Puente: «Pasará, pasará, pero el último quedará».
-3. En «quedará», el puente baja los brazos y atrapa a quien está pasando.
+   - Fila: "Martín pescador, ¿me dejará pasar?"
+   - Puente: "Pasará, pasará, pero el último quedará".
+3. En "quedará", el puente baja los brazos y atrapa a quien está pasando.
 
 ### Paso 2: La elección secreta
-4. El puente le pregunta en voz baja: «¿Pera o manzana?». Según lo que elija, se ubica detrás de uno de los dos del puente, tomándolo de la cintura.
+4. El puente le pregunta en voz baja: "¿Pera o manzana?". Según lo que elija, se ubica detrás de uno de los dos del puente, tomándolo de la cintura.
 5. Se repite hasta que todos fueron atrapados.
 
 ### Paso 3: El final
@@ -167,5 +167,5 @@ rama_rovers:
 - Juntar las rondas que traigan los chicos de sus casas y armar un cancionero de rondas de la Manada.
 
 ## Notas para el educador
-- **Letra:** la ronda es anónima y tradicional. Hay muchas versiones (por ejemplo, «Martín pescador, ¿se podrá pasar?»): usá la que conozcan los chicos.
+- **Letra:** la ronda es anónima y tradicional. Hay muchas versiones (por ejemplo, "Martín pescador, ¿se podrá pasar?"): usá la que conozcan los chicos.
 - **Seguridad:** en la cinchada final con brazos (sin soga), pedí que tiren despacio y sin soltar de golpe.

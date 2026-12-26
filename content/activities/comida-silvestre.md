@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -150,7 +150,7 @@ Un juego de conocimiento de la naturaleza, que se puede hacer por patrullas o de
 ## Desarrollo
 1. El que dirige plantea la situación: supongamos que no hay carnicerías, panaderías, almacenes ni verdulerías, y que tenemos que vivir de lo que da la naturaleza en nuestra zona.
 2. Cada jugador o patrulla tiene que nombrar por lo menos doce clases distintas de comida silvestre que se puedan conseguir en la Argentina (o en la región donde estamos): frutos, plantas, animales, peces, etc.
-3. Ojo con la palabra «clases»: dos especies parecidas no cuentan como dos clases distintas. Por ejemplo, un pejerrey y una trucha cuentan como una sola clase de comida: pescado de río.
+3. Ojo con la palabra "clases": dos especies parecidas no cuentan como dos clases distintas. Por ejemplo, un pejerrey y una trucha cuentan como una sola clase de comida: pescado de río.
 
 **Cómo se cumple:** cumple la prueba el que llega a doce clases distintas. El original no dice cómo se gana si se juega entre varios; una opción es que gane el que nombra más clases válidas.
 

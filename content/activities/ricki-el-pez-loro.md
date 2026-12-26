@@ -9,7 +9,7 @@ summary: "Jugar a ser un ecosistema marino para ver cómo el cambio climático d
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Animales y plantas marinos: Pirámide humana» (Para niñas de 7 a 10 años); «Animales y plantas marinos: Ricki, el pez loro» (Para niñas de 11 a 15 años); «Animales y plantas marinos: Ricki, el pez loro» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Animales y plantas marinos: Pirámide humana\" (Para niñas de 7 a 10 años); \"Animales y plantas marinos: Ricki, el pez loro\" (Para niñas de 11 a 15 años); \"Animales y plantas marinos: Ricki, el pez loro\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -95,7 +95,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -148,7 +148,7 @@ rama_rovers:
 # Ricki el Pez Loro
 
 ## Resumen
-Los mares también son ecosistemas, y el cambio climático los está dañando: el agua más caliente y más ácida blanquea y mata los corales, que dan comida y refugio a muchas especies. Estas propuestas lo muestran jugando, con Ricki, un pez loro que busca dónde vivir. Pertenece al subtema «Animales y plantas» de la etapa «Explora los problemas».
+Los mares también son ecosistemas, y el cambio climático los está dañando: el agua más caliente y más ácida blanquea y mata los corales, que dan comida y refugio a muchas especies. Estas propuestas lo muestran jugando, con Ricki, un pez loro que busca dónde vivir. Pertenece al subtema "Animales y plantas" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender qué es un ecosistema y la biodiversidad.
@@ -165,7 +165,7 @@ Los mares también son ecosistemas, y el cambio climático los está dañando: e
 ## Desarrollo
 
 ### Manada: La pirámide del mar (60 min)
-1. **Debate (10 min).** Tres equipos: **plantas**, **animales** y **humanos** (dos personas como máximo). Plantas: ¿cómo nos ayudan las plantas cada día? Animales: ¿cómo nos ayudan los animales? Humanos: nombren todas las plantas y animales que usamos cada día, incluidas las cosas «ocultas» (remedios de plantas, bosques donde jugamos, productos de animales). El cambio climático desordena el tiempo: algunos seres vivos ya no sobreviven en su ecosistema porque se vuelve muy caluroso, frío o lluvioso, y las tormentas e incendios lo destruyen.
+1. **Debate (10 min).** Tres equipos: **plantas**, **animales** y **humanos** (dos personas como máximo). Plantas: ¿cómo nos ayudan las plantas cada día? Animales: ¿cómo nos ayudan los animales? Humanos: nombren todas las plantas y animales que usamos cada día, incluidas las cosas "ocultas" (remedios de plantas, bosques donde jugamos, productos de animales). El cambio climático desordena el tiempo: algunos seres vivos ya no sobreviven en su ecosistema porque se vuelve muy caluroso, frío o lluvioso, y las tormentas e incendios lo destruyen.
 2. **La pirámide del ecosistema (15 min).** Marquen un gran círculo en el piso: es el ecosistema, y todos están adentro. Armen la pirámide humana de tres pisos más firme que puedan y bájense con cuidado. Los humanos salen del círculo y, durante unos 30 segundos, persiguen a los demás: quien es tocado se sienta afuera. Vuelvan a armar la pirámide sin ellos. Repitan hasta que ya no se pueda armar una de tres pisos.
 3. **Charla (10 min).** ¿Qué aprendieron? ¿Cómo se relaciona con los ecosistemas reales? ¿Qué pasaría si sacáramos tantas plantas y animales que nos quedáramos sin agua, sin comida o sin protección ante los desastres?
 4. **El ecosistema marino perfecto (25 min).** Cada uno dibuja un animal del mar y el mejor hábitat para él, con su comida, su refugio y su agua, prestando atención a lo que el cambio climático podría alterar. ¿Qué podemos hacer para cuidar los ecosistemas del mar?
@@ -201,10 +201,10 @@ Los mares también son ecosistemas, y el cambio climático los está dañando: e
 - La pirámide humana se arma sobre pasto, arena o colchonetas, con los más grandes y fuertes abajo, y se desarma con cuidado. Si no es segura para tu grupo, reemplazala por la telaraña de lana.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En Argentina no hay arrecifes de coral, pero el Mar Argentino tiene sus propios ecosistemas amenazados por el calentamiento y la contaminación (bosques de algas, colonias de pingüinos, ballenas). Podés cambiar a Ricki por un animal de nuestra costa.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Animales y plantas marinos: Pirámide humana» (Para niñas de 7 a 10 años); «Animales y plantas marinos: Ricki, el pez loro» (Para niñas de 11 a 15 años); «Animales y plantas marinos: Ricki, el pez loro» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Animales y plantas marinos: Pirámide humana" (Para niñas de 7 a 10 años); "Animales y plantas marinos: Ricki, el pez loro" (Para niñas de 11 a 15 años); "Animales y plantas marinos: Ricki, el pez loro" (Para niñas de 16+ años).

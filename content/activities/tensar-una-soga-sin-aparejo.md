@@ -4,7 +4,7 @@ title: "Tensar una Soga sin Aparejo"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/tensar-una-soga-sin-aparejo/"
-description: "Dos trucos de una revista scout de 1953 para dejar bien tensa una soga entre dos árboles cuando no hay aparejo: dar vueltas alrededor del árbol y tirar «como la cuerda de un arco» desde un costado."
+description: "Dos trucos de una revista scout de 1953 para dejar bien tensa una soga entre dos árboles cuando no hay aparejo: dar vueltas alrededor del árbol y tirar \"como la cuerda de un arco\" desde un costado."
 summary: "Dos trucos para tensar una soga larga entre árboles."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «The Bristol Tackle» (2012)"
+  - title: "Ropes and Poles, \"The Bristol Tackle\" (2012)"
     url: "https://ropesandpoles.blogspot.com/2012/08/the-bristol-tackle.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -83,7 +83,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «The Bristol Tackle» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"The Bristol Tackle\" (CC BY-NC-SA 2.5)"
     year: 2012
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -163,7 +163,7 @@ En el campamento siempre hay que tensar sogas largas: para un tendedero, un told
 
 ## Notas para el educador
 - Una soga que va a cargar personas (por ejemplo, una tirolesa) necesita equipo y técnica especial, y siempre la supervisión de alguien con formación. Esta ficha es solo para tendederos, toldos, cercos y líneas de seguridad.
-- Esta ficha combina dos entradas del blog: «The Bristol Tackle» y «Another rough and ready tackle», las dos tomadas del anuario scout inglés de 1953.
+- Esta ficha combina dos entradas del blog: "The Bristol Tackle" y "Another rough and ready tackle", las dos tomadas del anuario scout inglés de 1953.
 
 ---
-**Fuente:** adaptada de la entrada «The Bristol Tackle» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/08/the-bristol-tackle.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "The Bristol Tackle" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/08/the-bristol-tackle.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

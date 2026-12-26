@@ -166,7 +166,7 @@ Sirve para soluciones físicas: objetos, construcciones o productos. Los protago
 
 ## Notas para el educador
 - **Sugerencia de planilla:** ¿qué funciona?, ¿qué no?, ¿qué cambiarías?, ¿qué pregunta te queda?
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

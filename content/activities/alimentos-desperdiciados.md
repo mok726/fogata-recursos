@@ -186,7 +186,7 @@ Anotá cuánta comida desecha tu familia durante una semana y buscá formas de r
 ## Cierre
 - ¿Cuánta comida desperdiciaste en una semana?
 - ¿Cómo te hizo sentir ver la cantidad de comida desperdiciada?
-- ¿Qué compromiso adquieres para reducir el desperdicio de alimentos?
+- ¿Qué compromiso asumís para reducir el desperdicio de alimentos?
 
 ---
 ## Texto original completo de la actividad

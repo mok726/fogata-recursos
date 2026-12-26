@@ -9,7 +9,7 @@ summary: "Compartir lo mejor que encontramos en internet y enseñárselo a otros
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Lo mejor de la web / Comparte el conocimiento» (p. 44)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Lo mejor de la web / Comparte el conocimiento\" (p. 44)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -143,11 +143,11 @@ Hay tantos sitios buenos en internet que es imposible probarlos todos. Compartir
 - ¿Cómo podría ayudar esta lista a alguien que busca sitios nuevos o que se conecta a internet por primera vez?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Lo mejor de la web / Comparte el conocimiento», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Lo mejor de la web / Comparte el conocimiento", traducida al rioplatense y adaptada.
 - Para mapas mentales y presentaciones el original menciona Canva, MindMup, Google Slides, Prezi y PowerPoint; sirve cualquier herramienta, o papel y lápiz.
 - Revisá la lista antes de colgarla o compartirla: que todo lo recomendado sea apto para la edad del grupo.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Lo mejor de la web / Comparte el conocimiento».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Lo mejor de la web / Comparte el conocimiento".

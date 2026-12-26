@@ -180,7 +180,7 @@ Investigá cómo el hambre afecta a las personas en tu región o país. Elaborá
 ## Cierre
 - ¿Cuáles son las principales causas del hambre en tu área?
 - ¿Qué está haciendo la comunidad local para abordar el problema?
-- ¿Qué compromiso adquieres para ayudar a combatir el hambre en tu comunidad?
+- ¿Qué compromiso asumís para ayudar a combatir el hambre en tu comunidad?
 
 ---
 ## Texto original completo de la actividad

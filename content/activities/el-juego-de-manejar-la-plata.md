@@ -12,7 +12,7 @@ summary: "Manejar el presupuesto, los ahorros y los préstamos de un hogar duran
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #20: The Money Management Game»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #20: The Money Management Game\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,8 +34,8 @@ materials:
   - "Billetes de juego de $1, $5, $10, $20, $50 y $100 (o en moneda local), suficientes para todos los equipos"
   - "Tarjetas de sucesos fotocopiadas (una copia de cada tarjeta por equipo) y una caja para sacarlas"
   - "Dos cajas por equipo: su cuenta en el banco y su cuenta en el club de ahorro"
-  - "Afiches «Banco del barrio» y «Club de ahorro» (abajo) y un calendario de tres meses"
-  - "Planilla de ingresos y gastos (una por equipo) y planilla «¡Presupuestalo! ¡Anotalo!» (tres por equipo)"
+  - "Afiches \"Banco del barrio\" y \"Club de ahorro\" (abajo) y un calendario de tres meses"
+  - "Planilla de ingresos y gastos (una por equipo) y planilla \"¡Presupuestalo! ¡Anotalo!\" (tres por equipo)"
   - "Lápices, marcadores y papelitos autoadhesivos"
   - "Un papelito con $9, otro con $15 y otro con $20 en una caja chica (para las tarjetas de fotos)"
 tools: []
@@ -156,15 +156,15 @@ Los participantes juegan un juego de manejo de la plata en el que usan todo lo q
 ## Preparación
 - Conviene haber hecho antes las fichas de esta sección (cuidar la plata, manejo personal y servicios financieros).
 - Prepará billetes chicos para repartir a los equipos (ver materiales). Adaptá los montos y la moneda: los del juego son proporciones simples, no precios reales.
-- Armá el afiche **«Banco del barrio»** y pegalo detrás de una mesa con una caja por equipo (su «cuenta en el banco»).
-- Armá el afiche **«Club de ahorro»** y pegalo detrás de otra mesa con una caja por equipo (su «cuenta en el club»).
-- Fotocopiá las **tarjetas de sucesos**: de cada tarjeta, tantas copias como equipos. Cada tarjeta indica el mes y el día en que se saca (por ejemplo, «Mes 1.13» se saca el día 13 del mes 1).
-- Fotocopiá la planilla **«¡Presupuestalo! ¡Anotalo!»** (tres por equipo, una por mes) y la de **ingresos y gastos** (una por equipo).
+- Armá el afiche **"Banco del barrio"** y pegalo detrás de una mesa con una caja por equipo (su "cuenta en el banco").
+- Armá el afiche **"Club de ahorro"** y pegalo detrás de otra mesa con una caja por equipo (su "cuenta en el club").
+- Fotocopiá las **tarjetas de sucesos**: de cada tarjeta, tantas copias como equipos. Cada tarjeta indica el mes y el día en que se saca (por ejemplo, "Mes 1.13" se saca el día 13 del mes 1).
+- Fotocopiá la planilla **"¡Presupuestalo! ¡Anotalo!"** (tres por equipo, una por mes) y la de **ingresos y gastos** (una por equipo).
 - Dibujá los **calendarios de los tres meses** en afiches o en el pizarrón.
 
 ## Desarrollo
 **Motivación (menos de 1 minuto)**
-- «¡Bienvenidos! Vamos a jugar un juego en el que van a tener que manejar plata, usando todo lo que charlamos en este ciclo».
+- "¡Bienvenidos! Vamos a jugar un juego en el que van a tener que manejar plata, usando todo lo que charlamos en este ciclo".
 
 **Información: ¡las cosas pasan! (15 minutos)**
 
@@ -177,9 +177,9 @@ Los participantes juegan un juego de manejo de la plata en el que usan todo lo q
 
 *C. Instrucciones (explicalas antes de empezar)*
 1. La meta de cada equipo es alcanzar una **meta financiera**, que le va a tocar con la tarjeta del día 13 del mes 1.
-2. Al empezar, cada equipo recibe: a. la planilla de ingresos y gastos; b. la plata de su ingreso del mes; c. la planilla «¡Presupuestalo! ¡Anotalo!» del mes. (Como variante, la planilla de ingresos y gastos puede cambiar de un mes a otro).
+2. Al empezar, cada equipo recibe: a. la planilla de ingresos y gastos; b. la plata de su ingreso del mes; c. la planilla "¡Presupuestalo! ¡Anotalo!" del mes. (Como variante, la planilla de ingresos y gastos puede cambiar de un mes a otro).
 3. Cada equipo arma su presupuesto del mes siguiendo el calendario para planificar lo que va a pasar.
-4. Quien coordina anuncia cada acción del calendario, da entre dos y cinco minutos y pasa a cobrar los pagos de cada equipo. Cuánto dura cada «día» lo decidís vos: anunciás cuándo empieza un día nuevo, y algunos pueden ser más largos según las actividades y cómo avanza el grupo. Marcá el día actual con un papelito o un alfiler.
+4. Quien coordina anuncia cada acción del calendario, da entre dos y cinco minutos y pasa a cobrar los pagos de cada equipo. Cuánto dura cada "día" lo decidís vos: anunciás cuándo empieza un día nuevo, y algunos pueden ser más largos según las actividades y cómo avanza el grupo. Marcá el día actual con un papelito o un alfiler.
 5. **Tarjetas de sucesos:** cuando lo anunciás, cada equipo manda a alguien a la mesa a sacar una tarjeta al azar. Anotás en tu copia de la planilla de ese equipo lo que dice la tarjeta y hacés lo que corresponda. Si es un pago inmediato, lo cobrás en el momento.
 6. Leé las condiciones del banco y del club de ahorro (afiches). Al negociar el interés de un préstamo del banco, tené en cuenta la situación del equipo y cómo lleva sus registros: si los registros están bien llevados, las condiciones son mejores.
 7. Cada equipo puede pedir prestado una sola vez al banco y una sola vez al club. A otros participantes les pueden pedir o prestar todas las veces que quieran.
@@ -222,7 +222,7 @@ Los participantes juegan un juego de manejo de la plata en el que usan todo lo q
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
 - El original aclara que en comunidades que siguen la banca islámica los ahorros y préstamos del juego van sin interés ni cargos.
-- El calendario del original tiene algunos días que no coinciden con las tarjetas (por ejemplo, una tarjeta del día 14 dice «mañana, 29»); acá se ordenó para que cada tarjeta se saque en su día y «mañana» sea el día siguiente.
+- El calendario del original tiene algunos días que no coinciden con las tarjetas (por ejemplo, una tarjeta del día 14 dice "mañana, 29"); acá se ordenó para que cada tarjeta se saque en su día y "mañana" sea el día siguiente.
 - Con la inflación argentina, podés sumar una variante: a partir del mes 2, la comida y el transporte suben un porcentaje fijo, y el equipo que ahorró en el banco recibe el interés.
 
 ### Afiche: Club de ahorro

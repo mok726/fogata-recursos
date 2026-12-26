@@ -8,7 +8,7 @@ summary: "Reglas de seguridad, armado, leñero y encendedores caseros."
 author:
   - "Scouts South Africa"
 source:
-  - "Scouts South Africa – Pro-Plan Chart No. 27: «Fire Lore»"
+  - "Scouts South Africa – Pro-Plan Chart No. 27: \"Fire Lore\""
 original: false
 Origin: "Scouts South Africa - Pro-Plan Charts"
 version: "DRAFT"
@@ -57,7 +57,7 @@ tags:
   - "encender-fuego"
 link:
   - url: "https://scoutwiki.scouts.org.za/w/images/e/ec/Pro-Plan-Chart-27-Fire-Lore.pdf"
-    caption: "Planilla original: Pro-Plan Chart No. 27 «Fire Lore» (Scouts South Africa, PDF en inglés)"
+    caption: "Planilla original: Pro-Plan Chart No. 27 \"Fire Lore\" (Scouts South Africa, PDF en inglés)"
     icon: "pdf"
   - url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
     caption: "Pro-Plan Charts históricas en la ScoutWiki de Scouts South Africa"
@@ -68,8 +68,8 @@ references:
     author: "Scouts South Africa"
     year: 2022
     url: "https://scoutwiki.scouts.org.za/w/images/e/ec/Pro-Plan-Chart-27-Fire-Lore.pdf"
-  - title: "Cuaderno de Campo N.º 12: Fuegos, «La reserva de leña» y «El apagado» (versión parecida)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Cuaderno de Campo N.º 12: Fuegos, \"La reserva de leña\" y \"El apagado\" (versión parecida)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2004
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 license:
@@ -150,7 +150,7 @@ La planilla Pro-Plan N.º 27 junta en una hoja lo que todo scout tiene que saber
 3. Seguí la pirámide con palos más gruesos.
 4. Por último, sumá la leña gruesa y encendé por la abertura.
 
-La planilla aclara que este armado básico es la base de todos los demás fuegos (ver «Ocho Fogones de Campamento»).
+La planilla aclara que este armado básico es la base de todos los demás fuegos (ver "Ocho Fogones de Campamento").
 
 **Estación 3: el leñero.** Armen con estacas un estante para tener separada la leña fina, la mediana y la gruesa. De noche se tapa.
 

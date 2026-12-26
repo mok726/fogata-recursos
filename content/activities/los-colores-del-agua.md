@@ -144,7 +144,7 @@ rama_rovers:
 # ¡Los Colores del Agua!
 
 ## Resumen
-Fotografía diferentes tipos de agua en diferentes condiciones de luz para capturar los distintos colores y texturas que puede tener.
+Sacale fotos a distintos tipos de agua en diferentes condiciones de luz para capturar los distintos colores y texturas que puede tener.
 
 ## Preparación
 1. Prepará una cámara.

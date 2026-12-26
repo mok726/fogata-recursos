@@ -8,7 +8,7 @@ summary: "Mirar las estrellas para maravillarse y pensar nuestro lugar en el uni
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La tête dans les étoiles_Éclaireurs fiche 1» (Éclaireurs); «La tête dans les étoiles» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La tête dans les étoiles_Éclaireurs fiche 1\" (Éclaireurs); \"La tête dans les étoiles\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -51,10 +51,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/899-tete_dans_etoiles_eclaireurs_fiche_1"
-    caption: "Ficha original: «La tête dans les étoiles_Éclaireurs fiche 1» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"La tête dans les étoiles_Éclaireurs fiche 1\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/898-tete_dans_etoiles"
-    caption: "Ficha original: «La tête dans les étoiles» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"La tête dans les étoiles\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -94,7 +94,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -171,15 +171,15 @@ Dejen un rato de silencio mirando el cielo antes de levantarse. Quien quiera pue
 ## Notas para el educador
 - **El cielo del sur:** Les Scouts toma como referencia la Osa Mayor, que se ve en el hemisferio norte. En Argentina, usen la Cruz del Sur y las Tres Marías (el cinturón de Orión), y aprovechen para ubicar el polo sur celeste.
 - **Para ir más lejos (Caminantes):** las constelaciones tienen leyendas sobre su origen y sus nombres (Casiopea, Andrómeda, Hércules…). Sumen también relatos de los pueblos originarios sobre el cielo, por ejemplo las leyendas guaraníes, mapuches o qom sobre la Vía Láctea y las Pléyades.
-- **Invertir la mirada:** Les Scouts propone leer el fragmento de «Tierra de hombres» de Antoine de Saint-Exupéry en el que recuerda su primera noche de vuelo sobre Argentina, cuando las luces de las casas en el campo brillaban como estrellas, cada una «el milagro de una conciencia». Está en francés en el texto original de abajo; búsquenlo en una edición en español. Es la base de la ficha [El Milagro de una Conciencia](../el-milagro-de-una-conciencia/).
+- **Invertir la mirada:** Les Scouts propone leer el fragmento de "Tierra de hombres" de Antoine de Saint-Exupéry en el que recuerda su primera noche de vuelo sobre Argentina, cuando las luces de las casas en el campo brillaban como estrellas, cada una "el milagro de una conciencia". Está en francés en el texto original de abajo; búsquenlo en una edición en español. Es la base de la ficha [El Milagro de una Conciencia](../el-milagro-de-una-conciencia/).
 - **Seguridad:** de noche, cuenten a todos al salir y al volver, lleven linternas (mejor con luz roja, para no encandilar la vista) y abríguense: el suelo enfría rápido.
 - **Ficha relacionada:** [Mirar las Estrellas](../mirar-las-estrellas/), de Baden-Powell, se centra en reconocer estrellas y constelaciones.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «La tête dans les étoiles_Éclaireurs fiche 1»
+### Éclaireurs: "La tête dans les étoiles_Éclaireurs fiche 1"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/899-tete_dans_etoiles_eclaireurs_fiche_1>
 
@@ -236,7 +236,7 @@ Lien vers le site de téléchargement : c’est un logiciel gratuit très sympa 
 - Mise à jour le : 05/10/2022
 - Auteur : Les Scouts
 
-### Pionniers: «La tête dans les étoiles»
+### Pionniers: "La tête dans les étoiles"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/898-tete_dans_etoiles>
 

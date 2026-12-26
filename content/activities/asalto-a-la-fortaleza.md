@@ -9,10 +9,10 @@ summary: "Defender tu fortín y robar los tesoros del otro."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
-  - "«Juegos de noche» (Ágora Marianista, marianistas.org)"
+  - "\"Juegos de noche\" (Ágora Marianista, marianistas.org)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -71,7 +71,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
   - title: "Juegos de noche (documento descargable)"
@@ -87,10 +87,10 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Ágora Marianista"
-    role: "autor del texto de la variante («Juegos de noche»)"
+    role: "autor del texto de la variante (\"Juegos de noche\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -166,7 +166,7 @@ Juego nocturno de ataque y defensa: dos bandos, cada uno con su fortín lleno de
 También se puede jugar entre varios bandos a la vez, todos contra todos, como en el TEG.
 
 ### Variante: Protegiendo las Bases (para un salón o un patio)
-De «Juegos de noche» (Ágora Marianista). Se arman grupos de unas 7 personas, cada uno con un tesoro propio a la vista (porotos, bolitas…). Un integrante de cada grupo cuida la base tocando con una colchoneta enrollada a los que vienen a robar; los demás corren a robar los tesoros de las otras bases, separadas 50 metros o más. Cada uno lleva una sola pieza por vez, las bases van pegadas a la pared y el tesoro no se esconde. Si les parece, se puede marcar una «Zona de los Dioses» por la que hay que pasar al ir y al volver, donde los dirigentes también pueden tocar a los «mortales» con la colchoneta.
+De "Juegos de noche" (Ágora Marianista). Se arman grupos de unas 7 personas, cada uno con un tesoro propio a la vista (porotos, bolitas…). Un integrante de cada grupo cuida la base tocando con una colchoneta enrollada a los que vienen a robar; los demás corren a robar los tesoros de las otras bases, separadas 50 metros o más. Cada uno lleva una sola pieza por vez, las bases van pegadas a la pared y el tesoro no se esconde. Si les parece, se puede marcar una "Zona de los Dioses" por la que hay que pasar al ir y al volver, donde los dirigentes también pueden tocar a los "mortales" con la colchoneta.
 
 ## Cierre
 - ¿Qué les sirvió más: atacar con todos o dejar gente cuidando el fortín?
@@ -174,15 +174,15 @@ De «Juegos de noche» (Ágora Marianista). Se arman grupos de unas 7 personas, 
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - La colchoneta de la variante solo toca, no golpea: si alguien se pasa, queda afuera de la base.
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -211,8 +211,8 @@ Reglas: Cada miembro sólo podrá llevar una pieza del tesoro a la vez. Las base
 Opcional: Si los monitores lo ven oportuno pueden instalar una "Zona de los Dioses" por la que todos tendrán que pasar cada vez cuando vayan a robar y cuando vuelvan con lo robado. En esa zona los scouters podrán castigar a los mortales atizándoles también con las esterillas.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Asalto a la Fortaleza». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Asalto a la Fortaleza". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
-**Fuente:** «Juegos de noche», documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego «Protegiendo las Bases».
+**Fuente:** "Juegos de noche", documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego "Protegiendo las Bases".
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

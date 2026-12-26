@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -195,7 +195,7 @@ rope on to the first with a reef, and so on; 3rd ties sheetbend; 4th ties fisher
 Teams of six in line. Nos. 1, 2, 3, 4, each have a bit of rope, 6th player stands opposite the centre of his team. No. 1 ties one end of his rope round himself (bowline). No. 2 ties his on to the other end (reef). No. 3 ties his on to the other end of No. 2‘s (sheetbend). No. 4 ties his on to the other end of No. 3’s (fisherman). No. 5 ties other end of No. 4’s to his own leg (clove-hitch). No. 6 ties a sheepshank in middle.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, «Knotting Relay» y n.º 9, «Knotting Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, "Knotting Relay" y n.º 9, "Knotting Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

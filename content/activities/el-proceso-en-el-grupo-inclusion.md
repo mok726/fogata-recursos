@@ -12,12 +12,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Integrar, una nueva aventura», del Movimiento Scout Católico (1993)"
+  - "Basada en \"Integrar, una nueva aventura\", del Movimiento Scout Católico (1993)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - msc
 
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Integrar, una nueva aventura», del Movimiento Scout Católico (1993); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Fichas de actividades para las ramas/secciones educativas\" (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Integrar, una nueva aventura\", del Movimiento Scout Católico (1993); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -91,7 +91,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -147,17 +147,17 @@ Un caso práctico para analizar y desarrollar un proceso de inclusión en el gru
 - Saber planificar un proceso de inclusión con objetivos claros.
 - Adaptar las actividades a las posibilidades de cada integrante.
 
-> **Nota sobre el lenguaje:** el original habla de «integración». Hoy se habla de **inclusión**: no es la persona la que se adapta al grupo, sino el grupo el que cambia para que todos participen.
+> **Nota sobre el lenguaje:** el original habla de "integración". Hoy se habla de **inclusión**: no es la persona la que se adapta al grupo, sino el grupo el que cambia para que todos participen.
 
 ## Desarrollo
 Es un juego de rol: los rovers son jefes de grupo y deciden según su criterio. El caso llega **por entregas**. Cada entrega dura unos 10 minutos y trae opciones para discutir:
-1. **Primera entrega.** Sos responsable del grupo scout y querés plantear la inclusión de chicos con discapacidad. ¿Cuál es el primer paso? Opciones: buscar información profesional; preguntarle a otros grupos; pedirle ayuda a un amigo; armar una estrategia porque el clima del equipo no está fácil; imponerlo porque «es un principio del escultismo»; hablarlo solo con la rama de más confianza.
-2. **Segunda entrega.** El equipo de dirigentes aceptó trabajar el tema. Ahora llega el pedido concreto: una institución propone que Jaime, un chico con síndrome de Down, se sume al grupo. ¿Cómo lo presentan? Opciones: centrarse en la rama que «seguro» le toca; buscar que digan que sí porque da prestigio; dejarlo totalmente abierto y quitarle importancia al pedido; avisar que Jaime llega el sábado.
+1. **Primera entrega.** Sos responsable del grupo scout y querés plantear la inclusión de chicos con discapacidad. ¿Cuál es el primer paso? Opciones: buscar información profesional; preguntarle a otros grupos; pedirle ayuda a un amigo; armar una estrategia porque el clima del equipo no está fácil; imponerlo porque "es un principio del escultismo"; hablarlo solo con la rama de más confianza.
+2. **Segunda entrega.** El equipo de dirigentes aceptó trabajar el tema. Ahora llega el pedido concreto: una institución propone que Jaime, un chico con síndrome de Down, se sume al grupo. ¿Cómo lo presentan? Opciones: centrarse en la rama que "seguro" le toca; buscar que digan que sí porque da prestigio; dejarlo totalmente abierto y quitarle importancia al pedido; avisar que Jaime llega el sábado.
 3. **Tercera entrega.** Las ramas responden: una se siente preparada solo para un chico con síndrome de Down; otra acepta a cualquiera menos a alguien en silla de ruedas, porque el local tiene escaleras; otra quiere trabajar con chicos ciegos porque conoció a un grupo que hacía deporte adaptado; y los rovers prefieren armar un proyecto sobre exclusión social. ¿Qué hacés? Opciones: ofrecer lugares a todas las instituciones; quedarse solo con Jaime; uno por rama, elegido por cada rama; contactar solo a las instituciones grandes y conocidas.
 4. **Cuarta entrega.** Quedó uno por rama y los dirigentes necesitan apoyo. Opciones: decirles que con buena voluntad alcanza; derivarlos a un gabinete profesional; sugerir que uno o dos conozcan antes al chico y pregunten cómo se maneja en grupo; que cada uno se arregle.
 5. **Quinta entrega.** Los chicos se suman en las próximas semanas, y los rovers ya colaboran con un centro de apoyo escolar del barrio. Opciones: supervisar cada rama mirando solo al chico nuevo; confiar y esperar, porque son voluntarios; revisar todas las programaciones para ver si sirven para el conjunto de los chicos de cada rama.
 6. **Sexta entrega.** Cinco semanas después, una familia saca a su hija de la manada porque no quiere que comparta con un chico con síndrome de Down. Opciones: convocar a todas las familias y negociar; darles largas para evitar el conflicto; informar mejor a las familias el año próximo; razonar con esa familia, dejando claro que la decisión es del grupo; hablar con la familia de Jaime y advertirle que así será difícil.
-7. **Séptima entrega.** Meses después, todo salió bien y la chica siguió en el grupo. Empieza un año nuevo y hay pases de rama. ¿Con qué criterio? Opciones: que el chico con síndrome de Down repita un año; que pase quien tenga la edad; evaluar cada caso como el de cualquier otro; replantear su continuidad porque «ya llegó a su límite».
+7. **Séptima entrega.** Meses después, todo salió bien y la chica siguió en el grupo. Empieza un año nuevo y hay pases de rama. ¿Con qué criterio? Opciones: que el chico con síndrome de Down repita un año; que pase quien tenga la edad; evaluar cada caso como el de cualquier otro; replantear su continuidad porque "ya llegó a su límite".
 8. **Octava entrega.** Un grupo vecino se enteró de la experiencia y pide consejo. ¿Qué les explican? (unos 40 minutos, sin olvidar ningún detalle).
 9. **Novena entrega.** Volviendo a tu casa, de noche, pensás: ¿educar o integrar? ¿Programas pensados para incluir o programas que ya incluyen a todos? Si reforzáramos el método scout, ¿no resolveríamos las dos cosas? Llegás, sacás tu silla de ruedas del auto y entrás a tu casa. (El giro final se lee en voz alta: el responsable del grupo también tiene una discapacidad.)
 

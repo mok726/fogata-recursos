@@ -9,7 +9,7 @@ summary: "Analizar anuncios de contrapublicidad y crear uno propio para mirar cr
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 53"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 53"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -62,7 +62,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -71,7 +71,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -150,14 +150,14 @@ Elegí cinco anuncios de contrapublicidad. La guía propone los del colectivo Co
 Muestren los anuncios. Si quieren profundizar, hagan una lluvia de ideas sobre cosas que podemos hacer en la vida diaria para ser más responsables con lo que consumimos (10 min).
 
 ## Notas para el educador
-- La guía cita el sitio consumehastamorir.com, del colectivo Consume Hasta Morir (Ecologistas en Acción, España). Ese sitio ya no existe (hoy la dirección muestra otra cosa): en los recursos de la ficha hay una reseña con ejemplos de sus anuncios, y se encuentran más buscando «Consume hasta morir contrapublicidad». Los anuncios son de sus autores: no se reproducen acá, solo se enlazan.
-- Si no conseguís contrapublicidad, se puede empezar con publicidades reales y que el grupo imagine «lo que no dicen».
+- La guía cita el sitio consumehastamorir.com, del colectivo Consume Hasta Morir (Ecologistas en Acción, España). Ese sitio ya no existe (hoy la dirección muestra otra cosa): en los recursos de la ficha hay una reseña con ejemplos de sus anuncios, y se encuentran más buscando "Consume hasta morir contrapublicidad". Los anuncios son de sus autores: no se reproducen acá, solo se enlazan.
+- Si no conseguís contrapublicidad, se puede empezar con publicidades reales y que el grupo imagine "lo que no dicen".
 - Al hacer su anuncio, que eviten copiar logos reales tal cual si lo van a difundir: la parodia se entiende igual.
 - Para grupos más chicos hay una actividad parecida, centrada en publicidades reales: [¿Qué Nos Venden las Publicidades?](/activities/que-nos-venden-las-publicidades/).
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 53):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 53):**
 
 **Actividad 15. ¿Qué nos vende la publicidad?**
 
@@ -182,4 +182,4 @@ Si se desea profundizar más en el tema, se puede realizar con el alumnado una l
 **Materiales necesarios:** Fotocopias de las imágenes de contrapublicidad (www.consumehastamorir.com)
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

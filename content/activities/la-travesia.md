@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -150,7 +150,7 @@ rama_rovers:
 # En Travesía
 
 ## Resumen
-Una actividad de expedición: la patrulla hace una travesía como si cruzara una región salvaje y desconocida, llevando todo encima, buscando el camino y resolviendo los obstáculos que aparecen. B-P la planteaba como «una travesía por África Central».
+Una actividad de expedición: la patrulla hace una travesía como si cruzara una región salvaje y desconocida, llevando todo encima, buscando el camino y resolviendo los obstáculos que aparecen. B-P la planteaba como "una travesía por África Central".
 
 ## Desarrollo
 1. Cada scout lleva su equipo y su comida en un atado o una mochila. (En el original se llevaba el atado sobre la cabeza.)

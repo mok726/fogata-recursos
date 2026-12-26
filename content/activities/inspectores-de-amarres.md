@@ -64,7 +64,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Square lashing checklist» (2007)"
+  - title: "Ropes and Poles, \"Square lashing checklist\" (2007)"
     url: "https://ropesandpoles.blogspot.com/2007/04/square-lashing-checklist.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -80,7 +80,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Square lashing checklist» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Square lashing checklist\" (CC BY-NC-SA 2.5)"
     year: 2007
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -139,7 +139,7 @@ rama_rovers:
 # Inspectores de Amarres
 
 ## Resumen
-Un amarre cuadrado no es solo «ballestrinque, tres vueltas, tres vueltas de ajuste y ballestrinque». Hay detalles que lo hacen más seguro. Esta lista de control de siete puntos es la que usan los guías de patrulla para revisar cada amarre. Primero cada patrulla hace amarres; después las patrullas se cambian y revisan los de otra, como inspectores de obra.
+Un amarre cuadrado no es solo "ballestrinque, tres vueltas, tres vueltas de ajuste y ballestrinque". Hay detalles que lo hacen más seguro. Esta lista de control de siete puntos es la que usan los guías de patrulla para revisar cada amarre. Primero cada patrulla hace amarres; después las patrullas se cambian y revisan los de otra, como inspectores de obra.
 
 ## Preparación
 1. Copiá la planilla con los siete puntos para cada patrulla.
@@ -169,7 +169,7 @@ Un amarre cuadrado no es solo «ballestrinque, tres vueltas, tres vueltas de aju
 
 ## Notas para el educador
 - Estas pautas salen de las planillas de puntaje de competencias de pionerismo, pero no son para competir: hacen que el amarre sea más seguro y más fácil de revisar y de desatar.
-- Para aprender el amarre, ver «Amarre Cuadrado y Amarre Japonés» de esta misma insignia.
+- Para aprender el amarre, ver "Amarre Cuadrado y Amarre Japonés" de esta misma insignia.
 
 ---
-**Fuente:** adaptada de la entrada «Square lashing checklist» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2007/04/square-lashing-checklist.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Square lashing checklist" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2007/04/square-lashing-checklist.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

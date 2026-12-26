@@ -84,7 +84,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Educar para la paz. Una propuesta posible», de Rafael Grasa y Paco Cascón (Seminario de Educación para la Paz de la APDH, 1994). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Educar para la paz. Una propuesta posible\", de Rafael Grasa y Paco Cascón (Seminario de Educación para la Paz de la APDH, 1994). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso a la APDH / Paco Cascón por el método de los siete pasos."
   status: "permiso-pendiente"
@@ -95,7 +95,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -156,9 +156,9 @@ Una técnica para analizar conflictos, encararlos sin violencia y tomar decision
 ## Desarrollo
 Elijan un problema real: algo que pase en el clan, el grupo o la familia.
 
-1. **Definir el problema** entre los involucrados. ¿Estamos todos de acuerdo en tratarlo ahora? ¿Tenemos toda la información? «El problema es…»
+1. **Definir el problema** entre los involucrados. ¿Estamos todos de acuerdo en tratarlo ahora? ¿Tenemos toda la información? "El problema es…"
 2. **Cómo nos afecta.** Todo conflicto tiene sentimientos, miedos e inquietudes. Si vamos a decidir juntos, importa saber cómo le afecta a cada uno. Sirven una ronda o un juego.
-3. **Crear soluciones.** Participan todos. Si aparecen líderes o «expertos» que hablan por los demás, los demás se apagan: usen lluvia de ideas u otras técnicas.
+3. **Crear soluciones.** Participan todos. Si aparecen líderes o "expertos" que hablan por los demás, los demás se apagan: usen lluvia de ideas u otras técnicas.
 4. **Elegir y sintetizar.** Ajusten, combinen e integren las propuestas, buscando incluir todos los puntos de vista. Es un momento cansador: el trabajo en grupos chicos ayuda.
 5. **Decidir.** Si quedan varias propuestas, prueben el grado de acuerdo con cada una:
    - a) Estoy de acuerdo.

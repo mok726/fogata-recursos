@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -152,7 +152,7 @@ Cada familia guarda objetos con historia: la foto del bisabuelo que llegó en ba
 1. Cada chico escribe la etiqueta de su objeto: nombre, año aproximado, de quién era, de dónde viene y una frase con su historia.
 
 ### Paso 2: Armar el museo
-2. Entre todos agrupan los objetos por «salas»: por ejemplo, «Llegaron de lejos», «Herramientas y oficios», «Juegos y juguetes», «En la cocina».
+2. Entre todos agrupan los objetos por "salas": por ejemplo, "Llegaron de lejos", "Herramientas y oficios", "Juegos y juguetes", "En la cocina".
 
 ### Paso 3: La visita
 3. La mitad del grupo hace de guía junto a su objeto y la otra mitad recorre el museo. Después cambian.
@@ -166,7 +166,7 @@ Cada familia guarda objetos con historia: la foto del bisabuelo que llegó en ba
 - ¿Qué cosas de hoy podrían estar en un museo dentro de 100 años?
 
 ### Seguimiento
-- Juntar las etiquetas en un cuadernillo «Las historias de nuestro Grupo».
+- Juntar las etiquetas en un cuadernillo "Las historias de nuestro Grupo".
 - Combinar con la Tarde de Juegos de Antes.
 
 ## Notas para el educador

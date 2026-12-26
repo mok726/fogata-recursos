@@ -150,8 +150,8 @@ Se arma un circuito de hasta seis bases en una zona amplia. En cada base hay un 
 Un juego por las calles del centro: un coleccionista tiene que juntar firmas en varias bases, esquivando a los que las custodian.
 
 1. Se elige un circuito de calles largas y con mucha gente. En el medio de algunas de esas calles se marca una base: un tramo de unos 50 metros de vereda.
-2. En el centro de cada base se para un «scout de base». Cada base tiene, además, dos scouts oponentes que la custodian. Según cuántos sean, se arman hasta seis bases, ubicadas en círculo, de modo que el recorrido termine donde empezó. Ahí espera el árbitro.
-3. Hay dos bandos. Los «rojos» son el coleccionista y todos los scouts de base: llevan una cinta roja prendida en la ropa. Los «azules» son los oponentes: llevan una cinta azul.
+2. En el centro de cada base se para un "scout de base". Cada base tiene, además, dos scouts oponentes que la custodian. Según cuántos sean, se arman hasta seis bases, ubicadas en círculo, de modo que el recorrido termine donde empezó. Ahí espera el árbitro.
+3. Hay dos bandos. Los "rojos" son el coleccionista y todos los scouts de base: llevan una cinta roja prendida en la ropa. Los "azules" son los oponentes: llevan una cinta azul.
 4. El coleccionista recorre las bases y trata de conseguir la firma de cada scout de base. Los scouts de base están de su lado y pueden hacerle señas de cuándo le conviene entrar.
 5. Los dos oponentes de cada base tratan de tocar al coleccionista antes de que llegue a la base. Si lo tocan, el coleccionista le da su propia firma al que lo tocó (esa firma cuenta para los azules) y pierde su oportunidad en esa base.
 6. Si llega a la base sin que lo toquen, está a salvo: consigue la firma y sigue hacia la siguiente sin que lo molesten. Puede intentarlo en todas las bases.
@@ -187,10 +187,10 @@ RULES.
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VII (Town Games), juego 4: «The Signature Collector». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VII (Town Games), juego 4: "The Signature Collector". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

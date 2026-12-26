@@ -180,7 +180,7 @@ Organizá un evento de narración de historias sobre comida y nutrición con mit
 ## Cierre
 - ¿Qué historias sobre comida te gustaron más?
 - ¿Cómo se relacionan con la nutrición?
-- ¿Qué compromiso adquieres para preservar estas tradiciones?
+- ¿Qué compromiso asumís para preservar estas tradiciones?
 
 ---
 ## Texto original completo de la actividad

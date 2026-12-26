@@ -8,7 +8,7 @@ summary: "Pensar qué hay detrás de quien acosa."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Pourquoi certains harcèlent-ils ?» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Pourquoi certains harcèlent-ils ?\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/por-que-algunos-acosan.jpg"
@@ -50,13 +50,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1231-pourquoi_certains_harcelent-ils_"
-    caption: "Ficha original: «Pourquoi certains harcèlent-ils ?» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Pourquoi certains harcèlent-ils ?\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://members.scout.org/sites/default/files/library_files/safe%20from%20harm%20anti%20bullying%20toolkit%28fr%29.pdf"
-    caption: "«À l’abri de la maltraitance – Boîte à outils contre le harcèlement» (OMMS, en francés)"
+    caption: "\"À l’abri de la maltraitance – Boîte à outils contre le harcèlement\" (OMMS, en francés)"
     icon: "pdf"
 files: []
 references:
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la guía antiacoso «A salvo del peligro» de la Organización Mundial del Movimiento Scout, de donde sale el video."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la guía antiacoso \"A salvo del peligro\" de la Organización Mundial del Movimiento Scout, de donde sale el video."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -118,7 +118,7 @@ rama_rovers:
 # ¿Por Qué Algunos Acosan?
 
 ## Resumen
-A partir de un video sin palabras, los protagonistas piensan qué razones pueden llevar a alguien a acosar a otro. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios».
+A partir de un video sin palabras, los protagonistas piensan qué razones pueden llevar a alguien a acosar a otro. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios".
 
 ## Objetivos
 - Entender que detrás del acoso suele haber causas personales.
@@ -135,16 +135,16 @@ Cerrá explicando que las razones principales que llevan a acosar suelen ser per
 Recordá siempre que, si un scout o alguien que conoce vive una situación así, conviene hablarlo con un adulto y pedir ayuda.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Seguir con «actuar»:** esta actividad sola puede dejar a los chicos con bronca o frustración. El original recomienda mucho hacer a continuación una actividad del engranaje «actuar» (por ejemplo, «Respuestas al Toque» o «Alguien con Quien Hablar»).
+- **Seguir con "actuar":** esta actividad sola puede dejar a los chicos con bronca o frustración. El original recomienda mucho hacer a continuación una actividad del engranaje "actuar" (por ejemplo, "Respuestas al Toque" o "Alguien con Quien Hablar").
 - **El video:** está en la guía antiacoso de la OMMS enlazada en la ficha. Si no lo conseguís, sirve cualquier cortometraje sin diálogos sobre acoso escolar.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «Pourquoi certains harcèlent-ils ?»
+### Éclaireurs et Pionniers: "Pourquoi certains harcèlent-ils ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1231-pourquoi_certains_harcelent-ils_>
 

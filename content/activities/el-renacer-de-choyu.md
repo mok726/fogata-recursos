@@ -9,9 +9,9 @@ summary: "Hacer rebrotar verduras desde su raíz para volver a cosecharlas."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020), ficha de actividad «El renacer de Choyu»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020), ficha de actividad \"El renacer de Choyu\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)» (2020)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)\" (2020)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -76,7 +76,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "Las fichas no traen licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "Las fichas no traen licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -139,7 +139,7 @@ Choyu renace: muchas verduras pueden volver a crecer a partir del pedacito con r
 
 ## Desarrollo
 1. Elegí la verdura que quieras.
-2. Cortala dejando la parte de la raíz (el «culito» de la verdura) y un poco de la verdura.
+2. Cortala dejando la parte de la raíz (el "culito" de la verdura) y un poco de la verdura.
 3. Poné la zona de la raíz en un recipiente con agua, hasta la mitad. Dejala varios días hasta que empiecen a salir los primeros brotes o raíces, lo que pase primero: entre 5 y 15 días. Cambiá el agua cada dos días para que se mantenga fresca.
 4. Cuando la raíz o el brote haya crecido, plantalo en tierra y regalo seguido.
 5. Cuando la verdura esté lista, ya la podés usar de nuevo. El tiempo depende de cada una: las hortalizas de la lista tardan entre 20 y 35 días; otras pueden tardar meses.
@@ -157,11 +157,11 @@ Comparen qué verduras rebrotaron más rápido y cuáles no. Charlen: ¿cuánta 
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. «El renacer de Choyu». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2020). *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)*. "El renacer de Choyu". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El renacer de Choyu» de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El renacer de Choyu" de *Fichas de actividad YUNGA Agricultura (programa Planeta Sostenible)* (AGSCh, 2020), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EL RENACER DE CHOYU
 

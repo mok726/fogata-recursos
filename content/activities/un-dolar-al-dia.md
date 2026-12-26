@@ -75,7 +75,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
-  - title: "Set de actividades Personas y Vida Sana: «Un dólar al día» (referencia alternativa)"
+  - title: "Set de actividades Personas y Vida Sana: \"Un dólar al día\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2020
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -196,12 +196,12 @@ Averiguá cuánto es 1 USD en tu moneda y creá una lista de compras para un dí
 ## Cierre
 - ¿Qué aprendiste sobre vivir con 1 dólar al día?
 - ¿Cómo te sentirías si ese fuera tu presupuesto diario?
-- ¿Qué compromiso adquieres para ser más consciente del valor de los alimentos?
+- ¿Qué compromiso asumís para ser más consciente del valor de los alimentos?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Un dólar al día», en «Set de actividades Personas y Vida Sana» (2020); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Un dólar al día", en "Set de actividades Personas y Vida Sana" (2020); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

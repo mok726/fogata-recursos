@@ -146,10 +146,10 @@ rama_rovers:
 # Cómo Crecer Grande
 
 ## Resumen
-Una charla de B-P a los lobatos sobre cómo cuidarse para crecer grandes, fuertes y sanos, con cuatro cosas para recordar. Se puede contar en la reunión y terminar preguntando: «¿Se acuerdan de las cuatro cosas?».
+Una charla de B-P a los lobatos sobre cómo cuidarse para crecer grandes, fuertes y sanos, con cuatro cosas para recordar. Se puede contar en la reunión y terminar preguntando: "¿Se acuerdan de las cuatro cosas?".
 
 ## Desarrollo
-**Antes de usarla:** las explicaciones sobre el cuerpo son de 1938 y hoy se enseñan distinto (por ejemplo, la idea de que la sangre se «envenena»). Conviene quedarse con los cuatro hábitos y, para lo médico, consultar a un profesional de la salud o material de educación para la salud actual.
+**Antes de usarla:** las explicaciones sobre el cuerpo son de 1938 y hoy se enseñan distinto (por ejemplo, la idea de que la sangre se "envenena"). Conviene quedarse con los cuatro hábitos y, para lo médico, consultar a un profesional de la salud o material de educación para la salud actual.
 
 **La imagen de B-P.** La sangre es para el cuerpo lo que el vapor para la locomotora y el agua para una planta: lo hace andar y crecer. Hay cuatro cosas que cada uno puede hacer por sí mismo, porque nadie las puede hacer por uno:
 
@@ -158,7 +158,7 @@ Una charla de B-P a los lobatos sobre cómo cuidarse para crecer grandes, fuerte
 3. **Aire fresco.** Respirar hondo aire fresco, al aire libre, y dormir con la ventana abierta para que el cuarto no quede encerrado. El ejercicio que propone: soltar todo el aire y después tomar por la nariz todo el aire que entre, hasta que el pecho y las costillas se expandan al máximo. Hacerlo varias veces al día, al aire libre.
 4. **Ejercicio.** Mover todas las partes del cuerpo. B-P da el ejemplo de los corredores y los futbolistas, que tienen piernas fuertes porque las usan todo el tiempo.
 
-**Respirar por la nariz.** B-P da tres razones: el aire se calienta al pasar por la nariz antes de llegar a la garganta; los pelitos y el moco de la nariz atrapan los gérmenes, que después se van al sonarse; y cuando uno hace un trabajo duro con la boca abierta, enseguida se le seca y le da sed, cosa que no pasa respirando por la nariz. «La boca es para comer y la nariz para respirar.»
+**Respirar por la nariz.** B-P da tres razones: el aire se calienta al pasar por la nariz antes de llegar a la garganta; los pelitos y el moco de la nariz atrapan los gérmenes, que después se van al sonarse; y cuando uno hace un trabajo duro con la boca abierta, enseguida se le seca y le da sed, cosa que no pasa respirando por la nariz. "La boca es para comer y la nariz para respirar."
 
 ## Cierre
 - ¿Cuál de las cuatro claves te cuesta más?

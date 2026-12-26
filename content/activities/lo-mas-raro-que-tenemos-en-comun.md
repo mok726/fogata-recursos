@@ -8,7 +8,7 @@ summary: "Buscar las cosas más insólitas que tiene en común un grupo chico."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Coming together at Sangam»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Coming together at Sangam\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Coming together at Sangam"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -123,7 +123,7 @@ rama_rovers:
 # Lo Más Raro que Tenemos en Común
 
 ## Resumen
-Inspirado en Sangam, el Centro Mundial de la AMGS en la India (su nombre quiere decir «reunirse» en sánscrito), cada grupo chico busca las cosas más insólitas que tienen todos en común.
+Inspirado en Sangam, el Centro Mundial de la AMGS en la India (su nombre quiere decir "reunirse" en sánscrito), cada grupo chico busca las cosas más insólitas que tienen todos en común.
 
 ## Objetivos
 - Entender y celebrar la diversidad.
@@ -146,16 +146,16 @@ Inspirado en Sangam, el Centro Mundial de la AMGS en la India (su nombre quiere 
 - ¿Alguna vez buscaron cosas en común con alguien para que algo funcionara mejor? ¿En qué ocasión? (un trabajo de la escuela, un partido…)
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - **Centros Mundiales de la AMGS:** son cinco lugares de encuentro para Guías y Guías Scouts de todo el mundo: Pax Lodge (Londres, Reino Unido), Sangam (Pune, India), Nuestra Cabaña (Cuernavaca, México), Nuestro Chalet (Adelboden, Suiza) y Kusafiri, que no tiene sede fija y va cambiando de país en la región África. Varias actividades de este paquete llevan el nombre de uno de ellos.
 
 ## Texto original completo de la actividad
 
-Actividad «Coming together at Sangam» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Coming together at Sangam" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 srt tng NS Sangam is WAGGGS’ World Centre in Pune, India. The word Sangam means ‘coming together’ in the ancient language of Sanskrit. Find out more about the events at Sangam: https://www.wagggs.org/en/our-world/world-centres/sangam/events/ ‘wesaoagscgoonessnsnner • Develop an understanding of diversity. • Celebrate diversity. • Reflect on how to practice inclusion. 15 minutes iT? Small groups of 3-5 people WHAT 1. Participants form small groups of 3-5 people. HAPPENS 2. The group have a time limit of 5 minutes to share 1 unique/unusual thing about themselves. 3. After this the same group has to discuss and find 3 of the most unique/unusual things that they have in common with each other. 4. At the end of the time, ask each group to share what is the most unique/unusual fact that they all have in common with each other. Discussion • Was it easy or difficult to find things in common? • Was there something that surprised you in this activity? What was it? • Did you have to adapt your facts in anyway to accommodate other members of the group? • Have you ever felt that you have nothing in common with someone? If so, do you feel different after this activity? • Have you ever tried finding things in common with someone in order to make things work better? What was the occasion? (eg. a project in school, a game
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Coming together at Sangam». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Coming together at Sangam". London: WAGGGS.

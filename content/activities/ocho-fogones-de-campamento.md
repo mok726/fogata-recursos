@@ -9,7 +9,7 @@ summary: "Ocho formas de armar el fogón para cocinar en campamento."
 author:
   - "Scouts South Africa"
 source:
-  - "Scouts South Africa – Pro-Plan Chart No. 26: «Camp Fireplaces»"
+  - "Scouts South Africa – Pro-Plan Chart No. 26: \"Camp Fireplaces\""
 original: false
 Origin: "Scouts South Africa - Pro-Plan Charts"
 version: "DRAFT"
@@ -59,7 +59,7 @@ tags:
   - "fuego"
 link:
   - url: "https://scoutwiki.scouts.org.za/w/images/6/6b/Pro-Plan-Chart-26-Camp-Fireplaces.pdf"
-    caption: "Planilla original: Pro-Plan Chart No. 26 «Camp Fireplaces» (Scouts South Africa, PDF en inglés)"
+    caption: "Planilla original: Pro-Plan Chart No. 26 \"Camp Fireplaces\" (Scouts South Africa, PDF en inglés)"
     icon: "pdf"
   - url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
     caption: "Pro-Plan Charts históricas en la ScoutWiki de Scouts South Africa"
@@ -70,8 +70,8 @@ references:
     author: "Scouts South Africa"
     year: 2022
     url: "https://scoutwiki.scouts.org.za/w/images/6/6b/Pro-Plan-Chart-26-Camp-Fireplaces.pdf"
-  - title: "Cuaderno de Campo N.º 12: Fuegos, «Fogatas a nivel y bajo nivel» (versión parecida: pirámide, estrella, cazador, reflector, zanja, cruz y polinesio)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Cuaderno de Campo N.º 12: Fuegos, \"Fogatas a nivel y bajo nivel\" (versión parecida: pirámide, estrella, cazador, reflector, zanja, cruz y polinesio)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2004
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 license:
@@ -155,14 +155,14 @@ Cada patrulla arma su fogón, cocina y después lo presenta:
 - ¿Cómo quedó el lugar cuando terminamos?
 
 ## Seguridad
-- Seguí las reglas de «Saber del Fuego» y las de tu organización y del lugar: en muchas zonas de la Argentina hay veda de fuego en temporada seca.
+- Seguí las reglas de "Saber del Fuego" y las de tu organización y del lugar: en muchas zonas de la Argentina hay veda de fuego en temporada seca.
 - Pala, balde con agua y un adulto siempre cerca. Nadie deja el fuego solo.
 - Al terminar, apagá con agua, revolvé y volvé a mojar hasta que las cenizas estén frías al tacto. Tapá zanjas y pozos y dejá el lugar como estaba.
 
 ## Notas para el educador
 - Usá leña caída y seca; no cortes árboles vivos. Los troncos grandes muchas veces sólo se consiguen en campos preparados para campamento.
 - Para cavar, sacá el pasto en panes y guardalos a la sombra para volver a ponerlos al final.
-- Para el fogón de altar con amarres, mirá «Fogón Altar Elevado». Para elegir el fuego según la comida, [Tres Fuegos para Cocinar](/activities/tres-fuegos-para-cocinar/).
+- Para el fogón de altar con amarres, mirá "Fogón Altar Elevado". Para elegir el fuego según la comida, [Tres Fuegos para Cocinar](/activities/tres-fuegos-para-cocinar/).
 
 ---
 

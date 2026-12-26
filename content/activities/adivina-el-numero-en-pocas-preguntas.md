@@ -63,7 +63,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «How many guesses?»"
+  - title: "CS Unplugged, \"How many guesses?\""
     url: "https://www.csunplugged.org/en/topics/searching-algorithms/how-many-guesses/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -137,14 +137,14 @@ rama_rovers:
 # Adiviná el Número en Pocas Preguntas
 
 ## Resumen
-Uno piensa un número del 1 al 100. Los demás preguntan un número y solo pueden recibir tres respuestas: «más alto», «más bajo» o «¡ese!». Si se pregunta al azar, puede tardar muchísimo. Pero si siempre se pregunta el número del medio de lo que queda, nunca hacen falta más de siete preguntas. Así buscan las computadoras en listas ordenadas: se llama búsqueda binaria.
+Uno piensa un número del 1 al 100. Los demás preguntan un número y solo pueden recibir tres respuestas: "más alto", "más bajo" o "¡ese!". Si se pregunta al azar, puede tardar muchísimo. Pero si siempre se pregunta el número del medio de lo que queda, nunca hacen falta más de siete preguntas. Así buscan las computadoras en listas ordenadas: se llama búsqueda binaria.
 
 ## Desarrollo
 1. Uno piensa un número del 1 al 100 y lo anota sin mostrarlo.
-2. Los demás, por turno, preguntan un número. El que pensó contesta «más alto», «más bajo» o «¡ese!».
+2. Los demás, por turno, preguntan un número. El que pensó contesta "más alto", "más bajo" o "¡ese!".
 3. Cuenten cuántas preguntas hicieron falta.
 4. Jueguen otra vez, pero ahora con una regla: siempre se pregunta el número del medio de lo que queda posible. Si arranca entre 1 y 100, la primera pregunta es 50.
-5. Si la respuesta es «más alto», ahora queda entre 51 y 100: la próxima pregunta es 75. Y así.
+5. Si la respuesta es "más alto", ahora queda entre 51 y 100: la próxima pregunta es 75. Y así.
 6. Cuenten otra vez. ¿Cuántas preguntas hicieron falta?
 7. Prueben con varios números. ¿Alguna vez hicieron falta más de siete?
 
@@ -162,4 +162,4 @@ Busquen una palabra en un diccionario de papel con la misma estrategia: abrir po
 - No hace falta saber nada de computación, ni para el dirigente ni para los chicos: la gracia es descubrir cómo piensa una computadora jugando.
 
 ---
-**Fuente:** adaptada de la lección «How many guesses?» de [CS Unplugged](https://www.csunplugged.org/en/topics/searching-algorithms/how-many-guesses/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "How many guesses?" de [CS Unplugged](https://www.csunplugged.org/en/topics/searching-algorithms/how-many-guesses/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

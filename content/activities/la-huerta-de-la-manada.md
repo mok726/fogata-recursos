@@ -169,7 +169,7 @@ rama_rovers:
 Consejos de B-P para que los lobatos se enganchen con la jardinería, una de sus especialidades: tener una huerta o un jardín, o, si no hay terreno, plantas en maceta o en un frasco.
 
 ## Desarrollo
-**Para los dirigentes (nota del original):** la jardinería desarrolla paciencia y constancia, previsión, observación, amor por la naturaleza y habilidad con las manos. Se puede proponer a chicos de cualquier casa, de la ciudad o del campo: quien no tiene terreno puede hacer las pruebas alternativas (macetas, jardineras, bulbos en frasco). Y el «microbio» de la jardinería suele durar toda la vida.
+**Para los dirigentes (nota del original):** la jardinería desarrolla paciencia y constancia, previsión, observación, amor por la naturaleza y habilidad con las manos. Se puede proponer a chicos de cualquier casa, de la ciudad o del campo: quien no tiene terreno puede hacer las pruebas alternativas (macetas, jardineras, bulbos en frasco). Y el "microbio" de la jardinería suele durar toda la vida.
 
 **El año en el jardín.** A fines del invierno y principios de la primavera se cava la tierra, se abona y se prepara para sembrar. Después vienen la siembra y la plantación; en verano, trasplantar, desmalezar y regar. En otoño se prepara el año siguiente: se cava hondo la tierra libre y se juntan las hojas y restos blandos en un rincón, para enterrarlos cuando estén descompuestos (abono). Hay que pensar con anticipación y no aflojar: si se abandona el jardín unas semanas, los yuyos crecen más rápido que lo que uno sembró. También conviene mirar otros jardines y escuchar a los jardineros: se aprenden muchos trucos.
 

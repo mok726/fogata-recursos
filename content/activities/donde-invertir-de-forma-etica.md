@@ -9,7 +9,7 @@ summary: "Decidir qué hacer con los primeros ahorros y con qué criterios elegi
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 44-45"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 44-45"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -63,7 +63,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -72,7 +72,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -176,13 +176,13 @@ Debate con todo el grupo (20 min):
 
 ## Notas para el educador
 - Los montos y las tasas son los de la guía, que es de España. Pasalos a la moneda y los precios de hoy: por ejemplo, un primer sueldo de un trabajo de medio tiempo y ahorrar la cuarta parte.
-- **Opción para grupos de Argentina:** agregá al subgrupo A otras opciones conocidas (plazo fijo, billetera virtual que paga interés diario, comprar dólares) y la pregunta: «¿Cuánto rinde cada una comparado con la inflación? ¿Qué riesgo tiene cada una?». Un fondo que promete 15 % puede ser mucho o poco según la inflación, y una rentabilidad muy alta suele venir con mucho riesgo.
+- **Opción para grupos de Argentina:** agregá al subgrupo A otras opciones conocidas (plazo fijo, billetera virtual que paga interés diario, comprar dólares) y la pregunta: "¿Cuánto rinde cada una comparado con la inflación? ¿Qué riesgo tiene cada una?". Un fondo que promete 15 % puede ser mucho o poco según la inflación, y una rentabilidad muy alta suele venir con mucho riesgo.
 - Si alguien elige el fondo de alta rentabilidad, preguntá: ¿qué pasa si en vez de ganar 15 % pierde 15 %? ¿Quién te lo garantiza?
 - Para seguir con educación financiera (ganar, ahorrar, gastar, presupuesto, préstamos), ver la colección [Preparados para el Trabajo y la Vida](/colecciones/preparadosparalavida/) y [Ahorrar, Gastar y Planificar el Campamento](/activities/ahorrar-gastar-y-planificar-el-campamento/).
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 44-45):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 44-45):**
 
 **Actividad 11. ¿Dónde invertir de forma ética? El buen uso del dinero**
 
@@ -232,4 +232,4 @@ Se plantean las siguientes preguntas para el debate:
 **Materiales necesarios:** listado de criterios éticos y no éticos y las fichas con los casos para los subgrupos A y B.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

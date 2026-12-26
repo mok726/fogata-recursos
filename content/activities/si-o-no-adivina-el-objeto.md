@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -136,13 +136,13 @@ rama_rovers:
 # Sí o No, ¿Qué Es?
 
 ## Resumen
-Un juego de adivinar con preguntas de «sí» o «no».
+Un juego de adivinar con preguntas de "sí" o "no".
 
 ## Desarrollo
 1. Los jugadores se dividen en equipos.
 2. Sale del salón un integrante de cada equipo. Afuera, entre ellos, eligen un objeto.
 3. Vuelven, y cada uno va a un equipo que **no** es el suyo.
-4. Cada equipo le hace preguntas al que le tocó, y él solo puede contestar «sí» o «no». Si una pregunta no se puede contestar así, se queda callado.
+4. Cada equipo le hace preguntas al que le tocó, y él solo puede contestar "sí" o "no". Si una pregunta no se puede contestar así, se queda callado.
 
 **Cómo se gana:** gana el primer equipo que descubre el objeto.
 
@@ -153,7 +153,7 @@ Un juego de adivinar con preguntas de «sí» o «no».
 - ¿Cómo se pusieron de acuerdo en la patrulla para no repetir preguntas?
 
 ## Notas para el educador
-- Buen juego para trabajar preguntas «grandes» (que descartan mucho) y preguntas «chicas». Charlalo al final.
+- Buen juego para trabajar preguntas "grandes" (que descartan mucho) y preguntas "chicas". Charlalo al final.
 
 
 ## Texto original completo de la actividad
@@ -169,7 +169,7 @@ Players in teams. One member of each team goes out of the room, and these settle
 One player thinks of an object and the others questioning try to find out what it is. The range of may be limited at the discretion of the leader. .
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 29, «Yes or No, What Is It? or Clumps» y n.º 7, «Earth, Air, or Water». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 29, "Yes or No, What Is It? or Clumps" y n.º 7, "Earth, Air, or Water". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -9,7 +9,7 @@ summary: "Armar con las familias un acuerdo de uso de internet, después de apre
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Mejor juntos» (p. 143)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Mejor juntos\" (p. 143)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -151,7 +151,7 @@ Lo más probable es que los chicos usen internet desde que nacieron, mientras qu
 - Dato del original: en una encuesta de U-Report (UNICEF), la mayoría de los jóvenes (37 %) respondió que los que más tenían para aprender sobre seguridad en internet eran sus padres.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Mejor juntos», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Mejor juntos", traducida al rioplatense y adaptada.
 - Consejo: que los chicos inviten a sus padres a acompañarlos en alguna actividad en línea, por ejemplo, hacer juntos un video o una publicación. Ayuda a arrancar la charla.
 - El original recomienda un sitio en inglés (thesmarttalk.org) para armar el acuerdo. Hay guías en español de organismos de educación y de protección de datos de varios países.
 - Tené en cuenta que no todas las familias tienen la misma composición ni el mismo acceso a aparatos: el acuerdo es de cada casa.
@@ -159,4 +159,4 @@ Lo más probable es que los chicos usen internet desde que nacieron, mientras qu
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Mejor juntos».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Mejor juntos".

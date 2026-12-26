@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Me gusta"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 materials:
   - "Stickers de cuatro colores (amarillo, rojo, verde y naranja)"
   - "Una caja con cuatro frutas dibujadas (banana, frutilla, pera y naranja)"
-  - "El cuento «Me gusta» y la canción «Me gustas tanto» (en el material original)"
+  - "El cuento \"Me gusta\" y la canción \"Me gustas tanto\" (en el material original)"
   - "Una foto de cada protagonista y de su familia y amigos"
   - "Papeles de colores, cartulinas y fibras"
 tools: []
@@ -153,22 +153,22 @@ rama_rovers:
 # Me Gusta: Valorar la Diversidad
 
 ## Resumen
-Con un juego de colores y frutas, los protagonistas descubren que cuantos más colores hay, más cosas se pueden pintar. Después se lee un cuento que celebra las diferencias entre compañeros («Me gusta Anuar porque es de chocolate», «Me gusta Sandra porque puede leer con las manos») y se aprende una canción. Cierra un retrato de cada uno, con su familia y amigos, para armar un mural.
+Con un juego de colores y frutas, los protagonistas descubren que cuantos más colores hay, más cosas se pueden pintar. Después se lee un cuento que celebra las diferencias entre compañeros ("Me gusta Anuar porque es de chocolate", "Me gusta Sandra porque puede leer con las manos") y se aprende una canción. Cierra un retrato de cada uno, con su familia y amigos, para armar un mural.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«Me Gusta»](../../material/cuento-me-gusta/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["Me Gusta"](../../material/cuento-me-gusta/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Valoramos la diversidad
 1. Poné a los protagonistas en ronda y pegá a cada uno un sticker de color en la mano (amarillo, rojo, verde o naranja). Verificá que sepan qué color tienen.
-2. Explicá que cuando digas en voz alta «Me gusta el… (color)», los que tienen ese color pasan al centro, donde está la caja con las cuatro frutas dibujadas.
+2. Explicá que cuando digas en voz alta "Me gusta el… (color)", los que tienen ese color pasan al centro, donde está la caja con las cuatro frutas dibujadas.
 3. Sacá una fruta de la caja: solo se puede colorear si coincide con el color de los que están en el centro.
-4. Cuando digas «Me gusta el Arco Iris», pasan todos al centro y se pueden colorear todas las frutas. Hagan varias rondas con un solo color y una última con el Arco Iris.
+4. Cuando digas "Me gusta el Arco Iris", pasan todos al centro y se pueden colorear todas las frutas. Hagan varias rondas con un solo color y una última con el Arco Iris.
 5. Reflexionen: cuantos más colores hay, más cosas se pueden colorear. En un trabajo en equipo pasa lo mismo, cuanto más diferentes somos, mejor sale, porque cada uno aporta algo distinto (el más alto alcanza lo que está arriba; el más pequeño entra por el hueco angosto).
 
 ### Leemos y cantamos
-1. Leé el cuento «Me gusta» apoyándote en las ilustraciones y explicá cada frase para que entiendan a qué situación se refiere.
+1. Leé el cuento "Me gusta" apoyándote en las ilustraciones y explicá cada frase para que entiendan a qué situación se refiere.
 2. Pedí que cuenten si se ven reflejados o si conocen a alguien así, y retomá lo trabajado en el juego de colores.
-3. Escuchen la canción «Me gustas tanto». Dividí al grupo en equipos, repartí las estrofas y, si quieren, inventen una coreografía para memorizarla.
+3. Escuchen la canción "Me gustas tanto". Dividí al grupo en equipos, repartí las estrofas y, si quieren, inventen una coreografía para memorizarla.
 4. Canten todos juntos: cada equipo canta su estrofa y hace falta el aporte de todos para que la canción quede completa.
 
 ### Yo soy
@@ -305,6 +305,6 @@ Cada uno/a cogerá su portafotos de la fase 2 y pegarán estas fotos alrededor d
 - Al finalizar la actividad volverán a colgar los portafotos. Cuando un niño o niña sienta una emoción negativa (celos, envidia, ira, tristeza, etc.) a lo largo del año, podemos enseñarle su propia foto para que vea cuántas personas le quieren tal y cómo es, aunque a veces no tenga sentimientos positivos.
 
 ---
-**Fuente:** *Me gusta*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Me gusta*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.
