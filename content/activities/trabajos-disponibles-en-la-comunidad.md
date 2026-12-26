@@ -11,7 +11,7 @@ summary: "Conocer los trabajos que hay en la zona y las destrezas que pide cada 
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 4 — Con el Objetivo en Mente: Trabajos Disponibles en la Comunidad»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 4 — Con el Objetivo en Mente: Trabajos Disponibles en la Comunidad\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -158,19 +158,19 @@ Para buscar trabajo hay que saber qué trabajos hay y qué piden. El grupo nombr
 3. Contá que ahora van a mirar más de cerca esos trabajos y las destrezas que piden.
 
 **Información: oportunidades de trabajo en la zona (15 minutos)**
-1. En un afiche nuevo: «¿Qué tipos de trabajo hay en su comunidad?». Anotá todo y animalos a pensar en trabajos formales e informales.
+1. En un afiche nuevo: "¿Qué tipos de trabajo hay en su comunidad?". Anotá todo y animalos a pensar en trabajos formales e informales.
 2. Preguntá si todos esos trabajos piden destrezas. Explicá que algunos piden destrezas comunes (leer, escribir, hacer cuentas) y otros, muy específicas (computación, campo, banca). Cuando busquen trabajo, van a tener que identificar qué destrezas pide cada puesto al que se postulen.
 
 **Práctica: desarmar un trabajo en destrezas (25 minutos)**
 1. En un afiche nuevo, escribí como título un trabajo que les interese y pedí que nombren todas las destrezas que hacen falta para hacerlo. El inventario de destrezas sirve de ayuda.
 2. Repetí con un trabajo informal, como panadero, almacenero o productor.
-3. Compará los dos: «¿Algo les sorprende? ¿Hay trabajos que piden pocas destrezas?».
+3. Compará los dos: "¿Algo les sorprende? ¿Hay trabajos que piden pocas destrezas?".
 
 **Aplicación: destrezas para los trabajos de la zona (35 minutos)**
 1. En equipos de 3 o 4, cada uno recibe una tarjeta con un trabajo y escribe en una hoja las destrezas que hacen falta (pueden usar el inventario).
 2. A los 20 minutos pegan las hojas en la pared. Todos recorren las listas de los otros equipos y agregan las destrezas que falten.
-3. En plenario: «¿Les costó? ¿Algo los sorprendió? ¿Por qué es importante esto? ¿Estas listas les recuerdan a algo?» (parecen avisos de trabajo).
-4. Que escriban en su Plan de acción qué destrezas de las listas tienen y cómo podrían conseguir las demás: «¿Podrían postularse a alguno de estos puestos? ¿Tienen las destrezas? ¿Cómo podrían conseguirlas?» (escuela, cursos, formación profesional, pasantías, voluntariado).
+3. En plenario: "¿Les costó? ¿Algo los sorprendió? ¿Por qué es importante esto? ¿Estas listas les recuerdan a algo?" (parecen avisos de trabajo).
+4. Que escriban en su Plan de acción qué destrezas de las listas tienen y cómo podrían conseguir las demás: "¿Podrían postularse a alguno de estos puestos? ¿Tienen las destrezas? ¿Cómo podrían conseguirlas?" (escuela, cursos, formación profesional, pasantías, voluntariado).
 5. Repasá las ideas centrales: cada trabajo pide una combinación de destrezas, y eso es lo que buscan los empleadores. Una buena postulación muestra que tenés las destrezas que el empleador necesita. Las que faltan se pueden conseguir mirando de cerca cómo se trabaja, con pasantías o con voluntariado.
 
 ## Cierre
@@ -180,8 +180,8 @@ Para buscar trabajo hay que saber qué trabajos hay y qué piden. El grupo nombr
 
 ## Notas para el educador
 - Antes de la sesión conviene conocer los trabajos que hay en la zona (avisos, oficina de empleo municipal, comercios, cooperativas) para completar lo que el grupo no nombre.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

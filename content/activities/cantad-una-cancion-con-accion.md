@@ -178,7 +178,7 @@ Compón y canta una canción con movimientos sobre la importancia de la activida
 ## Cierre
 - ¿Qué mensaje incluyeron en la canción?
 - ¿Cómo se sintieron al presentarla?
-- ¿Qué compromiso adquieres para seguir promoviendo la salud?
+- ¿Qué compromiso asumís para seguir promoviendo la salud?
 
 ---
 ## Texto original completo de la actividad

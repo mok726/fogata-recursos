@@ -63,7 +63,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Binary search trees»"
+  - title: "CS Unplugged, \"Binary search trees\""
     url: "https://www.csunplugged.org/en/topics/data-structures-for-searching/binary-search-trees/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -160,7 +160,7 @@ En lugar de números, usen nombres y ordenen por orden alfabético.
 
 ## Notas para el educador
 - No hace falta saber nada de computación, ni para el dirigente ni para los chicos: la gracia es descubrir cómo piensa una computadora jugando.
-- No confundir con la búsqueda binaria en una lista ordenada (ver «Adiviná el Número en Pocas Preguntas»): se parecen, pero son ideas distintas.
+- No confundir con la búsqueda binaria en una lista ordenada (ver "Adiviná el Número en Pocas Preguntas"): se parecen, pero son ideas distintas.
 
 ---
-**Fuente:** adaptada de la lección «Binary search trees» de [CS Unplugged](https://www.csunplugged.org/en/topics/data-structures-for-searching/binary-search-trees/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Binary search trees" de [CS Unplugged](https://www.csunplugged.org/en/topics/data-structures-for-searching/binary-search-trees/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

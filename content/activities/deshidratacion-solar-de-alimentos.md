@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Deshidratación solar de alimentos (2026) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -213,7 +213,7 @@ Secar al sol es probablemente el método más antiguo para conservar alimentos: 
 
 ## Texto original completo de la actividad
 
-**Versión en español (ficha «Deshidratación solar de alimentos», Solafrica, 2026):**
+**Versión en español (ficha "Deshidratación solar de alimentos", Solafrica, 2026):**
 
 **Deshidratación solar de alimentos**
 
@@ -264,7 +264,7 @@ Para decoraciones (para Navidad u otros eventos especiales, por ejemplo), puedes
 
 **Explicaciones e información adicional**
 
-La deshidratación solar es así de simple: la luz solar atraviesa la cubierta transparente y calienta una superficie negra. La superficie caliente transmite su calor al aire que se encuentra encima, lo que hace que el aire sea (relativamente) más seco. El aire seco pasa por encima de los alimentos, absorbe su humedad y se humedece. Tenemos que proporcionar un flujo de aire para sustituir el aire húmedo, «cargado de agua» por aire nuevo, secado al sol. Por lo tanto, la técnica funciona basándose en una combinación de calor solar y flujo de aire.
+La deshidratación solar es así de simple: la luz solar atraviesa la cubierta transparente y calienta una superficie negra. La superficie caliente transmite su calor al aire que se encuentra encima, lo que hace que el aire sea (relativamente) más seco. El aire seco pasa por encima de los alimentos, absorbe su humedad y se humedece. Tenemos que proporcionar un flujo de aire para sustituir el aire húmedo, "cargado de agua" por aire nuevo, secado al sol. Por lo tanto, la técnica funciona basándose en una combinación de calor solar y flujo de aire.
 
 El flujo de aire se puede proporcionar de dos maneras diferentes: aprovechando el hecho de que el aire caliente asciende (como una llama del fuego) o utilizando un ventilador eléctrico. En el primer caso, la zona oscura que absorbe la luz solar debe estar más baja que la zona donde se coloca la fruta.
 

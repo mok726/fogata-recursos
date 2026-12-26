@@ -11,11 +11,11 @@ summary: "Seguir un recorrido de rumbos eligiendo bien en cada cruce."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -64,20 +64,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -135,7 +135,7 @@ rama_rovers:
 # Carrera de Rumbos por Senderos
 
 ## Resumen
-En un lugar con muchos senderos y cruces, el dirigente arma un recorrido dado solo en rumbos y metros: «Norte, 300 metros. Este, 260 metros. Sudoeste, 100 metros…». No se puede usar mapa. En cada cruce hay que tomar el sendero que va más parecido al rumbo pedido. Unos metros antes de cada cruce correcto, una lana roja atada a una rama, a la derecha, avisa que se va bien. Si no aparece la lana, hay que volver al cruce anterior.
+En un lugar con muchos senderos y cruces, el dirigente arma un recorrido dado solo en rumbos y metros: "Norte, 300 metros. Este, 260 metros. Sudoeste, 100 metros…". No se puede usar mapa. En cada cruce hay que tomar el sendero que va más parecido al rumbo pedido. Unos metros antes de cada cruce correcto, una lana roja atada a una rama, a la derecha, avisa que se va bien. Si no aparece la lana, hay que volver al cruce anterior.
 
 ## Preparación
 1. Elegí un parque o un monte con muchos senderos y cruces.
@@ -167,4 +167,4 @@ La mitad de los equipos hace el recorrido de ida y la otra mitad de vuelta: así
 - Cada jugador lleva un silbato y se fija una hora límite de regreso.
 
 ---
-**Fuente:** inspirada en el juego «Carrera en Ángulos» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Carrera en Ángulos" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

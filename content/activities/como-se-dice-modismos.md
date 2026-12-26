@@ -8,9 +8,9 @@ summary: "Juego de preguntas por parejas sobre modismos extranjeros."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «¿Cómo se dice?...»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"¿Cómo se dice?...\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -125,7 +125,7 @@ Una forma divertida de conocer modismos de otros países, que ayuda a entenderno
 - Mejorar la comunicación con las personas migrantes.
 
 ## Desarrollo
-1. Dividan al grupo en dos equipos parejos y armen «pares»: cada integrante de un equipo tiene su par en el otro (Pepito siempre le pregunta a Juanita y Juanita siempre le pregunta a Pepito).
+1. Dividan al grupo en dos equipos parejos y armen "pares": cada integrante de un equipo tiene su par en el otro (Pepito siempre le pregunta a Juanita y Juanita siempre le pregunta a Pepito).
 2. Cada equipo tiene 10 minutos para buscar en internet modismos de otros países de habla hispana que no conozca, con su significado o sinónimo. Si hay pocos, pueden buscar en otros idiomas. Los anotan sin que vea el otro equipo. Que haya por lo menos tres modismos por par.
 3. Por turnos, cada integrante le pregunta a su par el significado de un modismo de la lista.
 4. El par tiene 30 segundos para responder solo: si acierta, 2 puntos. Si no sabe, tiene otros 30 segundos para consultar a su equipo: si acierta, 1 punto. Si no, 0.
@@ -134,19 +134,19 @@ Una forma divertida de conocer modismos de otros países, que ayuda a entenderno
 Sin mirar la lista, digan qué modismos recuerdan del juego y compárenlos con los de su país: ¿se parecen en algo?
 
 ## Notas para el educador
-- El original indica «30 segundos» como duración sugerida (es el tiempo de cada respuesta); acá se calculó la duración total.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Modismos extranjeros», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- El original indica "30 segundos" como duración sugerida (es el tiempo de cada respuesta); acá se calculó la duración total.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Modismos extranjeros", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «¿Cómo se dice?...». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "¿Cómo se dice?...". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «¿Cómo se dice?...» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "¿Cómo se dice?..." de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¿CÓMO SE DICE?...
 

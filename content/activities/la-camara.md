@@ -4,11 +4,11 @@ duration: "40 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-camara/"
 description: "Tres castores actúan una escena corta con un agresor, una víctima y alguien de afuera; el resto la mira como si tuviera una cámara: ¿qué veo?, ¿qué escucho? Así aprenden a separar los hechos de los juicios."
-summary: "Mirar una escena «con cámara» para separar hechos de juicios."
+summary: "Mirar una escena \"con cámara\" para separar hechos de juicios."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La caméra» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La caméra\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/la-camara.jpg"
@@ -52,13 +52,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1226-camera"
-    caption: "Ficha original: «La caméra» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"La caméra\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://www.yapaka.be/campagne/le-jeu-des-3-figures"
-    caption: "«Le jeu des 3 figures» (Yapaka, en francés)"
+    caption: "\"Le jeu des 3 figures\" (Yapaka, en francés)"
     icon: "link"
 files: []
 references:
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y el «Jeu des 3 figures» de Yapaka; el anexo de situaciones no se reproduce."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y el \"Jeu des 3 figures\" de Yapaka; el anexo de situaciones no se reproduce."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -121,7 +121,7 @@ rama_rovers:
 # La Cámara
 
 ## Resumen
-Los Castores crean escenas cortas de conflicto y las observan «con una cámara», para distinguir lo que se ve y se oye de lo que uno piensa. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios», para Baladins (Castores).
+Los Castores crean escenas cortas de conflicto y las observan "con una cámara", para distinguir lo que se ve y se oye de lo que uno piensa. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios", para Baladins (Castores).
 
 ## Objetivos
 - Confrontar lo que cada uno se imagina sobre el conflicto.
@@ -131,14 +131,14 @@ Los Castores crean escenas cortas de conflicto y las observan «con una cámara�
 ## Desarrollo
 En grupos chicos, de unos diez.
 1. Ubicá a los castores en semicírculo.
-2. Explicales el objetivo: crear escenas cortas con un agresor, una víctima y una persona ajena a la situación. Tres de ellos van a hacer esos papeles y los demás serán observadores que hacen de cuenta que tienen una cámara («¿Qué veo? ¿Qué escucho?»). Por ejemplo: Lou y Bastián se pelean en su cuarto.
+2. Explicales el objetivo: crear escenas cortas con un agresor, una víctima y una persona ajena a la situación. Tres de ellos van a hacer esos papeles y los demás serán observadores que hacen de cuenta que tienen una cámara ("¿Qué veo? ¿Qué escucho?"). Por ejemplo: Lou y Bastián se pelean en su cuarto.
 3. Armá un subgrupo de tres castores y contales la situación que van a actuar. Dejales un momento para ponerse de acuerdo. Mientras, recordales su papel a los observadores.
 
 Ejemplo para los actores:
 - Acciones: Lou le pega (de mentira) a Bastián porque le pintó su juguete. Bastián le devuelve el golpe (de mentira). La mamá llega corriendo y se enoja. Los chicos dejan de pelear y se acusan de haber empezado.
-- Diálogos: Lou: «¡Estoy harto, pintarrajeás todos mis juguetes!». Bastián: «Es porque nunca los guardás». Mamá: «¡Basta! No se pelea».
+- Diálogos: Lou: "¡Estoy harto, pintarrajeás todos mis juguetes!". Bastián: "Es porque nunca los guardás". Mamá: "¡Basta! No se pelea".
 
-Ejemplo para los observadores «cámara»:
+Ejemplo para los observadores "cámara":
 - Vi que Lou le pegó a Bastián; Bastián le pegó a Lou; la mamá llegó corriendo y se enojó.
 - Escuché que Lou acusa a su hermano de pintarle los juguetes; Bastián acusa a Lou de no guardarlos; la mamá les pide que paren.
 
@@ -152,20 +152,20 @@ Charlá con los castores:
 
 Mensajes para transmitir:
 - No está bueno ser la víctima.
-- El mensaje que NO tiene que quedar es «está bueno ser el malo».
+- El mensaje que NO tiene que quedar es "está bueno ser el malo".
 - La cámara permite distinguir los hechos (lo que veo y escucho) de los juicios (lo que pienso). Cuando un castor nos cuenta algo que le pasó, muchas veces nos da su interpretación para que nos pongamos de su lado: está en la edad en que de a poco deja de girar todo a su alrededor. La cámara suma objetividad a un relato centrado en él mismo.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Variante:** creá situaciones que no respeten del todo las reglas del grupo (podés inspirarte en «El Señor Leal») para que los chicos encuentren ellos mismos soluciones.
+- **Variante:** creá situaciones que no respeten del todo las reglas del grupo (podés inspirarte en "El Señor Leal") para que los chicos encuentren ellos mismos soluciones.
 - **Situaciones:** el original trae un anexo con situaciones para las escenas; sirve cualquier conflicto cotidiano y simple como el del ejemplo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «La caméra»
+### Baladins: "La caméra"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1226-camera>
 
@@ -207,7 +207,7 @@ En petits groupes d’une dizaine d’enfants
 
 1. Place les baladins en arc de cercle.
 
-2. Explique-leur le but de l’activité : créer des saynètes courtes où il y a un agresseur, une victime et une personne extérieure à la situation. Annonce-leur que trois d’entre eux joueront ces rôles, tandis que les autres seront observateurs et feront comme s’ils avaient une caméra (« Qu’est-ce que je vois ? Qu’est-ce que j’entends ? »).
+2. Explique-leur le but de l’activité : créer des saynètes courtes où il y a un agresseur, une victime et une personne extérieure à la situation. Annonce-leur que trois d’entre eux joueront ces rôles, tandis que les autres seront observateurs et feront comme s’ils avaient une caméra ("Qu’est-ce que je vois ? Qu’est-ce que j’entends ?").
 
 Exemple : Lou et Bastien se battent dans leur chambre.
 
@@ -220,9 +220,9 @@ Exemple pour les acteurs :
 - Bastien réplique et donne un coup à Lou (toujours en faisant semblant).
 - Leur maman accourt et se fâche. Les enfants arrêtent de se battre et s’accusent l’un et l’autre d’avoir commencé.
 - Dialogues :
-- Lou : « J’en ai marre… tu gribouilles sur tous mes jouets ! »
-- Bastien : « C’est parce que tu ne les ranges jamais. »
-- La maman : « Stop ! On ne se bat pas. »
+- Lou : "J’en ai marre… tu gribouilles sur tous mes jouets !"
+- Bastien : "C’est parce que tu ne les ranges jamais."
+- La maman : "Stop ! On ne se bat pas."
 
 Exemple pour les observateurs #Camera :
 
@@ -237,17 +237,17 @@ Exemple pour les observateurs #Camera :
 
 4. À la fin de l’activité, réaliser un débriefing avec les baladins.
 
-- « Quelle position était la plus / la moins confortable ? Pourquoi ? »
-- « Comment t’es-tu senti dans cette position ? »
-- « Que fait la caméra ? A quoi sert-elle ? »
-- « De quoi as-tu besoin à ce moment de la discussion ? Comment répondre à ces besoins ? »
-- « Comment te sens-tu suite à cette discussion ? »
+- "Quelle position était la plus / la moins confortable ? Pourquoi ?"
+- "Comment t’es-tu senti dans cette position ?"
+- "Que fait la caméra ? A quoi sert-elle ?"
+- "De quoi as-tu besoin à ce moment de la discussion ? Comment répondre à ces besoins ?"
+- "Comment te sens-tu suite à cette discussion ?"
 - …
 
 Messages à faire passer :
 
 - Faire ressortir que ce n’est pas chouette d’être la victime.
-- Le message qui NE doit PAS sortir : « C'est cool d'être le méchant ».
+- Le message qui NE doit PAS sortir : "C'est cool d'être le méchant".
 - La caméra permet de distinguer les faits (ce que je vois et entends) et les jugements (ce que je pense). En effet, il arrive régulièrement, lorsqu’un baladin nous raconte un évènement marquant dans sa vie à la ribambelle, qu’il nous livre son interprétation des faits pour attirer notre sympathie, dans l’espoir que nous nous rangions de son côté…, tout simplement parce qu’il atteint l’âge où tout ne tourne pas autour de lui : il sort progressivement de l’égocentrisme. La caméra amène davantage d’objectivité au cœur d’un récit que le baladin aura centré sur lui-même.
 
 Variante : Crée des situations qui ne respectent pas tout à fait les valeurs de la ribambelle (inspire-toi de Monsieur Loyal) pour que les enfants trouvent eux-mêmes des solutions aux situations problèmes.

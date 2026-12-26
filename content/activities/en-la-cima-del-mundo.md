@@ -187,7 +187,7 @@ Hacé una caminata por el dosel del bosque y observá desde las copas de los ár
 ## Cierre
 - ¿Qué viste desde el dosel que no se ve desde el suelo?
 - ¿Cómo te hizo sentir estar en las copas de los árboles?
-- ¿Qué compromiso adquieres para proteger el dosel forestal?
+- ¿Qué compromiso asumís para proteger el dosel forestal?
 
 ---
 ## Texto original completo de la actividad

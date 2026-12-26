@@ -8,7 +8,7 @@ summary: "Colar, decantar, hervir y clorar el agua en el campamento."
 author:
   - "Scouts South Africa"
 source:
-  - "Scouts South Africa – Pro-Plan Chart No. 30: «Purifying Water»"
+  - "Scouts South Africa – Pro-Plan Chart No. 30: \"Purifying Water\""
 original: false
 Origin: "Scouts South Africa - Pro-Plan Charts"
 version: "DRAFT"
@@ -56,7 +56,7 @@ tags:
   - "salud"
 link:
   - url: "https://scoutwiki.scouts.org.za/w/images/3/32/Pro-Plan-Chart-30-Purifying-Water.pdf"
-    caption: "Planilla original: Pro-Plan Chart No. 30 «Purifying Water» (Scouts South Africa, PDF en inglés)"
+    caption: "Planilla original: Pro-Plan Chart No. 30 \"Purifying Water\" (Scouts South Africa, PDF en inglés)"
     icon: "pdf"
   - url: "https://scoutwiki.scouts.org.za/wiki/Historic_Pro-Plan_Charts"
     caption: "Pro-Plan Charts históricas en la ScoutWiki de Scouts South Africa"
@@ -132,13 +132,13 @@ La planilla Pro-Plan N.º 30 de Scouts South Africa muestra tres formas de hacer
 1. **Colar.** Pasá el agua turbia por un trapo para sacar lo grande: ramitas, barro, etc.
 2. **Decantar.** La planilla indica agregar alumbre (una cucharadita por litro) para que se asiente lo disuelto, dejar reposar unos diez minutos y pasar con cuidado el agua clara de arriba a otra lata, dejando 1 cm en el fondo. *Hoy:* dejá reposar el agua una hora o más sin alumbre y pasá la parte de arriba.
 3. **Desinfectar.** La planilla agrega una solución de cloruro de cal preparada en casa para matar los microbios. *Hoy:* usá **2 gotas de lavandina común por litro** (sin perfume ni aditivos) y esperá **30 minutos** antes de tomarla, como indican las autoridades sanitarias de la Argentina.
-4. **Airear.** Pasala de una lata a otra varias veces para quitarle el gusto «a encerrado».
+4. **Airear.** Pasala de una lata a otra varias veces para quitarle el gusto "a encerrado".
 
 **Método 2: hervir**
 Hervila, dejala enfriar y aireala como en el método 1. Seguramente haya que colarla antes. *Hoy:* que hierva con burbujas fuertes al menos **1 minuto** (3 minutos en altura).
 
 **Método 3: pastillas**
-La planilla usaba pastillas de halazona de la farmacia: una por litro si el agua está poco contaminada, dos o tres si está más sucia, revolver y esperar de 30 minutos a una hora; recomendaba un cristalito de «hypo» (tiosulfato de fotografía) para sacar el olor a cloro. *Hoy:* las pastillas de halazona ya casi no se venden. Usá las pastillas potabilizadoras que se consigan, siguiendo al pie de la letra las indicaciones del envase, y no agregues químicos de fotografía.
+La planilla usaba pastillas de halazona de la farmacia: una por litro si el agua está poco contaminada, dos o tres si está más sucia, revolver y esperar de 30 minutos a una hora; recomendaba un cristalito de "hypo" (tiosulfato de fotografía) para sacar el olor a cloro. *Hoy:* las pastillas de halazona ya casi no se venden. Usá las pastillas potabilizadoras que se consigan, siguiendo al pie de la letra las indicaciones del envase, y no agregues químicos de fotografía.
 
 ## Cierre
 - ¿Cuál método les pareció más práctico para una patrulla en campamento? ¿Y para una salida de un día?

@@ -180,7 +180,7 @@ Juego para pensar en la escasez de alimentos usando sillas y frutas.
 ## Cierre
 - ¿Cómo te sentiste cuando no había suficiente sillas para todos?
 - ¿Qué creés que podemos hacer para que haya suficiente comida para todos?
-- ¿Qué compromiso adquieres para ayudar a reducir el desperdicio de alimentos?
+- ¿Qué compromiso asumís para ayudar a reducir el desperdicio de alimentos?
 
 ---
 ## Texto original completo de la actividad

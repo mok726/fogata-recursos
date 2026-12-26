@@ -185,7 +185,7 @@ Firmá la petición para acabar con el hambre y difundí el mensaje a través de
 ## Cierre
 - ¿Por qué es importante firmar peticiones?
 - ¿Cómo podés seguir siendo un activista?
-- ¿Qué compromiso adquieres para seguir apoyando la lucha contra el hambre?
+- ¿Qué compromiso asumís para seguir apoyando la lucha contra el hambre?
 
 ---
 ## Texto original completo de la actividad

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ Elegí con anticipación algunas noticias ambientales y juntá todo lo que publi
 3. Cada grupo investiga el tema y cómo trabaja y trata las noticias su medio.
 4. Durante el tiempo acordado (una reunión, un campamento), cada grupo trabaja **como ese medio**:
    - **Radio:** un programa con entrevistas, noticias y concursos en los ratos libres. Se puede grabar con un celular.
-   - **Televisión:** un programa a una hora fija, con una «pantalla» hecha con una caja de cartón o un set.
+   - **Televisión:** un programa a una hora fija, con una "pantalla" hecha con una caja de cartón o un set.
    - **Diario:** un boletín diario con periodistas por sección y reunión de redacción.
    - **Revista:** un número especial sobre el tema para repartir a todos.
    - **Redes:** publicaciones cortas, con imagen y título que llame la atención.

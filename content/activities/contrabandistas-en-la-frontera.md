@@ -4,7 +4,7 @@ title: "Contrabandistas por la Frontera"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/contrabandistas-en-la-frontera/"
-description: "Gran juego de rastreo de Baden-Powell: una patrulla vigila la «frontera» buscando la huella del contrabandista entre todas las que cruzan."
+description: "Gran juego de rastreo de Baden-Powell: una patrulla vigila la \"frontera\" buscando la huella del contrabandista entre todas las que cruzan."
 summary: "Centinelas vigilan una franja de tierra y siguen la huella del único contrabandista."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - Algo para marcar la suela del contrabandista (cinta, suela de cartón)
-  - Banderines para marcar la «ciudad»
+  - "Banderines para marcar la \"ciudad\""
   - Silbatos
 tools: []
 responsible:
@@ -153,14 +153,14 @@ Un juego de rastreo entre dos patrullas: unos vigilan una frontera y los otros l
 
 ## Desarrollo
 **El terreno:**
-- La «frontera» es una franja de unos 350 a 400 metros de largo donde las huellas se vean bien: un camino de tierra, un sendero ancho o un trecho de arena.
-- El «pueblo» es la base a la que quieren llegar los contrabandistas. Está a unos 800 metros de la frontera y se marca con árboles, construcciones o banderines.
+- La "frontera" es una franja de unos 350 a 400 metros de largo donde las huellas se vean bien: un camino de tierra, un sendero ancho o un trecho de arena.
+- El "pueblo" es la base a la que quieren llegar los contrabandistas. Está a unos 800 metros de la frontera y se marca con árboles, construcciones o banderines.
 
 **Desarrollo:**
 1. Una patrulla vigila la frontera. Pone centinelas a lo largo del camino, y el resto queda de reserva a mitad de camino entre la frontera y el pueblo.
 2. La otra patrulla, los contrabandistas, se junta a unos 800 metros del otro lado de la frontera.
-3. Solo uno de ellos es el contrabandista de verdad, y lleva en los pies algo que deja una huella especial que se reconoce (el original habla de «hierros de rastreo», unas piezas que se ataban a la suela). Puede ser, por ejemplo, una tablita o una suela con un dibujo propio atada al calzado. Los centinelas saben cómo es esa huella, pero no saben quién la lleva.
-4. Los contrabandistas cruzan la frontera como quieran: de a uno, todos juntos o desparramados, caminando, corriendo o a «paso scout» (alternando unos pasos corriendo y otros caminando). Todos tratan de llegar al pueblo.
+3. Solo uno de ellos es el contrabandista de verdad, y lleva en los pies algo que deja una huella especial que se reconoce (el original habla de "hierros de rastreo", unas piezas que se ataban a la suela). Puede ser, por ejemplo, una tablita o una suela con un dibujo propio atada al calzado. Los centinelas saben cómo es esa huella, pero no saben quién la lleva.
+4. Los contrabandistas cruzan la frontera como quieran: de a uno, todos juntos o desparramados, caminando, corriendo o a "paso scout" (alternando unos pasos corriendo y otros caminando). Todos tratan de llegar al pueblo.
 5. Los centinelas caminan de un lado a otro de su tramo mirando el suelo. No pueden correr hasta que se dé la alarma.
 6. Apenas un centinela ve la huella del contrabandista, le hace la señal de alarma a la reserva y sale a seguir el rastro lo más rápido que puede. La reserva se suma para cortarle el paso.
 7. Para atraparlo, hay que tocarlo antes de que llegue al pueblo.

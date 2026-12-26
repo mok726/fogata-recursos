@@ -169,7 +169,7 @@ rama_rovers:
 # Construcción de Barcos de Papel
 
 ## Resumen
-Los equipos compiten para hacer la mayor cantidad de barcos de papel que floten y estén decorados. Pero las reglas no son tan parejas como parecen y el jurado son los otros equipos. La actividad simula grupos distintos que comparten un resultado y que, a la vez, tienen «poder» sobre el resultado de los demás: muestra cómo causas simples pueden terminar en conflicto.
+Los equipos compiten para hacer la mayor cantidad de barcos de papel que floten y estén decorados. Pero las reglas no son tan parejas como parecen y el jurado son los otros equipos. La actividad simula grupos distintos que comparten un resultado y que, a la vez, tienen "poder" sobre el resultado de los demás: muestra cómo causas simples pueden terminar en conflicto.
 
 Trabaja el requisito **Escuchar** del desafío Diálogo para la Paz.
 

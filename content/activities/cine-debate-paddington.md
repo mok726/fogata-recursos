@@ -3,14 +3,14 @@ title: "Cine Debate: Paddington"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-paddington/"
-description: "La Manada mira la película «Paddington», la historia de un oso que llega a Londres desde el Perú buscando un hogar, y después charla en ronda sobre cómo se siente llegar a un lugar nuevo y qué necesita alguien para sentirse bienvenido."
-summary: "Mirar «Paddington» y charlar sobre llegar a un país nuevo."
+description: "La Manada mira la película \"Paddington\", la historia de un oso que llega a Londres desde el Perú buscando un hogar, y después charla en ronda sobre cómo se siente llegar a un lugar nuevo y qué necesita alguien para sentirse bienvenido."
+summary: "Mirar \"Paddington\" y charlar sobre llegar a un país nuevo."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Multi película»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Multi película\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -23,7 +23,7 @@ age_group:
   - "manada"
 momento: "día"
 materials:
-  - "Copia legal de la película «Paddington» (2014)"
+  - "Copia legal de la película \"Paddington\" (2014)"
   - "Pantalla o proyector y parlante"
   - "Preguntas para la charla"
 tools: []
@@ -117,7 +117,7 @@ rama_rovers: []
 # Cine Debate: Paddington
 
 ## Resumen
-¡Veamos juntos una película! La Manada mira «Paddington», la historia de un oso que viaja desde el Perú hasta Londres buscando un hogar, y después responde preguntas sobre la película.
+¡Veamos juntos una película! La Manada mira "Paddington", la historia de un oso que viaja desde el Perú hasta Londres buscando un hogar, y después responde preguntas sobre la película.
 
 ## Objetivos
 - Ponerse en el lugar de alguien que llega a un país nuevo.
@@ -133,22 +133,22 @@ rama_rovers: []
    - ¿Conocen a alguien que haya llegado de otro lugar? ¿Cómo podemos ayudar a que se sienta bienvenido en la Manada?
 
 ## Cierre
-Entre todos, escriban en un afiche «Cómo recibimos a alguien nuevo en la Manada» con las ideas que salieron.
+Entre todos, escriban en un afiche "Cómo recibimos a alguien nuevo en la Manada" con las ideas que salieron.
 
 ## Notas para el educador
 - La película tiene derechos de autor: usen una copia legal (plataforma, alquiler, préstamo de biblioteca) y respeten la exhibición privada. Dura unos 95 minutos.
 - El original propone que alguien haga las preguntas al terminar; acá se sumaron ejemplos de preguntas.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Formativas», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Formativas", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Multi película». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Multi película". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Multi película» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Multi película" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EL PLASTIVIAJE
 

@@ -3,12 +3,12 @@ title: "Armá tu Colmena"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/arma-tu-colmena/"
-description: "Juego de dados: cada jugador junta tierra, agua, polen, sol y obreras para construir colmenas. Una «reina» tira el doble. ¿Juegan solos o juntos? Para descubrir qué es un privilegio y cómo trabajar en conjunto achica las desigualdades."
+description: "Juego de dados: cada jugador junta tierra, agua, polen, sol y obreras para construir colmenas. Una \"reina\" tira el doble. ¿Juegan solos o juntos? Para descubrir qué es un privilegio y cómo trabajar en conjunto achica las desigualdades."
 summary: "Un juego de dados y colmenas para entender el privilegio y el valor de cooperar."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Build your hive»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Build your hive\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -68,7 +68,7 @@ references:
   - title: "Build your hive"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -128,7 +128,7 @@ rama_rovers:
 # Armá tu Colmena
 
 ## Resumen
-Un juego de dados en el que cada grupo junta elementos de la naturaleza para construir colmenas. Un jugador, la «abeja reina», tira el doble que los demás. Según cómo juegue el grupo, solos o juntos, ese privilegio beneficia a todos o a uno solo. Es una actividad de la etapa «Practicar la igualdad de género».
+Un juego de dados en el que cada grupo junta elementos de la naturaleza para construir colmenas. Un jugador, la "abeja reina", tira el doble que los demás. Según cómo juegue el grupo, solos o juntos, ese privilegio beneficia a todos o a uno solo. Es una actividad de la etapa "Practicar la igualdad de género".
 
 ## Objetivos
 - Descubrir qué es un privilegio.
@@ -153,19 +153,19 @@ Un juego de dados en el que cada grupo junta elementos de la naturaleza para con
 - Si las construyeron juntos, ¿se dieron cuenta desde el principio de que colaborando iban a tener más, o les llevó tiempo? ¿Por qué?
 - Un jugador tenía el **privilegio** de tirar el doble. Si colaboró con el grupo, su privilegio benefició a todos. Si jugó solo, le dio una ventaja enorme sobre los demás.
 
-**Reflexión para leer:** la discriminación directa e indirecta contra mujeres y niñas sigue existiendo en todo el mundo. Eso significa que, como la mayoría de los jugadores, pueden tener menos recursos, menos oportunidades o menos libertad que los varones. Cuando algunas personas están en desventaja en la sociedad (por su género, su edad, una discapacidad, su origen étnico…), nos toca hablar. Trabajando juntos y alzando la voz podemos achicar esa brecha y lograr que todos tengan los mismos derechos y oportunidades. Por ejemplo, **Leydy Pech** fundó un grupo de mujeres, el «Colectivo Maya», para que las mujeres tuvieran voz en la comunidad apicultora y no se tomara ninguna decisión sin ellas.
+**Reflexión para leer:** la discriminación directa e indirecta contra mujeres y niñas sigue existiendo en todo el mundo. Eso significa que, como la mayoría de los jugadores, pueden tener menos recursos, menos oportunidades o menos libertad que los varones. Cuando algunas personas están en desventaja en la sociedad (por su género, su edad, una discapacidad, su origen étnico…), nos toca hablar. Trabajando juntos y alzando la voz podemos achicar esa brecha y lograr que todos tengan los mismos derechos y oportunidades. Por ejemplo, **Leydy Pech** fundó un grupo de mujeres, el "Colectivo Maya", para que las mujeres tuvieran voz en la comunidad apicultora y no se tomara ninguna decisión sin ellas.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 
 ## Texto original completo de la actividad
 
-Actividad «Build your hive» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Build your hive" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Build your hive In this activity, learners will discover the concept of privilege, and how raising your voice and working together can lead to more equality. Mins Small representations of each material, as a printed image or drawing of the element itself: earth, water, pollen, sun and worker bees. Create groups of 5-6 players. You have to bring the elements from nature to build hives. Your objective is to build the highest number of hives in 15 minutes. Middle years Younger years Debrief: Did you build hives individually or all together? If you built hives individually, who got the most hives? Was it the queen bee? Why? If you built your hives collectively, did you figure out from the beginning you could collaborate to get a higher number of hives or did it take some time? Why? One player in this game had the privilege of being able to roll the dice twice as much as others. If they collaborated with the whole group, their privilege benefitted everyone. If they played on their own, it gave them an enormous advantage over others. Every time you roll the dice, you can collect elements from nature depending on the number you roll: Choose the element you need Earth Water Pollen Sun Worker bees Print all the material Play for fifteen minutes and count your hives. How many do you have? If several groups were playing at the same time, compare your results! Preparation & Materials 2 dice One player, chosen randomly, will be a queen bee. This player can roll the dice twice each turn and gets twice the amount of resources. To build the walls of your hive, you need: 2 Worker bees 1 Sun 1 Pollen 1 Water 1 Earth Adapting for online / face-to-face To play face to face, you can have the printed elements or handy.To play online, is recommended to use a virtual board where they can draw or write what they are taking and building their hives. Did you know? Encouraging Girl Guides and Girls Scouts from different countries to meet, work together and support each other is very important to us. We run exchange programmes between Girl Guides and Girl Scouts from different countries! The Youth Exchange South to South (YESS) Girls' Movement is our international exchange programme for Girl Guides. Learn more Reflection: Direct and indirect discrimination against women and girls still exists everywhere in the world. This means that, like the majority of players in this game, they might have less resources, or less opportunities, less freedom than men and boys. When some people are at a disadvantage in society (for example their gender, their age, their disability, their ethnicity, etc.), it is our role to speak up. By working together and raising our voices, we can narrow that gap and make sure people have equal rights and opportunities. For example, Leydy founded a group of women called “Colectivo Maya” with the aim to raise women’s voices in the beekeeping community so no decision would be taken without them. See Activities Do you want to learn more about the ecosystems in your area and how you can protect them? Continue walking in Leydy Pech’s footsteps by doing the “Nature zine” activity on page 54. Explore about how you can support others, especially people less privileged than you in the fight against climate change by doing the “Community storytelling activity” on page 56. Use your voice to share why you love the environment and why it needs protecting by doing the “Creativity is
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Build your hive». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Build your hive". London: WAGGGS.

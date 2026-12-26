@@ -8,7 +8,7 @@ summary: "Aprender a distinguir hechos de opiniones para no dejarse engañar."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Hecho u opinión?» (p. 118-119)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Hecho u opinión?\" (p. 118-119)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -130,16 +130,16 @@ Algunas frases son **hechos**: se puede comprobar si son verdaderas o falsas. Ot
 - Entender por qué importa la diferencia cuando miramos videos, noticias o publicidad.
 
 ## Preparación
-- Escribí «Hecho» y «Opinión» varias veces en los gajos de la pelota, alternados.
+- Escribí "Hecho" y "Opinión" varias veces en los gajos de la pelota, alternados.
 
 ## Desarrollo
-1. Decí dos frases y pedí que descubran cuál es un hecho y cuál una opinión: «Los gatos tienen pelo y pueden ronronear» y «Creo que los gatos son las mejores mascotas». ¿Cómo se dan cuenta de que la segunda es una opinión?
+1. Decí dos frases y pedí que descubran cuál es un hecho y cuál una opinión: "Los gatos tienen pelo y pueden ronronear" y "Creo que los gatos son las mejores mascotas". ¿Cómo se dan cuenta de que la segunda es una opinión?
 2. **El juego.**
    1. El grupo forma una ronda. Uno se para en el centro con la pelota.
    2. Le decís una frase de la lista. La escucha y dice si es un hecho o una opinión.
    3. Dice en voz alta el nombre de otro y tira la pelota bien alto. El nombrado corre al centro y tiene que atraparla antes de que toque el piso.
    4. Le decís otra frase al nuevo del centro, y así hasta que todos hayan jugado.
-3. **Segunda vuelta.** Ahora, cuando alguien atrapa la pelota, mira qué palabra («Hecho» u «Opinión») le quedó debajo o más cerca del pulgar derecho, y tiene que inventar una frase de ese tipo. Los demás deciden si acertó.
+3. **Segunda vuelta.** Ahora, cuando alguien atrapa la pelota, mira qué palabra ("Hecho" u "Opinión") le quedó debajo o más cerca del pulgar derecho, y tiene que inventar una frase de ese tipo. Los demás deciden si acertó.
 
 **Frases para el juego:**
 
@@ -169,11 +169,11 @@ Algunas frases son **hechos**: se puede comprobar si son verdaderas o falsas. Ot
 | Horarios | Punto de vista |
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Hecho u opinión?», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Hecho u opinión?", traducida al rioplatense y adaptada.
 - El original está escrito para un grupo de chicas; acá se adapta a grupos mixtos sin cambiar el juego.
-- «La Tierra es redonda» sirve para mostrar que un hecho se puede comprobar aunque haya quien diga lo contrario. Si algún chico duda, es una buena oportunidad para preguntar: «¿Cómo lo podríamos comprobar?».
+- "La Tierra es redonda" sirve para mostrar que un hecho se puede comprobar aunque haya quien diga lo contrario. Si algún chico duda, es una buena oportunidad para preguntar: "¿Cómo lo podríamos comprobar?".
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Hecho u opinión?».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Hecho u opinión?".

@@ -176,7 +176,7 @@ En grupo, dediquen un día para crear sus propios materiales de aprendizaje sobr
 ## Cierre
 1. Reflexionen sobre el proceso creativo: ¿qué fue lo más difícil? ¿qué fue lo más divertido?
 2. Distribuyan los materiales a las escuelas o bibliotecas locales o, si es posible, carguen sus materiales en el sitio Web de su grupo juvenil o escuela.
-3. Pregunta final: ¿Cómo te sentís al compartir lo que has aprendido con otras personas?
+3. Pregunta final: ¿Cómo te sentís al compartir lo que aprendiste con otras personas?
 
 ## Texto original completo de la actividad
 A.01 CREATIVIDAD POR EL CLIMA. En grupo, dediquen un día para crear sus propios materiales de aprendizaje sobre el cambio climático. Estos pueden ser carteles, folletos, artículos e incluso dibujos y poemas. Expliquen qué es el cambio climático, por qué es importante y por qué está sucediendo. Luego, distribuyan los materiales a las escuelas o bibliotecas locales o, si es posible, carguen sus materiales en el sitio Web de su grupo juvenil o escuela.

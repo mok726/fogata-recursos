@@ -5,8 +5,8 @@ duration: "4 horas"
 duration_detail: "Unos 200 minutos de película, más el debate"
 layout: "layouts/activity.njk"
 permalink: "/activities/malcolm-x-video-forum/"
-description: "El clan ve la película «Malcolm X» con un cuestionario en cuatro etapas y después debate sobre el racismo, los prejuicios y la evolución del protagonista."
-summary: "Video-fórum sobre racismo y tolerancia con la película «Malcolm X»."
+description: "El clan ve la película \"Malcolm X\" con un cuestionario en cuatro etapas y después debate sobre el racismo, los prejuicios y la evolución del protagonista."
+summary: "Video-fórum sobre racismo y tolerancia con la película \"Malcolm X\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «Malcolm X» (Spike Lee, 1992), conseguida de forma legal
+  - "La película \"Malcolm X\" (Spike Lee, 1992), conseguida de forma legal"
   - Proyector o televisor
   - Copias del cuestionario (en el texto original)
 tools: []
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========

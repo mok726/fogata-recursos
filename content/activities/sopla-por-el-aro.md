@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -145,9 +145,9 @@ Un juego de soplido en equipo: hay que hacer pasar un globo por un aro colgado, 
 2. Cada equipo se agrupa alrededor de su aro y recibe un globo inflado.
 3. A la orden de empezar, los jugadores soplan el globo para mantenerlo en el aire y hacerlo pasar por el aro. Puede pasar en cualquier dirección.
 4. El globo no se puede tocar con las manos ni con nada mientras está en el aire. Solo si se cae al piso se lo puede levantar con la mano para volver a empezar.
-5. Cada vez que el globo pasa por el aro es un «soplido», es decir, un tanto.
+5. Cada vez que el globo pasa por el aro es un "soplido", es decir, un tanto.
 
-**Cómo se gana:** gana el primer equipo que hace tres «soplidos».
+**Cómo se gana:** gana el primer equipo que hace tres "soplidos".
 
 ## Cierre
 - ¿Cómo se organizaron para soplar todos para el mismo lado?
@@ -165,7 +165,7 @@ Un juego de soplido en equipo: hay que hacer pasar un globo por un aro colgado, 
 Each team is grouped round a small wooden hoop hung so that the bottom is just above the average player’s head. Each team has a toy balloon which they try to blow through their hoop in any direction. If the balloon falls to the floor it may be picked up, hut otherwise may not be touched. First team to score three “ blows” wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 61, «Blow, Blow». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 61, "Blow, Blow". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

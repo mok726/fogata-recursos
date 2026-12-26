@@ -4,8 +4,8 @@ title: "Cine Debate: Las Cartas de Alou"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-las-cartas-de-alou/"
-description: "Cine-debate con «Las cartas de Alou» (España, 1990): un senegalés que llega a España sin papeles cuenta en cartas a su familia lo que vive. Sobre las condiciones de vida de las personas migrantes y los prejuicios racistas."
-summary: "Ver «Las cartas de Alou» y charlar sobre migración y racismo."
+description: "Cine-debate con \"Las cartas de Alou\" (España, 1990): un senegalés que llega a España sin papeles cuenta en cartas a su familia lo que vive. Sobre las condiciones de vida de las personas migrantes y los prejuicios racistas."
+summary: "Ver \"Las cartas de Alou\" y charlar sobre migración y racismo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - edualter
 
@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «Las cartas de Alou» (cada Grupo la consigue por su cuenta)
+  - "La película \"Las cartas de Alou\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Hojas y lapiceras
 tools: []
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de una guía de Edualter (Red de recursos en educación para la paz, el desarrollo y la interculturalidad, edualter.org); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (la película «Las cartas de Alou» (Montxo Armendáriz, 1990) y la guía de Edualter) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de una guía de Edualter (Red de recursos en educación para la paz, el desarrollo y la interculturalidad, edualter.org); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (la película \"Las cartas de Alou\" (Montxo Armendáriz, 1990) y la guía de Edualter) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autora de la guía de cine original"
     year: 1990
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -156,7 +156,7 @@ Alou, un senegalés que entra a España sin papeles, trabaja en distintos lugare
 
 Sirve para conocer las duras condiciones de vida de las personas migrantes, entender sus dificultades para integrarse, valorar los sentimientos y principios de los personajes africanos y reconocer los prejuicios racistas.
 
-> **Película:** «Las cartas de Alou» (España, 1990, 92 min, dirigida por Montxo Armendáriz). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
+> **Película:** "Las cartas de Alou" (España, 1990, 92 min, dirigida por Montxo Armendáriz). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
 ## Desarrollo
 - ¿Cómo ve Alou nuestros valores y nuestra forma de vida? ¿Qué le resulta más extraño y qué más parecido a lo suyo?
@@ -170,7 +170,7 @@ Sirve para conocer las duras condiciones de vida de las personas migrantes, ente
 ### Para profundizar
 - Averigüen qué dice hoy la ley de su país sobre las personas migrantes.
 - Detecten actitudes racistas cotidianas en su entorno.
-- ¿Qué significa «integración»? ¿Aceptar las diferencias o borrarlas?
+- ¿Qué significa "integración"? ¿Aceptar las diferencias o borrarlas?
 - ¿Qué imagen de las personas migrantes dan los medios?
 - Busquen películas recientes sobre el tema, también de su país, y compárenlas.
 

@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -174,7 +174,7 @@ Leader takes up a position in an open space, teams line up some distance away an
 Leader of each team goes the same distance from the starting point, and each has a whistle of a distinctive note, different from the rest. Teams are blindfold, leaders whistle at intervals, and the first team to rally to its own leader wins. Any reaching the wrong leader go back and start again.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 35, «Location by Sound» y n.º 39, «Which Whistle?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 35, "Location by Sound" y n.º 39, "Which Whistle?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

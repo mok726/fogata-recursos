@@ -29,7 +29,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Un sobre cerrado por patrulla"
-  - "Un «tesoro» chico por patrulla (una chinche dorada, una moneda, un caramelo, una tarjeta)"
+  - "Un \"tesoro\" chico por patrulla (una chinche dorada, una moneda, un caramelo, una tarjeta)"
   - "Cinta métrica"
 tools: []
 responsible:
@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -147,11 +147,11 @@ rama_rovers:
 Una búsqueda del tesoro con mensajes en clave.
 
 ## Desarrollo
-1. Antes del juego, el que dirige esconde un «tesoro» y prepara mensajes con pistas en sobres cerrados.
+1. Antes del juego, el que dirige esconde un "tesoro" y prepara mensajes con pistas en sobres cerrados.
 2. Le da un sobre a cada guía de patrulla, que no lo puede abrir hasta la señal.
 3. A la señal, cada guía abre el sobre y su patrulla sigue las órdenes del mensaje, que es una pista para encontrar el tesoro.
 
-**Ejemplo de mensaje:** «Desde P. O. 1,5 m, buscá bronce». Quiere decir: a 1,5 metros de la pared oeste del salón, buscá una chinche de cabeza dorada clavada en el piso.
+**Ejemplo de mensaje:** "Desde P. O. 1,5 m, buscá bronce". Quiere decir: a 1,5 metros de la pared oeste del salón, buscá una chinche de cabeza dorada clavada en el piso.
 
 **Cómo se gana:** gana la primera patrulla que encuentra su tesoro.
 
@@ -174,7 +174,7 @@ El primer tesoro es otro sobre con un nuevo mensaje. Después de tres o cuatro m
 Each P.L. gets a mysterious message in a sealed envelope to be opened at a given signal. He then acts on the orders in the message which is a clue to hidden treasure. E.g. From W. W ....... D. 5 f., search for brass. I.e. 5 feet from the West Wall of the room find a brass-headed drawing-pin in the floor.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 70, «Hidden Treasure». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 70, "Hidden Treasure". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

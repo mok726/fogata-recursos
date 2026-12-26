@@ -169,7 +169,7 @@ Un mismo problema se ve distinto según quién lo mire. Cada protagonista asume 
 ## Cierre
 El grupo reflexiona sobre la actividad y conversa sobre lo que aprendió.
 - **Sugerencia:** ¿qué rol fue el más difícil de defender? ¿Alguna solución combinaba varias miradas?
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

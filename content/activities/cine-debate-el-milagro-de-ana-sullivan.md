@@ -4,8 +4,8 @@ title: "Cine Debate: El Milagro de Ana Sullivan"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-el-milagro-de-ana-sullivan/"
-description: "Cine-debate con «El milagro de Ana Sullivan» (1962) para mirar «con otros ojos» a las personas con discapacidad y valorar la paciencia, la comunicación y el espíritu de superación."
-summary: "Ver «El milagro de Ana Sullivan» y charlar sobre discapacidad y superación."
+description: "Cine-debate con \"El milagro de Ana Sullivan\" (1962) para mirar \"con otros ojos\" a las personas con discapacidad y valorar la paciencia, la comunicación y el espíritu de superación."
+summary: "Ver \"El milagro de Ana Sullivan\" y charlar sobre discapacidad y superación."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «El milagro de Ana Sullivan» (cada Grupo la consigue por su cuenta)
+  - "La película \"El milagro de Ana Sullivan\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Hojas y lapiceras
 tools: []
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -147,12 +147,12 @@ rama_rovers:
 ## Resumen
 Una joven maestra especializada en enseñar a personas sordas se empeña en un caso que todos dan por perdido: la pequeña Helen Keller, que es ciega y sorda y no habla. Para lograrlo tiene que enfrentarse a la inteligencia de la nena, a su carácter violento y a unos padres sobreprotectores.
 
-Sirve para aprender a mirar «con otros ojos» a las personas con discapacidad, valorar su capacidad de aprender y superarse, entender que no hay que rendirse ante las dificultades (como Ana con su alumna), y ver lo importante que son la autoestima y la comunicación.
+Sirve para aprender a mirar "con otros ojos" a las personas con discapacidad, valorar su capacidad de aprender y superarse, entender que no hay que rendirse ante las dificultades (como Ana con su alumna), y ver lo importante que son la autoestima y la comunicación.
 
-> **Película:** «El milagro de Ana Sullivan» (The Miracle Worker, EE. UU., 1962, 105 min, dirigida por Arthur Penn). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
+> **Película:** "El milagro de Ana Sullivan" (The Miracle Worker, EE. UU., 1962, 105 min, dirigida por Arthur Penn). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
 ## La historia real
-Helen Keller quedó ciega y sorda por una enfermedad a los 19 meses. Exploraba el mundo con el tacto y el olfato, y de chica llegó a inventar unos 60 signos para comunicarse con su familia. Pero como no podía expresarse, su frustración y su enojo crecían. Antes de que cumpliera siete años, la familia contrató a Anne Sullivan, que había crecido en la pobreza, había perdido la vista de chica y la recuperó en parte tras dos operaciones. Anne le enseñó el alfabeto manual deletreándole palabras en la mano. Helen aprendió a leer y escribir en braille, a «leer» los labios con los dedos, se recibió con honores en 1904 y fue escritora y conferencista famosa. Colaboró en la creación de la Fundación Americana para Ciegos.
+Helen Keller quedó ciega y sorda por una enfermedad a los 19 meses. Exploraba el mundo con el tacto y el olfato, y de chica llegó a inventar unos 60 signos para comunicarse con su familia. Pero como no podía expresarse, su frustración y su enojo crecían. Antes de que cumpliera siete años, la familia contrató a Anne Sullivan, que había crecido en la pobreza, había perdido la vista de chica y la recuperó en parte tras dos operaciones. Anne le enseñó el alfabeto manual deletreándole palabras en la mano. Helen aprendió a leer y escribir en braille, a "leer" los labios con los dedos, se recibió con honores en 1904 y fue escritora y conferencista famosa. Colaboró en la creación de la Fundación Americana para Ciegos.
 
 ## Preparación
 Presten atención y hagan el esfuerzo de sentir lo que pasa. Imaginen que la protagonista es una amiga o alguien que conocen. Piensen en situaciones parecidas que hayan visto en la calle o en la tele.
@@ -177,7 +177,7 @@ Algunas preguntas para la charla:
 - Busquen otras películas sobre el tema.
 - Contáctense con alguna asociación de personas con discapacidad de su zona para conocer mejor su realidad.
 
-> **Nota para el educador:** la película (y la publicación original) usa palabras de su época, como «sordomudo» o «discapacitado». Hoy se prefiere decir «persona sorda», «persona ciega» o «persona con discapacidad». Es un buen punto para trabajar la pregunta sobre las palabras. La película tiene escenas de forcejeo físico fuertes entre Helen y Ana: conviene mirarlas antes.
+> **Nota para el educador:** la película (y la publicación original) usa palabras de su época, como "sordomudo" o "discapacitado". Hoy se prefiere decir "persona sorda", "persona ciega" o "persona con discapacidad". Es un buen punto para trabajar la pregunta sobre las palabras. La película tiene escenas de forcejeo físico fuertes entre Helen y Ana: conviene mirarlas antes.
 
 ## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la película? ¿Les costó entender lo que vivían las protagonistas? ¿Participaron en la charla?
@@ -273,7 +273,7 @@ tenía 19 meses de edad. Llegó a desarrollarse culturalmente y ser una
 escritora y conferenciante pública mundialmente famosa. Helen no se desanimaba fácilmente. Pronto comenzó a descubrir el mundo usando sus
 otros sentidos. Tocaba y olía todas las cosas que estaban alrededor de ella
 
-y sentía las manos de otras personas para «ver» lo que estaban haciendo
+y sentía las manos de otras personas para "ver" lo que estaban haciendo
 e imitaba (copiaba) sus movimientos. Cuando tenía siete años de edad inventó 60 signos diferentes que le servían para comunicarse con su familia.
 Al no poder expresarse ni entender su frustración aumentó con la edad y
 su rabia iba a peor. Se convirtió en una persona salvaje, revoltosa y muy
@@ -301,7 +301,7 @@ y transcribía en los libros utilizando el sistema Braille.
 Hellen se graduó con título de honor de la Radcliffe College en 1904.
 Tenía un poder de concentración extraordinario, muy buena memoria y
 muy buenos recursos personales para mejorar. Mientras estaba en aquella
-escuela escribió «La Historia de Mi Vida». Este libro tuvo un rápido éxito y
+escuela escribió "La Historia de Mi Vida". Este libro tuvo un rápido éxito y
 gracias a él ganó suficiente dinero para comprarse su propia casa.
 La ceguera era, a menudo, causada por una enfermedad que también
 era la causa de que muchos vivieran en pobreza. Hellen colaboró en la

@@ -9,9 +9,9 @@ summary: "Una comida de campamento sin ollas ni cubiertos: ingenio y cocina rús
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Cocineros prehistóricos», área Corporalidad, p. 11. Idea original: Equipo REME Panamá y Grupo Scout Italo-Boliviano de Cochabamba, Equipo REME Bolivia"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Cocineros prehistóricos\", área Corporalidad, p. 11. Idea original: Equipo REME Panamá y Grupo Scout Italo-Boliviano de Cochabamba, Equipo REME Bolivia"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "utensilios"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -143,7 +143,7 @@ No siempre existieron los utensilios de cocina y de mesa. Hay culturas que comen
 3. **Algunas técnicas del anexo:**
    - **Brochetas en vara:** carne y verduras en cubos de 1 a 2 cm, en una vara verde, fina y resistente, sin corteza (nunca de pino ni de madera amarga: mordela para probar), sobre horquetas junto a las brasas, girándola.
    - **Pan de cazador:** harina leudante, una pizca de sal y de azúcar, manteca y agua; una tira de masa enroscada en una vara caliente y enharinada, girando sobre las brasas hasta que se dore.
-   - **Papas al rescoldo:** en un pozo con brasas, cubiertas de ceniza, una hora. O envueltas en papel mojado y barro («a la greda»).
+   - **Papas al rescoldo:** en un pozo con brasas, cubiertas de ceniza, una hora. O envueltas en papel mojado y barro ("a la greda").
    - **Comida a la piedra:** una piedra plana calentada de a poco al costado del fuego y después sobre las brasas, como plancha.
    - **Huevos en cebolla:** media cebolla vaciada, con las tres capas de afuera, como recipiente sobre las brasas. También sirve media cáscara de naranja.
    - **Zapallo relleno:** un zapallo o calabaza vaciado, relleno de carne picada, cebolla, morrón y huevo duro, tapado y sobre las brasas.
@@ -159,11 +159,11 @@ En el próximo Consejo de Patrulla, comiendo algo, comenten y evalúen el trabaj
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Cocineros prehistóricos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Cocineros prehistóricos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Cocineros prehistóricos» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Cocineros prehistóricos" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **COCINEROS PREHISTÓRICOS**
 
@@ -258,7 +258,7 @@ RECETAS Y UTENSILIOS
 
 La cocina rústica, o cocina sin utensilios, es una modalidad de cocina en la que los utensilios tradicionales son reemplazados por elementos naturales encontrados en el mismo lugar en que se realiza la exploración, los que se adaptan de manera que sirvan para la preparación de alimentos.
 
-Es importante señalar que «cocina rústica» no significa cocinar con falta de higiene, sino que, por el contrario, se trata de aprovechar los recursos naturales disponibles sin descuidar higiene y calidad de los alimentos. En muchos casos, esta modalidad de cocina supone prestar mayor atención a la cocción y conservación de los alimentos que la que daríamos en condiciones habituales.
+Es importante señalar que "cocina rústica" no significa cocinar con falta de higiene, sino que, por el contrario, se trata de aprovechar los recursos naturales disponibles sin descuidar higiene y calidad de los alimentos. En muchos casos, esta modalidad de cocina supone prestar mayor atención a la cocción y conservación de los alimentos que la que daríamos en condiciones habituales.
 
 Algunas recetas tradicionales
 
@@ -288,7 +288,7 @@ Para saber si las papas están cocidas, se pinchan con un palo delgado, resisten
 
 Una variante es preparar las “papas a la greda”. Cada papa se envuelve en papel de periódico mojado, se cubre con barro y se pone a cocinar entre las cenizas, manteniendo el calor en la superficie tal como se hizo en el caso anterior.
 
-Otra original y sabrosa receta consiste en cocer huevos utilizando las papas como recipientes. Para ello, se corta la papa en dos mitades (lavadas y con cáscara) y se hace un pequeño hueco en una de las mitades. A continuación, se vuelca una yema de huevo en el hueco y se esparce la clara en las «caras» cortadas de la papa (ésta servirá como adhesivo). Luego se unen nuevamente las mitades de la papa, se le insertan palitos afilados de manera de mantener unidas ambas mitades y se cocina la papa en cenizas (en este caso es recomendable envolver previamente cada papa en papel aluminio) o a la greda.
+Otra original y sabrosa receta consiste en cocer huevos utilizando las papas como recipientes. Para ello, se corta la papa en dos mitades (lavadas y con cáscara) y se hace un pequeño hueco en una de las mitades. A continuación, se vuelca una yema de huevo en el hueco y se esparce la clara en las "caras" cortadas de la papa (ésta servirá como adhesivo). Luego se unen nuevamente las mitades de la papa, se le insertan palitos afilados de manera de mantener unidas ambas mitades y se cocina la papa en cenizas (en este caso es recomendable envolver previamente cada papa en papel aluminio) o a la greda.
 
 Naturalmente, lo mismo puede hacerse con cualquier tubérculo comestible con características de cocción similares a las de la papa.
 

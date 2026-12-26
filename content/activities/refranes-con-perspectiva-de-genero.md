@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Recopilación de experiencias de la campaña 2012 Jugando juntos/as - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de la «Recopilación de experiencias de la campaña 2012 Jugando juntos/as» de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de la \"Recopilación de experiencias de la campaña 2012 Jugando juntos/as\" de ASDE - Scouts de España, publicada bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -151,20 +151,20 @@ rama_rovers:
 # Refranes con Perspectiva de Género
 
 ## Resumen
-Los refranes y las frases que escuchamos todos los días también enseñan cómo «deben» ser los hombres y las mujeres. En esta actividad los protagonistas analizan algunos con perspectiva de género y descubren el machismo que hay en el lenguaje de todos los días.
+Los refranes y las frases que escuchamos todos los días también enseñan cómo "deben" ser los hombres y las mujeres. En esta actividad los protagonistas analizan algunos con perspectiva de género y descubren el machismo que hay en el lenguaje de todos los días.
 
 ## Desarrollo
 1. Presenten una lista de refranes y frases. El original propone refranes españoles. Algunos se usan igual en Argentina y otros tienen equivalentes locales:
-   - «Mujer al volante, peligro constante».
-   - «Detrás de un gran hombre siempre hay una gran mujer».
-   - «A la mujer, ni todo el amor ni todo el dinero».
-   - «Todos los hombres son iguales».
-   - **Frases locales que se pueden sumar:** «Los hombres no lloran», «Corrés como una nena», «Hacete hombre», «Calladita te ves más linda», «Eso es cosa de mujeres», «Ayudo a mi mujer en la casa».
+   - "Mujer al volante, peligro constante".
+   - "Detrás de un gran hombre siempre hay una gran mujer".
+   - "A la mujer, ni todo el amor ni todo el dinero".
+   - "Todos los hombres son iguales".
+   - **Frases locales que se pueden sumar:** "Los hombres no lloran", "Corrés como una nena", "Hacete hombre", "Calladita te ves más linda", "Eso es cosa de mujeres", "Ayudo a mi mujer en la casa".
 2. Reflexionen sobre cada uno:
    - ¿Se habla bien o mal de la mujer? ¿Y del hombre?
    - ¿Están de acuerdo con el refrán? ¿Por qué?
    - ¿De qué manera ayudan o frenan la igualdad de género?
-3. **Variante:** sumen palabras que cambian de sentido según el género, como «zorro» y «zorra», o «un hombre público» y «una mujer pública».
+3. **Variante:** sumen palabras que cambian de sentido según el género, como "zorro" y "zorra", o "un hombre público" y "una mujer pública".
 
 ## Cierre
 - ¿Reconocen los estereotipos de género?

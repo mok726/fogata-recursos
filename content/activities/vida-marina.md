@@ -181,7 +181,7 @@ Investigá la vida marina y creá un dibujo, collage o modelo de la vida bajo el
 ## Cierre
 - ¿Qué criaturas marinas te parecieron más interesantes?
 - ¿Cómo podemos proteger la vida marina?
-- ¿Qué compromiso adquieres para aprender más sobre el océano?
+- ¿Qué compromiso asumís para aprender más sobre el océano?
 
 ---
 ## Texto original completo de la actividad

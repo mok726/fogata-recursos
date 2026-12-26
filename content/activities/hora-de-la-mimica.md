@@ -78,7 +78,7 @@ references:
     year: 2025
     series: "Desafío EQ in Action – Scouts for SDGs (Iniciativa LifeLeaders)"
     url: "https://sdgs.scout.org/activity-type/its-mime-time"
-  - title: "Set de actividades Personas y Vida Sana: «Mímica» (referencia alternativa)"
+  - title: "Set de actividades Personas y Vida Sana: \"Mímica\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2020
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -179,7 +179,7 @@ Los protagonistas aprenden a reconocer emociones por la cara y el lenguaje corpo
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Mímica», en «Set de actividades Personas y Vida Sana» (2020); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Mímica", en "Set de actividades Personas y Vida Sana" (2020); enlace en las referencias.
 
 **Citación requerida / Required citation:**
 

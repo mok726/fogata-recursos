@@ -4,7 +4,7 @@ title: "El Scout Perdido"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-scout-perdido/"
-description: "Un jugador sale del salón sin que nadie lo note. ¿Quién falta? ¿Cómo estaba vestido? Gana la mejor descripción para la «patrulla de búsqueda»."
+description: "Un jugador sale del salón sin que nadie lo note. ¿Quién falta? ¿Cómo estaba vestido? Gana la mejor descripción para la \"patrulla de búsqueda\"."
 summary: "Describir a un compañero que desapareció sin aviso."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ Un juego de observación de los compañeros.
 
 ## Desarrollo
 1. En medio de la reunión, el que dirige manda a un jugador fuera del salón sin que los demás lo noten.
-2. Después anuncia: «Falta alguien. Para el grupo de búsqueda necesito una descripción de cómo es y de qué ropa tiene puesta».
+2. Después anuncia: "Falta alguien. Para el grupo de búsqueda necesito una descripción de cómo es y de qué ropa tiene puesta".
 3. Cada jugador o cada equipo escribe la descripción del que falta: quién es, cómo es, qué ropa lleva, de qué color.
 4. El que salió vuelve a entrar y se comparan las descripciones.
 
@@ -164,7 +164,7 @@ Un juego de observación de los compañeros.
 One player is sent out of the room in an unobtrusive manner; the leader then announces that he sees that someone is missing and asks for a description for a search party. Best description of missing player and his clothes wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 54, «Lost Scout». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 54, "Lost Scout". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

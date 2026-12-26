@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -172,7 +172,7 @@ Con un juego, los scouts descubren por qué es importante separar los residuos, 
 4. **La pelota que vuela:** en fila, la pelota pasa por arriba de las cabezas; el último corre al frente pasando por debajo de las piernas de todos.
 5. **Mordeme:** con las manos atrás, se comen entre todos una manzana colgada de un piolín.
 6. **Torre humana:** una torre de dos pisos que aguante dos minutos.
-7. **Cuento encadenado:** el dirigente empieza un cuento y, cada vez que dice «¡cambio!», sigue otro. Gana el más divertido.
+7. **Cuento encadenado:** el dirigente empieza un cuento y, cada vez que dice "¡cambio!", sigue otro. Gana el más divertido.
 
 > **Nota de seguridad:** la torre humana va sobre pasto o colchonetas, con un dirigente al lado. Si alguien tiene alergia a la manzana, cambiá la prueba.
 

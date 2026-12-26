@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ Un juego rápido de equipo: hay que formar letras con el propio cuerpo.
 
 ## Desarrollo
 1. Se pueden armar todos los equipos que se quiera. Cada equipo se ubica en un lugar del salón con espacio libre a su alrededor.
-2. El que dirige dice en voz alta una letra del abecedario, por ejemplo: «¡La T!».
+2. El que dirige dice en voz alta una letra del abecedario, por ejemplo: "¡La T!".
 3. Cada equipo se acomoda lo más rápido que puede para formar esa letra con los cuerpos de sus integrantes: unos parados en línea para el palo, otros para el travesaño, y así.
 4. Cuando el equipo termina de formar la letra, se queda quieto para que el que dirige la pueda ver.
 5. Funciona muy bien jugarlo acostados en el piso: así la letra se ve mucho más clara desde arriba o de costado.
@@ -166,7 +166,7 @@ Al final, todas las patrullas juntas forman una palabra corta: SCOUT, LOBO, FOG�
 Any number of teams. Leader calls out a letter of the alphabet, and the team first forming up in such a way as to make that letter wins. Lying on the floor may well be substituted, and makes the letter formed easier to read.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, «Form X's». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, "Form X's". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

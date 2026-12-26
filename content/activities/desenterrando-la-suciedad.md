@@ -185,7 +185,7 @@ Formen grupos y salgan a investigar diferentes tipos de contaminación en su ár
 ## Cierre
 - ¿Qué aprendiste sobre la contaminación en tu área?
 - ¿Cómo afecta la contaminación a los bosques y su biodiversidad?
-- ¿Qué compromiso adquieres para contribuir a prevenir la contaminación?
+- ¿Qué compromiso asumís para contribuir a prevenir la contaminación?
 
 ---
 ## Texto original completo de la actividad

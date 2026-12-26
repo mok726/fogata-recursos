@@ -8,9 +8,9 @@ summary: "Historietas propias, individuales o por seisena, sobre la vida de la M
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Historietas entre todos», área Creatividad, p. 79. Idea original: Equipo REME, Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Historietas entre todos\", área Creatividad, p. 79. Idea original: Equipo REME, Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -51,7 +51,7 @@ tags:
   - "derechos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -128,18 +128,18 @@ Algunas variantes, con materiales simples:
 1. **De a uno.** Cada uno dibuja una historieta de 6 o 7 cuadros y después se comparten. Funciona muy bien después de un campamento (lo que más les gustó o sorprendió) o de las vacaciones (qué hizo cada uno).
 2. **Por seisena.** Recrean pasajes de *El libro de las tierras vírgenes*, aventuras de los personajes de la selva o episodios de la vida de Francisco de Asís. La seisena escribe un guion (con ayuda) y se reparte los cuadros, que después se pegan en orden en un afiche.
 3. **Toda la Manada.** Una historieta grande sobre la Ley de la Manada o la Convención sobre los Derechos del Niño: cada seisena prepara una parte y se arma una muestra en el local para el resto del Grupo.
-4. **Como «juego democrático».** Para elegir las actividades del próximo ciclo de programa: cada actividad propuesta se presenta como historieta, cada seisena arma un kiosco y la «vende», y ganan las más «vendidas».
+4. **Como "juego democrático".** Para elegir las actividades del próximo ciclo de programa: cada actividad propuesta se presenta como historieta, cada seisena arma un kiosco y la "vende", y ganan las más "vendidas".
 
 ## Cierre
 Muestren las historietas y charlen qué cuenta cada una.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Historietas entre todos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Historietas entre todos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Historietas entre todos» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Historietas entre todos" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 HISTORIETAS ENTRE TODOS
 

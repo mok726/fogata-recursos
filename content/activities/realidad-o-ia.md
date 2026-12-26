@@ -8,7 +8,7 @@ summary: "Entrenar la mirada para sospechar de imágenes hechas con IA."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Realidad o mentira? – La verdad está ahí fuera» (p. 107-109)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Realidad o mentira? – La verdad está ahí fuera\" (p. 107-109)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -135,7 +135,7 @@ La IA es una herramienta poderosa que nos ayuda de muchas maneras: frena el corr
 ## Desarrollo
 1. En parejas o grupos chicos, reciben un juego de dos imágenes.
 2. Deciden: ¿cuál es real? ¿Cuál está hecha con IA?
-3. Anotan al menos dos pistas que usaron. Por ejemplo: «tiene tres manos» o «tiene muchísimo detalle».
+3. Anotan al menos dos pistas que usaron. Por ejemplo: "tiene tres manos" o "tiene muchísimo detalle".
 4. Comparan con otros grupos y revelás las respuestas.
 
 **Señales de que una imagen puede estar hecha con IA**
@@ -143,7 +143,7 @@ La IA es una herramienta poderosa que nos ayuda de muchas maneras: frena el corr
 2. **Texturas:** pelo, piel o ropa con patrones que se repiten de forma poco natural.
 3. **Luz:** iluminación que no coincide con las sombras o que no tiene sentido.
 4. **Fondos:** edificios que parecen derretidos, objetos flotando, paisajes deformados o partes borrosas que no coinciden con el resto.
-5. **Caras demasiado perfectas:** un lado de la cara que no coincide con el otro, una sonrisa forzada, piel demasiado lisa o «de plástico».
+5. **Caras demasiado perfectas:** un lado de la cara que no coincide con el otro, una sonrisa forzada, piel demasiado lisa o "de plástico".
 6. **Cosas sin sentido:** por ejemplo, nieve en una playa. Los errores de contexto son comunes.
 7. **Letras:** mirá de cerca carteles, remeras o etiquetas: si las letras están mal escritas, mezcladas o deformes, la imagen puede no ser real.
 
@@ -152,11 +152,11 @@ La IA es una herramienta poderosa que nos ayuda de muchas maneras: frena el corr
 - ¿Qué harían antes de compartir una imagen que les sorprende?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Realidad o mentira? – La verdad está ahí fuera», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Realidad o mentira? – La verdad está ahí fuera", traducida al rioplatense y adaptada.
 - No te sorprendas si les cuesta elegir: la actividad es para aprender cómo la IA puede parecer real, no para acertar. Que las fronteras se vean borrosas es justamente lo que hay que mostrar.
 - Fomentá la charla en grupo (cada uno ve pistas distintas) y la curiosidad más que las respuestas correctas.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Realidad o mentira? – La verdad está ahí fuera».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Realidad o mentira? – La verdad está ahí fuera".

@@ -3,12 +3,12 @@ title: "Etiquetas en la Frente"
 duration: "30 a 45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/etiquetas-en-la-frente/"
-description: "Cada uno lleva en la frente un pósit con una consigna («ignorame», «ayudame», «burlate de mí»…) que no puede ver, y los demás lo tratan así sin hablar. Para vivir en carne propia cómo nos afecta la forma en que nos tratan y cómo funciona la exclusión."
+description: "Cada uno lleva en la frente un pósit con una consigna (\"ignorame\", \"ayudame\", \"burlate de mí\"…) que no puede ver, y los demás lo tratan así sin hablar. Para vivir en carne propia cómo nos afecta la forma en que nos tratan y cómo funciona la exclusión."
 summary: "Vivir en carne propia cómo nos afecta la forma en que nos tratan."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les étiquettes» (Éclaireurs et Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les étiquettes\" (Éclaireurs et Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -49,7 +49,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1229-etiquettes"
-    caption: "Ficha original: «Les étiquettes» – Éclaireurs et Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les étiquettes\" – Éclaireurs et Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # Etiquetas en la Frente
 
 ## Resumen
-Cada protagonista lleva en la frente un pósit con una consigna que no puede ver: es la forma en que el grupo «suele» tratarlo. Sin hablar, todos se tratan según lo que dice la frente del otro, y cada uno trata de adivinar qué tiene escrito. Una experiencia para sentir cómo nos afecta la manera en que nos tratan y cómo funciona la exclusión basada en la diferencia. Es parte de la campaña de prevención del acoso de Les Scouts (Bélgica).
+Cada protagonista lleva en la frente un pósit con una consigna que no puede ver: es la forma en que el grupo "suele" tratarlo. Sin hablar, todos se tratan según lo que dice la frente del otro, y cada uno trata de adivinar qué tiene escrito. Una experiencia para sentir cómo nos afecta la manera en que nos tratan y cómo funciona la exclusión basada en la diferencia. Es parte de la campaña de prevención del acoso de Les Scouts (Bélgica).
 
 ## Objetivos
 - Experimentar cómo la forma en que nos dirigimos a los demás influye en la relación.
@@ -126,9 +126,9 @@ Cada protagonista lleva en la frente un pósit con una consigna que no puede ver
 ## Desarrollo
 1. **Las etiquetas.** Todos de pie, en ronda, mirando hacia afuera, así no se ven entre sí. En cada pósit, el dirigente escribe una forma en que el grupo trata a esa persona y se lo pega en la frente a cada uno:
    - a quienes más les cuesta integrarse, denles una consigna positiva;
-   - usen una característica distinta de la realidad de cada uno (por ejemplo, no le pongan «te impresiono» al que manda en el grupo).
+   - usen una característica distinta de la realidad de cada uno (por ejemplo, no le pongan "te impresiono" al que manda en el grupo).
 
-   Explíquenles que el pósit es una «orden» del grupo: así es como el grupo suele tratar a esa persona. Todos tienen que respetar la consigna que cada uno lleva en la frente. Algunos ejemplos:
+   Explíquenles que el pósit es una "orden" del grupo: así es como el grupo suele tratar a esa persona. Todos tienen que respetar la consigna que cada uno lleva en la frente. Algunos ejemplos:
    - Te caigo bien.
    - Ayudame.
    - Burlate de mí.
@@ -159,14 +159,14 @@ Abran la charla con estas preguntas:
 ## Notas para el educador
 - **Dinámica parecida:** [Las Etiquetas](../las-etiquetas/), de la carpeta de fichas de ASDE (2001), usa la misma idea durante toda una jornada.
 - **Cuidado con las consignas negativas:** la actividad puede mover cosas. No den consignas negativas a quien ya está en una situación frágil en el grupo, eviten que alguien reciba una consigna que coincida con cómo lo tratan de verdad, y vean cómo se siente cada uno al terminar. Si alguien la pasó mal, acompáñenlo.
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs et Pionniers: «Les étiquettes»
+### Éclaireurs et Pionniers: "Les étiquettes"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1229-etiquettes>
 
@@ -208,7 +208,7 @@ Les scouts sont debout, en cercle, tournés vers l’extérieur. Ils ne peuvent 
 1. Sur des post-it, note une manière dont le groupe interagit avec la personne. Colle un post-it sur le front de chaque scout :
 
 - prévois un post-it positif pour les scouts qui ont plus de difficultés à s’intégrer ;
-- veille également à utiliser une caractéristique différente de la réalité du scout (ex. : évite d'attribuer « Je t’impressionne. » sur le front du caïd du groupe).
+- veille également à utiliser une caractéristique différente de la réalité du scout (ex. : évite d'attribuer "Je t’impressionne." sur le front du caïd du groupe).
 
 Explique-leur que le post-it qu’ils reçoivent est une injonction du groupe, c’est-à-dire que d’habitude le groupe interagit de cette manière avec la personne. L’idée est donc que le groupe respecte l’injonction qui est collée sur le front de chacun.
 

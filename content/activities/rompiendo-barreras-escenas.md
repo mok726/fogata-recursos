@@ -8,7 +8,7 @@ summary: "Inventar personajes y actuar cómo superan las barreras para estudiar.
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: «3. Team Girl get set for action – Breaking barriers»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: \"3. Team Girl get set for action – Breaking barriers\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2017)"
 version: "DRAFT"
@@ -77,7 +77,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2017» (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2017\" (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -172,11 +172,11 @@ Cuando todos hayan mostrado su escena, conversen sobre las soluciones que encont
 - ¿A quién necesitarían para que eso pase?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - La situación del comentario en la escuela habla de acoso. Si alguien del grupo cuenta que le pasa algo parecido, no lo trabajes delante de todos: seguí la política de protección de tu organización.
-- Es la actividad «Prepararse para actuar» del paquete #TeamGirl 2017.
+- Es la actividad "Prepararse para actuar" del paquete #TeamGirl 2017.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: «3. Team Girl get set for action – Breaking barriers». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: "3. Team Girl get set for action – Breaking barriers". Traducción y adaptación: Fogata de Recursos.

@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Dos carteles grandes: «MAYDAY» y «PAN-PAN»"
+  - "Dos carteles grandes: \"MAYDAY\" y \"PAN-PAN\""
   - "Cinta o tiza para marcar una línea en el piso"
   - "Lista de situaciones (en la ficha)"
 tools: []
@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Whose emergency is it anyway?» (The Scout Association)"
+  - title: "Idea de base: \"Whose emergency is it anyway?\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/whose-emergency-is-it-anyway/"
 
 # ========== LICENCIA ==========
@@ -136,7 +136,7 @@ rama_rovers:
 # Mayday o Pan-Pan
 
 ## Resumen
-Pilotos y marineros no gritan «¡ayuda!» por radio: usan palabras especiales para que todos entiendan qué tan grave es la situación. «Mayday» es una emergencia con peligro de vida; «Pan-Pan», un problema urgente pero sin peligro inmediato. En el juego, todos parten de una línea y corren al cartel que corresponde a la situación que se lee.
+Pilotos y marineros no gritan "¡ayuda!" por radio: usan palabras especiales para que todos entiendan qué tan grave es la situación. "Mayday" es una emergencia con peligro de vida; "Pan-Pan", un problema urgente pero sin peligro inmediato. En el juego, todos parten de una línea y corren al cartel que corresponde a la situación que se lee.
 
 ## Objetivos
 - Conocer las señales de emergencia por radio Mayday y Pan-Pan.
@@ -145,10 +145,10 @@ Pilotos y marineros no gritan «¡ayuda!» por radio: usan palabras especiales p
 
 ## Preparación
 1. Marcá una línea en el medio del salón, larga para que entren todos.
-2. Pegá un cartel en cada punta: «MAYDAY» de un lado y «PAN-PAN» del otro.
+2. Pegá un cartel en cada punta: "MAYDAY" de un lado y "PAN-PAN" del otro.
 
 ## Desarrollo
-1. **¿Por qué no decir «ayuda»?** Contá que en aviación y navegación se usan palabras fijas porque «ayuda» se dice todo el tiempo y se puede confundir. Las dos más importantes:
+1. **¿Por qué no decir "ayuda"?** Contá que en aviación y navegación se usan palabras fijas porque "ayuda" se dice todo el tiempo y se puede confundir. Las dos más importantes:
    - **MAYDAY** (se repite tres veces): peligro grave e inmediato para las personas o la nave. Por ejemplo, un incendio a bordo o un barco que se hunde.
    - **PAN-PAN** (también tres veces): un problema urgente que hay que atender, pero sin peligro de vida inmediato. Por ejemplo, un motor que falla o alguien enfermo a bordo que necesita un médico.
 2. **El juego.** Todos se paran en la línea. El dirigente lee una situación y cada uno corre al cartel que le parece. Los que se equivocan quedan afuera esa ronda, o suman un punto en contra.
@@ -163,7 +163,7 @@ Pilotos y marineros no gritan «¡ayuda!» por radio: usan palabras especiales p
 5. **En tierra.** Termina con situaciones de la vida diaria: ¿Mayday (llamo ya al 107 o al 911) o Pan-Pan (aviso a un adulto y lo resolvemos)?
 
 ### Variantes
-- **Tercer cartel «SÉCURITÉ»** (se pronuncia «sekurité»): avisos de seguridad sin urgencia, como un temporal que se acerca o un tronco flotando.
+- **Tercer cartel "SÉCURITÉ"** (se pronuncia "sekurité"): avisos de seguridad sin urgencia, como un temporal que se acerca o un tronco flotando.
 - **Con radio:** si en el grupo hay radioaficionados, que expliquen cómo se hace una llamada de emergencia real.
 
 ## Cierre
@@ -172,5 +172,5 @@ Pilotos y marineros no gritan «¡ayuda!» por radio: usan palabras especiales p
 - En la vida diaria, ¿cómo distinguimos lo que es grave de lo que puede esperar?
 
 ## Notas para el educador
-- «Mayday» viene del francés *m'aidez* («ayúdenme»); «Pan-Pan», de *panne* («avería»).
+- "Mayday" viene del francés *m'aidez* ("ayúdenme"); "Pan-Pan", de *panne* ("avería").
 - Las señales de radio de emergencia nunca se usan en broma: igual que llamar al 911 sin motivo, puede quitarle ayuda a alguien que la necesita.

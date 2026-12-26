@@ -8,7 +8,7 @@ summary: "Un cuento sobre ser distinto y consejos para manejar el enojo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Petit lapin blanc» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Petit lapin blanc\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-conejito-blanco.jpg"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1213-petit_lapin_blanc"
-    caption: "Ficha original: «Petit lapin blanc» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Petit lapin blanc\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y el sitio «L’école de Crevette»; el cuento del anexo no se reproduce."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuentes a la Université de Paix y el sitio \"L’école de Crevette\"; el cuento del anexo no se reproduce."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -121,7 +121,7 @@ rama_rovers:
 # El Conejito Blanco
 
 ## Resumen
-El cuento de un conejito todo blanco, distinto de los demás, que sueña con una vida mejor porque se burlan de él. Tres animales (un zorro, una lechuza y un lince) le dan consejos para manejar su enojo y para hablar con los que lo molestan y entender por qué lo hacen. Con el cuento, los Castores ponen en palabras cómo se sienten cuando se burlan de ellos y qué pueden hacer. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía», para Baladins (Castores).
+El cuento de un conejito todo blanco, distinto de los demás, que sueña con una vida mejor porque se burlan de él. Tres animales (un zorro, una lechuza y un lince) le dan consejos para manejar su enojo y para hablar con los que lo molestan y entender por qué lo hacen. Con el cuento, los Castores ponen en palabras cómo se sienten cuando se burlan de ellos y qué pueden hacer. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía", para Baladins (Castores).
 
 ## Objetivos
 - Ilustrar, hacer entender y vivir las distintas emociones.
@@ -147,15 +147,15 @@ Un dirigente cada diez chicos.
 Guarden los consejos de los tres animales, por ejemplo en afiches que los Castores puedan mirar cuando quieran. Así cada uno puede volver a ellos si se encuentra en la misma situación, y el equipo de dirigentes tiene un apoyo para charlar si ve que un castor está en el lugar del conejito.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **El cuento:** está en el anexo de la ficha original (en francés). Si no lo tienen, sirve cualquier cuento sobre un animal distinto del que se burlan (como «El patito feo») al que otros personajes ayudan a manejar sus emociones.
+- **El cuento:** está en el anexo de la ficha original (en francés). Si no lo tienen, sirve cualquier cuento sobre un animal distinto del que se burlan (como "El patito feo") al que otros personajes ayudan a manejar sus emociones.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Petit lapin blanc»
+### Baladins: "Petit lapin blanc"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1213-petit_lapin_blanc>
 
@@ -197,22 +197,22 @@ Activité
 
 2. Arrête-toi tout d’abord après le premier paragraphe ([…] il rêvait d’une vie meilleure.) pour prendre un peu la température :
 
-- « Que ressentez-vous après la lecture de ce passage ? » (éventuellement, utiliser les cartes Émotions)
-- « Avez-vous déjà vécu une situation où l’on se moquait de vous, où vous vous êtes sentis différents des autres ? Souhaitez-vous la partager au groupe? »
-- « Comment avez-vous vécu cela ? »
-- « Qu'avez-vous fait pour vous sentir mieux ? »
+- "Que ressentez-vous après la lecture de ce passage ?" (éventuellement, utiliser les cartes Émotions)
+- "Avez-vous déjà vécu une situation où l’on se moquait de vous, où vous vous êtes sentis différents des autres ? Souhaitez-vous la partager au groupe?"
+- "Comment avez-vous vécu cela ?"
+- "Qu'avez-vous fait pour vous sentir mieux ?"
 - …
 
 3. Après cette 1re discussion, continue l’histoire.
 
 4. À la fin de l’histoire, discute à nouveau avec les baladins :
 
-- « Que pensez-vous de l’histoire ? Est-ce que cela vous a plu ? »
-- « Que s’est-il passé dans l’histoire ? »
-- « Comment se termine-t-elle ? »
-- « Qui a aidé le petit lapin blanc à ne plus être triste et en colère ? »
-- « Qu’ont conseillé chacun des animaux (renard, chouette et lynx) ? » (Reprends avec eux les différents conseils donnés pour gérer sa colère et entamer la discussion avec ceux qui l’ennuyaient pour en comprendre la raison.)
-- « Que fais-tu quand tu es dans la même situation que le petit lapin blanc ? Utilises-tu déjà un de ces conseils quand quelqu’un t’ennuie ou se moque de toi ? As-tu une autre technique quand tu te sens triste ou en colère ? » (Il est possible de rajouter un animal si un enfant à une autre méthode pour gérer ses émotions.)
+- "Que pensez-vous de l’histoire ? Est-ce que cela vous a plu ?"
+- "Que s’est-il passé dans l’histoire ?"
+- "Comment se termine-t-elle ?"
+- "Qui a aidé le petit lapin blanc à ne plus être triste et en colère ?"
+- "Qu’ont conseillé chacun des animaux (renard, chouette et lynx) ?" (Reprends avec eux les différents conseils donnés pour gérer sa colère et entamer la discussion avec ceux qui l’ennuyaient pour en comprendre la raison.)
+- "Que fais-tu quand tu es dans la même situation que le petit lapin blanc ? Utilises-tu déjà un de ces conseils quand quelqu’un t’ennuie ou se moque de toi ? As-tu une autre technique quand tu te sens triste ou en colère ?" (Il est possible de rajouter un animal si un enfant à une autre méthode pour gérer ses émotions.)
 
 5. Propose aux baladins de dessiner les personnages ou de colorier les dessins proposés à la fin de l’histoire.
 

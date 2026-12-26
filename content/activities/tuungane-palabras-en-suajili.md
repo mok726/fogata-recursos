@@ -3,12 +3,12 @@ title: "¡Tuungane! Palabras en Suajili"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/tuungane-palabras-en-suajili/"
-description: "Kusafiri, en suajili, significa «viajar». Quien hace de Kusafiri grita palabras en suajili («tuungane»: unámonos; «tucheze»: bailemos) y el grupo hace el gesto acordado; quien se equivoca sale. Después suman las mismas palabras en las lenguas del grupo y charlan sobre la diversidad."
+description: "Kusafiri, en suajili, significa \"viajar\". Quien hace de Kusafiri grita palabras en suajili (\"tuungane\": unámonos; \"tucheze\": bailemos) y el grupo hace el gesto acordado; quien se equivoca sale. Después suman las mismas palabras en las lenguas del grupo y charlan sobre la diversidad."
 summary: "Un juego de órdenes en suajili para aprender palabras nuevas y valorar la diversidad."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Character brings Impact»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Character brings Impact\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Character brings Impact"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -123,7 +123,7 @@ rama_rovers:
 # ¡Tuungane! Palabras en Suajili
 
 ## Resumen
-Un juego para aprender un idioma nuevo y valorar la diversidad. Kusafiri, el Centro Mundial de la AMGS que funciona en distintos países de África, es una palabra en suajili que significa «viajar». ¡Vamos a divertirnos con más palabras en suajili! Es una actividad de las **Dos Estrellas**, la parte del paquete para practicar las habilidades que hacen falta para generar un cambio positivo.
+Un juego para aprender un idioma nuevo y valorar la diversidad. Kusafiri, el Centro Mundial de la AMGS que funciona en distintos países de África, es una palabra en suajili que significa "viajar". ¡Vamos a divertirnos con más palabras en suajili! Es una actividad de las **Dos Estrellas**, la parte del paquete para practicar las habilidades que hacen falta para generar un cambio positivo.
 
 ## Objetivos
 - Aprender palabras de otro idioma.
@@ -144,24 +144,24 @@ Un juego para aprender un idioma nuevo y valorar la diversidad. Kusafiri, el Cen
 
 ## Cierre
 - ¿Fue fácil o difícil aprender las palabras? ¿Y recordar los movimientos?
-- Explicá que cada lengua tiene su forma de lograr lo mismo: por eso, al decir «tuungane» en distintos idiomas, el resultado era el mismo.
+- Explicá que cada lengua tiene su forma de lograr lo mismo: por eso, al decir "tuungane" en distintos idiomas, el resultado era el mismo.
 - ¿Les gustó aprender palabras nuevas? ¿Alguien sabe qué es la **diversidad**? Charlen la idea: entender que cada persona es única y reconocer nuestras diferencias. Para lograr un cambio más grande e importante, hay que entender y valorar lo que es distinto a nosotros. Generar un impacto positivo es valorar la diversidad: aunque seamos distintos, queremos estar unidos.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - No te preocupes si no pronunciás bien las palabras: la actividad trata de valorar la diversidad.
 - Con los más chicos, empiecen con dos o tres palabras y después agreguen las demás.
 - En la Argentina se pueden sumar palabras de lenguas originarias (por ejemplo, del quechua, el guaraní o el mapuzungun) o de las lenguas de las familias del grupo.
-- El original escribe «Tusherehekehe»; la forma correcta en suajili es «tusherehekee».
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- El original escribe "Tusherehekehe"; la forma correcta en suajili es "tusherehekee".
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Character brings Impact» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Character brings Impact" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 3. CHARACTER BRINGS IMPACT For more info: www.wagggs.org/kusafiri Learning outcome: Learn a new language and appreciate diversity Did you know? Kusafiri (located in countries across Africa) is a Swahili word meaning ¨to journey¨. Let´s have more fun with Swahili words! Preparations: (Optional) Write theSwahili words below on big signs so that they are easier for your member to read. Step 1. Ask the group to spread out and pick one volunteer to be ‘Kusafiri’ who will read out the Swahili words below: Tuungane: let us unite Tucheze: let us dance Tufurahi: let us be happy Tusherehekehe: let us celebrate Note for facilitators: don’t worry if you cannot pronounce the words correctly! This activity is about appreciating diversity! Agree on a movement that will represent each word. When the group is ready, ‘Kusafiri’ starts calling out each word, one by one. As each word is read, the rest of the group has to do the respective movement. Every time someone makes a mistake, they have to withdraw from the group. The last person who follows all of ‘Kusafiri’s’ commands correctly wins! For younger members: you can try first with two or three words and then add the rest. 21 Step 2. Do you have youth members from your group whose mother tongue is different from other group members? Ask them to teach you how the Swahili words are translated in their language. Add these words to Kusafiri’s commands and ask the group to remember which movements match each new word. Discuss with the group: • How easy or hard was it to learn the words? • How easy was it to remember the movements? Explain that different languages have different ways of achieving the same functional goals. This activity wanted to demonstrate this, by calling ‘tuungane’ in different languages, but creating the same outcome. • • Ask the group if they enjoyed learning the new words? Does anyone know what diversity means? Discuss the definition of diversity: understanding that each individual is unique and recognising our individual differences. In order to make a bigger and more meaningful change we need to be able to understand and appreciate things that are different to us. Bringing positive impact is all about appreciating diversity and even if we are different, we want to be united. Share photos from Kusafiri’s game with WAGGGS and Kusafiri via social media @wagggs_world | @kusafiriwc wagggs | kusafiriworldcentre #ThisIsImpact | #WTD2018 22
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Character brings Impact». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Character brings Impact". London: WAGGGS.

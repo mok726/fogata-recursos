@@ -11,7 +11,7 @@ summary: "Anticipar los retos comunes del trabajo y buscar estrategias para enfr
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 20 — Manejo de los retos en el mundo laboral»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 20 — Manejo de los retos en el mundo laboral\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -155,7 +155,7 @@ Cualquier trabajo trae problemas, y prepararse antes ayuda a enfrentarlos mejor.
 ## Preparación
 1. Escribí en un afiche los temas y objetivos de la sesión. Colgá el afiche del Puente hacia la Empleabilidad.
 2. Invitá a entre tres y cinco personas de la comunidad (por ejemplo, los empleadores que recibieron al grupo en el día a la sombra o en las entrevistas de práctica) para que sean los jueces y compartan sus estrategias para desempeñarse bien.
-3. Armá la «mesa de los jueces» con agua, lapiceras y papel.
+3. Armá la "mesa de los jueces" con agua, lapiceras y papel.
 4. Adaptá las situaciones del juego (ver Notas para el educador) y prepará el tablero de puntos y los premios.
 5. Conviene avisar al grupo una semana antes que vendrán invitados, por si quieren preparar alguna forma de agradecerles.
 
@@ -165,7 +165,7 @@ Cualquier trabajo trae problemas, y prepararse antes ayuda a enfrentarlos mejor.
 2. Presentá a los invitados, que vienen a orientar y aconsejar al grupo.
 3. En grupos de cinco o seis, de pie, en una ronda chica y apretada. Cada uno toma de la mano a dos personas distintas de la ronda, que no estén a su lado. Recorré para verificar que lo hayan hecho bien.
 4. Ahora tienen que desenredarse sin soltarse: al terminar deben quedar formando una ronda continua.
-5. Cuando todos los grupos lo logren: «¿Cómo se sintieron trabajando juntos? ¿Qué tan bien se coordinaron? ¿Alguien dirigió los movimientos del equipo? ¿Cómo fue el proceso? ¿Qué estrategias usaron para desenredarse?».
+5. Cuando todos los grupos lo logren: "¿Cómo se sintieron trabajando juntos? ¿Qué tan bien se coordinaron? ¿Alguien dirigió los movimientos del equipo? ¿Cómo fue el proceso? ¿Qué estrategias usaron para desenredarse?".
 6. Concluí: a veces, en el trabajo, uno se siente metido en un gran enredo, con retos que parecen muy difíciles. Trabajar en equipo, mostrar liderazgo y perseverar ayuda a superarlos y a conservar el trabajo.
 
 **Información: los retos comunes en el trabajo (20 minutos)**
@@ -188,7 +188,7 @@ Cualquier trabajo trae problemas, y prepararse antes ayuda a enfrentarlos mejor.
 4. Al terminar el tiempo, sumá los puntos, anunciá al ganador y entregá los premios.
 
 **Aplicación: cómo enfrentar los retos (20 minutos)**
-1. «Piensen en todas las estrategias que escucharon. ¿Qué les llama la atención? ¿Qué temas se repiten? ¿Se animan a proponer algunas reglas generales para enfrentar los retos del trabajo?».
+1. "Piensen en todas las estrategias que escucharon. ¿Qué les llama la atención? ¿Qué temas se repiten? ¿Se animan a proponer algunas reglas generales para enfrentar los retos del trabajo?".
 2. Pedí a los invitados un último consejo para enfrentar los retos y desempeñarse bien en el trabajo.
 3. Agradecé a los invitados su participación y dejá que el grupo también les agradezca.
 
@@ -196,12 +196,12 @@ Cualquier trabajo trae problemas, y prepararse antes ayuda a enfrentarlos mejor.
 Resumí la sesión, presentá la próxima (si hiciste el curso completo, recordá que es la última) y cerrá.
 
 ## Notas para el educador
-- **Situaciones para el juego:** te está yendo muy bien en tu nuevo trabajo y notás que un compañero empezó a ponerse celoso; te hace sentir incómodo ir a trabajar. — Hace un año que estás en el trabajo y asumís cada vez más responsabilidades. Te gusta, pero no te pagan lo suficiente. — Te piden una tarea que no sabés hacer. Te cuesta y, aunque te va bien con las demás, te avergüenza tu mal desempeño en esa. — Hace un tiempo que trabajás y tu familia te presiona para que consigas trabajo para tu hermano en el mismo lugar. Te incomoda pedírselo a tu empleador, pero tu familia insiste. — Uno de tus jefes te incomoda: te dice que sos atractivo o atractiva y que tiene la llave de tu éxito en la empresa. — Trabajás en una panadería que vende mucho y gana bien. Te das cuenta de que tus compañeros no limpian bien la cocina y te preocupa que la gente se enferme con el pan.
+- **Situaciones para el juego:** te está yendo muy bien en tu nuevo trabajo y notás que un compañero empezó a ponerse celoso; te hace sentir incómodo ir a trabajar. / Hace un año que estás en el trabajo y asumís cada vez más responsabilidades. Te gusta, pero no te pagan lo suficiente. / Te piden una tarea que no sabés hacer. Te cuesta y, aunque te va bien con las demás, te avergüenza tu mal desempeño en esa. / Hace un tiempo que trabajás y tu familia te presiona para que consigas trabajo para tu hermano en el mismo lugar. Te incomoda pedírselo a tu empleador, pero tu familia insiste. / Uno de tus jefes te incomoda: te dice que sos atractivo o atractiva y que tiene la llave de tu éxito en la empresa. / Trabajás en una panadería que vende mucho y gana bien. Te das cuenta de que tus compañeros no limpian bien la cocina y te preocupa que la gente se enferme con el pan.
 - Adaptá las situaciones con otro educador y con las sugerencias de los jueces, y sumá retos que surjan en la lluvia de ideas.
 - La situación del jefe es acoso laboral o sexual. Asegurate de que el cierre de esa ronda deje claro que no es culpa de quien lo sufre, que no tiene que aguantarlo y que puede pedir ayuda a una persona de confianza y denunciarlo. En Argentina, por ejemplo, la Línea 144 atiende violencia de género, incluido el acoso en el trabajo.
 - El nudo humano y el juego de la mejor respuesta vienen, según el manual, del *Manual de Destrezas para la Vida* del Cuerpo de Paz (M0063).
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

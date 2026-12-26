@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -151,11 +151,11 @@ rama_rovers:
 Un sistema para repartir las tareas de campamento dentro de la patrulla, de modo que cada trabajo tenga siempre un responsable. Viene del manual de las Girl Scouts de 1920.
 
 ## Desarrollo
-**La idea.** El campamento sale bien solo si cada integrante hace su parte. La gran ventaja de este sistema es que, cada vez que aparece un trabajo, ya hay alguien a quien le toca, y nunca hace falta preguntar «¿quién lo hace?». No interfiere con el programa de actividades; al contrario, ahorra tiempo. Si para un campamento chico resulta demasiado complicado, el dirigente lo puede simplificar.
+**La idea.** El campamento sale bien solo si cada integrante hace su parte. La gran ventaja de este sistema es que, cada vez que aparece un trabajo, ya hay alguien a quien le toca, y nunca hace falta preguntar "¿quién lo hace?". No interfiere con el programa de actividades; al contrario, ahorra tiempo. Si para un campamento chico resulta demasiado complicado, el dirigente lo puede simplificar.
 
 **Cómo funciona.**
-1. A cada integrante de la patrulla se le asigna un número del 1 al 8. Ese número le da tareas fijas, una «especialidad» en la que tiene que saber, el cuidado de su equipo, el compromiso de enseñarle todo lo que sabe a su reemplazo y las ganas de aprender las tareas de los números siguientes.
-2. La patrulla se divide en dos filas. La fila de adelante, «los Rojos», son los números impares (1, 3, 5 y 7) y está a cargo del guía de patrulla (n.º 1). La fila de atrás, «los Azules», son los pares (2, 4, 6 y 8) y está a cargo del subguía (n.º 2).
+1. A cada integrante de la patrulla se le asigna un número del 1 al 8. Ese número le da tareas fijas, una "especialidad" en la que tiene que saber, el cuidado de su equipo, el compromiso de enseñarle todo lo que sabe a su reemplazo y las ganas de aprender las tareas de los números siguientes.
+2. La patrulla se divide en dos filas. La fila de adelante, "los Rojos", son los números impares (1, 3, 5 y 7) y está a cargo del guía de patrulla (n.º 1). La fila de atrás, "los Azules", son los pares (2, 4, 6 y 8) y está a cargo del subguía (n.º 2).
 3. El guía recibe las órdenes del dirigente y se las pasa a los números 3, 5 y 7 y al subguía. Es como el primer ayudante del dirigente y coordina la rutina del campamento. El subguía es el segundo ayudante.
 
 **Las tareas de cada número.**
@@ -166,7 +166,7 @@ Un sistema para repartir las tareas de campamento dentro de la patrulla, de modo
 - **N.º 5, encargado de luces:** linternas, faroles, pilas y combustibles. Es el principal encargado de señales, ayuda a armar las carpas y tiene que mantener iluminado el campamento.
 - **N.º 6, encargado del agua:** busca agua para todos los usos y la trae al campamento. Es el responsable de vigilar los fuegos y de tener lista el agua para apagarlos. Consigue y cocina la carne y las verduras.
 - **N.º 7, mano hábil:** hace de ingeniero, carpintero y constructor de puentes; arregla, emparcha y empalma todo, cuida las herramientas y el carro, arregla carpas y ropa y construye los muebles de campamento.
-- **N.º 8, encargado de la leña:** suele ser el más chico de la patrulla, la «mascota». Mantiene los fuegos alimentados, las provisiones secas y la basura juntada. Tiene a mano la pala y las herramientas de la leña.
+- **N.º 8, encargado de la leña:** suele ser el más chico de la patrulla, la "mascota". Mantiene los fuegos alimentados, las provisiones secas y la basura juntada. Tiene a mano la pala y las herramientas de la leña.
 
 En un campamento grande, con varias patrullas, los que tienen el mismo número en cada patrulla trabajan juntos.
 

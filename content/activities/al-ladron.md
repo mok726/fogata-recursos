@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,15 +147,15 @@ Un juego que dura toda una mañana: uno de los scouts es un ladrón secreto que 
 
 ## Desarrollo
 1. A la mañana, el árbitro cuelga un trapo rojo en algún lugar del campamento o del salón, a la vista.
-2. Durante la mañana, mientras todos trabajan o juegan, el árbitro se acerca a cada scout, de a uno, y le dice al oído: «Hay un ladrón en el campamento».
-3. A uno solo le dice algo distinto: «Hay un ladrón en el campamento, y sos vos», y le agrega el nombre de un lugar conocido que esté a un kilómetro y medio, más o menos (por ejemplo, una plaza, una iglesia o un monumento del lugar). Ese es su refugio.
+2. Durante la mañana, mientras todos trabajan o juegan, el árbitro se acerca a cada scout, de a uno, y le dice al oído: "Hay un ladrón en el campamento".
+3. A uno solo le dice algo distinto: "Hay un ladrón en el campamento, y sos vos", y le agrega el nombre de un lugar conocido que esté a un kilómetro y medio, más o menos (por ejemplo, una plaza, una iglesia o un monumento del lugar). Ese es su refugio.
 4. El ladrón sabe que, en cualquier momento de las tres horas siguientes, tiene que robar el trapo y escapar corriendo con él hasta ese lugar. Nadie más sabe quién es el ladrón, adónde va a correr ni cuándo va a actuar.
 5. El ladrón tiene que llevar el trapo atado al cuello, a la vista. No lo puede guardar en el bolsillo ni esconderlo.
-6. Apenas alguien se da cuenta de que el trapo desapareció, da la alarma gritando «¡Al ladrón!». Todos dejan lo que estén haciendo y salen a perseguirlo.
+6. Apenas alguien se da cuenta de que el trapo desapareció, da la alarma gritando "¡Al ladrón!". Todos dejan lo que estén haciendo y salen a perseguirlo.
 
 **Cómo se gana:** gana el scout que le saca al ladrón el trapo, o aunque sea un pedazo. Si nadie lo consigue antes de que llegue a su refugio, gana el ladrón.
 
-**Nota del original:** B-P cuenta que es parecido al juego «Espía hostil», de Ernest Thompson Seton.
+**Nota del original:** B-P cuenta que es parecido al juego "Espía hostil", de Ernest Thompson Seton.
 
 ## Cierre
 - ¿Quién se dio cuenta primero? ¿Por qué?

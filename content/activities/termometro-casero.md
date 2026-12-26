@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -37,7 +37,7 @@ materials:
   - Marcador indeleble
   - Un termómetro común de ambiente para comparar
   - "Dos recipientes: uno con agua tibia y otro con agua con hielo"
-  - Una caja de cartón pintada de blanco con agujeros (el «abrigo»)
+  - "Una caja de cartón pintada de blanco con agujeros (el \"abrigo\")"
 tools: []
 responsible:
   - Docente o Scouter
@@ -159,7 +159,7 @@ Los líquidos se agrandan con el calor y se achican con el frío. Con eso la pat
 5. **Sol o sombra:** armen dos termómetros iguales (o usen el mismo en dos momentos). Uno al sol directo y otro dentro de la caja blanca con agujeros, a la sombra. Esperen 20 minutos y comparen.
 
 ## Cierre
-- ¿Cuánta diferencia hubo entre el sol y la sombra? ¿Cuál es «la temperatura del día»?
+- ¿Cuánta diferencia hubo entre el sol y la sombra? ¿Cuál es "la temperatura del día"?
 - ¿Por qué la caja es blanca y tiene agujeros? (Así son los abrigos meteorológicos de verdad).
 - ¿Qué otras cosas se agrandan con el calor? (vías del tren, puentes, cables…)
 
@@ -167,4 +167,4 @@ Los líquidos se agrandan con el calor y se achican con el frío. Con eso la pat
 
 > **Nota para el educador:** el termómetro casero es lento y poco preciso, y eso es parte del aprendizaje: sirve para hablar de por qué los instrumentos de verdad se calibran. Si arman la estación completa, la caja blanca puede alojar también el [Barómetro de Frasco](/activities/barometro-de-frasco/).
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie "Estación meteorológica de patrulla":** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

@@ -67,16 +67,16 @@ tags:
 # ========== ENLACES Y ARCHIVOS ==========
 link:
   - url: "http://www.scoutpedia.nl/index.php/Polypedestrasjorring"
-    caption: "Scoutpedia (wiki scout neerlandesa): «Polypedestrasjorring», en neerlandés"
+    caption: "Scoutpedia (wiki scout neerlandesa): \"Polypedestrasjorring\", en neerlandés"
     icon: "link"
   - url: "https://www.scoutsengidsenvlaanderen.be/technieken/polypedestrasjorring"
-    caption: "Scouts en Gidsen Vlaanderen: «Polypedestrasjorring», instrucciones con dibujos, en neerlandés"
+    caption: "Scouts en Gidsen Vlaanderen: \"Polypedestrasjorring\", instrucciones con dibujos, en neerlandés"
     icon: "link"
 files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Clover-leaf lashing» (2007)"
+  - title: "Ropes and Poles, \"Clover-leaf lashing\" (2007)"
     url: "https://ropesandpoles.blogspot.com/2007/06/clover-leaf-lashing.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -92,7 +92,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Clover-leaf lashing» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Clover-leaf lashing\" (CC BY-NC-SA 2.5)"
     year: 2007
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -148,7 +148,7 @@ rama_rovers:
 # Amarre Trébol para Cuadrípode
 
 ## Resumen
-El amarre trébol (también llamado de polípode) une varios palos en un mismo punto para armar un «multípode»: cuadrípode, pentápode o hexápode. Un trípode se puede atar con el amarre de trípode, pero de cuatro palos para arriba hace falta este. Viene del escultismo belga y neerlandés; el autor del blog lo conoció en [Scoutpedia](http://www.scoutpedia.nl/index.php/Polypedestrasjorring), una wiki scout de los Países Bajos.
+El amarre trébol (también llamado de polípode) une varios palos en un mismo punto para armar un "multípode": cuadrípode, pentápode o hexápode. Un trípode se puede atar con el amarre de trípode, pero de cuatro palos para arriba hace falta este. Viene del escultismo belga y neerlandés; el autor del blog lo conoció en [Scoutpedia](http://www.scoutpedia.nl/index.php/Polypedestrasjorring), una wiki scout de los Países Bajos.
 
 ## Preparación
 1. Practicalo vos antes con cuatro palos.
@@ -178,4 +178,4 @@ El amarre trébol (también llamado de polípode) une varios palos en un mismo p
 - Hay instrucciones con dibujos de los [scouts flamencos](https://www.scoutsengidsenvlaanderen.be/technieken/polypedestrasjorring) (en neerlandés).
 
 ---
-**Fuente:** adaptada de la entrada [«Clover-leaf lashing»](https://ropesandpoles.blogspot.com/2007/06/clover-leaf-lashing.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Clover-leaf lashing"](https://ropesandpoles.blogspot.com/2007/06/clover-leaf-lashing.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Knots, Splices and Rope Work - A. Hyatt Verrill (1912)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/13510"
   image: ""
-  note: "«Knots, Splices and Rope Work» se publicó en Estados Unidos en 1912, así que es de dominio público en EE. UU. A. Hyatt Verrill murió en 1954, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Knots, Splices and Rope Work\" se publicó en Estados Unidos en 1912, así que es de dominio público en EE. UU. A. Hyatt Verrill murió en 1954, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -177,7 +177,7 @@ Si querés un empalme muy prolijo, andá afinando los cordones de a poco a medid
 
 > **Nota para el educador:** el original menciona un pasador de metal (*marline-spike*) o un palo con punta. Un pasador de madera o un destornillador fino sirve igual. El empalme largo, que Verrill explica a continuación, queda como desafío para Caminantes y Rovers.
 
-> **Nota de seguridad:** si se usa cuchillo o calor para las puntas, hacelo con supervisión de un adulto y con las reglas de la ficha «Cuchillo y Hacha sin Accidentes».
+> **Nota de seguridad:** si se usa cuchillo o calor para las puntas, hacelo con supervisión de un adulto y con las reglas de la ficha "Cuchillo y Hacha sin Accidentes".
 
 ## Texto original completo de la actividad
 

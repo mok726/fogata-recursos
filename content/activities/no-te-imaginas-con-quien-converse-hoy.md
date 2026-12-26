@@ -4,13 +4,13 @@ duration: "3 reuniones"
 layout: "layouts/activity.njk"
 permalink: "/activities/no-te-imaginas-con-quien-converse-hoy/"
 description: "La Manada elige dos personajes que vivieron de acuerdo con su fe (Francisco de Asís, Teresa de Calcuta, Gandhi, Martin Luther King…), investiga sus vidas, prepara preguntas y los recibe en un encuentro simulado: dos adultos caracterizados que al final cuentan quiénes son y qué significa la fe en su vida."
-summary: "Una visita «ilustre»: dos personajes de fe, interpretados por adultos, charlan con la Manada."
+summary: "Una visita \"ilustre\": dos personajes de fe, interpretados por adultos, charlan con la Manada."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «¡No te imaginas con quién conversé hoy!», área Espiritualidad, p. 147. Idea original: Central de Coordinación REME. Elaboración: Patricia Cardemil, Alberto Del Brutto, Jorge Gray y Luis Felipe Fantini. Redacción: Carlos Sandoval. Edición: Gerardo González y Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"¡No te imaginas con quién conversé hoy!\", área Espiritualidad, p. 147. Idea original: Central de Coordinación REME. Elaboración: Patricia Cardemil, Alberto Del Brutto, Jorge Gray y Luis Felipe Fantini. Redacción: Carlos Sandoval. Edición: Gerardo González y Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -27,7 +27,7 @@ materials:
   - "Disfraces o ropa para caracterizar a los personajes"
   - "Merienda para el encuentro"
   - "Un lugar para cambiarse"
-  - "Un «libro de visitas ilustres» (opcional)"
+  - "Un \"libro de visitas ilustres\" (opcional)"
 tools: []
 responsible:
   - "Dirigente de Manada"
@@ -55,7 +55,7 @@ tags:
   - "dramatizacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -139,7 +139,7 @@ Con ayuda de los dirigentes, la Manada elige dos personajes conocidos, históric
 4. A visitas tan ilustres no se las recibe con las manos vacías: organicen la merienda y repartan quién trae qué, quién recibe y quién presenta a los invitados.
 5. **Tercera reunión, el encuentro.** Una hora antes, la Manada prepara y decora el lugar. Los encargados presentan a los personajes, que, sin exagerar la actuación, agradecen la invitación y cuentan por qué aceptaron.
 6. La charla sigue con las preguntas de los chicos. Si decae, los dirigentes la animan. Los personajes también pueden preguntarles a los chicos, para ayudarlos a identificarse con sus valores.
-7. Antes de terminar, se sirve la merienda y la charla sigue más relajada. Buen momento para inaugurar el «libro de visitas ilustres» y sacar una foto de toda la Manada con los visitantes.
+7. Antes de terminar, se sirve la merienda y la charla sigue más relajada. Buen momento para inaugurar el "libro de visitas ilustres" y sacar una foto de toda la Manada con los visitantes.
 
 ## Cierre
 - Antes de despedirse, los dirigentes revelan quiénes son en realidad los adultos. Ellos cuentan a qué se dedican, qué significa para ellos el personaje, por qué aceptaron y qué lugar tiene la fe en su vida. Ese testimonio, en un clima más íntimo, vale tanto como el del personaje.
@@ -152,11 +152,11 @@ Con ayuda de los dirigentes, la Manada elige dos personajes conocidos, históric
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «¡No te imaginas con quién conversé hoy!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "¡No te imaginas con quién conversé hoy!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «¡No te imaginas con quién conversé hoy!» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "¡No te imaginas con quién conversé hoy!" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **¡NO TE IMAGINAS CON QUIÉN CONVERSÉ HOY!**
 

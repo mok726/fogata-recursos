@@ -3,12 +3,12 @@ title: "Nuestro Escudo Digital"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/nuestro-escudo-digital/"
-description: "El grupo hace una lluvia de ideas y arma un afiche «Nuestro escudo de IA» con seis a ocho prácticas para cuidarse en internet (contraseñas fuertes, verificación en dos pasos, sospechar de deepfakes, denunciar el phishing) y cada uno lo firma o le pone su huella como compromiso."
+description: "El grupo hace una lluvia de ideas y arma un afiche \"Nuestro escudo de IA\" con seis a ocho prácticas para cuidarse en internet (contraseñas fuertes, verificación en dos pasos, sospechar de deepfakes, denunciar el phishing) y cada uno lo firma o le pone su huella como compromiso."
 summary: "Armar entre todos las reglas para cuidarnos en internet y comprometernos a cumplirlas."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Escudo de IA» (p. 113)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Escudo de IA\" (p. 113)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -138,7 +138,7 @@ Después de aprender sobre los riesgos de internet y la IA, el grupo arma su pro
    - Verificación en dos pasos en las cuentas.
    - Sospechar de deepfakes y noticias falsas.
    - Denunciar el phishing y lo sospechoso.
-3. **El afiche (5 min).** Titulan la lista «Nuestro escudo de IA» o «Compromiso de seguridad digital». Cada uno lo firma o le pone su huella como compromiso.
+3. **El afiche (5 min).** Titulan la lista "Nuestro escudo de IA" o "Compromiso de seguridad digital". Cada uno lo firma o le pone su huella como compromiso.
 4. **Foto (opcional).** Sacan una foto del compromiso para compartir, o lo cuelgan en un lugar visible como recordatorio.
 
 ## Cierre
@@ -148,9 +148,9 @@ Después de aprender sobre los riesgos de internet y la IA, el grupo arma su pro
 - Si sacan foto del afiche, que no se vean las caras ni los nombres completos de los chicos sin permiso de las familias.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Escudo de IA», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Escudo de IA", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Escudo de IA».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Escudo de IA".

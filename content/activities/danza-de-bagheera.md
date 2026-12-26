@@ -155,7 +155,7 @@ Una danza de la Manada en la que todos imitan a Bagheera, la pantera negra de *E
 3. De pronto aparece la presa: todos se agachan en cuclillas y giran la cabeza hacia el centro de la ronda, donde tienen que imaginar un ciervo pastando.
 4. Para que no los vea, se ponen despacio en cuatro patas mirando al centro y retroceden gateando unos pasos, para no espantarlo.
 5. Después todos empiezan a arrastrarse despacio hacia el centro. Cuanto más se acercan, más se pegan al suelo y más lento van.
-6. Cuando están cerca, se quedan todos acostados y quietos, hasta que el guía dice «¡Ahora!».
+6. Cuando están cerca, se quedan todos acostados y quietos, hasta que el guía dice "¡Ahora!".
 7. Entonces todos saltan hacia adelante con un grito sobre el ciervo imaginario, lo atrapan y lo despedazan.
 8. Después se abren hacia afuera y vuelven saltando a sus lugares en el Círculo de Parada, como llevando y mordiendo pedazos imaginarios de carne.
 

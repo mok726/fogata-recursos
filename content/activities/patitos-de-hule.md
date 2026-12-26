@@ -183,7 +183,7 @@ Escribí una historia o poema sobre los patitos de hule que siguieron las corrie
 ## Cierre
 - ¿Qué aprendiste sobre las corrientes oceánicas?
 - ¿Cómo pueden los pescadores y marineros usar las corrientes?
-- ¿Qué compromiso adquieres para cuidar el océano?
+- ¿Qué compromiso asumís para cuidar el océano?
 
 ---
 ## Texto original completo de la actividad

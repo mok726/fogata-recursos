@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -175,11 +175,11 @@ Un taller de introducción a la energía solar armado como circuito de postas, p
 **Cronograma:** introducción (10 min), circuito de postas de 15 minutos cada una (120 min) y cierre (10 min). En total, unos 140 minutos.
 
 **Postas propuestas:**
-1. **Uso térmico de la energía solar:** «Los Colores de la Energía Solar» (necesita unos 30 minutos al sol, así que conviene arrancar al principio), dardo solar o «Arte Solar».
-2. **Reloj solar y brújula solar:** «Reloj de Sol» y «Brújula Solar - Método del Reloj».
-3. **¡Ahorrá energía!:** versión corta del «Juego de Cartas de Energía».
+1. **Uso térmico de la energía solar:** "Los Colores de la Energía Solar" (necesita unos 30 minutos al sol, así que conviene arrancar al principio), dardo solar o "Arte Solar".
+2. **Reloj solar y brújula solar:** "Reloj de Sol" y "Brújula Solar - Método del Reloj".
+3. **¡Ahorrá energía!:** versión corta del "Juego de Cartas de Energía".
 4. **Consumo de energía en los hogares:** rompecabezas de cuatro casas de distintos países (en el Anexo).
-5. **Fotovoltaica:** «Conocer los Componentes de un Sistema Solar», con aparatos solares para tocar y probar, como linternas, radios o juguetes.
+5. **Fotovoltaica:** "Conocer los Componentes de un Sistema Solar", con aparatos solares para tocar y probar, como linternas, radios o juguetes.
 6. **Quiz Solar.**
 
 **Opción para días de sol:** si tienen un horno solar, llénenlo de galletitas crudas durante la introducción y compártanlas horneadas en el cierre.

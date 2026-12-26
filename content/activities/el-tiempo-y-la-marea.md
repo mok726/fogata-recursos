@@ -179,7 +179,7 @@ Aprendé cómo la gravedad de la Luna y el Sol afectan las mareas con una simula
 ## Cierre
 - ¿Cómo afectan la Luna y el Sol a las mareas?
 - ¿Qué son las mareas vivas y las mareas muertas?
-- ¿Qué compromiso adquieres para aprender más sobre el océano?
+- ¿Qué compromiso asumís para aprender más sobre el océano?
 
 ---
 ## Texto original completo de la actividad

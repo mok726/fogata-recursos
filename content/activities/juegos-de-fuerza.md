@@ -4,7 +4,7 @@ title: "Juegos de Fuerza"
 duration: "10-15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/juegos-de-fuerza/"
-description: "Ejercicios-juego de Baden-Powell para fortalecer el cuerpo: «La Lucha» pecho contra pecho y el «Empuje de Muñecas», solo o en pareja."
+description: "Ejercicios-juego de Baden-Powell para fortalecer el cuerpo: \"La Lucha\" pecho contra pecho y el \"Empuje de Muñecas\", solo o en pareja."
 summary: "Empujar pecho contra pecho y empujar muñecas, solo o de a dos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:

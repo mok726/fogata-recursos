@@ -180,7 +180,7 @@ Lista productos forestales que las personas usan para su subsistencia. Inventá 
 ## Cierre
 - ¿Qué productos forestales te parecieron más importantes?
 - ¿Cómo dependen las personas de los bosques para su subsistencia?
-- ¿Qué compromiso adquieres para apoyar medios de subsistencia sostenibles?
+- ¿Qué compromiso asumís para apoyar medios de subsistencia sostenibles?
 
 ---
 ## Texto original completo de la actividad

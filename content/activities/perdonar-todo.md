@@ -1,7 +1,7 @@
 ---
 title: "¿Perdonar Todo?"
 duration: "1 h 35"
-duration_detail: "Versión «Perdonar todo»: 1 h 35. Versión con juicio simulado: 1 h 20."
+duration_detail: "Versión \"Perdonar todo\": 1 h 35. Versión con juicio simulado: 1 h 20."
 layout: "layouts/activity.njk"
 permalink: "/activities/perdonar-todo/"
 description: "A partir de los atentados de Bruselas de 2016 y de los testimonios de una víctima, un amigo de los atacantes, uno de los autores y el padre de una víctima, los caminantes completan mapas de empatía, se ponen en el lugar de cada uno y debaten sobre la venganza, la justicia, la fatalidad y el perdón."
@@ -9,7 +9,7 @@ summary: "Testimonios reales, mapas de empatía y un debate sobre venganza y per
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Tout pardonner ?» (Pionniers); «Soif de vengeance ?» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Tout pardonner ?\" (Pionniers); \"Soif de vengeance ?\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/perdonar-todo.jpg"
@@ -26,7 +26,7 @@ materials:
   - "Testimonios de Alizée, Yassine, Mohamed Abrini y Michel Visart (anexo de Les Scouts)"
   - "Mapas de empatía (uno por grupo)"
   - "Hoja de citas sobre el perdón"
-  - "Materiales para la «huella»: hojas, pinturas, celulares para fotos o música"
+  - "Materiales para la \"huella\": hojas, pinturas, celulares para fotos o música"
 tools: []
 responsible:
   - Docente o Scouter
@@ -54,10 +54,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/932-tout_pardonner_"
-    caption: "Ficha original: «Tout pardonner ?» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Tout pardonner ?\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/891-soif_vengeance_"
-    caption: "Ficha original: «Soif de vengeance ?» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Soif de vengeance ?\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -76,7 +76,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -130,7 +130,7 @@ rama_rovers:
 # ¿Perdonar Todo?
 
 ## Resumen
-Una reflexión sobre el perdón y la venganza a partir de un hecho real: los atentados de Bruselas del 22 de marzo de 2016. Los caminantes escuchan los testimonios de una víctima, de un amigo de la familia de dos de los atacantes, de uno de los autores y del padre de una víctima; completan mapas de empatía, se ponen en el lugar de cada uno y debaten sobre la venganza, la justicia, la fatalidad y el perdón. Es la ficha 3 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). Les Scouts publicó dos versiones: «Tout pardonner ?», la más reciente, que es la que se desarrolla, y «Soif de vengeance ?», con un juicio simulado, que va como variante.
+Una reflexión sobre el perdón y la venganza a partir de un hecho real: los atentados de Bruselas del 22 de marzo de 2016. Los caminantes escuchan los testimonios de una víctima, de un amigo de la familia de dos de los atacantes, de uno de los autores y del padre de una víctima; completan mapas de empatía, se ponen en el lugar de cada uno y debaten sobre la venganza, la justicia, la fatalidad y el perdón. Es la ficha 3 de Sens'Action, de Les Scouts (Bélgica), versión Pionniers (Caminantes). Les Scouts publicó dos versiones: "Tout pardonner ?", la más reciente, que es la que se desarrolla, y "Soif de vengeance ?", con un juicio simulado, que va como variante.
 
 ## Objetivos
 - Reflexionar sobre el perdón, la venganza y la justicia.
@@ -141,14 +141,14 @@ Una reflexión sobre el perdón y la venganza a partir de un hecho real: los ate
 ### 1. Los atentados de Bruselas (10 min)
 Recordales los hechos:
 
-> El martes 22 de marzo de 2016, unos terroristas cometieron una serie de atentados en Bruselas, la capital de Bélgica. Hubo explosiones en el hall del aeropuerto de Zaventem y después en el metro, en la estación Maelbeek. Murieron más de 30 personas y hubo más de 300 heridos. Los hermanos El Bakraoui, de la comuna de Schaerbeek y cercanos a Salah Abdeslam, son dos de los autores: uno se hizo explotar en el aeropuerto y el otro en la estación Maelbeek. Najim Laachraoui, también de Schaerbeek, fue el otro terrorista suicida del hall del aeropuerto. Mohamed Abrini es «el hombre del sombrero», el tercer terrorista del aeropuerto, que huyó y fue detenido el 8 de abril en Anderlecht.
+> El martes 22 de marzo de 2016, unos terroristas cometieron una serie de atentados en Bruselas, la capital de Bélgica. Hubo explosiones en el hall del aeropuerto de Zaventem y después en el metro, en la estación Maelbeek. Murieron más de 30 personas y hubo más de 300 heridos. Los hermanos El Bakraoui, de la comuna de Schaerbeek y cercanos a Salah Abdeslam, son dos de los autores: uno se hizo explotar en el aeropuerto y el otro en la estación Maelbeek. Najim Laachraoui, también de Schaerbeek, fue el otro terrorista suicida del hall del aeropuerto. Mohamed Abrini es "el hombre del sombrero", el tercer terrorista del aeropuerto, que huyó y fue detenido el 8 de abril en Anderlecht.
 
 Hablar de los atentados va a despertar muchas emociones, y quizás alguien los vivió de cerca. Invitalos a expresarse libremente si quieren. Si aparecen recuerdos dolorosos, escuchá y reconocé simplemente la intensidad que puede provocar algo así. Prestá atención a las caras de todos para asegurarte de que cada uno está bien. Si te sentís cómodo, compartí tu propia experiencia; sin exagerar ni quedarte corto: sé vos mismo.
 
 Después, algunos caminantes leen al grupo los testimonios (en el anexo de Les Scouts):
 - Alizée, una víctima del atentado;
 - Yassine, un amigo de la familia El Bakraoui;
-- Mohamed Abrini, «el hombre del sombrero», uno de los autores;
+- Mohamed Abrini, "el hombre del sombrero", uno de los autores;
 - Michel Visart, el padre de una víctima.
 
 ### 2. El mapa de empatía (20 min)
@@ -169,8 +169,8 @@ Dejá que salgan las primeras impresiones; cada uno es libre de hablar. Cuidá q
 ### 5. ¿Perdonar? (15 min)
 Según la gravedad del acto, es más o menos fácil perdonar. Algunos perdones son extraordinarios, cuando la decepción, la traición o la herida son demasiado grandes. Cada grupo recibe una hoja con citas sobre el perdón, se pone de acuerdo en una y la argumenta.
 
-### Variante: el juicio simulado («Soif de vengeance ?»)
-En la versión anterior, después de los testimonios (de Alizée, Yassine y «el hombre del sombrero» y la mujer que lo alojó) y de los mapas de empatía, los grupos montan un tribunal (40 min). El objetivo no es declarar culpable o inocente, sino preguntarse si se puede perdonar o no. Roles: un dirigente es el juez; otro, el director de escena, que pone pausas para reflexionar (en las pausas, todos salen de su rol); el acusado es «el hombre del sombrero»; la parte civil, Alizée y su familia; la defensa, Yassine. El juez abre la sesión recordando los hechos y presentando a los actores; se presenta el acusado; reacciona la parte civil; interviene la defensa; sigue el debate, con el juez como moderador: ¿la parte civil va a perdonar? Cada grupo interviene según su mapa de empatía.
+### Variante: el juicio simulado ("Soif de vengeance ?")
+En la versión anterior, después de los testimonios (de Alizée, Yassine y "el hombre del sombrero" y la mujer que lo alojó) y de los mapas de empatía, los grupos montan un tribunal (40 min). El objetivo no es declarar culpable o inocente, sino preguntarse si se puede perdonar o no. Roles: un dirigente es el juez; otro, el director de escena, que pone pausas para reflexionar (en las pausas, todos salen de su rol); el acusado es "el hombre del sombrero"; la parte civil, Alizée y su familia; la defensa, Yassine. El juez abre la sesión recordando los hechos y presentando a los actores; se presenta el acusado; reacciona la parte civil; interviene la defensa; sigue el debate, con el juez como moderador: ¿la parte civil va a perdonar? Cada grupo interviene según su mapa de empatía.
 - **Pausa 1:** en el lugar de Alizée, ¿sentirías sed de venganza (parados, puño en alto), que se haga justicia (brazo horizontal, palma hacia arriba, como una balanza) o fatalismo (sentados con las piernas cruzadas)? Relanzá: ¿qué es la venganza? ¿Qué relación tiene con el enojo, la tristeza y el miedo? ¿Qué es la justicia? ¿Es igual en todas partes? ¿Tenemos todos los mismos derechos? ¿Qué es la fatalidad?
 - **Pausa 2** (al final, antes del veredicto): cuando somos víctimas de algo, primero respondemos a nuestra sed de venganza, de justicia o a la fatalidad; recién después decidimos si perdonamos o no. Cada grupo elige una cita sobre el perdón y la argumenta.
 
@@ -180,16 +180,16 @@ Para el dirigente: la **justicia** (en sentido judicial) es el poder de hacer re
 **Reflexión personal (10 min).** Cada uno piensa en algo vivido: en la Comunidad o en otro lugar, una situación en la que perdonó a alguien. ¿Fue difícil? ¿Qué sintió después? Quien quiera, lo comparte.
 
 ## Notas para el educador
-- **Para ir más lejos:** Les Scouts propone el testimonio en video de Omar y Saad Al Kassab, dos scouts sirios, sobre la radicalización y la empatía. Al día siguiente de los atentados le escribieron a los scouts de Bélgica: «Un scout es hermano o hermana de todos los scouts. Es lo que siempre aprendimos en el escultismo. Nuestras oraciones y pensamientos están con todos nuestros hermanos scouts y las familias scouts de Bélgica en este momento difícil. Nuestro país, Siria, está herido, pero pensamos en ustedes y les enviamos nuestras más sinceras condolencias por su pérdida. Lo que aprendimos de nuestro dolor fue a ser más fuertes, levantarnos y seguir haciendo el buen trabajo que prometemos hacer al vivir nuestra Ley Scout. Estos ataques buscan dividirnos y debilitarnos: sean fuertes, no pierdan la esperanza y no dejen que dividan a su comunidad. Sean siempre, y para siempre, mensajeros de paz. No olviden que no están solos: todos los scouts del mundo están con ustedes. Que la paz y el consuelo los encuentren en estos tiempos difíciles. Somos scouts. Omar y Saad Al Kassab, Cleve Cole Rover Crew, Scouts Victoria».
+- **Para ir más lejos:** Les Scouts propone el testimonio en video de Omar y Saad Al Kassab, dos scouts sirios, sobre la radicalización y la empatía. Al día siguiente de los atentados le escribieron a los scouts de Bélgica: "Un scout es hermano o hermana de todos los scouts. Es lo que siempre aprendimos en el escultismo. Nuestras oraciones y pensamientos están con todos nuestros hermanos scouts y las familias scouts de Bélgica en este momento difícil. Nuestro país, Siria, está herido, pero pensamos en ustedes y les enviamos nuestras más sinceras condolencias por su pérdida. Lo que aprendimos de nuestro dolor fue a ser más fuertes, levantarnos y seguir haciendo el buen trabajo que prometemos hacer al vivir nuestra Ley Scout. Estos ataques buscan dividirnos y debilitarnos: sean fuertes, no pierdan la esperanza y no dejen que dividan a su comunidad. Sean siempre, y para siempre, mensajeros de paz. No olviden que no están solos: todos los scouts del mundo están con ustedes. Que la paz y el consuelo los encuentren en estos tiempos difíciles. Somos scouts. Omar y Saad Al Kassab, Cleve Cole Rover Crew, Scouts Victoria".
 - **Un hecho cercano:** la actividad usa un atentado vivido de cerca por los scouts belgas. Pueden mantenerlo o trabajar con un hecho de violencia cercano a su comunidad (en Argentina, por ejemplo, el atentado a la AMIA de 1994), siempre con testimonios reales y con mucho cuidado: puede haber en el grupo personas afectadas.
 - **Anexos:** los testimonios, el mapa de empatía y las citas están en los anexos de la ficha original (en francés, en la página de Les Scouts).
 - **Cuidado emocional:** si alguien se angustia, ofrecé un espacio aparte. Si algo te preocupa, seguí los protocolos de cuidado de tu organización scout nacional.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Tout pardonner ?»
+### Pionniers: "Tout pardonner ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/932-tout_pardonner_>
 
@@ -199,7 +199,7 @@ Réfléchir sur les notions de pardon et de vengeance à partir de la réalisati
 
 Rappelle les faits aux participants :
 
-« Mardi 22 mars 2016, des terroristes ont commis une série d’attentats dans la capitale belge, Bruxelles. Il y a eu des explosions dans le hall de l’aéroport de Zaventem. C’est ensuite le métro bruxellois (station Maelbeek) qui a été visé. Plus de 30 personnes sont mortes et il y a plus de 300 blessés.  Les frères El Bakraoui, originaires de la commune de Schaerbeek, proches de Salah Abdeslam, sont deux des auteurs de ces attentats, le premier s'étant fait exploser à l'aéroport de Bruxelles et le second dans la station de métro de Maelbeek. Najim Laachraoui, également de Schaerbeek, est identifié comme l'autre terroriste kamikaze qui s'est fait exploser dans le hall d'enregistrement de l'aéroport bruxellois. Mohamed Abrini est identifié comme l'« homme au chapeau », le troisième terroriste de l'aéroport de Bruxelles qui s'est enfui et qui a finalement été arrêté le 8 avril à Anderlecht. »
+"Mardi 22 mars 2016, des terroristes ont commis une série d’attentats dans la capitale belge, Bruxelles. Il y a eu des explosions dans le hall de l’aéroport de Zaventem. C’est ensuite le métro bruxellois (station Maelbeek) qui a été visé. Plus de 30 personnes sont mortes et il y a plus de 300 blessés.  Les frères El Bakraoui, originaires de la commune de Schaerbeek, proches de Salah Abdeslam, sont deux des auteurs de ces attentats, le premier s'étant fait exploser à l'aéroport de Bruxelles et le second dans la station de métro de Maelbeek. Najim Laachraoui, également de Schaerbeek, est identifié comme l'autre terroriste kamikaze qui s'est fait exploser dans le hall d'enregistrement de l'aéroport bruxellois. Mohamed Abrini est identifié comme l''homme au chapeau', le troisième terroriste de l'aéroport de Bruxelles qui s'est enfui et qui a finalement été arrêté le 8 avril à Anderlecht."
 
 Discuter des attentats va probablement soulever beaucoup d’émotions, certains ont peut-être connu ces événements de près. Propose aux pionniers de s’exprimer librement s’ils le souhaitent. Dans le cas où des souvenirs douloureux surgissent, sois à l’écoute et reconnait simplement l’intensité qu’une telle situation peut provoquer. Il est important d’être attentif aux expressions du visage de tous les participants pour être sûr que chacun vit bien l’activité.
 
@@ -281,7 +281,7 @@ Ici, le message qu’ils ont communiqué le lendemain des attentats à Bruxelles
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Pionniers: «Soif de vengeance ?»
+### Pionniers: "Soif de vengeance ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/891-soif_vengeance_>
 
@@ -289,7 +289,7 @@ Réfléchir sur les notions de pardon, de justice et de vengeance à partir de l
 
 - Étape 1 : Les attentats de Bruxelles (10 min)
 
-« Mardi 22 mars 2016, des terroristes ont commis une série d’attentats dans la capitale belge, Bruxelles. Il y a eu des explosions dans le hall de l’aéroport de Zaventem. C’est ensuite le métro bruxellois (station Maelbeek) qui a été visé. Plus de 30 personnes sont mortes et il y a plus de 300 blessés.  Les frères El Bakraoui, originaires de la commune de Schaerbeek, proches de Salah Abdeslam, sont deux des auteurs de ces attentats, le premier s'étant fait exploser à l'aéroport de Bruxelles et le second dans la station de métro de Maelbeek. Najim Laachraoui, également de Schaerbeek, est identifié comme l'autre terroriste kamikaze qui s'est fait exploser dans le hall d'enregistrement de l'aéroport bruxellois. Mohamed Abrini est identifié comme l'« homme au chapeau », le troisième terroriste de l'aéroport de Bruxelles qui s'est enfui et qui a finalement été arrêté le 8 avril à Anderlecht. »
+"Mardi 22 mars 2016, des terroristes ont commis une série d’attentats dans la capitale belge, Bruxelles. Il y a eu des explosions dans le hall de l’aéroport de Zaventem. C’est ensuite le métro bruxellois (station Maelbeek) qui a été visé. Plus de 30 personnes sont mortes et il y a plus de 300 blessés.  Les frères El Bakraoui, originaires de la commune de Schaerbeek, proches de Salah Abdeslam, sont deux des auteurs de ces attentats, le premier s'étant fait exploser à l'aéroport de Bruxelles et le second dans la station de métro de Maelbeek. Najim Laachraoui, également de Schaerbeek, est identifié comme l'autre terroriste kamikaze qui s'est fait exploser dans le hall d'enregistrement de l'aéroport bruxellois. Mohamed Abrini est identifié comme l''homme au chapeau', le troisième terroriste de l'aéroport de Bruxelles qui s'est enfui et qui a finalement été arrêté le 8 avril à Anderlecht."
 
 Lis les différents témoignages (annexe 3.1) aux participants afin qu’ils découvrent les positions des différents acteurs.
 

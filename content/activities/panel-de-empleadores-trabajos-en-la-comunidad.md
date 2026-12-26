@@ -11,7 +11,7 @@ summary: "Escuchar de primera mano qué buscan los empleadores de la zona y prac
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 5 — Con la Meta en Mente: Para Hablar con los Empleadores»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 5 — Con la Meta en Mente: Para Hablar con los Empleadores\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -155,24 +155,24 @@ Esta sesión pide bastante preparación: los panelistas se buscan **por lo menos
 5. Colgá el afiche del Puente hacia la Empleabilidad.
 
 ## Desarrollo
-**Información: panel «Trabajos en la comunidad» (1 hora)**
+**Información: panel "Trabajos en la comunidad" (1 hora)**
 1. Recibí a los invitados y que se sienten. Dales la bienvenida a los participantes y, oficialmente, a los invitados. Contá que hoy toda la sesión está dedicada a escuchar su experiencia y su sabiduría.
 2. Explicá el formato del panel. Cada panelista se presenta y describe en uno o dos minutos el trabajo que hace.
 3. Conducí el panel con la lista de preguntas, dirigiendo cada una a un panelista en particular (ver Notas para el educador). Después abrí a las preguntas del grupo.
 4. Resumí la charla y dales un pequeño descanso a los invitados.
 
 **Práctica: hacer contactos con los invitados (30 minutos)**
-1. Durante unos 20 minutos, los participantes charlan informalmente con los invitados para profundizar lo que se habló y hacer otras preguntas. Que se presenten brevemente, como practicaron en «¿Qué Aporto Yo al Mundo del Trabajo?», que cuenten sus fortalezas e intereses y que les pidan consejos e ideas.
+1. Durante unos 20 minutos, los participantes charlan informalmente con los invitados para profundizar lo que se habló y hacer otras preguntas. Que se presenten brevemente, como practicaron en "¿Qué Aporto Yo al Mundo del Trabajo?", que cuenten sus fortalezas e intereses y que les pidan consejos e ideas.
 2. Cuando falten unos minutos, que vuelvan a sus lugares y agradezcan a los invitados como lo acordaron. Despedí a los invitados y tomen un descanso corto.
 
 **Aplicación: qué nos dejaron los invitados (30 minutos)**
-1. En plenario: «¿Qué les llamó la atención de hoy? ¿Qué escucharon que los sorprendió? ¿Por qué? ¿Qué ideas se llevan para su propia búsqueda de trabajo?».
+1. En plenario: "¿Qué les llamó la atención de hoy? ¿Qué escucharon que los sorprendió? ¿Por qué? ¿Qué ideas se llevan para su propia búsqueda de trabajo?".
 2. Cada participante dice las dos cosas más importantes que aprendió de los invitados.
 3. Repartidos por invitado, escriben notas de agradecimiento contando lo que aprendieron.
 
 ## Cierre
 1. Resumí la sesión y pedí que anoten unas líneas en su Plan de acción.
-2. Si vas a hacer la sesión «Imaginá tu Trabajo Ideal», pedí a dos participantes que actúen la dramatización y buscá un rato para ensayarla.
+2. Si vas a hacer la sesión "Imaginá tu Trabajo Ideal", pedí a dos participantes que actúen la dramatización y buscá un rato para ensayarla.
 3. Agradecé y cerrá.
 
 ## Notas para el educador
@@ -180,8 +180,8 @@ Esta sesión pide bastante preparación: los panelistas se buscan **por lo menos
 - **Idioma:** si los invitados se sienten más cómodos hablando en otra lengua de la zona, pensá con tu equipo cómo resolverlo (por ejemplo, que un participante haga las preguntas en esa lengua).
 - **Formato de programa de entrevistas:** funciona mejor que un panel tradicional porque mantiene la charla viva y te deja cortar con amabilidad si alguien se extiende. Contá al principio las metas de la sesión, guiá con una lista de preguntas antes de abrir al grupo y dirigí cada pregunta a un panelista (o la misma, con variantes, a varios). Si el grupo conoce algún programa de entrevistas de la tele, podés imitarlo un poco: saca sonrisas.
 - **Preguntas para el panel:** Empecemos escuchando un poco sobre el trabajo que hacés. ¿Cómo llegaste a ese trabajo? ¿Qué estudios necesitaste? ¿Qué experiencia? ¿Cuáles son las destrezas más importantes en tu trabajo (escribir, hablar, computación, organizarse, prestar atención a los detalles)? ¿Es más difícil para un varón o para una mujer conseguir trabajo donde estás? ¿Por qué? Cuando escuchaste por primera vez de este trabajo, ¿cómo supiste que era un trabajo legítimo y seguro? Contanos un día típico. ¿Qué es lo que más te gusta de tu trabajo? (A quien hace una pasantía o un voluntariado:) ¿Por qué elegiste hacerlo?
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

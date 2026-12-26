@@ -177,7 +177,7 @@ Investigá los problemas de salud más extendidos en tu país y organizá un inf
 ## Cierre
 - ¿Qué problemas de salud son los más comunes en tu país?
 - ¿Cómo se puede mejorar la prevención?
-- ¿Qué compromiso adquieres para promover la salud en tu comunidad?
+- ¿Qué compromiso asumís para promover la salud en tu comunidad?
 
 ---
 ## Texto original completo de la actividad

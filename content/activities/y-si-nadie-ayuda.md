@@ -4,7 +4,7 @@ title: "¿Y Si Nadie Ayuda?"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/y-si-nadie-ayuda/"
-description: "Qué es el «efecto espectador», por qué a veces nadie ayuda cuando hay mucha gente, y cómo romperlo: dramatizaciones y un plan para animarse a actuar."
+description: "Qué es el \"efecto espectador\", por qué a veces nadie ayuda cuando hay mucha gente, y cómo romperlo: dramatizaciones y un plan para animarse a actuar."
 summary: "El efecto espectador y cómo animarse a ayudar."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Bystander effect and first aid» (The Scout Association)"
+  - title: "Idea de base: \"Bystander effect and first aid\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/bystander-effect-and-first-aid/"
 
 # ========== LICENCIA ==========
@@ -137,7 +137,7 @@ rama_rovers:
 # ¿Y Si Nadie Ayuda?
 
 ## Resumen
-Cuando alguien necesita ayuda y hay mucha gente alrededor, a veces nadie hace nada: cada uno piensa que otro se va a ocupar. Eso se llama «efecto espectador». En esta actividad lo dramatizan, lo analizan y arman un plan para romperlo.
+Cuando alguien necesita ayuda y hay mucha gente alrededor, a veces nadie hace nada: cada uno piensa que otro se va a ocupar. Eso se llama "efecto espectador". En esta actividad lo dramatizan, lo analizan y arman un plan para romperlo.
 
 ## Objetivos
 - Conocer el efecto espectador y por qué pasa.
@@ -159,7 +159,7 @@ Prepará tarjetas con situaciones para dramatizar, por ejemplo:
 5. **Plan para actuar.** Armen juntos tres pasos que sirven siempre, aunque no sepamos primeros auxilios:
    - **Mirar si es seguro acercarse** (tránsito, fuego, cables).
    - **Hablarle a la persona** y preguntarle si está bien.
-   - **Pedir ayuda señalando a alguien concreto**: «Vos, el de campera roja, llamá al 107». Así nadie queda esperando que lo haga otro.
+   - **Pedir ayuda señalando a alguien concreto**: "Vos, el de campera roja, llamá al 107". Así nadie queda esperando que lo haga otro.
 
 ## Números de emergencia
 | Número | Para qué |

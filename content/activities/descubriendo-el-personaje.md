@@ -8,9 +8,9 @@ summary: "Adivinar con preguntas de sí o no qué personaje importante tenés en
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Descubriendo el personaje»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Descubriendo el personaje\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -127,7 +127,7 @@ Los personajes históricos nos ayudan a entender cómo se vivía en otras época
 
 ## Desarrollo
 1. Cada uno saca un papel sin mirarlo y se lo pega en la frente: los demás lo ven, uno no.
-2. Por turnos, cada jugador hace una pregunta que se responda con «sí» o «no»: «¿Soy deportista?», «¿Soy de Sudamérica?», «¿Viví hace más de cien años?».
+2. Por turnos, cada jugador hace una pregunta que se responda con "sí" o "no": "¿Soy deportista?", "¿Soy de Sudamérica?", "¿Viví hace más de cien años?".
 3. Cuando crea saber quién es, en su turno puede decir el nombre.
 4. Pueden invitar a otras patrullas o Unidades.
 
@@ -135,18 +135,18 @@ Los personajes históricos nos ayudan a entender cómo se vivía en otras época
 Premien a quienes adivinaron primero. Después evalúen: ¿cuánto aprendieron?, ¿les costó adivinar?, ¿de qué personajes no sabían nada?
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Personajes de mi país», nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Personajes de mi país", nivel 2 (11 a 15 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Descubriendo el personaje». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Descubriendo el personaje". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Descubriendo el personaje» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Descubriendo el personaje" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 DESCUBRIENDO EL PERSONAJE
 

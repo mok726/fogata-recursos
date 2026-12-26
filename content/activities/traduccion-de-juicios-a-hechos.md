@@ -8,7 +8,7 @@ summary: "Carrera de postas para transformar juicios en hechos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Traduction» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Traduction\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/traduccion-de-juicios-a-hechos.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1230-traduction"
-    caption: "Ficha original: «Traduction» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Traduction\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica). La lista de frases del anexo original no se reproduce."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica). La lista de frases del anexo original no se reproduce."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # Traducción: de Juicios a Hechos
 
 ## Resumen
-Una carrera de postas con lápiz: los equipos detectan las palabras que expresan un juicio y después reescriben las frases para que describan hechos. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios».
+Una carrera de postas con lápiz: los equipos detectan las palabras que expresan un juicio y después reescriben las frases para que describan hechos. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios".
 
 ## Objetivos
 - Entender los mecanismos de etiquetado.
@@ -138,15 +138,15 @@ Prepará para cada equipo una hoja con diez frases que mezclen hechos y juicios,
 - ¿Qué preguntas nos podemos hacer para salir del juicio y volver a los hechos?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Frases (opción, no son las del original):** el original trae su propia lista en un anexo. Podés armar la tuya con frases como: «Juan es un vago: nunca ayuda a armar la carpa» (hecho: «Juan no ayudó a armar la carpa en los dos últimos campamentos»); «Sofía es una creída»; «Los de la patrulla Halcones son unos tramposos»; «Martín siempre llega tarde porque no le importa nada»; «Esa comida es asquerosa».
+- **Frases (opción, no son las del original):** el original trae su propia lista en un anexo. Podés armar la tuya con frases como: "Juan es un vago: nunca ayuda a armar la carpa" (hecho: "Juan no ayudó a armar la carpa en los dos últimos campamentos"); "Sofía es una creída"; "Los de la patrulla Halcones son unos tramposos"; "Martín siempre llega tarde porque no le importa nada"; "Esa comida es asquerosa".
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Traduction»
+### Éclaireurs: "Traduction"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1230-traduction>
 

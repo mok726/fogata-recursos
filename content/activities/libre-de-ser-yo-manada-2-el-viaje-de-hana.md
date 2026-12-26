@@ -25,7 +25,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Música y parlante"
-  - "Tres pares de fotos publicitarias «antes y después» del retoque, impresas"
+  - "Tres pares de fotos publicitarias \"antes y después\" del retoque, impresas"
   - "Lapiceras"
   - "Notas adhesivas"
   - "Los diarios"
@@ -69,7 +69,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -129,18 +129,18 @@ La publicidad y otros medios muchas veces nos muestran fotos falsas y nos dicen 
 
 ## Preparación
 - Recordá que traigan el diario con el desafío para casa hecho.
-- Conseguí e imprimí tres pares de fotos publicitarias **antes y después** del retoque (buscá «retoque fotográfico antes y después»). Guardalas apenas termines la actividad.
+- Conseguí e imprimí tres pares de fotos publicitarias **antes y después** del retoque (buscá "retoque fotográfico antes y después"). Guardalas apenas termines la actividad.
 - Música preparada.
 
 ## Desarrollo
 ### Calentamiento (10 min)
 1. Recordá el mensaje de la sesión 1 y contá que hoy van a conocer un lugar donde vemos y escuchamos estándares de belleza todo el tiempo.
-2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta «¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?».
+2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta "¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?".
 3. Con música, todos bailan con su diario. Cuando frenás, cada uno busca una pareja y le cuenta una de las cosas que lo hacen especial, de su desafío para casa. Repitan con parejas nuevas.
 
 ### Actividad 1: El viaje de Hana (20 min)
 1. En ronda, leé la historia. Cada vez que Hana ve o escucha un estándar de belleza, el grupo salta o aplaude:
-   > Al terminar la escuela, la mamá de Hana la espera en la parada del colectivo. Hana mira un cartel gigante de una muñeca nueva: muy flaca, alta y rubia, como todas las que vio desde chiquita. «Nunca tuve una muñeca que se pareciera a mí», piensa. En el colectivo se sienta detrás de una chica que juega con el celular: pasa un montón de tiempo probando filtros y moviendo la cámara con distintas luces para lograr el aspecto «perfecto», y le recuerda a una cantante famosa. Cuando llega a casa, se tira en el sillón y prende la tele. Aparece la publicidad de un videojuego lleno de hombres altos y musculosos que corren y gritan. Suspira y cambia de canal hasta encontrar su dibujito favorito, que siempre la hace reír.
+   > Al terminar la escuela, la mamá de Hana la espera en la parada del colectivo. Hana mira un cartel gigante de una muñeca nueva: muy flaca, alta y rubia, como todas las que vio desde chiquita. "Nunca tuve una muñeca que se pareciera a mí", piensa. En el colectivo se sienta detrás de una chica que juega con el celular: pasa un montón de tiempo probando filtros y moviendo la cámara con distintas luces para lograr el aspecto "perfecto", y le recuerda a una cantante famosa. Cuando llega a casa, se tira en el sillón y prende la tele. Aparece la publicidad de un videojuego lleno de hombres altos y musculosos que corren y gritan. Suspira y cambia de canal hasta encontrar su dibujito favorito, que siempre la hace reír.
 2. Preguntá: ¿dónde vio Hana estándares de belleza? ¿Dónde más los vemos o escuchamos?
 3. Explicá que todos son **medios de comunicación**: formas de compartir información (noticias, fotos, libros, publicidades, películas, redes sociales). ¡Remarcá cuántos tipos de medios distintos difunden estos estándares imposibles!
 4. Como Aliados, tienen que ayudar a Hana a descubrir los trucos de **edición** de los medios (hacer cambios en una imagen, sacando o agregando partes).
@@ -165,16 +165,16 @@ La publicidad y otros medios muchas veces nos muestran fotos falsas y nos dicen 
 **Desafío para casa: Sos una estrella.** Elegir a una persona importante para cada uno y escribir en una estrella de cinco puntas cinco mensajes, uno por punta, que le digan por qué es increíble.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
-- Si alguien dice «me gusta más la foto retocada», preguntá si de verdad cree que esa persona se ve mejor así, y recordá lo dañinos que son los estándares de belleza.
+- Si alguien dice "me gusta más la foto retocada", preguntá si de verdad cree que esa persona se ve mejor así, y recordá lo dañinos que son los estándares de belleza.
 - Ayudá a que entiendan el 8 de cada 10: por ejemplo, señalando esa misma proporción del grupo. Remarcá lo injustos que son los estándares y que ser Aliados es trabajar juntos para enfrentarlos.
-- Ideas de mensajes para Hana: «La selfie de esa persona no es real: ¡nadie se ve así!», «La gente pasa mucho tiempo posando y después retoca la foto», «Cuidado con los trucos y las fotos falsas de la tele: ¡sos genial como sos!».
+- Ideas de mensajes para Hana: "La selfie de esa persona no es real: ¡nadie se ve así!", "La gente pasa mucho tiempo posando y después retoca la foto", "Cuidado con los trucos y las fotos falsas de la tele: ¡sos genial como sos!".
 - Opcional, si sobra tiempo: mostrá un video corto sobre cómo se retoca una foto publicitaria y preguntá qué sintieron al ver los trucos.
 - La investigación muestra que mirar imágenes idealizadas de modelos, famosos y gente de la tele o las redes baja la confianza en la propia apariencia: guardá las fotos apenas termines.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), «Sesión 2: El Viaje de Hana / Desafiar los Trucos de los Medios de Comunicación».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), "Sesión 2: El Viaje de Hana / Desafiar los Trucos de los Medios de Comunicación".

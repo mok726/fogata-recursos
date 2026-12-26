@@ -11,11 +11,11 @@ summary: "Marcar en el mapa un recorrido dictado con rumbos y distancias."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -64,20 +64,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -133,7 +133,7 @@ rama_rovers:
 # Itinerario de Ángulos
 
 ## Resumen
-Es como tirar rumbos con la brújula, pero sobre el mapa y sin moverse de la mesa. El dirigente da un punto de partida y después una serie de tramos: «rumbo 40 grados, 200 metros», «rumbo 90, 150 metros». Con el transportador y la regla, cada jugador va pinchando un alfiler al final de cada tramo. Si todo salió bien, el último alfiler cae justo en la meta.
+Es como tirar rumbos con la brújula, pero sobre el mapa y sin moverse de la mesa. El dirigente da un punto de partida y después una serie de tramos: "rumbo 40 grados, 200 metros", "rumbo 90, 150 metros". Con el transportador y la regla, cada jugador va pinchando un alfiler al final de cada tramo. Si todo salió bien, el último alfiler cae justo en la meta.
 
 ## Preparación
 1. Pegá cada mapa sobre un cartón, así se pueden clavar alfileres.
@@ -146,14 +146,14 @@ Es como tirar rumbos con la brújula, pero sobre el mapa y sin moverse de la mes
 3. Escuchá el primer tramo: un rumbo en grados y una distancia.
 4. Apoyá el centro del transportador en el alfiler, con el 0 hacia el norte del mapa (casi siempre, el borde de arriba de la hoja), y buscá el ángulo. El rumbo se cuenta siempre desde el norte y en el sentido de las agujas del reloj: 90 es el este, 180 el sur y 270 el oeste. Lo más cómodo es un transportador de vuelta entera, de 0 a 360 grados. Si tenés uno común de media vuelta (de 0 a 180), para los rumbos de más de 180 grados dalo vuelta con el 0 hacia el sur, restale 180 al rumbo y medí ese ángulo desde el sur, siguiendo también el sentido de las agujas del reloj. Por ejemplo, para el rumbo 250 medís 70 grados desde el sur, hacia el oeste.
 5. Con la regla y la escala del mapa, medí la distancia en esa dirección y clavá otro alfiler.
-6. Repetí con cada tramo. Cuando el dirigente dice «¡Meta!», se destapan los mapas.
+6. Repetí con cada tramo. Cuando el dirigente dice "¡Meta!", se destapan los mapas.
 7. Se compara dónde quedó el último alfiler de cada uno. Cada tramo mal marcado es un punto en contra.
 
 ### Variante: Persecución (más fácil)
-En lugar de dar todos los tramos en grados, el dirigente mezcla rumbos con pistas del mapa: «hasta el puente», «seguí el arroyo hasta la curva», «subí hasta la cota 128».
+En lugar de dar todos los tramos en grados, el dirigente mezcla rumbos con pistas del mapa: "hasta el puente", "seguí el arroyo hasta la curva", "subí hasta la cota 128".
 
 ### Variante: Con errores a propósito
-El dirigente mete, sin avisar, un tramo imposible (por ejemplo, uno que cruza un lago sin puente). El primero que grita «¡Error!» y explica por qué, se lleva dos puntos a favor.
+El dirigente mete, sin avisar, un tramo imposible (por ejemplo, uno que cruza un lago sin puente). El primero que grita "¡Error!" y explica por qué, se lleva dos puntos a favor.
 
 ## Cierre
 - ¿En qué parte es más fácil equivocarse: el ángulo o la distancia?
@@ -164,4 +164,4 @@ El dirigente mete, sin avisar, un tramo imposible (por ejemplo, uno que cruza un
 - Conviene haber practicado antes con el transportador y la escala. Si es la primera vez, usen rumbos redondos (N, E, S, O) y distancias en cuadras.
 
 ---
-**Fuente:** inspirada en el juego «Itinerario de Ángulos» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Itinerario de Ángulos" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

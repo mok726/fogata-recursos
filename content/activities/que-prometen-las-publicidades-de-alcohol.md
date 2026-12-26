@@ -57,10 +57,10 @@ tags:
 - "pensamiento-critico"
 link:
 - url: "https://www.educ.ar/recursos/157307/toma-la-voz"
-  caption: "«Tomá la voz» en educ.ar (ficha del recurso y licencia)"
+  caption: "\"Tomá la voz\" en educ.ar (ficha del recurso y licencia)"
   icon: "link"
 - url: "https://www.educ.ar/recursos/adjuntos/descarga/48385/toma-la-voz?disposition=inline"
-  caption: "«Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo» (PDF, 2021)"
+  caption: "\"Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo\" (PDF, 2021)"
   icon: "pdf"
 files: []
 references:
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA (Ministerio de Educación de la Nación, educ.ar)"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Tomá la voz» (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
+  note: "Actividad tomada de \"Tomá la voz\" (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Ministerio de Educación de la Nación"
@@ -170,7 +170,7 @@ El consumo de alcohol entre adolescentes es muy extendido y está muy naturaliza
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, «Tomá la voz», 2021, Capítulo 3. Propuestas de enseñanza):**
+**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, "Tomá la voz", 2021, Capítulo 3. Propuestas de enseñanza):**
 
 **Eje 2. ¿Salir a comprar?: consumos problemáticos y vida cotidiana (Nivel Secundario). Actividad 2. Análisis de publicidades sobre bebidas alcohólicas**
 

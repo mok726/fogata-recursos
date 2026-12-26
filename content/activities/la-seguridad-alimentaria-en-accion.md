@@ -181,7 +181,7 @@ Visitá una granja, planta de alimentos, restaurante o tienda para aprender cóm
 ## Cierre
 - ¿Qué medidas de seguridad alimentaria viste?
 - ¿En qué se parece a cómo preparás la comida en casa?
-- ¿Qué compromiso adquieres para mejorar la seguridad alimentaria?
+- ¿Qué compromiso asumís para mejorar la seguridad alimentaria?
 
 ---
 ## Texto original completo de la actividad

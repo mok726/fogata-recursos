@@ -8,7 +8,7 @@ summary: "Salir a ver qué plantas y animales nativos hay alrededor y por qué p
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «A walk in the park»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"A walk in the park\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "A walk in the park"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Un Paseo por el Parque
 
 ## Resumen
-Una caminata alrededor del lugar de reunión para registrar plantas y animales y descubrir cuáles son nativos. Inspirada en **Malaika Vaz**, documentalista india que filmó en una de las pocas reservas del mundo creadas para proteger una especie chica y poco querida: un murciélago. Es una actividad de la etapa «Entender el problema».
+Una caminata alrededor del lugar de reunión para registrar plantas y animales y descubrir cuáles son nativos. Inspirada en **Malaika Vaz**, documentalista india que filmó en una de las pocas reservas del mundo creadas para proteger una especie chica y poco querida: un murciélago. Es una actividad de la etapa "Entender el problema".
 
 ## Objetivos
 - Explorar el ambiente nativo del lugar y entender por qué es importante protegerlo.
@@ -142,20 +142,20 @@ Una caminata alrededor del lugar de reunión para registrar plantas y animales y
 4. ¿Por qué es importante preservar las especies nativas y la fauna silvestre? Hagan una lista.
 
 ## Cierre
-Leé esta cita de Malaika Vaz (adaptala para los más chicos): «El lugar donde filmamos con mi equipo es una de las pocas reservas del mundo creadas para conservar una especie chica y poco querida, como el murciélago de nariz de hoja de Kolar. Algo en lo que me habría gustado profundizar es el efecto dominó que tuvo protegerlos en todo el ecosistema. Cuando se frenó la minería de granito y la reserva pudo recuperarse, volvió a crecer la vegetación, volvieron las aves y, hace poco, se vieron depredadores más grandes, como leopardos. Que un murciélago tan chiquito pueda proteger a tantas otras especies amenazadas es increíble.»
+Leé esta cita de Malaika Vaz (adaptala para los más chicos): "El lugar donde filmamos con mi equipo es una de las pocas reservas del mundo creadas para conservar una especie chica y poco querida, como el murciélago de nariz de hoja de Kolar. Algo en lo que me habría gustado profundizar es el efecto dominó que tuvo protegerlos en todo el ecosistema. Cuando se frenó la minería de granito y la reserva pudo recuperarse, volvió a crecer la vegetación, volvieron las aves y, hace poco, se vieron depredadores más grandes, como leopardos. Que un murciélago tan chiquito pueda proteger a tantas otras especies amenazadas es increíble."
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - En la Argentina, las páginas de Parques Nacionales y de los jardines botánicos provinciales tienen listas de especies nativas; también sirven las guías de aves de la zona.
 
 ## Texto original completo de la actividad
 
-Actividad «A walk in the park» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "A walk in the park" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 A walk in the park Older years In this activity, learners will explore their native environment and why it is important to protect it Mins Preparation & Materials Do some research on the native plants and animals in your region, so you can answer questions. Take a walk in the area around your meeting place. Write down which plants and animals you see or take pictures. Middle years Younger years Why do you think native species are decreasing? Make a mind map! Discuss your findings. Are these plants and animals native? How many different ones did you find? Read this quote by Malaika Vaz (you can adapt it for younger age groups): “The location where my team and I filmed was one of the few conservation reserves in the world created to conserve a small, lesser-loved species like the Kolar leaf-nosed bat. One aspect that I would've loved to dive into more in the program was the ripple effect that protecting these bats has had on the ecosystem. Once granite mining stopped and the reserve had a chance to bounce back from those pressures, vegetation started growing back, the birds came back, and, recently, the forest department has spotted larger predators like leopards coming back into the region. The fact that a tiny bat could be an umbrella species for a host of other beleaguered biodiversity is incredible.” Adapting for online / face-to-face Take the walk before your meeting. Every group member can walk individually. Then discuss online Notes Malaika Vaz comes from India. Founded in 1966, Sangam is your World Centre in India, in the WAGGGS Asia Pacific Region. Events at Sangam are themed around culture, leadership, celebration and wellness. Why is it important to preserve native species and wildlife? Make a list! Paper Pen See Activities One way that Malaika Vaz works on protective species and wildlife is by advocating against wildlife trafficking. Learn about this issue by doing the “Hunt for wildlife trade” activity on page 46. You’ve been exploring the area around your meeting space by going on a walk. Use this to create a map of your area and do the “Community mapping” activity on page 38. Something that can be a real danger to wildlife is plastic pollution. Explore how to upcycle plastic by doing the “Plastic bag mats” activity on page 34. PRACTISE YOUR GENDER EQUALITY MINDSET Select an activity from this section and explore why girls and women are more severely effected by climate change. Gain insight into how women are rising up as the global leaders of environmental change and taking action for the environment. Climate change has an impact on gender equality, creating further disadvantage for girls and women. Middle years
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «A walk in the park». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "A walk in the park". London: WAGGGS.

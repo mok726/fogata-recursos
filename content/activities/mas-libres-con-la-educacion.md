@@ -60,7 +60,7 @@ tags:
   - "scouts-de-espana"
 link:
   - url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
-    caption: "«Scouts por la Paz», manual de la Federación de Escultismo en España (PDF, 2022)"
+    caption: "\"Scouts por la Paz\", manual de la Federación de Escultismo en España (PDF, 2022)"
     icon: "pdf"
   - url: "https://www.unesco.org/gem-report/es"
     caption: "Informe de Seguimiento de la Educación en el Mundo (UNESCO): datos actualizados"
@@ -75,11 +75,11 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Más libres con la educación», del manual «Scouts por la Paz» (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia. La cita de UNICEF Siria que trae el original se reproduce como cita breve."
+  note: "Adaptación de \"Más libres con la educación\", del manual \"Scouts por la Paz\" (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia. La cita de UNICEF Siria que trae el original se reproduce como cita breve."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
   - entity: "Federación de Escultismo en España (FEE)"
-    role: "editora del manual «Scouts por la Paz»"
+    role: "editora del manual \"Scouts por la Paz\""
     year: 2022
   - entity: "ASDE - Scouts de España"
     role: "coautora (el manual lleva su marca)"
@@ -139,7 +139,7 @@ Un gran juego por equipos en el que cada base muestra la situación de chicas y 
 
 ## Preparación
 1. Prepará las cuatro bases con sus materiales y un dirigente en cada una. Hace falta otro dirigente que coordine y mande cada equipo a la base que le toca.
-2. Recortá el mensaje en clave en cuatro partes y prepará una copia de cada parte por equipo. El mensaje es: «En la actualidad más de 58 millones de niños no van a la escuela, la mayoría son niñas». Para cifrarlo, cambiá cada vocal por un símbolo: **A** = triángulo, **E** = círculo, **I** = rombo, **O** = rectángulo, **U** = flecha hacia arriba. Las consonantes quedan igual.
+2. Recortá el mensaje en clave en cuatro partes y prepará una copia de cada parte por equipo. El mensaje es: "En la actualidad más de 58 millones de niños no van a la escuela, la mayoría son niñas". Para cifrarlo, cambiá cada vocal por un símbolo: **A** = triángulo, **E** = círculo, **I** = rombo, **O** = rectángulo, **U** = flecha hacia arriba. Las consonantes quedan igual.
 3. Los dirigentes de cada base tengan a mano canciones o danzas para cubrir las esperas, porque no todos los equipos tardan lo mismo.
 
 ## Desarrollo
@@ -170,14 +170,14 @@ Pakistán tenía una de las mayores poblaciones del mundo sin escolarizar (7,3 m
 - **Adaptación 2: carta en abanico.** Entre todos escriben una carta con razones para convencer a la familia de Saima y Aysha de que sigan estudiando. Cada uno escribe en una hoja una frase que sirva de argumento sobre la importancia de ir a la escuela, la dobla en abanico para taparla y la pasa al siguiente.
 
 ### Base 3. Educación en países en guerra (Siria)
-Más de la mitad de los chicos sin escolarizar del mundo vive en países afectados por conflictos. UNICEF Siria decía: «El sistema educativo en Siria se está tambaleando por el impacto de la violencia (…) Siria se enorgullecía de la calidad de sus escuelas. Ahora está viendo cómo lo logrado durante años retrocede rápidamente». Más de 1.500 escuelas se usaban como refugio para desplazados, y por la inseguridad muchas familias tenían miedo de mandar a sus hijos a la escuela. «Estar en la escuela hace que los niños se sientan seguros y protegidos, y brinda a los padres esperanzas sobre el futuro de sus hijos (…) Por eso, tantos padres señalan la educación como su máxima prioridad».
+Más de la mitad de los chicos sin escolarizar del mundo vive en países afectados por conflictos. UNICEF Siria decía: "El sistema educativo en Siria se está tambaleando por el impacto de la violencia (…) Siria se enorgullecía de la calidad de sus escuelas. Ahora está viendo cómo lo logrado durante años retrocede rápidamente". Más de 1.500 escuelas se usaban como refugio para desplazados, y por la inseguridad muchas familias tenían miedo de mandar a sus hijos a la escuela. "Estar en la escuela hace que los niños se sientan seguros y protegidos, y brinda a los padres esperanzas sobre el futuro de sus hijos (…) Por eso, tantos padres señalan la educación como su máxima prioridad".
 
 Fátima tiene 11 años y vive en Idlib. Su escuela quedó muy dañada por los bombardeos, como otras 2.400 escuelas del país.
 - **Adaptación 1:** cada uno agarra un color y entre todos dibujan en el afiche la escuela a la que les gustaría que fuera Fátima. Decoran los alrededores con pintura de dedos, adornos y otros materiales.
 - **Adaptación 2:** ayudamos a Fátima y a sus compañeros a reconstruir su escuela. Sentados en fila en el piso, se pasan con cuidado, en vasos de plástico, arena y agua para hacer el adobe. Al principio de la fila hay una palangana llena y al final una vacía donde se vuelca el contenido de los vasos. Se repite hasta pasar todo de una palangana a la otra sin que se caiga.
 
 ### Base 4. Educación en una emergencia (terremoto en Nepal)
-En abril de 2015, un terremoto muy fuerte asoló Nepal: más de 7.000 muertos y una gran destrucción de casas y caminos. Muchas zonas quedaron aisladas, también las escuelas. Cuando pasa una catástrofe así, una de las prioridades es devolverle la normalidad a la gente, y eso incluye que los chicos vuelvan a la escuela lo antes posible. Rajiv (su nombre significa «flor de loto azul») tiene 10 años y vive en un pueblo cerca de Katmandú. Su escuela quedó destruida y entre todos tenemos que ayudar a reconstruirla.
+En abril de 2015, un terremoto muy fuerte asoló Nepal: más de 7.000 muertos y una gran destrucción de casas y caminos. Muchas zonas quedaron aisladas, también las escuelas. Cuando pasa una catástrofe así, una de las prioridades es devolverle la normalidad a la gente, y eso incluye que los chicos vuelvan a la escuela lo antes posible. Rajiv (su nombre significa "flor de loto azul") tiene 10 años y vive en un pueblo cerca de Katmandú. Su escuela quedó destruida y entre todos tenemos que ayudar a reconstruirla.
 - **Adaptación 1: carta a carta.** El equipo se pone en ronda con 12 a 15 cartas. Se las pasan de boca en boca, aspirando fuerte para que no se caigan. Cuando dieron la vuelta a la ronda, ponen las cartas en el piso y construyen con ellas un castillo de naipes: así, entre todos, levantan la escuela.
 - **Adaptación 2:** igual que la anterior, pero el castillo se construye de forma cooperativa: cada carta tiene que colocarla al menos entre dos. Mientras la ponen, dicen en voz alta un valor, una característica o una forma de enseñar que va a tener la escuela que están construyendo.
 
@@ -201,7 +201,7 @@ El gran juego termina cuando todos los equipos pasaron por todas las bases y tie
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, «Scouts por la Paz», 2022, actividad para Manada):**
+**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, "Scouts por la Paz", 2022, actividad para Manada):**
 
 **ACTIVIDAD: MÁS LIBRES CON LA EDUCACIÓN**
 

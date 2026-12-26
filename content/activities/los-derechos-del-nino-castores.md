@@ -4,12 +4,12 @@ duration: "1 h 45"
 duration_detail: "¿Tenemos derecho? 15 min, juego de tablero 1 h 15, cierre 15 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/los-derechos-del-nino-castores/"
-description: "Un juego de ubicarse en «tenemos derecho» o «no tenemos derecho», una charla sobre qué necesitamos para vivir felices y un juego de tablero con treinta desafíos de reflexión, creatividad y deporte, cada uno ligado a un artículo de la Convención sobre los Derechos del Niño."
+description: "Un juego de ubicarse en \"tenemos derecho\" o \"no tenemos derecho\", una charla sobre qué necesitamos para vivir felices y un juego de tablero con treinta desafíos de reflexión, creatividad y deporte, cada uno ligado a un artículo de la Convención sobre los Derechos del Niño."
 summary: "Descubrir los derechos del niño con un juego de tablero lleno de desafíos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les droits de l'enfant» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les droits de l'enfant\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -26,7 +26,7 @@ materials:
   - "Un afiche grande y marcadores"
   - "El tablero (A3), un dado de seis caras y una ficha de juego por equipo"
   - "Las tarjetas de desafíos (reflexión, creatividad y deporte)"
-  - "Fichitas «Derechos del niño» para pegar y una ficha «Derechos del niño» por equipo"
+  - "Fichitas \"Derechos del niño\" para pegar y una ficha \"Derechos del niño\" por equipo"
   - "La Convención sobre los Derechos del Niño en versión para chicos (una por equipo)"
   - "Una birome y una plasticola por equipo"
   - "Globos (uno por equipo), hilo y hojas"
@@ -63,7 +63,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/971-droits_enfant_baladins_fiche_12"
-    caption: "Ficha original: «Les droits de l'enfant» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les droits de l'enfant\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -87,7 +87,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original remite a materiales de UNICEF Bélgica, Amnistía Internacional Bélgica y al Delegado General de los Derechos del Niño (Bélgica); se enlazan, no se reproducen. Las canciones de Kids United se nombran como sugerencia y no se reproducen."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original remite a materiales de UNICEF Bélgica, Amnistía Internacional Bélgica y al Delegado General de los Derechos del Niño (Bélgica); se enlazan, no se reproducen. Las canciones de Kids United se nombran como sugerencia y no se reproducen."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -137,7 +137,7 @@ rama_rovers:
 # Los Derechos del Niño: el Juego de la Colonia
 
 ## Resumen
-Los castores descubren qué son los derechos del niño: primero se ubican en «tenemos derecho» o «no tenemos derecho» frente a situaciones de todos los días, después charlan qué necesitan para vivir felices y, por último, juegan en equipos un juego de tablero con treinta desafíos, cada uno ligado a un artículo de la Convención. Es la ficha 12 de Sens'Action, de Les Scouts (Bélgica), para Baladins (Castores). Adaptalo como necesites.
+Los castores descubren qué son los derechos del niño: primero se ubican en "tenemos derecho" o "no tenemos derecho" frente a situaciones de todos los días, después charlan qué necesitan para vivir felices y, por último, juegan en equipos un juego de tablero con treinta desafíos, cada uno ligado a un artículo de la Convención. Es la ficha 12 de Sens'Action, de Les Scouts (Bélgica), para Baladins (Castores). Adaptalo como necesites.
 
 ## Objetivos
 - Conocer los derechos del niño.
@@ -146,7 +146,7 @@ Los castores descubren qué son los derechos del niño: primero se ubican en «t
 ## Desarrollo
 
 ### 1. ¿Tenemos derecho? (15 min)
-Antes de empezar, marcá dos zonas: «Tenemos derecho a hacerlo» y «No tenemos derecho a hacerlo». Leé estas situaciones y pediles que se ubiquen en la zona que les parece:
+Antes de empezar, marcá dos zonas: "Tenemos derecho a hacerlo" y "No tenemos derecho a hacerlo". Leé estas situaciones y pediles que se ubiquen en la zona que les parece:
 - Ir a la escuela.
 - Pelearse y pegarle a otro chico.
 - Tener amigos.
@@ -154,7 +154,7 @@ Antes de empezar, marcá dos zonas: «Tenemos derecho a hacerlo» y «No tenemos
 - Hacer actividades fuera de la escuela, como un deporte o dibujo.
 - Robar caramelos en un negocio.
 
-Según dónde se ubicaron, charlen un poco. Después preguntá: «Vos, como chico, ¿qué derechos tenés? ¿Qué necesitás para vivir? ¿Qué te hace falta para vivir y ser feliz?». Los chicos cuentan sus ideas libremente (podés anotarlas en el afiche).
+Según dónde se ubicaron, charlen un poco. Después preguntá: "Vos, como chico, ¿qué derechos tenés? ¿Qué necesitás para vivir? ¿Qué te hace falta para vivir y ser feliz?". Los chicos cuentan sus ideas libremente (podés anotarlas en el afiche).
 
 Por último, preguntá si creen que todos los chicos del mundo tienen los mismos derechos, y explicá:
 - Los derechos del niño son de todos los chicos del mundo, vivan en el país que vivan.
@@ -162,9 +162,9 @@ Por último, preguntá si creen que todos los chicos del mundo tienen los mismos
 - Los derechos de los chicos no son iguales a los de los adultos, porque los chicos necesitan que los cuiden.
 
 ### 2. Juego de tablero: a la conquista de los derechos (1 h 15)
-**Antes de empezar:** imprimí el tablero en A3 (o dibujalo en un afiche: un camino de casillas desde la salida, «Castores», hasta la llegada, un sol que representa el campamento), las tarjetas de desafíos, una ficha «Derechos del niño» por equipo (una tabla con dos columnas: número de desafío y derecho conquistado) y muchas fichitas «Derechos del niño» para pegar. Prepará también el material de cada desafío en cantidad suficiente para que ningún equipo espere (por ejemplo, un globo por equipo). Si no podés imprimir las tarjetas, alcanza con la lista de desafíos de abajo.
+**Antes de empezar:** imprimí el tablero en A3 (o dibujalo en un afiche: un camino de casillas desde la salida, "Castores", hasta la llegada, un sol que representa el campamento), las tarjetas de desafíos, una ficha "Derechos del niño" por equipo (una tabla con dos columnas: número de desafío y derecho conquistado) y muchas fichitas "Derechos del niño" para pegar. Prepará también el material de cada desafío en cantidad suficiente para que ningún equipo espere (por ejemplo, un globo por equipo). Si no podés imprimir las tarjetas, alcanza con la lista de desafíos de abajo.
 
-**Equipos:** la Colonia se divide en equipos de 4 o 5, idealmente de 5 o 6. Cada equipo elige un país e inventa un lema. Recibe la Convención sobre los Derechos del Niño en versión para chicos, su ficha «Derechos del niño», una birome y una plasticola. Si quieren, cada equipo arma su propia ficha de juego. Repasá las reglas con todos y asegurate de que se entendieron.
+**Equipos:** la Colonia se divide en equipos de 4 o 5, idealmente de 5 o 6. Cada equipo elige un país e inventa un lema. Recibe la Convención sobre los Derechos del Niño en versión para chicos, su ficha "Derechos del niño", una birome y una plasticola. Si quieren, cada equipo arma su propia ficha de juego. Repasá las reglas con todos y asegurate de que se entendieron.
 
 **Dirigentes:** tres dirigentes se ubican en tres postas, una por color de desafío: amarillo (reflexión), naranja o rojo (creatividad) y verde (deporte). Un cuarto dirigente maneja el tablero.
 
@@ -174,26 +174,26 @@ Por último, preguntá si creen que todos los chicos del mundo tienen los mismos
   - **Dado:** vuelve a tirar.
   - **Nube:** retrocede dos casillas.
   - **Rayo:** pierde el turno y espera a que otro equipo tire para volver a jugar.
-  - **Estrella de color:** va a la posta de ese color y hace un desafío. Si lo logra, recibe una fichita «Derechos del niño» para pegar en su ficha, anotando el número del desafío y el derecho. Logrado o no, vuelve al tablero a tirar.
+  - **Estrella de color:** va a la posta de ese color y hace un desafío. Si lo logra, recibe una fichita "Derechos del niño" para pegar en su ficha, anotando el número del desafío y el derecho. Logrado o no, vuelve al tablero a tirar.
 - El juego termina cuando un equipo llega al sol. Gana el primero que llega al campamento con la ficha más llena.
 
 Cada tarjeta de desafío dice qué artículo de la Convención trabaja: explicalo para unir el juego con la Convención.
 
 **Desafíos de reflexión (amarillo)**
-1. Adivinanza: «Estoy en la Colonia. Todavía no soy muy grande, pero algún día lo voy a ser. Los adultos me cuidan». Respuesta: un niño o una niña. *Artículo 1: niño es toda persona de 0 a 18 años.*
-2. Adivinar la palabra «escuela» con un jeroglífico que armes vos (dibujos que, juntos, suenan como la palabra). *Artículo 28: todos los chicos tienen derecho a ir a la escuela.*
+1. Adivinanza: "Estoy en la Colonia. Todavía no soy muy grande, pero algún día lo voy a ser. Los adultos me cuidan". Respuesta: un niño o una niña. *Artículo 1: niño es toda persona de 0 a 18 años.*
+2. Adivinar la palabra "escuela" con un jeroglífico que armes vos (dibujos que, juntos, suenan como la palabra). *Artículo 28: todos los chicos tienen derecho a ir a la escuela.*
 3. Decir cinco acciones para reducir la basura en el mundo; que cada uno diga una idea. *Artículo 13: derecho a expresar libremente sus ideas, respetando a los demás.*
-4. Encontrar un globo escondido cerca y reventarlo: adentro hay un dibujo de la Tierra con chicos encima, que dibujaste antes. Tratá de que adivinen la palabra «universal» y explicales que los derechos del niño son universales: valen para todos, siempre y en todas partes.
-5. ¿En qué piensan primero cuando escuchan la palabra «refugiado» (alguien que se va de su país porque corre peligro)? Charlen un ratito: ¿tienen los refugiados los mismos derechos que ellos, aunque no hayan nacido acá? *Artículo 22: los chicos refugiados tienen los mismos derechos que los demás chicos del país al que llegan.*
-6. Dar cinco razones para hablar de los derechos del niño en los scouts o en otro lado, y terminar con: «¿Por qué es importante hablar de esto?». *Artículo 42: los chicos tienen derecho a conocer la Convención y sus derechos.*
-7. Adivinanza: «Soy la fecha en que se escribieron los derechos de los chicos en un texto llamado Convención sobre los Derechos del Niño. El día es el resultado de 4 × 5. El mes es el penúltimo del año». Respuesta: el 20 de noviembre.
+4. Encontrar un globo escondido cerca y reventarlo: adentro hay un dibujo de la Tierra con chicos encima, que dibujaste antes. Tratá de que adivinen la palabra "universal" y explicales que los derechos del niño son universales: valen para todos, siempre y en todas partes.
+5. ¿En qué piensan primero cuando escuchan la palabra "refugiado" (alguien que se va de su país porque corre peligro)? Charlen un ratito: ¿tienen los refugiados los mismos derechos que ellos, aunque no hayan nacido acá? *Artículo 22: los chicos refugiados tienen los mismos derechos que los demás chicos del país al que llegan.*
+6. Dar cinco razones para hablar de los derechos del niño en los scouts o en otro lado, y terminar con: "¿Por qué es importante hablar de esto?". *Artículo 42: los chicos tienen derecho a conocer la Convención y sus derechos.*
+7. Adivinanza: "Soy la fecha en que se escribieron los derechos de los chicos en un texto llamado Convención sobre los Derechos del Niño. El día es el resultado de 4 × 5. El mes es el penúltimo del año". Respuesta: el 20 de noviembre.
 8. Agregar un derecho del niño a su lema y gritarlo bien fuerte. Pueden ayudarse con la Convención en versión para chicos.
 9. Decir diez cosas que se pueden poner en el pan; que cada uno diga una. *Artículo 24: derecho a una alimentación sana.*
-10. Nombrar objetos que empiecen con cada letra de la palabra «derecho».
+10. Nombrar objetos que empiecen con cada letra de la palabra "derecho".
 
 **Desafíos de creatividad (naranja o rojo)**
 11. Dibujar un animal o un objeto con los ojos vendados, para ponerse en el lugar de alguien que no ve. ¿Qué sintieron? *Artículo 2: todos los chicos del mundo tienen los mismos derechos, sin importar su origen, su discapacidad o dónde viven.*
-12. Actuar con mímica esta escena: «Están corriendo en el bosque y, de golpe, un castor se tropieza con una raíz, se cae y no puede mover el brazo. Llega un dirigente a ver qué pasa mientras esperan al médico, que llega enseguida». *Artículo 24: derecho a la mejor atención de la salud posible.*
+12. Actuar con mímica esta escena: "Están corriendo en el bosque y, de golpe, un castor se tropieza con una raíz, se cae y no puede mover el brazo. Llega un dirigente a ver qué pasa mientras esperan al médico, que llega enseguida". *Artículo 24: derecho a la mejor atención de la salud posible.*
 13. En cinco minutos, representarse en una hoja: pueden escribir su nombre, dibujar la bandera de su país o dibujarse. Ofreceles el material que tengas para decorar. *Artículo 8: derecho a una identidad (un nombre, una nacionalidad).*
 14. Escribir su nombre en mayúsculas de la forma más original posible y mostrarlo. *Artículo 7: derecho a un nombre desde que nacen, y a una nacionalidad.*
 15. En cinco minutos, inventar el pronóstico del tiempo del día (pueden actuar el tiempo que hace) y presentárselo al dirigente. *Artículo 17: derecho a acceder a la información.*
@@ -209,7 +209,7 @@ Cada tarjeta de desafío dice qué artículo de la Convención trabaja: explical
 23. Una pirámide humana en equipo que aguante al menos 10 segundos. *Artículo 15: derecho a pertenecer a un grupo y a reunirse con otros chicos.*
 24. Robar pañuelos: cada uno se pone el pañuelo en la espalda y, con una sola mano, trata de sacarles el pañuelo a los demás. Gana el último que conserva el suyo. *Artículo 6: todo niño tiene derecho a vivir.*
 25. Un recorrido corto siguiendo un hilo con los ojos vendados (el hilo de Ariadna); los demás lo ayudan. *Artículo 23: los chicos con discapacidad tienen derecho a la mejor vida posible y a participar de las actividades.*
-26. El equipo está «preso» en un espacio marcado con pañuelos; solo uno logró escapar. Para liberarlos tiene que tocar al menos a dos compañeros con una pelota de goma espuma, y el dirigente trata de interceptarla. *Artículo 37: a los chicos solo se los puede privar de la libertad como último recurso, por poco tiempo y nunca junto con adultos.*
+26. El equipo está "preso" en un espacio marcado con pañuelos; solo uno logró escapar. Para liberarlos tiene que tocar al menos a dos compañeros con una pelota de goma espuma, y el dirigente trata de interceptarla. *Artículo 37: a los chicos solo se los puede privar de la libertad como último recurso, por poco tiempo y nunca junto con adultos.*
 27. Carrera de a dos con los pies atados con el pañuelo, de una línea de salida a una de llegada (si alguien queda solo, corre con el dirigente). Gana la primera pareja que llega sin separarse. *Artículo 9: los chicos no deben ser separados de su familia, salvo que no los traten bien.*
 28. Repartirse objetos: dales uno menos que la cantidad de chicos del equipo y dejá que lo resuelvan a su manera. *Artículo 2: todos los chicos son iguales y tienen los mismos derechos.*
 29. Inventar una publicidad deportiva sobre un derecho que descubrieron en el juego.
@@ -228,16 +228,16 @@ Con tizas en el patio o con un afiche grande en el local, y música de fondo, ca
 ## Notas para el educador
 - **Derechos y deberes:** insistí en que tener derechos no significa poder hacer todo lo que uno quiere cuando quiere: también hay deberes para cumplir, en los scouts, en la escuela y en casa.
 - **Para ir más lejos:** en el campamento, la Colonia puede armar su carta de convivencia incluyendo los derechos del niño.
-- **Adaptaciones:** en el original, la adivinanza 7 dice que noviembre es «en otoño»: acá se sacó esa pista porque en el hemisferio sur es primavera. El jeroglífico del desafío 2 era un dibujo para «école»: armá uno para «escuela». En el desafío 10, el original usa la palabra «droit» (cinco letras); si «derecho» les resulta largo, que nombren menos objetos.
-- **Canciones:** el original propone tres canciones en francés de Kids United («On écrit sur les murs», «L’oiseau et l’enfant» y «Qui a le droit»). Usá canciones en español sobre los derechos de los chicos o sobre la convivencia que conozcan.
+- **Adaptaciones:** en el original, la adivinanza 7 dice que noviembre es "en otoño": acá se sacó esa pista porque en el hemisferio sur es primavera. El jeroglífico del desafío 2 era un dibujo para "école": armá uno para "escuela". En el desafío 10, el original usa la palabra "droit" (cinco letras); si "derecho" les resulta largo, que nombren menos objetos.
+- **Canciones:** el original propone tres canciones en francés de Kids United ("On écrit sur les murs", "L’oiseau et l’enfant" y "Qui a le droit"). Usá canciones en español sobre los derechos de los chicos o sobre la convivencia que conozcan.
 - **Para saber más:** el original remite a UNICEF Bélgica, Amnistía Internacional Bélgica y al Delegado General de los Derechos del Niño. En tu país, buscá el equivalente: en Argentina, por ejemplo, UNICEF Argentina y la Defensoría de los Derechos de Niñas, Niños y Adolescentes.
-- **Anexos:** el tablero, las tarjetas de desafíos, la ficha «Derechos del niño» y la Convención simplificada están como adjuntos en la ficha original (ver enlaces). Los desafíos están traducidos arriba; los dibujos del tablero no se reproducen.
+- **Anexos:** el tablero, las tarjetas de desafíos, la ficha "Derechos del niño" y la Convención simplificada están como adjuntos en la ficha original (ver enlaces). Los desafíos están traducidos arriba; los dibujos del tablero no se reproducen.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Les droits de l'enfant»
+### Baladins: "Les droits de l'enfant"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/971-droits_enfant_baladins_fiche_12>
 
@@ -289,7 +289,7 @@ Activités pour sensibiliser les baladins aux droits de l’enfant
 
 1h15
 
-Voici une proposition d’activité pour faire découvrir les droits de l’enfant aux baladins. Tu es bien entendu libre de l’adapter en fonction de tes besoins et de tes réalités. Les animateurs demandent aux baladins de former des groupes de 4 ou 5 personnes. Chaque groupe choisit un pays et invente une devise. Une fois les équipes constituées, les animateurs parcourent les règles du jeu avec les baladins. Ils s’assurent de la bonne compréhension du jeu. Une fois les règles comprises, les différents groupes se placent au début du plateau, sur la case « Baladins ». Chaque équipe reçoit un exemplaire de la Convention internationale des droits de l’enfant simplifiée avant de démarrer le jeu, une fiche « droits de l’enfant » et un bic.
+Voici une proposition d’activité pour faire découvrir les droits de l’enfant aux baladins. Tu es bien entendu libre de l’adapter en fonction de tes besoins et de tes réalités. Les animateurs demandent aux baladins de former des groupes de 4 ou 5 personnes. Chaque groupe choisit un pays et invente une devise. Une fois les équipes constituées, les animateurs parcourent les règles du jeu avec les baladins. Ils s’assurent de la bonne compréhension du jeu. Une fois les règles comprises, les différents groupes se placent au début du plateau, sur la case "Baladins". Chaque équipe reçoit un exemplaire de la Convention internationale des droits de l’enfant simplifiée avant de démarrer le jeu, une fiche "droits de l’enfant" et un bic.
 
 Note pour les animateurs et animatrices
 
@@ -301,13 +301,13 @@ Matériel
 
 - Une grande affiche
 - De quoi écrire (marqueurs, crayons, bics…)
-- L’annexe 1 : « Baladins – Droits de l’enfant » Tu y trouveras :
+- L’annexe 1 : "Baladins – Droits de l’enfant" Tu y trouveras :
 - Les règles du jeu ;
 - La fiche des droits de l’enfant (1/groupe) ;
 - Le plateau de jeu (à imprimer en A3) ;
 - L’ensemble des cartes-défis ;
-- des jetons « droits de l’enfant ».
-- L’annexe 2 « Baladins – Convention internationale des droits de l’enfant » (1/ groupe)
+- des jetons "droits de l’enfant".
+- L’annexe 2 "Baladins – Convention internationale des droits de l’enfant" (1/ groupe)
 - Des ballons de baudruche en suffisance (un par groupe)
 - De la ficelle
 - Des feuilles de papier en suffisance
@@ -331,9 +331,9 @@ Pour clôturer ce moment, prévois des craies si tu as une cour à ta dispositio
 Matériel (voir le matériel général pour les QR codes des chansons)
 
 - Des grosses craies ou une grande affiche et des gros marqueurs
-- La chanson de Kids United « On écrit sur les murs » (We Are Kids United, 2015)
-- La chanson de Kids United « L’oiseau et l’enfant » (We Are Kids United, 2016)
-- La chanson de Kids United « Qui A Le Droit » (We Are Kids United, 2016)
+- La chanson de Kids United "On écrit sur les murs" (We Are Kids United, 2015)
+- La chanson de Kids United "L’oiseau et l’enfant" (We Are Kids United, 2016)
+- La chanson de Kids United "Qui A Le Droit" (We Are Kids United, 2016)
 
 Infos pour l’animateur ou l’animatrice Si tu souhaites en savoir davantage sur les droits de l’enfant ou les droits humains, voici une série de liens qui peuvent t’aider :
 
@@ -350,11 +350,11 @@ Pour aller plus loin… Lors du camp, la ribambelle pourrait élaborer une séri
 Matériel
 
 - De quoi écrire (marqueurs, crayons, bics…)
-- L’annexe 1 « Baladins – Droits de l’enfant »
-- L’annexe 2 « Baladins – Convention internationale des droits de l’enfant »
-- Les cartes « Défis de réflexion »
-- Les cartes « Défis créatifs »
-- Les cartes « Défis sportifs »
+- L’annexe 1 "Baladins – Droits de l’enfant"
+- L’annexe 2 "Baladins – Convention internationale des droits de l’enfant"
+- Les cartes "Défis de réflexion"
+- Les cartes "Défis créatifs"
+- Les cartes "Défis sportifs"
 - Des ballons de baudruche en suffisance (un par groupe)
 - De la ficelle
 - Des feuilles de papier en suffisance
@@ -363,15 +363,15 @@ Matériel
 - Une balle en mousse
 - 1 dé à six faces
 - 1 pion par équipe
-- Des jetons « droit de l’enfant » en suffisance
+- Des jetons "droit de l’enfant" en suffisance
 - Un plateau de jeu À imprimer en A3
-- Une fiche « droits de l’enfant » par équipe
+- Une fiche "droits de l’enfant" par équipe
 - Un bic par équipe
 - Un tube de colle par équipe
 - De quoi écouter la chanson (smartphone, baffle…)
-- La chanson de Kids United « On écrit sur les murs » (We Are Kids United, 2015)
-- La chanson de Kids United « L’oiseau et l’enfant » (We Are Kids United, 2016)
-- La chanson de Kids United « Qui A Le Droit [» (We Are Kids United, 2016)
+- La chanson de Kids United "On écrit sur les murs" (We Are Kids United, 2015)
+- La chanson de Kids United "L’oiseau et l’enfant" (We Are Kids United, 2016)
+- La chanson de Kids United "Qui A Le Droit [" (We Are Kids United, 2016)
 
 Annexe
 
@@ -382,13 +382,13 @@ Matériel (par groupe) :
 - Un plateau de jeu À imprimer en A3
 - 1 dé
 - 1 pion par équipe
-- Les cartes « Défis de réflexion »
-- Les cartes « Défis créatifs »
-- Les cartes « Défis sportifs »
-- Les jetons « droit de l’enfant »
-- Une fiche « droits de l’enfant » par équipe
+- Les cartes "Défis de réflexion"
+- Les cartes "Défis créatifs"
+- Les cartes "Défis sportifs"
+- Les jetons "droit de l’enfant"
+- Une fiche "droits de l’enfant" par équipe
 - Un bic
-- Un tube de colle But du jeu : la première équipe qui arrive au camp avec la fiche la plus remplie de jetons « droit de l’enfant » remporte la partie.
+- Un tube de colle But du jeu : la première équipe qui arrive au camp avec la fiche la plus remplie de jetons "droit de l’enfant" remporte la partie.
 
 Organisation du groupe : La ribambelle se répartit en équipes, idéalement de 5, 6 baladins. Trois animateurs occupent un poste correspondant à une couleur du plateau :
 
@@ -401,11 +401,11 @@ Un quatrième animateur assure l’organisation du plateau de jeu. Déroulement 
 - Le dé : le groupe lance à nouveau le dé.
 - Le nuage : l’équipe recule de deux cases.
 - L’éclair : le groupe passe son tour et doit attendre qu’une autre équipe lance le dé pour pouvoir rejouer.
-- Les cases étoiles colorées : l’équipe se rend chez l’animateur « Défis de réflexion » (étoile jaune), « Défis créatifs » (étoile rouge) ou « Défis sportifs » (étoile verte) pour réaliser un défi. Si elle réussit son défi, elle reçoit un jeton « droit de l’enfant » à coller sur sa fiche et retourne lancer le dé au plateau de jeu. Si elle échoue au défi, l’équipe retourne lancer le dé au plateau de jeu.
+- Les cases étoiles colorées : l’équipe se rend chez l’animateur "Défis de réflexion" (étoile jaune), "Défis créatifs" (étoile rouge) ou "Défis sportifs" (étoile verte) pour réaliser un défi. Si elle réussit son défi, elle reçoit un jeton "droit de l’enfant" à coller sur sa fiche et retourne lancer le dé au plateau de jeu. Si elle échoue au défi, l’équipe retourne lancer le dé au plateau de jeu.
 
 DROITS HUMAINS
 
-FICHE « DROITS DE L’ENFANT » Numéro du défi
+FICHE "DROITS DE L’ENFANT" Numéro du défi
 
 Droit validé
 
@@ -587,7 +587,7 @@ DÉFI 1
 
 RÉFLEXION
 
-Les scouts doivent trouver la solution à la devinette suivante. « Je suis aux baladins. Je ne suis pas encore très grand, mais je le deviendrai un jour. Les adultes s’occupent de moi. » Réponse : un enfant C’est l’article 1 qui est mis en évidence dans cette activité : un enfant est toute personne âgée de 0 à 18 ans.
+Les scouts doivent trouver la solution à la devinette suivante. "Je suis aux baladins. Je ne suis pas encore très grand, mais je le deviendrai un jour. Les adultes s’occupent de moi." Réponse : un enfant C’est l’article 1 qui est mis en évidence dans cette activité : un enfant est toute personne âgée de 0 à 18 ans.
 
 DÉFI 2
 
@@ -617,7 +617,7 @@ RÉFLEXION
 
 Les scouts doivent citer 5 actions qui permettraient de réduire les déchets dans le monde. Veille à ce que chaque scout exprime une idée. C’est l’article 13 qui est mis en évidence dans cette activité : tous les enfants ont le droit de partager librement leurs idées, dans le respect des uns et des autres.
 
-Les scouts doivent trouver un ballon de baudruche (caché à proximité) et le casser. À l’intérieur du ballon se trouve le dessin de la planète Terre que tu auras dessiné au préalable, avec des enfants dessus. Essaie de leur faire deviner le mot « universel ». Une fois l’activité réalisée, tu peux expliquer aux scouts que tous les droits de l’enfant sont universels. Cela signifie qu’ils s’appliquent à tout le monde, en tout temps et en tout lieu.
+Les scouts doivent trouver un ballon de baudruche (caché à proximité) et le casser. À l’intérieur du ballon se trouve le dessin de la planète Terre que tu auras dessiné au préalable, avec des enfants dessus. Essaie de leur faire deviner le mot "universel". Une fois l’activité réalisée, tu peux expliquer aux scouts que tous les droits de l’enfant sont universels. Cela signifie qu’ils s’appliquent à tout le monde, en tout temps et en tout lieu.
 
 DROITS HUMAINS
 
@@ -627,11 +627,11 @@ DÉFI 5
 
 RÉFLEXION
 
-Demande aux scouts de réfléchir à la première chose à laquelle ils pensent quand ils entendent le mot « réfugié » (quelqu’un qui part de son pays à cause d’un danger). Organise un petit moment de partage ensuite. Demande-leur s’ils pensent que les réfugiés ont les mêmes droits qu’eux, même s’ils ne sont pas nés ici. C’est l’article 22 qui est mis en évidence dans cette activité : les enfants réfugiés sont des enfants qui ont quitté leur pays, car ils n’y étaient plus en sécurité. Ils doivent avoir les mêmes droits que les autres enfants du pays dans lequel ils arrivent.
+Demande aux scouts de réfléchir à la première chose à laquelle ils pensent quand ils entendent le mot "réfugié" (quelqu’un qui part de son pays à cause d’un danger). Organise un petit moment de partage ensuite. Demande-leur s’ils pensent que les réfugiés ont les mêmes droits qu’eux, même s’ils ne sont pas nés ici. C’est l’article 22 qui est mis en évidence dans cette activité : les enfants réfugiés sont des enfants qui ont quitté leur pays, car ils n’y étaient plus en sécurité. Ils doivent avoir les mêmes droits que les autres enfants du pays dans lequel ils arrivent.
 
 DÉFI 6
 
-Demande aux scouts de donner cinq raisons de discuter des droits de l’enfant chez les scouts ou ailleurs. Termine le défi en leur demandant : « Pourquoi est-ce important d’en parler ? ». C’est l’article 42 qui est mis en évidence dans cette activité : les enfants ont le droit de connaitre la Convention internationale des droits de l’enfant et leurs droits.
+Demande aux scouts de donner cinq raisons de discuter des droits de l’enfant chez les scouts ou ailleurs. Termine le défi en leur demandant : "Pourquoi est-ce important d’en parler ?". C’est l’article 42 qui est mis en évidence dans cette activité : les enfants ont le droit de connaitre la Convention internationale des droits de l’enfant et leurs droits.
 
 DROITS HUMAINS
 
@@ -639,7 +639,7 @@ DÉFI 7
 
 RÉFLEXION
 
-Les scouts doivent trouver la réponse à la devinette suivante. « Je suis la date où tous les droits des enfants ont été écrits dans un texte qui s’appelle la Convention internationale des droits de l’enfant. Pour trouver cette date, je te donne plusieurs indices : je suis le résultat de « 4 x 5 ». Et pour trouver le mois, je te donne l’indice suivant : je suis en automne, je suis l’avant-dernier mois. »
+Les scouts doivent trouver la réponse à la devinette suivante. "Je suis la date où tous les droits des enfants ont été écrits dans un texte qui s’appelle la Convention internationale des droits de l’enfant. Pour trouver cette date, je te donne plusieurs indices : je suis le résultat de '4 x 5'. Et pour trouver le mois, je te donne l’indice suivant : je suis en automne, je suis l’avant-dernier mois."
 
 RÉFLEXION
 
@@ -667,7 +667,7 @@ DÉFI 10
 
 RÉFLEXION
 
-Demande aux scouts de citer cinq objets, un pour chaque lettre du mot« droit ». Chaque nom d’objet doit donc commencer par une des lettres du mot.
+Demande aux scouts de citer cinq objets, un pour chaque lettre du mot"droit". Chaque nom d’objet doit donc commencer par une des lettres du mot.
 
 C’est l’article 24 qui est mis en évidence dans cette activité : les enfants ont le droit d’avoir de la nourriture saine.
 
@@ -687,7 +687,7 @@ DÉFI 12
 
 CRÉATIVITÉ
 
-Propose au groupe de mimer la situation suivante. « Vous êtes occupés à courir dans les bois, quand tout à coup, un baladin tombe par terre après avoir trébuché sur une racine d’arbre. Il n’arrive plus à bouger son bras. Un animateur arrive pour voir ce qu’il se passe, en attendant l’arrivée du médecin (qui arrive peu de temps après). » C’est l’article 24 qui est mis en évidence dans cette activité : les enfants ont le droit d’avoir les meilleurs soins de santé possible.
+Propose au groupe de mimer la situation suivante. "Vous êtes occupés à courir dans les bois, quand tout à coup, un baladin tombe par terre après avoir trébuché sur une racine d’arbre. Il n’arrive plus à bouger son bras. Un animateur arrive pour voir ce qu’il se passe, en attendant l’arrivée du médecin (qui arrive peu de temps après)." C’est l’article 24 qui est mis en évidence dans cette activité : les enfants ont le droit d’avoir les meilleurs soins de santé possible.
 
 DROITS HUMAINS
 
@@ -829,7 +829,7 @@ SPORT
 
 Demande aux scouts de faire une publicité sportive qui met en évidence un droit découvert lors de l’activité.
 
-Demande aux scouts de créer une chorégraphie sur le refrain de la chanson « On écrit sur les murs » de Kids United.
+Demande aux scouts de créer une chorégraphie sur le refrain de la chanson "On écrit sur les murs" de Kids United.
 
 DROITS HUMAINS
 

@@ -9,9 +9,9 @@ summary: "Un proyecto de servicio para llevar alegría a chicos internados."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Operación Patch Adams», área Carácter, p. 109. Idea original: Central de Coordinación REME, con propuestas de Mônica A. Pessoa y el Equipo REME Brasil y del Equipo REME México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Operación Patch Adams\", área Carácter, p. 109. Idea original: Central de Coordinación REME, con propuestas de Mônica A. Pessoa y el Equipo REME Brasil y del Equipo REME México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -26,7 +26,7 @@ momento: "día"
 materials:
   - "Narices rojas de payaso"
   - "Títeres, vestuario, juegos, materiales para manualidades"
-  - "La película «Patch Adams» (1998) para motivar"
+  - "La película \"Patch Adams\" (1998) para motivar"
 tools: []
 responsible:
   - "Dirigente de Unidad Scout"
@@ -55,7 +55,7 @@ tags:
   - "proyecto"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -124,7 +124,7 @@ rama_rovers: []
 # Operación Patch Adams
 
 ## Resumen
-Alrededor de 1970, siendo estudiante de medicina, Hunter «Patch» Adams propuso un remedio nuevo y poderoso: la alegría. Cuando a los enfermos se los veía como «enfermedades a curar», habló del poder de una sonrisa y de que el trabajo del médico es también mejorar la calidad de vida de las personas, aunque estén enfermas. Algunos lo trataron de charlatán. Hoy las cosas cambiaron un poco, pero todavía queda mucho por hacer para llevar alegría a quienes están enfermos: esa es la propuesta.
+Alrededor de 1970, siendo estudiante de medicina, Hunter "Patch" Adams propuso un remedio nuevo y poderoso: la alegría. Cuando a los enfermos se los veía como "enfermedades a curar", habló del poder de una sonrisa y de que el trabajo del médico es también mejorar la calidad de vida de las personas, aunque estén enfermas. Algunos lo trataron de charlatán. Hoy las cosas cambiaron un poco, pero todavía queda mucho por hacer para llevar alegría a quienes están enfermos: esa es la propuesta.
 
 ## Objetivos
 - Planificar y llevar adelante un proyecto de servicio.
@@ -134,7 +134,7 @@ Alrededor de 1970, siendo estudiante de medicina, Hunter «Patch» Adams propuso
 - Trabajar en equipo.
 
 ## Desarrollo
-1. **Motivación.** Vean juntos la película «Patch Adams» (1998, dirigida por Tom Shadyac, con Robin Williams), y si consiguen entrevistas o notas, mejor. Después reflexionen sobre la Ley Scout: servir a los demás, compartir con todos, enfrentar la vida con alegría.
+1. **Motivación.** Vean juntos la película "Patch Adams" (1998, dirigida por Tom Shadyac, con Robin Williams), y si consiguen entrevistas o notas, mejor. Después reflexionen sobre la Ley Scout: servir a los demás, compartir con todos, enfrentar la vida con alegría.
 2. **El proyecto,** en los plazos que decida la Unidad:
    - Elegir el lugar o los lugares a visitar.
    - Contactar a las autoridades.
@@ -144,7 +144,7 @@ Alrededor de 1970, siendo estudiante de medicina, Hunter «Patch» Adams propuso
    - Elegir y preparar los números según la edad: payasos, títeres, mimos, juegos, canciones, manualidades.
    - Conseguir o hacer los materiales, armar un presupuesto y repartir tareas.
 3. **Mejor un proyecto de mediana o larga duración:** una sola visita despierta en los chicos ilusiones que después se frustran.
-4. **Las visitas.** El símbolo es la nariz roja, que llevan todos: chicos de la Unidad, adultos (scouts y del lugar) y, por supuesto, los chicos visitados. «Sonreír es contagioso».
+4. **Las visitas.** El símbolo es la nariz roja, que llevan todos: chicos de la Unidad, adultos (scouts y del lugar) y, por supuesto, los chicos visitados. "Sonreír es contagioso".
 
 ## Cierre
 A medida que avanza el proyecto, y al terminar, todos se reúnen a evaluar. El Equipo de Unidad registra el impacto en cada chico para su progresión personal.
@@ -155,11 +155,11 @@ A medida que avanza el proyecto, y al terminar, todos se reúnen a evaluar. El E
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Operación Patch Adams». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Operación Patch Adams". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Operación Patch Adams» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Operación Patch Adams" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **OPERACIÓN PATCH ADAMS**
 

@@ -185,7 +185,7 @@ Organizá un evento ruidoso (concierto, teatro, musical) para llamar la atenció
 ## Cierre
 - ¿Cómo reaccionó la gente a tu evento?
 - ¿Qué mensaje creés que recibieron?
-- ¿Qué compromiso adquieres para seguir alzando tu voz?
+- ¿Qué compromiso asumís para seguir alzando tu voz?
 
 ---
 ## Texto original completo de la actividad

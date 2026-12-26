@@ -4,7 +4,7 @@ title: "Azúcar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/azucar/"
-description: "Un partido con una pelota en el que hay un jugador «azúcar» al que todos ayudan a participar. Después, cada equipo es un país y las reglas cambian para que uno tenga ventajas y el otro no."
+description: "Un partido con una pelota en el que hay un jugador \"azúcar\" al que todos ayudan a participar. Después, cada equipo es un país y las reglas cambian para que uno tenga ventajas y el otro no."
 summary: "Un partido para jugar todos juntos y después sentir la desigualdad entre países."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -18,7 +18,7 @@ original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
 version: "DRAFT"
 estado: oculta
-motivo_estado: "Falta identificar a los autores de «Juegos para la paz» y pedirles permiso"
+motivo_estado: "Falta identificar a los autores de \"Juegos para la paz\" y pedirles permiso"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,9 +83,9 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Juegos para la paz» (www.ctv.es, sitio ya no disponible). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Juegos para la paz\" (www.ctv.es, sitio ya no disponible). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Identificar a los autores de «Juegos para la paz» (www.ctv.es) y pedir permiso."
+  pending: "Identificar a los autores de \"Juegos para la paz\" (www.ctv.es) y pedir permiso."
   status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"

@@ -9,9 +9,9 @@ summary: "Diseñar y llevar adelante un proyecto propio de inclusión migrante, 
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -68,7 +68,7 @@ link:
     caption: "Asociación de Guías y Scouts de Chile"
     icon: "link"
   - url: "https://somospanascolombia.com/"
-    caption: "Proyecto «Somos Panas» (UNICEF Colombia), ejemplo que cita el original"
+    caption: "Proyecto \"Somos Panas\" (UNICEF Colombia), ejemplo que cita el original"
     icon: "link"
   - url: "https://migrapp.sjmchile.org/"
     caption: "MigrApp (Servicio Jesuita a Migrantes, Chile), ejemplo que cita el original"
@@ -200,18 +200,18 @@ En el paso 5, además de celebrar, evalúen: ¿lograron los objetivos?, ¿qué a
 
 ## Notas para el educador
 - El método de proyectos de cinco pasos es el mismo de otras fichas de proyecto; acá está orientado a la inclusión migrante. Para organizar colectas hay fichas más detalladas, como [Colecta de Dinero](/activities/colecta-de-dinero/) y [Colecta Puerta a Puerta](/activities/colecta-puerta-a-puerta/).
-- El original cita como ejemplos el proyecto «Somos Panas» (UNICEF Colombia), MigrApp (red de ayuda a refugiados), la campaña «La humanidad somos todes» (Universidad de Chile), #CiudadesConLosRefugiados (ACNUR) y #DerechosLaboralesParaTodasYTodos (Servicio Jesuita a Migrantes). En la Argentina, la CAREF, el Servicio Jesuita a Migrantes y la oficina de ACNUR en Buenos Aires son buenas puntas para contactar.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Embajadores y Embajadoras VIP», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- El original cita como ejemplos el proyecto "Somos Panas" (UNICEF Colombia), MigrApp (red de ayuda a refugiados), la campaña "La humanidad somos todes" (Universidad de Chile), #CiudadesConLosRefugiados (ACNUR) y #DerechosLaboralesParaTodasYTodos (Servicio Jesuita a Migrantes). En la Argentina, la CAREF, el Servicio Jesuita a Migrantes y la oficina de ACNUR en Buenos Aires son buenas puntas para contactar.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Embajadores y Embajadoras VIP", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "¡Llévalo más lejos y crea tu propio proyecto! (5 pasos, servicios y ejemplos de proyectos)" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¡llévalo más lejos y crea tu propio proyecto!
 Haz llegado a la última fase del programa migrantes, en la cual te convertirás en promotor o promotora del programa, realizando y ejecutando tu propio proyecto con la comunidad incentivando y promoviendo la inclusión migratoria; así como también creando una red de apoyo dentro de tu grupo guía-scout que permita la adhesión de más migrantes al movimiento y también concientizando sobre la importancia de la inclusión multicultural.

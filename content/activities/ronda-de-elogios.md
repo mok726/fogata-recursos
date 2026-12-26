@@ -175,7 +175,7 @@ En ronda, pasando un peluche o una pelota, cada uno le dice un elogio sincero a 
 3. Remarcá que la amabilidad y el reconocimiento construyen buenas relaciones.
 
 ## Notas para el educador
-- **Nota para el educador:** cuidá que nadie reciba un «elogio» en broma o con doble sentido; si pasa, frenalo y pedí uno sincero.
+- **Nota para el educador:** cuidá que nadie reciba un "elogio" en broma o con doble sentido; si pasa, frenalo y pedí uno sincero.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 
 ---

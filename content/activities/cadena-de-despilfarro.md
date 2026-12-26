@@ -233,6 +233,6 @@ RETIRA ___ PIEZAS Eres un restaurante:
 RETIRA ___ PIEZAS Eres el consumidor/a:  
 RETIRA ___ PIEZAS 1
 ---
-**Fuente:** *Cadena de despilfarro*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Cadena de despilfarro*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

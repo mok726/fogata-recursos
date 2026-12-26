@@ -72,9 +72,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Quemaduras. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Quemaduras. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Quemaduras"
-  - title: "Idea de base: «Be an emergency aider: burns» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: burns\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-burns/"
 
 # ========== LICENCIA ==========
@@ -147,7 +147,7 @@ En la cocina del campamento o cerca del fogón, las quemaduras son de los accide
 
 ## Objetivos
 - Saber cómo enfriar y cubrir una quemadura.
-- Desterrar los «remedios caseros» que empeoran las cosas.
+- Desterrar los "remedios caseros" que empeoran las cosas.
 - Reconocer cuándo una quemadura necesita atención médica.
 
 ## Qué hacer

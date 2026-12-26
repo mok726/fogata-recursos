@@ -161,35 +161,35 @@ rama_rovers:
 # Las Cinco Fórmulas Mágicas
 
 ## Resumen
-Cuatro grupos abren cada uno su «caja» en una presentación digital y resuelven un enigma. Al hacerlo aparece un jeroglífico que desaparece a los dos minutos, y las pistas que tiene cada grupo no alcanzan para descifrarlo. Ahí el educador guía una reflexión en grupo grande hasta que descubren que tienen que compartir las pistas: la palabra clave es «cooperar». Con ella desbloquean la pantalla siguiente, resuelven los jeroglíficos y llegan a las cinco fórmulas mágicas: reducir, reciclar, reutilizar, reparar y reflexionar.
+Cuatro grupos abren cada uno su "caja" en una presentación digital y resuelven un enigma. Al hacerlo aparece un jeroglífico que desaparece a los dos minutos, y las pistas que tiene cada grupo no alcanzan para descifrarlo. Ahí el educador guía una reflexión en grupo grande hasta que descubren que tienen que compartir las pistas: la palabra clave es "cooperar". Con ella desbloquean la pantalla siguiente, resuelven los jeroglíficos y llegan a las cinco fórmulas mágicas: reducir, reciclar, reutilizar, reparar y reflexionar.
 
 ## Preparación
 1. Leé las consideraciones previas del material original y recorré al menos una vez la presentación completa como si fueras uno de los grupos, para saber qué van a ver.
-2. Tené a mano las respuestas y contraseñas de enigmas y jeroglíficos (están en el texto original, más abajo, en el desplegable «Ver soluciones y contraseñas»). No se las muestres a los participantes.
+2. Tené a mano las respuestas y contraseñas de enigmas y jeroglíficos (están en el texto original, más abajo, en el desplegable "Ver soluciones y contraseñas"). No se las muestres a los participantes.
 3. Prepará las cuatro computadoras con la pantalla de inicio de la presentación abierta.
 
 ## Desarrollo
-1. Dividí en cuatro grupos y numeralos. Cada grupo tiene que tener claro su número, porque abre la «caja» con ese número y los cuatro enigmas son distintos.
-2. Explicá: «Van a resolver una serie de enigmas y un jeroglífico. Las soluciones que encuentre cada grupo son muy importantes: nos van a revelar cinco fórmulas para cuidar mejor nuestro planeta y a las personas que viven en él».
+1. Dividí en cuatro grupos y numeralos. Cada grupo tiene que tener claro su número, porque abre la "caja" con ese número y los cuatro enigmas son distintos.
+2. Explicá: "Van a resolver una serie de enigmas y un jeroglífico. Las soluciones que encuentre cada grupo son muy importantes: nos van a revelar cinco fórmulas para cuidar mejor nuestro planeta y a las personas que viven en él".
 
 ### Fase 1
-3. Cada grupo empieza con sus pantallas. Al encender la «linterna» aparece la clásica imagen de los dos burros que tienen que cooperar para comer, y los textos de la primera prueba, distintos para cada grupo, hablan de la importancia de cooperar.
+3. Cada grupo empieza con sus pantallas. Al encender la "linterna" aparece la clásica imagen de los dos burros que tienen que cooperar para comer, y los textos de la primera prueba, distintos para cada grupo, hablan de la importancia de cooperar.
 4. Al resolver la primera prueba, cada grupo ve su jeroglífico durante solo dos minutos. Con tres letras de pista por grupo no les alcanza para resolverlo.
 5. Cuando desaparezcan los jeroglíficos, hacé una reflexión en grupo grande: ¿pudieron resolverlo? ¿Qué les faltó? ¿Alcanzan las pistas que tienen? ¿Cómo podrían conseguir más?
-6. Llevalos a la conclusión de compartir las pistas. Preguntá a cada grupo: «¿Están dispuestos a compartir sus pistas con los demás grupos?». Cuando todos aceptan, seguí con preguntas hasta que surja la palabra clave: ¿qué están haciendo los grupos al compartir las claves? ¿Cómo lo dirían en una palabra? ¿Qué les sugiere la imagen de los dos burros? La palabra es «cooperar» y desbloquea la pantalla siguiente.
+6. Llevalos a la conclusión de compartir las pistas. Preguntá a cada grupo: "¿Están dispuestos a compartir sus pistas con los demás grupos?". Cuando todos aceptan, seguí con preguntas hasta que surja la palabra clave: ¿qué están haciendo los grupos al compartir las claves? ¿Cómo lo dirían en una palabra? ¿Qué les sugiere la imagen de los dos burros? La palabra es "cooperar" y desbloquea la pantalla siguiente.
 7. Explicá que la fórmula de cada grupo es la palabra encerrada en un cartucho rojo en el texto de su jeroglífico.
 
 ### Fase 2
 8. Los grupos resuelven sus jeroglíficos, ayudándose entre ellos si quieren, y al final conocen las cinco fórmulas.
 
 ## Cierre
-- ¿Por qué creen que se agregó «Reflexionar» como quinta R para nuestro consumo y nuestra forma de vivir?
+- ¿Por qué creen que se agregó "Reflexionar" como quinta R para nuestro consumo y nuestra forma de vivir?
 - ¿Es fácil aplicar las cinco fórmulas en el día a día? ¿Nos exigiría grandes renuncias? ¿Nos parece importante hacerlo?
 - Ningún grupo pudo descifrar su enigma solo. ¿Qué hicimos para lograrlo? ¿Fue fácil darse cuenta de que había que cooperar? ¿Qué aprendemos de eso?
 - En el juego cooperar era fácil: bastaba con decir que sí. ¿Es igual de fácil en la vida diaria? ¿Qué obstáculos encontramos para cooperar? ¿Qué conclusión sacamos?
 
 ## Notas para el educador
-- Las cinco fórmulas incluyen las «tres R» (reducir, reciclar, reutilizar) y dos más: reparar y reflexionar.
+- Las cinco fórmulas incluyen las "tres R" (reducir, reciclar, reutilizar) y dos más: reparar y reflexionar.
 - Las soluciones de los enigmas y los jeroglíficos están ocultas en un desplegable dentro del texto original: es material para el educador. No lo proyectes ni lo compartas con los participantes antes de la actividad.
 - Manos Unidas pide a los docentes que completen una evaluación de la actividad (enlace en la ficha).
 
@@ -232,10 +232,10 @@ Las cinco fórmulas mágicas incluyen las “tres R” y dos más, buscando una 
 <details class="soluciones-educador">
 <summary>Ver soluciones y contraseñas (solo para el educador: no lo muestres a los participantes)</summary>
 
-- Grupo 1: enigma «saej»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que consumimos: reducir».
-- Grupo 2: enigma «bntc»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que tiramos: reciclar».
-- Grupo 3: enigma «cpoa»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que nos cansamos: reutilizar».
-- Grupo 4: enigma «yblq»; reflexión común «cooperar»; jeroglífico: «Para nuestro mundo mejor cuidar: de lo que se estropea: reparar».
+- Grupo 1: enigma "saej"; reflexión común "cooperar"; jeroglífico: "Para nuestro mundo mejor cuidar: de lo que consumimos: reducir".
+- Grupo 2: enigma "bntc"; reflexión común "cooperar"; jeroglífico: "Para nuestro mundo mejor cuidar: de lo que tiramos: reciclar".
+- Grupo 3: enigma "cpoa"; reflexión común "cooperar"; jeroglífico: "Para nuestro mundo mejor cuidar: de lo que nos cansamos: reutilizar".
+- Grupo 4: enigma "yblq"; reflexión común "cooperar"; jeroglífico: "Para nuestro mundo mejor cuidar: de lo que se estropea: reparar".
 (La contraseña final de cada grupo es la última palabra de su jeroglífico.)
 
 </details>
@@ -279,6 +279,6 @@ Y analizando el proceso de lo que han hecho:
 - ¿Qué conclusión importante podemos sacar de ello?
 
 ---
-**Fuente:** *Las cinco fórmulas mágicas*, de Manos Unidas (2026), sección «Consumo y Ambiente» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Las cinco fórmulas mágicas*, de Manos Unidas (2026), sección "Consumo y Ambiente" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

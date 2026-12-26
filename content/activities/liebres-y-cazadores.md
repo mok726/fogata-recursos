@@ -153,7 +153,7 @@ Cuatro scouts salen temprano como liebres, con una banda roja cruzada. Pueden es
 2. Fijá la hora y el punto de regreso.
 
 ## Desarrollo
-Un gran juego de un día entero a campo abierto: unas pocas «liebres» se esconden y se mueven por el terreno y los «cazadores» las buscan para tocarlas.
+Un gran juego de un día entero a campo abierto: unas pocas "liebres" se esconden y se mueven por el terreno y los "cazadores" las buscan para tocarlas.
 
 1. Se elige un terreno, si se puede la ladera de un cerro, de unos 8 km por lado. Si salen por unas pocas horas, tiene que ser mucho más chico.
 2. Antes de empezar, todos tienen que tener muy claros los límites.
@@ -182,10 +182,10 @@ A certain bit of country is chosen, the side of a hill if possible, about five m
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 15: «Scouting in the Open». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 15: "Scouting in the Open". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

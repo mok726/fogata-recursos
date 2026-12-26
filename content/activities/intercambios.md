@@ -166,11 +166,11 @@ Organizá un intercambio o campamento de verano con otro grupo que trabaje en te
 
 ## Preparación
 1. Contactá a otro grupo interesado en nutrición.
-2. Planea el intercambio o campamento.
+2. Planeen el intercambio o campamento.
 3. Prepará actividades sobre malnutrición.
 
 ## Desarrollo
-1. **Planificación** (20 min): Planea el intercambio.
+1. **Planificación** (20 min): Planeen el intercambio.
 2. **Actividades** (30 min): Realizá actividades compartidas.
 3. **Intercambio** (30 min): Compartí experiencias y opiniones.
 4. **Reflexión** (15 min): Reflexioná sobre lo aprendido.
@@ -178,7 +178,7 @@ Organizá un intercambio o campamento de verano con otro grupo que trabaje en te
 ## Cierre
 - ¿Qué aprendiste de otros grupos?
 - ¿Cómo pueden colaborar para combatir la malnutrición?
-- ¿Qué compromiso adquieres para seguir trabajando en red?
+- ¿Qué compromiso asumís para seguir trabajando en red?
 
 ---
 ## Texto original completo de la actividad

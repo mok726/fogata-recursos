@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pedro-pablo-sacristan
 
@@ -86,7 +86,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de un cuento de Pedro Pablo Sacristán (cuentosparadormir.com); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (el cuento de Pedro Pablo Sacristán) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de un cuento de Pedro Pablo Sacristán (cuentosparadormir.com); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (el cuento de Pedro Pablo Sacristán) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -95,7 +95,7 @@ attributions:
     role: "autor del cuento"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -152,7 +152,7 @@ rama_rovers:
 ## Resumen
 Un villano que roba la alegría y termina compartiéndola.
 
-> **El cuento:** «El robo de la alegría», de Pedro Pablo Sacristán. Esta ficha no reproduce el cuento, que tiene derechos de autor. Pueden leerlo en el sitio del autor (enlace al pie).
+> **El cuento:** "El robo de la alegría", de Pedro Pablo Sacristán. Esta ficha no reproduce el cuento, que tiene derechos de autor. Pueden leerlo en el sitio del autor (enlace al pie).
 
 ## Preparación
 Lean el cuento antes y decidan qué enseñanza quieren trabajar. Preparen algunas preguntas para que a los protagonistas les resulte más fácil analizarlo.

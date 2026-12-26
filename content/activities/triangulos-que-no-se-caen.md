@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Engineering for Scouts 2: Bracing» (2013)"
+  - title: "Ropes and Poles, \"Engineering for Scouts 2: Bracing\" (2013)"
     url: "https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-2-bracing.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -83,7 +83,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Engineering for Scouts 2: Bracing» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Engineering for Scouts 2: Bracing\" (CC BY-NC-SA 2.5)"
     year: 2013
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -147,7 +147,7 @@ Por más que se ajuste un amarre cuadrado, dos palos amarrados siempre se pueden
 
 ## Desarrollo
 1. Armen un cuadrado con cuatro palitos unidos en las esquinas con gomitas.
-2. Empújenlo de costado: se tuerce y se aplasta. Los ingenieros dicen que «se paralelogramea».
+2. Empújenlo de costado: se tuerce y se aplasta. Los ingenieros dicen que "se paralelogramea".
 3. Ahora armen un triángulo con tres palitos. Empújenlo: no se tuerce.
 4. Vuelvan al cuadrado y agréguenle un palito en diagonal. ¿Qué pasa ahora?
 5. Prueben con una soga en diagonal en lugar de un palito: si empujan para un lado aguanta, y para el otro no. Por eso con sogas se ponen siempre dos, en cruz.
@@ -160,7 +160,7 @@ Por más que se ajuste un amarre cuadrado, dos palos amarrados siempre se pueden
 
 ## Notas para el educador
 - Además del torcido, las construcciones fallan porque se afloja un amarre (por eso se controlan) o porque se rompe un palo (por eso se revisan y se elige el grosor justo).
-- Es la segunda ficha de la serie de «ingeniería para scouts», después de «Las Cuatro Fuerzas».
+- Es la segunda ficha de la serie de "ingeniería para scouts", después de "Las Cuatro Fuerzas".
 
 ---
-**Fuente:** adaptada de la entrada «Engineering for Scouts 2: Bracing» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-2-bracing.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Engineering for Scouts 2: Bracing" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-2-bracing.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

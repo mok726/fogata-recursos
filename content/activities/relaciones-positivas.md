@@ -3,12 +3,12 @@ title: "Relaciones Positivas"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/relaciones-positivas/"
-description: "Sin ver ningún contenido, el grupo analiza ideas comunes sobre la pornografía en internet ubicándose en una línea de «de acuerdo», «en desacuerdo» o «no sé», y después arma frases partidas sobre cómo es una relación sana, consentida y respetuosa. Sirve para distinguir lo que se ve en línea de la vida real."
+description: "Sin ver ningún contenido, el grupo analiza ideas comunes sobre la pornografía en internet ubicándose en una línea de \"de acuerdo\", \"en desacuerdo\" o \"no sé\", y después arma frases partidas sobre cómo es una relación sana, consentida y respetuosa. Sirve para distinguir lo que se ve en línea de la vida real."
 summary: "Pensar críticamente lo que muestra la pornografía en línea y qué hace sana a una relación."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Relaciones positivas» (p. 148-151)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Relaciones positivas\" (p. 148-151)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -26,7 +26,7 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "Tres carteles: «De acuerdo», «En desacuerdo» y «No sé»"
+  - "Tres carteles: \"De acuerdo\", \"En desacuerdo\" y \"No sé\""
   - "Las afirmaciones (en la ficha)"
   - "Seis tarjetas de relación sana, cortadas por la mitad"
   - "Cinta de papel"
@@ -144,10 +144,10 @@ Navegando por internet, a veces aparece contenido sexual por casualidad o porque
 - Informate antes sobre el tema con organizaciones de tu país, para estar preparado para la charla.
 - Repasá con el grupo los acuerdos de convivencia y de espacio seguro, para que todos se sientan cómodos. Aclarales que pueden tomarse un descanso cuando quieran.
 - Cortá por la mitad las seis tarjetas de relación sana y escondé las mitades debajo de las sillas o por el salón antes de que lleguen.
-- Pegá «De acuerdo» y «En desacuerdo» en las puntas opuestas del salón y «No sé» en el medio.
+- Pegá "De acuerdo" y "En desacuerdo" en las puntas opuestas del salón y "No sé" en el medio.
 
 ## Desarrollo
-1. **Definición.** Que el grupo proponga qué es la pornografía en línea, o usá esta: «la representación de órganos o actividades sexuales en imágenes o videos pensados para causar excitación sexual»; la pornografía en línea es ese contenido disponible en internet en imágenes, videos, videojuegos o transmisiones.
+1. **Definición.** Que el grupo proponga qué es la pornografía en línea, o usá esta: "la representación de órganos o actividades sexuales en imágenes o videos pensados para causar excitación sexual"; la pornografía en línea es ese contenido disponible en internet en imágenes, videos, videojuegos o transmisiones.
 2. **¿De acuerdo o no?** Leé cada afirmación y dales un momento para pensar. Se ubican en la línea según estén de acuerdo, en desacuerdo o no estén seguros. Pedí que expliquen por qué están ahí y que den ejemplos. Después de tres o cuatro opiniones, preguntá si alguien quiere moverse: se vale cambiar de lugar si un argumento los convence.
 
 **Afirmaciones:**
@@ -167,7 +167,7 @@ Navegando por internet, a veces aparece contenido sexual por casualidad o porque
 3. Cada uno cree que el otro es atractivo… *de muchas formas, no solo por cómo se ve.*
 4. No se trata solo de sexo: se sienten bien… *con ellos mismos y cómodos con su pareja.*
 5. Hablan abierta y honestamente de lo que les gusta… *y de lo que no, y se escuchan.*
-6. Aceptan que «no es no»… *y que solo «sí es sí».*
+6. Aceptan que "no es no"… *y que solo "sí es sí".*
 
 5. Charlen cuál les parece más importante y por qué.
 
@@ -188,12 +188,12 @@ Ideas para cerrar (del original):
 - Respetá que alguien no quiera participar o se vaya a descansar, sin pedir explicaciones.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Relaciones positivas», traducida al rioplatense y adaptada.
-- El original está adaptado por la AMGS del material «Making Sense of Relationships» de la organización británica NSPCC.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Relaciones positivas", traducida al rioplatense y adaptada.
+- El original está adaptado por la AMGS del material "Making Sense of Relationships" de la organización británica NSPCC.
 - El original cita un dato de un sitio comercial de reseñas (edad promedio de primera exposición: 11 años); no lo incluimos por no tener una fuente confiable. Si querés un dato, buscalo en estudios de tu país.
 - En Argentina, la Ley 26.150 de Educación Sexual Integral tiene materiales oficiales que pueden servir para preparar la actividad.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Relaciones positivas».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Relaciones positivas".

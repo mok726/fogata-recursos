@@ -9,9 +9,9 @@ summary: "Sembrar, cuidar y cosechar hortalizas sin tierra, con agua y nutriente
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Cultivos hidropónicos», área Creatividad, p. 85. Idea original: Asociación de Guías y Scouts de Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Cultivos hidropónicos\", área Creatividad, p. 85. Idea original: Asociación de Guías y Scouts de Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -59,7 +59,7 @@ tags:
   - "alimentacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -160,11 +160,11 @@ En la cosecha, la Unidad se reúne, muestra los productos y cuenta la experienci
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Cultivos hidropónicos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Cultivos hidropónicos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Cultivos hidropónicos» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Cultivos hidropónicos" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CULTIVOS HIDROPÓNICOS**
 

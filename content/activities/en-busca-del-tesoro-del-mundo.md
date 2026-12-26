@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -152,7 +152,7 @@ Una búsqueda del tesoro para conocer mejor la situación de los chicos en el mu
 
 ## Desarrollo
 1. Empezá con una lluvia de ideas: ¿cómo es el mundo? ¿Cómo les gustaría que fuera? Anotá las ideas.
-2. Anunciá que, para saber más, van a buscar «el tesoro del mundo». Armá grupos y que empiece la búsqueda.
+2. Anunciá que, para saber más, van a buscar "el tesoro del mundo". Armá grupos y que empiece la búsqueda.
 3. Cada grupo guarda las piezas que encuentra.
 4. Cuando están todas, arman el mapa entre todos. Lean la información de cada pieza y conversen: ¿con qué derecho tiene que ver? ¿Saben algo más de ese país? Volvé de vez en cuando a las ideas del principio.
 
@@ -164,7 +164,7 @@ En vez de la lluvia de ideas, cada grupo escribe en una cartulina cinco cosas de
 ## Cierre
 ¿Qué aprendieron? ¿Cómo se sintieron? ¿Sabían algo de estas realidades? ¿Qué piensan hacer con lo que aprendieron? ¿Participaron en la charla?
 
-> **Inspiración:** la ficha de ASDE se inspira en «La semana de un solo mundo. Los jóvenes imaginan» (ACSUR-Las Segovias, 1996).
+> **Inspiración:** la ficha de ASDE se inspira en "La semana de un solo mundo. Los jóvenes imaginan" (ACSUR-Las Segovias, 1996).
 
 ## Texto original completo de la actividad
 

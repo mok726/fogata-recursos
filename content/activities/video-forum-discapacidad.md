@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -138,7 +138,7 @@ rama_rovers:
 ## Resumen
 Un video-fórum a partir de una película sobre una persona con discapacidad. Termina con una conversación sobre la inclusión en la propia comunidad.
 
-> **Sobre la película:** la ficha original propone «Aprendiendo a vivir» y, como alternativas, «En busca del destino» (Good Will Hunting), «Forrest Gump», «El octavo día» y «El hombre elefante», entre otras. Cada dirigente elige y consigue la película por una vía legal. Hoy hay películas más recientes, como «Extraordinario» o «CODA», y conviene elegir una donde la persona con discapacidad sea protagonista y no objeto de lástima.
+> **Sobre la película:** la ficha original propone "Aprendiendo a vivir" y, como alternativas, "En busca del destino" (Good Will Hunting), "Forrest Gump", "El octavo día" y "El hombre elefante", entre otras. Cada dirigente elige y consigue la película por una vía legal. Hoy hay películas más recientes, como "Extraordinario" o "CODA", y conviene elegir una donde la persona con discapacidad sea protagonista y no objeto de lástima.
 
 ## Objetivos
 - Conocer las dificultades que encuentra una persona con discapacidad.

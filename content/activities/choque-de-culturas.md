@@ -176,7 +176,7 @@ Investigá los hábitos alimenticios de otros países y culturas, y comparalos c
 ## Cierre
 - ¿Qué diferencias encontraste en los hábitos alimenticios?
 - ¿Cómo influye la cultura en la alimentación?
-- ¿Qué compromiso adquieres para respetar la diversidad cultural?
+- ¿Qué compromiso asumís para respetar la diversidad cultural?
 
 ---
 ## Texto original completo de la actividad

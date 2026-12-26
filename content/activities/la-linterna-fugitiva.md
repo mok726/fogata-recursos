@@ -166,7 +166,7 @@ Un juego nocturno para buscar en la oscuridad a un preso que se escapó y que, d
 
 **Luz y silbato (variante del original):** se le da al preso una linterna y un silbato, y tiene que prender la luz y tocar el silbato alternadamente cada uno o dos minutos. Así los scouts tienen que usar dos sentidos al mismo tiempo: la vista y el oído.
 
-**Consejo del original:** antes conviene practicar un rato el «orden abierto», es decir, avanzar en línea, separados unos de otros a una distancia pareja. De noche los chicos tienden a amontonarse en vez de mantenerse separados.
+**Consejo del original:** antes conviene practicar un rato el "orden abierto", es decir, avanzar en línea, separados unos de otros a una distancia pareja. De noche los chicos tienden a amontonarse en vez de mantenerse separados.
 
 ## Cierre
 - ¿Qué ayudó más: la vista o el oído?
@@ -186,10 +186,10 @@ A CONVICT has escaped from prison, and, being an inveterate smoker, the first th
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 1: «The Escaped Smoker - by Percy Hill». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 1: "The Escaped Smoker - by Percy Hill". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). El preso fumador del original se cambió por un preso con linterna, sin cigarrillos ni fósforos.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). El preso fumador del original se cambió por un preso con linterna, sin cigarrillos ni fósforos.
 
 ---

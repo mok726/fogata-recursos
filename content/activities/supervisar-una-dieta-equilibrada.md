@@ -180,7 +180,7 @@ Supervisa los alimentos del comedor escolar y haz recomendaciones para mejorarlo
 ## Cierre
 - ¿Qué cambiarías en el comedor escolar?
 - ¿Cómo pueden ser más sanas y divertidas las comidas?
-- ¿Qué compromiso adquieres para promover una alimentación saludable en la escuela?
+- ¿Qué compromiso asumís para promover una alimentación saludable en la escuela?
 
 ---
 ## Texto original completo de la actividad

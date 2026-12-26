@@ -82,7 +82,7 @@ license:
   name: "© Editorial CCS – Sin autorización todavía"
   url: "https://www.editorialccs.com/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Educar en la autoestima: propuestas para la escuela y el tiempo libre», de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el libro \"Educar en la autoestima: propuestas para la escuela y el tiempo libre\", de María José Quiles y José Pedro Espada (Editorial CCS, Madrid, 2010). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Editorial CCS y los autores (Quiles y Espada): autorización solicitada el 19/11/2026, esperando respuesta."
   status: "permiso-pendiente"
@@ -93,7 +93,7 @@ attributions:
     role: "autores de la actividad original"
     year: 2010
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -148,7 +148,7 @@ rama_rovers:
 # Cosas Que Hago Bien
 
 ## Resumen
-Una actividad para valorar las propias capacidades y ver cómo se percibe cada uno. En la publicación se llama «Cosas que hago. ¡Qué bien!».
+Una actividad para valorar las propias capacidades y ver cómo se percibe cada uno. En la publicación se llama "Cosas que hago. ¡Qué bien!".
 
 ## Preparación
 Armen una ficha con dos flechas, una para arriba y otra para abajo, y esta lista de actividades:

@@ -142,7 +142,7 @@ rama_rovers:
 # ¡Mundo sin Hambre!
 
 ## Resumen
-Únete a jóvenes de todo el mundo para crear un mundo libre de hambre y malnutrición.
+Sumate a jóvenes de todo el mundo para crear un mundo libre de hambre y malnutrición.
 
 ## Preparación
 1. Accedé a la plataforma en línea.
@@ -153,7 +153,7 @@ rama_rovers:
 > **Opción:** súmense a la campaña del Día Mundial de la Alimentación (16 de octubre) que organiza la FAO cada año; ver la actividad "Día Mundial de la Alimentación" de esta insignia.
 
 ## Desarrollo
-1. **Registro** (10 min): Únete a la comunidad.
+1. **Registro** (10 min): Sumate a la comunidad.
 2. **Aprendizaje** (20 min): Aprendé sobre el hambre en el mundo.
 3. **Acción** (20 min): Participá en iniciativas.
 4. **Reflexión** (10 min): ¿Cómo podés contribuir?

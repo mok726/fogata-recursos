@@ -179,7 +179,7 @@ Creá un collage, modelo o póster educativo sobre las amenazas a los bosques en
 ## Cierre
 - ¿Qué amenazas a los bosques te parecieron más impactantes?
 - ¿Cómo podemos contribuir a proteger los bosques?
-- ¿Qué compromiso adquieres para crear conciencia sobre las amenazas a los bosques?
+- ¿Qué compromiso asumís para crear conciencia sobre las amenazas a los bosques?
 
 ---
 ## Texto original completo de la actividad

@@ -9,9 +9,9 @@ summary: "Un proyecto de varios meses que termina en una travesía de una semana
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Excursión en bicicleta», área Proyectos, p. 7. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Excursión en bicicleta\", área Proyectos, p. 7. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -60,7 +60,7 @@ tags:
   - "mecanica"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -175,17 +175,17 @@ Evaluación del proyecto entre todos: qué se logró, qué aprendió cada uno, q
 - Que las familias y el grupo conozcan el plan de ruta y los horarios.
 
 ## Notas para el educador
-- La misma publicación trae una actividad más corta, «Campamento en bicicleta» (p. 149): un campamento itinerante de al menos tres días, que también sirve como entrenamiento previo a este proyecto. Su lista de preparación (limpieza y lubricación, frenos, asiento, presión de cubiertas y luces; alforjas balanceadas en lugar de mochilas; comida energética y fácil de llevar; mapa, herramientas, botiquín, guantes sin dedos, gorra, anteojos de sol, ropa impermeable y protector solar) está al final del texto original.
+- La misma publicación trae una actividad más corta, "Campamento en bicicleta" (p. 149): un campamento itinerante de al menos tres días, que también sirve como entrenamiento previo a este proyecto. Su lista de preparación (limpieza y lubricación, frenos, asiento, presión de cubiertas y luces; alforjas balanceadas en lugar de mochilas; comida energética y fácil de llevar; mapa, herramientas, botiquín, guantes sin dedos, gorra, anteojos de sol, ropa impermeable y protector solar) está al final del texto original.
 - Las preguntas de cada actividad central son una guía para que los mismos jóvenes diseñen el proyecto: no hace falta responderlas todas, pero sí decidir quién se ocupa de qué, con qué recursos y en qué plazos.
 - Como en todo proyecto de la rama, la preparación, la organización y la evaluación llevan más tiempo que la ejecución.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Excursión en bicicleta». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Excursión en bicicleta". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Excursión en bicicleta» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Excursión en bicicleta" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EXCURSIÓN EN BICICLETA
 
@@ -331,7 +331,7 @@ Central de Coordinación REME.
 
 ---
 
-**ANEXO TÉCNICO: Actividad «Campamento en bicicleta» (p. 149)**
+**ANEXO TÉCNICO: Actividad "Campamento en bicicleta" (p. 149)**
 
 CAMPAMENTO
 

@@ -150,7 +150,7 @@ rama_rovers:
 Una charla y práctica para que los lobatos aprendan a doblar y ordenar su ropa, y a vestirse rápido aunque esté oscuro.
 
 ## Desarrollo
-B-P lo relaciona con el lema scout, «Siempre Listos»: estar preparado para cumplir con tu deber a cualquier hora del día o de la noche.
+B-P lo relaciona con el lema scout, "Siempre Listos": estar preparado para cumplir con tu deber a cualquier hora del día o de la noche.
 
 1. **La idea.** Los bomberos, los soldados, los marineros y todos los que pueden tener que salir de golpe en mitad de la noche dejan su ropa ordenada en un lugar fijo. Así la encuentran enseguida, aun a oscuras, y se visten rápido. Los lobatos y los scouts tienen que hacer lo mismo: doblar la ropa y apilarla en el orden en que se la van a poner (lo primero que te ponés, arriba).
 2. **La práctica.** Cada uno practica algunas veces saltar de la cama y vestirse a oscuras. Enseguida se van a dar cuenta de cuánto más rápido es cuando la ropa está lista, en vez de tener que buscarla en medio del desorden. B-P dice que algún día eso puede servir para salvar una vida.

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Repensar el mundo. Educación para la Paz y el Desarrollo» de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Repensar el mundo. Educación para la Paz y el Desarrollo\" de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -171,7 +171,7 @@ Podés empezar con una charla corta sobre la guerra y sus consecuencias para la 
 > **Nota de cuidado:** algunos chicos pueden haber vivido de cerca la violencia, una guerra o un desplazamiento (por ejemplo, familias migrantes o refugiadas). Conocé a tu manada antes de elegir los ejemplos y evitá imágenes crudas.
 
 ### Variantes
-- Sumá en algún momento «catástrofes naturales» o «ayuda humanitaria» que hagan más difícil o más fácil la reconstrucción.
+- Sumá en algún momento "catástrofes naturales" o "ayuda humanitaria" que hagan más difícil o más fácil la reconstrucción.
 - Mostrá algún caso real con una noticia del diario o de la tele.
 - En campamento, la maqueta puede ser más grande o convertirse en un juego de roles más largo, por ejemplo construyendo un refugio.
 

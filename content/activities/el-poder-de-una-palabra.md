@@ -146,14 +146,14 @@ rama_rovers:
 # El Poder de una Palabra
 
 ## Resumen
-Seis grupos reciben una tarjeta con un valor (versión A) o eligen uno por consenso (versión B) y piensan acciones concretas y fáciles de realizar para aplicarlo en su entorno cercano. Luego comparten y arman entre todos el mural «Palabras que construyen un mundo justo» con los compromisos de acción.
+Seis grupos reciben una tarjeta con un valor (versión A) o eligen uno por consenso (versión B) y piensan acciones concretas y fáciles de realizar para aplicarlo en su entorno cercano. Luego comparten y arman entre todos el mural "Palabras que construyen un mundo justo" con los compromisos de acción.
 
 ## Desarrollo
-1. Dividí la clase en seis grupos y lanzá una pregunta provocadora: «¿Creen que una sola palabra puede cambiar el mundo?».
+1. Dividí la clase en seis grupos y lanzá una pregunta provocadora: "¿Creen que una sola palabra puede cambiar el mundo?".
 2. Versión A: entregá a cada grupo una tarjeta con una palabra que representa un valor (justicia, igualdad, respeto, diálogo, dignidad, convivencia). Cada uno busca una actividad que aplique esa palabra con acciones concretas y fáciles de realizar en su entorno cercano, para mejorarlo.
-3. Versión B: la pregunta es «¿Cuál elegirían?». Cada grupo elige por consenso un valor, en una palabra, y después busca una actividad que lo aplique, con acciones concretas y fáciles de realizar en su entorno.
+3. Versión B: la pregunta es "¿Cuál elegirían?". Cada grupo elige por consenso un valor, en una palabra, y después busca una actividad que lo aplique, con acciones concretas y fáciles de realizar en su entorno.
 4. Cada grupo comparte su palabra y las acciones que planteó.
-5. Entre todos arman un mural en papel continuo o en hojas llamado «Palabras que construyen un mundo justo», con los compromisos de acción.
+5. Entre todos arman un mural en papel continuo o en hojas llamado "Palabras que construyen un mundo justo", con los compromisos de acción.
 
 ## Cierre
 - ¿Para qué palabra fue difícil buscar una aplicación práctica? ¿Por qué?
@@ -218,6 +218,6 @@ Justicia    Igualdad Respeto      Diálogo Dignidad   Convivencia
 #### Ficha para Trabajar
 
 ---
-**Fuente:** *El poder de una palabra*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El poder de una palabra*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

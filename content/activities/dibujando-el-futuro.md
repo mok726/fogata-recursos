@@ -168,7 +168,7 @@ Usando la imaginación y el dibujo, los protagonistas muestran cómo sería el m
 ## Cierre
 - ¿Qué diferencia haría cada idea?
 - ¿Cuáles son nuestras favoritas? ¿Por qué?
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

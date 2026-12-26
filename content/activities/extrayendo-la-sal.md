@@ -190,7 +190,7 @@ Extrae sal del agua marina por evaporación y aprende sobre la importancia de la
 ## Cierre
 - ¿Cuánto tiempo tomó evaporar el agua?
 - ¿Por qué la sal queda atrás?
-- ¿Qué compromiso adquieres para aprender más sobre el océano?
+- ¿Qué compromiso asumís para aprender más sobre el océano?
 
 ---
 ## Texto original completo de la actividad

@@ -4,7 +4,7 @@ title: "Cazadores de Estafas"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cazadores-de-estafas/"
-description: "Búsqueda de tarjetas escondidas con mensajes y llamados sospechosos: cada equipo decide qué hacer y descubre las señales de una estafa, del premio falso al «cambié de número»."
+description: "Búsqueda de tarjetas escondidas con mensajes y llamados sospechosos: cada equipo decide qué hacer y descubre las señales de una estafa, del premio falso al \"cambié de número\"."
 summary: "Reconocer estafas por mensaje, llamada o internet."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -71,9 +71,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Scam stoppers» (The Scout Association)"
+  - title: "Idea de base: \"Scam stoppers\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/scam-stoppers/"
-  - title: "Actividad parecida: «Detectives cibernéticos», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 110-112. Sólo se menciona: no se reproduce."
+  - title: "Actividad parecida: \"Detectives cibernéticos\", en \"Surf Smart 2.0\" (AMGS / WAGGGS, 2025), p. 110-112. Sólo se menciona: no se reproduce."
     url: ""
 
 # ========== LICENCIA ==========
@@ -153,9 +153,9 @@ Por el salón hay tarjetas escondidas, cada una con una situación sospechosa (u
 
 ## Preparación
 Escribí tarjetas como estas (con cuatro respuestas, sin marcar la correcta) y escondelas:
-1. **«Mamá, cambié de número, guardá este. Necesito que me transfieras plata urgente».** a) Transfiero. b) Respondo pidiendo más datos. c) Llamo al número viejo de mamá para verificar. d) Lo reenvío a mis amigos.
-2. **«¡Ganaste un celular! Hacé clic en el enlace y poné tus datos para recibirlo».** a) Clic, es gratis. b) Lo ignoro y lo borro. c) Pongo solo mi nombre. d) Pido que me lo manden a casa.
-3. **Un llamado del «banco»: «Hay un problema con tu cuenta, decime el código que te llegó por mensaje».** a) Le digo el código. b) Corto y llamo yo al banco por el número oficial. c) Le doy solo la mitad. d) Le pido que me llame más tarde.
+1. **"Mamá, cambié de número, guardá este. Necesito que me transfieras plata urgente".** a) Transfiero. b) Respondo pidiendo más datos. c) Llamo al número viejo de mamá para verificar. d) Lo reenvío a mis amigos.
+2. **"¡Ganaste un celular! Hacé clic en el enlace y poné tus datos para recibirlo".** a) Clic, es gratis. b) Lo ignoro y lo borro. c) Pongo solo mi nombre. d) Pido que me lo manden a casa.
+3. **Un llamado del "banco": "Hay un problema con tu cuenta, decime el código que te llegó por mensaje".** a) Le digo el código. b) Corto y llamo yo al banco por el número oficial. c) Le doy solo la mitad. d) Le pido que me llame más tarde.
 4. **En un juego en línea, alguien ofrece monedas gratis si le pasás tu usuario y contraseña.** a) Se los paso. b) No se los paso y lo denuncio en el juego. c) Le paso solo el usuario. d) Le pido que me pase los suyos primero.
 5. **Una publicidad vende zapatillas de marca a un cuarto del precio, pagando por adelantado.** a) Compro rápido antes de que se acaben. b) Desconfío y busco opiniones del vendedor. c) Pago la mitad. d) Le pido a un amigo que compre.
 

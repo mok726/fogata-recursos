@@ -182,7 +182,7 @@ Investigá las etapas de producción de un alimento y creá una cadena alimentar
 ## Cierre
 - ¿Qué aprendiste sobre la producción de alimentos?
 - ¿Qué etapas te parecieron más importantes?
-- ¿Qué compromiso adquieres para valorar el sistema alimentario?
+- ¿Qué compromiso asumís para valorar el sistema alimentario?
 
 ---
 ## Texto original completo de la actividad

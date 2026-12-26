@@ -12,12 +12,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996)"
+  - "Basada en \"Guía de actividades para la educación ambiental\", Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - ceneam
 
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Guía de actividades para la educación ambiental», Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Fichas de actividades para las ramas/secciones educativas\" (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Guía de actividades para la educación ambiental\", Teresa Franquesa y otros (Hábitat / Ministerio de Medio Ambiente de España, 1996); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -92,7 +92,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -157,7 +157,7 @@ El agua es indispensable para animales, plantas y personas. Con este juego, los 
 
 ## Desarrollo
 1. Los castores parten del paisaje. Explicá los dibujos y el juego.
-2. Decí una frase con uno de los usos: «antes de comer nos lavamos las manos», «después de un caramelo nos lavamos los dientes».
+2. Decí una frase con uno de los usos: "antes de comer nos lavamos las manos", "después de un caramelo nos lavamos los dientes".
 3. Los castores van moviéndose de la forma asignada: tocan la canilla abierta, tocan el dibujo del uso y tocan la canilla cerrada.
 4. Quien hizo todo bien gana una gota y la pega en el ser vivo del paisaje que quiera. Quien no cerró la canilla no la gana.
 5. Al final, siéntense frente al mural: ¿qué cambió? ¿Les llegó agua a todos? ¿Qué le pasa a quien no le llega? ¿Por qué había que cerrar la canilla?

@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ rama_rovers:
 Una carrera de postas en la que se avanza parado sobre dos macetas, sin tocar el suelo.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Delante de cada equipo se ponen dos macetas dadas vuelta, o dos latas firmes, que aguanten el peso de un jugador. Enfrente se marca un punto de vuelta.
 2. A la señal, el primero de cada equipo se para con un pie sobre cada maceta.
@@ -165,7 +165,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 Teams in file, in front of each team two flower-pots. Each player in turn stands with a foot on each pot and in that way shuffles to given point and back to start the next. If a player steps oil his pots he must start again; he may move the pots by hand provided he does not touch the ground. First team to finish wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 48, «Flower Pots Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 48, "Flower Pots Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

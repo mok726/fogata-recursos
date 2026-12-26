@@ -152,19 +152,19 @@ Una danza de la Manada en la que todos forman a Kaa, la gran pitón de *El libro
 **Primera parte: la serpiente.**
 1. El guía de la danza es la cabeza de Kaa. Todos los demás se ponen en fila detrás de él, cada uno con las manos sobre los hombros del de adelante: son el cuerpo y la cola.
 2. La serpiente sigue a la cabeza a donde vaya, lo más despacio posible, y cada uno lleva el paso del de adelante.
-3. La cabeza se desliza en silencio haciendo un recorrido en forma de ocho. Después enrosca la cola en una ronda cada vez más chica, como un caracol, hasta que gira y vuelve a salir desenroscándose. Esa figura es la que los scouts llaman «la espiral».
+3. La cabeza se desliza en silencio haciendo un recorrido en forma de ocho. Después enrosca la cola en una ronda cada vez más chica, como un caracol, hasta que gira y vuelve a salir desenroscándose. Esa figura es la que los scouts llaman "la espiral".
 4. Todo el tiempo, todos sisean y caminan arrastrando los pies sin hacer ruido, para que la serpiente entera suene como una víbora que se desliza entre el pasto. De vez en cuando hacen un siseo más fuerte, que es como las serpientes llaman a sus amigas.
 
 **Segunda parte: los monos.**
-1. Cuando Kaa terminó de enroscarse y desenroscarse, el guía da la orden «¡Bandar-log!». La serpiente se desarma y cada uno hace de mono a su manera.
+1. Cuando Kaa terminó de enroscarse y desenroscarse, el guía da la orden "¡Bandar-log!". La serpiente se desarma y cada uno hace de mono a su manera.
 2. Los monos hacen cualquier tontería, sin ningún sentido y sin prestarle atención a lo que hacen los demás: uno sale corriendo como si tuviera algo urgente y de golpe se sienta a mirar el cielo; otro baila en cuatro patas dando vueltas; otro se persigue la cola; otro trepa ramas imaginarias y se sienta a rascarse; otro da una vuelta carnero; otro camina apurado, se para, se olvida adónde iba, se rasca la cabeza y sale para otro lado. Hay que estar muy ocupado todo el tiempo y cambiar de tontería.
-3. Mientras tanto, todos hacen el grito de los monos: «¡Gurruk, gurruk, jau, jau, gurruk!».
+3. Mientras tanto, todos hacen el grito de los monos: "¡Gurruk, gurruk, jau, jau, gurruk!".
 
 **Tercera parte: Kaa come.**
-1. De pronto el guía grita «¡Kaa!». Los monos se quedan duros de miedo, porque saben muy bien lo que les va a hacer su terrible enemigo.
+1. De pronto el guía grita "¡Kaa!". Los monos se quedan duros de miedo, porque saben muy bien lo que les va a hacer su terrible enemigo.
 2. El guía se para con los brazos estirados hacia adelante, los pulgares enganchados, la cabeza baja, y balancea el cuerpo despacio de un lado a otro, como hipnotizándolos.
 3. Sisea una vez, y todos los monos dan un paso adelante sin querer.
-4. Señala a uno. El mono asustado pasa gateando entre las piernas del guía: así queda «tragado», y se pone detrás de él como en la primera parte.
+4. Señala a uno. El mono asustado pasa gateando entre las piernas del guía: así queda "tragado", y se pone detrás de él como en la primera parte.
 5. Así se van tragando, uno por uno, unos doce monos, que vuelven a formar el cuerpo de Kaa. Los demás se van poniendo despacio atrás, como la cola.
 6. Cuando están todos, la serpiente da una vuelta pesada en ronda y se echa a dormir después del banquete. Mientras la cabeza se enrosca en una ronda bastante cerrada, todos dan pasos cortos.
 7. Para acostarse, empieza la cola: el último se agacha muy despacio y, como tiene las manos sobre los hombros del de adelante, lo va llevando hacia abajo, y así sigue la cadena hasta que todo el cuerpo queda acostado, menos los tres primeros.

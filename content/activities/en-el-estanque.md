@@ -146,11 +146,11 @@ rama_rovers:
 Un juego de atención: hay que obedecer solo las órdenes justas y no caer en las trampas.
 
 ## Desarrollo
-1. Se dibuja en el piso un círculo grande con tiza (o con una soga). Adentro del círculo es «el estanque»; afuera es «la orilla».
+1. Se dibuja en el piso un círculo grande con tiza (o con una soga). Adentro del círculo es "el estanque"; afuera es "la orilla".
 2. Los lobatos se paran en ronda, justo afuera de la línea, mirando hacia adentro. Un dirigente (un Viejo Lobo) se pone en el centro.
-3. Cuando el dirigente grita «¡Al estanque!», todos saltan adentro del círculo. Cuando grita «¡A la orilla!», todos saltan afuera.
-4. Si el dirigente grita «¡Al estanque!» cuando ya están adentro, nadie se mueve. Lo mismo si grita «¡A la orilla!» cuando ya están afuera.
-5. El dirigente mezcla órdenes falsas, como «¡Sobre el estanque!» o «¡En la orilla!». Esas no se obedecen: son trampas para hacerlos equivocar.
+3. Cuando el dirigente grita "¡Al estanque!", todos saltan adentro del círculo. Cuando grita "¡A la orilla!", todos saltan afuera.
+4. Si el dirigente grita "¡Al estanque!" cuando ya están adentro, nadie se mueve. Lo mismo si grita "¡A la orilla!" cuando ya están afuera.
+5. El dirigente mezcla órdenes falsas, como "¡Sobre el estanque!" o "¡En la orilla!". Esas no se obedecen: son trampas para hacerlos equivocar.
 6. Cada vez que alguien salta cuando no debía, o no salta cuando debía, se le cuenta un error.
 
 **Cómo se gana:** gana el lobato que comete menos errores.

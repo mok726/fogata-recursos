@@ -184,7 +184,7 @@ Descargá la aplicación de la FAO Forestal o inventá tu propio juego sobre los
 ## Cierre
 - ¿Qué aprendiste sobre los bosques con el juego?
 - ¿Cómo te ayudó el juego a entender mejor los bosques?
-- ¿Qué compromiso adquieres para seguir aprendiendo sobre los bosques?
+- ¿Qué compromiso asumís para seguir aprendiendo sobre los bosques?
 
 ---
 ## Texto original completo de la actividad

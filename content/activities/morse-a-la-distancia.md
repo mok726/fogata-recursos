@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,8 +71,8 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: «Señales en la Noche» (versión parecida del mismo juego)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - title: "Hoja de Campo N.º 1: Juegos Nocturnos: \"Señales en la Noche\" (versión parecida del mismo juego)"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -151,15 +151,15 @@ Una carrera de mensajes de una punta a la otra del terreno. En cada equipo, una 
 
 ## Preparación
 1. Imprimí la tabla de Morse (abajo), una por equipo en cada punta.
-2. Escribí mensajes cortos, de 2 a 4 palabras, y cerralos en sobres. Que todos los equipos tengan mensajes de largo parecido. Ejemplos: «SIEMPRE LISTOS», «FOGON A LAS 9», «TRAER AGUA».
+2. Escribí mensajes cortos, de 2 a 4 palabras, y cerralos en sobres. Que todos los equipos tengan mensajes de largo parecido. Ejemplos: "SIEMPRE LISTOS", "FOGON A LAS 9", "TRAER AGUA".
 3. Ubicá a los dos grupos de cada equipo a una distancia en la que se vean bien: unos 50 m para empezar, hasta 200 m con los más grandes.
 4. Acordá con todos las señales básicas (abajo).
 
 ## Desarrollo
 1. Cada equipo se divide: los **emisores** se quedan con el sobre y la linterna; los **receptores** van a la otra punta con la tabla, papel y lápiz.
 2. A la señal, los emisores abren el sobre y empiezan a transmitir:
-   - **Punto:** destello corto (contá «uno»).
-   - **Raya:** destello largo (contá «uno, dos, tres»).
+   - **Punto:** destello corto (contá "uno").
+   - **Raya:** destello largo (contá "uno, dos, tres").
    - **Entre puntos y rayas de una misma letra:** pausa corta.
    - **Entre letras:** pausa de tres tiempos.
    - **Entre palabras:** pausa larga, o un círculo con la linterna.

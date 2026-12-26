@@ -183,7 +183,7 @@ Jugá juegos de beneficencia en línea donde cada vez que ganas se dona dinero p
 ## Cierre
 - ¿Qué juegos te gustaron más y por qué?
 - ¿Cómo ayudan estos juegos a combatir el hambre?
-- ¿Qué compromiso adquieres para seguir apoyando causas solidarias?
+- ¿Qué compromiso asumís para seguir apoyando causas solidarias?
 
 ---
 ## Texto original completo de la actividad

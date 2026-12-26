@@ -185,7 +185,7 @@ Aprendé sobre historias o leyendas tradicionales de poblaciones indígenas que 
 ## Cierre
 - ¿Qué aprendiste sobre los pueblos indígenas y sus leyendas?
 - ¿Cómo se relacionan las leyendas con la conservación de los bosques?
-- ¿Qué compromiso adquieres para respetar y valorar las culturas indígenas?
+- ¿Qué compromiso asumís para respetar y valorar las culturas indígenas?
 
 ---
 ## Texto original completo de la actividad

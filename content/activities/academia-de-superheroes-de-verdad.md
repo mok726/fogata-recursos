@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, Academia de Superhéroes de Verdad"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -156,7 +156,7 @@ Una propuesta de varias semanas en la que los protagonistas intentan mantener tr
 
 ## Desarrollo
 ### Identificando sentimientos
-1. Decí en voz alta situaciones («viene una persona querida que hace mucho no ves», «a tu mejor amigo le toca un viaje largo», «no te dieron algo que querías», «te regalan algo que no esperabas») y que cada uno ponga la expresión que corresponde. Corregí entre todos lo que no quede claro.
+1. Decí en voz alta situaciones ("viene una persona querida que hace mucho no ves", "a tu mejor amigo le toca un viaje largo", "no te dieron algo que querías", "te regalan algo que no esperabas") y que cada uno ponga la expresión que corresponde. Corregí entre todos lo que no quede claro.
 2. Armá dos filas enfrentadas, vos de espaldas a una. Una fila imita las expresiones que vos indicás y la otra adivina el estado de ánimo. Después se invierten.
 3. Conversen: ¿cómo lo pasaron? ¿Fue difícil identificar y hacer las expresiones? Es importante reconocer cómo están los demás para ayudarlos, saber si les molestó algo o celebrar los momentos felices. Un superhéroe de verdad sabe reconocer el ánimo de los demás.
 
@@ -179,9 +179,9 @@ Una propuesta de varias semanas en la que los protagonistas intentan mantener tr
 3. Conversen: ¿había fibras suficientes? ¿Alguno se quedó con una? ¿Cómo hicieron? ¿Compartís con tus hermanos y amigos? Un superhéroe de verdad es generoso.
 
 ### ¡Qué bien lo hacés! (respeto a los demás)
-1. En ronda, sacá la mascota o un títere de la sala. Si es nuevo, elijan un nombre entre todos; si ya lo conocen, pedí que le recuerden los nombres porque «no tiene buena memoria».
-2. Por medio del muñeco, explicá que cada uno tiene su nombre y sus habilidades, y que al muñeco le encanta decirles «¡qué bien…!» cuando hacen algo bien. Que él cante o salte y los chicos aplauden y dicen «¡Qué bien cantás!».
-3. Cada protagonista cuenta algo que hace bien y los demás aplauden diciendo «¡(nombre), qué bien…!».
+1. En ronda, sacá la mascota o un títere de la sala. Si es nuevo, elijan un nombre entre todos; si ya lo conocen, pedí que le recuerden los nombres porque "no tiene buena memoria".
+2. Por medio del muñeco, explicá que cada uno tiene su nombre y sus habilidades, y que al muñeco le encanta decirles "¡qué bien…!" cuando hacen algo bien. Que él cante o salte y los chicos aplauden y dicen "¡Qué bien cantás!".
+3. Cada protagonista cuenta algo que hace bien y los demás aplauden diciendo "¡(nombre), qué bien…!".
 4. Conversen: ¿vieron que cada uno tiene un nombre y habilidades distintas? ¿Les gustó que los aplaudan? ¿Es bueno animar a los demás? Un superhéroe de verdad respeta y trata a los demás con cariño.
 
 ### Regamos con cuidado (respeto a la naturaleza)
@@ -191,7 +191,7 @@ Una propuesta de varias semanas en la que los protagonistas intentan mantener tr
 4. Un superhéroe de verdad nunca malgasta el agua y cuida a los seres vivos.
 
 ### Plantar y cuidar
-1. Explicá que van a plantar semillas y cuidarlas entre todos. Repasen con preguntas: ¿qué necesita una semilla? ¿Dónde se pone? ¿Qué «alimentos» necesita?
+1. Explicá que van a plantar semillas y cuidarlas entre todos. Repasen con preguntas: ¿qué necesita una semilla? ¿Dónde se pone? ¿Qué "alimentos" necesita?
 2. Plantá una semilla explicando cada paso (poner tierra en la maceta, humedecerla, mezclar con las manos, poner la semilla, tapar con tierra). Los chicos plantan el resto en grupos.
 3. Poné las macetas cerca de una ventana y designá cada semana a un responsable de regarlas. Cada dos semanas, evalúen en ronda cómo están las plantas y qué cuesta más.
 
@@ -200,7 +200,7 @@ Una propuesta de varias semanas en la que los protagonistas intentan mantener tr
 - ¿Qué significa ser un superhéroe de verdad?
 
 ## Notas para el educador
-- El cuadro de control no identifica a nadie: sirve para ver cómo evoluciona el grupo, no para señalar a los chicos. Para la fase 1 de «Regamos con cuidado» usá papel de seda azul recortado en cuadraditos.
+- El cuadro de control no identifica a nadie: sirve para ver cómo evoluciona el grupo, no para señalar a los chicos. Para la fase 1 de "Regamos con cuidado" usá papel de seda azul recortado en cuadraditos.
 
 
 ## Texto original completo de la actividad
@@ -379,6 +379,6 @@ Desarrollo
 Para ser un superhéroe de verdad, debemos respetar la naturaleza y cuidar de las plantas y los seres vivos.
 
 ---
-**Fuente:** *Academia de Superhéroes de Verdad*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Academia de Superhéroes de Verdad*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

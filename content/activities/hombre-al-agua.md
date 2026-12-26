@@ -4,7 +4,7 @@ title: "Hombre al Agua"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/hombre-al-agua/"
-description: "Un compañero se aleja tirando de una soga. Antes de que la punta cruce la línea, hay que unirle otra soga con el nudo correcto para «salvarlo»."
+description: "Un compañero se aleja tirando de una soga. Antes de que la punta cruce la línea, hay que unirle otra soga con el nudo correcto para \"salvarlo\"."
 summary: "Unir dos sogas antes de que se escape la punta."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -141,19 +141,19 @@ rama_rovers:
 
 ## Preparación
 1. Antes de jugar, repasen los nudos que van a usar (ver la sección Nudos y Cuerdas de Técnica Scout).
-2. Probá antes a qué velocidad tiene que caminar el «hombre al agua» para que el juego sea parejo.
+2. Probá antes a qué velocidad tiene que caminar el "hombre al agua" para que el juego sea parejo.
 
 ## Resumen
 Un juego para practicar cómo unir dos sogas rápido y bien, como si hubiera que alcanzarle una soga más larga a alguien que se cayó al agua.
 
 ## Desarrollo
 1. Se marca una línea en el suelo. Del mismo lado de la línea se dejan dos rollos de soga.
-2. Un jugador, el «hombre al agua», agarra la punta de una de las sogas y empieza a caminar alejándose de la línea. A medida que camina, la soga se va desenrollando y pasando la línea.
+2. Un jugador, el "hombre al agua", agarra la punta de una de las sogas y empieza a caminar alejándose de la línea. A medida que camina, la soga se va desenrollando y pasando la línea.
 3. Otro jugador tiene que unir la otra punta de esa soga con la segunda soga, con un nudo bien hecho, antes de que la primera soga termine de pasar la línea.
-4. Si la soga se le escapa por la línea antes de terminar el nudo, perdió: el «hombre al agua» se quedó sin soga.
+4. Si la soga se le escapa por la línea antes de terminar el nudo, perdió: el "hombre al agua" se quedó sin soga.
 5. Se cambian los papeles y juega otra pareja.
 
-**Consejo del original:** la velocidad a la que tiene que caminar el «hombre al agua» solo se encuentra probando. Depende del largo de la soga y de la experiencia de los que atan.
+**Consejo del original:** la velocidad a la que tiene que caminar el "hombre al agua" solo se encuentra probando. Depende del largo de la soga y de la experiencia de los que atan.
 
 ## Cierre
 - ¿Qué nudo usaron para unir las sogas? ¿Por qué ese y no otro?
@@ -171,7 +171,7 @@ Un juego para practicar cómo unir dos sogas rápido y bien, como si hubiera que
 Two coils of rope lie on one side of a line and one player takes one end of one of the ropes and walks away from the line. One of the others must join the two ropes together before the one the “man overboard” holds is pulled over the line. Pace of walking can only be found by trial.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 12, «Man Overboard». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 12, "Man Overboard". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

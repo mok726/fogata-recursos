@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El patio de mi cole» y sus ilustraciones (en el material original)"
+  - "El cuento \"El patio de mi cole\" y sus ilustraciones (en el material original)"
   - "Hojas y fibras"
   - "Papel afiche para el mural"
 tools: []
@@ -155,19 +155,19 @@ rama_rovers:
 Fono es un reportero que va al patio de una escuela a averiguar si los chicos son generosos. Entrevista a la banana, a la palmera, al sándwich y al chocolate: comparten lo que no quieren o lo que les gusta poco. Al final, escriben un mensaje en la pared: ser generoso no es dar lo que no queremos, es pensar en los demás y compartir lo que tenemos.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«El Patio de Mi Cole»](../../material/cuento-el-patio-de-mi-cole/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["El Patio de Mi Cole"](../../material/cuento-el-patio-de-mi-cole/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Leemos el cuento
 1. Leé el cuento con las ilustraciones y verificá que todos lo entendieron.
 2. Conversen de manera sencilla: ¿quién se queja porque los chicos no se ponen contentos cuando lo sacan de la mochila? ¿Qué le cuenta el sándwich a Fono? ¿A quién nunca quieren compartir? ¿Por qué? ¿Los chicos de esa escuela comparten lo que les gusta? Compartir lo que no queremos o no nos gusta, ¿es ser generoso? ¿Qué dice el mensaje de la pared?
 
 ### Compartimos
-1. Retomá el mensaje final, leelo en voz alta y ayudalos a comprenderlo y memorizarlo: «Ser generoso no es dar lo que no nos gusta o no queremos, es pensar en los demás y compartir lo que tenemos».
+1. Retomá el mensaje final, leelo en voz alta y ayudalos a comprenderlo y memorizarlo: "Ser generoso no es dar lo que no nos gusta o no queremos, es pensar en los demás y compartir lo que tenemos".
 2. En ronda, cada uno cuenta algo que haya compartido y con quién, y lo dibuja.
-3. Armen un mural con la frase «Ser generoso es pensar en los demás y compartir lo que tenemos» y cuelguen debajo los dibujos.
+3. Armen un mural con la frase "Ser generoso es pensar en los demás y compartir lo que tenemos" y cuelguen debajo los dibujos.
 
 ## Cierre
-- ¿Qué compartimos de verdad y qué solo «dejamos de lado»?
+- ¿Qué compartimos de verdad y qué solo "dejamos de lado"?
 
 ## Notas para el educador
 - El cuento nombra frutas y comidas de una escuela española; podés cambiarlas por las de tu merienda (fruta, galletitas, un sándwich).
@@ -253,6 +253,6 @@ es pensar en los demás y compartir lo que tenemos.
 - Para terminar, elaboraremos un mural con la frase “Ser generoso es pensar en los demás y compartir lo que tenemos” y colgaremos debajo los dibujos que nos servirán para reforzar los mensajes del cuento.
 
 ---
-**Fuente:** *El patio de mi cole*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El patio de mi cole*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

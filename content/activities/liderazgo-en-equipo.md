@@ -6,13 +6,13 @@ duration_detail: "Motivación 10 min, información 35 min, práctica 20 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/liderazgo-en-equipo/"
 description: "Los protagonistas opinan parándose o quedándose sentados, arman en equipo un rompecabezas al que le faltan piezas que tienen otros equipos, reconocen las acciones de liderazgo que cada uno tomó y ensayan respuestas más y menos directas ante situaciones típicas de un grupo."
-summary: "Segunda sesión de la unidad de liderazgo del Cuerpo de Paz: «¿Qué opinás?», «Un problema rompecabezas» (las piezas solo las toca su dueño y algunas son de otro equipo), «¿Te acordás?» con la hoja «Soy líder», «¿Qué haría un líder?» con tarjetas rojas (más directo) y verdes (menos directo), y las rondas concéntricas «Contame más»."
+summary: "Segunda sesión de la unidad de liderazgo del Cuerpo de Paz: \"¿Qué opinás?\", \"Un problema rompecabezas\" (las piezas solo las toca su dueño y algunas son de otro equipo), \"¿Te acordás?\" con la hoja \"Soy líder\", \"¿Qué haría un líder?\" con tarjetas rojas (más directo) y verdes (menos directo), y las rondas concéntricas \"Contame más\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 4, Session 2: Team Leadership»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 4, Session 2: Team Leadership\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,8 +34,8 @@ momento: "día o noche"
 materials:
   - "Un rompecabezas simple de 10 a 12 piezas grandes por equipo de cuatro a seis, cada uno en su sobre o bolsita (puede ser un dibujo, una hoja de calendario o papel de regalo recortado)"
   - "Tarjetas rojas y verdes (una de un color por grupo)"
-  - "Papelógrafo «Acciones de liderazgo»"
-  - "Papelógrafo «Cualidades de un buen líder» (de «¿Qué Es un Líder?»)"
+  - "Papelógrafo \"Acciones de liderazgo\""
+  - "Papelógrafo \"Cualidades de un buen líder\" (de \"¿Qué Es un Líder?\")"
   - "Hoja 1: Soy líder (una por protagonista)"
   - "Fibras o crayones"
 tools: []
@@ -149,7 +149,7 @@ image_prompt: "Small teams of teenagers kneeling around large colorful cardboard
 # Liderazgo en Equipo
 
 ## Resumen
-Reconocer y valorar las cualidades de liderazgo de los integrantes de un equipo es una fortaleza del desarrollo. Los jóvenes que describen o muestran cualidades de liderazgo tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta segunda sesión de la unidad «Liderazgo», que sigue a [¿Qué Es un Líder?](/activities/que-es-un-lider/), los protagonistas descubren con un rompecabezas que se puede influir en un proyecto de grupo sin ser el líder, reconocen las acciones de liderazgo que ya usan y practican cómo responder, de forma más o menos directa, a situaciones típicas de un grupo.
+Reconocer y valorar las cualidades de liderazgo de los integrantes de un equipo es una fortaleza del desarrollo. Los jóvenes que describen o muestran cualidades de liderazgo tienen más probabilidades de elegir conductas positivas y constructivas, y de evitar las negativas y destructivas. En esta segunda sesión de la unidad "Liderazgo", que sigue a [¿Qué Es un Líder?](/activities/que-es-un-lider/), los protagonistas descubren con un rompecabezas que se puede influir en un proyecto de grupo sin ser el líder, reconocen las acciones de liderazgo que ya usan y practican cómo responder, de forma más o menos directa, a situaciones típicas de un grupo.
 
 ## Objetivos
 - Armando un rompecabezas en equipo, cada protagonista identifica al menos una fortaleza o ventaja de trabajar en un equipo diverso, con distintas miradas, ideas o integrantes de distintos orígenes.
@@ -159,32 +159,32 @@ Reconocer y valorar las cualidades de liderazgo de los integrantes de un equipo 
 ## Preparación
 1. Prepará un rompecabezas por cada equipo de cuatro a seis. Que sea muy simple, de 10 a 12 piezas grandes, para que cada uno tenga de 1 a 3. Pueden ser rompecabezas infantiles de piezas grandes, o figuras recortadas de un calendario, una revista grande o un papelógrafo dibujado. Si no sos artista, dibujá unas formas geométricas simples en un papelógrafo, pintalas y cortalas en piezas irregulares. También sirve una hoja grande de papel de regalo.
 2. Poné las piezas de cada rompecabezas en su sobre o bolsita. **Sacá de 2 a 4 piezas de cada uno y repartilas en los sobres de otros rompecabezas.**
-3. Prepará el papelógrafo «Acciones de liderazgo» (ver abajo) y tené a mano el de «Cualidades de un buen líder» que hizo el grupo en la sesión anterior.
+3. Prepará el papelógrafo "Acciones de liderazgo" (ver abajo) y tené a mano el de "Cualidades de un buen líder" que hizo el grupo en la sesión anterior.
 4. Prepará tarjetas rojas y verdes, una por grupo.
 
 ## Desarrollo
 ### 1. Motivación: ¿Qué opinás? (10 minutos)
 Los protagonistas comparten lo que piensan de entrada sobre los roles de cada uno en un equipo.
-1. «La vez pasada aprendimos sobre las cualidades de los líderes y cómo pueden usarlas de forma distinta según la situación. Eligieron frases que les gustaron y conversaron por qué. También hablamos de momentos en que un líder tiene que ser más directo y decir exactamente qué hacer, y otros en que conviene ser menos directo y solo sugerir. Hoy vamos a aprender más sobre el liderazgo y también sobre cómo reaccionan los seguidores ante sus líderes. Quiero empezar entendiendo lo que ya opinan sobre liderar y seguir. Les voy a hacer varias preguntas. Si están de acuerdo, párense, levanten la mano y griten "¡Sí!". Como es su opinión, no hay respuestas correctas ni incorrectas. Pueden quedar como los únicos parados o sentados, y está perfecto. La primera: "¿Están listos para jugar?"».
-2. Que todos se paren y griten «¡Sí!», para generar entusiasmo y practicar. Después leé estas frases, con una pausa entre cada una:
+1. "La vez pasada aprendimos sobre las cualidades de los líderes y cómo pueden usarlas de forma distinta según la situación. Eligieron frases que les gustaron y conversaron por qué. También hablamos de momentos en que un líder tiene que ser más directo y decir exactamente qué hacer, y otros en que conviene ser menos directo y solo sugerir. Hoy vamos a aprender más sobre el liderazgo y también sobre cómo reaccionan los seguidores ante sus líderes. Quiero empezar entendiendo lo que ya opinan sobre liderar y seguir. Les voy a hacer varias preguntas. Si están de acuerdo, párense, levanten la mano y griten '¡Sí!'. Como es su opinión, no hay respuestas correctas ni incorrectas. Pueden quedar como los únicos parados o sentados, y está perfecto. La primera: '¿Están listos para jugar?'".
+2. Que todos se paren y griten "¡Sí!", para generar entusiasmo y practicar. Después leé estas frases, con una pausa entre cada una:
    - Suelo sentirme más cómodo con un líder que se hace cargo y tiene el control.
    - Si el líder no sabe qué hacer, el grupo está perdido.
    - Si un grupo tiene un problema o está trabado, los integrantes deberían esperar callados hasta que el líder sugiera algo.
    - Si tenés una gran idea, deberías decirla, seas o no el líder del grupo.
    - Está bien que alguien que no es el líder proponga que el grupo vote para decidir.
    - Si sabés hacer algo que es bueno para el grupo, deberías preguntarle al líder antes de hacerlo.
-3. Cerrá: «Gracias por compartir sus opiniones sobre líderes y seguidores. Veo que hay diferencias en cómo pensamos estas preguntas, y seguro que va a ser importante seguir compartiendo esas ideas distintas durante la sesión».
+3. Cerrá: "Gracias por compartir sus opiniones sobre líderes y seguidores. Veo que hay diferencias en cómo pensamos estas preguntas, y seguro que va a ser importante seguir compartiendo esas ideas distintas durante la sesión".
 
-> **Nota para el educador:** esta actividad motiva y presenta algunos temas de la sesión, y además te da una evaluación rápida de lo que el grupo ya sabe sobre los roles en un grupo: usala para ver qué conviene remarcar después. Cualquiera de las frases puede abrir una conversación más profunda; si tenés tiempo, conversá alguna ahora (varias van a volver a aparecer). Prestá atención a las diferencias culturales sobre el rol de líderes y seguidores, y buscá formas de valorar esas diferencias y a la vez abrir un «espacio» para explorar ideas nuevas. Por ejemplo, en algunas culturas los «seguidores» no hablan hasta que habló el «jefe» o la persona de más rango, y es un desafío saber qué piensan de verdad sin que el líder quede mal.
+> **Nota para el educador:** esta actividad motiva y presenta algunos temas de la sesión, y además te da una evaluación rápida de lo que el grupo ya sabe sobre los roles en un grupo: usala para ver qué conviene remarcar después. Cualquiera de las frases puede abrir una conversación más profunda; si tenés tiempo, conversá alguna ahora (varias van a volver a aparecer). Prestá atención a las diferencias culturales sobre el rol de líderes y seguidores, y buscá formas de valorar esas diferencias y a la vez abrir un "espacio" para explorar ideas nuevas. Por ejemplo, en algunas culturas los "seguidores" no hablan hasta que habló el "jefe" o la persona de más rango, y es un desafío saber qué piensan de verdad sin que el líder quede mal.
 
 ### 2. Información: Un problema rompecabezas (35 minutos)
 Los protagonistas descubren formas de influir en un proyecto de grupo aunque no sean el líder.
-1. Armá equipos de cuatro a seis: «Tómense unos segundos para elegir un nombre para su equipo». Que cada equipo grite su nombre.
+1. Armá equipos de cuatro a seis: "Tómense unos segundos para elegir un nombre para su equipo". Que cada equipo grite su nombre.
 2. Dale a cada equipo un sobre con piezas y decí exactamente esto (si preguntan qué significa, solo repetí la consigna):
-   - «Le di a cada equipo un sobre con piezas de rompecabezas. Escriban el nombre del equipo en el sobre y repartan las piezas lo más parejo posible entre todos los integrantes. Que cada uno tenga al menos una pieza.
+   - "Le di a cada equipo un sobre con piezas de rompecabezas. Escriban el nombre del equipo en el sobre y repartan las piezas lo más parejo posible entre todos los integrantes. Que cada uno tenga al menos una pieza.
    - **Una vez que cada persona recibe su pieza o sus piezas, son de esa persona. Nadie más puede tocarlas en ningún momento.**
-   - **Ganan cuando su equipo tiene todas sus piezas en el lugar correcto.** ¿Listos? ¡Empiecen!».
-3. Recorré los equipos y observá acciones y conductas interesantes para mencionar después. En algún momento se van a dar cuenta de que les faltan piezas y de que algunos tienen piezas que no sirven para su rompecabezas. Dales varias oportunidades de resolverlo. Si no saben qué hacer, repetí la consigna: «Ganan cuando su equipo tiene todas sus piezas en el lugar correcto». Si necesitan otra pista: «Todos tienen todas las piezas que necesitan». Si siguen trabados, sugerí que visiten a otros equipos para ver cómo van.
+   - **Ganan cuando su equipo tiene todas sus piezas en el lugar correcto.** ¿Listos? ¡Empiecen!".
+3. Recorré los equipos y observá acciones y conductas interesantes para mencionar después. En algún momento se van a dar cuenta de que les faltan piezas y de que algunos tienen piezas que no sirven para su rompecabezas. Dales varias oportunidades de resolverlo. Si no saben qué hacer, repetí la consigna: "Ganan cuando su equipo tiene todas sus piezas en el lugar correcto". Si necesitan otra pista: "Todos tienen todas las piezas que necesitan". Si siguen trabados, sugerí que visiten a otros equipos para ver cómo van.
 4. Cuando estén todos los rompecabezas armados, festejen a todos los equipos. Conversen sobre lo que pasó (la tercera, la cuarta, la sexta y la octava son las más importantes):
    - ¿Cómo fue armar el rompecabezas con su equipo?
    - ¿Qué pensaban y sentían al principio?
@@ -204,19 +204,19 @@ Los protagonistas descubren formas de influir en un proyecto de grupo aunque no 
    - Algunos tenían piezas que no servían para su rompecabezas. ¿Qué podría representar? (Algunos aportan más que otros, ¡y está bien!; algunos tienen habilidades que no hacen falta en todos los proyectos).
    - Algunos tuvieron que buscar afuera del equipo para usar sus piezas, y cada equipo tuvo que conseguir piezas de otro. ¿Qué podría representar? (A veces hay que mirar más allá del grupo para encontrar los recursos y las personas que necesitás; que tu grupo no necesite ahora lo que sabés no quiere decir que otro no lo vaya a necesitar después; no hay que estar tan atados al propio equipo como para perder oportunidades de trabajar con otros).
    - ¿Cuál era la meta de su equipo? ¿Qué tenían que hacer? (Terminar nuestro rompecabezas; poner todas nuestras piezas en su lugar).
-   - La consigna era «Ganan cuando su equipo tiene todas sus piezas en el lugar correcto». ¿Cómo cambia eso lo que entendían por «ganar»?
+   - La consigna era "Ganan cuando su equipo tiene todas sus piezas en el lugar correcto". ¿Cómo cambia eso lo que entendían por "ganar"?
    - ¿Qué se hizo para que se convirtieran en un equipo? (Elegir un nombre; escribirlo en el sobre; gritarlo).
    - ¿Qué ventajas tiene ser un equipo? (Es más divertido; sos parte de algo más grande, de una meta mayor; podés usar las mejores habilidades y conocimientos de muchas personas distintas).
    - ¿Qué desventajas tiene? (Se tiende a competir con otros equipos, aunque no ayude; puede que no busques recursos o ayuda afuera; a veces lleva más tiempo).
    - ¿Qué ventajas tiene trabajar en un equipo con muchas personas distintas, con distintos conocimientos y habilidades? (Se puede hacer más; como tener más piezas, hay más ideas).
-6. Cerrá: «Esta actividad mostró cómo cada uno en un grupo puede tener un rol importante aunque no tenga el título de "líder". Cada uno tenía sus piezas, que solo él podía usar. Es como las habilidades y capacidades que tienen: nadie puede usarlas por ustedes, las tienen que usar ustedes. Los demás no siempre saben qué pueden aportar. Ustedes saben qué pueden aportar, y por eso también saben mejor cuándo hacerlo. Los buenos líderes pueden hacer mucho, pero no todo. Necesitan seguidores con la inteligencia o la confianza para saber cuándo y cómo usar sus habilidades y talentos para el grupo».
+6. Cerrá: "Esta actividad mostró cómo cada uno en un grupo puede tener un rol importante aunque no tenga el título de 'líder'. Cada uno tenía sus piezas, que solo él podía usar. Es como las habilidades y capacidades que tienen: nadie puede usarlas por ustedes, las tienen que usar ustedes. Los demás no siempre saben qué pueden aportar. Ustedes saben qué pueden aportar, y por eso también saben mejor cuándo hacerlo. Los buenos líderes pueden hacer mucho, pero no todo. Necesitan seguidores con la inteligencia o la confianza para saber cuándo y cómo usar sus habilidades y talentos para el grupo".
 
 ### 3. Práctica: ¿Te acordás? (20 minutos)
 Los protagonistas identifican sus propias cualidades de liderazgo y sus roles en un equipo.
-1. Mostrá el papelógrafo «Acciones de liderazgo»: «En la actividad anterior, quizás alguien dio un paso al frente para ayudar a su equipo; en otros equipos quizás no. Igual, hablamos de cómo lograron tener éxito e identificaron algunas cosas que hicieron para lograrlo. Muchas están en este papelógrafo. ¿Me olvidé de alguna?». Sumá lo que propongan.
-2. «Conversen con su equipo sobre cómo armaron el rompecabezas. Piensen en cada acción de liderazgo, de la 1 a la 8, y busquen ejemplos concretos de cuándo alguien del equipo la hizo: un momento en que alguien tuvo una buena idea, hizo una sugerencia o se tomó una decisión. Identifiquen quién lo hizo. Traten de encontrar una acción de liderazgo para cada integrante».
-3. Recorré escuchando. Ayudá a que incluyan a todos. Si no encuentran una acción para alguien, averiguá qué hizo y relacionalo con una acción: si solo puso su pieza, puede ser «hacer sugerencias», o se puede sumar a la lista una acción como «hacer un aporte». Si alguien habló poco, quizás su acción fue «escuchar a los demás» o «pedirle a alguien que repita o aclare lo que dijo».
-4. Repartí la Hoja 1 y que cada uno ponga su nombre: «Esta lista sirve para llevar la cuenta de las acciones de liderazgo que saben usar. Piensen solos qué acciones tomaron en el rompecabezas y escriban un ejemplo de tres o cuatro palabras en la columna del medio. Piensen también en otros grupos o equipos en los que estuvieron e identifiquen las acciones que usaron ahí. Acuérdense: son acciones que pudieron tomar fueran el líder o un integrante más. Cuando terminen, piensen cuáles les gustaría hacer más seguido y elijan al menos una que les gustaría hacer mejor, aunque ya hayan mostrado que pueden. Marquen una "X" en la columna de la derecha».
+1. Mostrá el papelógrafo "Acciones de liderazgo": "En la actividad anterior, quizás alguien dio un paso al frente para ayudar a su equipo; en otros equipos quizás no. Igual, hablamos de cómo lograron tener éxito e identificaron algunas cosas que hicieron para lograrlo. Muchas están en este papelógrafo. ¿Me olvidé de alguna?". Sumá lo que propongan.
+2. "Conversen con su equipo sobre cómo armaron el rompecabezas. Piensen en cada acción de liderazgo, de la 1 a la 8, y busquen ejemplos concretos de cuándo alguien del equipo la hizo: un momento en que alguien tuvo una buena idea, hizo una sugerencia o se tomó una decisión. Identifiquen quién lo hizo. Traten de encontrar una acción de liderazgo para cada integrante".
+3. Recorré escuchando. Ayudá a que incluyan a todos. Si no encuentran una acción para alguien, averiguá qué hizo y relacionalo con una acción: si solo puso su pieza, puede ser "hacer sugerencias", o se puede sumar a la lista una acción como "hacer un aporte". Si alguien habló poco, quizás su acción fue "escuchar a los demás" o "pedirle a alguien que repita o aclare lo que dijo".
+4. Repartí la Hoja 1 y que cada uno ponga su nombre: "Esta lista sirve para llevar la cuenta de las acciones de liderazgo que saben usar. Piensen solos qué acciones tomaron en el rompecabezas y escriban un ejemplo de tres o cuatro palabras en la columna del medio. Piensen también en otros grupos o equipos en los que estuvieron e identifiquen las acciones que usaron ahí. Acuérdense: son acciones que pudieron tomar fueran el líder o un integrante más. Cuando terminen, piensen cuáles les gustaría hacer más seguido y elijan al menos una que les gustaría hacer mejor, aunque ya hayan mostrado que pueden. Marquen una 'X' en la columna de la derecha".
 5. Conversen (la segunda, la tercera y la cuarta son las más importantes; la última pueden charlarla en parejas o de a tres):
    - ¿Qué acción de liderazgo de las que hablamos no se les había ocurrido antes?
    - ¿En qué situación usaron una de estas acciones sin darse cuenta de que estaban liderando?
@@ -224,14 +224,14 @@ Los protagonistas identifican sus propias cualidades de liderazgo y sus roles en
    - ¿En qué momento próximo podrían probar una de las acciones que quieren hacer más?
    - ¿De qué acción de liderazgo propia están más contentos u orgullosos?
 6. **Juntá la Hoja 1 de cada uno**: se vuelve a usar en [Mi Rol de Liderazgo](/activities/mi-rol-de-liderazgo/).
-7. Cerrá: «Por lo que conversamos, está claro que todos tomaron acciones de líderes en situaciones en las que no eran el líder "oficial". Es importante darse cuenta de que, prestando atención a lo que el grupo necesita, pueden ayudar a liderar con la acción justa en el momento justo».
+7. Cerrá: "Por lo que conversamos, está claro que todos tomaron acciones de líderes en situaciones en las que no eran el líder 'oficial'. Es importante darse cuenta de que, prestando atención a lo que el grupo necesita, pueden ayudar a liderar con la acción justa en el momento justo".
 
 ### 4. Aplicación: ¿Qué haría un líder? (30 minutos)
 Los protagonistas identifican acciones de liderazgo para resolver problemas comunes de un grupo.
-1. «Aprendieron las acciones que un líder puede tomar para que el grupo o el equipo no se desvíe, y vieron cómo otros integrantes pueden usarlas para que el grupo avance, aunque no sean el líder designado. También vieron con qué acciones se sienten más cómodos y cuáles quieren mejorar. Ahora quiero que piensen cómo usarían las acciones de liderazgo en distintas situaciones».
-2. Armá grupos de tres a cinco, distintos de los equipos anteriores, con un número par de grupos. Dale a cada grupo una tarjeta roja o verde: «Voy a describir situaciones que pueden pasar en un grupo o equipo. Les doy un par de minutos para decidir con su grupo qué acción de liderazgo tomarían. Tengan en cuenta las cualidades de un buen líder de la sesión pasada, que están acá».
+1. "Aprendieron las acciones que un líder puede tomar para que el grupo o el equipo no se desvíe, y vieron cómo otros integrantes pueden usarlas para que el grupo avance, aunque no sean el líder designado. También vieron con qué acciones se sienten más cómodos y cuáles quieren mejorar. Ahora quiero que piensen cómo usarían las acciones de liderazgo en distintas situaciones".
+2. Armá grupos de tres a cinco, distintos de los equipos anteriores, con un número par de grupos. Dale a cada grupo una tarjeta roja o verde: "Voy a describir situaciones que pueden pasar en un grupo o equipo. Les doy un par de minutos para decidir con su grupo qué acción de liderazgo tomarían. Tengan en cuenta las cualidades de un buen líder de la sesión pasada, que están acá".
 3. Leé la primera situación de la tabla de abajo y sus dos respuestas de ejemplo, la más directa y la menos directa. Asegurate de que entiendan la diferencia.
-4. «Ahora leo otra situación. Si su grupo tiene tarjeta roja, piensen una respuesta de un líder más directo. Si tiene verde, la de un líder menos directo. ¿Listos?». Leé la situación, dales unos 2 minutos y pedí que comparta al menos un grupo rojo y uno verde.
+4. "Ahora leo otra situación. Si su grupo tiene tarjeta roja, piensen una respuesta de un líder más directo. Si tiene verde, la de un líder menos directo. ¿Listos?". Leé la situación, dales unos 2 minutos y pedí que comparta al menos un grupo rojo y uno verde.
 5. Repetí con las demás situaciones, alternando para que los grupos rojos y verdes den respuestas de los dos estilos (podés hacer que intercambien tarjetas), y que todos los grupos compartan al menos una vez con todo el grupo. Si les cuesta mucho armar respuestas estrictamente más o menos directas, dale menos importancia a eso y concentrate en que den una respuesta de liderazgo razonable; para algunos grupos alcanza.
 6. Conversen (la segunda, la tercera, la cuarta y la quinta son las más importantes):
    - ¿Qué situaciones les parecieron más difíciles o desafiantes?
@@ -241,18 +241,18 @@ Los protagonistas identifican acciones de liderazgo para resolver problemas comu
    - ¿Qué harían distinto la próxima vez que sean integrantes de un grupo o equipo?
    - ¿Qué harían distinto la próxima vez que sean el líder formal de un grupo?
    - ¿Cómo tomó decisiones su grupo en esta actividad? ¿Alguien usó una acción de liderazgo para que el grupo avanzara?
-7. Cerrá: «Con estos ejemplos se ve que no hay una sola forma de resolver los desafíos que aparecen en un grupo o equipo. ¡Hasta es probable que a su grupo le haya costado ponerse de acuerdo en la respuesta! Y por las diferencias de personalidad, distintas personas pueden ser igual de efectivas usando distintas acciones. Como integrantes de un grupo, pueden estar atentos a lo que pasa y decidir qué tan directos quieren ser cuando ven que hace falta una acción de liderazgo. Lo importante es conocer las acciones que pueden tomar para liderar un grupo y usar las que son sus fortalezas».
+7. Cerrá: "Con estos ejemplos se ve que no hay una sola forma de resolver los desafíos que aparecen en un grupo o equipo. ¡Hasta es probable que a su grupo le haya costado ponerse de acuerdo en la respuesta! Y por las diferencias de personalidad, distintas personas pueden ser igual de efectivas usando distintas acciones. Como integrantes de un grupo, pueden estar atentos a lo que pasa y decidir qué tan directos quieren ser cuando ven que hace falta una acción de liderazgo. Lo importante es conocer las acciones que pueden tomar para liderar un grupo y usar las que son sus fortalezas".
 
 ## Cierre
 ### Evaluación: Contame más (10 minutos)
 Los protagonistas repasan y refuerzan lo aprendido sobre los roles de líder e integrante en un grupo.
-1. Que lleven la Hoja 1. «Pónganse al lado de quien quieran (si son impares, participo yo). Imaginen que tengo una flor amarilla y una roja. Decidan ya quién se queda con cada una. Los de la flor amarilla, formen una ronda mirando al centro. Los de la roja, una ronda adentro, mirando hacia afuera, hacia su pareja». Quedan dos rondas concéntricas, en parejas frente a frente.
-2. «Cuéntenle a su pareja una o dos razones por las que es importante tener en el grupo personas de distintos orígenes y con distintas ideas. Tienen unos 2 minutos para los dos. ¡Ya!».
-3. A los 2 o 3 minutos: «La ronda de adentro se corre tres personas a la derecha. Con su nueva pareja, hablen de qué acciones de liderazgo podrían tomar si quisieran inspirar a otros en un grupo. Escuchen bien y estén listos para sugerir formas de inspirar. ¡Ya!».
-4. A los 2 o 3 minutos: «Ahora la ronda de afuera se corre cuatro personas a la derecha. Con su nueva pareja, hablen de las acciones de la Hoja 1 que les gustaría hacer más. Escuchen las ideas de su pareja para practicarlas. ¡Arranquen!». Con un grupo chico, elegí cuántos lugares correrse para que siempre toque alguien nuevo.
-5. A los 2 o 3 minutos, terminá y cerrá: «Hoy aprendimos qué acciones puede tomar un líder para que un grupo tenga éxito. Vimos que muchas las puede hacer cualquiera del grupo cuando ve que ayudarían al equipo. Y aprendimos que se pueden usar de formas un poco distintas, según queramos ser más o menos directos. Quiero que busquen ejemplos de estas acciones en casa, en la escuela, en los equipos deportivos y en otros lugares. La próxima vez les voy a pedir que compartan algunos. Antes de irse, devuélvanme la Hoja 1».
+1. Que lleven la Hoja 1. "Pónganse al lado de quien quieran (si son impares, participo yo). Imaginen que tengo una flor amarilla y una roja. Decidan ya quién se queda con cada una. Los de la flor amarilla, formen una ronda mirando al centro. Los de la roja, una ronda adentro, mirando hacia afuera, hacia su pareja". Quedan dos rondas concéntricas, en parejas frente a frente.
+2. "Cuéntenle a su pareja una o dos razones por las que es importante tener en el grupo personas de distintos orígenes y con distintas ideas. Tienen unos 2 minutos para los dos. ¡Ya!".
+3. A los 2 o 3 minutos: "La ronda de adentro se corre tres personas a la derecha. Con su nueva pareja, hablen de qué acciones de liderazgo podrían tomar si quisieran inspirar a otros en un grupo. Escuchen bien y estén listos para sugerir formas de inspirar. ¡Ya!".
+4. A los 2 o 3 minutos: "Ahora la ronda de afuera se corre cuatro personas a la derecha. Con su nueva pareja, hablen de las acciones de la Hoja 1 que les gustaría hacer más. Escuchen las ideas de su pareja para practicarlas. ¡Arranquen!". Con un grupo chico, elegí cuántos lugares correrse para que siempre toque alguien nuevo.
+5. A los 2 o 3 minutos, terminá y cerrá: "Hoy aprendimos qué acciones puede tomar un líder para que un grupo tenga éxito. Vimos que muchas las puede hacer cualquiera del grupo cuando ve que ayudarían al equipo. Y aprendimos que se pueden usar de formas un poco distintas, según queramos ser más o menos directos. Quiero que busquen ejemplos de estas acciones en casa, en la escuela, en los equipos deportivos y en otros lugares. La próxima vez les voy a pedir que compartan algunos. Antes de irse, devuélvanme la Hoja 1".
 
-Las tres últimas preguntas de «Un problema rompecabezas» evalúan el primer objetivo; la Hoja 1 y la conversación de «¿Te acordás?», el segundo; «Contame más», los tres.
+Las tres últimas preguntas de "Un problema rompecabezas" evalúan el primer objetivo; la Hoja 1 y la conversación de "¿Te acordás?", el segundo; "Contame más", los tres.
 
 ### Papelógrafo: Acciones de liderazgo
 1. Compartir una visión, una meta o un plan.
@@ -265,7 +265,7 @@ Las tres últimas preguntas de «Un problema rompecabezas» evalúan el primer o
 8. Resumir ideas, decisiones y planes.
 
 ### Hoja 1: Soy líder
-¿Qué acciones de liderazgo tomaste alguna vez? Escribí un ejemplo en la columna del medio. ¿Cuáles te gustaría aprender a hacer más? Marcá una «X» en la columna de la derecha. Tu nombre: ____________
+¿Qué acciones de liderazgo tomaste alguna vez? Escribí un ejemplo en la columna del medio. ¿Cuáles te gustaría aprender a hacer más? Marcá una "X" en la columna de la derecha. Tu nombre: ____________
 | Acciones de liderazgo | ¡Puedo hacerlo! | ¡Quiero hacerlo más! |
 |---|---|---|
 | Compartir una visión, una meta o un plan | | |
@@ -281,14 +281,14 @@ Las tres últimas preguntas de «Un problema rompecabezas» evalúan el primer o
 Leé cada situación y la acción. Designá uno o más grupos para pensar una acción más directa y otro u otros para una menos directa, y asegurate de que todos prueben las dos miradas. Podés leerlas en cualquier orden. Hay muchas respuestas posibles: lo más importante es el razonamiento. Además de las preferencias personales, hay preferencias culturales por un liderazgo más o menos directo; averiguá cuál se prefiere en tu comunidad.
 | Situación | ¿Qué podría decir un líder para…? | Más directo | Menos directo |
 |---|---|---|---|
-| Al equipo le pidieron ayudar con un problema concreto de la escuela, pero no logra ponerse de acuerdo en qué enfocarse. | Compartir una visión, meta o idea sobre el tema | «Estamos hablando de un montón de temas distintos. Creo que tenemos que volver al objetivo de la reunión, que es…» | «Escucho muchos temas e ideas distintas. ¿Qué tema les parece a todos el más importante para enfocarnos ahora?» |
-| El grupo lleva más de una hora tratando de resolver un problema y la gente se está cansando. | Inspirar y alentar a otros | «Esto que estamos haciendo es muy importante y ya casi terminamos. Pongamos todos un poco más de esfuerzo para terminar bien». | «Me alegra mucho que estemos hablando de este problema, porque es muy importante para que nos vaya bien, ¡y ya casi lo tenemos resuelto!» |
-| El grupo está organizando una fiesta. | Aportar ideas | «Pidámosle a Luisa que haga la torta y se encargue de la comida». | «¿Qué les parece pedirle a Luisa que haga la torta y se encargue de la comida?» |
-| Los integrantes se están enojando mientras discuten cuál es la mejor solución a un problema. | Hacer sugerencias | «Tomemos un descanso de 10 minutos para que todos se relajen y vuelvan a enfocarse». | «¿Tomamos un descanso de unos minutos, o cortamos la reunión ahora y seguimos la próxima?» |
-| Se habla de las dos posturas de un tema, pero hace rato que no aparece información ni ideas nuevas. | Ayudar a tomar decisiones | «Creo que ya escuchamos todo sobre el tema desde las dos posturas. ¿Están listos para votar?» | «Compartimos mucho sobre el tema. Propongo que cada uno pueda decir una cosa más si quiere, y después votemos». |
-| En una discusión acalorada, varios hablan al mismo tiempo. | Escuchar a los demás | «Hablemos de a uno, así escuchamos lo que todos tienen para decir». | «Me pregunto si a otros también les cuesta escuchar a más de uno a la vez, como a mí». |
-| Aunque la conversación está muy animada, algunos no dijeron nada. | Ayudar a otros a hablar y compartir sus ideas | «Muchos ya hablamos de esto, pero no escuchamos qué piensa Santi. Santi, ¿querés agregar algo?» | «Muchos compartieron su opinión, pero varios se quedaron callados. Me pregunto si alguien que no habló quiere decir algo ahora». |
-| La reunión está por terminar. Se tomaron varias decisiones y se compartieron muchas ideas. | Resumir ideas, decisiones y planes | «Si tuviera que resumir lo que decidimos, diría…» | «Ya casi es la hora de terminar. ¿Alguien puede resumir lo que decidimos hacer?» |
+| Al equipo le pidieron ayudar con un problema concreto de la escuela, pero no logra ponerse de acuerdo en qué enfocarse. | Compartir una visión, meta o idea sobre el tema | "Estamos hablando de un montón de temas distintos. Creo que tenemos que volver al objetivo de la reunión, que es…" | "Escucho muchos temas e ideas distintas. ¿Qué tema les parece a todos el más importante para enfocarnos ahora?" |
+| El grupo lleva más de una hora tratando de resolver un problema y la gente se está cansando. | Inspirar y alentar a otros | "Esto que estamos haciendo es muy importante y ya casi terminamos. Pongamos todos un poco más de esfuerzo para terminar bien". | "Me alegra mucho que estemos hablando de este problema, porque es muy importante para que nos vaya bien, ¡y ya casi lo tenemos resuelto!" |
+| El grupo está organizando una fiesta. | Aportar ideas | "Pidámosle a Luisa que haga la torta y se encargue de la comida". | "¿Qué les parece pedirle a Luisa que haga la torta y se encargue de la comida?" |
+| Los integrantes se están enojando mientras discuten cuál es la mejor solución a un problema. | Hacer sugerencias | "Tomemos un descanso de 10 minutos para que todos se relajen y vuelvan a enfocarse". | "¿Tomamos un descanso de unos minutos, o cortamos la reunión ahora y seguimos la próxima?" |
+| Se habla de las dos posturas de un tema, pero hace rato que no aparece información ni ideas nuevas. | Ayudar a tomar decisiones | "Creo que ya escuchamos todo sobre el tema desde las dos posturas. ¿Están listos para votar?" | "Compartimos mucho sobre el tema. Propongo que cada uno pueda decir una cosa más si quiere, y después votemos". |
+| En una discusión acalorada, varios hablan al mismo tiempo. | Escuchar a los demás | "Hablemos de a uno, así escuchamos lo que todos tienen para decir". | "Me pregunto si a otros también les cuesta escuchar a más de uno a la vez, como a mí". |
+| Aunque la conversación está muy animada, algunos no dijeron nada. | Ayudar a otros a hablar y compartir sus ideas | "Muchos ya hablamos de esto, pero no escuchamos qué piensa Santi. Santi, ¿querés agregar algo?" | "Muchos compartieron su opinión, pero varios se quedaron callados. Me pregunto si alguien que no habló quiere decir algo ahora". |
+| La reunión está por terminar. Se tomaron varias decisiones y se compartieron muchas ideas. | Resumir ideas, decisiones y planes | "Si tuviera que resumir lo que decidimos, diría…" | "Ya casi es la hora de terminar. ¿Alguien puede resumir lo que decidimos hacer?" |
 
 ## Notas para el educador
 - Es clave que digas las consignas del rompecabezas tal como están escritas y que, si preguntan, solo las repitas: el aprendizaje sale de que descubran solos que tienen que buscar piezas en otros equipos.

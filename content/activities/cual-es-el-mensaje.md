@@ -8,7 +8,7 @@ summary: "Ver jugando cómo cambia un mensaje cuando se comparte, y qué control
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Cuál es el mensaje?» (p. 58)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Cuál es el mensaje?\" (p. 58)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
     url: ""
-  - title: "Set de actividades Prosperidad y Vida Sana: «¿Cuál es el mensaje?» (referencia alternativa)"
+  - title: "Set de actividades Prosperidad y Vida Sana: \"¿Cuál es el mensaje?\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -148,10 +148,10 @@ Una variante del teléfono descompuesto en la que el mensaje pasa de boca en boc
 - ¿Qué fue más fácil de deformar, las palabras o los dibujos? ¿Qué se parece a lo que pasa con los mensajes reenviados?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Cuál es el mensaje?», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Cuál es el mensaje?", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Cuál es el mensaje?».
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título «¿Cuál es el mensaje?», en «Set de actividades Prosperidad y Vida Sana» (2024); enlace en las referencias.
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Cuál es el mensaje?".
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título "¿Cuál es el mensaje?", en "Set de actividades Prosperidad y Vida Sana" (2024); enlace en las referencias.

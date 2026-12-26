@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Hoja «Cada oveja con su pareja», con los nombres de la manada y una lista de profesiones
+  - "Hoja \"Cada oveja con su pareja\", con los nombres de la manada y una lista de profesiones"
   - Pizarrón o afiche
   - Lápices
 tools: []
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -144,17 +144,17 @@ Una actividad de expresión oral para analizar qué rol de género le atribuye l
 - Fomentar la igualdad de oportunidades entre varones y mujeres en el trabajo.
 
 ## Preparación
-Armá la hoja «Cada oveja con su pareja»: los nombres de los lobatos en una columna y, en otra, profesiones marcadas por estereotipos. Por ejemplo: bombero, presidente, azafata, secretaria, futbolista, abogado, diseñador de videojuegos, ama de casa, gerente de una empresa.
+Armá la hoja "Cada oveja con su pareja": los nombres de los lobatos en una columna y, en otra, profesiones marcadas por estereotipos. Por ejemplo: bombero, presidente, azafata, secretaria, futbolista, abogado, diseñador de videojuegos, ama de casa, gerente de una empresa.
 
 ## Desarrollo
 1. Por seisenas, unan con flechas a cada compañero con la profesión que podría tener de grande. Tienen que ponerse de acuerdo.
-2. Pasen los resultados al pizarrón para que todos vean qué profesión le «tocó» a cada uno.
+2. Pasen los resultados al pizarrón para que todos vean qué profesión le "tocó" a cada uno.
 3. Pregunten si cada uno está contento con lo que le tocó, y armen otra lista con la profesión que cada uno elegiría.
 4. Debate:
    - ¿Por qué nos resulta raro un varón secretario, enfermero o azafato?
    - ¿Y una mujer gerenta, presidenta o plomera?
    - ¿En cuántas casas el papá se ocupa de la casa? ¿Y la mamá? ¿Está bien así? ¿Es justo?
-5. Ronda personal: «Carlos, ¿podrías ser secretario de grande? ¿Por qué?». «Ana, ¿podrías ser bombera?».
+5. Ronda personal: "Carlos, ¿podrías ser secretario de grande? ¿Por qué?". "Ana, ¿podrías ser bombera?".
 6. Cerrá dejando claro que cada uno puede ser lo que se proponga, más allá de lo que diga la sociedad.
 
 > **Nota para el educador:** las familias son diversas. Formulá las preguntas sobre la casa sin suponer que todos tienen mamá y papá, y sin exponer situaciones familiares.

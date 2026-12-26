@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Pathfinder Wiki: Amarres - Pathfinder Wiki (2022)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-SA 4.0"
   url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-sa/4.0/88x31.png"
-  note: "Adaptación de «AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)», de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
+  note: "Adaptación de \"AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)\", de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -231,7 +231,7 @@ Create at least three of the following items:
 El amarre continuo es una técnica divertida. Se usa para hacer estantes, mesas y otras estructuras.
 
 Comentarios sobre las imágenes:
-1. Palos de apoyo debajo de los palos de la «superficie».
+1. Palos de apoyo debajo de los palos de la "superficie".
 2. Se ata el hilo al palo de apoyo con un ballestrinque.
 3. Ballestrinque, sube por encima del palo de superficie, baja y cruza por debajo del palo de apoyo, y sube por encima del segundo palo de superficie.
 4. Detalle del amarre visto desde arriba.

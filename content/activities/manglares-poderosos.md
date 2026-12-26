@@ -185,7 +185,7 @@ Aprendé cómo los bosques de manglar protegen las áreas costeras contra mareas
 ## Cierre
 - ¿Cómo protegen los manglares las áreas costeras?
 - ¿Qué especies viven en los manglares?
-- ¿Qué compromiso adquieres para proteger los manglares?
+- ¿Qué compromiso asumís para proteger los manglares?
 
 ---
 ## Texto original completo de la actividad

@@ -8,7 +8,7 @@ summary: "Reconocer las propias cualidades y habilidades y cómo usarlas para bu
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session EM1: Where do I want to work?»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session EM1: Where do I want to work?\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -65,7 +65,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -136,9 +136,9 @@ La empleabilidad es la capacidad de conseguir y mantener un trabajo justo y segu
 
 **Parte 2: ¿cómo uso mis habilidades? (45 minutos)**
 Colgá tres afiches con los factores de la empleabilidad (o fotocopialos, o leelos):
-- **Lo que tengo («activos»):** conocimientos (lo que sabés); habilidades (cómo usás lo que sabés); activos de base (¿sos confiable y honesto?); activos intermedios (habilidades propias de un oficio y habilidades clave como comunicarse y resolver problemas); atributos personales clave (motivación e iniciativa).
-- **Cómo lo pongo en juego («despliegue»):** conocerse (qué intereses y capacidades tengo para trabajar); conocer las oportunidades que hay; saber tomar decisiones; saber buscar trabajo (y, mejor, uno que se ajuste a lo que esperás); poder adaptarse a los cambios del mercado laboral.
-- **Cómo lo presento («presentación»):** el CV; los títulos y certificados de estudios y de oficios; cómo te manejás en una entrevista; tu experiencia y tus antecedentes.
+- **Lo que tengo ("activos"):** conocimientos (lo que sabés); habilidades (cómo usás lo que sabés); activos de base (¿sos confiable y honesto?); activos intermedios (habilidades propias de un oficio y habilidades clave como comunicarse y resolver problemas); atributos personales clave (motivación e iniciativa).
+- **Cómo lo pongo en juego ("despliegue"):** conocerse (qué intereses y capacidades tengo para trabajar); conocer las oportunidades que hay; saber tomar decisiones; saber buscar trabajo (y, mejor, uno que se ajuste a lo que esperás); poder adaptarse a los cambios del mercado laboral.
+- **Cómo lo presento ("presentación"):** el CV; los títulos y certificados de estudios y de oficios; cómo te manejás en una entrevista; tu experiencia y tus antecedentes.
 
 1. **Recorrer (15 minutos).** Cada uno recorre los afiches y busca relaciones entre su lista y los factores. ¿Pueden reconocer sus activos, su despliegue y su presentación en la lista que hicieron? ¿Se les ocurren habilidades que se olvidaron y quieren sumar después de leer los afiches?
 2. **En grupos de 3 o 4 (20 minutos).** Comparten y discuten. Acuerdan qué hace falta para buscar trabajo y lo dividen en **imprescindible** y **deseable**. Cada uno actualiza su lista personal y la compara con la del grupo para ver qué le falta.
@@ -147,11 +147,11 @@ Colgá tres afiches con los factores de la empleabilidad (o fotocopialos, o leel
 Todos juntos (10 minutos): cada grupo comparte tres activos, tres factores de despliegue y tres de presentación. ¿Qué es lo primero que cada uno va a trabajar?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - Lo que se aprende en el scoutismo (liderar una patrulla, organizar un campamento, servir a la comunidad) también cuenta como experiencia y habilidad: animalos a sumarlo a su lista.
-- Una actividad cercana, más centrada en cómo se ve uno y cómo lo ven los demás: [«Conocete a Vos Mismo»](/activities/conocete-a-vos-mismo/) (ASDE).
+- Una actividad cercana, más centrada en cómo se ve uno y cómo lo ven los demás: ["Conocete a Vos Mismo"](/activities/conocete-a-vos-mismo/) (ASDE).
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session EM1: Where do I want to work?». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session EM1: Where do I want to work?". Traducción y adaptación: Fogata de Recursos.

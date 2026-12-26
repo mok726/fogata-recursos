@@ -8,9 +8,9 @@ summary: "Pensar en dar a los demás (plata, cosas o tiempo) y practicar regalar
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Practicing giving»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Practicing giving\""
 original: false
-Origin: "CFPB - Building Blocks «Practicing giving»"
+Origin: "CFPB - Building Blocks \"Practicing giving\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -22,7 +22,7 @@ age_group:
 - "manada"
 momento: "día o noche"
 materials:
-- "El libro «Those Shoes» de Maribeth Boelts (opcional; ver notas) u otro cuento sobre regalar"
+- "El libro \"Those Shoes\" de Maribeth Boelts (opcional; ver notas) u otro cuento sobre regalar"
 - "Un dibujo de un par de zapatos por chico, para pintar"
 - "Crayones, fibras o lápices de colores"
 - "Papelitos con el nombre de cada chico, doblados"
@@ -55,14 +55,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/practicing-giving/"
-  caption: "«Practicing giving», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Practicing giving\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_practicing-giving_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Practicing giving»"
+- title: "Building Blocks Teacher Guide: \"Practicing giving\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -135,7 +135,7 @@ Mucha gente trata de ayudar a los demás. A veces dan plata a un familiar o un a
 
 ## Desarrollo
 1. **Introducción.** Podés leer el resumen para presentar la idea de dar. Preguntá en qué se diferencia **dar** de **compartir**: cuando compartís algo, en general te lo devuelven; cuando lo das, no. Si compartís un juguete con un amigo, después lo recuperás; si se lo regalás, se lo queda. Palabra clave: **donar**, dar algo (plata, comida, ropa) para ayudar a una persona o a una organización.
-2. **El cuento.** Contá que van a escuchar la historia de alguien que regala algo. En «Those Shoes», Jeremy quiere unas zapatillas que tienen todos; cuando por fin consigue unas de segunda mano, le quedan chicas, y termina regalándoselas a Antonio, un compañero que las necesita más. Después preguntá:
+2. **El cuento.** Contá que van a escuchar la historia de alguien que regala algo. En "Those Shoes", Jeremy quiere unas zapatillas que tienen todos; cuando por fin consigue unas de segunda mano, le quedan chicas, y termina regalándoselas a Antonio, un compañero que las necesita más. Después preguntá:
    - ¿Jeremy quería regalarle las zapatillas a Antonio al principio?
    - ¿Por qué lo hizo?
    - ¿Cómo se sintió?
@@ -143,7 +143,7 @@ Mucha gente trata de ayudar a los demás. A veces dan plata a un familiar o un a
 3. Invitalos a contar alguna vez que le dieron algo a alguien y cómo se sintieron.
 4. **Los zapatos.** Repartí los dibujos y los colores. Cada uno pinta su par de zapatos, que después va a regalarle a un compañero. Los de 7 a 9 años pueden escribir un mensaje lindo atrás.
 5. Cada uno saca un papelito de la gorra, sin decir el nombre en voz alta. Que te lo muestre o te lo diga al oído para confirmar que lo leyó bien (a quien le cuesta leer, decíselo vos al oído). Que guarden el papelito sin mostrarlo.
-6. Hagan una ronda con los dibujos. Mostrá cómo se da y se recibe: quien da dice **«Le regalo mis zapatos a (nombre)»** mientras se los entrega, y quien recibe dice **«Gracias»**. Que se miren a los ojos y sonrían. Den toda la vuelta.
+6. Hagan una ronda con los dibujos. Mostrá cómo se da y se recibe: quien da dice **"Le regalo mis zapatos a (nombre)"** mientras se los entrega, y quien recibe dice **"Gracias"**. Que se miren a los ojos y sonrían. Den toda la vuelta.
 
 ## Cierre
 - Cuando todos regalaron sus zapatos, vuelven a sus lugares.
@@ -151,7 +151,7 @@ Mucha gente trata de ayudar a los demás. A veces dan plata a un familiar o un a
 - Pedí voluntarios que cuenten por qué creen que es importante dar a los demás.
 
 ## Notas para el educador
-- El libro «Those Shoes» (Maribeth Boelts y Noah Z. Jones, Candlewick Press, 2007) tiene derechos de sus autores: no se reproduce acá. Si no lo conseguís, contá la historia con tus palabras o usá otro cuento sobre regalar algo querido. El original también sugiere «Un sillón para mi mamá» (*A Chair for My Mother*) de Vera B. Williams, que sí está traducido al castellano.
+- El libro "Those Shoes" (Maribeth Boelts y Noah Z. Jones, Candlewick Press, 2007) tiene derechos de sus autores: no se reproduce acá. Si no lo conseguís, contá la historia con tus palabras o usá otro cuento sobre regalar algo querido. El original también sugiere "Un sillón para mi mamá" (*A Chair for My Mother*) de Vera B. Williams, que sí está traducido al castellano.
 - En la Manada encaja con la Buena Acción y con la idea de dar sin esperar nada a cambio.
 
 ## Texto original completo de la actividad
@@ -254,6 +254,6 @@ Practicing giving with shoes
 Practicing giving
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Practicing giving»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/practicing-giving/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Practicing giving"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/practicing-giving/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

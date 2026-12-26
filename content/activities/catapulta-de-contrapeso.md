@@ -71,7 +71,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Knight's Trebuchet» (2011)"
+  - title: "Ropes and Poles, \"Knight's Trebuchet\" (2011)"
     url: "https://ropesandpoles.blogspot.com/2011/11/knights-trebuchet-simple-quick-scout.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -87,7 +87,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Knight's Trebuchet» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Knight's Trebuchet\" (CC BY-NC-SA 2.5)"
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -187,4 +187,4 @@ Prueben agregar en la punta del brazo una bolsita de tela colgando: ¿llega más
 - Antes de cualquier construcción: revisá sogas y palos (sin rajaduras ni partes podridas), guantes para los que tiran de sogas, y nadie se sube a nada hasta que un dirigente lo revise.
 
 ---
-**Fuente:** adaptada de la entrada «Knight's Trebuchet» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2011/11/knights-trebuchet-simple-quick-scout.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Knight's Trebuchet" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2011/11/knights-trebuchet-simple-quick-scout.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -8,9 +8,9 @@ summary: "Recorrer un sendero en silencio y recordar los 24 objetos fuera de lug
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Kim en el sendero», área Creatividad, p. 82. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Kim en el sendero\", área Creatividad, p. 82. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -52,7 +52,7 @@ tags:
   - "silencio"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -127,7 +127,7 @@ En un campamento, la Manada recorre un sendero donde los dirigentes dejaron 24 o
 ## Desarrollo
 1. Lobatos y lobeznas recorren el sendero en silencio total, tratando de recordar lo que descubren. No se puede anotar.
 2. Los dirigentes caminan entre ellos sin mostrar sorpresa y cuidando que se cumplan las reglas.
-3. Al final, cada seisena arma la lista más completa posible de lo que vio. Dos puntos por cada «descubrimiento»: gana la seisena con más puntos.
+3. Al final, cada seisena arma la lista más completa posible de lo que vio. Dos puntos por cada "descubrimiento": gana la seisena con más puntos.
 4. Se vuelve por el mismo sendero, parando en cada situación para que todos la vean y levantando los objetos para dejar el lugar como estaba.
 
 ## Cierre
@@ -138,11 +138,11 @@ En un campamento, la Manada recorre un sendero donde los dirigentes dejaron 24 o
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Kim en el sendero». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Kim en el sendero". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Kim en el sendero» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Kim en el sendero" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 KIM EN EL SENDERO
 

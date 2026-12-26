@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -91,7 +91,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ rama_rovers:
 # ¡Dedicame un Hat-Trick!
 
 ## Resumen
-Un juego de tablero, como la oca, con 35 casillas de fútbol. Relaciona conceptos futboleros con valores humanos (amistad, sinceridad, solidaridad, trabajo en equipo) y sirve para charlar sobre temas cercanos: el estudio, la escuela, el primer cigarrillo, las salidas, faltar a clase, los compañeros que vienen de otros países, la plata, el consumismo. El subtítulo original lo explica: «Marcá dos goles, que el tercero corre por nuestra cuenta».
+Un juego de tablero, como la oca, con 35 casillas de fútbol. Relaciona conceptos futboleros con valores humanos (amistad, sinceridad, solidaridad, trabajo en equipo) y sirve para charlar sobre temas cercanos: el estudio, la escuela, el primer cigarrillo, las salidas, faltar a clase, los compañeros que vienen de otros países, la plata, el consumismo. El subtítulo original lo explica: "Marcá dos goles, que el tercero corre por nuestra cuenta".
 
 ## Cómo funciona cada casilla
 Cada casilla tiene tres partes, y el papel del dirigente es clave:
@@ -165,14 +165,14 @@ Cada casilla tiene tres partes, y el papel del dirigente es clave:
 - **Prueba:** tampoco es cerrada. Si muchos caen en la misma casilla, se puede cambiar.
 
 ## Desarrollo
-1. Dibujen un tablero de 35 casillas, más la salida («pitido inicial»).
+1. Dibujen un tablero de 35 casillas, más la salida ("pitido inicial").
 2. Cada jugador dibuja su camiseta en un papelito (bandera, colores, nombre) y elige un número de dorsal. Los más grandes pueden sumar el nombre de su ídolo, sin que eso distraiga del objetivo.
 3. Se juega con un dado, que hace de pelota. Se puede jugar de a uno o por equipos.
 4. **¿Quién gana?** No gana el primero que hace un gol, sino el que hace un **hat-trick** (tres goles): el primero solo, el segundo ayudando a un compañero, y el tercero... ese ya lo hizo el equipo. Para ganar hay que llegar dos veces a la casilla 35.
 
 ### Las casillas
 1. **Pretemporada** (cuando el equipo se pone a punto). Cuántas amistades se arruinan por no prepararse, por no limpiar el corazón de pequeñas asperezas. *Prueba:* inflá un globo y dale toques sin usar las manos, sin que caiga; en cada toque decí el nombre y el apellido de un compañero.
-2. **Contrato** (el acuerdo entre jugador y club). No todo se negocia: muchas veces negociamos con la amistad («si vos me das, yo te doy»). *Prueba:* escribí en un papel un lema como «Dar sin esperar nada a cambio» y ponelo donde todos lo vean.
+2. **Contrato** (el acuerdo entre jugador y club). No todo se negocia: muchas veces negociamos con la amistad ("si vos me das, yo te doy"). *Prueba:* escribí en un papel un lema como "Dar sin esperar nada a cambio" y ponelo donde todos lo vean.
 3. **Pase** (cuando un jugador se incorpora a un equipo). Todos los días hay personas nuevas que quieren entrar en nuestra vida: ¿qué actitud tomamos? *Prueba:* en 20 segundos, nombrá a las personas que conociste en la última semana (que algún compañero lo confirme). Avanzás una casilla por cada una.
 4. **Equipo.** Trabajar en equipo es hermoso, pero a veces cuesta: si falla uno, pierden todos. *Prueba:* inventá un grito de guerra y que todos lo repitan juntos, bien fuerte.
 5. **Rival.** Todos conocemos a alguien que no nos cae bien. El odio es un arma de doble filo: el daño que creemos hacerle al otro es mucho menor que el que nos hacemos a nosotros. *Prueba:* dale un abrazo a cada uno de tus compañeros.
@@ -180,20 +180,20 @@ Cada casilla tiene tres partes, y el papel del dirigente es clave:
 7. **Debut** (el primer partido en un club nuevo). ¿Se acuerdan del primer día en la escuela o en el campamento? Impone no conocer a nadie, pero seguro alguien más antiguo te dio una mano. *Prueba:* empezá una carta para un compañero que esté pasando por algo así. Dejala en la mesa: los que caigan acá siguen dándole consejos.
 8. **Banco de suplentes.** No siempre hay que llevar la voz cantante, y no por eso hay que enojarse. *Prueba:* te quedás un turno sin tirar y mirás lo que hacen los demás.
 9. **Estrategia.** Nos organizamos para irnos de vacaciones, para salir con amigos o para festejar un cumpleaños... ¿por qué no hacer lo mismo para querer más a nuestra familia o hacerles la vida más fácil a los compañeros? *Prueba:* inflá un globo sin atarlo, repartí a los compañeros por el lugar y soltalo. Si alguien lo agarra antes de que toque el piso, los dos avanzan 3 casillas.
-10. **Premio** (un incentivo, casi siempre en plata, para motivar al jugador). «Si aprobás, te compro la bici». «Si te portás bien, te dejo volver más tarde». ¿Les suena? Cuando uno ama lo que hace, la mejor recompensa es el trabajo bien hecho. *Prueba:* contá en voz alta una situación en la que actuaste solo por el premio. Levantan la mano los que vivieron algo igual: retrocedés una casilla por cada mano.
+10. **Premio** (un incentivo, casi siempre en plata, para motivar al jugador). "Si aprobás, te compro la bici". "Si te portás bien, te dejo volver más tarde". ¿Les suena? Cuando uno ama lo que hace, la mejor recompensa es el trabajo bien hecho. *Prueba:* contá en voz alta una situación en la que actuaste solo por el premio. Levantan la mano los que vivieron algo igual: retrocedés una casilla por cada mano.
 11. **Mitad de cancha** (donde se arman las jugadas). Casi todos estamos en un lugar privilegiado para sacar adelante un montón de proyectos, pero hay chicos como nosotros que no tienen ni el uno por ciento de nuestras oportunidades. *Prueba:* en 20 segundos, nombrá todas las ONG que conozcas. Avanzás una casilla por cada una.
 12. **Presidente** (quien dirige todo el club). ¡Con el jefe nos topamos! Pero si es buena persona y lo da todo por sus jugadores... *Prueba:* escribí un mensaje corto para un buen presidente que cuida a sus jugadores y leelo en voz alta.
 13. **Hinchada.** Aunque a veces no lo notemos, hay mucha gente que nos sigue de cerca, nos aplaude en las buenas y nos alienta en las malas: familia, amigos, docentes. *Prueba:* hagan todos juntos la ola.
 14. **Gambeta** (esquivar a un rival sin perder la pelota). No siempre es fácil gambetear las dificultades del camino: el primer cigarrillo, faltar a clase, apostar, tomar por tomar... *Prueba:* escribí en un papel una situación en la que no pudiste gambetear y te sacaron la pelota. Pasalo: cada compañero te escribe cómo la hubiera gambeteado.
 15. **Asistencia** (darle un buen pase a un compañero para que haga el gol). A veces somos muy individualistas con nuestras cosas, y nos ponemos rápido de acuerdo para criticar o dejar de lado a los más débiles. *Prueba:* decí en voz alta algo que compartirías con cada compañero (algo distinto para cada uno).
 16. **Vestuario** (donde se charla el partido y la estrategia). Qué importante es un buen grupo de amigos que nos ayude, nos corrija cuando hace falta y nos quiera. Las amistades hay que trabajarlas, ¿no? *Prueba:* decí la comida favorita de cada compañero. Avanzás una casilla por cada acierto.
-17. **Entretiempo** (para recuperar fuerzas). ¿Se paran a pensar en su vida, o la viven como un partido sin descanso? *Prueba:* te quedás un turno sin tirar y pensás cómo estás jugando «el partido de tu vida». Mientras, hacé estiramientos. Recibís una bolsa de caramelos para compartir con todos.
+17. **Entretiempo** (para recuperar fuerzas). ¿Se paran a pensar en su vida, o la viven como un partido sin descanso? *Prueba:* te quedás un turno sin tirar y pensás cómo estás jugando "el partido de tu vida". Mientras, hacé estiramientos. Recibís una bolsa de caramelos para compartir con todos.
 18. **Segundo tiempo.** Dicen que segundas partes nunca fueron buenas, pero todos merecemos una segunda oportunidad, y aprovecharla depende de nosotros. *Prueba:* nombrá 5 grandes oportunidades que tenés y que muchos chicos como vos no tienen.
 19. **Árbitro.** Creemos que nuestra familia y los docentes son nuestros árbitros (nos retan porque nos quieren), pero no nos damos cuenta cuando nosotros juzgamos con crueldad a otros por su aspecto, su origen o sus ideas. *Prueba:* con un silbato, a soplidos cortos, imitá una canción. Vos y el primero que la adivine avanzan 3 casillas.
 20. **Refuerzo** (el jugador que llega para mejorar al equipo). Cuando las cosas van mal, una mano amiga es el mejor remedio. *Prueba:* elegí un compañero, tapate los ojos con un pañuelo y dejate guiar por el lugar solo con su voz, esquivando obstáculos.
 21. **Cambio** (sale un jugador y entra otro). No somos de piedra ni máquinas: a veces hay que dejar entrar a personas que nos den una mano y construyan con nosotros un mundo más justo y fraterno. *Prueba:* dibujá un corazón, escribí adentro el nombre de cada compañero y pegátelo a la altura del corazón.
 22. **Cupo de extranjeros** (los clubes tienen un límite de jugadores de otros países). Cada vez llegan más personas de otros países y culturas: ¿las recibimos? ¿Las ayudamos a adaptarse? ¿Las sumamos a nuestro grupo de amigos? *Prueba:* escribí un compromiso para ayudar a las personas que cruzás todos los días. Tus compañeros firman como testigos.
-23. **Estacionar el colectivo** (meter a todo el equipo atrás para que no te hagan goles). A veces hay que defender lo que creemos que está bien y no dejarnos llevar por lo cómodo o por lo que hacen todos (faltar a clase porque falta todo el curso, o dejar a un amigo solo para quedar bien con el grupo). *Prueba:* escribí en un papel algo que hiciste sin sentirlo, solo para no quedar como «el bueno del grupo». Hacé un bollo y embocalo en un tacho a 5 metros.
+23. **Estacionar el colectivo** (meter a todo el equipo atrás para que no te hagan goles). A veces hay que defender lo que creemos que está bien y no dejarnos llevar por lo cómodo o por lo que hacen todos (faltar a clase porque falta todo el curso, o dejar a un amigo solo para quedar bien con el grupo). *Prueba:* escribí en un papel algo que hiciste sin sentirlo, solo para no quedar como "el bueno del grupo". Hacé un bollo y embocalo en un tacho a 5 metros.
 24. **Pelea** (una trifulca entre jugadores). Muchas veces medimos lo grande que es alguien por la cantidad de peleas en las que estuvo. *Prueba:* repasá el último mes. Si no tuviste ninguna pelea ni discusión fuerte, avanzá a la casilla 30. Si llegaste a las manos, retrocedé a la 15.
 25. **Tarjeta roja.** A veces queremos lograr lo que queremos con mentiras o a las piñas, y cuando nos descubren nos ganamos un castigo. *Prueba:* volvé a empezar, y que te sirva para no repetir el error.
 26. **Conferencia de prensa.** ¡Qué bien nos sale hablar mal de los demás! Por algo tenemos dos orejas y una sola boca: para escuchar más de lo que hablamos. *Prueba:* seguí jugando, pero quedate 5 minutos en silencio, escuchando a tus compañeros.
@@ -208,7 +208,7 @@ Cada casilla tiene tres partes, y el papel del dirigente es clave:
 35. **¡¡GOOOL!!** ¡Felicitaciones! Pero falta el segundo para asegurar el triunfo. Aliate con el compañero que menos avanzó y hagan juntos el camino. El tercero no te preocupes: el equipo ya lo hizo por vos. Y no seas egoísta: compartí la victoria con quien te ayudó y con todo el equipo.
 
 ## Cierre
-Al ganador se le puede dar un premio simbólico (una bolsa de caramelos, un diploma, una figura). A todos se les puede dar una postal con el lema «Hacé un hat-trick en tu vida» y la firma de todos los que jugaron.
+Al ganador se le puede dar un premio simbólico (una bolsa de caramelos, un diploma, una figura). A todos se les puede dar una postal con el lema "Hacé un hat-trick en tu vida" y la firma de todos los que jugaron.
 
 > **Nota para el educador:** cambiamos algunos detalles respecto del original. En la casilla 21, en vez de un alfiler, usen cinta adhesiva. Las referencias a otras realidades españolas se pasaron a ejemplos cercanos.
 >

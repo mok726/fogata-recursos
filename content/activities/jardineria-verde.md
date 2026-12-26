@@ -186,7 +186,7 @@ Prepará un recipiente para compost y aprendé cómo la naturaleza recicla los m
 ## Cierre
 - ¿Qué aprendiste sobre el ciclo de la vida y el compostaje?
 - ¿Cómo contribuye el compostaje a la salud de los bosques?
-- ¿Qué compromiso adquieres para seguir cuidando el suelo?
+- ¿Qué compromiso asumís para seguir cuidando el suelo?
 
 ---
 ## Texto original completo de la actividad

@@ -189,7 +189,7 @@ Recolectá materiales del bosque que se pueden usar como papel (corteza, hojas, 
 ## Cierre
 - ¿Qué deseos escribiste y por qué?
 - ¿Cómo te hizo sentir crear el Árbol de Deseos?
-- ¿Qué compromiso adquieres para hacer realidad tus deseos?
+- ¿Qué compromiso asumís para hacer realidad tus deseos?
 
 ---
 ## Texto original completo de la actividad

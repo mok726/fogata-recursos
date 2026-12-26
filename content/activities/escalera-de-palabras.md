@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Un juego de palabras para hacer en papel.
 
 ## Desarrollo
-1. El que dirige elige dos palabras del mismo largo: la de salida y la de llegada. Por ejemplo, «casa» y «mesa».
+1. El que dirige elige dos palabras del mismo largo: la de salida y la de llegada. Por ejemplo, "casa" y "mesa".
 2. Cada jugador tiene que ir de una a otra cambiando una sola letra por paso.
 3. En cada paso tiene que quedar una palabra que exista. Por ejemplo: casa → masa → mesa.
 4. No se vale cambiar dos letras a la vez ni cambiar las letras de lugar.
@@ -169,7 +169,7 @@ Que la palabra de llegada sea de campamento: de LOBO a LOMA, de PALO a PANA, de 
 A short word is chosen, say “jam,” and by altering one letter at a time the players change it to another word of the same length, say “rug.” At each stage a word must be formed, e.g. jam, ram, rag, rug. The player doing it in fewest stages wins. 5, 6, 7, letter words are suitable.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 3, «Changing Words». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 3, "Changing Words". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

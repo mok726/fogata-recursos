@@ -190,7 +190,7 @@ Aprendé diferentes métodos para potabilizar el agua y hacerla segura para bebe
 ## Cierre
 - ¿Qué métodos de potabilización son más efectivos?
 - ¿Cómo pueden ayudar a prevenir enfermedades?
-- ¿Qué compromiso adquieres para asegurar el acceso a agua potable?
+- ¿Qué compromiso asumís para asegurar el acceso a agua potable?
 
 ---
 ## Texto original completo de la actividad

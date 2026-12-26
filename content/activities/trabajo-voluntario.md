@@ -181,7 +181,7 @@ Investigá organizaciones que trabajan contra el hambre en tu comunidad y trabaj
 ## Cierre
 - ¿Qué aprendiste sobre el trabajo de estas organizaciones?
 - ¿Cómo te sentiste al ayudar?
-- ¿Qué compromiso adquieres para seguir ayudando a tu comunidad?
+- ¿Qué compromiso asumís para seguir ayudando a tu comunidad?
 
 ---
 ## Texto original completo de la actividad

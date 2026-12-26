@@ -72,7 +72,7 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
-  - title: "Set de actividades Prosperidad y Vida Sana: «¡Escribamos una misiva!» (referencia alternativa)"
+  - title: "Set de actividades Prosperidad y Vida Sana: \"¡Escribamos una misiva!\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -182,12 +182,12 @@ Escribí cartas a líderes gubernamentales para presionar sobre temas de nutrici
 ## Cierre
 - ¿Qué temas de nutrición abordaste en tu carta?
 - ¿Cómo podés continuar presionando para lograr cambios?
-- ¿Qué compromiso adquieres para involucrarte en temas políticos?
+- ¿Qué compromiso asumís para involucrarte en temas políticos?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó una versión ampliada de esta actividad de la FAO: la carta puede ir a una autoridad o a los miembros del propio grupo scout, suma preguntas como «¿son los medios los culpables o cada uno tiene que informarse?» y, para Manada, preguntas más simples como «¿el tomate es fruta o verdura?», con el título «¡Escribamos una misiva!», en «Set de actividades Prosperidad y Vida Sana» (2024); enlace en las referencias.
+- Guías y Scouts de Chile publicó una versión ampliada de esta actividad de la FAO: la carta puede ir a una autoridad o a los miembros del propio grupo scout, suma preguntas como "¿son los medios los culpables o cada uno tiene que informarse?" y, para Manada, preguntas más simples como "¿el tomate es fruta o verdura?", con el título "¡Escribamos una misiva!", en "Set de actividades Prosperidad y Vida Sana" (2024); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

@@ -188,7 +188,7 @@ Vigilá el desperdicio de comida en tu casa durante una semana y buscá formas d
 ## Cierre
 - ¿Cuánta comida desperdiciaste en una semana?
 - ¿Cómo te sentiste al ver la cantidad de comida desperdiciada?
-- ¿Qué compromiso adquieres para reducir el desperdicio de alimentos?
+- ¿Qué compromiso asumís para reducir el desperdicio de alimentos?
 
 ---
 ## Texto original completo de la actividad

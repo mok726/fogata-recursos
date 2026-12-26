@@ -4,12 +4,12 @@ duration: "45 a 60 minutos"
 duration_detail: "Manada: 45 min. Scouts: 55 min. Caminantes y Rovers: 55 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/cruza-la-atmosfera/"
-description: "Juegos para entender el efecto invernadero, el calentamiento global y la diferencia entre tiempo y clima: una guardiana en la «atmósfera» que atrapa el calor, una «Tierra» que se abriga cada vez más, y tarjetas para separar tiempo de clima."
+description: "Juegos para entender el efecto invernadero, el calentamiento global y la diferencia entre tiempo y clima: una guardiana en la \"atmósfera\" que atrapa el calor, una \"Tierra\" que se abriga cada vez más, y tarjetas para separar tiempo de clima."
 summary: "Jugar para entender cómo funciona el cambio climático."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Cruza la atmósfera» (Para niñas de 7 a 10 años); «Cruza la atmósfera» (Para niñas de 11 a 15 años); «¡Qué calor hace aquí!» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Cruza la atmósfera\" (Para niñas de 7 a 10 años); \"Cruza la atmósfera\" (Para niñas de 11 a 15 años); \"¡Qué calor hace aquí!\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -28,8 +28,8 @@ age_group:
 momento: "día"
 materials:
   - "Tiza o lana para marcar una línea en el piso"
-  - "Tarjetas «Tiempo o clima» (en la ficha)"
-  - "Manada: 4 tarjetas «Acciones humanas / Efecto invernadero / Calentamiento global / El tiempo»"
+  - "Tarjetas \"Tiempo o clima\" (en la ficha)"
+  - "Manada: 4 tarjetas \"Acciones humanas / Efecto invernadero / Calentamiento global / El tiempo\""
   - "Caminantes y Rovers: una pila de ropa (remeras, buzos, camperas), lana y tijera, cartas de causas, mitigaciones y efectos"
 tools: []
 responsible:
@@ -94,7 +94,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -144,7 +144,7 @@ rama_rovers:
 # Cruza la Atmósfera
 
 ## Resumen
-Antes de hablar de cambio climático hace falta entender tres ideas: el efecto invernadero, el calentamiento global y la diferencia entre **tiempo** y **clima**. Esta actividad las trabaja jugando, con una propuesta para cada rama. Es la primera actividad de la etapa «La imagen completa» de «Todas por el Planeta».
+Antes de hablar de cambio climático hace falta entender tres ideas: el efecto invernadero, el calentamiento global y la diferencia entre **tiempo** y **clima**. Esta actividad las trabaja jugando, con una propuesta para cada rama. Es la primera actividad de la etapa "La imagen completa" de "Todas por el Planeta".
 
 ## Objetivos
 - Entender qué es el efecto invernadero y por qué, en exceso, calienta el planeta.
@@ -153,7 +153,7 @@ Antes de hablar de cambio climático hace falta entender tres ideas: el efecto i
 
 ## Preparación
 - Tené a mano las definiciones de abajo para leerlas en voz alta.
-- Escribí o imprimí las tarjetas «Tiempo o clima».
+- Escribí o imprimí las tarjetas "Tiempo o clima".
 - Para Caminantes y Rovers, juntá una pila de ropa suelta y armá las cartas de causas, mitigaciones y efectos.
 - Opcional para Scouts, Caminantes y Rovers: la AMGS sugiere un video de unos 20 minutos sobre cambio climático para ver antes de la actividad (enlace en el cuadernillo original).
 
@@ -195,7 +195,7 @@ Antes de hablar de cambio climático hace falta entender tres ideas: el efecto i
 - Mitigaciones: reforestar (plantar árboles a propósito en terrenos sin vegetación); producir menos carne; reducir residuos consumiendo menos, reciclando y manejando mejor los alimentos; usar energías renovables.
 - Efectos: temperaturas más altas que facilitan los incendios forestales; destrucción de hábitats; fenómenos extremos que destruyen viviendas; un océano más caliente y más alto.
 
-**Tarjetas «Tiempo o clima»**
+**Tarjetas "Tiempo o clima"**
 - Hoy está soleado → **tiempo**: se ve por la ventana.
 - Afuera hace 20 °C → **tiempo**: es la temperatura de este momento y este lugar.
 - El martes hubo una inundación en Nicaragua → **tiempo**: un hecho puntual que pasó y terminó.
@@ -210,12 +210,12 @@ Antes de hablar de cambio climático hace falta entender tres ideas: el efecto i
 - **Para llevar a casa:** contarle a la familia qué es el efecto invernadero y ver si saben la diferencia entre tiempo y clima. Caminantes y Rovers: pensar en familia qué acciones podrían tomar contra el cambio climático.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - El original trae ejemplos de Chile y Nicaragua porque se pensó para varios países de la región; cambialos por ejemplos de tu zona (por ejemplo, la temporada de tormentas de verano en tu ciudad, o una inundación reciente en tu provincia).
-- El cuadernillo de 16+ dice que las emisiones vienen «especialmente de los países occidentales»: si sale el tema, vale aclarar que los países que más contaminaron en la historia no son los que más sufren las consecuencias, que es justamente lo que trabaja la actividad siguiente.
+- El cuadernillo de 16+ dice que las emisiones vienen "especialmente de los países occidentales": si sale el tema, vale aclarar que los países que más contaminaron en la historia no son los que más sufren las consecuencias, que es justamente lo que trabaja la actividad siguiente.
 - Para hacerla en línea, el original propone reemplazar el juego por una búsqueda del tesoro de ropa y el mapa con lana por un mapa mental en una pizarra virtual.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Cruza la atmósfera» (Para niñas de 7 a 10 años); «Cruza la atmósfera» (Para niñas de 11 a 15 años); «¡Qué calor hace aquí!» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Cruza la atmósfera" (Para niñas de 7 a 10 años); "Cruza la atmósfera" (Para niñas de 11 a 15 años); "¡Qué calor hace aquí!" (Para niñas de 16+ años).

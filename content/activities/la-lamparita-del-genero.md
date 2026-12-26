@@ -3,12 +3,12 @@ title: "La Lamparita del Género"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-lamparita-del-genero/"
-description: "En grupos chicos, cada uno cuenta su «momento lamparita»: la vez que se dio cuenta de que lo trataban distinto por su género. Lo escriben en tarjetas con forma de lamparita, las cuelgan de un hilo y buscan lo que se repite."
+description: "En grupos chicos, cada uno cuenta su \"momento lamparita\": la vez que se dio cuenta de que lo trataban distinto por su género. Lo escriben en tarjetas con forma de lamparita, las cuelgan de un hilo y buscan lo que se repite."
 summary: "Compartir momentos en los que nos trataron distinto por nuestro género."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «Gender Lightbulb (middle years)»"
+- "AMGS – International Women's Day Activity Pack: \"Gender Lightbulb (middle years)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -66,7 +66,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -131,7 +131,7 @@ rama_rovers:
 # La Lamparita del Género
 
 ## Resumen
-Un «momento lamparita de género» es esa vez en la que te diste cuenta de que te trataban distinto por tu género. En esta actividad los chicos comparten esos momentos en grupos chicos, los escriben en lamparitas de cartulina, los cuelgan y buscan qué tienen en común.
+Un "momento lamparita de género" es esa vez en la que te diste cuenta de que te trataban distinto por tu género. En esta actividad los chicos comparten esos momentos en grupos chicos, los escriben en lamparitas de cartulina, los cuelgan y buscan qué tienen en común.
 
 ## Objetivos
 - Identificar y explicar los estereotipos de género que viven en su propia vida.
@@ -156,11 +156,11 @@ Un «momento lamparita de género» es esa vez en la que te diste cuenta de que 
 - ¿Qué podemos hacer con los temas que encontramos?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - Nadie está obligado a contar algo personal. Quien prefiera puede escribir un momento que vio que le pasó a otra persona.
 - Si en un relato aparece una situación de violencia o de abuso, no la trabajes delante del grupo: seguí la política de protección de tu organización.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «Gender Lightbulb (middle years)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "Gender Lightbulb (middle years)". Traducción y adaptación: Fogata de Recursos.

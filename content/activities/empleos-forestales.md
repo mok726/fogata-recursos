@@ -174,7 +174,7 @@ Enumerá empleos que dependen de los bosques. Jugá un juego de adivinanzas imit
 ## Cierre
 - ¿Qué empleos forestales te parecieron más interesantes?
 - ¿Cómo dependen estos empleos de los bosques?
-- ¿Qué compromiso adquieres para valorar el trabajo forestal?
+- ¿Qué compromiso asumís para valorar el trabajo forestal?
 
 ---
 ## Texto original completo de la actividad

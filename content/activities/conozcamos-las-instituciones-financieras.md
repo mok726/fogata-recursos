@@ -5,14 +5,14 @@ duration: "2 horas 30 minutos"
 duration_detail: "La preparación y la puesta en común duran 2 horas 30 minutos; las visitas, aparte, lo que haga falta"
 layout: "layouts/activity.njk"
 permalink: "/activities/conozcamos-las-instituciones-financieras/"
-description: "El grupo piensa para qué va la gente al banco y qué otros lugares dan servicios financieros, conoce bancos, cooperativas, instituciones de microcrédito, grupos de ahorro y billeteras virtuales, aprende a elegir con las «tres C» (costo, conveniencia y clientes), prepara y hace visitas a instituciones del lugar y las compara con la técnica 3-2-1."
+description: "El grupo piensa para qué va la gente al banco y qué otros lugares dan servicios financieros, conoce bancos, cooperativas, instituciones de microcrédito, grupos de ahorro y billeteras virtuales, aprende a elegir con las \"tres C\" (costo, conveniencia y clientes), prepara y hace visitas a instituciones del lugar y las compara con la técnica 3-2-1."
 summary: "Conocer qué instituciones financieras hay cerca, qué ofrecen y cómo elegir la que me sirve."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #14: Let’s Meet Financial Institutions!»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #14: Let’s Meet Financial Institutions!\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -154,53 +154,53 @@ Los participantes reconocen los servicios financieros que les pueden servir a lo
 - **Relevá las instituciones financieras** del lugar o de la ciudad más cercana. Buscá ejemplos de distintos tipos: bancos comerciales, cooperativas y mutuales de crédito, instituciones de microcrédito.
 - **Contactá a los responsables** para coordinar visitas. Lo ideal es visitar al menos un banco, una cooperativa, una institución de microcrédito y un grupo de ahorro o asociación de ahorro juvenil (o todos los tipos que haya en el lugar). Preguntá cuántas personas pueden recibir a la vez (si el grupo es grande, quizás convenga dividirlo) y contales qué tipo de preguntas va a llevar el grupo. Otra opción es invitar a alguien de cada institución a la reunión.
 - Llevá un cheque anulado o una fotocopia de una chequera.
-- Prepará los afiches (textos abajo): **«Servicios financieros que necesitan los jóvenes y dónde encontrarlos»**, **«Principales servicios financieros»**, **«Tipos de instituciones financieras»**, **«Cómo elegir una institución financiera»**, **«Preguntas 3-2-1»** y **«Preguntas para elegir»**.
+- Prepará los afiches (textos abajo): **"Servicios financieros que necesitan los jóvenes y dónde encontrarlos"**, **"Principales servicios financieros"**, **"Tipos de instituciones financieras"**, **"Cómo elegir una institución financiera"**, **"Preguntas 3-2-1"** y **"Preguntas para elegir"**.
 
 ## Desarrollo
 **Motivación: presentar las instituciones financieras (30 minutos)**
-1. Decí: «Ya escucharon las palabras banco, préstamo y ahorro, de otra gente o en este ciclo. Hoy vamos a hablar más de las instituciones financieras como los bancos: qué hacen, cómo los pueden ayudar a alcanzar sus metas financieras y dónde las encuentran acá o en la ciudad más cercana».
-2. «Les pregunto: ¿para qué va la gente al banco?». Anotá las respuestas.
-3. Resumí: «La gente va al banco a depositar plata, a sacar plata, a pedir un préstamo y hasta a invertir en algunos productos. Todo eso se llama **servicios financieros**».
+1. Decí: "Ya escucharon las palabras banco, préstamo y ahorro, de otra gente o en este ciclo. Hoy vamos a hablar más de las instituciones financieras como los bancos: qué hacen, cómo los pueden ayudar a alcanzar sus metas financieras y dónde las encuentran acá o en la ciudad más cercana".
+2. "Les pregunto: ¿para qué va la gente al banco?". Anotá las respuestas.
+3. Resumí: "La gente va al banco a depositar plata, a sacar plata, a pedir un préstamo y hasta a invertir en algunos productos. Todo eso se llama **servicios financieros**".
 4. En grupos de tres: a. nombren lugares u organizaciones, además de los bancos, adonde la gente puede ir para al menos uno de esos servicios; b. nombren alguna de esas organizaciones que haya acá.
 5. Cada grupo presenta.
-   - *Respuestas esperadas:* grupos de ahorro rotativo (pasanaco, ronda, círculos o «vaquitas» entre conocidos), asociaciones de ahorro juvenil, cooperativas y mutuales de ahorro y crédito, billeteras virtuales en el celular. Quizás nombren pequeñas instituciones de microcrédito.
-6. «Sí: mostraron que los bancos no son las únicas instituciones que dan servicios financieros. Hay otras instituciones y grupos que también ofrecen algunos. Conozcámoslos».
+   - *Respuestas esperadas:* grupos de ahorro rotativo (pasanaco, ronda, círculos o "vaquitas" entre conocidos), asociaciones de ahorro juvenil, cooperativas y mutuales de ahorro y crédito, billeteras virtuales en el celular. Quizás nombren pequeñas instituciones de microcrédito.
+6. "Sí: mostraron que los bancos no son las únicas instituciones que dan servicios financieros. Hay otras instituciones y grupos que también ofrecen algunos. Conozcámoslos".
 
 **Información (45 minutos)**
 
 *A. Los jóvenes y los servicios financieros que necesitan*
-1. «Vimos que la gente va al banco por algunos servicios financieros, y que los bancos no son los únicos que los dan».
-2. «Ahora, en grupos de cuatro, copien esta tabla y complétenla: a. qué servicios financieros pueden necesitar los jóvenes de acá para alcanzar sus metas; b. para cada uno, un ejemplo de cómo los puede ayudar o dónde lo pueden encontrar»: **Servicios financieros que necesitan los jóvenes | Ejemplos de cómo o dónde encontrarlos**. (Tratá de que en cada grupo haya alguien que escriba con facilidad).
+1. "Vimos que la gente va al banco por algunos servicios financieros, y que los bancos no son los únicos que los dan".
+2. "Ahora, en grupos de cuatro, copien esta tabla y complétenla: a. qué servicios financieros pueden necesitar los jóvenes de acá para alcanzar sus metas; b. para cada uno, un ejemplo de cómo los puede ayudar o dónde lo pueden encontrar": **Servicios financieros que necesitan los jóvenes | Ejemplos de cómo o dónde encontrarlos**. (Tratá de que en cada grupo haya alguien que escriba con facilidad).
 3. Los grupos dicen una idea cada uno, por turnos, para armar una tabla general. Pedí aclaraciones.
-4. Mostrá el afiche «Principales servicios financieros» y pedí que lo comparen con lo que dijeron. Preguntá qué servicios pueden ser más útiles para los jóvenes. (Comparar las dos listas les amplía la mirada: quizás no sabían que algunos servicios existen. Esta tabla les va a servir en las visitas).
+4. Mostrá el afiche "Principales servicios financieros" y pedí que lo comparen con lo que dijeron. Preguntá qué servicios pueden ser más útiles para los jóvenes. (Comparar las dos listas les amplía la mirada: quizás no sabían que algunos servicios existen. Esta tabla les va a servir en las visitas).
 
 *B. Las instituciones financieras y sus servicios*
-1. Mostrá el afiche «Tipos de instituciones financieras»: «Al principio dijeron que la gente va al banco por servicios financieros. Veamos algunas definiciones».
+1. Mostrá el afiche "Tipos de instituciones financieras": "Al principio dijeron que la gente va al banco por servicios financieros. Veamos algunas definiciones".
    a. **Banco:** institución comercial o estatal autorizada por el Estado y la ley para dar servicios financieros. Los bancos son empresas, así que ganan plata con sus servicios, y cada servicio puede tener algún costo. Ofrecen: 1) cuentas, para depositar o sacar plata; 2) cheques, documentos para hacer pagos (mostrá el ejemplo); 3) préstamos; 4) alquiler de cajas de seguridad para guardar documentos importantes; 5) operaciones como transferencias a otras cuentas, pagos, etc.
    b. Pedí a algunos voluntarios que nombren bancos que conozcan del lugar o del país. ¿Alguno tiene una cuenta? Si es así, ¿para qué la usa?
-2. «También hay organizaciones que dan algunos servicios de banco sin ser un banco según la ley»:
+2. "También hay organizaciones que dan algunos servicios de banco sin ser un banco según la ley":
    a. **Cooperativa o mutual de crédito:** da servicios parecidos a los de un banco, pero la gobiernan y manejan sus socios. También está autorizada por el Estado.
    b. **Institución de microcrédito:** da solo algunos servicios, como ahorro, préstamos, transferencias y pagos. Atiende a personas con pocos recursos o que trabajan por su cuenta y no tienen acceso a los bancos.
    c. **Grupo de ahorro rotativo:** un grupo de personas que se pone de acuerdo para reunirse durante un tiempo para ahorrar y prestar plata de los ahorros del grupo a los socios que la necesiten. Muchas veces cobran interés. Puede ser informal, entre amigos; a veces arranca como un grupo de ayuda mutua de gente que quiere apoyarse para cubrir sus necesidades y metas. En cada lugar tiene un nombre distinto.
    d. **Billeteras virtuales y banca por celular:** algunas instituciones ofrecen servicios como ahorro, transferencias y pagos por el celular o por internet.
    Para cada tipo, dá ejemplos del lugar, la ciudad o el país según lo que relevaste.
-3. «No son los únicos tipos de instituciones financieras, pero son los que más probablemente los ayuden ahora con sus metas».
+3. "No son los únicos tipos de instituciones financieras, pero son los que más probablemente los ayuden ahora con sus metas".
 
 *C. Cómo elegir una institución financiera*
-1. «Vimos cuatro tipos de instituciones con distintos servicios. En grupos de tres: ¿cómo elegirían qué institución usar?». Un grupo da una idea y elige al siguiente, y así hasta que todos hablaron y dijeron todas sus ideas. Agradecé.
-2. Mostrá el afiche «Cómo elegir una institución financiera» y explicá los criterios, usando todo lo que puedas lo que dijeron:
-   a. **¿Me puede ayudar a alcanzar mis metas financieras?** Es el criterio principal: si la institución te ayuda a cumplir tus metas con servicios como el ahorro o los préstamos. «En "De los Sueños a las Metas Financieras" pusieron sus metas. ¿Cuáles eran?».
+1. "Vimos cuatro tipos de instituciones con distintos servicios. En grupos de tres: ¿cómo elegirían qué institución usar?". Un grupo da una idea y elige al siguiente, y así hasta que todos hablaron y dijeron todas sus ideas. Agradecé.
+2. Mostrá el afiche "Cómo elegir una institución financiera" y explicá los criterios, usando todo lo que puedas lo que dijeron:
+   a. **¿Me puede ayudar a alcanzar mis metas financieras?** Es el criterio principal: si la institución te ayuda a cumplir tus metas con servicios como el ahorro o los préstamos. "En 'De los Sueños a las Metas Financieras' pusieron sus metas. ¿Cuáles eran?".
    b. Si la respuesta es sí, podés usar **las tres C** para decidir:
       1) **Costo:** algunas instituciones cobran por algunos productos, como la chequera, el uso de la tarjeta de débito o el mantenimiento de la cuenta. A veces hay un saldo mínimo para no pagar comisiones, y conviene saber cuál es. También está el costo de pedir prestado: algunas cobran más interés que otras.
       2) **Conveniencia:** además del costo, importa poder usar los servicios con comodidad. ¿Tenés que pagar el colectivo para ir al banco (el pasaje puede costar más que la comisión de otra institución)? ¿Qué días y en qué horario atiende? (Quizás tengas que faltar al trabajo cada vez que vas). ¿Tenés que ir a la oficina o hay cajeros automáticos, o alguien que venga a vos (a juntar los ahorros o a prestarte)? ¿Ofrece servicios por el celular, y hay condiciones especiales para usarlos?
       3) **Clientes:** ¿cómo tratan a clientes como vos? ¿Responden tus preguntas sobre sus servicios? Cuando hay un problema, ¿lo siguen y te dan una respuesta? ¿Cómo atienden a sus clientes para que sigan con ellos?
    - *Notas:* es mucha información; conviene hacerlo con preguntas y respuestas. Si hay tiempo, armá tres grupos, cada uno con una C, y que preparen una pequeña escena que la muestre; después charlen qué significa esa C y qué diferencias pueden encontrar entre instituciones.
-3. Resumí: «Los jóvenes necesitan algunos servicios financieros. Los ofrecen los bancos y otras instituciones que no son bancos, como las cooperativas, las instituciones de microcrédito, los grupos de ahorro y las billeteras virtuales. Todas dan servicios que los jóvenes necesitan, pero es importante saber cuáles te ayudan a alcanzar tus metas al menor costo, con más comodidad y con una atención en la que se pueda confiar. Ahora vamos a prepararnos para conocerlas».
+3. Resumí: "Los jóvenes necesitan algunos servicios financieros. Los ofrecen los bancos y otras instituciones que no son bancos, como las cooperativas, las instituciones de microcrédito, los grupos de ahorro y las billeteras virtuales. Todas dan servicios que los jóvenes necesitan, pero es importante saber cuáles te ayudan a alcanzar tus metas al menor costo, con más comodidad y con una atención en la que se pueda confiar. Ahora vamos a prepararnos para conocerlas".
 
 **Práctica (60 minutos para preparar las visitas y 30 para la puesta en común)**
 
 *A. Preparar las visitas*
-1. «Ya hablamos de las instituciones financieras. Ahora es hora de conocerlas, pero primero hay que prepararse».
+1. "Ya hablamos de las instituciones financieras. Ahora es hora de conocerlas, pero primero hay que prepararse".
 2. Nombrá y describí las instituciones que van a visitar.
    - *Notas:* quizás tengas que hablar acá de la organización de las visitas, porque es lo que van a querer saber (y repetirlo después de prepararse). Las visitas pueden hacerse en varios días o semanas; después de cada una, conviene hacer la puesta en común y preparar la siguiente. Según el tamaño del grupo, no todos van a ir a todas: ofrecé elegir quién va adónde y cuándo.
 3. En grupos chicos, definen qué preguntas quieren hacer. Comparten y se ponen de acuerdo en algunas preguntas que todos quieran responder. Que piensen cómo van a comparar las respuestas de todas las visitas. Algunas preguntas posibles:
@@ -215,7 +215,7 @@ Los participantes reconocen los servicios financieros que les pueden servir a lo
 6. Que decidan quién toma notas para acordarse de las respuestas.
 7. Que charlen cómo se van a vestir para las visitas.
 8. Repasá toda la organización.
-9. «Después de cada visita, quiero que cada uno piense y escriba en su libreta estos puntos para charlar después. Se llama **3-2-1**: **3** cosas que aprendiste hoy; **2** cosas que vas a cambiar en tu vida o en cómo mirás a las instituciones financieras; **1** pregunta que todavía tenés sobre las instituciones financieras».
+9. "Después de cada visita, quiero que cada uno piense y escriba en su libreta estos puntos para charlar después. Se llama **3-2-1**: **3** cosas que aprendiste hoy; **2** cosas que vas a cambiar en tu vida o en cómo mirás a las instituciones financieras; **1** pregunta que todavía tenés sobre las instituciones financieras".
 
 *B. Las visitas*
 
@@ -224,15 +224,15 @@ Los participantes reconocen los servicios financieros que les pueden servir a lo
 2. Que piensen en la experiencia de ir a las instituciones, hablar con los empleados y hacer preguntas.
 3. Que piensen qué significa para cada uno lo que averiguaron. Dales tres papelitos: en uno, tres cosas que aprendieron en las visitas; en otro, dos cosas que van a hacer distinto o que cambiaron en cómo miran a las instituciones; en el último, una pregunta que todavía tienen.
 4. Los pegan en tres afiches preparados: uno para el 3, otro para el 2 y otro para el 1.
-   - *Notas:* a algunos les puede dar vergüenza pegar sus respuestas, por timidez o porque les cuesta escribir. Decí: «Los que no llegaron a terminar, díganme sus respuestas y las anoto yo». Muchos jóvenes se sienten intimidados por los bancos: vale la pena ver si esa actitud cambia con la actividad.
-5. Charlá algunas de las preguntas que quedaron. Si hay preguntas puntuales sobre condiciones de ahorro o de préstamos: «Esto lo vamos a ver en las próximas reuniones».
+   - *Notas:* a algunos les puede dar vergüenza pegar sus respuestas, por timidez o porque les cuesta escribir. Decí: "Los que no llegaron a terminar, díganme sus respuestas y las anoto yo". Muchos jóvenes se sienten intimidados por los bancos: vale la pena ver si esa actitud cambia con la actividad.
+5. Charlá algunas de las preguntas que quedaron. Si hay preguntas puntuales sobre condiciones de ahorro o de préstamos: "Esto lo vamos a ver en las próximas reuniones".
 
 **Aplicación: elegir mi institución financiera (25 minutos)**
 1. Cada uno responde en su libreta: ¿Cuántas instituciones financieras conozco acá? ¿Qué tipos de institución me pueden ayudar a alcanzar mis metas financieras, y por qué? Recorré y ayudá si hace falta.
 
 ## Cierre
 - La puesta en común 3-2-1 y las respuestas de la aplicación muestran si se alcanzaron los objetivos.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
 
 ## Seguridad
 - Las visitas son una salida: seguí las normas del grupo para salidas (autorizaciones, adultos acompañantes, traslado).
@@ -240,7 +240,7 @@ Los participantes reconocen los servicios financieros que les pueden servir a lo
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
-- La idea de las «tres C» viene de Bryan Lorin Sudweek, *Personal finance: Choosing a financial institution* (Brigham Young University), según el original.
+- La idea de las "tres C" viene de Bryan Lorin Sudweek, *Personal finance: Choosing a financial institution* (Brigham Young University), según el original.
 - **En la Argentina** conviene sumar: desde los 13 años se puede tener una cuenta propia en muchos bancos, y la **Caja de Ahorros en pesos es gratuita por ley**; las billeteras virtuales están reguladas por el Banco Central; y el BCRA tiene un sitio para consultar si una entidad está autorizada y para hacer reclamos. Los cheques casi no los usan los jóvenes: podés mostrar el ejemplo y contar que hoy existe el cheque electrónico.
 
 ### Afiches
@@ -262,7 +262,7 @@ Los participantes reconocen los servicios financieros que les pueden servir a lo
 | Bancos | Todos los servicios principales | Buscan ganancia |
 | Cooperativas y mutuales | Depósitos, ahorro, préstamos, chequeras | En general sin fines de lucro; son de sus socios, que ahorran y piden prestado |
 | Instituciones de microcrédito | Ahorro y préstamos chicos | Atienden a personas con pocos recursos, a quienes trabajan por su cuenta y a grupos |
-| Grupos de ahorro rotativo | Ahorro y préstamos | Informales, de sus socios, que los manejan, ahorran y piden prestado. Su objetivo es la solidaridad: «amigos que ayudan a amigos» |
+| Grupos de ahorro rotativo | Ahorro y préstamos | Informales, de sus socios, que los manejan, ahorran y piden prestado. Su objetivo es la solidaridad: "amigos que ayudan a amigos" |
 | Billeteras virtuales y banca por celular | Ahorro, transferencias, pago de cuentas desde una billetera electrónica | Con o sin fines de lucro, basados en internet y en la red de telefonía celular |
 
 **Cómo elegir una institución financiera**

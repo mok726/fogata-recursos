@@ -156,10 +156,10 @@ Cómo armar la cama de campamento de modo que a la mañana sigas tapado y no pas
 2. Encima va el colchón. En el original era un jergón, una bolsa de tela rellena de paja; hoy puede ser una colchoneta o un aislante.
 3. Agarrá una frazada y doblala por la mitad, a lo largo. Doblá la segunda de la misma manera.
 4. Meté la segunda frazada entre las dos mitades de la primera, de modo que sus bordes queden contra el doblez de la otra. Así las dos frazadas quedan encastradas una en la otra.
-5. Te metés en el medio. Quedan dos capas de frazada abajo tuyo y dos arriba, y como cada frazada está doblada, no se abren aunque te muevas: no te podés «caer» de la cama.
+5. Te metés en el medio. Quedan dos capas de frazada abajo tuyo y dos arriba, y como cada frazada está doblada, no se abren aunque te muevas: no te podés "caer" de la cama.
 6. Para que no se te enfríen los pies, doblá la parte de abajo de las frazadas hacia arriba y sujetala con un alfiler de gancho.
 
-**Por qué funciona:** el frío y la humedad suben del suelo. Con dos capas de frazada y un buen colchón abajo vas a estar calentito, mucho más que el «pie tierno» (el novato) que cree que alcanza con taparse bien arriba y deja que la humedad y el aire le entren por abajo.
+**Por qué funciona:** el frío y la humedad suben del suelo. Con dos capas de frazada y un buen colchón abajo vas a estar calentito, mucho más que el "pie tierno" (el novato) que cree que alcanza con taparse bien arriba y deja que la humedad y el aire le entren por abajo.
 
 ## Cierre
 - ¿Por qué B-P insiste en el abrigo de abajo?

@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Exprimiendo palabras"
 image: "/imagenes/actividades/exprimiendo-palabras.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -142,7 +142,7 @@ Se dice una palabra o concepto y cada uno escribe en dos líneas qué le sugiere
 ## Desarrollo
 **Fase 1**
 1. Cortá hojas A4 en cuatro partes y dale un trozo a cada persona.
-2. Explicá que dirás una palabra o concepto y todos tienen que escribir la idea que les sugiere. Como ayuda pueden empezar con «La (palabra) es…». Máximo dos líneas.
+2. Explicá que dirás una palabra o concepto y todos tienen que escribir la idea que les sugiere. Como ayuda pueden empezar con "La (palabra) es…". Máximo dos líneas.
 
 **Fase 2**
 3. Decí la palabra y dejá escribir un máximo de dos minutos. Recogé todos los papeles y armá cuatro montones iguales.
@@ -205,6 +205,6 @@ Palabras extras Esta metodología puede utilizarse para trabajar varias palabras
 - Al enunciar cada palabra o concepto, deben escribirla también en la parte superior derecha de su papel. Esto es para hacer los montones de papeles según las palabras comunes.
 - Se hacen tantos grupos de alumnos y alumnas como palabras o conceptos se tengan y se entrega a cada grupo un montón de papeles para que trabajen una palabra o concepto.
 ---
-**Fuente:** *Exprimiendo palabras*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Exprimiendo palabras*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

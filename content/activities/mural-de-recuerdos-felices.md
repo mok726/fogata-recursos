@@ -159,7 +159,7 @@ rama_rovers:
 # El Mural de los Recuerdos Felices
 
 ## Resumen
-Entre todos arman un afiche «feliz»: cada uno piensa en momentos, actividades o cualquier cosa que lo haga feliz y pega algo que lo represente. Después lo presentan al grupo.
+Entre todos arman un afiche "feliz": cada uno piensa en momentos, actividades o cualquier cosa que lo haga feliz y pega algo que lo represente. Después lo presentan al grupo.
 
 ## Objetivos
 - Ejercitar el recuerdo de experiencias positivas.
@@ -178,7 +178,7 @@ En la reunión anterior, pedí que traigan fotos de recuerdos felices o de activ
 Al final queda un afiche lleno de recuerdos felices y de cosas que les dan alegría. La reflexión tiene que ir en esa línea: ¿qué tienen en común las cosas que nos hacen felices?, ¿cuántas dependen de estar con otros?, ¿qué podemos hacer más seguido?
 
 ## Notas para el educador
-- **Variante «al revés»:** pedí que traigan fotos en las que se los ve muy felices y que traten de recordar qué estaban haciendo en ese momento. Así pueden descubrir cosas nuevas que de verdad los hacen felices.
+- **Variante "al revés":** pedí que traigan fotos en las que se los ve muy felices y que traten de recordar qué estaban haciendo en ese momento. Así pueden descubrir cosas nuevas que de verdad los hacen felices.
 - **Nota para el educador:** si alguien no tiene fotos, puede dibujar el recuerdo.
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.
 

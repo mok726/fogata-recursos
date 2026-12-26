@@ -3,13 +3,13 @@ title: "Ritmo de Paz"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/ritmo-de-paz/"
-description: "En ronda, cada uno levanta una piedrita y la apoya frente al de al lado siguiendo un «uno, dos» que marca alguien en el centro. Si el ritmo se corta, las piedras se amontonan: para pensar cómo lo que hago afecta a otros, aunque estén lejos."
+description: "En ronda, cada uno levanta una piedrita y la apoya frente al de al lado siguiendo un \"uno, dos\" que marca alguien en el centro. Si el ritmo se corta, las piedras se amontonan: para pensar cómo lo que hago afecta a otros, aunque estén lejos."
 summary: "Pasar piedritas en ronda al ritmo para descubrir que estamos todos conectados."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "Centros Mundiales de la AMGS"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Peace Rhythm»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Peace Rhythm\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Peace Rhythm"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -125,7 +125,7 @@ rama_rovers:
 # Ritmo de Paz
 
 ## Resumen
-Sentados en ronda, cada uno pasa una piedrita a la persona de la derecha siguiendo un ritmo de «uno, dos». Cuando alguien se atrasa, las piedras se amontonan. El juego sirve para pensar cómo lo que hacemos afecta a otros, incluso a gente que está muy lejos. Es una actividad de la etapa «De Pie».
+Sentados en ronda, cada uno pasa una piedrita a la persona de la derecha siguiendo un ritmo de "uno, dos". Cuando alguien se atrasa, las piedras se amontonan. El juego sirve para pensar cómo lo que hacemos afecta a otros, incluso a gente que está muy lejos. Es una actividad de la etapa "De Pie".
 
 ## Objetivos
 - Conectarse con el grupo y lograr algo juntos.
@@ -137,9 +137,9 @@ Sentados en ronda, cada uno pasa una piedrita a la persona de la derecha siguien
 
 ## Desarrollo
 1. Cada uno agarra una piedrita y se sienta o se arrodilla en ronda, con la piedra adelante.
-2. Un voluntario se para en el centro y cuenta «uno, dos» con un ritmo lento y parejo:
-   - en «uno», cada uno levanta la piedra que tiene adelante;
-   - en «dos», la apoya delante de la persona de su derecha.
+2. Un voluntario se para en el centro y cuenta "uno, dos" con un ritmo lento y parejo:
+   - en "uno", cada uno levanta la piedra que tiene adelante;
+   - en "dos", la apoya delante de la persona de su derecha.
 3. Practiquen un rato y paren a charlar: ¿las piedras siguen girando? ¿Se amontonan en algún lugar? ¿Qué pueden hacer para ayudar a que todas sigan moviéndose?
 4. Prueben de nuevo con las ideas que surgieron. ¿Cómo salió esta vez?
 
@@ -156,17 +156,17 @@ Sentados en ronda, cada uno pasa una piedrita a la persona de la derecha siguien
 - ¿Qué podemos hacer para conocer más el mundo?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - La idea viene de los Centros Mundiales de la AMGS, que son cinco: Kusafiri (región África), Sangam (India), Nuestra Cabaña (México), Pax Lodge (Reino Unido) y Nuestro Chalet (Suiza). Son lugares de encuentro para Guías y Guías Scouts de todo el mundo.
 - Hay canciones tradicionales de distintos países pensadas para este juego de pasar piedras: buscá alguna para sumar el componente intercultural.
 
 ## Texto original completo de la actividad
 
-Actividad «Peace Rhythm» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Peace Rhythm" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 PEACE RHYTHM Connect with others in your group and learn how to connect with others across the world. (for younger years, try a simpler version e.g passing a clap or stamp around a circle in rhythm) BE PREPARED Small stones for each participant, of the right size to fit comfortably in a hand (short sticks work too). YOU WILL NEED Participants sit close together in circles – in small groups or the whole group depending on the level of challenge your group wants. IDEA PROVIDED BY The WAGGGS World Centres. ACTIVITY STEPS 1. Each take a stone or stick and sit or kneel in a circle with the stone in front of you. 2. Ask a volunteer to stand in the middle of the circle and count “one, two” in a slow, steady rhythm. a. b. When they shout “one”, pick up the stone in front of you. When they shout “two”, put the stone down in front of the person to your right. 3. Practise for a while then pause and discuss: are you managing to keep the stones moving around the circle? Are the stones piling up anywhere? What can you do to help everyone keep the stones moving? 4. Try again, using some of your ideas. How did it go this time? 5. Let’s reflect: Did you create a strong rhythm together? What helped you succeed? What part did each person play in creating a strong rhythm? How could your actions impact someone on the other side of the circle? In your life, can you think of ways your actions can impact others, even people a long way away from you? How are we all connected? What can we do to learn more about the wider world? Take it further You can try increasing the challenge by: • Increasing the speed • Making the pattern more complicated in different ways e.g. increase the count to three or four, then on the middle beat/s add taps or slides before putting the stone down. • Instead of counting, sing a simple song with a rhythm that matches the pattern you are creating with the stones. https://bit.ly/35yPoS5 As a Girl Guide / Girl Scout, you already have five places across the globe where you belong, and where you can learn more about the world. Our five WAGGGS World Centres in the Africa Region (Kusafiri), India (Sangam), Mexico (Our Cabana), the UK (Pax Lodge) and Switzerland (Our Chalet) are the perfect place to connect with the wider world. Scan this QR code and learn more about the World Centres
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Peace Rhythm». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Peace Rhythm". London: WAGGGS.

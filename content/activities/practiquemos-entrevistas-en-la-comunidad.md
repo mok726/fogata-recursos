@@ -12,7 +12,7 @@ summary: "Hacer una entrevista de práctica con un empleador real de la comunida
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 14 — Practiquemos: Entrevista de la comunidad»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 14 — Practiquemos: Entrevista de la comunidad\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -157,8 +157,8 @@ Practicar con un empleador real, en un lugar de trabajo real, prepara como ningu
 ## Desarrollo
 **Motivación: imágenes en el espejo (15 minutos)**
 1. Contá tu entusiasmo: hoy salen a entrevistas reales y hay gente de la comunidad esperando conocerlos. Antes, un juego para aflojarse.
-2. De a dos, frente a frente, deciden quién empieza. «Imaginá que estás frente a un espejo: tu compañero es tu reflejo. Cuando te movés, se mueve exactamente igual». El primero se mueve como quiera y el reflejo lo copia. A los pocos minutos cambian.
-3. En plenario: «¿Qué fue lo mejor del juego? ¿Qué tiene que ver con lo de hoy?». Guialos: en una entrevista hay que prestar mucha atención a cómo nos presentamos. Tengan en mente todo lo que aprendieron sobre la ropa, la actitud profesional, el lenguaje corporal y lo que sí y lo que no. El juego los ayuda a llevar esa imagen de sí mismos a la entrevista, para mostrar lo mejor.
+2. De a dos, frente a frente, deciden quién empieza. "Imaginá que estás frente a un espejo: tu compañero es tu reflejo. Cuando te movés, se mueve exactamente igual". El primero se mueve como quiera y el reflejo lo copia. A los pocos minutos cambian.
+3. En plenario: "¿Qué fue lo mejor del juego? ¿Qué tiene que ver con lo de hoy?". Guialos: en una entrevista hay que prestar mucha atención a cómo nos presentamos. Tengan en mente todo lo que aprendieron sobre la ropa, la actitud profesional, el lenguaje corporal y lo que sí y lo que no. El juego los ayuda a llevar esa imagen de sí mismos a la entrevista, para mostrar lo mejor.
 
 **Información: instrucciones para la entrevista (20 minutos)**
 1. Contá que trabajaste para conseguirle a cada uno una entrevista acorde a lo que le interesa (y aclará que no siempre fue posible, pero que cualquier entrevista deja lecciones para las futuras).
@@ -178,9 +178,9 @@ Resumí, pedí que anoten unas líneas en su Plan de acción, presentá la próx
 ## Notas para el educador
 - **Cómo coordinar las entrevistas:** con otro educador o un referente de la comunidad, elegí personas adecuadas; reunilas a todas (o hablá con cada una) para contarles las metas, lo que se espera y la logística; podés dejarles una hoja con las metas y algunas preguntas de entrevista del curso; dale a cada uno el formulario de devolución y explicá cómo completarlo y cuándo devolverlo; llamá o visitá a cada entrevistador el día anterior para confirmar. Después, recogé los formularios visitando a cada uno o en un encuentro con algo para tomar y comer para agradecerles (mandarlos por correo no es lo ideal). Agradeceles personalmente, además de las notas de agradecimiento que van a escribir los participantes.
 - **Otras formas de organizarlo:** con menos voluntarios que hagan varias entrevistas seguidas, repartidas en varios días, o en un lugar de trabajo grande donde varios entrevistadores reciban a todo el grupo.
-- **Formulario de devolución para el entrevistador:** nombre del entrevistador y del entrevistado; «Gracias por recibir una entrevista de práctica de nuestro programa. Por favor, déjenos su opinión»: 1) ¿Cuál fue su impresión general? Sea concreto. 2) Comentarios sobre su CV. 3) Si tuviera un puesto, ¿lo contrataría por esta entrevista y este CV? 4) Si es que sí, ¿por qué? 5) Si es que no, ¿por qué? 6) ¿Qué tan bien respondió las preguntas? 7) ¿Qué valoró especialmente de la entrevista? 8) ¿Qué consejo le daría para la próxima? 9) Otros comentarios que lo ayuden a prepararse para entrevistas reales. «Muchas gracias por acompañar a nuestros jóvenes».
+- **Formulario de devolución para el entrevistador:** nombre del entrevistador y del entrevistado; "Gracias por recibir una entrevista de práctica de nuestro programa. Por favor, déjenos su opinión": 1) ¿Cuál fue su impresión general? Sea concreto. 2) Comentarios sobre su CV. 3) Si tuviera un puesto, ¿lo contrataría por esta entrevista y este CV? 4) Si es que sí, ¿por qué? 5) Si es que no, ¿por qué? 6) ¿Qué tan bien respondió las preguntas? 7) ¿Qué valoró especialmente de la entrevista? 8) ¿Qué consejo le daría para la próxima? 9) Otros comentarios que lo ayuden a prepararse para entrevistas reales. "Muchas gracias por acompañar a nuestros jóvenes".
 - **Seguridad:** si los participantes son menores de edad, pedí autorización a las familias, elegí entrevistadores de confianza y lugares de trabajo abiertos al público, y que nadie vaya solo a un lugar desconocido: organizá el traslado o que vayan de a dos.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

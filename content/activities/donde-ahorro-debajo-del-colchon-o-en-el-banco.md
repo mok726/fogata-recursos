@@ -12,7 +12,7 @@ summary: "Comparar lugares para ahorrar y elegir el que conviene para mi meta."
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #15: Where to Save—My Bed or the Bank?»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #15: Where to Save—My Bed or the Bank?\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,8 +32,8 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Afiches y marcadores (o pizarrón y tizas)"
-  - "Copias de «¿Cuánto y dónde ahorrar?» y «¿Dónde ahorro?» (abajo), una por pareja"
-  - "Las metas de ahorro que el grupo armó en «Ahorrar: Pagate a Vos Primero»"
+  - "Copias de \"¿Cuánto y dónde ahorrar?\" y \"¿Dónde ahorro?\" (abajo), una por pareja"
+  - "Las metas de ahorro que el grupo armó en \"Ahorrar: Pagate a Vos Primero\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -147,49 +147,49 @@ Una vez que se comprometieron a ahorrar, los participantes deciden dónde guarda
 - Dar al menos tres criterios para elegir dónde quieren ahorrar.
 
 ## Preparación
-- Conviene haber hecho antes «El Presupuesto Personal en Cinco Pasos», «Ahorrar: Pagate a Vos Primero» y «¡Conozcamos las Instituciones Financieras!».
-- Tené a mano la lista de metas de ahorro que armaron en «Ahorrar: Pagate a Vos Primero».
-- Copiá las hojas y prepará los afiches: **«Cinco preguntas para elegir dónde ahorrar»** y **«Cómo elegir una institución financiera»** (el de las tres C, de la reunión de instituciones financieras).
+- Conviene haber hecho antes "El Presupuesto Personal en Cinco Pasos", "Ahorrar: Pagate a Vos Primero" y "¡Conozcamos las Instituciones Financieras!".
+- Tené a mano la lista de metas de ahorro que armaron en "Ahorrar: Pagate a Vos Primero".
+- Copiá las hojas y prepará los afiches: **"Cinco preguntas para elegir dónde ahorrar"** y **"Cómo elegir una institución financiera"** (el de las tres C, de la reunión de instituciones financieras).
 - Adaptá los montos del caso de Mani a la moneda y los precios actuales.
 
 ## Desarrollo
 **Motivación: ¿cómo vienen con el ahorro? (15 minutos)**
-1. Decí: «Los que alguna vez ahorraron para algo especial, párense. Los que están ahorrando ahora, levanten la mano. Y los que quieren empezar a ahorrar para algo especial, levanten un pie».
-   - *Nota:* así sabés quiénes cumplieron el compromiso de ahorrar que hicieron en «Ahorrar: Pagate a Vos Primero».
-2. «En la reunión sobre ahorro, cada uno se comprometió a ahorrar. Levanten la mano los que llegaron a su meta. Los que todavía no, ¿cuánto les falta?». Que todos respondan.
+1. Decí: "Los que alguna vez ahorraron para algo especial, párense. Los que están ahorrando ahora, levanten la mano. Y los que quieren empezar a ahorrar para algo especial, levanten un pie".
+   - *Nota:* así sabés quiénes cumplieron el compromiso de ahorrar que hicieron en "Ahorrar: Pagate a Vos Primero".
+2. "En la reunión sobre ahorro, cada uno se comprometió a ahorrar. Levanten la mano los que llegaron a su meta. Los que todavía no, ¿cuánto les falta?". Que todos respondan.
 3. Felicitá a los que llegaron a su meta y reconocé a los que siguen ahorrando.
 4. En grupos de cuatro, ordenan del 1 (el más usado) al 4 (el menos usado) los lugares donde los jóvenes como ellos suelen ahorrar: **un lugar de la casa; otra persona que les guarda la plata; una institución financiera; un grupo de ahorro entre amigos; una billetera virtual en el celular**.
 5. Juntá los resultados (promediando el puesto de cada lugar) y armá el ranking de todo el grupo.
-6. «Dónde deciden ahorrar es importante. Vamos a comparar esos lugares y ver qué ventajas y desventajas tiene cada uno».
+6. "Dónde deciden ahorrar es importante. Vamos a comparar esos lugares y ver qué ventajas y desventajas tiene cada uno".
 
 **Información: qué tener en cuenta para decidir dónde ahorrar (20 minutos)**
-1. En los mismos grupos: «Charlen y anoten qué cosas hay que tener en cuenta para elegir dónde ahorrar». Escribí en el afiche: «Qué tener en cuenta para decidir dónde ahorrar: 1)… 2)… 3)… 4)…».
+1. En los mismos grupos: "Charlen y anoten qué cosas hay que tener en cuenta para elegir dónde ahorrar". Escribí en el afiche: "Qué tener en cuenta para decidir dónde ahorrar: 1)… 2)… 3)… 4)…".
 2. Recorré los grupos y después pedí que compartan mientras anotás.
    - *Notas:* pueden salir ideas como: la **seguridad** del lugar (¿están seguros sus ahorros?); el **acceso** (¿pueden sacar la plata cuando la necesitan?; si sale así, recordales que no conviene usar los ahorros para cualquier cosita, porque se pierde el sentido de ahorrar: apartar plata para algo que querés o necesitás en el futuro, o para imprevistos); la **posibilidad de crecer** (¿los ahorros generan interés?).
-3. «Son buenas ideas. Muestran que antes de ahorrar se hacen preguntas importantes. Para sumar a lo que dijeron, hay cinco preguntas centrales (mostrá el afiche):
+3. "Son buenas ideas. Muestran que antes de ahorrar se hacen preguntas importantes. Para sumar a lo que dijeron, hay cinco preguntas centrales (mostrá el afiche):
    a. **¿Este lugar es seguro para mi plata?** ¿Hay seguridad física y una garantía de los ahorros? Querés estar seguro de que tus ahorros están protegidos: en algunas instituciones financieras los ahorros tienen una garantía del Estado.
    b. **¿Puedo sacar mi plata antes del plazo acordado?** Muchos lugares no permiten retirar antes sin pagar un cargo.
    c. **¿Cuánta plata necesito para empezar a ahorrar acá?** Algunas instituciones piden un monto mínimo para abrir una cuenta de ahorro. Algunos grupos de ahorro piden a sus socios empezar con un monto mínimo.
    d. **¿Cuál es el mínimo que tengo que dejar en la cuenta o en ese lugar?** Algunas instituciones piden mantener un saldo mínimo; no podés sacar toda la plata sin cerrar la cuenta.
-   e. **¿Cuánto me pagan por guardarme la plata?** O sea, ¿cuál es la tasa de interés del ahorro? En la mayoría de las instituciones y grupos de ahorro, la plata ahorrada crece según una tasa de interés, y algunas pagan más que otras».
+   e. **¿Cuánto me pagan por guardarme la plata?** O sea, ¿cuál es la tasa de interés del ahorro? En la mayoría de las instituciones y grupos de ahorro, la plata ahorrada crece según una tasa de interés, y algunas pagan más que otras".
 
 **Práctica: decidir dónde ahorrar (30 minutos)**
-1. Armá parejas y dale a cada una las hojas «¿Cuánto y dónde ahorrar?» y «¿Dónde ahorro?».
-2. «Lean el caso y usen la tabla para decidir dónde ahorrar».
+1. Armá parejas y dale a cada una las hojas "¿Cuánto y dónde ahorrar?" y "¿Dónde ahorro?".
+2. "Lean el caso y usen la tabla para decidir dónde ahorrar".
    - *Nota:* asegurate de que en cada pareja alguien lea con facilidad, o leé el caso en voz alta para todos y respondé dudas.
 3. Recorré mientras trabajan.
 4. Al terminar, pedí a distintas parejas que completen cada casillero. Fijate que todos estén de acuerdo o que vean que hay más de una respuesta posible.
-5. Preguntá: «¿Les sirvió este ejercicio? ¿Cómo?».
-6. «Acuérdense siempre de hacerse las cinco preguntas antes de decidir dónde ahorrar».
+5. Preguntá: "¿Les sirvió este ejercicio? ¿Cómo?".
+6. "Acuérdense siempre de hacerse las cinco preguntas antes de decidir dónde ahorrar".
 
 **Aplicación: ¿dónde ahorro yo? (20 minutos)**
-1. Recordales que cada uno se puso una meta de ahorro en «Ahorrar: Pagate a Vos Primero».
-2. «Ahora, con la tabla "¿Dónde ahorro?" y lo que aprendieron en las visitas y hoy, decidan dónde podrían ahorrar para alcanzar su meta, y expliquen por qué».
+1. Recordales que cada uno se puso una meta de ahorro en "Ahorrar: Pagate a Vos Primero".
+2. "Ahora, con la tabla '¿Dónde ahorro?' y lo que aprendieron en las visitas y hoy, decidan dónde podrían ahorrar para alcanzar su meta, y expliquen por qué".
 3. Pedí a voluntarios que cuenten lo que decidieron.
 
 ## Cierre
 - Cada uno escribe: al menos dos lugares donde la gente ahorra en el lugar donde viven, y al menos tres preguntas que ayudan a decidir dónde ahorrar. Recorré para ver que todos respondan y dónde quedan dudas.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

@@ -8,7 +8,7 @@ summary: "Escribir una mala experiencia y verla borrarse en el agua."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Le seau d'eau» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Le seau d'eau\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-balde-de-agua.jpg"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1208-seau_eau"
-    caption: "Ficha original: «Le seau d'eau» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le seau d'eau\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la guía antiacoso «A salvo del peligro» de la Organización Mundial del Movimiento Scout."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la guía antiacoso \"A salvo del peligro\" de la Organización Mundial del Movimiento Scout."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -118,14 +118,14 @@ rama_rovers:
 # El Balde de Agua
 
 ## Resumen
-Después de escuchar la historia de dos amigos en el desierto, cada uno escribe con marcador lavable una mala experiencia que quiere dejar atrás y tira el papel en un balde con agua: la tinta se borra, como el mal recuerdo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir», basada en la guía antiacoso de la Organización Mundial del Movimiento Scout.
+Después de escuchar la historia de dos amigos en el desierto, cada uno escribe con marcador lavable una mala experiencia que quiere dejar atrás y tira el papel en un balde con agua: la tinta se borra, como el mal recuerdo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir", basada en la guía antiacoso de la Organización Mundial del Movimiento Scout.
 
 ## Objetivos
 - Reforzar la cohesión del grupo.
 - Mejorar la autoestima dejando atrás las malas experiencias.
 
 ## Desarrollo
-1. Un dirigente lee la historia de los dos amigos en el desierto (o se la da a un chico para que la lea en voz alta). Es una fábula muy conocida: dos amigos cruzan el desierto; en una discusión, uno le da una bofetada al otro, que, dolido, escribe en la arena: «Hoy mi mejor amigo me pegó». Más adelante, el que fue golpeado está por ahogarse en un oasis y su amigo lo salva; entonces graba en una piedra: «Hoy mi mejor amigo me salvó la vida». Cuando el otro le pregunta por qué escribió primero en la arena y ahora en la piedra, le responde: «Cuando alguien nos lastima, tenemos que escribirlo en la arena, donde el viento del perdón lo pueda borrar. Pero cuando alguien hace algo bueno por nosotros, tenemos que grabarlo en la piedra, donde ningún viento lo pueda borrar». El dirigente pregunta cuál es su primera reacción ante la historia.
+1. Un dirigente lee la historia de los dos amigos en el desierto (o se la da a un chico para que la lea en voz alta). Es una fábula muy conocida: dos amigos cruzan el desierto; en una discusión, uno le da una bofetada al otro, que, dolido, escribe en la arena: "Hoy mi mejor amigo me pegó". Más adelante, el que fue golpeado está por ahogarse en un oasis y su amigo lo salva; entonces graba en una piedra: "Hoy mi mejor amigo me salvó la vida". Cuando el otro le pregunta por qué escribió primero en la arena y ahora en la piedra, le responde: "Cuando alguien nos lastima, tenemos que escribirlo en la arena, donde el viento del perdón lo pueda borrar. Pero cuando alguien hace algo bueno por nosotros, tenemos que grabarlo en la piedra, donde ningún viento lo pueda borrar". El dirigente pregunta cuál es su primera reacción ante la historia.
 2. Cada uno escribe en un papelito una mala experiencia que vivió o que presenció y que quiere dejar atrás. Aclarales que es personal y que no tienen que contarlo si no quieren.
 3. De a uno, se acercan al balde y tiran su papel. La tinta del marcador se va a borrar: simboliza el mal recuerdo que se borra.
 
@@ -133,16 +133,16 @@ Después de escuchar la historia de dos amigos en el desierto, cada uno escribe 
 Cuando todos tiraron su papel, el dirigente cierra explicando que superar las situaciones difíciles y dejarlas atrás nos hace más fuertes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Probá los marcadores antes:** no todos se borran igual. Los marcadores lavables o al agua se corren rápido; los permanentes no sirven.
 - **Si aparece algo grave:** si al escribir alguien te cuenta una situación de acoso o de riesgo que está viviendo, no la des por cerrada con el ritual: escuchalo y seguí los protocolos de cuidado de tu organización scout nacional.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Le seau d'eau»
+### Tous: "Le seau d'eau"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1208-seau_eau>
 

@@ -3,14 +3,14 @@ title: "¿Estás a Favor o en Contra?"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/estas-a-favor-o-en-contra/"
-description: "Se lee una afirmación de las que «todos dicen» («todas las personas tienen su precio», «a veces es mejor una mentira piadosa») y cada uno se mueve al lado «a favor» o «en contra»; después explican, pueden cambiar de lado y entre todos reescriben la frase para lograr más consenso."
+description: "Se lee una afirmación de las que \"todos dicen\" (\"todas las personas tienen su precio\", \"a veces es mejor una mentira piadosa\") y cada uno se mueve al lado \"a favor\" o \"en contra\"; después explican, pueden cambiar de lado y entre todos reescriben la frase para lograr más consenso."
 summary: "Tomar posición con el cuerpo ante frases hechas y explicar por qué."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «¿Estás a favor o en contra?», área Afectividad, p. 145. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"¿Estás a favor o en contra?\", área Afectividad, p. 145. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -23,7 +23,7 @@ age_group:
   - "scouts"
 momento: "día"
 materials:
-  - "Dos carteles: «a favor» y «en contra»"
+  - "Dos carteles: \"a favor\" y \"en contra\""
   - "Lista de afirmaciones"
 tools: []
 responsible:
@@ -51,7 +51,7 @@ tags:
   - "consenso"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -118,22 +118,22 @@ rama_rovers: []
 # ¿Estás a Favor o en Contra?
 
 ## Resumen
-Una dinámica para tomar posición, con el cuerpo, ante afirmaciones que pueden ser verdaderas o falsas según desde dónde se las mire. Lo que importa no es quedar en el «lado correcto», sino poder explicar por qué.
+Una dinámica para tomar posición, con el cuerpo, ante afirmaciones que pueden ser verdaderas o falsas según desde dónde se las mire. Lo que importa no es quedar en el "lado correcto", sino poder explicar por qué.
 
 ## Desarrollo
-1. Dividí el lugar en dos: un cartel «a favor» en un extremo y «en contra» en el otro. El grupo se pone en el centro.
+1. Dividí el lugar en dos: un cartel "a favor" en un extremo y "en contra" en el otro. El grupo se pone en el centro.
 2. Quien conduce lee la primera afirmación. Cada uno va hacia el lado que elige. Nadie se queda en el centro, salvo quien conduce. Las frases se toman como se entienden: no se piden aclaraciones.
 3. Se da la palabra, alternando entre los dos grupos, a quien quiera explicar su elección.
 4. A medida que escuchan, pueden moverse hacia el otro lado (más o menos, según cuánto cambió su opinión). Quien se mueve explica por qué.
 5. Para cerrar esa frase, entre todos la reescriben, sin salirse del tema, para que logre más acuerdo. Vuelven al centro y sigue otra.
 6. **Afirmaciones posibles:**
-   - «El futuro está escrito y por más que nos esforcemos no lo podemos cambiar».
-   - «Todas las personas tienen su precio».
-   - «Un buen amigo no trata de que uno sea distinto».
-   - «No todos están preparados para saber la verdad».
-   - «No es bueno decir todo lo que uno piensa».
-   - «A veces es mejor una mentira piadosa».
-   Mezclalas con otras en broma o refranes para aflojar el clima: «los esquimales son personas frías», «no por mucho madrugar amanece más temprano».
+   - "El futuro está escrito y por más que nos esforcemos no lo podemos cambiar".
+   - "Todas las personas tienen su precio".
+   - "Un buen amigo no trata de que uno sea distinto".
+   - "No todos están preparados para saber la verdad".
+   - "No es bueno decir todo lo que uno piensa".
+   - "A veces es mejor una mentira piadosa".
+   Mezclalas con otras en broma o refranes para aflojar el clima: "los esquimales son personas frías", "no por mucho madrugar amanece más temprano".
 
 ## Cierre
 Después de algunas frases, compartan: ¿fue fácil o difícil ubicarse? ¿Qué agregó tener que moverse? ¿Qué aprendieron de los valores de los demás y de los propios? ¿Qué cambió al escuchar otros argumentos? ¿Se puede sentir cerca a alguien con valores distintos?
@@ -143,11 +143,11 @@ Después de algunas frases, compartan: ¿fue fácil o difícil ubicarse? ¿Qué 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «¿Estás a favor o en contra?». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "¿Estás a favor o en contra?". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¿Estás a favor o en contra?» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¿Estás a favor o en contra?" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¿ESTÁS A FAVOR
 

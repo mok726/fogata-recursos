@@ -4,14 +4,14 @@ duration: "2 a 3 semanas"
 duration_detail: "En paralelo con otras actividades: una reunión para elegir los juegos, una para jugar y debatir."
 layout: "layouts/activity.njk"
 permalink: "/activities/cosas-de-hombres-y-cosas-de-mujeres/"
-description: "La Unidad hace una lista de «juegos de varones» y «juegos de mujeres», cada patrulla organiza uno para que lo juegue todo el mundo, y después arman al azar frases con tarjetas («solo las mujeres pueden…» + «reparar un motor») para debatir los estereotipos de género."
-summary: "Jugar los juegos «del otro» y debatir frases armadas al azar."
+description: "La Unidad hace una lista de \"juegos de varones\" y \"juegos de mujeres\", cada patrulla organiza uno para que lo juegue todo el mundo, y después arman al azar frases con tarjetas (\"solo las mujeres pueden…\" + \"reparar un motor\") para debatir los estereotipos de género."
+summary: "Jugar los juegos \"del otro\" y debatir frases armadas al azar."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «¿Cosas de hombres y cosas de mujeres?», área Afectividad, p. 137. Idea original: Central de Coordinación REME, sobre la actividad «Mujeres y hombres: roles sociales», de «Conversemos de sexualidad», J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"¿Cosas de hombres y cosas de mujeres?\", área Afectividad, p. 137. Idea original: Central de Coordinación REME, sobre la actividad \"Mujeres y hombres: roles sociales\", de \"Conversemos de sexualidad\", J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "debate"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -78,7 +78,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2003
-  - entity: "Idea original: Central de Coordinación REME, sobre la actividad «Mujeres y hombres: roles sociales», de «Conversemos de sexualidad», J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995"
+  - entity: "Idea original: Central de Coordinación REME, sobre la actividad \"Mujeres y hombres: roles sociales\", de \"Conversemos de sexualidad\", J. Morin, J. Marfán y B. Icaza, CIDE, Chile, 1995"
     role: "idea original y redacción (según el libro)"
     year: 2003
   - entity: "Mariano S. Cosentino"
@@ -132,13 +132,13 @@ Jugando, los participantes se enfrentan a sus propios prejuicios sobre los roles
 - Comprender que esos roles cambian con el tiempo y dependen mucho de la cultura.
 
 ## Desarrollo
-1. **La lista.** Con la Unidad reunida, lluvia de ideas: qué juegos consideran «de mujeres» y cuáles «de varones». Por cada juego se pregunta cuántos están de acuerdo; si lo apoya al menos un tercio, entra en la lista. No se piden razones: cuantos menos filtros, mejor.
-2. **El reparto.** La Unidad elige dos «juegos de mujeres» y dos «de varones» (o uno por patrulla) y se sortean entre las patrullas. Cada una organiza el suyo para el día acordado.
+1. **La lista.** Con la Unidad reunida, lluvia de ideas: qué juegos consideran "de mujeres" y cuáles "de varones". Por cada juego se pregunta cuántos están de acuerdo; si lo apoya al menos un tercio, entra en la lista. No se piden razones: cuantos menos filtros, mejor.
+2. **El reparto.** La Unidad elige dos "juegos de mujeres" y dos "de varones" (o uno por patrulla) y se sortean entre las patrullas. Cada una organiza el suyo para el día acordado.
 3. **Las tarjetas** (las prepara el Equipo de Unidad):
-   - **Encabezados,** cuatro tarjetas de cada uno (32 en total): «solo los varones pueden», «solo las mujeres pueden», «los varones son mejores para», «las mujeres son mejores para», «los varones nunca pueden», «las mujeres nunca pueden», «solo los varones deben», «solo las mujeres deben».
+   - **Encabezados,** cuatro tarjetas de cada uno (32 en total): "solo los varones pueden", "solo las mujeres pueden", "los varones son mejores para", "las mujeres son mejores para", "los varones nunca pueden", "las mujeres nunca pueden", "solo los varones deben", "solo las mujeres deben".
    - **Acciones,** de otro color, una por tarjeta: lavar los platos, jugar al fútbol, pilotear un avión, ser presidente de la Nación, ser jefe de Policía, limpiar la casa, manejar un taxi, coser botones, tejer y bordar, defender a la patria, tener miedo, declarar su amor, bailar ballet, reparar un motor, decorar la casa, dirigir una fábrica, tocar la batería, dar cariño, jugar al rugby, levantar peso, llorar, ser general, equivocarse, pedir perdón, bañar a un bebé, cocinar bien, cuidar enfermos, manejar la plata, educar a los hijos, inventar máquinas, ser secretario o secretaria, dirigir un banco.
 4. **A jugar.** Cada patrulla conduce su juego. El Equipo de Unidad puede preguntar qué les va pareciendo, sin profundizar todavía, y observa reacciones y comportamientos.
-5. **Las frases.** Sin pausa para debatir, todos se reúnen frente al panel. Uno saca al azar una tarjeta de cada caja, las pega y lee la frase («los varones nunca pueden… llorar»). Opina enseguida, y después opinan los demás. Luego pasa otro.
+5. **Las frases.** Sin pausa para debatir, todos se reúnen frente al panel. Uno saca al azar una tarjeta de cada caja, las pega y lee la frase ("los varones nunca pueden… llorar"). Opina enseguida, y después opinan los demás. Luego pasa otro.
 6. Van a aparecer los estereotipos de su cultura: dejá que aparezcan y conducí la charla para que los mismos chicos se miren y los cuestionen, conectándolo con lo que vivieron en los juegos y con su vida diaria.
 
 ## Cierre
@@ -150,11 +150,11 @@ Invitá a evaluar la actividad rescatando lo que sintieron. Como se trata de cam
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «¿Cosas de hombres y cosas de mujeres?». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "¿Cosas de hombres y cosas de mujeres?". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «¿Cosas de hombres y cosas de mujeres?» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "¿Cosas de hombres y cosas de mujeres?" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **¿COSAS DE HOMBRES Y COSAS DE MUJERES?**
 

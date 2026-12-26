@@ -187,7 +187,7 @@ rama_rovers:
 
 ### Parte II - Uso y reflexión
 1. Llevar la bolsa reutilizable la próxima vez que vayas de compras.
-2. Contar cuántas bolsas plásticas has evitado usar.
+2. Contar cuántas bolsas plásticas evitaste usar.
 
 ## Cierre
 1. ¿Qué aprendiste con esta actividad?

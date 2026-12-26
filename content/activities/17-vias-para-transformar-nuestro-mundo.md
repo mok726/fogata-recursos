@@ -8,9 +8,9 @@ summary: "Búsqueda con mapa de los 17 ODS, con un desafío por rama en cada uno
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)» (2017), actividad «17 vías para transformar nuestro mundo»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Set de actividades 'Yo trabajo por la paz' (Día Internacional de la Paz)\" (2017), actividad \"17 vías para transformar nuestro mundo\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)» (2017)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Set de actividades 'Yo trabajo por la paz' (Día Internacional de la Paz)\" (2017)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -71,7 +71,7 @@ link:
     icon: "link"
 files: []
 references:
-  - title: "Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz): 17 vías para transformar nuestro mundo"
+  - title: "Set de actividades \"Yo trabajo por la paz\" (Día Internacional de la Paz): 17 vías para transformar nuestro mundo"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2017
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -79,7 +79,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "El set no trae licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "El set no trae licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -154,7 +154,7 @@ Los Objetivos de Desarrollo Sostenible (ODS) son 17 metas globales que acordaron
 ## Desarrollo
 1. Contá qué son los ODS (ver Resumen).
 2. Cada equipo recibe su mapa, hojas y un lápiz.
-3. Los equipos buscan los ODS. Para ir de uno a otro, los dirigentes pueden poner formas divertidas de moverse: «en tres pies», «en modo submarino»…
+3. Los equipos buscan los ODS. Para ir de uno a otro, los dirigentes pueden poner formas divertidas de moverse: "en tres pies", "en modo submarino"…
 4. En cada ODS, el equipo resuelve el desafío y anota las respuestas.
 
 **Desafíos por rama:**
@@ -178,9 +178,9 @@ Los Objetivos de Desarrollo Sostenible (ODS) son 17 metas globales que acordaron
 17. *Sin desafío*: la tarjeta de cierre (ver abajo).
 
 ### Scouts
-1. Ordenen los 5 continentes según su nivel de pobreza (del más «rico» al más «pobre»).
+1. Ordenen los 5 continentes según su nivel de pobreza (del más "rico" al más "pobre").
 2. Describan cómo debería ser un desayuno saludable y equilibrado para chicos de 11 a 15 años.
-3. ¿Qué entienden por «estilo de vida saludable»? Hagan una lista de lo que lo caracteriza.
+3. ¿Qué entienden por "estilo de vida saludable"? Hagan una lista de lo que lo caracteriza.
 4. Nombren un aspecto positivo y uno negativo de la educación en sus escuelas, y cómo mejorarían el negativo.
 5. Identifiquen 3 situaciones en las que se discrimina a las chicas y mujeres, y 3 en las que se discrimina a los chicos y varones.
 6. Expliquen 3 acciones para ahorrar agua y no contaminarla en el día a día.
@@ -200,13 +200,13 @@ Los Objetivos de Desarrollo Sostenible (ODS) son 17 metas globales que acordaron
 1. Nombren 3 países donde la mayoría de la población viva en extrema pobreza.
 2. Armen un menú saludable y equilibrado para un día de campamento con las 3 comidas (desayuno, almuerzo y cena).
 3. Junten objetos que simbolicen los principales vicios y enfermedades de nuestra sociedad.
-4. Armen una definición de «educación de calidad».
+4. Armen una definición de "educación de calidad".
 5. Nombren 3 prejuicios contra las mujeres y 3 contra los varones que escuchen seguido.
 6. Propongan acciones para mejorar el uso y el cuidado del agua en el campamento.
 7. ¿Qué tipos de energía conocen? ¿Cuál es más amigable con el planeta?
 8. ¿Cuáles creen que son las 3 profesiones peor pagas y las 3 mejor pagas del país? ¿A qué se debe la diferencia?
 9. Con materiales que encuentren alrededor, armen un edificio ecosustentable.
-10. Ordenen los países de Sudamérica del más «rico» al más «pobre». ¿A qué creen que se debe la diferencia?
+10. Ordenen los países de Sudamérica del más "rico" al más "pobre". ¿A qué creen que se debe la diferencia?
 11. ¿Qué cambiarían de su ciudad o pueblo para hacerla más amigable con el ambiente?
 12. Busquen residuos en el lugar donde están y sepárenlos según cómo se reciclan. Si hay un punto limpio cerca, organicen con los dirigentes llevarlos.
 13. Nombren 3 acciones posibles que los adultos pueden hacer en su día a día contra el cambio climático.
@@ -216,7 +216,7 @@ Los Objetivos de Desarrollo Sostenible (ODS) son 17 metas globales que acordaron
 17. *Sin desafío*: la tarjeta de cierre (ver abajo).
 
 ### Rovers
-1. Expliquen en pocas palabras por qué creen que un país es «pobre». Den 3 ejemplos.
+1. Expliquen en pocas palabras por qué creen que un país es "pobre". Den 3 ejemplos.
 2. Debatan, como si fueran el Concejo Deliberante de su ciudad, cómo abordar los problemas de alimentación de los jóvenes.
 3. A propósito de las campañas contra el VIH: ¿por qué creen que aumentó tanto el número de personas con el virus?
 4. Si fueran directores de su escuela, ¿qué cambiarían para mejorar la calidad de la educación?
@@ -237,22 +237,22 @@ Los Objetivos de Desarrollo Sostenible (ODS) son 17 metas globales que acordaron
 ## Cierre
 Con los 17 ODS juntos, explicá que acaban de conocer 17 vías distintas para transformar y mejorar el mundo, e invitá a todos a trabajar por la paz, con acciones individuales simples o con acciones colectivas. Mostrá otra vez los 17 ODS y animalos a conocerlos más a fondo.
 
-El ODS 17 no trae desafío sino esta tarjeta: «¡Felicitaciones! Completaron la búsqueda de las 17 vías para transformar nuestro mundo. Para alcanzar las metas de cada ODS hace falta sumar a todos los que nos rodean: de eso se trata el ODS 17, de formar alianzas entre todos los que queremos construir un mundo mejor. Los invitamos a contarles a sus familias y amigos sobre los 17 ODS y cómo ayudar a lograrlos».
+El ODS 17 no trae desafío sino esta tarjeta: "¡Felicitaciones! Completaron la búsqueda de las 17 vías para transformar nuestro mundo. Para alcanzar las metas de cada ODS hace falta sumar a todos los que nos rodean: de eso se trata el ODS 17, de formar alianzas entre todos los que queremos construir un mundo mejor. Los invitamos a contarles a sus familias y amigos sobre los 17 ODS y cómo ayudar a lograrlos".
 
 ## Notas para el educador
-- Es parte del set «Yo trabajo por la paz» que Guías y Scouts de Chile preparó para el Día Internacional de la Paz (21 de septiembre) de 2017, dentro de su programa internacional «Mensajeros de la Paz» (la red de servicio de la OMMS). En el original, hacer la actividad o el calendario daba la insignia «Mensajeros de la Paz» de AGSCh; en Fogata no otorga ninguna insignia.
-- En Chile las ramas son Golondrinas y Lobatos (7 a 11 años), Guías y Scouts (11 a 15), Pioneros (15 a 17) y Caminantes (17 a 21); acá se pasaron a Manada, Scouts, Caminantes y Rovers. Algunos desafíos se adaptaron a la Argentina (barrios en lugar de «comunas», Concejo Deliberante, salario mínimo del país).
+- Es parte del set "Yo trabajo por la paz" que Guías y Scouts de Chile preparó para el Día Internacional de la Paz (21 de septiembre) de 2017, dentro de su programa internacional "Mensajeros de la Paz" (la red de servicio de la OMMS). En el original, hacer la actividad o el calendario daba la insignia "Mensajeros de la Paz" de AGSCh; en Fogata no otorga ninguna insignia.
+- En Chile las ramas son Golondrinas y Lobatos (7 a 11 años), Guías y Scouts (11 a 15), Pioneros (15 a 17) y Caminantes (17 a 21); acá se pasaron a Manada, Scouts, Caminantes y Rovers. Algunos desafíos se adaptaron a la Argentina (barrios en lugar de "comunas", Concejo Deliberante, salario mínimo del país).
 - El original invita a cambiar los desafíos que resulten muy básicos o muy difíciles para tu Unidad y a modificar la dinámica según el lugar y el tiempo: lo importante es que conozcan los 17 ODS.
 - Para ir más lejos, propone elegir un ODS y diseñar un proyecto de servicio sencillo con la comunidad, y da ejemplos de la red de servicio de la OMMS (una mesa rodante, donación de libros, árboles, limpieza de playas, donación de pelo).
 - Otra forma de seguir: el [Calendario de Vivencias por un Mundo de Paz](/activities/calendario-de-vivencias-por-un-mundo-de-paz/), del mismo set.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2017). *Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)*. «17 vías para transformar nuestro mundo». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2017). *Set de actividades "Yo trabajo por la paz" (Día Internacional de la Paz)*. "17 vías para transformar nuestro mundo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «17 vías para transformar nuestro mundo» de *Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)* (AGSCh, 2017), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "17 vías para transformar nuestro mundo" de *Set de actividades "Yo trabajo por la paz" (Día Internacional de la Paz)* (AGSCh, 2017), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 Set de actividades:
 

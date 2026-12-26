@@ -9,7 +9,7 @@ summary: "Juegos con reglas injustas para entender quién sufre más el cambio c
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Estamos juntas en esto» (Para niñas de 7 a 10 años); «Aliadas y juntas» (Para niñas de 11 a 15 años); «Reglas injustas» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Estamos juntas en esto\" (Para niñas de 7 a 10 años); \"Aliadas y juntas\" (Para niñas de 11 a 15 años); \"Reglas injustas\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -95,7 +95,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -146,7 +146,7 @@ rama_rovers:
 # ¿A Quién Afecta Más el Cambio Climático?
 
 ## Resumen
-El cambio climático nos afecta a todos, pero no a todos por igual. Estos juegos hacen sentir en el cuerpo qué es una regla injusta y qué es un **privilegio**, para después pensar por qué las mujeres y las niñas, los pueblos indígenas, los pequeños productores o quienes viven en la pobreza sufren más sus consecuencias, y qué podemos hacer juntos. Es la segunda actividad de la etapa «La imagen completa».
+El cambio climático nos afecta a todos, pero no a todos por igual. Estos juegos hacen sentir en el cuerpo qué es una regla injusta y qué es un **privilegio**, para después pensar por qué las mujeres y las niñas, los pueblos indígenas, los pequeños productores o quienes viven en la pobreza sufren más sus consecuencias, y qué podemos hacer juntos. Es la segunda actividad de la etapa "La imagen completa".
 
 ## Objetivos
 - Comprender que el cambio climático daña más a algunas personas que a otras, según dónde viven y quiénes son.
@@ -163,13 +163,13 @@ El cambio climático nos afecta a todos, pero no a todos por igual. Estos juegos
 **Paso 1: el juego del privilegio (10 min).** Pedile a alguien que dirija durante 10 minutos un juego bien movido que le guste. Mientras juegan, repartí las tarjetitas al azar.
 1. Cuando todos tengan la suya, a los que tienen la X dales los vasos de jugo y una jarra de agua. A los demás, vasos vacíos y una sola jarra para compartir.
 2. Mirá si alguien comparte, sin intervenir.
-3. Anunciá que quienes tienen al menos una letra «i» en su nombre pueden elegir sentarse en silla o en el piso; quienes no la tienen no pueden usar las sillas.
+3. Anunciá que quienes tienen al menos una letra "i" en su nombre pueden elegir sentarse en silla o en el piso; quienes no la tienen no pueden usar las sillas.
 4. Observá lo que pasa sin revelar de qué se trata.
 
 **Paso 2: charla sobre el cambio climático (15 min).**
 - ¿Es justo que algunos tomen jugo y otros no? ¿Cómo se sienten? ¿Alguien compartió?
 - ¿Y lo de las sillas? Es una regla injusta basada en el nombre, algo con lo que nacimos.
-- Los que tenían X o una «i» en el nombre tuvieron ventajas. A eso lo llamamos **privilegio**: una ventaja que no se ganó y que algunos tienen y otros no. Nadie elige en qué vida nace (ser nena o varón, tener mucha plata o poca), pero sí podemos elegir cómo actuamos y cómo nos apoyamos.
+- Los que tenían X o una "i" en el nombre tuvieron ventajas. A eso lo llamamos **privilegio**: una ventaja que no se ganó y que algunos tienen y otros no. Nadie elige en qué vida nace (ser nena o varón, tener mucha plata o poca), pero sí podemos elegir cómo actuamos y cómo nos apoyamos.
 - ¿Alguna vez sintieron que los trataban distinto por ser nena o por ser varón? Por ejemplo, que en casa a una le pidan siempre ayudar con las tareas y al hermano no, y que a él lo feliciten cuando lo hace como si fuera algo especial. ¿Cómo se sintieron?
 - El cambio climático pega más fuerte a quienes tienen menos privilegios, porque ya viven en desventaja y tienen que hacer más esfuerzo para protegerse. Por ejemplo, ante una tormenta fuerte, una familia con una casa grande de ladrillo está más protegida que una que vive en una casita precaria de madera.
 
@@ -189,13 +189,13 @@ Ejemplos para la charla:
 
 ### Scouts: Aliados y juntos (60 min)
 **Paso 1: el juego (30 min).**
-1. Uno hace de **Cambio Climático** y se para de cara a una pared; el resto se pone en fila unos diez metros atrás. Por turno, cada jugador da un paso adelante (del tamaño que quiera) y pregunta: «Cambio Climático, ¿qué está pasando?».
-2. Cambio Climático responde una de tres: **«Nada»** (el jugador se queda quieto), **«Ola de calor»** (da un pasito atrás) o **«Huracán»** (da dos pasos grandes atrás).
+1. Uno hace de **Cambio Climático** y se para de cara a una pared; el resto se pone en fila unos diez metros atrás. Por turno, cada jugador da un paso adelante (del tamaño que quiera) y pregunta: "Cambio Climático, ¿qué está pasando?".
+2. Cambio Climático responde una de tres: **"Nada"** (el jugador se queda quieto), **"Ola de calor"** (da un pasito atrás) o **"Huracán"** (da dos pasos grandes atrás).
 3. Mantengan el ritmo. Gana el primero que toca la pared.
 4. Ahora jueguen más rondas, pero Cambio Climático mira al grupo y tiene una **regla secreta**. Quien la adivine pasa a ser Cambio Climático.
-   - Ronda 2: no puede responder «Nada» a nadie que esté en la mitad izquierda del espacio.
-   - Ronda 3: antes de empezar, cada uno da tantos pasos grandes atrás como letras «a» tenga su nombre (Ana da dos; Esteban, ninguno).
-   - Rondas 4 a 6: inventen reglas con las características que elegiste (los que usan anteojos avanzan dos pasos antes de empezar; los que tienen algo rojo siempre reciben «Huracán»).
+   - Ronda 2: no puede responder "Nada" a nadie que esté en la mitad izquierda del espacio.
+   - Ronda 3: antes de empezar, cada uno da tantos pasos grandes atrás como letras "a" tenga su nombre (Ana da dos; Esteban, ninguno).
+   - Rondas 4 a 6: inventen reglas con las características que elegiste (los que usan anteojos avanzan dos pasos antes de empezar; los que tienen algo rojo siempre reciben "Huracán").
 
 **Paso 2: debate (20 min).**
 - ¿Quién ganó? ¿Fue fácil adivinar las reglas?
@@ -204,14 +204,14 @@ Ejemplos para la charla:
 - Otros lo sufren más por quiénes son: su **identidad**. Quienes dependen mucho de la naturaleza para vivir, como los pequeños productores o los pueblos indígenas, la pasan peor con huracanes, sequías o inundaciones. También las mujeres, que en muchos lugares se ocupan de buscar agua y alimentos, algo cada vez más difícil cuando se secan pozos y ríos.
 - ¿Qué pasaría con varias reglas injustas a la vez? Eso pasa en la vida real: una mujer campesina puede estar más afectada por ser campesina y por ser mujer.
 
-**Paso 3: cambiar las reglas (10 min).** ¿Cómo podrían haber hecho el juego más justo? Por ejemplo, los que no tenían «a» en el nombre podrían haber cedido su turno a los que tenían muchas. Cada uno por su lado no puede cambiar lo que hace injusto al mundo, pero juntos sí podemos cuidarnos y apoyarnos. Piensen tres formas de ayudar a quienes más sufren el cambio climático: apoyar campañas de comunidades indígenas, ayudar a mujeres y chicas a informarse sobre cómo las afecta, o ayudar a familias pobres a proteger sus casas de las inundaciones.
+**Paso 3: cambiar las reglas (10 min).** ¿Cómo podrían haber hecho el juego más justo? Por ejemplo, los que no tenían "a" en el nombre podrían haber cedido su turno a los que tenían muchas. Cada uno por su lado no puede cambiar lo que hace injusto al mundo, pero juntos sí podemos cuidarnos y apoyarnos. Piensen tres formas de ayudar a quienes más sufren el cambio climático: apoyar campañas de comunidades indígenas, ayudar a mujeres y chicas a informarse sobre cómo las afecta, o ayudar a familias pobres a proteger sus casas de las inundaciones.
 
 ### Caminantes y Rovers: Reglas injustas (60 min)
-**Paso 1: el juego (20 min).** Igual que en Scouts: Cambio Climático de cara a la pared, el resto a diez metros, «¿qué está pasando?» y las respuestas «Nada», «Ola de calor» o «Huracán». En la segunda ronda, quien dirige suma dos reglas: cada uno retrocede tantos pasos como letras «a» tenga su nombre, y Cambio Climático ahora mira al grupo y tiene la consigna secreta de no responder «Nada» a la mitad izquierda del espacio.
+**Paso 1: el juego (20 min).** Igual que en Scouts: Cambio Climático de cara a la pared, el resto a diez metros, "¿qué está pasando?" y las respuestas "Nada", "Ola de calor" o "Huracán". En la segunda ronda, quien dirige suma dos reglas: cada uno retrocede tantos pasos como letras "a" tenga su nombre, y Cambio Climático ahora mira al grupo y tiene la consigna secreta de no responder "Nada" a la mitad izquierda del espacio.
 
 **Paso 2: charla (20 min).**
 - ¿La vida real se parece más a la primera o a la segunda ronda?
-- ¿Qué efecto tuvieron las dos reglas nuevas? ¿Adivinaron la consigna secreta? La consigna representa a las regiones del mundo que más sufren el cambio climático (África, Sudamérica, islas del Pacífico) y que menos lo causaron. La regla de las «a» representa cómo algunas personas lo sufren más por quiénes son o dónde nacieron: su identidad.
+- ¿Qué efecto tuvieron las dos reglas nuevas? ¿Adivinaron la consigna secreta? La consigna representa a las regiones del mundo que más sufren el cambio climático (África, Sudamérica, islas del Pacífico) y que menos lo causaron. La regla de las "a" representa cómo algunas personas lo sufren más por quiénes son o dónde nacieron: su identidad.
 - La identidad es como un rompecabezas de piezas: género, origen o etnia, cultura, edad, discapacidad, religión, y también valores, habilidades, personalidad y gustos. Leé estos ejemplos:
   - **Género:** las mujeres sufren más el cambio climático porque en todo el mundo se las trata injustamente y no tienen los mismos derechos, responsabilidades y oportunidades: ganan menos, tienen menos acceso a la educación, dedican más tiempo a las tareas de la casa y de cuidado, y suelen estar a cargo de conseguir agua y alimentos, cada vez más difícil con la sequía.
   - **Origen y etnia:** los pueblos indígenas y otras comunidades marginadas reciben primero y más fuerte el impacto, en parte por dónde viven (como en la Amazonía, donde la tala y los incendios destruyen sus territorios) y en parte porque casi nunca están representados en las cumbres donde se toman las grandes decisiones.
@@ -229,7 +229,7 @@ Ejemplos para la charla:
 - **Para llevar a casa (Scouts, Caminantes y Rovers):** pensar en personas cercanas o de la comunidad a quienes el cambio climático afecta más por su identidad o por dónde viven, contarles lo aprendido y poner en práctica al menos una de las acciones elegidas.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - El original está escrito para grupos de chicas. En un grupo mixto, la pregunta sobre el trato desigual también vale para los varones: ¿notaron diferencias en cómo los tratan a ellos y a sus hermanas o compañeras? Cuidá que nadie quede expuesto y que quien no quiera contar pueda pasar.
 - Con la Manada, el juego del jugo puede generar enojo real: es parte de la experiencia, pero al final asegurate de que todos tomen jugo.
 - En línea, el original mueve a los jugadores por las columnas de una planilla compartida y le manda la regla secreta a Cambio Climático por mensaje privado.
@@ -237,4 +237,4 @@ Ejemplos para la charla:
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Estamos juntas en esto» (Para niñas de 7 a 10 años); «Aliadas y juntas» (Para niñas de 11 a 15 años); «Reglas injustas» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Estamos juntas en esto" (Para niñas de 7 a 10 años); "Aliadas y juntas" (Para niñas de 11 a 15 años); "Reglas injustas" (Para niñas de 16+ años).

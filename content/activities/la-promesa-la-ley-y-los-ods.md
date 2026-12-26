@@ -3,12 +3,12 @@ title: "La Promesa, la Ley y los ODS"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-promesa-la-ley-y-los-ods/"
-description: "Recordar la Ley y la Promesa, pensar qué significan para cada uno y para la patrulla, y descubrir que los 17 Objetivos de Desarrollo Sostenible son un camino para «dejar el mundo un poco mejor»."
+description: "Recordar la Ley y la Promesa, pensar qué significan para cada uno y para la patrulla, y descubrir que los 17 Objetivos de Desarrollo Sostenible son un camino para \"dejar el mundo un poco mejor\"."
 summary: "Ley y Promesa conectadas con los ODS, con juegos para conocerlos."
 author:
   - "Guías y Scouts de Dinamarca (Det Danske Spejderkorps)"
 source:
-  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #01 «The Promise, the Law and the SDGs»"
+  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #01 \"The Promise, the Law and the SDGs\""
 original: false
 Origin: "Guías y Scouts de Dinamarca - Build a Better World (2018)"
 version: "DRAFT"
@@ -142,7 +142,7 @@ Una reunión para volver a la Ley y la Promesa y ver qué tienen que ver con los
 - ¿Qué ODS les gustaría más ayudar a cumplir?
 - ¿Qué relación ven entre los valores scouts, el servicio a los demás y los ODS?
 
-> «Traten de dejar este mundo un poco mejor de lo que lo encontraron…» (Baden-Powell)
+> "Traten de dejar este mundo un poco mejor de lo que lo encontraron…" (Baden-Powell)
 
 ## Notas para el educador
 - **Otras opciones del original:** un juego de memoria, un cuestionario en línea o una pequeña posta con los ODS. También se puede unir con las actividades del Día del Pensamiento o del Día del Fundador (B-P, 22 de febrero).
@@ -153,10 +153,10 @@ Una reunión para volver a la Ley y la Promesa y ver qué tienen que ver con los
 ---
 
 **Citación requerida / Required citation:**
-The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #01: «The Promise, the Law and the SDGs». Traducción y adaptación de Fogata de Recursos.
+The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #01: "The Promise, the Law and the SDGs". Traducción y adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad #01 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro «Fun facts» de la página vecina.
+Actividad #01 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro "Fun facts" de la página vecina.
 
 Activity #01 The Promise, the Law and the SDGs Global goals: All Time: 2 hours Introduction: The main part of the Promise and Law is about creating a better world. With this activity the scouts and guides learn about the Promise and Law, and what the Promise and Law mean to themselves and their patrols. Below you will find a programme for working with your scout/guide Promise and Law and see how they relate to the SDGs. This is to better understand the SDGs and to get an introduction to the rest of the SDG material. Activity: Start your meeting the way you usually do, e.g. with games or songs. Then ask your scouts and guides how much they can remember by heart of the Promise and Law. An idea is to ask them to write down what they remember. When you continue the discussion about the Promise and Law, discuss with the scouts/guides what they find to be the most important part for themselves, and what they belive as patrols are the most important aspects. Continue the discussion, and talk about why we have a Law and a Promise in Scouting and Guiding. Let the scouts and guides create a visual presentation of the Promise and Law and, remember to include it when you make the Promise. This activity is connected to the SDGs because Scouting and Guiding are about building a better world and leaveing this world a little better than we found it. The 17 SDGs give us a direction we can follow to make our world more sustainable. Present the 17 SDGs to the scouts and guides, and discuss the Global Goals. To give the scouts and guides an opportunity to get an overview of the different Global Goals, you can play a variety of games incorporateing the SDGs, for example charades, memory games and drawing games. When you have finished playing, and the scouts and guides know of the SDGs, you can have a talk about what kind of specific actions the scouts and guides imagine that they can do themselves to achieve the SDGs. The last part of this activity is to make a presentation of all the other activities which the scouts and guides make to become better acquainted with the SDGs. Reflection: You can discuss with your guides and scouts which specific Global Goals they would be most keen on achieving. You can also have a talk about the values of Scouting and Guiding, and how the guides and scouts see a connection between Citizenship and Duty to others in connection with their work on the SDGs. Other options: You can use different games to make it attractive to get to know the SDGs, for example a memory game, online quizzes or even a small activity race with the goals. It might also be relevant to connect the SDGs with The Promise and Law in connection with your Thinking Day and Founder’s Day activities. You can choose to go further in depth with The Promise and Law and the 17 SDGs. One option could be to let this be a single activity instead of an introduction to a long period of activities with the SDGs. 13 Inspiration: “Try and leave this world a little better than you found it, and when your turn comes to die, you can die happy in feeling that at any rate, you have not wasted your time but have done your best.” - Baden-Powell More information: worldslargestlesson. globalgoals.org/animated-films/ Fun facts: Scouts and guides all over the world work actively with body confidence by useing the rescources of the Free Being Me – activity pack. This is one way of empowering young scouts and guides to believe in themselves. More info: Get Free Being Me activities at: free-being-me.com

@@ -1,11 +1,11 @@
 ---
 # ========== METADATOS OBLIGATORIOS ==========
-title: "Canción Debate: «Ángel de Amor»"
+title: "Canción Debate: \"Ángel de Amor\""
 duration: "20-30 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/cancion-debate-angel-de-amor/"
-description: "Escuchar «Ángel de amor» de Maná y debatir sobre lo que nos corta las alas y nos quita los sueños."
-summary: "Escuchar «Ángel de amor» de Maná y debatir sobre la libertad."
+description: "Escuchar \"Ángel de amor\" de Maná y debatir sobre lo que nos corta las alas y nos quita los sueños."
+summary: "Escuchar \"Ángel de amor\" de Maná y debatir sobre la libertad."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La canción «Ángel de amor» de Maná
+  - "La canción \"Ángel de amor\" de Maná"
   - Parlante
   - La letra (búsquenla en un sitio con licencia o en el disco)
 tools: []
@@ -82,7 +82,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -142,12 +142,12 @@ rama_rovers:
   - 35  # Promuevo el diálogo y el entendimiento más allá de las creencias personales.
 ---
 
-# Canción Debate: «Ángel de Amor»
+# Canción Debate: "Ángel de Amor"
 
 ## Resumen
-Una canción sobre alas cortadas y sueños de volar. Sirve para imaginar situaciones en las que se pierde la libertad y para pensar qué nos «enjaula el alma».
+Una canción sobre alas cortadas y sueños de volar. Sirve para imaginar situaciones en las que se pierde la libertad y para pensar qué nos "enjaula el alma".
 
-> **Canción:** «Ángel de amor», de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=TiuTgJm_kAE), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
+> **Canción:** "Ángel de amor", de Maná. Esta ficha no reproduce la letra, que tiene derechos de autor. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=TiuTgJm_kAE), en otra plataforma de música o en otro video y, si quieren leerla, búsquenla en un sitio de letras.
 
 ## Desarrollo
 1. Escuchen la canción una o dos veces, siguiendo la letra.

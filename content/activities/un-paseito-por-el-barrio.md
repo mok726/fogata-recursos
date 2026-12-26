@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ La comunidad aprende a mirar con ojo crítico la cantidad de barreras físicas y
 6. Envíen las propuestas al municipio o a la junta vecinal.
 
 ### Variantes
-- Hacer autoadhesivos llamativos que digan «Acá hay una barrera» y, con permiso, pegarlos en los lugares no accesibles.
+- Hacer autoadhesivos llamativos que digan "Acá hay una barrera" y, con permiso, pegarlos en los lugares no accesibles.
 - Recorrer un tramo con una silla de ruedas prestada o con muletas, siempre acompañados.
 
 > **Nota para el educador:** si hay una organización de personas con discapacidad en el barrio, invitala a recorrer con ustedes. En muchos países, como en Argentina, hay leyes de accesibilidad que pueden citar en el reclamo.

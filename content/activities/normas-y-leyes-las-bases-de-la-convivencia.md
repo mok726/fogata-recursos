@@ -9,7 +9,7 @@ summary: "Cuatro encuentros para que el grupo arme y firme sus propias normas de
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 41, «Normas y leyes: Las bases de la convivencia»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 41, \"Normas y leyes: Las bases de la convivencia\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -56,7 +56,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=09000016802f727d"
-  caption: "Material completo en que se basa: Consejo de Europa y PHZH, «Growing up in Democracy» (2010), unidad 5: Normas y leyes, pp. 51-58"
+  caption: "Material completo en que se basa: Consejo de Europa y PHZH, \"Growing up in Democracy\" (2010), unidad 5: Normas y leyes, pp. 51-58"
   icon: "link"
 files: []
 references:
@@ -65,14 +65,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Consejo de Europa y PHZH, «Growing up in Democracy» (2010), unidad 5: Normas y leyes, pp. 51-58"
+- title: "Consejo de Europa y PHZH, \"Growing up in Democracy\" (2010), unidad 5: Normas y leyes, pp. 51-58"
   url: "https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=09000016802f727d"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Normas y leyes: Las bases de la convivencia», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Consejo de Europa y PHZH, «Growing up in Democracy» (2010), unidad 5: Normas y leyes, pp. 51-58; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Normas y leyes: Las bases de la convivencia\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Consejo de Europa y PHZH, \"Growing up in Democracy\" (2010), unidad 5: Normas y leyes, pp. 51-58; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -152,12 +152,12 @@ Presenten el acuerdo a otras patrullas, seisenas o al resto del grupo.
 
 ## Notas para el educador
 - En la vida scout, esto encaja con la Carta de Manada, los acuerdos de patrulla o las normas de un campamento.
-- El material completo («Growing up in Democracy», Consejo de Europa) trae el juego y las escenas detalladas, en inglés y otros idiomas.
+- El material completo ("Growing up in Democracy", Consejo de Europa) trae el juego y las escenas detalladas, en inglés y otros idiomas.
 - La unidad está pensada para escuela; las cuatro sesiones se pueden hacer en reuniones seguidas.
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 41):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 41):**
 
 **Normas y leyes: Las bases de la convivencia**
 

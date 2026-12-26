@@ -11,7 +11,7 @@ summary: "Repasar lo aprendido en el curso de empleabilidad, mostrarlo de forma 
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 21 — Cruzando el Puente: Conclusión del curso»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 21 — Cruzando el Puente: Conclusión del curso\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,7 +33,7 @@ materials:
   - "Afiches, marcadores (uno por participante) y cinta (o pizarrón y tiza)"
   - "Cinco afiches con las preguntas de repaso"
   - "Matraca, campana o tambor (opcional: alcanza con aplaudir)"
-  - "Las autoevaluaciones «¡Yo Puedo Hacerlo!» de la primera sesión, ya completadas en dos tercios"
+  - "Las autoevaluaciones \"¡Yo Puedo Hacerlo!\" de la primera sesión, ya completadas en dos tercios"
   - "Utilería para las presentaciones (opcional)"
   - "Certificados, un pequeño recuerdo y algo para compartir (opcional)"
 tools: []
@@ -153,9 +153,9 @@ image_prompt: "Teenagers moving between five large blank paper sheets taped on t
 
 ## Preparación
 1. Escribí en un afiche los temas y objetivos de la sesión. Colgá el afiche del Puente hacia la Empleabilidad.
-2. Prepará cinco afiches, cada uno con una pregunta: «¿Qué aprendimos sobre las entrevistas de trabajo?», «¿Qué aprendimos sobre el CV?», «¿Qué aprendimos sobre nosotros mismos?», «¿Qué aprendimos sobre lo que hace falta para cruzar el Puente hacia la Empleabilidad?» y «¿Qué aprendimos sobre los trabajos de la comunidad?». Despejá el espacio para trabajar alrededor de ellos, sobre mesas o en el piso, y tené un marcador por participante.
+2. Prepará cinco afiches, cada uno con una pregunta: "¿Qué aprendimos sobre las entrevistas de trabajo?", "¿Qué aprendimos sobre el CV?", "¿Qué aprendimos sobre nosotros mismos?", "¿Qué aprendimos sobre lo que hace falta para cruzar el Puente hacia la Empleabilidad?" y "¿Qué aprendimos sobre los trabajos de la comunidad?". Despejá el espacio para trabajar alrededor de ellos, sobre mesas o en el piso, y tené un marcador por participante.
 3. Tené las autoevaluaciones de la primera sesión (completadas al inicio y a mitad del curso).
-4. Como es el último encuentro, podés organizar un pequeño festejo con algo para comer, música y quizás un recuerdo; o una «ceremonia de graduación» con certificados, invitando a las familias y a las personas de la comunidad que participaron del curso.
+4. Como es el último encuentro, podés organizar un pequeño festejo con algo para comer, música y quizás un recuerdo; o una "ceremonia de graduación" con certificados, invitando a las familias y a las personas de la comunidad que participaron del curso.
 
 ## Desarrollo
 **Motivación: ¿qué aprendimos? Afiches rotativos (30 minutos)**
@@ -167,7 +167,7 @@ image_prompt: "Teenagers moving between five large blank paper sheets taped on t
 
 **Información: lo que aprendimos (15 minutos)**
 1. Repasá brevemente cada afiche con el grupo.
-2. «¿Qué les llama la atención al repasar todo el tiempo que pasamos juntos? ¿Qué sienten que fue lo más importante que aprendieron y que les va a ayudar a conseguir trabajo?».
+2. "¿Qué les llama la atención al repasar todo el tiempo que pasamos juntos? ¿Qué sienten que fue lo más importante que aprendieron y que les va a ayudar a conseguir trabajo?".
 
 **Práctica: hacer vida lo aprendido (hasta 1 hora)**
 1. Proponé dedicar un rato a hablar de lo valioso del tiempo compartido, y a divertirse un poco.
@@ -189,7 +189,7 @@ Despedí al grupo con unas palabras que lo inspiren y cerrá el curso como lo ha
 ## Notas para el educador
 - Es probable que los participantes quieran quedarse con sus autoevaluaciones. Podés acordar que las retiren en una fecha después de que las revises, devolvérselas o sacarles una foto o fotocopia antes de que se vayan.
 - La sesión supone el curso completo (o al menos algunas de las sesiones anteriores): adaptá los afiches a lo que el grupo haya hecho.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

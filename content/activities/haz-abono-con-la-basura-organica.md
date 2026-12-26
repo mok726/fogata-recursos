@@ -182,7 +182,7 @@ Instalá un sistema de compostaje para convertir residuos orgánicos en abono na
 ## Cierre
 - ¿Qué residuos podés convertir en abono?
 - ¿Cómo contribuye el compostaje al medio ambiente?
-- ¿Qué compromiso adquieres para seguir haciendo compost?
+- ¿Qué compromiso asumís para seguir haciendo compost?
 
 ---
 ## Texto original completo de la actividad

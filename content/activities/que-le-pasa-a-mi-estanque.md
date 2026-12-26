@@ -208,7 +208,7 @@ La calidad del agua jugará un papel importante en cualquier uso que se le dé a
 
 ## Cierre
 - ¿Qué determina un estanque exitoso para peces? Da ejemplos específicos.
-- Si has probado una muestra de agua y los niveles de nitratos son demasiado altos, ¿cuál es una posible causa y qué se puede hacer para corregir la situación?
+- Si probaste una muestra de agua y los niveles de nitratos son demasiado altos, ¿cuál es una posible causa y qué se puede hacer para corregir la situación?
 - ¿Cómo juega un papel la química en las pruebas y corrección del agua del estanque?
 
 > **Nota de seguridad:** usen guantes al recolectar y manipular agua de estanque, y lávense las manos al terminar. Los kits de análisis tienen reactivos químicos: se usan con supervisión adulta, siguiendo las instrucciones del fabricante, y los residuos no se tiran al estanque.

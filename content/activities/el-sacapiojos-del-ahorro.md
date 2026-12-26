@@ -8,9 +8,9 @@ summary: "Calcular cuánto ahorrar por mes para una meta, jugando con un sacapio
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Puzzling out your savings future»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Puzzling out your savings future\""
 original: false
-Origin: "CFPB - Building Blocks «Puzzling out your savings future»"
+Origin: "CFPB - Building Blocks \"Puzzling out your savings future\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,7 +53,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/puzzling-out-your-savings-future/"
-  caption: "«Puzzling out your savings future», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Puzzling out your savings future\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_puzzling-out-your-savings-future_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -63,7 +63,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Puzzling out your savings future»"
+- title: "Building Blocks Teacher Guide: \"Puzzling out your savings future\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -72,7 +72,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -143,9 +143,9 @@ Ahorrar no tiene que ser difícil ni abrumador: hay muchas cosas fáciles que se
 1. **Introducción.** Preguntá si alguna vez ahorraron para algo especial y pedí voluntarios que cuenten. Explicá que ayuda tener una meta de ahorro y un plan de cuánto guardar por mes. Contá que van a armar un sacapiojos para elegir qué comprar, en cuántos meses y cuánto cuesta, y después van a calcular cuánto ahorrar por mes.
 2. Cada uno arma su sacapiojos (pueden pintarlo si hay tiempo). Para jugar pueden trabajar solos, de a dos o en grupitos.
 3. **Cómo se juega:**
-   - Elegí una de las cosas de afuera y escribila en la columna «Cosa». Deletreala abriendo y cerrando el sacapiojos con cada letra.
-   - Elegí un número de adentro y anotalo en «Meses». Abrí y cerrá el sacapiojos esa cantidad de veces.
-   - Elegí otro número y levantá la solapa: ahí está el precio. Anotalo en «Precio».
+   - Elegí una de las cosas de afuera y escribila en la columna "Cosa". Deletreala abriendo y cerrando el sacapiojos con cada letra.
+   - Elegí un número de adentro y anotalo en "Meses". Abrí y cerrá el sacapiojos esa cantidad de veces.
+   - Elegí otro número y levantá la solapa: ahí está el precio. Anotalo en "Precio".
    - Calculá cuánto tenés que ahorrar por mes dividiendo el precio por la cantidad de meses.
 4. Repitan hasta completar la tabla, con elecciones distintas en cada fila. Si juegan en grupo, se turnan. Aclarales que los precios son solo ejemplos del juego y que los reales pueden ser más altos o más bajos.
 5. Cada uno responde: ¿cómo te puede ayudar un plan de ahorro a conseguir lo que querés? ¿Para qué te gustaría ahorrar en el futuro?
@@ -154,7 +154,7 @@ Ahorrar no tiene que ser difícil ni abrumador: hay muchas cosas fáciles que se
 Vuelvan a juntarse y pedí voluntarios que compartan sus respuestas.
 
 ## Notas para el educador
-- El «origami puzzle» del original es el juego que en la Argentina se conoce como sacapiojos (en otros lugares, comecocos).
+- El "origami puzzle" del original es el juego que en la Argentina se conoce como sacapiojos (en otros lugares, comecocos).
 - Los precios (de US$ 50 a US$ 175) son los del original y dan cuentas fáciles; en la Argentina una bici de montaña o una tablet cuestan bastante más, y vale la pena comentarlo. Las divisiones no dan exactas a propósito: es buen momento para hablar de redondear para arriba.
 
 ## Texto original completo de la actividad
@@ -353,6 +353,6 @@ Reflection questions
 Puzzling out your savings future
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Puzzling out your savings future»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/puzzling-out-your-savings-future/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Puzzling out your savings future"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/puzzling-out-your-savings-future/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

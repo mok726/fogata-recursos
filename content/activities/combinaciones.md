@@ -4,15 +4,15 @@ duration: "40-60 minutos"
 duration_detail: "Unos 10 minutos para explicar y elegir las marcas, 30 a 45 de juego y 10 de recuento y cierre."
 layout: "layouts/activity.njk"
 permalink: "/activities/combinaciones/"
-description: "Dos equipos avanzan uno hacia el otro por el terreno. Nadie toca a nadie: para «capturar» a un rival hay que acercarse sin ser visto y anotar sin error la combinación de detalles que lo identifica (mangas, pañuelo, gorra)."
+description: "Dos equipos avanzan uno hacia el otro por el terreno. Nadie toca a nadie: para \"capturar\" a un rival hay que acercarse sin ser visto y anotar sin error la combinación de detalles que lo identifica (mangas, pañuelo, gorra)."
 summary: "Capturar rivales anotando, sin ser visto, la combinación exacta de detalles que los identifica."
 author:
 - "Juego tradicional scout (autor desconocido)"
 source:
 - "Juego tradicional scout"
-- "«Juegos de Stalking» (fragmento de un manual scout en castellano, sin autor ni fecha, compartido por la Agrupación Nacional de Boy Scouts de Chile)"
+- "\"Juegos de Stalking\" (fragmento de un manual scout en castellano, sin autor ni fecha, compartido por la Agrupación Nacional de Boy Scouts de Chile)"
 original: false
-Origin: "Juego tradicional scout de acecho. Mecánica tomada de «Juegos de Stalking» (boyscouts.cl), con texto nuevo de Fogata de Recursos."
+Origin: "Juego tradicional scout de acecho. Mecánica tomada de \"Juegos de Stalking\" (boyscouts.cl), con texto nuevo de Fogata de Recursos."
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -58,7 +58,7 @@ tags:
 - "patrullas"
 link:
 - url: "https://boyscouts.cl/download/juegos-de-stalking/"
-  caption: "«Juegos de Stalking», 20 juegos de acecho (PDF, boyscouts.cl)"
+  caption: "\"Juegos de Stalking\", 20 juegos de acecho (PDF, boyscouts.cl)"
   icon: "pdf"
 files: []
 references:
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Juego tradicional scout de autor desconocido. La mecánica sale de «Juegos de Stalking», un fragmento escaneado de un manual sin autor ni fecha que comparte la Agrupación Nacional de Boy Scouts de Chile; ese texto no se reproduce (el sitio dice «todos los derechos reservados»), solo se enlaza. La redacción de esta ficha es de Fogata de Recursos."
+  note: "Juego tradicional scout de autor desconocido. La mecánica sale de \"Juegos de Stalking\", un fragmento escaneado de un manual sin autor ni fecha que comparte la Agrupación Nacional de Boy Scouts de Chile; ese texto no se reproduce (el sitio dice \"todos los derechos reservados\"), solo se enlaza. La redacción de esta ficha es de Fogata de Recursos."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Juego tradicional scout (autor desconocido)"
@@ -122,7 +122,7 @@ rama_rovers:
 # Combinaciones
 
 ## Resumen
-Dos equipos salen de puntos opuestos del terreno y tienen que llegar a la misma meta a una hora fijada. En el camino tratan de «capturar» a los rivales, pero sin tocarlos: una captura vale solo si el jugador anota, sin error, la combinación de detalles de ropa que identifica a un rival. Gana el equipo que junta más capturas válidas.
+Dos equipos salen de puntos opuestos del terreno y tienen que llegar a la misma meta a una hora fijada. En el camino tratan de "capturar" a los rivales, pero sin tocarlos: una captura vale solo si el jugador anota, sin error, la combinación de detalles de ropa que identifica a un rival. Gana el equipo que junta más capturas válidas.
 
 ## Objetivos
 - Practicar la observación a distancia y fijarse en los detalles, no en la impresión general.
@@ -149,7 +149,7 @@ Dos equipos salen de puntos opuestos del terreno y tienen que llegar a la misma 
 
 ## Cierre
 - ¿Qué detalles costaba más ver desde lejos? ¿Cuáles se confundían?
-- ¿Alguna vez anotaron algo que «suponían» y no lo habían visto? ¿Qué pasó con esa captura?
+- ¿Alguna vez anotaron algo que "suponían" y no lo habían visto? ¿Qué pasó con esa captura?
 - ¿Qué les sirvió para acercarse sin que los vieran: el viento, la luz, el terreno, moverse despacio?
 
 ## Seguridad
@@ -163,6 +163,6 @@ Dos equipos salen de puntos opuestos del terreno y tienen que llegar a la misma 
 - Parecido, pero con números en la frente: [Números](/activities/numeros-en-la-frente/).
 
 
-**Fuente:** juego tradicional scout, de autor desconocido. La mecánica está en «Juegos de Stalking», que comparte la Agrupación Nacional de Boy Scouts de Chile (enlace en los recursos de la ficha). Ese texto no se reproduce: esta ficha está escrita de nuevo.
+**Fuente:** juego tradicional scout, de autor desconocido. La mecánica está en "Juegos de Stalking", que comparte la Agrupación Nacional de Boy Scouts de Chile (enlace en los recursos de la ficha). Ese texto no se reproduce: esta ficha está escrita de nuevo.
 
 **Redacción y adaptación:** Fogata de Recursos (2026).

@@ -183,7 +183,7 @@ Explorá el Censo de Vida Marina y creá una obra sobre una especie desconocida.
 ## Cierre
 - ¿Qué especie desconocida descubriste?
 - ¿Por qué es importante proteger estas especies?
-- ¿Qué compromiso adquieres para aprender más sobre la vida marina?
+- ¿Qué compromiso asumís para aprender más sobre la vida marina?
 
 ---
 ## Texto original completo de la actividad

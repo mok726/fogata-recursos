@@ -3,14 +3,14 @@ title: "El Murmullo de las Estrellas"
 duration: "2 a 3 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-murmullo-de-las-estrellas/"
-description: "En una noche estrellada de campamento, cada patrulla mira el cielo en silencio, aprende sobre el universo y a orientarse con la Cruz del Sur, vuelve a mirar tratando de «escuchar» lo que dicen las estrellas y termina compartiendo sus reflexiones junto al fuego."
+description: "En una noche estrellada de campamento, cada patrulla mira el cielo en silencio, aprende sobre el universo y a orientarse con la Cruz del Sur, vuelve a mirar tratando de \"escuchar\" lo que dicen las estrellas y termina compartiendo sus reflexiones junto al fuego."
 summary: "Mirar el cielo, aprender a leerlo y dejarse asombrar por la Creación."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «El murmullo de las estrellas», área Espiritualidad, p. 203. Idea original: Gabriel Ciappesoni, Equipo REME Uruguay"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"El murmullo de las estrellas\", área Espiritualidad, p. 203. Idea original: Gabriel Ciappesoni, Equipo REME Uruguay"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "noche"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -138,9 +138,9 @@ Acostados boca arriba en una noche estrellada de campamento, cada patrulla mira 
 
 ## Desarrollo
 1. **Mirar.** Después de cenar, cada patrulla se instala en un lugar despejado y lo más oscuro posible, con un dirigente. En un clima de reflexión que se mantiene toda la actividad, se acuestan boca arriba y miran el cielo en silencio de 10 a 15 minutos, buscando grupos de estrellas, formas y relaciones.
-2. **Aprender del universo.** Guía o subguía presentan de forma atractiva el anexo «Descubriendo el Universo» y conversan; el dirigente complementa.
-3. **Aprender a orientarse.** Con el anexo «Estrellas y constelaciones», buscan las constelaciones que marcan los puntos cardinales. En el hemisferio sur, la Cruz del Sur. El anexo propone dos métodos: prolongar el eje mayor de la cruz (el texto dice tres veces su largo; la medida más usada hoy es unas cuatro veces y media) hasta el Polo Sur Celeste, o cruzar esa prolongación con la perpendicular al punto medio entre Alfa y Beta del Centauro (los «Punteros»), que es más exacto. Desde el polo, una vertical hasta el horizonte marca el sur. Practican un rato.
-4. **Escuchar.** Vuelven a la posición inicial y miran el cielo tratando de «escuchar» y «leer» lo que dicen las estrellas. Las cosas de la Creación no están solo para ser útiles, sino también para dar testimonio de su Creador.
+2. **Aprender del universo.** Guía o subguía presentan de forma atractiva el anexo "Descubriendo el Universo" y conversan; el dirigente complementa.
+3. **Aprender a orientarse.** Con el anexo "Estrellas y constelaciones", buscan las constelaciones que marcan los puntos cardinales. En el hemisferio sur, la Cruz del Sur. El anexo propone dos métodos: prolongar el eje mayor de la cruz (el texto dice tres veces su largo; la medida más usada hoy es unas cuatro veces y media) hasta el Polo Sur Celeste, o cruzar esa prolongación con la perpendicular al punto medio entre Alfa y Beta del Centauro (los "Punteros"), que es más exacto. Desde el polo, una vertical hasta el horizonte marca el sur. Practican un rato.
+4. **Escuchar.** Vuelven a la posición inicial y miran el cielo tratando de "escuchar" y "leer" lo que dicen las estrellas. Las cosas de la Creación no están solo para ser útiles, sino también para dar testimonio de su Creador.
 5. **Compartir.** Después de unos minutos, intercambian sus reflexiones. El dirigente orienta la charla hacia el sentido trascendente de la Creación: ese orden armonioso es difícil de explicar como obra de la casualidad.
 6. **Junto al fuego.** Las patrullas vuelven al campamento, sin romper el clima, y comparten sus reflexiones con una bebida caliente. Se cierra con la lectura de un texto sagrado sobre la Creación.
 
@@ -154,11 +154,11 @@ Al día siguiente, o al final del campamento, cada patrulla evalúa la actividad
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «El murmullo de las estrellas». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "El murmullo de las estrellas". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El murmullo de las estrellas» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El murmullo de las estrellas" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL MURMULLO DE LAS ESTRELLAS**
 

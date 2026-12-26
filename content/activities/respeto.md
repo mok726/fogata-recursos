@@ -4,12 +4,12 @@ duration: "1 h 10 a 1 h 15"
 duration_detail: "Castores: 1 h 10. Manada: 1 h 15."
 layout: "layouts/activity.njk"
 permalink: "/activities/respeto/"
-description: "Una lluvia de ideas, el juego de los mosqueteros, unas manzanas «únicas» y una votación con los dedos para pensar qué es el respeto."
+description: "Una lluvia de ideas, el juego de los mosqueteros, unas manzanas \"únicas\" y una votación con los dedos para pensar qué es el respeto."
 summary: "Pensar qué es el respeto con juegos y manzanas únicas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Respect» (Baladins); «Respect» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Respect\" (Baladins); \"Respect\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -51,10 +51,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1143-respect"
-    caption: "Ficha original: «Respect» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Respect\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1146-respect"
-    caption: "Ficha original: «Respect» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Respect\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -76,7 +76,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -127,7 +127,7 @@ rama_rovers:
 # Respeto: Manzanas Únicas
 
 ## Resumen
-Una actividad para pensar qué es el respeto y ponerse en el lugar del otro: una lluvia de ideas, el juego de los mosqueteros, unas manzanas «únicas» y una votación con los dedos. Es la ficha 14 de Sens'Action, de Les Scouts (Bélgica), en su versión 2023, para Baladins (Castores) y Louveteaux (Manada).
+Una actividad para pensar qué es el respeto y ponerse en el lugar del otro: una lluvia de ideas, el juego de los mosqueteros, unas manzanas "únicas" y una votación con los dedos. Es la ficha 14 de Sens'Action, de Les Scouts (Bélgica), en su versión 2023, para Baladins (Castores) y Louveteaux (Manada).
 
 ## Objetivos
 - Definir juntos qué es el respeto, hacia los demás y hacia uno mismo.
@@ -136,13 +136,13 @@ Una actividad para pensar qué es el respeto y ponerse en el lugar del otro: una
 
 ## Desarrollo
 
-**Paso 1: ¿respeto? (10 min).** Hagan una lluvia de ideas: escriban «respeto» en el medio de una hoja A3. Para que todos puedan hablar, dividan al grupo en grupos de hasta 15. Cuando todos dieron sus ideas, se juntan y leen todas las palabras. Cada uno habla libremente de las palabras que dio.
+**Paso 1: ¿respeto? (10 min).** Hagan una lluvia de ideas: escriban "respeto" en el medio de una hoja A3. Para que todos puedan hablar, dividan al grupo en grupos de hasta 15. Cuando todos dieron sus ideas, se juntan y leen todas las palabras. Cada uno habla libremente de las palabras que dio.
 
 *En Manada*, cierren definiendo juntos qué es el respeto: respetar es pensar y actuar de forma positiva con los demás y con uno mismo (respetarse). Respetar implica preocuparse por cómo lo que hacemos afecta a los demás, incluir y aceptar a los otros como son, aunque sean distintos.
 
 **Paso 2: los mosqueteros, para ponerse en el lugar del otro (20 min).** Juegan varios equipos de cuatro. En cada equipo, tres tienen una postura difícil de sostener:
 - uno, con los brazos estirados paralelos al piso;
-- otro, «sentado» en una silla invisible con la espalda contra la pared;
+- otro, "sentado" en una silla invisible con la espalda contra la pared;
 - el tercero, parado en una pierna;
 - el cuarto es el comodín: da vueltas por el lugar en un recorrido marcado y su papel es reemplazar a quien ya no aguanta su postura (el comodín va rotando).
 
@@ -166,14 +166,14 @@ Es importante que noten que las manzanas parecían muy parecidas, pero al apropi
 
 **Paso 4: puesta en común sobre el respeto (15 min en Castores, 20 en Manada).** Una actividad para expresarse y encontrar el propio lugar teniendo en cuenta el punto de vista, la forma de reaccionar y las fortalezas y debilidades de cada uno.
 
-Elijan 10 frases sobre las que haya que opinar (Les Scouts trae una lista en el anexo, o inventen las suyas): temas en los que el grupo probablemente esté de acuerdo y otros en los que no. Todos sentados, a la vista de los demás. Elijan un encargado de «leer» y otro de «dar la señal». Cada uno esconde una mano debajo de la mesa o en la espalda. El lector dice una frase y, a la señal, todos muestran la mano con su opinión (el lector y el de la señal también participan):
+Elijan 10 frases sobre las que haya que opinar (Les Scouts trae una lista en el anexo, o inventen las suyas): temas en los que el grupo probablemente esté de acuerdo y otros en los que no. Todos sentados, a la vista de los demás. Elijan un encargado de "leer" y otro de "dar la señal". Cada uno esconde una mano debajo de la mesa o en la espalda. El lector dice una frase y, a la señal, todos muestran la mano con su opinión (el lector y el de la señal también participan):
 - *Castores:* puño cerrado = no estoy de acuerdo; tres dedos = no tengo opinión; cinco dedos = estoy de acuerdo.
 - *Manada:* puño cerrado = nada de acuerdo; un dedo = no estoy de acuerdo; dos dedos = más bien no; tres dedos = más bien sí; cuatro dedos = estoy de acuerdo; cinco dedos = totalmente de acuerdo.
 
-Cuando las opiniones son distintas (o alguien dice «depende»), cada uno explica su postura. No hay respuestas hechas, pero de la charla puede salir un acuerdo, una regla o una carta de convivencia que todos se esfuercen por respetar.
+Cuando las opiniones son distintas (o alguien dice "depende"), cada uno explica su postura. No hay respuestas hechas, pero de la charla puede salir un acuerdo, una regla o una carta de convivencia que todos se esfuercen por respetar.
 
 ## Cierre
-A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia (los acuerdos) de su Unidad, y vuelvan a ella cuando haga falta. Les Scouts ofrece herramientas para tomar decisiones en grupo en su plataforma («Kit conseil»).
+A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia (los acuerdos) de su Unidad, y vuelvan a ella cuando haga falta. Les Scouts ofrece herramientas para tomar decisiones en grupo en su plataforma ("Kit conseil").
 
 ## Notas para el educador
 - **Los mosqueteros:** las posturas cansan. Ajústenlas a la edad y al estado físico del grupo, y que nadie se fuerce hasta lastimarse: el objetivo es estar atentos al otro, no aguantar más que nadie.
@@ -182,9 +182,9 @@ A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Respect»
+### Baladins: "Respect"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1143-respect>
 
@@ -258,13 +258,13 @@ Tu trouveras sur la plateforme des kits conseil un outil pour t’aider dans cet
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Louveteaux: «Respect»
+### Louveteaux: "Respect"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1146-respect>
 
 Etape 1 : respect ?  (10 minutes)
 
-Réfléchis avec ton groupe sur la notion de respect. Commencez par faire un brainstorming en écrivant « respect » au milieu d’une feuille A3. Pour que tous les participants puissent s’exprimer, divise ton groupe en petits groupes de 15 personnes. Une fois que tout le monde a pu donner ses idées, rassemblez-vous en groupe et lisez l’ensemble des mots. Chacun s’exprime librement sur les mots donnés. Définissez ensemble ce qu’est le respect : Respecter, c’est penser et agir positivement avec autrui comme avec soi-même (respect de soi). Respecter implique de se soucier de l’impact de nos actes sur autrui, d’être inclusif et d’accepter les autres pour ce qu’ils sont, même lorsqu’ils sont différents.
+Réfléchis avec ton groupe sur la notion de respect. Commencez par faire un brainstorming en écrivant "respect" au milieu d’une feuille A3. Pour que tous les participants puissent s’exprimer, divise ton groupe en petits groupes de 15 personnes. Une fois que tout le monde a pu donner ses idées, rassemblez-vous en groupe et lisez l’ensemble des mots. Chacun s’exprime librement sur les mots donnés. Définissez ensemble ce qu’est le respect : Respecter, c’est penser et agir positivement avec autrui comme avec soi-même (respect de soi). Respecter implique de se soucier de l’impact de nos actes sur autrui, d’être inclusif et d’accepter les autres pour ce qu’ils sont, même lorsqu’ils sont différents.
 
 Étape 2 : le mousquetaire - favoriser l’empathie (20 minutes)
 

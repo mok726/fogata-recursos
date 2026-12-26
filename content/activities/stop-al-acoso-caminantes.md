@@ -4,12 +4,12 @@ duration: "2 h a 2 h 15"
 duration_detail: "Descubrir las situaciones 20 a 30 min, preparar las escenas 20 min, presentarlas y charlarlas 45 a 60 min, conclusión y carta 20 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/stop-al-acoso-caminantes/"
-description: "Seis situaciones de acoso entre caminantes (una foto humillante en redes, manoseo, burlas por la plata, insultos de venganza, burlas que siguen de la escuela a los scouts, comentarios gordofóbicos): los grupos las actúan, imaginan cómo siguen, charlan sobre víctimas, acosadores y testigos, y arman una carta «cero acoso»."
+description: "Seis situaciones de acoso entre caminantes (una foto humillante en redes, manoseo, burlas por la plata, insultos de venganza, burlas que siguen de la escuela a los scouts, comentarios gordofóbicos): los grupos las actúan, imaginan cómo siguen, charlan sobre víctimas, acosadores y testigos, y arman una carta \"cero acoso\"."
 summary: "Actuar situaciones de acoso y pensar cómo salir de ellas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Harcel'stop» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Harcel'stop\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,16 +52,16 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1261-harcel_stop"
-    caption: "Ficha original: «Harcel'stop» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Harcel'stop\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://www.youtube.com/watch?v=zeAjp6B_DNs"
-    caption: "«C’est quoi le harcèlement à l’école ?» – 1 jour, 1 question (en francés)"
+    caption: "\"C’est quoi le harcèlement à l’école ?\" – 1 jour, 1 question (en francés)"
     icon: "youtube"
   - url: "https://www.1jour1actu.com/france/cest-quoi-le-cyberharcelement"
-    caption: "«C’est quoi le cyberharcèlement ?» – 1jour1actu (en francés)"
+    caption: "\"C’est quoi le cyberharcèlement ?\" – 1jour1actu (en francés)"
     icon: "link"
 files: []
 references:
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -123,7 +123,7 @@ rama_rovers:
 # Stop al Acoso: Escenas en la Comunidad
 
 ## Resumen
-Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta «cero acoso» para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir» (en el original, «Harcel’Stop»: *harcèlement*, acoso, + *stop*), para Pionniers (Caminantes).
+Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta "cero acoso" para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir" (en el original, "Harcel’Stop": *harcèlement*, acoso, + *stop*), para Pionniers (Caminantes).
 
 ## Objetivos
 - Fortalecer la cohesión del grupo.
@@ -153,11 +153,11 @@ Cada grupo presenta su escena. Conviene que las presentaciones se hagan con tres
 5. ¿Cómo se podría salir de esta situación de acoso?
 
 ### Las situaciones
-Los personajes tienen nombres de animales porque en los scouts belgas cada uno recibe un «tótem». La lista no es completa: sirve de ejemplo para inventar otras.
+Los personajes tienen nombres de animales porque en los scouts belgas cada uno recibe un "tótem". La lista no es completa: sirve de ejemplo para inventar otras.
 
-1. **Una historia de fotos.** Ardilla le saca una foto a Delfín, que se tropezó con una piedra y quedó tirada en el piso. Ardilla, muerta de risa, la sube a su muro y etiqueta a Hurón y Jerbo para burlarse de «esta tonta». Ellos se sienten halagados de que Ardilla los tenga en cuenta, porque todos la escuchan y la respetan: es muy popular. La foto da la vuelta a la Comunidad y llega a otros conocidos en las redes. ¡Los comentarios no paran! Delfín se siente muy mal: no sabe cómo reaccionar. No quiere contárselo a los dirigentes: tiene mucha vergüenza y no quiere que ellos también vean la foto.
+1. **Una historia de fotos.** Ardilla le saca una foto a Delfín, que se tropezó con una piedra y quedó tirada en el piso. Ardilla, muerta de risa, la sube a su muro y etiqueta a Hurón y Jerbo para burlarse de "esta tonta". Ellos se sienten halagados de que Ardilla los tenga en cuenta, porque todos la escuchan y la respetan: es muy popular. La foto da la vuelta a la Comunidad y llega a otros conocidos en las redes. ¡Los comentarios no paran! Delfín se siente muy mal: no sabe cómo reaccionar. No quiere contárselo a los dirigentes: tiene mucha vergüenza y no quiere que ellos también vean la foto.
    - ¿Cómo reacciona Delfín? ¿Y Ardilla? ¿Y Hurón y Jerbo? ¿Y el resto de la Comunidad? ¿Cómo reaccionarían los dirigentes si se enteraran?
-2. **Una mano en la cola.** Capibara y Agamí son los «lindos» de la Comunidad. Julia es nueva y bastante tímida. Los dos se desafiaron: tocarle la cola a Julia la mayor cantidad de veces antes del fin del campamento. Panda y Zorrito aceptaron llevar la cuenta y se ríen mucho. Hasta dicen que, con un short tan corto, ella no se puede quejar. Julia no se anima a contárselo a los dirigentes ni a los demás: tiene vergüenza y no quiere que la traten de buchona. Se lo contó a Nyala, pero hasta ahora ella no hizo nada para ayudarla.
+2. **Una mano en la cola.** Capibara y Agamí son los "lindos" de la Comunidad. Julia es nueva y bastante tímida. Los dos se desafiaron: tocarle la cola a Julia la mayor cantidad de veces antes del fin del campamento. Panda y Zorrito aceptaron llevar la cuenta y se ríen mucho. Hasta dicen que, con un short tan corto, ella no se puede quejar. Julia no se anima a contárselo a los dirigentes ni a los demás: tiene vergüenza y no quiere que la traten de buchona. Se lo contó a Nyala, pero hasta ahora ella no hizo nada para ayudarla.
    - ¿Cómo reacciona Julia? ¿Y Capibara y Agamí? ¿Y Zorrito y Panda? ¿Y Nyala? ¿Cómo reaccionarían los dirigentes si se enteraran?
 3. **Burlas por la situación económica.** Tomás es nuevo en la Comunidad. Se nota que en su casa no sobra la plata: usa ropa gastada y zapatillas que le quedan grandes, y no trae la plata de la venta de rifas. Los dirigentes hasta le regalaron el pañuelo. En la Comunidad no solemos fijarnos en la ropa ni en de dónde viene cada uno, pero Dingo y Alce se burlan seguido de él: de su ropa, su peinado, sus zapatillas, su familia… Sus chistes hacen reír mucho a Impala y Jenco. Tomás tiene vergüenza, se encierra y ya no quiere participar. Intentó contárselo al dirigente que conoce bien, pero Dingo lo trató de buchón. Desde entonces no dice nada, pero se siente rechazado.
    - ¿Cómo reaccionan Dingo y Alce? ¿Y Impala y Jenco? ¿Y Tomás? ¿Y los demás caminantes? ¿Cómo reaccionan después los dirigentes?
@@ -165,7 +165,7 @@ Los personajes tienen nombres de animales porque en los scouts belgas cada uno r
    - ¿Cómo reacciona Garza? ¿Y Labrador y Colibrí? ¿Y Coendú y Baribal? ¿Y Isatis? ¿Cómo reaccionan los dirigentes?
 5. **Burlas en la escuela y en la Comunidad.** Saiga, Wapití y Tabaqui van al mismo curso y a la misma Comunidad. Wapití es muy buena alumna y Saiga cree que es una agrandada: no la soporta. Se la pasa criticando cómo se viste y cómo se peina. A Tabaqui no le importa, pero le molesta verla en el colegio y en los scouts. Wapití se da cuenta de que Saiga y sus amigos la miran y se ríen. Se siente incómoda, y más porque las burlas que vive en la escuela durante la semana siguen en los scouts el fin de semana. Se lo contó a compañeras del curso y a los caminantes, pero no entienden que esas burlas le arruinan la vida.
    - ¿Cómo reaccionan Saiga y Tabaqui? ¿Y Wapití? ¿Y las amigas de Saiga? ¿Y los amigos de Wapití? ¿Cómo reaccionarían los dirigentes si se enteraran?
-6. **Comentarios gordofóbicos.** Narval se mudó en el verano y tuvo que cambiar de escuela y de grupo scout. Perdió a sus dos mejores amigos y se siente perdido. Para consolarse empezó a comer y subió mucho de peso. En la Comunidad, cada uno de los más chicos le hizo un comentario: «¡Te tendríamos que haber puesto de tótem Ballena!», «¡Cuidado en los juegos, que Narval los aplasta!», «Gordinflón», etc. Cuando Narval se defiende, la única respuesta es «¡Es en broma!». Ya no tiene ganas de ir a las reuniones, y ni hablar de las dos travesías del año y el campamento, con tantos momentos de cercanía física (como las duchas). Quisiera contárselo a los dirigentes, pero todavía no los conoce bien ni les tiene suficiente confianza.
+6. **Comentarios gordofóbicos.** Narval se mudó en el verano y tuvo que cambiar de escuela y de grupo scout. Perdió a sus dos mejores amigos y se siente perdido. Para consolarse empezó a comer y subió mucho de peso. En la Comunidad, cada uno de los más chicos le hizo un comentario: "¡Te tendríamos que haber puesto de tótem Ballena!", "¡Cuidado en los juegos, que Narval los aplasta!", "Gordinflón", etc. Cuando Narval se defiende, la única respuesta es "¡Es en broma!". Ya no tiene ganas de ir a las reuniones, y ni hablar de las dos travesías del año y el campamento, con tantos momentos de cercanía física (como las duchas). Quisiera contárselo a los dirigentes, pero todavía no los conoce bien ni les tiene suficiente confianza.
    - ¿Cómo reaccionan los más chicos? ¿Y los más grandes al ver esto? ¿Y Narval? ¿Cómo reaccionan los dirigentes cuando se enteran?
 
 Si en un grupo hay más personas que personajes, pueden inventar otros, incluso dirigentes.
@@ -173,23 +173,23 @@ Si en un grupo hay más personas que personajes, pueden inventar otros, incluso 
 ## Cierre
 
 ### Conclusión
-El dirigente pide una conclusión corta: «Si me encuentro en una situación como las que vimos, tengo que…»
+El dirigente pide una conclusión corta: "Si me encuentro en una situación como las que vimos, tengo que…"
 - **como víctima:** hablarlo con un adulto de confianza o con otro scout de confianza;
 - **como testigo:** mi papel es muy importante, porque muchas veces la situación no se resuelve porque los testigos no hablan. Tengo que contárselo a un adulto o a otro scout que se lo haga llegar a los adultos.
 
-También se puede preguntar qué esperan de los dirigentes: «Para vos, ¿qué tendrían que hacer los dirigentes ante una situación así?», «¿Qué hacés si los adultos a los que les contaste no reaccionan?» (buscar otros adultos de confianza…).
+También se puede preguntar qué esperan de los dirigentes: "Para vos, ¿qué tendrían que hacer los dirigentes ante una situación así?", "¿Qué hacés si los adultos a los que les contaste no reaccionan?" (buscar otros adultos de confianza…).
 
 Dejá que cada uno se exprese sin juzgarlo. Si alguien no quiere hablar, no insistas. La reflexión puede seguir después de la actividad, y quizás alguno cuente algo que vivió en el grupo o en la escuela: háblenlo en el equipo de dirigentes y, si hace falta, con otras personas, para tomar la mejor actitud.
 
-### La carta «cero acoso»
-Para terminar, propongan armar una carta para que la Comunidad sea un lugar «cero acoso». La pregunta de partida puede ser: «¿Cómo hacemos para que estas situaciones no pasen entre nosotros y para que cada uno se sienta bien y respetado?». Los chicos proponen ideas y reglas, como «Pido permiso antes de sacarle una foto a alguien» o «Si escucho un rumor, lo freno». Las anotan en un afiche y la firman en señal de acuerdo.
+### La carta "cero acoso"
+Para terminar, propongan armar una carta para que la Comunidad sea un lugar "cero acoso". La pregunta de partida puede ser: "¿Cómo hacemos para que estas situaciones no pasen entre nosotros y para que cada uno se sienta bien y respetado?". Los chicos proponen ideas y reglas, como "Pido permiso antes de sacarle una foto a alguien" o "Si escucho un rumor, lo freno". Las anotan en un afiche y la firman en señal de acuerdo.
 
 ## Seguridad
 - Esta actividad puede hacer aparecer situaciones dolorosas o que algún chico esté viviendo ahora. Si alguien cuenta algo, escuchalo aparte, sin juzgar, creele y no prometas guardar el secreto. Hablalo con el equipo de dirigentes y seguí el protocolo de cuidado y protección de tu organización scout nacional.
 - Si hace falta, derivá a profesionales: en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Pistas de respuesta (anexo 2 del original).** Las respuestas dependen de cómo los chicos actúen los papeles, pero en todas las situaciones aparecen las mismas claves:
   - *Quién es quién:* hay quien acosa (Ardilla; Capibara y Agamí; Dingo y Alce; Garza; Saiga y Tabaqui; los más chicos de la Comunidad), una víctima y dos tipos de testigos: los que ven y no hacen nada, y los que ven y se suman o se ríen.
@@ -198,13 +198,13 @@ Para terminar, propongan armar una carta para que la Comunidad sea un lugar «ce
   - *Los testigos:* que nadie cuestione a quien acosa lo confirma en que lo que hace está bien y lo anima a seguir.
   - *Cómo salir:* que la víctima hable con un dirigente u otro caminante de confianza; que los testigos frenen a quien acosa y avisen a los dirigentes; que intervengan todos los testigos. **Todas las situaciones necesitan la intervención de adultos.** Los dirigentes pueden prevenir con actividades de integración para los nuevos (juegos para romper el hielo, ritos de bienvenida).
 - **La situación 2 es abuso sexual,** no una broma. Si algo así pasa en tu grupo, no se resuelve con una charla: seguí el protocolo de protección de tu organización scout nacional.
-- **Para ir más lejos:** la ficha original propone dos videos cortos en francés de «1 jour, 1 question» sobre el acoso y el ciberacoso (ver enlaces).
+- **Para ir más lejos:** la ficha original propone dos videos cortos en francés de "1 jour, 1 question" sobre el acoso y el ciberacoso (ver enlaces).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Harcel'stop»
+### Pionniers: "Harcel'stop"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1261-harcel_stop>
 
@@ -245,10 +245,10 @@ Les situations (annexe 1) sont imprimées, découpées et affichées un peu par
 
 - Les scouts prennent le temps, individuellement ou par petits groupes, de découvrir les récits.
 - L’animateur interpelle les scouts :
-- « Que peut-on dire des situations que vous avez découvertes ? »
-- « Est-ce violent ? Pourquoi ? »
-- « Est-ce du harcèlement ? Pourquoi ? »
-- « Le harcèlement, qu’est-ce que c’est ? »
+- " Que peut-on dire des situations que vous avez découvertes ? "
+- " Est-ce violent ? Pourquoi ? "
+- " Est-ce du harcèlement ? Pourquoi ? "
+- " Le harcèlement, qu’est-ce que c’est ? "
 
 Point d’attention : L’animateur peut s’aider des informations de la page consacrée au harcèlement sur lesscouts.be.
 
@@ -268,40 +268,40 @@ Point d’attention : Il est conseillé que les présentations se fassent en pr
 
 Après chaque présentation, l’animateur engage la discussion en s’aidant de ces questions :
 
-1. « Qui sont les personnages de l’histoire et leur rôle dans la situation ? »
+1. " Qui sont les personnages de l’histoire et leur rôle dans la situation ? "
 
 - le(s) harceleur(s)
 - la (les) victime(s)
 - les témoins
 
-2. « Quelles sont les émotions de chaque personnage ? »
+2. " Quelles sont les émotions de chaque personnage ? "
 
-3. « Quelle forme de violence est utilisée (physique/verbale/relationnelle/matérielle) ? »
+3. " Quelle forme de violence est utilisée (physique/verbale/relationnelle/matérielle) ? "
 
-4. « Quel rôle les témoins jouent-ils ? »
+4. " Quel rôle les témoins jouent-ils ? "
 
-5. « Comment pourrait-on sortir de cette situation de harcèlement ? »
+5. " Comment pourrait-on sortir de cette situation de harcèlement ? "
 
 Point d’attention : L’annexe 2 propose des éléments de réponses pour chaque situation. L’animateur peut aussi s’appuyer sur ce qui a été échangé durant l’étape 1 pour faire des liens avec ce qui s’est vécu.
 
 Étape 4 : En conclusion…
 
-À la fin des présentations, l’animateur peut demander aux scouts une petite conclusion telle que : « Si je me retrouve dans une situation comme celles que nous avons vues, alors je dois… »
+À la fin des présentations, l’animateur peut demander aux scouts une petite conclusion telle que : " Si je me retrouve dans une situation comme celles que nous avons vues, alors je dois… "
 
 - en tant que victime (en parler à un adulte en qui j’ai confiance ou à un autre scout en qui j’ai confiance) ;
 - en tant que témoin (mon rôle est très important : c’est en partie parce que les témoins ne parlent pas que la situation ne se résout pas. Je dois en parler à un adulte ou à un autre scout qui saura relayer mon témoignage vers les adultes.).
 
-L’animateur peut également demander ce que les scouts attendent des animateurs s’ils sont confrontés à ce type de situation. « Pour toi, que devraient faire les animateurs face à ce type de situation ? », « Que faire si les adultes à qui tu as parlé ne réagissent pas ? » (trouver d’autres adultes de confiance…)
+L’animateur peut également demander ce que les scouts attendent des animateurs s’ils sont confrontés à ce type de situation. " Pour toi, que devraient faire les animateurs face à ce type de situation ? ", " Que faire si les adultes à qui tu as parlé ne réagissent pas ? " (trouver d’autres adultes de confiance…)
 
 Point d’attention : Il est important de laisser chaque scout s’exprimer sans émettre de jugement. Si certains ne souhaitent pas s’exprimer, il est inutile d’insister pour que chacun parle. La réflexion va peut-être se prolonger au-delà de l’activité. Peut-être certains vont-ils se confier sur des situations vécues ici ou à l’école. Parlez-en en staff et si nécessaire à d’autres personnes pour adopter la meilleure attitude (staff d’unité, équipe fédérale, le 21 via lesscouts@lesscouts.be).
 
 Étape 5 : Charte
 
-Pour terminer, l’animateur propose de réaliser une charte afin que le groupe soit une section « zéro harcèlement ».
+Pour terminer, l’animateur propose de réaliser une charte afin que le groupe soit une section " zéro harcèlement ".
 
-La question de départ peut être : « Comment faire pour que de telles situations n’arrivent pas au sein de notre section et que chaque scout se sente bien et respecté ? »
+La question de départ peut être : " Comment faire pour que de telles situations n’arrivent pas au sein de notre section et que chaque scout se sente bien et respecté ? "
 
-Les scouts émettent leurs idées et formulent des règles telles que : « Demande l’autorisation avant de prendre une photo de quelqu’un. », « Je stoppe les rumeurs si j’en entends. », etc. Ces règles sont notées sur un panneau et formeront une charte que les scouts signeront en guise d’accord.
+Les scouts émettent leurs idées et formulent des règles telles que : " Demande l’autorisation avant de prendre une photo de quelqu’un. ", " Je stoppe les rumeurs si j’en entends. ", etc. Ces règles sont notées sur un panneau et formeront une charte que les scouts signeront en guise d’accord.
 
 Pour aller plus loin…
 
@@ -450,7 +450,7 @@ Remarque : Si vous êtes plus que le nombre de personnages dans l’histoire, n�
 
 Les Scouts ASBL 21, Rue de Dublin 1050 Bruxelles www.lesscouts.be
 
-6. Des propos grossophobes Situation Narval a déménagé durant l’été et a dû changer d’école et d’unité. Il a perdu ses deux meilleurs amis et se sent tout perdu. Pour se réconforter, il s’est mis à manger et a pris beaucoup de poids. Au poste, chacun des jeunes pionniers lui ont fait une petite remarque : « On aurait dû te totémiser Baleine ! », « Faites gaffe pendant les jeux : Narval va vous écraser ! », « Bouboule », etc. Quand Narval essaie de se défendre, « C’est pour rire ! » est la seule réponse qu’il obtient. Il n’a déjà plus trop envie de venir aux réunions, mais aux deux treks de l’année et au camp, avec tous ces moments de proximité physique à partager (comme le moment des douches), n’en parlons pas ! Il voudrait en parler aux animateurs, mais il ne les connait pas encore très bien et ne se sent pas encore assez en confiance. Consigne : En petits groupes, répartissez-vous les différents rôles, jouez la scène et imaginez la suite de l’histoire : -
+6. Des propos grossophobes Situation Narval a déménagé durant l’été et a dû changer d’école et d’unité. Il a perdu ses deux meilleurs amis et se sent tout perdu. Pour se réconforter, il s’est mis à manger et a pris beaucoup de poids. Au poste, chacun des jeunes pionniers lui ont fait une petite remarque : "On aurait dû te totémiser Baleine !", "Faites gaffe pendant les jeux : Narval va vous écraser !", "Bouboule", etc. Quand Narval essaie de se défendre, "C’est pour rire !" est la seule réponse qu’il obtient. Il n’a déjà plus trop envie de venir aux réunions, mais aux deux treks de l’année et au camp, avec tous ces moments de proximité physique à partager (comme le moment des douches), n’en parlons pas ! Il voudrait en parler aux animateurs, mais il ne les connait pas encore très bien et ne se sent pas encore assez en confiance. Consigne : En petits groupes, répartissez-vous les différents rôles, jouez la scène et imaginez la suite de l’histoire : -
 
 Comment réagissent les jeunes ?
 

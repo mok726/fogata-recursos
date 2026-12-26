@@ -147,7 +147,7 @@ Se divide a los chicos en cuatro grupos y cada uno recibe un papel con las vocal
 
 ## Desarrollo
 1. Imprimí y recortá los cuatro rectángulos con las vocales de cada grupo (ver el material original). Conviene que los grupos no sepan con qué vocales cuentan los demás.
-2. Dividí a los chicos en cuatro grupos y entregale a cada uno su papel. Explicá: «Con las vocales que tienen en el papel, escriban todas las palabras correctas que puedan. Pueden usar todas las consonantes que necesiten, pero ninguna vocal más que las que figuran en su papel. Al escribir las palabras, vayan restando las vocales que usan».
+2. Dividí a los chicos en cuatro grupos y entregale a cada uno su papel. Explicá: "Con las vocales que tienen en el papel, escriban todas las palabras correctas que puedan. Pueden usar todas las consonantes que necesiten, pero ninguna vocal más que las que figuran en su papel. Al escribir las palabras, vayan restando las vocales que usan".
 3. Dales unos diez minutos para escribir.
 4. Pasado el tiempo, pedí a los grupos, empezando por el D, que lean sus palabras, y anotá en la pizarra la cantidad de cada uno.
 
@@ -226,6 +226,6 @@ Grupo C                 Grupo D Podéis utilizar:        Podéis utilizar:
 #### 3U                      1U
 
 ---
-**Fuente:** *Letras desiguales*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Letras desiguales*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

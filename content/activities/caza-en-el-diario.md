@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -144,7 +144,7 @@ Un juego de búsqueda rápida en el diario.
 
 ## Desarrollo
 1. Cada jugador o cada equipo recibe un ejemplar del mismo diario (o de la misma revista).
-2. El que dirige nombra un lugar, un hecho o un objeto: «una ciudad de Italia», «el pronóstico del tiempo», «una bicicleta».
+2. El que dirige nombra un lugar, un hecho o un objeto: "una ciudad de Italia", "el pronóstico del tiempo", "una bicicleta".
 3. Todos buscan en el diario dónde se lo menciona.
 
 **Cómo se gana:** el primero que lo encuentra y lo muestra suma un punto. También se puede jugar por equipos, repartiendo las hojas del diario entre los integrantes.
@@ -169,7 +169,7 @@ Con Caminantes, se puede hacer en la página de un diario en internet. Prohibido
 Each player is given a copy of the same paper. The leader mentions some place, event, or object, and the first to find mention of it in the paper gets a point. This may well be made a team contest, the paper being shared out.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, «Paper Hunt». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, "Paper Hunt". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

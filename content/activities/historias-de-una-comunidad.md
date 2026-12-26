@@ -8,7 +8,7 @@ summary: "Una obra corta sobre la vida de una chica de una comunidad indígena f
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Community storytelling»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Community storytelling\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "Community storytelling"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Historias de una Comunidad
 
 ## Resumen
-**Hindou Oumarou Ibrahim** se decidió a actuar por el ambiente al ver cómo el lago Chad se secaba y afectaba directamente a los pueblos indígenas, en especial a la comunidad mbororo. En esta actividad, los protagonistas se ponen en el lugar de una chica de una comunidad indígena o alejada y cuentan su vida en una obra corta. Es una actividad de la etapa «Actuar».
+**Hindou Oumarou Ibrahim** se decidió a actuar por el ambiente al ver cómo el lago Chad se secaba y afectaba directamente a los pueblos indígenas, en especial a la comunidad mbororo. En esta actividad, los protagonistas se ponen en el lugar de una chica de una comunidad indígena o alejada y cuentan su vida en una obra corta. Es una actividad de la etapa "Actuar".
 
 ## Objetivos
 - Ponerse en el lugar de las comunidades indígenas o alejadas para entender cómo las afecta el cambio climático.
@@ -147,17 +147,17 @@ rama_rovers:
 - Después de ver todas las obras, encuentren tres cosas que pueden hacer como grupo para aprender más sobre la comunidad de sus personajes, y aprender de ella.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - Cuidá que la obra no caiga en estereotipos ni caricaturas: lo ideal es partir de información real, contada por la propia comunidad (por ejemplo, materiales de organizaciones indígenas o del INAI en la Argentina).
 
 ## Texto original completo de la actividad
 
-Actividad «Community storytelling» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Community storytelling" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Community storytelling In this activity, learners will put themselves in the shoes of indigenous or remote communities to understand how they are affected by climate change. Mins Preparation & Materials Information on common plants found in your local area, and weather they are native or invasive. Hindou Oumarou Ibrahim was inspired to take environmental action because Lake Chad had been drying up and she could see the direct effect on indigenous people, and the Mbororo community in particular. Middle years Create small groups of 3-5 people. Can you think of Indigenous people and communities in your local area or country? If you can’t think of any, think about remote communities or people who live in a very different way to you. Younger years Create a five-minute play about the girl’s life story. The three natural events will happen over her lifetime. Think about how you can incorporate them and what impact it has on her life. Try to think of ways the events are specifically impacting her community, and how her community might be innovating to face them. Present your play to the wider group. After everyone has presented their plays, find three things you can do as a group to learn more about – and from - the community your characters were from. In your groups, create the profile of a girl from the community you chose. What is her name? How old is she? Where does she live? What are dreams and ambitions? What are her personal qualities? Choose three natural events that can happen where you live because of climate change. This could be: heatwave, cold wave, tornado, landslide, rainfalls, tsunami, drought, blizzard, wildfire, flood, cyclone, hurricane, etc. Adapting for online/face-to-face Instead of creating a play, you could create a story together and have one person per group tell the story. Notes Kusafiri is the fifth world centre. Kusafiri means ‘to Journey’ in Swahili and travels around the Africa Region for each event. The perfect opportunity to immerse yourself in the culture of the location and to learn about yourself and build your connection with others. Older years
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Community storytelling». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Community storytelling". London: WAGGGS.

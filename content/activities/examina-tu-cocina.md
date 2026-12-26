@@ -181,7 +181,7 @@ Inspeccioná tu cocina y los lugares donde guardás la comida para mejorar la se
 ## Cierre
 - ¿Qué aspectos de seguridad alimentaria podés mejorar en casa?
 - ¿Cómo podés asegurar que el agua es potable?
-- ¿Qué compromiso adquieres para mantener la cocina limpia y segura?
+- ¿Qué compromiso asumís para mantener la cocina limpia y segura?
 
 ---
 ## Texto original completo de la actividad

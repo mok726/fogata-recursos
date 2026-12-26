@@ -9,9 +9,9 @@ summary: "Investigar a Francisco de Asís y encontrar a alguien que hoy viva com
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Buscando al doble de Francisco de Asís», área Espiritualidad, p. 166. Idea original: Porfirio Montecinos, Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Buscando al doble de Francisco de Asís\", área Espiritualidad, p. 166. Idea original: Porfirio Montecinos, Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "publicacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -135,16 +135,16 @@ Las seisenas investigan la vida de Francisco de Asís, buscan una persona o inst
 Cada seisena prepara una muestra o publicación con lo más interesante de su investigación sobre Francisco, la persona o institución que eligió y por qué la eligió.
 
 ## Notas para el educador
-- El «doble» puede ser de cualquier religión o de ninguna: lo que se busca es la coherencia entre lo que la persona cree y lo que hace.
+- El "doble" puede ser de cualquier religión o de ninguna: lo que se busca es la coherencia entre lo que la persona cree y lo que hace.
 - Francisco de Asís es el patrono de la ecología; buen puente con actividades de cuidado del ambiente.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Buscando al doble de Francisco de Asís». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Buscando al doble de Francisco de Asís". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Buscando al doble de Francisco de Asís» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Buscando al doble de Francisco de Asís" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 BUSCANDO AL DOBLE
 

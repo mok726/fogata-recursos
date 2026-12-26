@@ -12,12 +12,12 @@ author:
   - ASDE - Scouts de España
 source:
   - ASDE - Scouts de España, Fichas de actividades para las ramas/secciones educativas (2001)
-  - "Basada en «Educar en los derechos humanos», de José Tuvilla Rayo (Editorial CCS), y el cuento «La bruja Doña Paz», de Antonio Robles (Miñón, 1984)"
+  - "Basada en \"Educar en los derechos humanos\", de José Tuvilla Rayo (Editorial CCS), y el cuento \"La bruja Doña Paz\", de Antonio Robles (Miñón, 1984)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - editorial-ccs
 
@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El libro «La bruja Doña Paz», de Antonio Robles
+  - "El libro \"La bruja Doña Paz\", de Antonio Robles"
   - Hojas y lápices
 tools: []
 responsible:
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Fichas de actividades para las ramas/secciones educativas» (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de «Educar en los derechos humanos», de José Tuvilla Rayo (Editorial CCS), y el cuento «La bruja Doña Paz», de Antonio Robles (Miñón, 1984); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (el cuento «La bruja Doña Paz», de Antonio Robles) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Fichas de actividades para las ramas/secciones educativas\" (2001) bajo licencia Creative Commons BY-NC-SA 4.0, que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de \"Educar en los derechos humanos\", de José Tuvilla Rayo (Editorial CCS), y el cuento \"La bruja Doña Paz\", de Antonio Robles (Miñón, 1984); sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (el cuento \"La bruja Doña Paz\", de Antonio Robles) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -89,7 +89,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"

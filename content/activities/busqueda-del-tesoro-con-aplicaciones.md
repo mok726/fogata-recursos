@@ -9,7 +9,7 @@ summary: "Usar el celular para conocer mejor la naturaleza, y aprender a usar ap
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Búsqueda del tesoro» (p. 47-48)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Búsqueda del tesoro\" (p. 47-48)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -149,7 +149,7 @@ Hay aplicaciones buenísimas que nos ayudan a conectarnos con la naturaleza y a 
 ## Desarrollo
 1. Armá equipos de hasta 6.
 2. Cada equipo tiene un dispositivo con la aplicación y la lista de plantas.
-3. Tienen **30 minutos** para «cazar» las plantas de la lista con la aplicación.
+3. Tienen **30 minutos** para "cazar" las plantas de la lista con la aplicación.
 4. Las plantas no se tocan: sólo se les saca una foto.
 5. ¿Conocen los nombres comunes de las plantas? Podés dárselos, pero ¿y si los buscan ellos en internet?
 
@@ -170,11 +170,11 @@ Hay aplicaciones buenísimas que nos ayudan a conectarnos con la naturaleza y a 
 - No tocar ni probar plantas desconocidas: algunas pueden ser tóxicas o urticantes.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Búsqueda del tesoro», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Búsqueda del tesoro", traducida al rioplatense y adaptada.
 - La misma idea sirve para una búsqueda del tesoro de cualquier cosa que le interese al grupo: fauna, huellas de animales, nudos, el cielo nocturno.
 - Los consejos sobre aplicaciones están adaptados por la AMGS de Ofcom, el regulador de comunicaciones del Reino Unido.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Búsqueda del tesoro».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Búsqueda del tesoro".

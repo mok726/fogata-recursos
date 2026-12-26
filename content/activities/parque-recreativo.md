@@ -9,9 +9,9 @@ summary: "Juegos nuevos para una plaza del barrio, hechos con y para los vecinos
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Parque recreativo», área Proyectos, p. 17. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Parque recreativo\", área Proyectos, p. 17. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "construccion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -167,17 +167,17 @@ Entregado el parque, termina el trabajo directo de los equipos (aunque algunos p
 - Uso de herramientas con protección y bajo supervisión.
 
 ## Notas para el educador
-- La misma publicación trae una actividad más corta, «Juegos recreativos» (p. 141), que es este proyecto reducido a lo esencial: construir los juegos en un fin de semana y conducir un día de recreación para los chicos del barrio, con jugos, golosinas y un recuerdo para cada uno. Su anexo técnico «Construcción de juegos al aire libre» (sube y baja, telaraña, escalera en cruz, tirolesa con polea, hamaca y escalera de neumáticos, tronco de equilibrio, barril loco, con medidas y materiales) está al final del texto original. Las medidas son de 2007: cualquier juego que quede en una plaza tiene que cumplir las normas actuales de seguridad para juegos infantiles y ser revisado por el municipio. La tirolesa, nunca atada a postes de luz.
+- La misma publicación trae una actividad más corta, "Juegos recreativos" (p. 141), que es este proyecto reducido a lo esencial: construir los juegos en un fin de semana y conducir un día de recreación para los chicos del barrio, con jugos, golosinas y un recuerdo para cada uno. Su anexo técnico "Construcción de juegos al aire libre" (sube y baja, telaraña, escalera en cruz, tirolesa con polea, hamaca y escalera de neumáticos, tronco de equilibrio, barril loco, con medidas y materiales) está al final del texto original. Las medidas son de 2007: cualquier juego que quede en una plaza tiene que cumplir las normas actuales de seguridad para juegos infantiles y ser revisado por el municipio. La tirolesa, nunca atada a postes de luz.
 - Las preguntas de cada actividad central son una guía para que los mismos jóvenes diseñen el proyecto: no hace falta responderlas todas, pero sí decidir quién se ocupa de qué, con qué recursos y en qué plazos.
 - Como en todo proyecto de la rama, la preparación, la organización y la evaluación llevan más tiempo que la ejecución.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Parque recreativo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Parque recreativo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Parque recreativo» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Parque recreativo" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 PARQUE RECREATIVO
 
@@ -309,7 +309,7 @@ Central de Coordinación REME.
 
 ---
 
-**ANEXO TÉCNICO: Actividad «Juegos recreativos» (p. 141)**
+**ANEXO TÉCNICO: Actividad "Juegos recreativos" (p. 141)**
 
 JUEGOS
 

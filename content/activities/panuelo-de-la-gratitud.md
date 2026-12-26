@@ -155,7 +155,7 @@ rama_rovers:
 # El Pañuelo de la Gratitud
 
 ## Resumen
-Cada protagonista recibe un minipañuelo y escribe o dibuja adentro algo o alguien por quien siente gratitud. Lo dobla, lo cuelga de su pañuelo scout y se saca una foto en el «rincón de la gratitud». Después lo guarda como recordatorio o se lo regala a esa persona. Pensada originalmente para eventos.
+Cada protagonista recibe un minipañuelo y escribe o dibuja adentro algo o alguien por quien siente gratitud. Lo dobla, lo cuelga de su pañuelo scout y se saca una foto en el "rincón de la gratitud". Después lo guarda como recordatorio o se lo regala a esa persona. Pensada originalmente para eventos.
 
 ## Preparación
 Cortá minipañuelos de tela y prepará trozos de alambre fino para colgarlos del pañuelo scout. Si podés, armá un rincón decorado para las fotos.

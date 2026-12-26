@@ -144,7 +144,7 @@ rama_rovers:
 Un juego de fuerza en ronda: todos tiran para que otro tumbe un taco que está en el medio.
 
 ## Desarrollo
-En inglés el juego se llama *Knock the Blob*; el «blob» es simplemente el bulto que hay que voltear, en este caso un taco de madera.
+En inglés el juego se llama *Knock the Blob*; el "blob" es simplemente el bulto que hay que voltear, en este caso un taco de madera.
 
 1. En el centro se para un taco de madera de unos 60 cm de alto, apoyado de punta, de modo que se caiga fácil si alguien lo toca, pero que un chico lo pueda saltar por encima. Si no hay taco, sirve una pelota de fútbol.
 2. Los lobatos forman una ronda alrededor del taco, tomados de las manos.

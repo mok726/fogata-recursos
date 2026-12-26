@@ -178,7 +178,7 @@ Aprendé sobre dos plantas medicinales y dos plantas venenosas del bosque. Compa
 ## Cierre
 - ¿Qué plantas medicinales te parecieron más interesantes?
 - ¿Qué precauciones debemos tomar con las plantas venenosas?
-- ¿Qué compromiso adquieres para aprender más sobre plantas medicinales?
+- ¿Qué compromiso asumís para aprender más sobre plantas medicinales?
 
 ---
 ## Texto original completo de la actividad

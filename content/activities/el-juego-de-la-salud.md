@@ -3,14 +3,14 @@ title: "El Juego de la Salud"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-juego-de-la-salud/"
-description: "Cada grupo de cuatro arma su propio juego de tablero tipo «la oca» con casilleros ilustrados sobre hábitos que cuidan o ponen en riesgo la salud, y después lo juega."
+description: "Cada grupo de cuatro arma su propio juego de tablero tipo \"la oca\" con casilleros ilustrados sobre hábitos que cuidan o ponen en riesgo la salud, y después lo juega."
 summary: "Un juego de la oca de la salud que los chicos dibujan y después juegan."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «El juego de la salud», área Corporalidad, p. 25. Idea original: Central de Coordinación REME, a partir del juego «Jeu de la Santé» de la Cruz Roja de Bélgica. Redacción y edición: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"El juego de la salud\", área Corporalidad, p. 25. Idea original: Central de Coordinación REME, a partir del juego \"Jeu de la Santé\" de la Cruz Roja de Bélgica. Redacción y edición: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "higiene"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -76,7 +76,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2001
-  - entity: "Idea original: Central de Coordinación REME, a partir del juego «Jeu de la Santé» de la Cruz Roja de Bélgica. Redacción y edición: Loreto González"
+  - entity: "Idea original: Central de Coordinación REME, a partir del juego \"Jeu de la Santé\" de la Cruz Roja de Bélgica. Redacción y edición: Loreto González"
     role: "idea original y redacción (según el libro)"
     year: 2001
   - entity: "Mariano S. Cosentino"
@@ -118,7 +118,7 @@ rama_rovers: []
 # El Juego de la Salud
 
 ## Resumen
-En grupos de cuatro, los chicos dibujan un tablero tipo «juego de la oca» con 70 casilleros. Algunos llevan dibujos de situaciones que cuidan la salud (cepillarse los dientes, dormir bien) o que la ponen en riesgo (jugar en la escalera, tirar del cable de un enchufe). Al caer en ellos se lee una tarjeta que hace avanzar o retroceder. Después, los tableros quedan en la Manada o se los llevan para jugar en familia.
+En grupos de cuatro, los chicos dibujan un tablero tipo "juego de la oca" con 70 casilleros. Algunos llevan dibujos de situaciones que cuidan la salud (cepillarse los dientes, dormir bien) o que la ponen en riesgo (jugar en la escalera, tirar del cable de un enchufe). Al caer en ellos se lee una tarjeta que hace avanzar o retroceder. Después, los tableros quedan en la Manada o se los llevan para jugar en familia.
 
 ## Objetivos
 - Reconocer situaciones y actitudes que ponen en riesgo la salud o la integridad física.
@@ -129,14 +129,14 @@ En grupos de cuatro, los chicos dibujan un tablero tipo «juego de la oca» con 
 ## Preparación
 - En la reunión anterior, armá los grupos y pasales la lista de materiales. En la semana fijate que los consigan; tené repuestos por las dudas.
 - Prepará para cada grupo el cartón de 40 × 45 cm y las **21 tarjetas**: cada una con el número de casillero y la consigna. Abajo, en el texto original, está la propuesta completa del anexo; algunos ejemplos:
-  - 4, desayuno completo: «Esta mañana tomé un buen desayuno. Avanzo al 8».
-  - 6, una zancadilla: «Le hice una zancadilla a un compañero. Retrocedo al 2».
-  - 12, chico cepillándose los dientes: «Me cepillo después de cada comida. Avanzo al 15».
-  - 14, chico corriendo en la escalera: «Jugaba en la escalera, me caí y me rompí la pierna. Retrocedo al 10».
-  - 18, chico durmiendo: «Me acosté temprano y dormí 10 horas. Juego otra vez».
-  - 30, enchufe desenchufado tirando del cable: «Hubo un cortocircuito. Retrocedo al 25».
-  - 62, chico nadando: «Estoy aprendiendo a nadar. Avanzo al 67».
-  - 65, chico frente al teléfono: «No me sé los números de emergencia. Retrocedo al 60».
+  - 4, desayuno completo: "Esta mañana tomé un buen desayuno. Avanzo al 8".
+  - 6, una zancadilla: "Le hice una zancadilla a un compañero. Retrocedo al 2".
+  - 12, chico cepillándose los dientes: "Me cepillo después de cada comida. Avanzo al 15".
+  - 14, chico corriendo en la escalera: "Jugaba en la escalera, me caí y me rompí la pierna. Retrocedo al 10".
+  - 18, chico durmiendo: "Me acosté temprano y dormí 10 horas. Juego otra vez".
+  - 30, enchufe desenchufado tirando del cable: "Hubo un cortocircuito. Retrocedo al 25".
+  - 62, chico nadando: "Estoy aprendiendo a nadar. Avanzo al 67".
+  - 65, chico frente al teléfono: "No me sé los números de emergencia. Retrocedo al 60".
 
 ## Desarrollo
 1. Recordá la actividad (idealmente la eligieron ellos) y armá los grupos de cuatro.
@@ -154,11 +154,11 @@ Charlen sobre tres cosas: cómo fue armar el tablero, cómo fue jugarlo y qué a
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «El juego de la salud». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "El juego de la salud". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El juego de la salud» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El juego de la salud" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL JUEGO DE LA SALUD**
 

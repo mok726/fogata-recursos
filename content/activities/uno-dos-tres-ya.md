@@ -4,8 +4,8 @@ title: "¡1, 2, 3… Ya!"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/uno-dos-tres-ya/"
-description: "Un desafío deportivo por equipos (fútbol, básquet, postas) con roles rotativos y una charla final sobre el «flow», el trabajo en equipo y la relación entre la actividad física y la salud mental."
-summary: "Un desafío deportivo en equipo para sentir el «flow»."
+description: "Un desafío deportivo por equipos (fútbol, básquet, postas) con roles rotativos y una charla final sobre el \"flow\", el trabajo en equipo y la relación entre la actividad física y la salud mental."
+summary: "Un desafío deportivo en equipo para sentir el \"flow\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -160,10 +160,10 @@ rama_rovers:
 # ¡1, 2, 3… Ya!
 
 ## Resumen
-Un desafío deportivo en equipos, con roles que van rotando. Al terminar se conversa sobre el «flow»: cuando estamos divirtiéndonos y conectados de lleno con una actividad, la mente descansa.
+Un desafío deportivo en equipos, con roles que van rotando. Al terminar se conversa sobre el "flow": cuando estamos divirtiéndonos y conectados de lleno con una actividad, la mente descansa.
 
 ## Objetivos
-- Vivir la experiencia de compromiso y «flow» en actividades físicas en equipo.
+- Vivir la experiencia de compromiso y "flow" en actividades físicas en equipo.
 - Desarrollar el trabajo en equipo y la comunicación.
 - Fortalecer el sentido de pertenencia a una comunidad a través de experiencias compartidas.
 
@@ -177,7 +177,7 @@ Un desafío deportivo en equipos, con roles que van rotando. Al terminar se conv
 7. Adaptá el deporte y la forma de explicar a la edad del grupo. A todos les gusta un poco de competencia sana: podés dar un premio al equipo ganador.
 
 ## Cierre
-Reunilos después del desafío y conversen sobre lo que vivieron. El «flow» (o «estado de flujo») es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta.
+Reunilos después del desafío y conversen sobre lo que vivieron. El "flow" (o "estado de flujo") es esa sensación de estar tan metido en lo que hacés que se te pasa el tiempo sin darte cuenta.
 - ¿Cómo te sentiste participando en el desafío?
 - ¿Sentiste que estabas totalmente metido y concentrado en lo que hacías?
 - ¿Qué fue lo que más te gustó?

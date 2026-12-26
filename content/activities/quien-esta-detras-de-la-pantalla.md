@@ -9,7 +9,7 @@ summary: "Entender que cualquiera puede esconderse detrás de una cuenta y cómo
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Quién es? / ¿Podrías contestar el mensaje?» (p. 92-96)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Quién es? / ¿Podrías contestar el mensaje?\" (p. 92-96)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -157,7 +157,7 @@ Casi todos hablamos con gente por internet: es una gran forma de seguir conectad
 **Para tener en cuenta.** Chatear es práctico, pero tiene riesgos, sobre todo con gente que no conocés en persona. Quien está del otro lado puede no ser quien dice; hasta puede decir que es amigo de un amigo para que le contestes. Puede buscar aprovecharse de vos, sin importar tu edad, tu género ni nada más. Cualquier lugar donde se puede chatear sirve para acercarse: juegos, redes, aplicaciones de mensajes. **Si alguien que no conocés te habla, no contestes. Si insiste, bloquealo o hablá con un adulto de confianza.** Y usá siempre un apodo en internet en lugar de tu nombre real.
 
 ### ¿Contestarías el mensaje? (11 años o más, 30 min)
-1. Explicá qué es el grooming: cuando un adulto (o alguien mayor) arma una relación en línea con un chico o una chica y lo engaña o presiona para que haga algo sexual. Puede ser cualquiera: grande o joven, varón o mujer. Son muy buenos mintiendo sobre quiénes son, y puede ser difícil darse cuenta de si es un amigo o alguien que quiere fotos o videos sexuales. Arman un vínculo emocional para conseguir, por ejemplo: conversaciones sexuales por chat, fotos desnudo («sexting»), videos sexuales, que hagas algo sexual frente a la cámara o un encuentro en persona.
+1. Explicá qué es el grooming: cuando un adulto (o alguien mayor) arma una relación en línea con un chico o una chica y lo engaña o presiona para que haga algo sexual. Puede ser cualquiera: grande o joven, varón o mujer. Son muy buenos mintiendo sobre quiénes son, y puede ser difícil darse cuenta de si es un amigo o alguien que quiere fotos o videos sexuales. Arman un vínculo emocional para conseguir, por ejemplo: conversaciones sexuales por chat, fotos desnudo ("sexting"), videos sexuales, que hagas algo sexual frente a la cámara o un encuentro en persona.
 2. Hagan una lista de todas las plataformas donde se puede chatear con gente (redes, aplicaciones de mensajes, juegos en línea). Por ahí también intentan acercarse.
 3. En grupos de 2 a 4, cada grupo recibe una situación y tiene 5 minutos para charlarla mientras camina por el lugar. Discuten la situación y además: ¿qué hacer si un desconocido te contacta? ¿Qué señales de alarma pueden notar? ¿Qué estrategias usarían?
 4. Ponen en común.
@@ -166,12 +166,12 @@ Casi todos hablamos con gente por internet: es una gran forma de seguir conectad
 - Mara chatea hace unos días con una chica llamada Carla. Ya le contó dónde vive, cuántos años tiene, a qué escuela va y cómo es.
 - Julia le pregunta a Sofi a qué escuela va. ¿Está bien que Sofi le diga? ¿Qué más no le debería contar?
 - Mateo chatea con su compañero de escuela Ahmed: hacen la tarea juntos y estudian para una prueba. Mateo propone juntarse antes de clase para repasar. ¿Está bien? ¿Debería avisar en casa por las dudas?
-- A Jazmín le llega un mensaje de una tal Lisa: «¡Hola! Conozco a tu amigo Santi. ¡Sos muy linda!». Hace una hora que chatean y Lisa la llena de elogios y la hace sentir muy especial. ¿Debería seguir? ¿Qué debería hacer?
+- A Jazmín le llega un mensaje de una tal Lisa: "¡Hola! Conozco a tu amigo Santi. ¡Sos muy linda!". Hace una hora que chatean y Lisa la llena de elogios y la hace sentir muy especial. ¿Debería seguir? ¿Qué debería hacer?
 - Pedro chatea con un amigo que conoció por internet. El amigo se ofrece a ayudarlo con la tarea y le pide el número de teléfono. ¿Está bien dárselo porque es para la tarea?
 - Juana conoció a Aisha por internet y chatean hace meses. Aisha dice que tiene su misma edad y vive cerca, y quiere encontrarse en el shopping para ir de compras. ¿Debería ir? ¿Qué debería hacer?
 - Mara conoció a Jeff en internet hace unas semanas. Se llevaban bárbaro, se enamoraron y él le regaló crédito para su juego favorito. Después le pidió un video en ropa interior a cambio del favor y ella se lo mandó. Ahora quiere más y la amenaza con publicar el video. Ella pensó que podía confiar en él. ¿Debería mandar más? ¿Qué debería hacer?
-- A Sandra le escribe un hombre que dice llamarse «profesor Felipe», de física. Quiere saber a qué escuela va y cómo se llama su maestra. ¿Debería decirle?
-- Pablo conoció a Ana por internet; ella dice tener su edad y chatean hace meses. Hace unos días se dijeron que se querían. Hoy Ana le pidió una foto desnudo, «porque están muy enamorados». ¿Qué debería hacer?
+- A Sandra le escribe un hombre que dice llamarse "profesor Felipe", de física. Quiere saber a qué escuela va y cómo se llama su maestra. ¿Debería decirle?
+- Pablo conoció a Ana por internet; ella dice tener su edad y chatean hace meses. Hace unos días se dijeron que se querían. Hoy Ana le pidió una foto desnudo, "porque están muy enamorados". ¿Qué debería hacer?
 - A Marcos le llega un mensaje: ¡ganó una consola gratis! Sólo tiene que mandar su dirección y su teléfono para que se la envíen. ¿Debería darlos?
 
 **Señales de grooming.** Quien hace grooming muchas veces:
@@ -182,7 +182,7 @@ Casi todos hablamos con gente por internet: es una gran forma de seguir conectad
 - te manda muchos mensajes por muchos canales distintos;
 - te pide que la conversación sea un secreto;
 - trata de averiguar más, por ejemplo en qué parte de la casa está tu computadora, para saber si tu familia se daría cuenta;
-- empieza a mandar mensajes sexuales sutiles: elogios sobre tu cuerpo, preguntas como «¿ya te besaste con alguien?»;
+- empieza a mandar mensajes sexuales sutiles: elogios sobre tu cuerpo, preguntas como "¿ya te besaste con alguien?";
 - consigue que le cuentes cosas personales: secretos, dónde vivís o estudiás;
 - intenta que le mandes fotos sexuales diciéndote que se va a sentir herido si no lo hacés; si ya mandaste, puede amenazarte con publicarlas o mostrárselas a gente que conocés si no mandás más.
 
@@ -202,11 +202,11 @@ Casi todos hablamos con gente por internet: es una gran forma de seguir conectad
 - Si alguien cuenta algo que le está pasando, escuchalo sin juzgar, agradecé que lo cuente, no prometas guardar el secreto y seguí el protocolo de protección de tu organización.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Quién es? / ¿Podrías contestar el mensaje?», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Quién es? / ¿Podrías contestar el mensaje?", traducida al rioplatense y adaptada.
 - En Argentina, por ejemplo, el grooming es delito (art. 131 del Código Penal). Para consultas y denuncias: la línea 137 (violencia familiar y sexual), la 102 (derechos de niñas, niños y adolescentes) o el Ministerio Público Fiscal de tu provincia. Fuera de la Argentina, buscá las líneas de tu país.
-- El original sugiere ver antes el corto «#BeInCtrl – A Short Film on Online Grooming» (en inglés) y, para imágenes de menores publicadas sin permiso, recurrir a la Internet Watch Foundation.
+- El original sugiere ver antes el corto "#BeInCtrl – A Short Film on Online Grooming" (en inglés) y, para imágenes de menores publicadas sin permiso, recurrir a la Internet Watch Foundation.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Quién es? / ¿Podrías contestar el mensaje?».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Quién es? / ¿Podrías contestar el mensaje?".

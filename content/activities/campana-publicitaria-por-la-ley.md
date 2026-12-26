@@ -3,14 +3,14 @@ title: "Campaña Publicitaria por la Ley"
 duration: "1 mes"
 layout: "layouts/activity.njk"
 permalink: "/activities/campana-publicitaria-por-la-ley/"
-description: "La Comunidad elige un artículo de la Ley Scout que considera necesario para los jóvenes de hoy y, con ayuda de alguien que sepa de publicidad, arma una campaña en grupos por medio (video, radio, gráfica, calle y redes) que «lanza» ante familias e invitados."
+description: "La Comunidad elige un artículo de la Ley Scout que considera necesario para los jóvenes de hoy y, con ayuda de alguien que sepa de publicidad, arma una campaña en grupos por medio (video, radio, gráfica, calle y redes) que \"lanza\" ante familias e invitados."
 summary: "Una campaña publicitaria de verdad para un artículo de la Ley Scout."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Campaña publicitaria», área Creatividad, p. 135. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Campaña publicitaria\", área Creatividad, p. 135. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "diseno"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -141,7 +141,7 @@ Con la participación de todos, la Comunidad elige un artículo de la Ley que cr
 
 ## Desarrollo
 1. **Primera reunión.** Con métodos participativos, la Comunidad elige el artículo de la Ley a resaltar (pueden ser dos, sin recargarse). La idea es profundizar en uno, no cubrirlos todos.
-2. El publicista presenta lo básico de una campaña: qué se promociona, a quién se dirige, el mensaje o «idea fuerza» y cómo es el mensaje según el medio. Mejor si muestra campañas famosas y hace ejercicios prácticos.
+2. El publicista presenta lo básico de una campaña: qué se promociona, a quién se dirige, el mensaje o "idea fuerza" y cómo es el mensaje según el medio. Mejor si muestra campañas famosas y hace ejercicios prácticos.
 3. La Comunidad fija el objetivo de la campaña, su público y su idea fuerza.
 4. Se forman grupos, al menos uno por medio. Sin profesional, algunas ideas:
    - **Video e imagen:** un comercial de 60 segundos, un videoclip de 2 minutos, un documental de 5, una presentación de fotos.
@@ -149,7 +149,7 @@ Con la participación de todos, la Comunidad elige un artículo de la Ley que cr
    - **Gráfica:** un aviso de media página, un folleto, un artículo para una revista, entrevistas a personas conocidas o grupos de jóvenes.
    - **Calle y promoción:** un logo y sus aplicaciones, afiche y folleto, volantes y calcomanías, remeras, gorras, llaveros o insignias.
 5. Los grupos buscan orientación o equipos en agencias, productoras, imprentas, diarios o radios. Para la semana siguiente traen un borrador.
-6. **Segunda reunión.** Los dirigentes hacen de «cliente»: sugieren cambios y refuerzos. Se fija la fecha del «lanzamiento», dos o tres semanas después. Para generar expectativa, cada grupo trabaja en secreto. Revisen objetivos, claridad, imágenes, calidad técnica, duración, textos y aspectos éticos.
+6. **Segunda reunión.** Los dirigentes hacen de "cliente": sugieren cambios y refuerzos. Se fija la fecha del "lanzamiento", dos o tres semanas después. Para generar expectativa, cada grupo trabaja en secreto. Revisen objetivos, claridad, imágenes, calidad técnica, duración, textos y aspectos éticos.
 7. **Reuniones siguientes.** Es la etapa más intensa. Los dirigentes acompañan y ayudan con los imprevistos. Un equipo especial prepara el lanzamiento: decoración, invitaciones, equipos, orden de presentación.
 8. **El lanzamiento.** Todo probado con tiempo. Una comisión recibe a los invitados. Se cuenta el camino recorrido y cada grupo presenta su trabajo y cómo lo hizo.
 
@@ -162,11 +162,11 @@ Reciban los comentarios del público y cierren con un pequeño brindis entre an�
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Campaña publicitaria». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Campaña publicitaria". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Campaña publicitaria» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Campaña publicitaria" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CAMPAÑA PUBLICITARIA**
 

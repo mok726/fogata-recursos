@@ -5,7 +5,7 @@ duration: "Medio día"
 duration_detail: "Entre 2 y 4 horas según la cantidad de bases"
 layout: "layouts/activity.njk"
 permalink: "/activities/travesia-de-incidentes/"
-description: "La patrulla sale de travesía y en el camino va encontrando «incidentes» que tiene que resolver con sogas y palos: mover un objeto sin tocarlo, cruzar un obstáculo, trasladar a un herido simulado, cruzar un río de lava."
+description: "La patrulla sale de travesía y en el camino va encontrando \"incidentes\" que tiene que resolver con sogas y palos: mover un objeto sin tocarlo, cruzar un obstáculo, trasladar a un herido simulado, cruzar un río de lava."
 summary: "Resolver problemas con sogas y palos a lo largo de una travesía."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -68,7 +68,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Pioneering incidents» (2013)"
+  - title: "Ropes and Poles, \"Pioneering incidents\" (2013)"
     url: "https://ropesandpoles.blogspot.com/2013/09/pioneering-incidents.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -84,7 +84,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Pioneering incidents» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Pioneering incidents\" (CC BY-NC-SA 2.5)"
     year: 2013
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -162,7 +162,7 @@ La patrulla recorre un camino (en el monte, en el campamento o en el barrio) y e
 3. Mover un objeto: por ejemplo, sacar un balde del medio de una zona prohibida sin pisarla, o llevar un tronco por un camino de obstáculos usando solo sogas.
 4. Cruzar un obstáculo alto: por ejemplo, armar un trípode o una escalera para pasar una pared baja.
 5. Trasladar a un herido simulado: armar una camilla con bastones y una manta, o una rastra.
-6. Cruzar un obstáculo a lo ancho: el clásico «río de lava» marcado con cintas, o un arroyito de verdad si lo hay.
+6. Cruzar un obstáculo a lo ancho: el clásico "río de lava" marcado con cintas, o un arroyito de verdad si lo hay.
 7. Antes de seguir, desarmen todo y dejen la base como la encontraron.
 8. Al final, cada patrulla cuenta cómo resolvió cada incidente.
 
@@ -176,9 +176,9 @@ La patrulla recorre un camino (en el monte, en el campamento o en el barrio) y e
 - ¿Hubo alguna solución que nadie esperaba?
 
 ## Notas para el educador
-- El blog cuenta que la «travesía de incidentes» es parte de la progresión de los scouts de Sudáfrica. Se adapta muy bien a cualquier progresión de Scouts y Caminantes.
+- El blog cuenta que la "travesía de incidentes" es parte de la progresión de los scouts de Sudáfrica. Se adapta muy bien a cualquier progresión de Scouts y Caminantes.
 - Un desafío imposible desmoraliza. Pero cada tanto una patrulla sorprende con una solución que nadie había pensado: dejalos probar.
 - Si hay agua, chalecos salvavidas y un adulto en el agua. Recordá las normas de seguridad de tu organización scout nacional.
 
 ---
-**Fuente:** adaptada de la entrada «Pioneering incidents» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/09/pioneering-incidents.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Pioneering incidents" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/09/pioneering-incidents.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

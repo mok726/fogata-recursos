@@ -173,7 +173,7 @@ Planificá un menú del día para un compañero, considerando sus necesidades nu
 
 ## Desarrollo
 1. **Análisis** (10 min): Analizá las necesidades de tu compañero.
-2. **Planificación** (20 min): Planea un menú del día (comidas y colaciones).
+2. **Planificación** (20 min): Planeen un menú del día (comidas y colaciones).
 3. **Preparación** (opcional): Prepará las comidas siguiendo el menú.
 4. **Debate** (15 min): Reunite y discute sobre los menús.
 5. **Reflexión** (10 min): ¿Es algo que podrías seguir con regularidad?
@@ -181,7 +181,7 @@ Planificá un menú del día para un compañero, considerando sus necesidades nu
 ## Cierre
 - ¿Qué diferencias había con tus hábitos alimenticios normales?
 - ¿Cómo te sentiste al planificar para otro?
-- ¿Qué compromiso adquieres para planificar mejor tus comidas?
+- ¿Qué compromiso asumís para planificar mejor tus comidas?
 
 ---
 ## Texto original completo de la actividad

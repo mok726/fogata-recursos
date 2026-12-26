@@ -11,7 +11,7 @@ summary: "Armar el mapa del país y completarlo."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -77,7 +77,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -145,7 +145,7 @@ Cada seisena recibe un mapa del país cortado en cien cuadrados y tiene que volv
 
 ## Notas para el educador
 - El original usa el mapa de Chile. Con cien pedazos es difícil para los más chicos: empiecen con menos.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -154,6 +154,6 @@ Cada seisena recibe un mapa del país cortado en cien cuadrados y tiene que volv
 Dibujar un bosquejo del mapa de Chile para cada Seisena, enseguida cortarlos en cien cuadrados, se le entrega a cada Seisena los cien cuadrados para juntar de nuevo. No es fácil como aparece y seguramente los Lobatos tendrán que ver un mapa oficial. Una vez completo ellos pueden agregar ciudades y otras características que conocen.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 70.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 70.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

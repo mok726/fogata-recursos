@@ -8,9 +8,9 @@ summary: "Árboles genealógicos e historias familiares que forman el libro de l
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Les presento a mi familia», área Afectividad, p. 111. Idea original: Gustavo H. Anzil, REME Argentina. Redacción y edición: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Les presento a mi familia\", área Afectividad, p. 111. Idea original: Gustavo H. Anzil, REME Argentina. Redacción y edición: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "libro"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -140,16 +140,16 @@ Cada uno arma su árbol genealógico y escribe una historia breve de su familia.
 Cuando el libro vuelva de su recorrido, compartan la experiencia y lo que dijeron las familias. Una linda costumbre: cada lobato o lobezna que entra a la Manada suma su hoja al libro.
 
 ## Notas para el educador
-- **Las familias son muy distintas:** monoparentales, ensambladas, con dos mamás o dos papás, abuelos a cargo, adopción, familias de acogida, alguien que falleció. Antes de proponerla, conocé la situación de cada chico; ofrecé un árbol abierto («las personas que me cuidan y quiero») y nunca obligues a mostrar algo que alguien no quiere contar.
+- **Las familias son muy distintas:** monoparentales, ensambladas, con dos mamás o dos papás, abuelos a cargo, adopción, familias de acogida, alguien que falleció. Antes de proponerla, conocé la situación de cada chico; ofrecé un árbol abierto ("las personas que me cuidan y quiero") y nunca obligues a mostrar algo que alguien no quiere contar.
 - Ojo con datos privados: el libro circula por otras casas.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Les presento a mi familia». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Les presento a mi familia". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Les presento a mi familia» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Les presento a mi familia" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LES PRESENTO A MI FAMILIA**
 

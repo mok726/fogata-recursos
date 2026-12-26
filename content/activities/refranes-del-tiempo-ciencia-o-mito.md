@@ -88,7 +88,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -168,7 +168,7 @@ Una colección de refranes y creencias populares para pronosticar el tiempo, tal
 - Cuando el viento viene del norte, los viejos no deberían salir de casa.
 - Cuando el viento viene del sur, le sopla la carnada a la boca de los peces.
 - Cuando el viento viene del oeste, es el mejor de todos los vientos.
-- Si el cielo se abre y se cierra, es señal segura de que te vas a mojar. (Otra versión: «Abre y cierra, seguro que llueve». Y otra más: «Se aclara para poder llover».)
+- Si el cielo se abre y se cierra, es señal segura de que te vas a mojar. (Otra versión: "Abre y cierra, seguro que llueve". Y otra más: "Se aclara para poder llover".)
 - Tarde roja y mañana gris, el viajero sigue camino. Tarde gris y mañana roja, el viajero se vuelve a la cama.
 - Cielo rojo a la mañana, el pastor se previene; cielo rojo a la noche, el pastor se alegra.
 - Si el sol se pone nublado el viernes, seguro que el domingo está despejado.
@@ -176,7 +176,7 @@ Una colección de refranes y creencias populares para pronosticar el tiempo, tal
 - Entre las once y las dos se sabe qué va a hacer el tiempo. Lluvia antes de las siete, despejado antes de las once.
 - Niebla a la mañana, día de sol.
 - Si despeja durante la noche, pronto vuelve a llover.
-- Cuando el sol «toma agua» (se ven rayos de sol entre las nubes), es señal segura de lluvia.
+- Cuando el sol "toma agua" (se ven rayos de sol entre las nubes), es señal segura de lluvia.
 - Un círculo alrededor de la luna anuncia tormenta: cuantas estrellas haya dentro del círculo, tantos días faltan para que llueva.
 - Un calor repentino trae truenos. Una tormenta que viene contra el viento siempre es tormenta eléctrica.
 - El cuclillo anuncia lluvia cuando su canto es largo y fuerte; lo mismo la ranita de los árboles.
@@ -190,9 +190,9 @@ Una colección de refranes y creencias populares para pronosticar el tiempo, tal
 - ¿Por qué un refrán puede funcionar en un lugar y no en otro?
 - ¿Le creerían a un refrán más que al pronóstico? ¿Por qué?
 
-> **Nota para el educador:** se omitió del original un refrán con violencia contra una mujer (*«el diablo le pega a su mujer»*, cuando llueve con sol). Si alguien lo conoce, es una oportunidad para charlar por qué ya no se repite.
+> **Nota para el educador:** se omitió del original un refrán con violencia contra una mujer (*"el diablo le pega a su mujer"*, cuando llueve con sol). Si alguien lo conoce, es una oportunidad para charlar por qué ya no se repite.
 
-> **Nota para el educador:** el texto dice que «el viento del sur trae calor» y aclara «en la costa atlántica» de EE. UU. En el hemisferio sur es al revés: el viento del sur (por ejemplo, el pampero en Argentina) trae frío.
+> **Nota para el educador:** el texto dice que "el viento del sur trae calor" y aclara "en la costa atlántica" de EE. UU. En el hemisferio sur es al revés: el viento del sur (por ejemplo, el pampero en Argentina) trae frío.
 
 > **Nota de seguridad:** para decidir una salida, manda el pronóstico oficial y las alertas, no los refranes.
 

@@ -8,7 +8,7 @@ summary: "Pensar qué hacer con lo que se gana y qué hace que una actividad dé
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session IG3: Details of income generating»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session IG3: Details of income generating\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -66,7 +66,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -145,10 +145,10 @@ Una actividad que da ganancia abre una pregunta: ¿qué hacemos con lo que sobra
 Todos juntos (10 minutos): ¿en qué actividades trabajaron? ¿Cómo las hicieron rentables y exitosas? ¿Qué fue lo que más descubrieron?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - El caso 2 sirve también para pensar cómo reparte el grupo lo que junta en una venta o una kermés: ¿va todo al fondo común, se reparte, se reserva una parte?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session IG3: Details of income generating». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session IG3: Details of income generating". Traducción y adaptación: Fogata de Recursos.

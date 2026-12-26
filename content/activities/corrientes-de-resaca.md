@@ -187,7 +187,7 @@ Investigá las corrientes de resaca, cómo identificarlas y cómo escapar de ell
 ## Cierre
 - ¿Qué son las corrientes de resaca?
 - ¿Cómo podés identificar una corriente de resaca?
-- ¿Qué compromiso adquieres para estar seguro en la playa?
+- ¿Qué compromiso asumís para estar seguro en la playa?
 
 ---
 ## Texto original completo de la actividad

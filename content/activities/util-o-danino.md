@@ -8,7 +8,7 @@ summary: "Decidir si una acción ayuda o daña al planeta y avanzar o retroceder
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future» (2024): «Harmful or Helpful?»"
+  - "AMGS – World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\" (2024): \"Harmful or Helpful?\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2024"
 version: "DRAFT"
@@ -61,7 +61,7 @@ references:
   - title: "Harmful or Helpful?"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2023
-    series: "World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»"
+    series: "World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 En la primera parte del paquete se aprende cómo los problemas ambientales se pueden resolver con acciones cotidianas y tecnología nueva. Miku escribe en su diario que conoció a Greta Thunberg y a Hindou Oumarou Ibrahim, y que hablaron horas de tecnología nueva y de ideas para cuidar el ambiente.
 
 ## Resumen
-Los equipos deciden si una serie de frases son «útiles» o «dañinas» para el planeta del futuro, y después comparten ideas de acciones positivas: cosas que hicieron o que podrían hacer para cuidar el ambiente.
+Los equipos deciden si una serie de frases son "útiles" o "dañinas" para el planeta del futuro, y después comparten ideas de acciones positivas: cosas que hicieron o que podrían hacer para cuidar el ambiente.
 
 ## Objetivos
 - Distinguir acciones que dañan el ambiente de acciones que lo cuidan.
@@ -138,26 +138,26 @@ Los equipos deciden si una serie de frases son «útiles» o «dañinas» para e
 ## Desarrollo
 1. Armen equipos chicos y párense uno al lado del otro sobre una línea de salida.
 2. En la primera ronda, quien dirige le lee a cada equipo una frase distinta, al azar. El equipo decide si es útil o dañina para el planeta del futuro.
-   - Si es **útil**, el equipo da dos pasos adelante, todos juntos, gritando «¡Útil!».
-   - Si es **dañina**, da un paso largo hacia atrás, todos juntos, gritando «¡Dañina!».
+   - Si es **útil**, el equipo da dos pasos adelante, todos juntos, gritando "¡Útil!".
+   - Si es **dañina**, da un paso largo hacia atrás, todos juntos, gritando "¡Dañina!".
 3. Repitan al menos dos rondas más, o todas las que permita el tiempo.
-4. **Última ronda:** los equipos tienen 15 segundos para pensar una acción positiva que hicieron o podrían hacer para cuidar el planeta. El primer equipo que tenga una idea levanta la mano, grita «¡Útil!» y la cuenta. Si todos están de acuerdo en que es útil, avanza dos pasos.
+4. **Última ronda:** los equipos tienen 15 segundos para pensar una acción positiva que hicieron o podrían hacer para cuidar el planeta. El primer equipo que tenga una idea levanta la mano, grita "¡Útil!" y la cuenta. Si todos están de acuerdo en que es útil, avanza dos pasos.
 5. Gana el equipo que más avanzó.
 
 ## Cierre
 - Miren las acciones que salieron como dañinas y charlen cómo se podría cambiar ese comportamiento.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS («Nuestro Mundo, Nuestro Futuro Próspero»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
-- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió «caminar el mundo» contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS ("Nuestro Mundo, Nuestro Futuro Próspero"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió "caminar el mundo" contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
 
 ## Texto original completo de la actividad
 
-Actividad «Harmful or Helpful?» del paquete *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Harmful or Helpful?" del paquete *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 YOUNGER YEARS Harmful or Helpful? ACTIVITY TYPE: MATERIALS: Discussion Harmful or Helpful Statements 20 Mins OBJECTIVE: In this activity, groups will decide whether a set of statements are ‘harmful or helpful’ for our future planet and discuss ideas for positive actions. 1 2 3 22 Begin by breaking the group into small teams and stand the teams side by side along a line ready to start. For the first round, the leader reads out a different statement, at random, from the list to each group. Each group must then decide whether the statement is ‘Helpful’ or ‘Harmful’ for our future planet. If the action is helpful, then the team takes 2 steps forward together and shouts the word “Helpful.” If it is bad for the planet they take a big step backwards together and shout the word “Harmful.” Read the set of harmful or helpful statements and adapt them to suit your group's interests and knowledge 4 5 Repeat steps 2 and 3 at least twice more, and for as many rounds you have time for. At the end of the game the group that had taken the most steps forward is the winner. When the game is finished look at the actions that were considered harmful and discuss ways to change that behaviour or negative action. HARMFUL HELPFUL Leaving the water tap running Planting trees Throwing food away Protecting animals Dropping litter on the street Reusing things instead of throwing them away Smoke coming out of a big factory chimney Picking up rubbish Dirty water flowing into a river Growing your own vegetables Only using a plastic straw once Sharing car journeys A traffic jam with one person in each car Reusing your water bottle Plastic floating in the ocean Riding your bike instead of travelling in a car Chopping trees down Not buying things in lots of plastic packaging Buying takeaway food in plastic containers Building homes for animals Only using things once and throwing them away Growing flowers and water them Planting trees in cities Mending broken toys For this round, the groups have 15 seconds to think up a positive action that they have done or could do to look after the planet. The first group to think of a helpful idea raises their hand and shouts “Helpful” and then shares their positive action with the group and gets to step forward 2 steps. Everyone must agree that this action is helpful for the group to step forward.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»*. «Harmful or Helpful?». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"*. "Harmful or Helpful?". London: WAGGGS.

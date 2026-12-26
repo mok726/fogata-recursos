@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,9 +139,9 @@ Un juego de memoria en ronda, con ideas encadenadas.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. El primero dice: «Pensé en una pava».
-3. El siguiente dice algo que esa palabra le recuerda: «Eso me recuerda al vapor». El siguiente: «Eso me recuerda a un tren», y así dando la vuelta.
-4. Después de una o dos vueltas, el que dirige dice: «¡Desenrollen!». Entonces, en el mismo orden de la ronda, hay que repetir la cadena al revés, desde la última palabra hasta volver a «pava».
+2. El primero dice: "Pensé en una pava".
+3. El siguiente dice algo que esa palabra le recuerda: "Eso me recuerda al vapor". El siguiente: "Eso me recuerda a un tren", y así dando la vuelta.
+4. Después de una o dos vueltas, el que dirige dice: "¡Desenrollen!". Entonces, en el mismo orden de la ronda, hay que repetir la cadena al revés, desde la última palabra hasta volver a "pava".
 5. El que se equivoca o se olvida pierde una vida.
 
 **Cómo se gana:** gana el que pierde menos vidas.
@@ -162,7 +162,7 @@ Un juego de memoria en ronda, con ideas encadenadas.
 Players in circle, one player starts by saying (say) “I've thought of a kettle,” the next might say “That reminds me of steam,” and so on. After one or two rounds the leader says “unwind” and the players in the same order repeat the list from the other end back to “kettle,” any failing losing a life.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 102, «Reminders». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 102, "Reminders". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

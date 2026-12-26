@@ -141,18 +141,18 @@ rama_rovers:
 # O'Grady Dice
 
 ## Resumen
-Un juego de atención: hay que obedecer solo las órdenes que empiezan con una frase clave. Es el mismo juego que en la Argentina conocemos como «Simón dice»; en el libro inglés el personaje se llama O'Grady.
+Un juego de atención: hay que obedecer solo las órdenes que empiezan con una frase clave. Es el mismo juego que en la Argentina conocemos como "Simón dice"; en el libro inglés el personaje se llama O'Grady.
 
 ## Desarrollo
 1. Los lobatos forman una ronda. El dirigente (en el original, el Viejo Lobo, que es como se llama a los dirigentes de la manada) se pone en el centro o adelante.
-2. El dirigente da órdenes en voz alta, una detrás de otra: «¡Manos arriba!», «¡Saltá en un pie!», «¡Tocate la nariz!».
-3. Solo hay que obedecer la orden si empieza con las palabras «O'Grady dice» (o «Simón dice»). Por ejemplo, «O'Grady dice: sentarse» se cumple; «¡Sentarse!» a secas, no.
+2. El dirigente da órdenes en voz alta, una detrás de otra: "¡Manos arriba!", "¡Saltá en un pie!", "¡Tocate la nariz!".
+3. Solo hay que obedecer la orden si empieza con las palabras "O'Grady dice" (o "Simón dice"). Por ejemplo, "O'Grady dice: sentarse" se cumple; "¡Sentarse!" a secas, no.
 4. Cada vez que un lobato se equivoca, ya sea porque cumplió una orden que no empezaba con la frase o porque no cumplió una que sí, pierde una vida. El dirigente decide al principio cuántas vidas tiene cada uno.
 
 ## Cierre
 - ¿Qué los hizo equivocar: escuchar mal o copiar lo que hacía Akela?
 
-> **Nota:** en el original de Baden-Powell el juego se llama "O'Grady says" («O'Grady dice»); es el mismo juego que conocemos como "Simón dice".
+> **Nota:** en el original de Baden-Powell el juego se llama "O'Grady says" ("O'Grady dice"); es el mismo juego que conocemos como "Simón dice".
 
 ## Texto original completo de la actividad
 

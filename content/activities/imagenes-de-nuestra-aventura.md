@@ -9,9 +9,9 @@ summary: "Un audiovisual del campamento hecho por la Unidad para las familias."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Imágenes de nuestra aventura», área Afectividad, p. 141. Idea original: Julio Solanilla S., Panamá, y Víctor Xicohtencatl, México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Imágenes de nuestra aventura\", área Afectividad, p. 141. Idea original: Julio Solanilla S., Panamá, y Víctor Xicohtencatl, México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "comunicacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -123,7 +123,7 @@ rama_rovers: []
 # Imágenes de Nuestra Aventura
 
 ## Resumen
-Durante el campamento de fin de año, la Unidad saca fotos de lo que hace. De vuelta, prepara un audiovisual («diaporama») e invita a las familias a una velada para compartir el trabajo y contarles más sobre la vida de la Unidad.
+Durante el campamento de fin de año, la Unidad saca fotos de lo que hace. De vuelta, prepara un audiovisual ("diaporama") e invita a las familias a una velada para compartir el trabajo y contarles más sobre la vida de la Unidad.
 
 ## Objetivos
 - Compartir con las familias lo que se vive en la Unidad.
@@ -132,9 +132,9 @@ Durante el campamento de fin de año, la Unidad saca fotos de lo que hace. De vu
 
 ## Preparación
 **Al menos dos semanas antes del campamento,** el Equipo recuerda la actividad, motiva a las patrullas y da nociones de fotografía. Mejor si asesora un fotógrafo. Si no:
-- El «objeto» es la persona, el grupo o la cosa que se quiere retratar: obsérvenlo para elegir el mejor ángulo.
+- El "objeto" es la persona, el grupo o la cosa que se quiere retratar: obsérvenlo para elegir el mejor ángulo.
 - Que tenga buena luz, con el sol a la espalda del fotógrafo y sin su sombra encima. La luz de la mañana es la mejor.
-- «Enfocar» es que la imagen se vea nítida; «encuadrar», centrarla en el visor.
+- "Enfocar" es que la imagen se vea nítida; "encuadrar", centrarla en el visor.
 
 En esa reunión se reparten las tareas del campamento:
 - Fotógrafos: ¿uno por patrulla, los más hábiles, o por turnos?
@@ -162,11 +162,11 @@ Terminen con galletitas y refrescos e inviten a todos a comentar la presentació
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Imágenes de nuestra aventura». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Imágenes de nuestra aventura". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Imágenes de nuestra aventura» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Imágenes de nuestra aventura" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **IMÁGENES DE NUESTRA AVENTURA**
 

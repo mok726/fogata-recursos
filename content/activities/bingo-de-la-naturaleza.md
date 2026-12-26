@@ -3,14 +3,14 @@ title: "Bingo de la Naturaleza"
 duration: "3 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/bingo-de-la-naturaleza/"
-description: "En campamento, un bingo donde cada «bolilla» es una prueba sobre la naturaleza (juntar hojas, nombrar un árbol típico, dibujar cómo evitar la erosión, cantar una canción con la palabra río); cada seisena que la tiene en su cartón la resuelve para tacharla y buscar figuras y bingo."
+description: "En campamento, un bingo donde cada \"bolilla\" es una prueba sobre la naturaleza (juntar hojas, nombrar un árbol típico, dibujar cómo evitar la erosión, cantar una canción con la palabra río); cada seisena que la tiene en su cartón la resuelve para tacharla y buscar figuras y bingo."
 summary: "Un bingo de pruebas de naturaleza: cada casillero se tacha resolviendo un desafío."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Bingo de la naturaleza», área Sociabilidad, p. 133. Idea original: Carmen M. Rodríguez, REME Costa Rica. Redacción y edición: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Bingo de la naturaleza\", área Sociabilidad, p. 133. Idea original: Carmen M. Rodríguez, REME Costa Rica. Redacción y edición: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -24,7 +24,7 @@ age_group:
 momento: "día"
 materials:
   - "Cartones de juego (cuatro modelos con treinta pruebas en el texto original)"
-  - "Papeles con las pruebas a modo de bolillas y una «tómbola»"
+  - "Papeles con las pruebas a modo de bolillas y una \"tómbola\""
   - "Tablero para las bolillas ya cantadas"
   - "Cartel con las figuras posibles (L, T, U, diagonal, cruz)"
   - "Lápices, hojas, lápices de colores"
@@ -57,7 +57,7 @@ tags:
   - "pruebas"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -123,7 +123,7 @@ rama_rovers: []
 # Bingo de la Naturaleza
 
 ## Resumen
-En el campamento, la Manada juega un bingo muy especial: para tachar cada «número cantado» y formar las figuras del cartón, cada seisena tiene que resolver pruebas sobre la vida en la naturaleza, la flora y la fauna.
+En el campamento, la Manada juega un bingo muy especial: para tachar cada "número cantado" y formar las figuras del cartón, cada seisena tiene que resolver pruebas sobre la vida en la naturaleza, la flora y la fauna.
 
 ## Objetivos
 - Fomentar el trabajo en equipo.
@@ -133,18 +133,18 @@ En el campamento, la Manada juega un bingo muy especial: para tachar cada «núm
 
 ## Preparación
 - **Cartones.** Usá los cuatro del texto original o hacé otros. Cada cartón tiene que tener algunas pruebas distintas (si todos tienen las mismas, todos hacen bingo a la vez); se pueden repetir pruebas en otro orden, para que dos seisenas no armen la misma figura al mismo tiempo. Que las pruebas lleven tiempos parecidos.
-- **Bolillas:** un papel por prueba, dentro de una «tómbola».
+- **Bolillas:** un papel por prueba, dentro de una "tómbola".
 - **Cartel de figuras:** L, T, U, diagonal, cruz… Cada figura puede tener su premio.
 - **Tablero** para dejar a la vista las bolillas cantadas.
-- Ejemplos de pruebas: juntar del suelo cuatro hojas de formas distintas o cuatro piedras de colores; nombrar una flor, un árbol o un animal típicos del país; elegir un árbol, ir hasta él y presentarlo como «nuestro amigo el…»; dibujar un problema de contaminación del agua o del aire, o algo que ellos pueden hacer para cuidar el ambiente; averiguar qué es la erosión o el efecto invernadero; inventar un animal, una planta o una máquina purificadora de agua; decir dos maneras de ahorrar agua o papel en casa; cantar una canción con la palabra «árbol», «bosque» o «río»; darle la mano al de al lado y decirle «vos y yo somos de la misma sangre».
+- Ejemplos de pruebas: juntar del suelo cuatro hojas de formas distintas o cuatro piedras de colores; nombrar una flor, un árbol o un animal típicos del país; elegir un árbol, ir hasta él y presentarlo como "nuestro amigo el…"; dibujar un problema de contaminación del agua o del aire, o algo que ellos pueden hacer para cuidar el ambiente; averiguar qué es la erosión o el efecto invernadero; inventar un animal, una planta o una máquina purificadora de agua; decir dos maneras de ahorrar agua o papel en casa; cantar una canción con la palabra "árbol", "bosque" o "río"; darle la mano al de al lado y decirle "vos y yo somos de la misma sangre".
 
 ## Desarrollo
 1. Prepará el lugar: la tómbola sobre una superficie plana, el tablero al costado, el cartel de figuras a la vista y espacio para que las seisenas se acomoden enfrente. Los materiales, en un lugar a igual distancia de todas.
 2. Explicá la mecánica y entregá a cada seisena un cartón y un lápiz.
 3. El dirigente revuelve, saca una bolilla y la lee en voz alta. Cada seisena busca la prueba en su cartón y, si la tiene, se reparte para hacerla en el tiempo estimado. No hace falta que la haga toda la seisena: pueden dividirse para no frenar el juego.
 4. Cumplida la prueba, tachan el casillero. La bolilla cantada queda en el tablero, para poder verificar cartones.
-5. Cuando una seisena arma una figura, levanta la mano y grita «¡figura!». Se para el juego, un dirigente verifica las pruebas y, si están bien, le da un reconocimiento. Esa figura se marca en el cartel y ya no se puede volver a cantar.
-6. Igual con el cartón completo: «¡bingo!». Si está bien, termina el juego; si no, se sigue cantando.
+5. Cuando una seisena arma una figura, levanta la mano y grita "¡figura!". Se para el juego, un dirigente verifica las pruebas y, si están bien, le da un reconocimiento. Esa figura se marca en el cartel y ya no se puede volver a cantar.
+6. Igual con el cartón completo: "¡bingo!". Si está bien, termina el juego; si no, se sigue cantando.
 
 ## Cierre
 Mientras se entregan el premio final y los reconocimientos para todas las seisenas, charlá con los chicos sobre lo que les pareció. Esas impresiones, sumadas a lo observado, sirven para evaluar con ellos su progresión personal.
@@ -156,11 +156,11 @@ Mientras se entregan el premio final y los reconocimientos para todas las seisen
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Bingo de la naturaleza». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Bingo de la naturaleza". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Bingo de la naturaleza» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Bingo de la naturaleza" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **BINGO DE LA NATURALEZA**
 

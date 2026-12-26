@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/la-rueda-que-gira.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,7 +68,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -164,8 +164,8 @@ La ronda de afuera tiene un jugador más que la de adentro. En cada cambio, algu
 Patrols form a circle – number – form two deep. The boys forming the inner circle join hands. The other boys place their hands on the shoulders of boys in front. On the whistle being blown, the boys move round to the right (or left) with a skipping movement, facing the centre the whole time. The whistle is again blown, and the boys forming the outer rank immediately move to position behind boy next on right (or left, as case may be) the circular movement being still continued. This game is quite a good one.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Circular Racing». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Circular Racing". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

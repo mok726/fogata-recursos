@@ -150,14 +150,14 @@ Dos ejercicios de la Primera Estrella de los lobatos: saltar en un pie y tirar y
 ## Desarrollo
 **Saltar en un pie**
 
-1. Saltar en un pie es cuestión de práctica. Hay que saltar en puntas de pie, livianito, «como un pájaro y no como un elefante», y no con el pie plano.
+1. Saltar en un pie es cuestión de práctica. Hay que saltar en puntas de pie, livianito, "como un pájaro y no como un elefante", y no con el pie plano.
 2. El ejercicio enseña a mantener el equilibrio. Se marca en el suelo un recorrido en forma de ocho.
 3. En la curva que dobla a la derecha se salta con la pierna derecha, y en la que dobla a la izquierda, con la izquierda.
 4. Para pasar la prueba hay que recorrer unos 23 metros saltando en un pie por ese ocho. Akela (el dirigente de la Manada) les muestra cuánto es esa distancia.
 
 **Tirar y atajar la pelota**
 
-1. Hay que practicar mucho tirar con la mano izquierda (o con la que menos se usa), porque con la otra seguramente ya sale fácil. La prueba pide las dos manos para que las dos se ejerciten y nadie crezca «medio torcido para un lado».
+1. Hay que practicar mucho tirar con la mano izquierda (o con la que menos se usa), porque con la otra seguramente ya sale fácil. La prueba pide las dos manos para que las dos se ejerciten y nadie crezca "medio torcido para un lado".
 2. Para atajar, se ponen las manos en forma de cuenco. Cuando la pelota llega, se llevan un poco hacia atrás y al mismo tiempo se la agarra. Con las manos planas la pelota rebota; con las manos muy separadas se escapa por el medio.
 3. Hay que mirar la pelota desde que sale de la mano del otro y moverse hacia donde va a caer, sin quedarse quieto esperando que el otro haga todo el trabajo.
 

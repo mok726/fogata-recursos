@@ -179,7 +179,7 @@ Investigá el origen de los alimentos que comés y su impacto medioambiental.
 ## Cierre
 - ¿Qué alimentos vienen desde más lejos?
 - ¿Cómo podés reducir el impacto ambiental de tu comida?
-- ¿Qué compromiso adquieres para elegir alimentos locales?
+- ¿Qué compromiso asumís para elegir alimentos locales?
 
 ---
 ## Texto original completo de la actividad

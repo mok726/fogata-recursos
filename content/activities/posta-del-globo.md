@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Una carrera de postas con globos: hay que llevar el globo por el aire a palmadas, sin que toque el suelo.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Se marca un recorrido. Cada equipo tiene un globo chico inflado.
 2. A la señal, el primero de cada equipo lleva el globo por todo el recorrido dándole palmaditas para que siga en el aire.
@@ -151,7 +151,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 
 **Posta del globo y el bastón (variante del original):** cada jugador, por turno, lleva un globo inflado por el recorrido guiándolo con un bastón scout, empujándolo con la punta. Para hacerlo más difícil se puede agregar que el globo no puede tocar el suelo; si lo toca, el jugador empieza de nuevo.
 
-**Carrera del pastor (variante del original):** cada equipo tiene un «rebaño» de varios globos inflados y lo tiene que llevar por un recorrido en zigzag, abanicando, soplando o de la forma que fije el que dirige. Al final del recorrido hay una caja, que es el corral. Si un globo se sale de los límites del recorrido, tiene que volver a empezar. Gana el primer equipo que mete todo su rebaño en el corral.
+**Carrera del pastor (variante del original):** cada equipo tiene un "rebaño" de varios globos inflados y lo tiene que llevar por un recorrido en zigzag, abanicando, soplando o de la forma que fije el que dirige. Al final del recorrido hay una caja, que es el corral. Si un globo se sale de los límites del recorrido, tiene que volver a empezar. Gana el primer equipo que mete todo su rebaño en el corral.
 
 ## Cierre
 - ¿Qué fue más difícil: controlar el globo o ir rápido?
@@ -174,7 +174,7 @@ Teams in file; each player in turn guides an inflated balloon round a given cour
 Each team by fanning, blowing, or any other means laid down, guide a herd of inflated balloons round a zig-zag course. Any balloon going out of bounds must start again. First team penning all its herd in a box wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 82, «Balloon Patting Relay» y n.º 110, «Balloon and Staff Relay» y n.º 111, «Shepherd’s Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 82, "Balloon Patting Relay" y n.º 110, "Balloon and Staff Relay" y n.º 111, "Shepherd’s Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

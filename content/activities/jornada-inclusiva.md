@@ -71,7 +71,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Practice running inclusive events» (The Scout Association)"
+  - title: "Idea de base: \"Practice running inclusive events\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/practice-running-inclusive-events/"
 
 # ========== LICENCIA ==========
@@ -171,7 +171,7 @@ Los Caminantes o Rovers organizan una jornada abierta a la comunidad: juegos, ta
 
 ### Evaluación
 1. En una reunión posterior, repasen lo anotado y las opiniones de los participantes.
-2. Escriban una guía corta de «cómo hacer actividades inclusivas» para el resto del grupo.
+2. Escriban una guía corta de "cómo hacer actividades inclusivas" para el resto del grupo.
 
 ## Cierre
 - ¿Qué cambio pequeño tuvo más impacto?
@@ -179,5 +179,5 @@ Los Caminantes o Rovers organizan una jornada abierta a la comunidad: juegos, ta
 - ¿Cómo hacemos para que todas nuestras actividades sean así?
 
 ## Notas para el educador
-- La clave es «nada sobre nosotros sin nosotros»: involucrar a personas con discapacidad en la planificación, no solo como invitados.
+- La clave es "nada sobre nosotros sin nosotros": involucrar a personas con discapacidad en la planificación, no solo como invitados.
 - Puede ser el proyecto de servicio de una comunidad de Caminantes o Rovers.

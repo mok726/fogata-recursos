@@ -11,7 +11,7 @@ summary: "Inventar reglas para mandar mensajes con mensajeros poco confiables."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Tablets of Stone (Network Communication Protocols)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Tablets of Stone (Network Communication Protocols)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,8 +32,8 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Muchas «tablas» en blanco: tarjetas con lugar para «Para», «De» y seis casilleros (unas 30 por chico)"
-  - "Cartas de acción para cada mensajero: «Entregá esta tabla ya», «Entregá esta tabla después de la siguiente», «No entregues esta tabla»"
+  - "Muchas \"tablas\" en blanco: tarjetas con lugar para \"Para\", \"De\" y seis casilleros (unas 30 por chico)"
+  - "Cartas de acción para cada mensajero: \"Entregá esta tabla ya\", \"Entregá esta tabla después de la siguiente\", \"No entregues esta tabla\""
   - "Mensajes para enviar (secuencias de letras y números sin sentido, o números de teléfono inventados)"
   - "Un reloj o cronómetro"
   - "Lápices"
@@ -75,11 +75,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Tablets of Stone (Network Communication Protocols)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Tablets of Stone (Network Communication Protocols)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/network-protocols/unplugged-en-network_protocols-v3.1.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Network Protocols»"
+  - title: "Classic CS Unplugged, página de la actividad \"Network Protocols\""
     url: "https://classic.csunplugged.org/activities/network-protocols/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -159,8 +159,8 @@ En una ciudad antigua viven varios gobernadores muy importantes, cada uno en su 
 Internet funciona igual: los datos viajan partidos en paquetes, y algunos se pierden, se dañan o llegan desordenados.
 
 ## Preparación
-1. Imprimí y cortá las cartas de acción. Con más cartas de «entregá ya», el mensajero es más confiable; con más de «demorá» y «no entregues», la red es peor.
-2. Prepará los mensajes. No conviene usar frases, porque se pueden reconstruir aunque falten partes: mejor algo como «1LHC255HD(RLLS» o un número de teléfono inventado.
+1. Imprimí y cortá las cartas de acción. Con más cartas de "entregá ya", el mensajero es más confiable; con más de "demorá" y "no entregues", la red es peor.
+2. Prepará los mensajes. No conviene usar frases, porque se pueden reconstruir aunque falten partes: mejor algo como "1LHC255HD(RLLS" o un número de teléfono inventado.
 3. Prepará unas 30 tablas en blanco por chico.
 
 ## Desarrollo
@@ -172,7 +172,7 @@ Internet funciona igual: los datos viajan partidos en paquetes, y algunos se pie
 6. Repitan con cada tabla.
 7. Después de unos cinco minutos de caos y frustración, paren y charlen: ¿cuál es el primer problema? ¿El orden? Quizás convenga usar uno de los seis casilleros para numerar la tabla. Pero entonces queda menos lugar para el mensaje: ¿cuántas tablas hacen falta ahora?
 8. Vuelvan a jugar con las reglas nuevas. Van a aparecer otros problemas: tablas que faltan, no saber si una tabla llegó, no saber si hay que reenviarla.
-9. Propongan soluciones: por ejemplo, que el que recibe conteste con una tabla de «recibido», y que el que envía espere esa respuesta antes de mandar otra o de reenviar. Para eso el receptor también necesita tablas, y la pareja tiene que acordar de antemano qué significan sus respuestas de seis caracteres.
+9. Propongan soluciones: por ejemplo, que el que recibe conteste con una tabla de "recibido", y que el que envía espere esa respuesta antes de mandar otra o de reenviar. Para eso el receptor también necesita tablas, y la pareja tiene que acordar de antemano qué significan sus respuestas de seis caracteres.
 10. Jueguen otra vez con el protocolo que inventaron.
 
 ## Cierre
@@ -181,9 +181,9 @@ Internet funciona igual: los datos viajan partidos en paquetes, y algunos se pie
 - ¿Por qué a veces un video se corta o una página tarda en cargar?
 
 ## Notas para el educador
-- Las tablas son los paquetes de datos. Cada paquete lleva datos y una «cabecera» con información para que llegue bien (destinatario, número de paquete, total de paquetes, si es una confirmación). Cuanto más grande la cabecera, menos datos entran, y hacen falta más paquetes: hay que buscar un equilibrio.
+- Las tablas son los paquetes de datos. Cada paquete lleva datos y una "cabecera" con información para que llegue bien (destinatario, número de paquete, total de paquetes, si es una confirmación). Cuanto más grande la cabecera, menos datos entran, y hacen falta más paquetes: hay que buscar un equilibrio.
 - Los protocolos de internet como TCP y UDP equilibran estas cosas para que la transmisión sea confiable y rápida.
-- La actividad original está adaptada a su vez de una del proyecto «Computing Science Inside» (Universidad de Glasgow).
+- La actividad original está adaptada a su vez de una del proyecto "Computing Science Inside" (Universidad de Glasgow).
 
 ---
-**Fuente:** traducción y adaptación de «Tablets of Stone (Network Communication Protocols)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/network-protocols/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/network-protocols/unplugged-en-network_protocols-v3.1.pdf).
+**Fuente:** traducción y adaptación de "Tablets of Stone (Network Communication Protocols)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/network-protocols/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/network-protocols/unplugged-en-network_protocols-v3.1.pdf).

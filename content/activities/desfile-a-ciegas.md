@@ -4,7 +4,7 @@ title: "Orden Cerrado a Ciegas"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/desfile-a-ciegas/"
-description: "Todos formados y con los ojos vendados. El que dirige da órdenes: «¡Derecha! ¡Un paso atrás! ¡Media vuelta!». Al final se sacan la venda y ven cómo quedaron."
+description: "Todos formados y con los ojos vendados. El que dirige da órdenes: \"¡Derecha! ¡Un paso atrás! ¡Media vuelta!\". Al final se sacan la venda y ven cómo quedaron."
 summary: "Cumplir órdenes de formación con los ojos vendados."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ Un juego de orden cerrado con los ojos vendados: se siguen órdenes de marcha si
 
 ## Desarrollo
 1. Los jugadores se forman en fila, como para orden cerrado (las formaciones y movimientos de marcha que se hacen a la voz de mando), y se vendan los ojos.
-2. El que dirige da varias órdenes simples, una tras otra, y los jugadores las cumplen. Por ejemplo: «¡Atención!», «¡Derecha, mar!» (girar a la derecha), «Un paso atrás», «¡Izquierda, mar!» (girar a la izquierda), «Un paso a la derecha», «¡Media vuelta!».
+2. El que dirige da varias órdenes simples, una tras otra, y los jugadores las cumplen. Por ejemplo: "¡Atención!", "¡Derecha, mar!" (girar a la derecha), "Un paso atrás", "¡Izquierda, mar!" (girar a la izquierda), "Un paso a la derecha", "¡Media vuelta!".
 3. Conviene dar bastantes órdenes, para que los pequeños errores de cada uno se vayan sumando.
 4. Al final, todos se sacan la venda y miran el lío en que quedaron.
 
@@ -160,7 +160,7 @@ Un juego de orden cerrado con los ojos vendados: se siguen órdenes de marcha si
 Players blindfold fall in and various simple orders are given, which they carry out. E.g. “Alert, right turn, one pace back, left turn, one pace right, about turn.” Then let them look at the mess they are in.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 3, «Blindfold Drill». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 3, "Blindfold Drill". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

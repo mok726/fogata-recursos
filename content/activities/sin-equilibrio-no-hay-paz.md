@@ -8,7 +8,7 @@ summary: "Armar una trama alimentaria con lana y cortar un hilo para ver cómo s
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future» (2023): «Without Balance, Without Peace (Middle & Older Years)»"
+  - "AMGS – World Thinking Day 2023 Activity Pack: \"Our World, Our Peaceful Future\" (2023): \"Without Balance, Without Peace (Middle & Older Years)\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2023"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Without Balance, Without Peace (Middle & Older Years)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2022
-    series: "World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»"
+    series: "World Thinking Day 2023 Activity Pack: \"Our World, Our Peaceful Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -159,18 +159,18 @@ El grupo representa un ecosistema. Con un ovillo de lana, cada ser vivo dice có
 - ¿Cómo puede un ecosistema diverso y próspero ayudar a que el planeta viva en paz?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2023 de la AMGS («Nuestro Mundo, Nuestro Futuro en Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2023 de la AMGS ("Nuestro Mundo, Nuestro Futuro en Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Versión en línea (del original):** mostrá una imagen con varios organismos repartidos. Uno por uno, los participantes los unen con una herramienta de dibujo en línea y explican por qué. Después charlen qué pasaría si uno desapareciera.
 - Para Castores y Manada, el paquete propone una versión más simple con animales y hábitats: [La Red de los Hábitats](/activities/la-red-de-los-habitats/).
-- **El cuento del paquete 2023:** todo el paquete sigue «La búsqueda de Miku». Miku le pide tanto al bosque que este desaparece, y el grupo tiene que viajar por el mundo arreglando lo que se rompió. Cada parte del cuento se inspira en relatos de distintas regiones: Estonia (Miku), el pueblo zuñi de América del Norte (las Doncellas del Maíz), un cuento nigeriano sobre el *ubuntu* (el ratón y la trampa), la mitología árabe (Bahamut, el pez gigante que sostiene la tierra) y Rajastán, en India (Amrita). En cada parte se elige una actividad. Si algún concepto de esos relatos es distinto de la cultura del grupo, conviene explicarlo.
+- **El cuento del paquete 2023:** todo el paquete sigue "La búsqueda de Miku". Miku le pide tanto al bosque que este desaparece, y el grupo tiene que viajar por el mundo arreglando lo que se rompió. Cada parte del cuento se inspira en relatos de distintas regiones: Estonia (Miku), el pueblo zuñi de América del Norte (las Doncellas del Maíz), un cuento nigeriano sobre el *ubuntu* (el ratón y la trampa), la mitología árabe (Bahamut, el pez gigante que sostiene la tierra) y Rajastán, en India (Amrita). En cada parte se elige una actividad. Si algún concepto de esos relatos es distinto de la cultura del grupo, conviene explicarlo.
 
 ## Texto original completo de la actividad
 
-Actividad «Without Balance, Without Peace (Middle & Older Years)» del paquete *World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Without Balance, Without Peace (Middle & Older Years)" del paquete *World Thinking Day 2023 Activity Pack: "Our World, Our Peaceful Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 ACTIVITY 1B Without Balance, Without Peace Middle & Older Years In this activity, become aware of the importance of all organisms in an ecosystem while learning the concept of a food web and the balanced nature of an ecosystem. Mins Preparation & Materials Ball of yarn Pieces of paper Tape Scissors Pen Write the name of the following types of organisms on Continue to throw the yarn to others around the circle until you have created a web in the center. Make sure to hold onto a piece of the yarn before you throw the ball to someone new. Once everyone is interconnected, hold everyone’s strands of yarn to create a tight connection. Pluck one of the strands of yarn, can you notice the vibrations across the web. Note that if even one of these connections were to be dropped it would disturb the whole web. Think of reasons why different parts of your ecosystem might be disrupted. Discuss and decide what might be most vulnerable to change and, with scissors, cut this part of the web. With this loose connection, what happens next? Reflect on what happened. What happened when an organism is removed from the ecosystem? Have you observed any other scenarios in real life when the ecosystem was out of balance? How can a diverse and thriving ecosystem support a peaceful planet? individual pieces of paper. You can choose to pick a specific animal that is common to your area for each category. You will need a plant, an insect, an insectivore, an herbivore, a carnivore, an omnivore, a farmer, and the Vocabulary sun. For example, you could use a grasshopper, mouse, fox, etc. Take a sheet of paper with the name of an organism on it and tape it to yourself so everyone can read it. Your group represents an ecosystem where you will explore the ways in which the organisms are related to each other. Stand in a large circle with the person representing the sun in the center. The “sun” will start with the ball of yarn and hold onto the end of it. Without letting go of the end, the sun will throw the ball of yarn to another organism and state how they are connected to each other in the ecosystem. For example, the sun may throw the yarn to the plant because the sun helps the plant to grow. The new person will hold a piece of the yarn and throw the ball to another person, while stating how they are also connected. insectivore herbivore carnivore omnivore This is an animal that feeds on insects, worms, and other invertebrates. This is an animal that feeds on plants. This is an animal that feeds on other animals. This is an animal that feeds on both plants and other animals. Examples: hedgehogs, lots of different birds, or lizards Examples: pandas, elephants, rabbits, koalas, or deer Examples: lions, eagles, spiders, crocodiles, or wolves Examples: bears, dogs, pigs, jackals, rats, chipmunks, and monkeys Adaptation for Online Present an image with the various organisms scattered across the page. One by one, have participants use an online drawing tool to connect the organisms and have them share their reason for connecting them with the group. Discuss what would happen if one of the organisms were to disappear.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2022. *World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»*. «Without Balance, Without Peace (Middle & Older Years)». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2022. *World Thinking Day 2023 Activity Pack: "Our World, Our Peaceful Future"*. "Without Balance, Without Peace (Middle & Older Years)". London: WAGGGS.

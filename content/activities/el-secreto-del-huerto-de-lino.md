@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El secreto del huerto de Lino"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,12 +28,12 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El secreto del huerto de Lino» (en Material de apoyo)"
+  - "El cuento \"El secreto del huerto de Lino\" (en Material de apoyo)"
   - "Plantillas de hortalizas para colorear (tomate, lechuga, champiñón, pimiento, calabacín, arveja)"
   - "Fotos de hortalizas"
   - "Semillas de tomate cherry, maceta, tierra y abono"
   - "Hojas y fibras"
-  - "Cuaderno de actividad «Receta con valor» (en el PDF)"
+  - "Cuaderno de actividad \"Receta con valor\" (en el PDF)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -164,10 +164,10 @@ Las hortalizas del huerto de Lino compiten por ser la más grande. Los calabacin
 ## Preparación
 1. Fotocopiá las plantillas de hortalizas, una por protagonista (tomate, lechuga, champiñón y pimiento para el juego de la diversidad).
 2. Si vas a sembrar, conseguí semillas de tomate cherry orgánico: si salen de un tomate alterado genéticamente, es posible que no den el resultado esperado. También podés comprar un sobre de semillas.
-3. Dibujá un afiche «El huerto de los valores» y colgalo en un lugar visible.
+3. Dibujá un afiche "El huerto de los valores" y colgalo en un lugar visible.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«El Secreto del Huerto de Lino»](../../material/cuento-el-secreto-del-huerto-de-lino/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["El Secreto del Huerto de Lino"](../../material/cuento-el-secreto-del-huerto-de-lino/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Adivinanzas y trabalenguas (antes del cuento)
 1. Para partir de lo que ya saben, usá adivinanzas y un trabalenguas para que averigüen el nombre de algunas hortalizas del cuento (por ejemplo, la del pimiento y la del champiñón). Podés ayudarte con fotos.
@@ -180,22 +180,22 @@ Las hortalizas del huerto de Lino compiten por ser la más grande. Los calabacin
 
 ### Lectura del cuento
 1. Repartí las plantillas de hortalizas para que las coloreen, porque las van a necesitar.
-2. Leé «El secreto del huerto de Lino», apoyándote en las ilustraciones.
+2. Leé "El secreto del huerto de Lino", apoyándote en las ilustraciones.
 3. En ronda, hacé preguntas y que levanten la hortaliza que pintaron si es la respuesta: ¿quiénes se creen los más importantes del huerto?, ¿quiénes son los más pequeños?, ¿con quién hace ensaladas Cherri?, ¿cuál es el secreto del huerto?, ¿por qué las semillas son tan importantes aunque sean muy pequeñitas?, ¿qué aprendieron las hortalizas de Cherri?
 4. Cuelguen las plantillas coloreadas: las van a usar en la actividad siguiente.
 
 ### Diversidad
 1. Sentados en ronda, asigná una hortaliza a cada uno (tomate, lechuga, champiñón o pimiento) y fijate que sepan cuál es la suya.
-2. Decí la frase «Hoy voy a preparar mi ensalada con…» y nombrá dos hortalizas, por ejemplo «tomates y pimientos». Los que tienen esas hortalizas se paran y van rápido al centro.
-3. Hacé cinco rondas: tomates y pimientos; champiñones y lechuga; tomates y champiñones; lechugas y pimientos; y la última, «con todos los ingredientes». Ahí se levantan todos: resaltá lo rica y variada que queda la ensalada con tantas hortalizas diferentes.
+2. Decí la frase "Hoy voy a preparar mi ensalada con…" y nombrá dos hortalizas, por ejemplo "tomates y pimientos". Los que tienen esas hortalizas se paran y van rápido al centro.
+3. Hacé cinco rondas: tomates y pimientos; champiñones y lechuga; tomates y champiñones; lechugas y pimientos; y la última, "con todos los ingredientes". Ahí se levantan todos: resaltá lo rica y variada que queda la ensalada con tantas hortalizas diferentes.
 4. Segunda parte: una tormenta de granizo destrozó las lechugas (representen la tormenta con sonidos) y se retiran del huerto. Después, un rebaño de ovejas pisotea los champiñones y los tomates (balen como ovejas) y se retiran. Al final solo quedan los pimientos.
 5. Conversen: ¿se puede hacer una ensalada solo con pimientos?, ¿nos gustaría comerla?, ¿se dan cuenta de lo importante que es tener variedad de hortalizas? Lo mismo pasa en el grupo: ¿se imaginan un grupo en el que todos fueran iguales?
-6. Para celebrar que en la variedad está la riqueza, vuelvan todos al centro y repitan en voz alta: «Con esta ensalada tan rica podrás llenarte la panza».
+6. Para celebrar que en la variedad está la riqueza, vuelvan todos al centro y repitan en voz alta: "Con esta ensalada tan rica podrás llenarte la panza".
 
 ### El huerto de los valores
 1. Explicá que, como Cherri, las personas también tenemos semillas adentro, nuestros valores: las cosas buenas que hacemos por los demás. Por ejemplo, cuando compartimos plantamos la semilla de la generosidad.
 2. Cada uno dibuja su hortaliza preferida en un cuarto de hoja y escribe su nombre.
-3. En ronda, cada uno cuenta algo bueno que hizo por los demás (ayudar, compartir, invitar a jugar a alguien que estaba solo) y pega su hortaliza en el afiche «El huerto de los valores».
+3. En ronda, cada uno cuenta algo bueno que hizo por los demás (ayudar, compartir, invitar a jugar a alguien que estaba solo) y pega su hortaliza en el afiche "El huerto de los valores".
 4. Cierren con la idea de que ahora hay que cuidar esos valores, regarlos, seguir haciendo cosas buenas; si no, el huerto se llena de yuyos.
 
 ### Actuamos
@@ -204,18 +204,18 @@ Las hortalizas del huerto de Lino compiten por ser la más grande. Los calabacin
 3. Armen los trajes y el decorado con la creatividad de todos. Sería ideal que las familias conozcan el cuento para ayudar a memorizar las frases, y que lo muestren a otros grupos.
 
 ### Recetas con valor
-1. Entregá a cada familia el cuaderno de actividad «Receta con valor» y explicales en pocos minutos cómo completarlo.
+1. Entregá a cada familia el cuaderno de actividad "Receta con valor" y explicales en pocos minutos cómo completarlo.
 2. En casa, preparan una receta con alguna de las hortalizas del cuento, anotan de dónde salieron los ingredientes (comprados en la verdulería o el supermercado, de la huerta de un familiar…) y qué tarea hizo cada uno. Comen juntos el plato y sacan una foto, o hacen un dibujo, para pegar en la ficha.
 3. Cuelguen las fichas en la sala y pónganlas en común: ¿qué plato cocinaron?, ¿qué hortalizas usaron?, ¿qué tareas hicieron?
 4. Reflexionen: en muchas partes del mundo hay chicos que no pueden tener una alimentación tan variada y pasan hambre. Es importante cuidar el planeta y la naturaleza, porque de ella salen todos los alimentos.
 
 ## Cierre
 - ¿Quién es importante en un huerto? ¿Y en nuestro grupo?
-- ¿Qué «semillas» (valores) tenemos y cómo las cuidamos?
+- ¿Qué "semillas" (valores) tenemos y cómo las cuidamos?
 
 ## Notas para el educador
 - Las actividades se pueden repartir en varias reuniones; no hace falta hacerlas todas.
-- En Argentina se puede reemplazar «calabacín» por zapallito, «guisante» por arveja, «champiñón» por hongo, «pimiento» por morrón.
+- En Argentina se puede reemplazar "calabacín" por zapallito, "guisante" por arveja, "champiñón" por hongo, "pimiento" por morrón.
 
 
 ## Texto original completo de la actividad
@@ -430,6 +430,6 @@ un regalo…)
 4. Foto o dibujo del plato y de los comensales en la mesa ¡Buen provecho!
 
 ---
-**Fuente:** *El secreto del huerto de Lino*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El secreto del huerto de Lino*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

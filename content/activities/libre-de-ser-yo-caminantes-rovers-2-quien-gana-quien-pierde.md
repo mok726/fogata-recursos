@@ -25,7 +25,7 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "Afiche con tres preguntas y dos columnas: «Medios» y «Gente»"
+  - "Afiche con tres preguntas y dos columnas: \"Medios\" y \"Gente\""
   - "Diez tarjetas con publicidades reales de tu país (ver la guía en la ficha)"
   - "Papel y lapiceras"
   - "Cronómetro"
@@ -70,7 +70,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -125,39 +125,39 @@ rama_rovers:
 # Libre de Ser Yo 2 (Caminantes y Rovers): ¿Quién Gana? ¿Quién Pierde?
 
 ## Resumen
-Tenemos que desafiar y rechazar los estándares de belleza en todas las formas de publicidad y medios (tele, cine, radio, diarios, juguetes, canciones y libros) que nos presionan para cambiar. Los medios nos prometen que vamos a «ganar» (ser más felices, exitosos o ricos) si alcanzamos esos estándares, pero ¿quién gana en realidad? En esta sesión, Caminantes y Rovers analizan publicidades para descubrirlo y arman una campaña para el cambio.
+Tenemos que desafiar y rechazar los estándares de belleza en todas las formas de publicidad y medios (tele, cine, radio, diarios, juguetes, canciones y libros) que nos presionan para cambiar. Los medios nos prometen que vamos a "ganar" (ser más felices, exitosos o ricos) si alcanzamos esos estándares, pero ¿quién gana en realidad? En esta sesión, Caminantes y Rovers analizan publicidades para descubrirlo y arman una campaña para el cambio.
 
 ## Objetivos
 - Descubrir quién gana de verdad en un mundo lleno de estándares de belleza.
-- Desafiar a esos «ganadores» con una campaña.
+- Desafiar a esos "ganadores" con una campaña.
 
 ## Preparación
 - Recordá que traigan el diario con el desafío para casa hecho.
-- Hacen falta **dos adultos**. En un afiche escribí arriba: 1) ¿Quién gana, los medios o la gente? 2) ¿Por qué es un problema? 3) ¿Qué trucos usan para difundir los estándares de belleza? Abajo, dos columnas: «Medios» y «Gente».
+- Hacen falta **dos adultos**. En un afiche escribí arriba: 1) ¿Quién gana, los medios o la gente? 2) ¿Por qué es un problema? 3) ¿Qué trucos usan para difundir los estándares de belleza? Abajo, dos columnas: "Medios" y "Gente".
 - Prepará diez tarjetas con publicidades de tu país parecidas a las de la guía (ver abajo). Guardalas apenas terminen.
 
 ## Desarrollo
 ### Calentamiento (10 min)
-1. **Promesa Libre de Ser Yo:** el grupo responde «¡Sí!», asiente o saluda con la mano cuando preguntás: «¿Están listos para participar en Libre de Ser Yo, dar su opinión para desafiar los estándares de belleza y ayudarnos a cuidar el espacio seguro?». Al decirla en voz alta se ayudan a sí mismos y a los demás.
-2. En grupos de seis a ocho, sentados en ronda con el diario, arman una **cadena de medios**: el primero dice dónde vio un estándar de belleza y una consecuencia («Vi un estándar de belleza en la tele que podría hacer que la gente haga dietas peligrosas»); el siguiente repite lo anterior y agrega el suyo («Ana vio uno en la tele que podría… Yo vi uno en el celular que podría presionar a alguien a hacerse una cirugía»), y así hasta que hablen todos. ¡Rápido y con energía!
+1. **Promesa Libre de Ser Yo:** el grupo responde "¡Sí!", asiente o saluda con la mano cuando preguntás: "¿Están listos para participar en Libre de Ser Yo, dar su opinión para desafiar los estándares de belleza y ayudarnos a cuidar el espacio seguro?". Al decirla en voz alta se ayudan a sí mismos y a los demás.
+2. En grupos de seis a ocho, sentados en ronda con el diario, arman una **cadena de medios**: el primero dice dónde vio un estándar de belleza y una consecuencia ("Vi un estándar de belleza en la tele que podría hacer que la gente haga dietas peligrosas"); el siguiente repite lo anterior y agrega el suyo ("Ana vio uno en la tele que podría… Yo vi uno en el celular que podría presionar a alguien a hacerse una cirugía"), y así hasta que hablen todos. ¡Rápido y con energía!
 3. Preguntá: ¿cuántos de esos estándares estaban dirigidos más a las mujeres que a los varones? ¿Por qué es un problema? *Las mujeres están bajo más presión y eso aumenta la desigualdad de género.*
 
 ### Actividad 1: ¿Quién gana? (20 min)
 1. Preguntá: ¿qué nos dicen los medios que nos va a pasar si logramos parecernos a los estándares de belleza? *Vamos a ser más felices, más exitosos, más ricos.* Sabemos que no es cierto: este juego va a mostrar quién gana de verdad.
 2. Grupos chicos, cada uno con una tarjeta. El resto queda al lado del afiche.
 3. En 10 minutos, cada grupo responde las tres preguntas para todas las tarjetas que pueda. Cuando termina una, alguien corre al afiche, hace una marca en la columna de quien gana, cambia la tarjeta y vuelve.
-4. Al final, en dos minutos, cada grupo completa la frase: «Tratar de alcanzar los estándares de belleza que vemos en los medios es dañino y no vale la pena porque…». *Las imágenes no son reales y llevan horas de retoque; no representan a la mayoría ni muestran diversidad; hacen falsas promesas de una vida más feliz o exitosa, cuando sólo quieren ganar plata.*
+4. Al final, en dos minutos, cada grupo completa la frase: "Tratar de alcanzar los estándares de belleza que vemos en los medios es dañino y no vale la pena porque…". *Las imágenes no son reales y llevan horas de retoque; no representan a la mayoría ni muestran diversidad; hacen falsas promesas de una vida más feliz o exitosa, cuando sólo quieren ganar plata.*
 5. Compartan las frases y, mirando el afiche, preguntá: ¿quién pierde con los estándares de belleza y cómo? *Todos perdemos: vos, yo, amigos y familia, el ambiente. Hasta los modelos y los famosos: ¡a todos nos hacen sentir que nunca alcanza!*
 
 **Guía de las publicidades** (en todas gana: **los medios**)
 1. Pastillas para adelgazar. *Problema:* es deshonesto, cambiar el aspecto no te hace mejor persona; lucra con la inseguridad y presiona a las mujeres a comprar. *Trucos:* lenguaje persuasivo, imagen muy retocada, promesas sin prueba.
-2. Publicidad masculina de músculos. *Problema:* dice que los varones tienen que seguir un estándar ultra «masculino» de músculos grandes para que los respeten y les parezcan atractivos. *Trucos:* imagen retocada durante horas; el modelo probablemente hizo dietas extremas y meses de gimnasio.
-3. Producto para bajar de peso con un cuerpo «aspiracional». *Problema:* difunde la gordofobia mostrando cuerpos ultra flacos como «superiores». *Trucos:* imagen retocada hasta un ideal imposible (que hace sentir insuficiente hasta a la modelo), hashtags que promueven estándares.
+2. Publicidad masculina de músculos. *Problema:* dice que los varones tienen que seguir un estándar ultra "masculino" de músculos grandes para que los respeten y les parezcan atractivos. *Trucos:* imagen retocada durante horas; el modelo probablemente hizo dietas extremas y meses de gimnasio.
+3. Producto para bajar de peso con un cuerpo "aspiracional". *Problema:* difunde la gordofobia mostrando cuerpos ultra flacos como "superiores". *Trucos:* imagen retocada hasta un ideal imposible (que hace sentir insuficiente hasta a la modelo), hashtags que promueven estándares.
 4. Depilación femenina. *Problema:* dice que las mujeres tienen que sacarse el vello para sentirse mejor y gustar (a los varones). *Trucos:* modelo sin vello y muy retocada.
-5. Publicidad de mujeres para «gustar». *Problema:* dice que las mujeres tienen que seguir los estándares para ser atractivas (para los varones), si no, no alcanza. *Trucos:* fotos muy retocadas con proporciones imposibles.
+5. Publicidad de mujeres para "gustar". *Problema:* dice que las mujeres tienen que seguir los estándares para ser atractivas (para los varones), si no, no alcanza. *Trucos:* fotos muy retocadas con proporciones imposibles.
 6. Producto contra la caída del pelo. *Problema:* dice que no hay que verse mayor, promueve el edadismo y gana plata diciendo que no sos suficiente. *Trucos:* foto retocada de un hombre con mucho pelo.
 7. Aclarado de piel. *Problema:* la piel se aclaró en la foto: promueve el colorismo. *Trucos:* se cambió la forma de la cara, los pómulos y los ojos.
-8. Moda para embarazadas. *Problema:* dice que incluso embarazadas las mujeres tienen que seguir los estándares, y que existe un «cuerpo perfecto» flaco y de piel clara: falso, imposible y poco sano. *Trucos:* sólo mujeres de piel clara, misma edad, talle y altura.
+8. Moda para embarazadas. *Problema:* dice que incluso embarazadas las mujeres tienen que seguir los estándares, y que existe un "cuerpo perfecto" flaco y de piel clara: falso, imposible y poco sano. *Trucos:* sólo mujeres de piel clara, misma edad, talle y altura.
 9. Estrellas de cine retocadas. *Problema:* si retocan hasta a los actores (que ya fueron elegidos por su aspecto), nos dicen que nadie alcanza. *Trucos:* modelos claros, bronceados, flacos, muy retocados y sin diversidad.
 10. Publicidad con una mujer rubia cuidando a un hombre. *Problema:* dice que las mujeres blancas, rubias y flacas son las más atractivas y que atraer a un hombre debería ser su meta; las chicas crecen creyendo que su valor está en su aspecto. *Trucos:* foto muy retocada; el hombre vestido para parecer poderoso.
 
@@ -168,7 +168,7 @@ Tenemos que desafiar y rechazar los estándares de belleza en todas las formas d
 4. En 10 minutos escriben un mensaje corto (50 palabras como máximo) que le hable directo al público, explique los trucos de los medios y el daño de los estándares, y ayude a detectarlos en el futuro. Formato libre: radio, tapa de diario, poema, noticiero, posteo, video.
 5. Júntense e ¡invitá a todos a compartir sus mensajes!
 
-*Ejemplo:* «¡ALTO, esa imagen no es real! Retocan las fotos para hacernos creer que tenemos que cambiar y que gastemos en sus productos. Cuando veamos una publicidad, pensemos: ¿qué nos quieren decir en realidad? ¡Y acordémonos de que SOMOS suficientes!».
+*Ejemplo:* "¡ALTO, esa imagen no es real! Retocan las fotos para hacernos creer que tenemos que cambiar y que gastemos en sus productos. Cuando veamos una publicidad, pensemos: ¿qué nos quieren decir en realidad? ¡Y acordémonos de que SOMOS suficientes!".
 
 ### Reflexión (15 min)
 1. Con el diario, cada uno piensa en silencio qué fue lo más importante que aprendió y lo anota.
@@ -178,12 +178,12 @@ Tenemos que desafiar y rechazar los estándares de belleza en todas las formas d
 **Desafío para casa: Querida amiga.** Escribir una carta o grabar un audio para alguien más chico que conozcan, explicándole por qué no vale la pena tratar de alcanzar los estándares de belleza y por qué hace daño.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
-- Un adulto queda junto al afiche para asegurarse de que todas las marcas vayan en la columna «Medios»; el otro recorre los grupos para que todos desafíen los estándares de belleza.
-- Remarcá que los «ganadores» son los medios, las empresas (marcas de belleza, jugueterías) y la industria de la comida.
-- Si alguien dice «pero las fotos retocadas quedan mejor», preguntá si es realista que la mayoría de la gente se vea así; es entendible porque nos muestran estas imágenes todo el tiempo, pero hay que desafiarlas.
+- Un adulto queda junto al afiche para asegurarse de que todas las marcas vayan en la columna "Medios"; el otro recorre los grupos para que todos desafíen los estándares de belleza.
+- Remarcá que los "ganadores" son los medios, las empresas (marcas de belleza, jugueterías) y la industria de la comida.
+- Si alguien dice "pero las fotos retocadas quedan mejor", preguntá si es realista que la mayoría de la gente se vea así; es entendible porque nos muestran estas imágenes todo el tiempo, pero hay que desafiarlas.
 - Si los grupos se traban con la campaña: ¿por qué es dañino este mensaje? ¿Qué impacto tiene en la persona y en el mundo? ¿Qué puede hacer la gente para resistir la presión?
 - Que el grupo entienda que, aunque los estándares son inaceptables, se pueden enfrentar trabajando juntos.
 - El original trae diez publicidades reales como imágenes; acá van descriptas para que las reemplaces por ejemplos actuales de tu país.
@@ -191,4 +191,4 @@ Tenemos que desafiar y rechazar los estándares de belleza en todas las formas d
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades mayores (15+ años), «Sesión 2: ¿Quién gana? / ¿Quién pierde?».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades mayores (15+ años), "Sesión 2: ¿Quién gana? / ¿Quién pierde?".

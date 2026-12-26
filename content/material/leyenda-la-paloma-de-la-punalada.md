@@ -6,7 +6,7 @@ origin: "Leyenda guaraní"
 region: "Litoral"
 age: "9 años en adelante"
 reading_time: "7 minutos"
-educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. El relato empieza con una reflexión del autor sobre el origen de los dioses; para el fogón podés arrancar en «Tupá, según la leyenda guaraní…». Sirve para hablar de aceptarse distinto.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
+educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. El relato empieza con una reflexión del autor sobre el origen de los dioses; para el fogón podés arrancar en \"Tupá, según la leyenda guaraní…\". Sirve para hablar de aceptarse distinto.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). </p>"
 source:
   author: "Ernesto Morales"
   title: "Leyendas guaraníes"

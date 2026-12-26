@@ -9,7 +9,7 @@ summary: "Decidir entre todos qué criterios bancarios entran en la casa de la b
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 42-43 y 69-72"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 42-43 y 69-72"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -63,7 +63,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -72,7 +72,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -166,7 +166,7 @@ El educador dibuja en el pizarrón una casa gigante, que representa la banca ét
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 42-43 y Anexo III, pp. 69-72):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 42-43 y Anexo III, pp. 69-72):**
 
 **Actividad 10. La casa de la banca ética**
 
@@ -186,7 +186,7 @@ Cuando todos los grupos han defendido sus posiciones, se votará entre todos/as 
 
 **Materiales necesarios:** tarjetas preparadas, celo, pizarra, tiza.
 
-**Anexo III. Tarjetas «La casa de la banca ética»**
+**Anexo III. Tarjetas "La casa de la banca ética"**
 
 1. *Cara A:* Tasas de interés moderadas para créditos y depósitos. *Cara B:* Los bancos cobran intereses sobre los préstamos/créditos que otorgan a sus clientes. Del mismo modo, los bancos suelen remunerar las cuentas de ahorro, ofreciéndoles determinado tipo de interés. En principio, los tipos de interés están asociados al nivel de riesgo asumido en las opciones de crédito y ahorro. Sin embargo, como los bancos tienen libertad para fijar los tipos de interés, pueden optar por añadir a la prima de riesgo un margen adicional que les permita generar mayores beneficios.
 2. *Cara A:* Transparencia. *Cara B:* Las cuentas son transparentes cuando el banco pone a disposición del público todo tipo de información sobre la actividad que realiza: desde las empresas / proyectos en que invierte, las comisiones y tipos de interés para cada producto, etc. Los clientes disponen de la información suficiente para valorar si las decisiones del banco concuerdan con sus criterios, y así decidir con plena conciencia si quieren invertir y ser clientes o no (sin desvelar datos confidenciales y protegidos).
@@ -199,4 +199,4 @@ Cuando todos los grupos han defendido sus posiciones, se votará entre todos/as 
 9. *Cara A:* Reparto de dividendos. *Cara B:* Cuando las entidades bancarias obtienen beneficio tienen la opción de reinvertirlo en su actividad o bien repartir parte o la totalidad de dichos beneficios entre sus accionistas a través de dividendos. De este modo se remunera a los accionistas por su inversión en el banco.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

@@ -181,7 +181,7 @@ Investigá métodos y tiempos de cocción para diferentes alimentos nutritivos y
 ## Cierre
 - ¿Qué métodos de cocción son más saludables?
 - ¿Cómo influye el tiempo de cocción en los nutrientes?
-- ¿Qué compromiso adquieres para cocinar de manera más saludable?
+- ¿Qué compromiso asumís para cocinar de manera más saludable?
 
 ---
 ## Texto original completo de la actividad

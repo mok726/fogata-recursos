@@ -181,7 +181,7 @@ Investigá la situación del hambre en tu país, identificá regiones con mayor 
 ## Cierre
 - ¿Cuáles son las regiones con mayor hambre en tu país?
 - ¿Qué factores causan esta situación?
-- ¿Qué compromiso adquieres para ayudar a cambiar esta realidad?
+- ¿Qué compromiso asumís para ayudar a cambiar esta realidad?
 
 ---
 ## Texto original completo de la actividad

@@ -9,9 +9,9 @@ summary: "Ayudar ante una descarga eléctrica sin electrocutarse."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Descargas eléctricas»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Descargas eléctricas\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -29,7 +29,7 @@ momento: "día o noche"
 materials:
   - "Un cable viejo cortado y sin enchufe (o una soga que lo represente)"
   - "Un palo de escoba de madera seco, una soga y una prenda seca"
-  - "Objetos «trampa»: una barra de metal, un trapo mojado"
+  - "Objetos \"trampa\": una barra de metal, un trapo mojado"
   - "Un maniquí de RCP o un almohadón"
   - "Tarjetas de escenas"
 tools: []
@@ -58,24 +58,24 @@ tags:
   - "seguridad-en-el-hogar"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Descargas_el%C3%A9ctricas"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Descargas eléctricas"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Descargas eléctricas"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Descargas eléctricas"
+  - title: "\"Donde no hay doctor (Serie)\": Descargas eléctricas"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Descargas_el%C3%A9ctricas"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -119,7 +119,7 @@ rama_rovers:
 Ante una descarga eléctrica, el impulso es agarrar a la persona y tirar. Es justo lo que no hay que hacer: la corriente pasa a quien la toca y en lugar de un herido hay dos.
 
 ## Resumen
-Se aprende el orden para ayudar sin arriesgarse: cortar la corriente, apartar el cable con algo seco que no sea de metal, llamar al 107 y empezar la RCP si la persona no respira. Se practica con escenas y con objetos «trampa» que hay que descartar.
+Se aprende el orden para ayudar sin arriesgarse: cortar la corriente, apartar el cable con algo seco que no sea de metal, llamar al 107 y empezar la RCP si la persona no respira. Se practica con escenas y con objetos "trampa" que hay que descartar.
 
 ## Objetivos
 - Saber que a una persona que recibe una descarga no se la toca.
@@ -136,8 +136,8 @@ Se aprende el orden para ayudar sin arriesgarse: cortar la corriente, apartar el
 2. **Cortar la corriente.** Desenchufar el aparato o **bajar la llave general**. Es lo más seguro.
 3. **Si no se puede cortar:** apartar el cable de la persona (o a la persona del cable) con algo **seco y que no sea de metal**: un palo de escoba de madera, una soga, una prenda seca. Nada mojado, nada de metal. Si la persona está en el agua, no te metas en el agua.
 4. **Llamar al 107.**
-5. **¿Respira?** Una descarga puede parar la respiración y el corazón. Si no respira, **RCP** (**[«Las Manos que Salvan»](/activities/las-manos-que-salvan/)**) y que alguien traiga un DEA. Puede llevar mucho tiempo: seguir.
-6. **Si respira:** buscar quemaduras (la corriente tiene un lugar de entrada y otro de salida) y enfriarlas (**[«Agua Fresca, Veinte Minutos»](/activities/agua-fresca-veinte-minutos/)**), y revisar si se golpeó al caer (**[«De la Cabeza a los Pies»](/activities/de-la-cabeza-a-los-pies/)**).
+5. **¿Respira?** Una descarga puede parar la respiración y el corazón. Si no respira, **RCP** (**["Las Manos que Salvan"](/activities/las-manos-que-salvan/)**) y que alguien traiga un DEA. Puede llevar mucho tiempo: seguir.
+6. **Si respira:** buscar quemaduras (la corriente tiene un lugar de entrada y otro de salida) y enfriarlas (**["Agua Fresca, Veinte Minutos"](/activities/agua-fresca-veinte-minutos/)**), y revisar si se golpeó al caer (**["De la Cabeza a los Pies"](/activities/de-la-cabeza-a-los-pies/)**).
 7. **Escenas.** Un velador roto en el local, una extensión pelada en el campamento, un chico que tocó un cable caído después de una tormenta. Cada equipo elige qué objeto usar (descartando los trampa) y hace la secuencia completa sobre el maniquí.
 
 ## Cierre
@@ -150,14 +150,14 @@ Se aprende el orden para ayudar sin arriesgarse: cortar la corriente, apartar el
 - Ante un **cable caído de la calle** o de alta tensión, no hay que acercarse: alejarse, alejar a los demás y llamar al 107 y a la empresa de electricidad.
 
 ## Notas para el educador
-- Basada en «Descargas eléctricas» de «Donde no hay doctor (Serie)» de Hesperian. El libro también menciona la respiración boca a boca; la ficha deriva a la RCP solo con las manos, que es lo que se enseña a quien no hizo un curso completo.
+- Basada en "Descargas eléctricas" de "Donde no hay doctor (Serie)" de Hesperian. El libro también menciona la respiración boca a boca; la ficha deriva a la RCP solo con las manos, que es lo que se enseña a quien no hizo un curso completo.
 - Según el libro, después de una descarga de alto voltaje o de un rayo, el daño interno puede ser mucho mayor de lo que se ve: siempre consultar, aunque la persona parezca bien.
-- Se puede combinar con **[«Cortes y Fugas»](/activities/cortes-y-fugas/)** sobre luz, gas y agua en casa.
+- Se puede combinar con **["Cortes y Fugas"](/activities/cortes-y-fugas/)** sobre luz, gas y agua en casa.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Descargas eléctricas**
 

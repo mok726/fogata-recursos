@@ -12,7 +12,7 @@ summary: "Comparar prestamistas y decidir dónde conviene pedir prestado, si hac
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #16: Where to Borrow?»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #16: Where to Borrow?\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,7 +32,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Afiches y marcadores (o pizarrón y tizas)"
-  - "Copias de «Mani y sus amigos quieren pedir prestado» y «¿Dónde pido prestado?» (abajo), una por pareja"
+  - "Copias de \"Mani y sus amigos quieren pedir prestado\" y \"¿Dónde pido prestado?\" (abajo), una por pareja"
   - "Un premio chico para el equipo ganador del cuestionario"
   - "Folletos o información de los prestamistas visitados, si se consiguieron"
 tools: []
@@ -149,56 +149,56 @@ Los participantes comparan distintos prestamistas y deciden dónde podrían pedi
 - Decidir y defender dónde preferirían pedir prestado.
 
 ## Preparación
-- Conviene haber hecho antes «El Presupuesto Personal en Cinco Pasos», «Ahorrar: Pagate a Vos Primero», «Préstamos con Cabeza: ¡No Es Mi Plata!» y «¡Conozcamos las Instituciones Financieras!». Repasá «Préstamos con Cabeza».
+- Conviene haber hecho antes "El Presupuesto Personal en Cinco Pasos", "Ahorrar: Pagate a Vos Primero", "Préstamos con Cabeza: ¡No Es Mi Plata!" y "¡Conozcamos las Instituciones Financieras!". Repasá "Préstamos con Cabeza".
 - Si se puede, juntá folletos o información de los prestamistas que visitaron.
-- Prepará los afiches **«Cuestionario»**, **«Definiciones»** y **«Cinco preguntas para decidir dónde pedir prestado»** (textos abajo) y copiá las hojas.
+- Prepará los afiches **"Cuestionario"**, **"Definiciones"** y **"Cinco preguntas para decidir dónde pedir prestado"** (textos abajo) y copiá las hojas.
 - Adaptá los montos del caso de Mani a la moneda y los precios actuales.
 
 ## Desarrollo
 **Motivación: lo que sabemos de préstamos (30 minutos)**
-1. Decí: «En "Préstamos con Cabeza" charlamos por qué se pide plata prestada y qué preguntarse antes. Hoy vamos a ver dónde conseguir un préstamo. Nos va a servir lo que averiguamos en las visitas a las instituciones financieras. Antes, repasemos lo que sabemos».
-2. En grupos de tres responden el afiche «Cuestionario». Gana un premio el grupo que acierte más. Tienen 15 minutos.
-   - *Respuestas esperadas:* 1 y 2, ver el afiche «Definiciones». 3, emergencias, invertir, pagar estudios, etc. 4, al menos dos de estas preguntas: ¿cuánto necesito pedir? (¡lo justo!); ¿cuánto voy a pagar? (¿lo mismo o más, por el interés?); si es más, ¿cuánto más?; ¿cuándo tengo que terminar de pagar?; ¿puedo pagar en cuotas chicas y regulares (por día, semana o mes)? ¿De cuánto?
+1. Decí: "En 'Préstamos con Cabeza' charlamos por qué se pide plata prestada y qué preguntarse antes. Hoy vamos a ver dónde conseguir un préstamo. Nos va a servir lo que averiguamos en las visitas a las instituciones financieras. Antes, repasemos lo que sabemos".
+2. En grupos de tres responden el afiche "Cuestionario". Gana un premio el grupo que acierte más. Tienen 15 minutos.
+   - *Respuestas esperadas:* 1 y 2, ver el afiche "Definiciones". 3, emergencias, invertir, pagar estudios, etc. 4, al menos dos de estas preguntas: ¿cuánto necesito pedir? (¡lo justo!); ¿cuánto voy a pagar? (¿lo mismo o más, por el interés?); si es más, ¿cuánto más?; ¿cuándo tengo que terminar de pagar?; ¿puedo pagar en cuotas chicas y regulares (por día, semana o mes)? ¿De cuánto?
 3. Cuando todos presentaron, felicitá a los ganadores.
 4. En grupos de cuatro, ordenan del 1 (el más usado) al 4 (el menos usado) adónde suelen ir los jóvenes como ellos a pedir plata: **un amigo o familiar; una institución financiera; un club o grupo de ahorro; en casa**.
 5. Cada grupo pega su trabajo en la pared.
-6. «Un préstamo no es tu plata. Es plata que pediste con la obligación de devolverla, y a veces devolvés más de lo que pediste. Por eso hay que hacerse las preguntas que vimos y comparar opciones antes de decidir dónde pedir. Veamos cómo».
+6. "Un préstamo no es tu plata. Es plata que pediste con la obligación de devolverla, y a veces devolvés más de lo que pediste. Por eso hay que hacerse las preguntas que vimos y comparar opciones antes de decidir dónde pedir. Veamos cómo".
 
 **Información (30 minutos)**
 
 *A. Repaso de los términos de un préstamo*
-- Repasá con el grupo los afiches «Cuestionario» y «Definiciones».
+- Repasá con el grupo los afiches "Cuestionario" y "Definiciones".
 
 *B. Decidir dónde pedir prestado*
-1. En grupos de tres: «Charlen y anoten qué cosas hay que tener en cuenta para elegir dónde pedir prestado». Escribí en el afiche: «Qué tener en cuenta para decidir dónde pedir prestado: 1)… 2)… 3)… 4)…».
+1. En grupos de tres: "Charlen y anoten qué cosas hay que tener en cuenta para elegir dónde pedir prestado". Escribí en el afiche: "Qué tener en cuenta para decidir dónde pedir prestado: 1)… 2)… 3)… 4)…".
 2. Recorré los grupos y después pedí que compartan.
    - *Notas:* pueden salir ideas como: ¿cuánto va a costar (tasa de interés)?, ¿cuándo tengo que devolverlo?, ¿puedo pagar todo junto o en cuotas?
-3. «Son buenas ideas: antes de pedir prestado, se hacen preguntas importantes. Para sumar, acá hay algunas preguntas para decidir dónde pedir». Mostrá el afiche y recorré cada punto:
+3. "Son buenas ideas: antes de pedir prestado, se hacen preguntas importantes. Para sumar, acá hay algunas preguntas para decidir dónde pedir". Mostrá el afiche y recorré cada punto:
    - **¿Me prestan el monto que necesito?** Algunas personas o instituciones limitan lo que te prestan según lo que creen que podés devolver o lo que tenés ahorrado con ellas.
    - **¿Qué tasa de interés tiene el préstamo? ¿Cuánto voy a devolver al final?** ¿Devuelvo lo mismo que pedí o más, por el interés que cobra la institución o el prestamista?
    - **¿Puedo pagar en cuotas chicas y regulares** (por día, semana o mes)? ¿De cuánto es cada cuota?
    - **¿Tengo que dar o mostrar algo de valor para conseguir el préstamo?** Algunos prestamistas piden que quien pide prestado presente algo de valor antes de recibir el préstamo. Se llama **garantía**: si el préstamo no se devuelve, el prestamista se queda con eso. Algunas instituciones piden tener ahorros con ellas, que es una forma de garantía: si no devolvés el préstamo, el banco se puede quedar con tus ahorros.
    - **¿Puedo contar con el apoyo del prestamista si lo necesito mientras uso el préstamo?** Algunas instituciones dan consejos y ayuda si usás el préstamo, por ejemplo, para empezar un pequeño emprendimiento. Las instituciones de microcrédito suelen hacerlo.
-4. «Estas preguntas se pueden poner en una tabla para comparar prestamistas antes de pedir». Mostrá la tabla de la hoja «¿Dónde pido prestado?».
+4. "Estas preguntas se pueden poner en una tabla para comparar prestamistas antes de pedir". Mostrá la tabla de la hoja "¿Dónde pido prestado?".
 
 **Práctica: decidir dónde pedir prestado (30 minutos)**
-1. Armá parejas y dale a cada una la hoja «Mani y sus amigos quieren pedir prestado».
-2. «Lean el caso y respondan las preguntas del final».
+1. Armá parejas y dale a cada una la hoja "Mani y sus amigos quieren pedir prestado".
+2. "Lean el caso y respondan las preguntas del final".
    - *Nota:* asegurate de que en cada pareja alguien lea con facilidad, o leé el caso en voz alta para todos y respondé dudas.
 3. Recorré mientras trabajan.
 4. Al terminar, cada pareja repasa una pregunta y da sus respuestas.
-   - *Respuestas esperadas:* a) las preguntas antes de pedir un préstamo (¿cuánto necesito?, ¿cuánto voy a pagar?, si es más, ¿cuánto más?, ¿cuándo termino de pagar?, ¿puedo pagar en cuotas regulares y de cuánto?); b) depende del lugar: personas, bancos, cooperativas, clubes de ahorro juvenil, etc.; c) las cinco preguntas de la hoja «¿Dónde pido prestado?».
-5. Preguntá: «¿Les sirvió este ejercicio?».
+   - *Respuestas esperadas:* a) las preguntas antes de pedir un préstamo (¿cuánto necesito?, ¿cuánto voy a pagar?, si es más, ¿cuánto más?, ¿cuándo termino de pagar?, ¿puedo pagar en cuotas regulares y de cuánto?); b) depende del lugar: personas, bancos, cooperativas, clubes de ahorro juvenil, etc.; c) las cinco preguntas de la hoja "¿Dónde pido prestado?".
+5. Preguntá: "¿Les sirvió este ejercicio?".
 
 **Aplicación: ¿adónde iría yo? (15 minutos)**
-1. «Pensando en su situación y sus metas financieras, y en lo que aprendieron de las instituciones financieras, si necesitaran pedir plata prestada acá, ¿a qué institución irían?».
-2. «Completen la hoja "¿Dónde pido prestado?" y tomen la mejor decisión». Recordales que es solo su mejor estimación.
+1. "Pensando en su situación y sus metas financieras, y en lo que aprendieron de las instituciones financieras, si necesitaran pedir plata prestada acá, ¿a qué institución irían?".
+2. "Completen la hoja '¿Dónde pido prestado?' y tomen la mejor decisión". Recordales que es solo su mejor estimación.
 3. Pedí a voluntarios que cuenten sus respuestas.
-4. Resumí: «Un préstamo no es tu plata. Es plata que pediste con la obligación de devolverla, y a veces devolvés más de lo que pediste. Por eso hay que hacerse las preguntas que vimos y después usar la tabla con los distintos prestamistas posibles».
+4. Resumí: "Un préstamo no es tu plata. Es plata que pediste con la obligación de devolverla, y a veces devolvés más de lo que pediste. Por eso hay que hacerse las preguntas que vimos y después usar la tabla con los distintos prestamistas posibles".
 
 ## Cierre
 - Cada uno escribe: al menos dos lugares o personas a los que alguien de acá puede ir a pedir plata prestada, y al menos tres preguntas que ayudan a decidir dónde pedir. Recorré para ver que todos respondan y dónde quedan dudas.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

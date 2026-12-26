@@ -185,7 +185,7 @@ Grabá un video para difundir un mensaje sobre la importancia de acabar con el h
 ## Cierre
 - ¿Qué mensaje quisiste transmitir?
 - ¿Cómo creés que tu video puede ayudar a crear conciencia?
-- ¿Qué compromiso adquieres para seguir difundiendo mensajes importantes?
+- ¿Qué compromiso asumís para seguir difundiendo mensajes importantes?
 
 ---
 ## Texto original completo de la actividad

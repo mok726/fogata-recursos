@@ -9,7 +9,7 @@ summary: "Una consulta juvenil para escuchar a los chicos y planificar con sus i
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #GirlsSpeakUp, Día Internacional de la Niña 2022: «Girls Speak Up: #ListenToGirls youth consultation (Parts 1–4)»"
+- "AMGS – #GirlsSpeakUp, Día Internacional de la Niña 2022: \"Girls Speak Up: #ListenToGirls youth consultation (Parts 1–4)\""
 original: false
 Origin: "AMGS - #GirlsSpeakUp (Día de la Niña 2022)"
 version: "DRAFT"
@@ -75,7 +75,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «Girls Speak Up – International Day of the Girl 2022» (textos de Jenifer King, Signe Obel y Erin Wicking). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"Girls Speak Up – International Day of the Girl 2022\" (textos de Jenifer King, Signe Obel y Erin Wicking). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -148,15 +148,15 @@ Una consulta juvenil es una actividad con sentido en la que los jóvenes compart
 ## Desarrollo
 **Parte 1: presentar la consulta (5 minutos)**
 
-*De 5 a 8 años:* «Hoy hacemos una actividad especial que también están haciendo otros scouts en todo el mundo. Nos van a contar qué piensan del escultismo, para que sea todo lo que ustedes quieren. Vamos a hablar de qué significa para ustedes y de qué habilidades, temas y problemas les gustaría explorar, que les sirvan cuando sean más grandes. Lo que nos cuenten hoy lo vamos a usar los dirigentes para planificar las actividades del año que viene.»
+*De 5 a 8 años:* "Hoy hacemos una actividad especial que también están haciendo otros scouts en todo el mundo. Nos van a contar qué piensan del escultismo, para que sea todo lo que ustedes quieren. Vamos a hablar de qué significa para ustedes y de qué habilidades, temas y problemas les gustaría explorar, que les sirvan cuando sean más grandes. Lo que nos cuenten hoy lo vamos a usar los dirigentes para planificar las actividades del año que viene."
 
-*De 8 a 13 años:* «Hoy vamos a participar de una consulta juvenil. Una consulta juvenil es una actividad en la que los jóvenes comparten lo que piensan y opinan, y eso se usa para planificar las actividades futuras. Vamos a hablar de qué significa el escultismo para ustedes y de qué habilidades, temas y problemas les gustaría explorar. Lo que nos digan se va a usar para planificar el año que viene.»
+*De 8 a 13 años:* "Hoy vamos a participar de una consulta juvenil. Una consulta juvenil es una actividad en la que los jóvenes comparten lo que piensan y opinan, y eso se usa para planificar las actividades futuras. Vamos a hablar de qué significa el escultismo para ustedes y de qué habilidades, temas y problemas les gustaría explorar. Lo que nos digan se va a usar para planificar el año que viene."
 
-*De 13 a 18 años:* lo mismo, y además: «Al final de la reunión vamos a hacer un compromiso: ustedes, de hacer del grupo un espacio seguro; nosotros, los dirigentes, de armar con ustedes al menos una actividad el año que viene a partir de las ideas que salgan de esta consulta.»
+*De 13 a 18 años:* lo mismo, y además: "Al final de la reunión vamos a hacer un compromiso: ustedes, de hacer del grupo un espacio seguro; nosotros, los dirigentes, de armar con ustedes al menos una actividad el año que viene a partir de las ideas que salgan de esta consulta."
 
 **Parte 2: listos, preparados… ¡seguros! (elegí una, 15 minutos)**
 
-*Historia con acciones (5 a 13 años).* «Vamos a escuchar una historia de una chica que quiere cambiar el mundo. Van a aparecer muchas emociones; después vamos a pensar en las nuestras.»
+*Historia con acciones (5 a 13 años).* "Vamos a escuchar una historia de una chica que quiere cambiar el mundo. Van a aparecer muchas emociones; después vamos a pensar en las nuestras."
 1. Entre todos, inventen una acción simple y graciosa para cada una de estas emociones: **amor, alegría, frustración, entusiasmo, orgullo, valentía.**
 2. Cada vez que en la historia se nombra una emoción, todos hacen su acción.
 3. Alguien lee la historia, más despacio en las palabras de emociones para dar tiempo a la acción. Si hay tiempo, pueden leerla varias veces, cada vez más rápido.
@@ -165,7 +165,7 @@ Una consulta juvenil es una actividad con sentido en la que los jóvenes compart
 
 Charla: ¿Sintieron alguna de estas emociones esta semana? ¿Cómo se sienten ahora? Todos sentimos distintas emociones en distintos momentos: es parte de ser humanos, y lo que sentimos siempre vale. ¿Qué los hace sentir seguros y valientes? Queremos que hoy este sea un espacio donde todos se sientan seguros y valientes para hablar.
 
-*Tres escenas (13 a 18 años).* «Hoy les pedimos que compartan sus sentimientos, experiencias y opiniones. Para que todos puedan aportar, todos tienen que sentirse seguros y valorados.»
+*Tres escenas (13 a 18 años).* "Hoy les pedimos que compartan sus sentimientos, experiencias y opiniones. Para que todos puedan aportar, todos tienen que sentirse seguros y valorados."
 1. Un grupo de 3 a 5 voluntarios improvisa una escena, sin planificar: están juntos en una fiesta y la historia la deciden ellos. Corten cuando la escena termine o a los cinco minutos.
 2. Otro grupo de voluntarios hace la misma escena, pero los personajes están incómodos y con miedo.
 3. Un tercer grupo hace la misma escena, pero esta vez los personajes se sienten seguros, confiados y valientes.
@@ -174,10 +174,10 @@ Charla: ¿Qué diferencias hubo entre las tres escenas? En la tercera, ¿cómo s
 
 **Parte 3: ¡a tomar la palabra! (una actividad por pregunta)**
 
-*Para entrar en clima (opcional):* parados en ronda, alguien mira a otra persona, hace como que le tira una pelota y dice una palabra, cualquiera. La otra «recibe» la pelota, repite la palabra y se la «tira» a una tercera diciendo una palabra nueva. ¡Lo más rápido posible!
+*Para entrar en clima (opcional):* parados en ronda, alguien mira a otra persona, hace como que le tira una pelota y dice una palabra, cualquiera. La otra "recibe" la pelota, repite la palabra y se la "tira" a una tercera diciendo una palabra nueva. ¡Lo más rápido posible!
 
 *Pregunta 1: ¿Qué significa el escultismo para vos?*
-- **Pasalo (5 a 13 años, 15 minutos).** «Cierren los ojos y piensen unos segundos cómo los hace sentir el escultismo y qué significa para ustedes.» Arrancá con la pregunta «¿Cómo te hace sentir el escultismo?». Alguien tiene el ovillo, dice su nombre y su respuesta en una palabra, se queda con la punta y le tira el ovillo a otra persona de la ronda, que dice su nombre y su respuesta. Cada uno sostiene su parte del hilo antes de pasar el resto: al final, la lana es una telaraña que une a todo el grupo. Anotá todas las respuestas. Jueguen una segunda vuelta con «¿Qué significa el escultismo para vos?» (acá las respuestas pueden ser más largas) y, si hay tiempo, una tercera con «¿Qué aprendiste en el escultismo?». Charla: ¿tuvieron sentimientos parecidos o distintos? Nuestro grupo es un espacio seguro para todos, donde todos podemos compartir lo que sentimos y pensamos.
+- **Pasalo (5 a 13 años, 15 minutos).** "Cierren los ojos y piensen unos segundos cómo los hace sentir el escultismo y qué significa para ustedes." Arrancá con la pregunta "¿Cómo te hace sentir el escultismo?". Alguien tiene el ovillo, dice su nombre y su respuesta en una palabra, se queda con la punta y le tira el ovillo a otra persona de la ronda, que dice su nombre y su respuesta. Cada uno sostiene su parte del hilo antes de pasar el resto: al final, la lana es una telaraña que une a todo el grupo. Anotá todas las respuestas. Jueguen una segunda vuelta con "¿Qué significa el escultismo para vos?" (acá las respuestas pueden ser más largas) y, si hay tiempo, una tercera con "¿Qué aprendiste en el escultismo?". Charla: ¿tuvieron sentimientos parecidos o distintos? Nuestro grupo es un espacio seguro para todos, donde todos podemos compartir lo que sentimos y pensamos.
 - **¡Para arriba! (13 a 18 años, 20 minutos).** En grupos chicos, piensen unos minutos tres preguntas: ¿cómo te hace sentir el escultismo?, ¿qué significa para vos?, ¿qué aprendiste? Cada grupo decide una manera creativa de transmitir sus respuestas: una canción, una publicidad, un poema, un rap, un video, un sketch. Tienen 10 minutos para crearla; después la presentan y la explican en un par de frases. Anotá las respuestas. Charla: ¿qué fue lo que más les gustó? Vamos a cuidar que nuestras actividades sigan teniendo sentido para ustedes.
 
 *Pregunta 2: ¿Qué querés vivir y aprender en el escultismo?*
@@ -186,10 +186,10 @@ Charla: ¿Qué diferencias hubo entre las tres escenas? En la tercera, ¿cómo s
 
 **Parte 4: ¡el compromiso! (10 minutos)**
 
-Los dirigentes se comprometen a usar lo que escucharon para planificar y hacer que el grupo esté más en manos de los chicos. Los protagonistas se comprometen a hacer del grupo un espacio seguro y valiente para compartir sentimientos, experiencias y opiniones. Los dirigentes dicen, por ejemplo: «Nos comprometemos a que, cuando planifiquemos, vamos a escucharlos para que las actividades sean siempre importantes para ustedes, entusiasmantes, accesibles y elegidas por ustedes. ¿Pueden comprometerse hoy a ayudar a que el grupo sea un espacio seguro y valiente, donde todos se sientan cómodos para dar sus ideas y opiniones?»
+Los dirigentes se comprometen a usar lo que escucharon para planificar y hacer que el grupo esté más en manos de los chicos. Los protagonistas se comprometen a hacer del grupo un espacio seguro y valiente para compartir sentimientos, experiencias y opiniones. Los dirigentes dicen, por ejemplo: "Nos comprometemos a que, cuando planifiquemos, vamos a escucharlos para que las actividades sean siempre importantes para ustedes, entusiasmantes, accesibles y elegidas por ustedes. ¿Pueden comprometerse hoy a ayudar a que el grupo sea un espacio seguro y valiente, donde todos se sientan cómodos para dar sus ideas y opiniones?"
 
-- *Cartel de los dirigentes:* «Como dirigentes de …………, nos comprometemos a escuchar a los chicos y a que el grupo esté en sus manos…».
-- *Cartel de los protagonistas:* «Me comprometo a que el grupo sea un espacio seguro y valiente y a ayudar a que el escultismo esté en manos de los chicos…».
+- *Cartel de los dirigentes:* "Como dirigentes de …………, nos comprometemos a escuchar a los chicos y a que el grupo esté en sus manos…".
+- *Cartel de los protagonistas:* "Me comprometo a que el grupo sea un espacio seguro y valiente y a ayudar a que el escultismo esté en manos de los chicos…".
 
 Pongan el nombre del grupo en el cartel de los dirigentes, piensen qué quiere hacer cada uno y digan el compromiso en voz alta (chicos y dirigentes). Quien quiera puede salir en una foto con su cartel.
 
@@ -197,8 +197,8 @@ Pongan el nombre del grupo en el cartel de los dirigentes, piensen qué quiere h
 Ahora que hicimos este compromiso juntos, el desafío es trabajar juntos para que algunas de las ideas que salieron se hagan realidad durante el año. ¿Cómo se sienten con eso? Vamos a reservar tiempo en las próximas reuniones para planificar juntos al menos una actividad a partir de una habilidad o un tema que salió hoy.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- **¿Por qué consultar?** Consultar a los jóvenes no es pedirles que aprueben un proyecto ya armado. Tienen intereses amplios y, como cualquier persona de la comunidad, opinan sobre todo lo que los afecta, no solo sobre «temas de jóvenes». Consultarlos ayuda a ofrecer actividades más adecuadas, entender miradas nuevas, decidir mejor y fortalecer los vínculos con la comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **¿Por qué consultar?** Consultar a los jóvenes no es pedirles que aprueben un proyecto ya armado. Tienen intereses amplios y, como cualquier persona de la comunidad, opinan sobre todo lo que los afecta, no solo sobre "temas de jóvenes". Consultarlos ayuda a ofrecer actividades más adecuadas, entender miradas nuevas, decidir mejor y fortalecer los vínculos con la comunidad.
 - En 2022 la AMGS además recogía las respuestas de todo el mundo en una encuesta, que ya cerró. Las respuestas que anotes sirven para tu planificación y la de tu Grupo.
 - **Fotos en redes:** pedí permiso a los chicos y a sus familias antes de publicar. Está bien que la cuenta sea privada, o mandar las fotos a tu organización para que las publique ella.
 - En el escultismo esto encaja con la Asamblea o el Consejo de la Unidad: es una buena manera de prepararlos.
@@ -206,4 +206,4 @@ Ahora que hicimos este compromiso juntos, el desafío es trabajar juntos para qu
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2022. *Girls Speak Up: An activity pack to #ListenToGirls (International Day of the Girl 2022)*: «Girls Speak Up: #ListenToGirls youth consultation (Parts 1–4)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2022. *Girls Speak Up: An activity pack to #ListenToGirls (International Day of the Girl 2022)*: "Girls Speak Up: #ListenToGirls youth consultation (Parts 1–4)". Traducción y adaptación: Fogata de Recursos.

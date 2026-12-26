@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -150,7 +150,7 @@ El 22 de mayo de 1810 los vecinos de Buenos Aires se reunieron en **cabildo abie
 ## Desarrollo
 
 ### Paso 1: Llega la noticia (10 minutos)
-1. Un «mensajero» entra corriendo con la noticia: en España cayó la Junta de Sevilla, el rey está preso. ¿Quién gobierna ahora?
+1. Un "mensajero" entra corriendo con la noticia: en España cayó la Junta de Sevilla, el rey está preso. ¿Quién gobierna ahora?
 
 ### Paso 2: El cabildo abierto (30 minutos)
 2. Cada uno recibe su personaje. El que preside (un dirigente o un rover, como alcalde del cabildo) da la palabra por turno.
@@ -170,7 +170,7 @@ El 22 de mayo de 1810 los vecinos de Buenos Aires se reunieron en **cabildo abie
 - ¿Quiénes no podían votar en 1810? ¿Quiénes votan hoy?
 
 ### Seguimiento
-- Usar el «cabildo» como forma de tomar decisiones importantes en el Grupo durante el año.
+- Usar el "cabildo" como forma de tomar decisiones importantes en el Grupo durante el año.
 
 ## Notas para el educador
 - **Historia:** mantené el relato simple y no idealizado: el cabildo era solo de vecinos varones con propiedad, y el proceso tuvo muchas posturas. Si tenés Caminantes, que investiguen y preparen las tarjetas.

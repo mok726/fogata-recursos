@@ -180,7 +180,7 @@ Evaluá las prácticas sostenibles en tu cocina y creá una lista de acciones pa
 ## Cierre
 - ¿Cuáles son las prácticas menos sostenibles que observaste?
 - ¿Cuáles son las mejores?
-- ¿Qué compromiso adquieres para mejorar la sostenibilidad en tu cocina?
+- ¿Qué compromiso asumís para mejorar la sostenibilidad en tu cocina?
 
 ---
 ## Texto original completo de la actividad

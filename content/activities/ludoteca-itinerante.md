@@ -3,14 +3,14 @@ title: "Ludoteca Itinerante"
 duration: "Hasta 3 meses"
 layout: "layouts/activity.njk"
 permalink: "/activities/ludoteca-itinerante/"
-description: "Los jóvenes arman una «biblioteca de juegos y juguetes» ambulante: juntan, arreglan o fabrican juegos, los clasifican, los trasladan y montan una feria lúdica en plazas, escuelas y hogares; pueden sumar danzas y cantos, un taller de creación de juegos, juegos tradicionales, cuentos y marionetas."
+description: "Los jóvenes arman una \"biblioteca de juegos y juguetes\" ambulante: juntan, arreglan o fabrican juegos, los clasifican, los trasladan y montan una feria lúdica en plazas, escuelas y hogares; pueden sumar danzas y cantos, un taller de creación de juegos, juegos tradicionales, cuentos y marionetas."
 summary: "Una biblioteca de juegos que viaja por el barrio y se arma como feria lúdica."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Ludoteca itinerante», área Proyectos, p. 43. Idea original: Valeria Negro (Argentina) y Héctor O. Carrer, Oficina Scout Interamericana"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Ludoteca itinerante\", área Proyectos, p. 43. Idea original: Valeria Negro (Argentina) y Héctor O. Carrer, Oficina Scout Interamericana"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "infancias"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -130,7 +130,7 @@ rama_rovers:
 # Ludoteca Itinerante
 
 ## Resumen
-Los equipos organizan y animan una «biblioteca» de juegos y juguetes que recorre distintos lugares del barrio como una feria lúdica. Para eso tienen que juntar, diseñar y fabricar juegos, encontrar cómo trasladarlos, montar la ludoteca y animarla.
+Los equipos organizan y animan una "biblioteca" de juegos y juguetes que recorre distintos lugares del barrio como una feria lúdica. Para eso tienen que juntar, diseñar y fabricar juegos, encontrar cómo trasladarlos, montar la ludoteca y animarla.
 
 ## Objetivos
 - Investigar, crear juegos, motivar y resolver problemas técnicos menores.
@@ -169,11 +169,11 @@ Evaluación del recorrido: lugares, participación, qué juegos funcionaron, qu�
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Ludoteca itinerante». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Ludoteca itinerante". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Ludoteca itinerante» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Ludoteca itinerante" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LUDOTECA ITINERANTE
 

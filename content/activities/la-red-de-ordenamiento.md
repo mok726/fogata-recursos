@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Sorting networks»"
+  - title: "CS Unplugged, \"Sorting networks\""
     url: "https://www.csunplugged.org/en/topics/sorting-networks/reinforcing-numeracy-through-a-sorting-network/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -177,7 +177,7 @@ Usen palabras y ordénenlas alfabéticamente, o tarjetas con fechas de la histor
 
 ## Notas para el educador
 - No hace falta saber nada de computación, ni para el dirigente ni para los chicos: la gracia es descubrir cómo piensa una computadora jugando.
-- Varias comparaciones ocurren al mismo tiempo en distintos círculos: eso es el «procesamiento en paralelo», que hace que las computadoras actuales sean tan rápidas.
+- Varias comparaciones ocurren al mismo tiempo en distintos círculos: eso es el "procesamiento en paralelo", que hace que las computadoras actuales sean tan rápidas.
 
 ---
-**Fuente:** adaptada de la lección «Sorting networks» de [CS Unplugged](https://www.csunplugged.org/en/topics/sorting-networks/reinforcing-numeracy-through-a-sorting-network/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Sorting networks" de [CS Unplugged](https://www.csunplugged.org/en/topics/sorting-networks/reinforcing-numeracy-through-a-sorting-network/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

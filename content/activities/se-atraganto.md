@@ -71,11 +71,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: La respiración. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": La respiración. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:La_respiraci%C3%B3n"
-  - title: "Idea de base: «Be an emergency aider: choking» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: choking\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-choking/"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -163,7 +163,7 @@ Un pedazo de comida que se va por mal camino puede ser una emergencia. En esta a
 5. Si la persona **pierde el conocimiento**, acostala, llamá al 107 si nadie lo hizo y empezá RCP quien sepa.
 6. Después de las compresiones abdominales, la persona tiene que ver a un médico aunque se sienta bien.
 
-> **Bebés (menores de 1 año):** la técnica es distinta y nunca se aprieta la panza; hay una orientación en **[«Atragantamiento en Bebés»](/activities/atragantamiento-en-bebes/)**.
+> **Bebés (menores de 1 año):** la técnica es distinta y nunca se aprieta la panza; hay una orientación en **["Atragantamiento en Bebés"](/activities/atragantamiento-en-bebes/)**.
 >
 > **Embarazadas o personas a las que no se puede rodear la cintura con los brazos (también en silla de ruedas):** las manos se ponen en la misma posición pero sobre el centro del pecho (esternón), y se hacen compresiones en el pecho en lugar de abdominales.
 

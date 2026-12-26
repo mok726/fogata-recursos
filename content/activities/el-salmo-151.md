@@ -8,9 +8,9 @@ summary: "Escribir el propio salmo, como los salmistas, a partir de algo que est
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «El Salmo 151», área Espiritualidad, p. 179. Idea original: Xavier Favre, Francia"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"El Salmo 151\", área Espiritualidad, p. 179. Idea original: Xavier Favre, Francia"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -52,7 +52,7 @@ tags:
   - "reflexion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -117,7 +117,7 @@ rama_rovers:
 # El Salmo 151
 
 ## Resumen
-En un lugar adecuado de la naturaleza, los jóvenes reflexionan, cada uno por su lado, sobre una situación de su vida y sobre la presencia de Dios en ella. Como resultado, cada uno escribe «el salmo 151», llamado así porque se prepara siguiendo el mismo proceso que los salmistas de la Biblia, que tiene 150 salmos.
+En un lugar adecuado de la naturaleza, los jóvenes reflexionan, cada uno por su lado, sobre una situación de su vida y sobre la presencia de Dios en ella. Como resultado, cada uno escribe "el salmo 151", llamado así porque se prepara siguiendo el mismo proceso que los salmistas de la Biblia, que tiene 150 salmos.
 
 ## Objetivos
 - Reflexionar sobre una situación personal.
@@ -128,9 +128,9 @@ En un lugar adecuado de la naturaleza, los jóvenes reflexionan, cada uno por su
 1. Motivá: en distintos momentos de la historia, los creyentes hablaron con Dios en un lenguaje simple y cotidiano sobre sus miedos y esperanzas. Los esclavos llevados de África a América del Norte compusieron los *spirituals*. El pueblo hebreo hablaba de Dios y con Dios con palabras de todos los días, y así nacieron los 150 salmos del Antiguo Testamento, que son como las canciones de la Biblia.
 2. Cada uno se aparta y piensa en una situación de su vida que sea un conflicto, una esperanza, un miedo, una alegría o una duda.
 3. Deja que surjan palabras simples que expresen lo que esa situación le provoca: alegría, esperanza, confusión, bronca.
-4. Con esas palabras escribe frases cortas. Por ejemplo, alguien que piensa en su soledad: «estoy solo y tengo miedo…» o «tengo miedo de esta soledad…».
-5. Se pregunta cómo está o estuvo Dios en esa situación: «quizás necesito la soledad para descubrirte…», «quizás estás en los demás y no supe reconocerte…».
-6. Cierra con un pedido, un agradecimiento o una alabanza. El ejemplo quedaría: «Señor, tengo miedo de esta soledad, pero quizás necesito de ella para descubrirte. Ayudame a encontrarte en mis compañeros».
+4. Con esas palabras escribe frases cortas. Por ejemplo, alguien que piensa en su soledad: "estoy solo y tengo miedo…" o "tengo miedo de esta soledad…".
+5. Se pregunta cómo está o estuvo Dios en esa situación: "quizás necesito la soledad para descubrirte…", "quizás estás en los demás y no supe reconocerte…".
+6. Cierra con un pedido, un agradecimiento o una alabanza. El ejemplo quedaría: "Señor, tengo miedo de esta soledad, pero quizás necesito de ella para descubrirte. Ayudame a encontrarte en mis compañeros".
 7. Al terminar, vuelven en silencio al lugar de reunión. Los dirigentes cuidan el clima de recogimiento.
 8. Quien quiera comparte su salmo con la Comunidad.
 
@@ -143,11 +143,11 @@ Terminen con una oración común, un canto religioso u otra expresión parecida.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «El Salmo 151». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "El Salmo 151". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El Salmo 151» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El Salmo 151" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL SALMO 151**
 

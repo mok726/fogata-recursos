@@ -82,7 +82,7 @@ license:
   name: "© Editorial CEPE – Sin autorización todavía"
   url: "https://www.editorialcepe.es/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el libro «Confiar en uno mismo: programa de autoestima», de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el libro \"Confiar en uno mismo: programa de autoestima\", de Isabel M. Haeussler y Neva Milicic (Editorial CEPE, Madrid, 1996). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Editorial CEPE y las autoras (Haeussler y Milicic): autorización pendiente de solicitar (borrador de mail preparado el 10/11/2026)."
   status: "permiso-pendiente"
@@ -93,7 +93,7 @@ attributions:
     role: "autoras de la actividad original"
     year: 1996
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"

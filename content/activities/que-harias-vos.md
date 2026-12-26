@@ -4,14 +4,14 @@ title: "¿Qué Harías Vos?"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/que-harias-vos/"
-description: "Cada seisena recibe una situación («¿Qué harías si encontraras una billetera con plata?») y la representa, para pensar entre todos cómo actuar bien."
+description: "Cada seisena recibe una situación (\"¿Qué harías si encontraras una billetera con plata?\") y la representa, para pensar entre todos cómo actuar bien."
 summary: "Actuar situaciones para pensar qué hacer."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -75,7 +75,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -130,7 +130,7 @@ rama_rovers:
 # ¿Qué Harías Vos?
 
 ## Resumen
-Cada seisena recibe una situación («¿Qué harías si encontraras una billetera con plata?») y la representa, para pensar entre todos cómo actuar bien.
+Cada seisena recibe una situación ("¿Qué harías si encontraras una billetera con plata?") y la representa, para pensar entre todos cómo actuar bien.
 
 ## Desarrollo
 Usemos las actuaciones para enseñar a comportarse bien.
@@ -143,7 +143,7 @@ Usemos las actuaciones para enseñar a comportarse bien.
 3. Elijan preguntas adecuadas a la edad de los lobatos.
 
 ### Variante: Actuación por Seisenas
-Cada seisena recibe una tarjeta con una emergencia, por ejemplo: «Después de la reunión de Manada volvés a tu casa y ves a un hombre que sale por la ventana de una casa con una valija. ¿Qué harías?».
+Cada seisena recibe una tarjeta con una emergencia, por ejemplo: "Después de la reunión de Manada volvés a tu casa y ves a un hombre que sale por la ventana de una casa con una valija. ¿Qué harías?".
 
 ## Cierre
 - ¿Había una sola respuesta correcta?
@@ -151,7 +151,7 @@ Cada seisena recibe una tarjeta con una emergencia, por ejemplo: «Después de l
 
 ## Notas para el educador
 - En las emergencias, la respuesta que hay que reforzar es avisar a un adulto de confianza o llamar a emergencias, nunca intervenir solos.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -164,6 +164,6 @@ Debemos usar las actuaciones para enseñar buena conducta. Por ejemplo: Entregue
 Se entrega a cada Seisena una tarjeta que tiene escrita condiciones relativas a una emergencia, por ejemplo: Después de la reunión de Manada Ud., va regresando a la casa cuando ve un hombre saliendo de una ventana de una casa con una maleta. ¿Qué haría Ud.?
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 32 y n.º 76.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 32 y n.º 76.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

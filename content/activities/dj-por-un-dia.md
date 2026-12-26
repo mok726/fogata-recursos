@@ -182,7 +182,7 @@ Preparate para ser DJ de una estación de radio por un día y promueve la lucha 
 ## Cierre
 - ¿Qué fue lo más desafiante de ser DJ?
 - ¿Cómo reaccionó la gente a tu mensaje?
-- ¿Qué compromiso adquieres para seguir usando los medios para crear conciencia?
+- ¿Qué compromiso asumís para seguir usando los medios para crear conciencia?
 
 ---
 ## Texto original completo de la actividad

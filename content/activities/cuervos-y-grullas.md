@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,18 +138,18 @@ rama_rovers:
 Un juego de reflejos y carrera entre dos equipos: hay que reaccionar rápido al nombre que dice el que dirige, para escapar o para perseguir.
 
 ## Desarrollo
-1. Se forman dos equipos en dos filas, mirándose de frente, a 1,5 m una de otra, en el medio del salón. Un equipo se llama «Cuervos» y el otro «Grullas». Cada equipo tiene su refugio en la pared o en la punta del salón que le queda a la espalda.
-2. El que dirige va a decir uno de los dos nombres, pero antes hace suspenso: hace una pausa larga, o hace sonar un «Rrrrrr…» que no da ninguna pista, y recién entonces dice de golpe «¡Cuervos!» o «¡Grullas!». Así nadie sabe hasta el último momento si le toca escapar o perseguir. (En el original, en inglés, los dos nombres empiezan igual, «Crows» y «Cranes», y el que dirige estira la R del principio para mantener la duda.)
+1. Se forman dos equipos en dos filas, mirándose de frente, a 1,5 m una de otra, en el medio del salón. Un equipo se llama "Cuervos" y el otro "Grullas". Cada equipo tiene su refugio en la pared o en la punta del salón que le queda a la espalda.
+2. El que dirige va a decir uno de los dos nombres, pero antes hace suspenso: hace una pausa larga, o hace sonar un "Rrrrrr…" que no da ninguna pista, y recién entonces dice de golpe "¡Cuervos!" o "¡Grullas!". Así nadie sabe hasta el último momento si le toca escapar o perseguir. (En el original, en inglés, los dos nombres empiezan igual, "Crows" y "Cranes", y el que dirige estira la R del principio para mantener la duda.)
 3. El equipo nombrado sale corriendo hacia su punta del salón, y el otro equipo sale a perseguirlo.
 4. El que es tocado antes de llegar a su punta queda atrapado por el equipo que lo tocó.
 5. Todos vuelven a formarse en las dos filas y el que dirige dice otro nombre.
 
 **Cómo se gana:** gana el equipo que primero atrapa a todos los del otro.
 
-**Cangrejos (variante del original):** el que dirige también puede decir «¡Cangrejos!». En ese caso nadie se puede mover: el que arranca a correr, aunque sea un paso, se considera atrapado por el otro equipo. Lo demás se juega igual.
+**Cangrejos (variante del original):** el que dirige también puede decir "¡Cangrejos!". En ese caso nadie se puede mover: el que arranca a correr, aunque sea un paso, se considera atrapado por el otro equipo. Lo demás se juega igual.
 
 ### Variante: Verdadero o falso
-Un equipo es «Verdadero» y el otro «Falso». El que dirige dice una frase («El hornero hace su nido de barro») y, según sea cierta o no, escapa uno u otro. Sirve para repasar cualquier tema.
+Un equipo es "Verdadero" y el otro "Falso". El que dirige dice una frase ("El hornero hace su nido de barro") y, según sea cierta o no, escapa uno u otro. Sirve para repasar cualquier tema.
 
 ## Cierre
 - ¿Qué fue más difícil: esperar el final de la palabra o correr?
@@ -169,7 +169,7 @@ Two teams facing each other 5 feet apart, one called “Crows,” the other “C
 Variation.-When leader calls “Crabs” none may move, any doing so are deemed caught by the other side. Otherwise as before.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, «Crows and Cranes». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 4, "Crows and Cranes". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

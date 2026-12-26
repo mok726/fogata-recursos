@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -94,16 +94,16 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en las «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en «Aprendiendo a ser II» (2011, CC BY-NC 3.0)."
+  note: "Basado en las \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en \"Aprendiendo a ser II\" (2011, CC BY-NC 3.0)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0. ASDE - Scouts de España: su traducción y edición (CC BY-NC 3.0)."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
-    role: "autora de las «Fiches Sensaction» en las que se basa la actividad (adaptada con permiso)"
+    role: "autora de las \"Fiches Sensaction\" en las que se basa la actividad (adaptada con permiso)"
     year: 2006
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -160,7 +160,7 @@ rama_rovers:
 # Hablemos de la Muerte
 
 ## Resumen
-Una actividad para hablar de la muerte, quitarle el tabú y ayudar a los chicos a enfrentar posibles momentos dolorosos. En la publicación se llama «La muerte en sí misma (I)».
+Una actividad para hablar de la muerte, quitarle el tabú y ayudar a los chicos a enfrentar posibles momentos dolorosos. En la publicación se llama "La muerte en sí misma (I)".
 
 ## Objetivos
 - Hablar de la muerte para quitarle el tabú.
@@ -176,22 +176,22 @@ Una actividad para hablar de la muerte, quitarle el tabú y ayudar a los chicos 
 ### Frases
 Son las que trae la publicación, tomadas de internet; sumen o saquen las que quieran. Algunas atribuciones no las pudimos verificar.
 
-- Un chico dijo, hablando del tiempo antes de nacer: «Cuando yo todavía estaba muerto».
-- «La muerte no es algo horrible, algo que hay que evitar o postergar, sino más bien una compañera de todos los días. De esta percepción nace una extraordinaria sensación de inmensidad» (Jiddu Krishnamurti).
-- «Vivimos de forma intermitente la muerte y la vida, como un contrato que no firmamos» (Abraham Chlonsky).
-- «Sabemos que vamos hacia la muerte y, ante este hecho inevitable, tenemos un solo instrumento: la risa» (Umberto Eco).
-- «El té de menta debe ser amargo como la vida, brillante como el amor y dulce como la muerte» (proverbio marroquí).
-- «Los muertos siempre tienen la última palabra» (Pierrette Fleutiaux).
-- «Para saber qué hay después de la muerte, basta con saber qué hay antes de la vida» (Theo Zachmann).
-- «La muerte no es la clave de nada. Las claves están en la vida» (Larry Baker).
-- «Si la muerte no es nada, morir es difícil» (Françoise Chandernagor).
-- «La muerte es el último matiz de la vida» (Buffon).
-- «No le tengo miedo a la muerte desde que me enteré de que no voy a ser el primero en pasar por ahí» (Michel Serrault).
-- «El hombre es un animal que a veces tiene la capacidad de pensar en la muerte» (Jules Renard).
-- «Y los muertos me decían: ¡apurate y viví!» (Jules Renard).
-- «Vivir es escaparse por un tiempo de la muerte» (Ruppert Barnes).
-- «Nuestro amor a la vida se parece a lo que sienten los muertos por la vida: saben que existe y qué es el amor, sin poder abrazar» (Pablo Melki).
-- «El agua es vida. Por eso brota de los ojos antes de morir» (Olivier Blanchette).
+- Un chico dijo, hablando del tiempo antes de nacer: "Cuando yo todavía estaba muerto".
+- "La muerte no es algo horrible, algo que hay que evitar o postergar, sino más bien una compañera de todos los días. De esta percepción nace una extraordinaria sensación de inmensidad" (Jiddu Krishnamurti).
+- "Vivimos de forma intermitente la muerte y la vida, como un contrato que no firmamos" (Abraham Chlonsky).
+- "Sabemos que vamos hacia la muerte y, ante este hecho inevitable, tenemos un solo instrumento: la risa" (Umberto Eco).
+- "El té de menta debe ser amargo como la vida, brillante como el amor y dulce como la muerte" (proverbio marroquí).
+- "Los muertos siempre tienen la última palabra" (Pierrette Fleutiaux).
+- "Para saber qué hay después de la muerte, basta con saber qué hay antes de la vida" (Theo Zachmann).
+- "La muerte no es la clave de nada. Las claves están en la vida" (Larry Baker).
+- "Si la muerte no es nada, morir es difícil" (Françoise Chandernagor).
+- "La muerte es el último matiz de la vida" (Buffon).
+- "No le tengo miedo a la muerte desde que me enteré de que no voy a ser el primero en pasar por ahí" (Michel Serrault).
+- "El hombre es un animal que a veces tiene la capacidad de pensar en la muerte" (Jules Renard).
+- "Y los muertos me decían: ¡apurate y viví!" (Jules Renard).
+- "Vivir es escaparse por un tiempo de la muerte" (Ruppert Barnes).
+- "Nuestro amor a la vida se parece a lo que sienten los muertos por la vida: saben que existe y qué es el amor, sin poder abrazar" (Pablo Melki).
+- "El agua es vida. Por eso brota de los ojos antes de morir" (Olivier Blanchette).
 
 > **Nota para el educador:** la publicación recomienda no hacer esta actividad si alguien de la unidad está pasando por una pérdida o una experiencia traumática. Avisen antes a las familias. Si durante la charla alguien se angustia, acompáñenlo aparte y, si hace falta, sigan el protocolo de cuidado de su organización. Respeten todas las creencias, también la de quienes no creen en nada después de la muerte.
 

@@ -8,9 +8,9 @@ summary: "Problemas científicos cotidianos para resolver y explicar en patrulla
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «La escuela de científicos del señor Baden-Powell», área Creatividad, p. 94. Idea original: Henry Sevilla, Equipo REME México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"La escuela de científicos del señor Baden-Powell\", área Creatividad, p. 94. Idea original: Henry Sevilla, Equipo REME México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -52,7 +52,7 @@ tags:
   - "curiosidad"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -127,7 +127,7 @@ Para unir el pensamiento científico con el proceso creativo, las patrullas reci
 3. **Ejemplos de problemas y soluciones del original:**
    - **¿Por qué al apretar un puñado de arena mojada no sale ni una gota, y al pisar la arena mojada se seca alrededor del pie?** Al apretarla, la arena se reacomoda y aumenta su volumen: se abren espacios nuevos que absorben agua. No la larga, al contrario: admite un poco más.
    - **Si dejamos abierta la heladera, ¿la habitación se enfría, se calienta o queda igual?** Se calienta. La heladera saca calor de adentro y lo larga a la habitación; con la puerta abierta, el calor vuelve a entrar y el motor tiene que trabajar más, y ese trabajo extra también termina como calor en el ambiente.
-   - **¿Por qué se oye el mar en una caracola?** El sonido no viene de adentro: la caracola, por su forma y su tamaño, refuerza algunos de los ruidos del ambiente y suena parecido al oleaje. Con un vaso en la oreja se oye otro «mar».
+   - **¿Por qué se oye el mar en una caracola?** El sonido no viene de adentro: la caracola, por su forma y su tamaño, refuerza algunos de los ruidos del ambiente y suena parecido al oleaje. Con un vaso en la oreja se oye otro "mar".
    - **¿Por qué el agua apaga el fuego?** Para evaporarse, el agua absorbe mucho calor del material que se quema; sin ese calor, la combustión no puede seguir. Además, el vapor desplaza el aire.
 4. Inventen otros problemas de la vida cotidiana o del campamento.
 
@@ -135,16 +135,16 @@ Para unir el pensamiento científico con el proceso creativo, las patrullas reci
 Repasen qué pasos usaron para resolver: observar, hacer una hipótesis, probar, explicar. Es el método científico sin decirlo.
 
 ## Notas para el educador
-- La explicación de la heladera del texto original dice que «teóricamente» quedaría igual; en la ficha se explica directamente que se calienta, que es lo que pasa.
+- La explicación de la heladera del texto original dice que "teóricamente" quedaría igual; en la ficha se explica directamente que se calienta, que es lo que pasa.
 - El agua no sirve para todo fuego: nunca en aceite ni en instalaciones eléctricas.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «La escuela de científicos del señor Baden-Powell». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "La escuela de científicos del señor Baden-Powell". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «La escuela de científicos del señor Baden-Powell» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "La escuela de científicos del señor Baden-Powell" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LA ESCUELA DE CIENTÍFICOS
 

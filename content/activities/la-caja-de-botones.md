@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La caja de botones» (en el material original)"
+  - "El cuento \"La caja de botones\" (en el material original)"
   - "Plantillas de botones"
   - "Fibras de seis colores (azul, negro, verde, rojo, amarillo y naranja)"
   - "Un abrigo dibujado en papel continuo y una tela para taparlo"
@@ -157,10 +157,10 @@ rama_rovers:
 # La Caja de Botones
 
 ## Resumen
-Los protagonistas colorean botones y, agrupados por color, son los botones de una caja en el cuento de Celia, la sastre, que elige botones de todos los colores y formas para su abrigo azul. Cada grupo actúa cuando le toca, y al final se mezclan y bailan. Después aprenden la canción «Los botones»: «no es importante estar más adelante, sólo importa el corazón».
+Los protagonistas colorean botones y, agrupados por color, son los botones de una caja en el cuento de Celia, la sastre, que elige botones de todos los colores y formas para su abrigo azul. Cada grupo actúa cuando le toca, y al final se mezclan y bailan. Después aprenden la canción "Los botones": "no es importante estar más adelante, sólo importa el corazón".
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«La Caja de Botones»](../../material/cuento-la-caja-de-botones/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["La Caja de Botones"](../../material/cuento-la-caja-de-botones/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Los botones
 1. Explicá que los personajes del cuento son botones y que van a conocerlos. Dale a cada protagonista una plantilla de botón (que se repartan parejo los cuatro modelos) y pocas fibras: solo seis colores (azul, negro, verde, rojo, amarillo y naranja).
@@ -173,8 +173,8 @@ Los protagonistas colorean botones y, agrupados por color, son los botones de un
 4. Conversen: ¿de qué color es el abrigo de Celia? ¿Por qué los botones azules se creen más importantes? ¿Por qué los de atrás y de repuesto creen que importan menos? ¿Qué les dice el botón pequeño? ¿Qué botones elige Celia? ¿Estaban separados por color? ¿Qué pasa en la caja al ver que son todos diferentes? ¿Son igual de importantes los elegidos que el resto?
 
 ### Cantamos
-1. Recordá el cuento y poné la canción «Los botones». Explicá que deben escuchar su mensaje con atención.
-2. Enseñales el estribillo y que comprendan su significado con lo que pasó en el cuento: «No es importante estar más adelante, todos tienen su misión, no es importante estar más adelante, sólo importa el corazón».
+1. Recordá el cuento y poné la canción "Los botones". Explicá que deben escuchar su mensaje con atención.
+2. Enseñales el estribillo y que comprendan su significado con lo que pasó en el cuento: "No es importante estar más adelante, todos tienen su misión, no es importante estar más adelante, sólo importa el corazón".
 3. Usá la canción como refuerzo durante el año, cada vez que haga falta recordar ese mensaje.
 
 ## Cierre
@@ -332,6 +332,6 @@ sólo importa el corazón.
 
 
 ---
-**Fuente:** *La caja de botones*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *La caja de botones*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -151,7 +151,7 @@ Una línea de postes (o árboles, o estacas) representa una línea de comunicaci
 1. Elegí un tramo con un poste o estaca por cada defensor. No uses postes de luz ni de teléfono reales: marcá tus propias estacas o usá árboles.
 
 ## Desarrollo
-Un juego de ataque y defensa a lo largo de un camino: los atacantes quieren «cortar» la línea de comunicaciones y los defensores tienen que impedirlo.
+Un juego de ataque y defensa a lo largo de un camino: los atacantes quieren "cortar" la línea de comunicaciones y los defensores tienen que impedirlo.
 
 1. La historia: un ejército invasor siempre trata de cortar las comunicaciones del país que invade, y los defensores mandan gente a cuidar los cables.
 2. Se elige un camino con postes de luz o de teléfono y con buen lugar para esconderse a los dos lados.
@@ -183,10 +183,10 @@ An invading army always tries to destroy all communication in the invaded countr
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 10: «Telegraph Cutting». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 10: "Telegraph Cutting". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). Los postes del telégrafo se cambiaron por postes de luz o de teléfono.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). Los postes del telégrafo se cambiaron por postes de luz o de teléfono.
 
 ---

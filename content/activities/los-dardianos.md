@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -164,12 +164,12 @@ Hacen falta al menos dos dirigentes, uno con cada grupo. Prepará el lugar: dos 
 4. Llegan los ingenieros, en medio de toda la confusión posible. Los dirigentes manejan el ritmo de los tambores, las siestas, los bailes y los gritos.
 5. A los 20 minutos se termina, haya puente o no, y empieza la charla.
 
-> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir «no» sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
+> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir "no" sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
 
-> **Adaptación:** en el original, la regla de la tijera podía ser «solo las mujeres». Acá usamos el pañuelo para que el juego no dependa del género.
+> **Adaptación:** en el original, la regla de la tijera podía ser "solo las mujeres". Acá usamos el pañuelo para que el juego no dependa del género.
 
 ## Preguntas para la charla
-- **A los ingenieros:** ¿qué se imaginaron cuando les dijeron que los dardianos no sabían construir puentes? ¿Pensaron en preguntarle al pueblo qué opinaba? ¿Creyeron que era un pueblo «atrasado»? ¿Por qué? ¿Cómo se sentían cuando todos gritaban? ¿Les dio bronca ver que los dardianos «perdían» el tiempo bailando y durmiendo?
+- **A los ingenieros:** ¿qué se imaginaron cuando les dijeron que los dardianos no sabían construir puentes? ¿Pensaron en preguntarle al pueblo qué opinaba? ¿Creyeron que era un pueblo "atrasado"? ¿Por qué? ¿Cómo se sentían cuando todos gritaban? ¿Les dio bronca ver que los dardianos "perdían" el tiempo bailando y durmiendo?
 - **A los dardianos:** ¿se sintieron respetados? ¿Los ingenieros fueron soberbios o colaboraron? ¿Qué hacían cuando había que adorar al gurú? ¿Les interesaba el puente? ¿Alguien les preguntó si lo necesitaban?
 
 ## Cierre

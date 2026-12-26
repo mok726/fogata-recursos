@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «Cooperación al cuadrado» (en el material original)"
+  - "El cuento \"Cooperación al cuadrado\" (en el material original)"
   - "Pizarra o afiche para anotar las propuestas"
 tools: []
 responsible:
@@ -153,7 +153,7 @@ rama_rovers:
 Cubi, un dado de parchís, se encuentra con una ficha de dominó gigante que no deja pasar. Los dados discuten qué hacer (usar la fuerza, pedir por favor, imponer las reglas) y no se ponen de acuerdo. Cuando ven cómo muchas gotas pequeñas forman una corriente, deciden actuar todos juntos y ordenados. El cuento se corta antes del final para que cada grupo proponga su solución.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«Cooperación al Cuadrado»](../../material/cuento-cooperacion-al-cuadrado/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["Cooperación al Cuadrado"](../../material/cuento-cooperacion-al-cuadrado/). El PDF de Manos Unidas trae además las ilustraciones.
 
 1. Dividí al grupo en varios equipos sentados en círculo. Leé el cuento en voz alta y pará cuando empieza a llover y los dados se dispersan.
 2. Conversen: ¿cómo es el comportamiento de la ficha del seis doble? Elegí con ellos una opción (egoísta, maleducada, caprichosa, irrespetuosa, dominante). ¿Cómo describe el cuento a los dados? ¿Es adecuado ser así? ¿Qué soluciones plantean los dados y son apropiadas?
@@ -274,6 +274,6 @@ Aquel día, los dados habían aprendido dos cosas muy importantes:
 Verdado les había enseñado que cuando te enfrentes a un problema,  
 debes cambiar tu punto de vista y observarlo desde otras perspectivas para encontrar una solución.
 ---
-**Fuente:** *Cooperación al cuadrado*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Cooperación al cuadrado*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

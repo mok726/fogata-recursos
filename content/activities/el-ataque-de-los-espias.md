@@ -10,9 +10,9 @@ author:
 - "Juego tradicional scout (autor desconocido)"
 source:
 - "Juego tradicional scout"
-- "«Juegos de Stalking» (fragmento de un manual scout en castellano, sin autor ni fecha, compartido por la Agrupación Nacional de Boy Scouts de Chile)"
+- "\"Juegos de Stalking\" (fragmento de un manual scout en castellano, sin autor ni fecha, compartido por la Agrupación Nacional de Boy Scouts de Chile)"
 original: false
-Origin: "Juego tradicional scout de acecho. Mecánica tomada de «Juegos de Stalking» (boyscouts.cl), con texto nuevo de Fogata de Recursos."
+Origin: "Juego tradicional scout de acecho. Mecánica tomada de \"Juegos de Stalking\" (boyscouts.cl), con texto nuevo de Fogata de Recursos."
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -59,7 +59,7 @@ tags:
 - "patrullas"
 link:
 - url: "https://boyscouts.cl/download/juegos-de-stalking/"
-  caption: "«Juegos de Stalking», 20 juegos de acecho (PDF, boyscouts.cl)"
+  caption: "\"Juegos de Stalking\", 20 juegos de acecho (PDF, boyscouts.cl)"
   icon: "pdf"
 files: []
 references:
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Juego tradicional scout de autor desconocido. La mecánica sale de «Juegos de Stalking», un fragmento escaneado de un manual sin autor ni fecha que comparte la Agrupación Nacional de Boy Scouts de Chile; ese texto no se reproduce (el sitio dice «todos los derechos reservados»), solo se enlaza. La redacción de esta ficha es de Fogata de Recursos."
+  note: "Juego tradicional scout de autor desconocido. La mecánica sale de \"Juegos de Stalking\", un fragmento escaneado de un manual sin autor ni fecha que comparte la Agrupación Nacional de Boy Scouts de Chile; ese texto no se reproduce (el sitio dice \"todos los derechos reservados\"), solo se enlaza. La redacción de esta ficha es de Fogata de Recursos."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Juego tradicional scout (autor desconocido)"
@@ -163,6 +163,6 @@ Cada equipo tiene un campo marcado con tres banderines o carteles, que pone el �
 - Otros juegos de espiar un puesto: [Centinela](/activities/centinela/) y [Asalto a las Banderas](/activities/asalto-a-las-banderas/).
 
 
-**Fuente:** juego tradicional scout, de autor desconocido. La mecánica está en «Juegos de Stalking», que comparte la Agrupación Nacional de Boy Scouts de Chile (enlace en los recursos de la ficha). Ese texto no se reproduce: esta ficha está escrita de nuevo.
+**Fuente:** juego tradicional scout, de autor desconocido. La mecánica está en "Juegos de Stalking", que comparte la Agrupación Nacional de Boy Scouts de Chile (enlace en los recursos de la ficha). Ese texto no se reproduce: esta ficha está escrita de nuevo.
 
 **Redacción y adaptación:** Fogata de Recursos (2026).

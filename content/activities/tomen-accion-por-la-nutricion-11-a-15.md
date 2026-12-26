@@ -4,7 +4,7 @@ duration: "1 h 20 min"
 duration_detail: "20 min de entrada, 45 min de plato principal y 15 min de reflexión; más una o dos semanas para hacer la acción."
 layout: "layouts/activity.njk"
 permalink: "/activities/tomen-accion-por-la-nutricion-11-a-15/"
-description: "Última etapa del parche Girl Powered Nutrition para 11 a 15 años: en la final del concurso, los cuatro amigos usan su número para pedir más hierro para las chicas; el grupo planifica con una «receta para la acción» cómo llevar un mensaje claro sobre alimentación a al menos dos personas."
+description: "Última etapa del parche Girl Powered Nutrition para 11 a 15 años: en la final del concurso, los cuatro amigos usan su número para pedir más hierro para las chicas; el grupo planifica con una \"receta para la acción\" cómo llevar un mensaje claro sobre alimentación a al menos dos personas."
 summary: "Planificar una acción de difusión o incidencia sobre alimentación."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -140,7 +140,7 @@ rama_rovers: []
 # Tomen Acción por la Nutrición (11 a 15 años)
 
 ## Resumen
-Sexta y última etapa (roja) del parche *Girl Powered Nutrition*. En la final del Concurso de Talentos, los cuatro amigos aprovechan que un millón de personas los mira para difundir un mensaje: «¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía!». Seis voluntarios leen el episodio 6 y después cada participante planifica con una **receta para la acción** cómo llevar un mensaje claro sobre alimentación a **al menos dos personas** (que no sean scouts ni guías).
+Sexta y última etapa (roja) del parche *Girl Powered Nutrition*. En la final del Concurso de Talentos, los cuatro amigos aprovechan que un millón de personas los mira para difundir un mensaje: "¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía!". Seis voluntarios leen el episodio 6 y después cada participante planifica con una **receta para la acción** cómo llevar un mensaje claro sobre alimentación a **al menos dos personas** (que no sean scouts ni guías).
 
 ## Objetivos
 Mensajes clave:
@@ -169,7 +169,7 @@ Un juego de movimiento corto.
 1. El grupo va a usar lo que aprendió para ayudar al menos a otras dos personas a mejorar su alimentación.
 2. Con los rastreadores en la mano, cada uno comparte lo más importante que aprendió.
 3. Presentá la receta para la acción (abajo):
-   - Primero, cada uno elige un problema de alimentación que quiera atacar, relacionado con lo que aprendió (por ejemplo, «las chicas no saben que necesitan hierro extra»). Usen los resultados de la encuesta, si la hicieron.
+   - Primero, cada uno elige un problema de alimentación que quiera atacar, relacionado con lo que aprendió (por ejemplo, "las chicas no saben que necesitan hierro extra"). Usen los resultados de la encuesta, si la hicieron.
    - Después, definen un mensaje positivo, claro y concreto que ayude a resolver ese problema (¡como los Bailarines Dinámicos!).
    - Den 10 segundos para encontrar todas las tarjetas de acción de la palta y sumen esas ideas a la lista de la entrada.
    - Cada uno elige una acción simple para llevar su mensaje a por lo menos dos personas que no sean scouts ni guías (por ejemplo, reunirse con la directora de la escuela para pedirle una charla sobre alimentación).
@@ -186,11 +186,11 @@ Un juego de movimiento corto.
 - Los recursos o la ayuda que necesito son…
 - Mi reflexión (para completar después de la acción).
 
-*Ejemplo:* Problema: «En mi barrio la gente no come suficientes frutas y verduras». Mensaje: «Comé sano para vivir sano: ¡comé un plato arcoíris!» o «Comé cinco frutas y verduras por día». Acción: «Hacer un recetario sano para mi familia y mis vecinos» o «Hacer una presentación sobre alimentación en el próximo acto de la escuela». Fecha: «Apenas empiecen las clases». Ayuda: «Libros sobre alimentos nutritivos, lapiceras y papel» o «Un buen grupo de amigos, carteles, diapositivas y un proyector». Reflexión: «Me puso contento que todos aprendieran a cocinar comida rica y sana» o «Mis compañeros cambiaron su forma de ver la comida y empezaron a comer más sano».
+*Ejemplo:* Problema: "En mi barrio la gente no come suficientes frutas y verduras". Mensaje: "Comé sano para vivir sano: ¡comé un plato arcoíris!" o "Comé cinco frutas y verduras por día". Acción: "Hacer un recetario sano para mi familia y mis vecinos" o "Hacer una presentación sobre alimentación en el próximo acto de la escuela". Fecha: "Apenas empiecen las clases". Ayuda: "Libros sobre alimentos nutritivos, lapiceras y papel" o "Un buen grupo de amigos, carteles, diapositivas y un proyector". Reflexión: "Me puso contento que todos aprendieran a cocinar comida rica y sana" o "Mis compañeros cambiaron su forma de ver la comida y empezaron a comer más sano".
 
-**Modelo de carta a autoridades.** Ayudá al grupo a averiguar quién está a cargo de la salud o de la alimentación (ministerio nacional o provincial, secretaría municipal) y cómo contactarlo. El grupo edita la carta con pedidos claros sobre la alimentación de las adolescentes y la manda por correo o por mail (con un asunto que llame la atención, por ejemplo: «Pedimos una buena alimentación para las chicas»).
+**Modelo de carta a autoridades.** Ayudá al grupo a averiguar quién está a cargo de la salud o de la alimentación (ministerio nacional o provincial, secretaría municipal) y cómo contactarlo. El grupo edita la carta con pedidos claros sobre la alimentación de las adolescentes y la manda por correo o por mail (con un asunto que llame la atención, por ejemplo: "Pedimos una buena alimentación para las chicas").
 
-> [Nombre y cargo] — Estimado/a [nombre]: Le escribo para pedirle que garantice que todas las personas de nuestro país tengan acceso a una buena alimentación, en particular las adolescentes. La adolescencia es una «ventana de oportunidad» clave, y una buena alimentación es vital para que los jóvenes alcancen todo su potencial. Una alimentación insuficiente o poco sana afecta nuestro sistema inmunológico: el cuerpo queda más expuesto a las enfermedades y le cuesta más recuperarse. En nuestro país, los adolescentes enfrentamos problemas de alimentación que afectan nuestro bienestar físico y mental. Los más importantes en mi comunidad son: [ejemplos reales: muchas chicas tienen o corren riesgo de tener anemia; no aprendemos lo suficiente sobre alimentación en la escuela; la escuela no ofrece opciones nutritivas; los kioscos de la puerta promocionan comida poco sana; la malnutrición, por ejemplo la obesidad, es muy alta]. Le pedimos que tome medidas para que todos tengan acceso suficiente a alimentos nutritivos. Proponemos [sus ideas: comedores escolares con comida sana, educación alimentaria, campañas]. Como [cargo], es su deber defender nuestros derechos humanos y trabajar por el ODS 2 (Hambre Cero) y el ODS 5 (Igualdad de Género). Necesitamos que la alimentación de los adolescentes sea una prioridad para que nuestra generación pueda estar sana, ser feliz y salir adelante. Atentamente, [nombre completo].
+> [Nombre y cargo]. Estimado/a [nombre]: Le escribo para pedirle que garantice que todas las personas de nuestro país tengan acceso a una buena alimentación, en particular las adolescentes. La adolescencia es una "ventana de oportunidad" clave, y una buena alimentación es vital para que los jóvenes alcancen todo su potencial. Una alimentación insuficiente o poco sana afecta nuestro sistema inmunológico: el cuerpo queda más expuesto a las enfermedades y le cuesta más recuperarse. En nuestro país, los adolescentes enfrentamos problemas de alimentación que afectan nuestro bienestar físico y mental. Los más importantes en mi comunidad son: [ejemplos reales: muchas chicas tienen o corren riesgo de tener anemia; no aprendemos lo suficiente sobre alimentación en la escuela; la escuela no ofrece opciones nutritivas; los kioscos de la puerta promocionan comida poco sana; la malnutrición, por ejemplo la obesidad, es muy alta]. Le pedimos que tome medidas para que todos tengan acceso suficiente a alimentos nutritivos. Proponemos [sus ideas: comedores escolares con comida sana, educación alimentaria, campañas]. Como [cargo], es su deber defender nuestros derechos humanos y trabajar por el ODS 2 (Hambre Cero) y el ODS 5 (Igualdad de Género). Necesitamos que la alimentación de los adolescentes sea una prioridad para que nuestra generación pueda estar sana, ser feliz y salir adelante. Atentamente, [nombre completo].
 
 ### Recurso: Guion del Concurso de Talentos, episodio 6
 *Escenario: la sala de ensayo y después la final. Seis personajes: los cuatro adolescentes, el nutricionista y el presentador. Todos están festejando.*
@@ -215,7 +215,7 @@ Un juego de movimiento corto.
 
 **RIO:** ¡Hola, soy Rio! Espero que no te moleste que te llame. Tenemos una pregunta. Llegamos a la final y queremos difundir un mensaje sano con nuestro baile. ¿Qué te parece si hablamos de que las adolescentes necesitan más hierro para crecer y desarrollarse?
 
-**NUTRICIONISTA:** ¡Felicitaciones por llegar a la final! Difundir un mensaje sobre el hierro es una gran idea. Por mi trabajo sé que la anemia es alta en su comunidad, así que las chicas de verdad necesitan escucharlo. El mensaje podría ser: «¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía!».
+**NUTRICIONISTA:** ¡Felicitaciones por llegar a la final! Difundir un mensaje sobre el hierro es una gran idea. Por mi trabajo sé que la anemia es alta en su comunidad, así que las chicas de verdad necesitan escucharlo. El mensaje podría ser: "¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía!".
 
 *Rio le agradece la ayuda y corta.*
 
@@ -231,11 +231,11 @@ Un juego de movimiento corto.
 
 **ROJO:** ¡Qué buenas ideas! Elijamos una cosa simple que creamos que va a transmitir bien el mensaje. ¿Y si hacemos las remeras?
 
-**ZAROOK:** Cada uno podría tener una remera con una letra de la palabra «HIERRO». ¿Al empezar el número nos damos vuelta y formamos la palabra?
+**ZAROOK:** Cada uno podría tener una remera con una letra de la palabra "HIERRO". ¿Al empezar el número nos damos vuelta y formamos la palabra?
 
 *¡Todos están de acuerdo!*
 
-**RIO:** Tendríamos que decir: «¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía! Chicas, ¿sabían que necesitan hierro extra? Lo pueden conseguir de alimentos ricos en hierro, como las verduras de hoja verde oscuro, y de suplementos. ¡Tienen el poder de tomar decisiones sanas!».
+**RIO:** Tendríamos que decir: "¡Chicas: coman más alimentos ricos en hierro para tener más fuerza y energía! Chicas, ¿sabían que necesitan hierro extra? Lo pueden conseguir de alimentos ricos en hierro, como las verduras de hoja verde oscuro, y de suplementos. ¡Tienen el poder de tomar decisiones sanas!".
 
 *El grupo choca los cinco. Cambio de escena: la final. El grupo terminó su número. El presentador está en el escenario; el grupo, al costado.*
 
@@ -265,7 +265,7 @@ Un juego de movimiento corto.
 
 ¡Felicitá a todos por completar la etapa roja! Cuando hayan hecho su acción, reciben el parche.
 
-**Para terminar el parche: ¡celebren!** Elijan una fecha (después de las acciones), pidan los parches a la AMGS o a su organización, inviten a familias y vecinos, preparen una canción o un baile y elijan un tema: festival de comida sana con ingredientes locales y baratos, fiesta de disfraces de alimentos sanos, demostraciones de cocina con sobras contra el desperdicio o concurso de recetas de «plato arcoíris». Si hicieron la encuesta del parche al principio, repítanla.
+**Para terminar el parche: ¡celebren!** Elijan una fecha (después de las acciones), pidan los parches a la AMGS o a su organización, inviten a familias y vecinos, preparen una canción o un baile y elijan un tema: festival de comida sana con ingredientes locales y baratos, fiesta de disfraces de alimentos sanos, demostraciones de cocina con sobras contra el desperdicio o concurso de recetas de "plato arcoíris". Si hicieron la encuesta del parche al principio, repítanla.
 
 ## Seguridad
 - Las acciones en la comunidad se hacen con adultos y con permiso de quien corresponda (escuela, municipio). Las cartas y mensajes a autoridades se revisan con un dirigente antes de mandarlos.
@@ -274,20 +274,20 @@ Un juego de movimiento corto.
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **Sobre los suplementos de hierro:** el original menciona los «suplementos semanales de hierro y ácido fólico» que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: «si tu médico o el centro de salud te los indican, tomalos». La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
-- No hagas «diagnósticos»: el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
+- **Sobre los suplementos de hierro:** el original menciona los "suplementos semanales de hierro y ácido fólico" que en algunos países reparten escuelas y centros de salud. En la Argentina no hay un programa escolar de ese tipo para adolescentes: **cualquier suplemento se toma solo con indicación de un médico o de un centro de salud**. Dejá ese mensaje así: "si tu médico o el centro de salud te los indican, tomalos". La fuente principal de hierro es la comida: carnes rojas, hígado, pollo, legumbres (lentejas, porotos, garbanzos) y verduras de hoja verde oscuro (acelga, espinaca).
+- No hagas "diagnósticos": el cansancio tiene muchas causas. Si alguien se reconoce en los síntomas de la anemia, sugerile que lo consulte con su familia y con un médico.
 - **Si no se pueden reunir:** que lean el episodio 6 y planeen una acción para dos personas completando la receta para la acción.
 - **Si tienen tecnología:** compartan las ideas de acción del grupo de forma segura en redes, con #girlpowerednutrition #wagggs.
-- En la Argentina, el mensaje de los Bailarines Dinámicos funciona igual cambiando «suplementos» por «consultá en el centro de salud»; es un buen ejercicio para el grupo adaptar el mensaje a su realidad.
+- En la Argentina, el mensaje de los Bailarines Dinámicos funciona igual cambiando "suplementos" por "consultá en el centro de salud"; es un buen ejercicio para el grupo adaptar el mensaje a su realidad.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad «Actividades rojas: Tomen acción».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los del Medio (11 a 15 años)*. Actividad "Actividades rojas: Tomen acción".

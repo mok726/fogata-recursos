@@ -9,7 +9,7 @@ summary: "Repartir sillas como se reparte la riqueza del mundo y sentir lo que p
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 20-21"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 20-21"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -27,7 +27,7 @@ age_group:
 momento: "día o noche"
 materials:
 - "Sillas según la cantidad de jugadores (ver la tabla)"
-- "Carteles «Países enriquecidos» y «Países empobrecidos» (opcional)"
+- "Carteles \"Países enriquecidos\" y \"Países empobrecidos\" (opcional)"
 tools: []
 responsible:
 - "Dirigente o docente"
@@ -61,7 +61,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -70,7 +70,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -122,10 +122,10 @@ rama_rovers:
 # Las Sillas de la Desigualdad
 
 ## Resumen
-El grupo se divide en «países enriquecidos» y «países empobrecidos», con la misma cantidad de personas pero con sillas muy mal repartidas. Todos tienen que ocupar todas las sillas de su grupo en todo momento. Mientras tanto, el educador va pasando sillas de un lado al otro por la deuda externa, la migración o la extracción de recursos naturales. Nadie queda eliminado: el que tiene pocas sillas se tiene que arreglar.
+El grupo se divide en "países enriquecidos" y "países empobrecidos", con la misma cantidad de personas pero con sillas muy mal repartidas. Todos tienen que ocupar todas las sillas de su grupo en todo momento. Mientras tanto, el educador va pasando sillas de un lado al otro por la deuda externa, la migración o la extracción de recursos naturales. Nadie queda eliminado: el que tiene pocas sillas se tiene que arreglar.
 
 ## Objetivos
-- Profundizar en el reparto desigual de la riqueza en el mundo: «el 80 % de la riqueza del planeta está en manos del 20 % de la población».
+- Profundizar en el reparto desigual de la riqueza en el mundo: "el 80 % de la riqueza del planeta está en manos del 20 % de la población".
 - Ver que en el mundo hay recursos suficientes para todos, pero están mal distribuidos.
 
 ## Preparación
@@ -162,7 +162,7 @@ Si los empobrecidos se suben de a varios a una silla, que sea una silla firme y 
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 20-21):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 20-21):**
 
 **Actividad 2. Las sillas de la desigualdad**
 
@@ -192,4 +192,4 @@ La dinámica finalizará con un debate sobre las siguientes cuestiones [15 min.]
 - ¿Se les ocurren posibles alternativas para cambiar la situación de desigualdad existente?
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

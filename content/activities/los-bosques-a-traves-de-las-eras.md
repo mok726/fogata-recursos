@@ -176,7 +176,7 @@ Investigá plantas forestales de un período histórico (Jurásico, Cretáceo, e
 ## Cierre
 - ¿Qué diferencias encontraste entre plantas antiguas y modernas?
 - ¿Cómo han cambiado los bosques a través del tiempo?
-- ¿Qué compromiso adquieres para aprender más sobre la historia de los bosques?
+- ¿Qué compromiso asumís para aprender más sobre la historia de los bosques?
 
 ---
 ## Texto original completo de la actividad

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -89,7 +89,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011, CC BY-NC 3.0), que la atribuye al Departamento de Orientación de Andújar. Orientación Andújar publica su material bajo Creative Commons BY-NC-SA 3.0 (https://www.orientacionandujar.es/aviso-legal/). La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0, versión posterior de la misma licencia."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011, CC BY-NC 3.0), que la atribuye al Departamento de Orientación de Andújar. Orientación Andújar publica su material bajo Creative Commons BY-NC-SA 3.0 (https://www.orientacionandujar.es/aviso-legal/). La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0, versión posterior de la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -98,7 +98,7 @@ attributions:
     role: "autor de la actividad original"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"

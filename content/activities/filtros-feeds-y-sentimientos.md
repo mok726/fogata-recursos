@@ -3,7 +3,7 @@ title: "Filtros, Feeds y Sentimientos"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/filtros-feeds-y-sentimientos/"
-description: "Una «brújula» N.E.O.S. en el salón (Notar, Emoción, Ojo crítico, Sí mismo): cada uno se para más cerca o más lejos de cada punto según su respuesta, para pensar cómo los filtros y las redes influyen en la imagen que tenemos de nosotros, y termina con un compromiso de autocuidado."
+description: "Una \"brújula\" N.E.O.S. en el salón (Notar, Emoción, Ojo crítico, Sí mismo): cada uno se para más cerca o más lejos de cada punto según su respuesta, para pensar cómo los filtros y las redes influyen en la imagen que tenemos de nosotros, y termina con un compromiso de autocuidado."
 summary: "Moverse por una brújula de preguntas sobre filtros, redes y autoimagen."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -60,7 +60,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -76,7 +76,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -126,7 +126,7 @@ rama_rovers:
 # Filtros, Feeds y Sentimientos
 
 ## Resumen
-Los filtros de belleza usan IA para reconocer y cambiar rasgos de la cara, y los algoritmos deciden qué vemos una y otra vez en las redes. Con el tiempo, eso moldea lo que nos parece «normal» o lindo. En esta actividad el salón se convierte en una brújula: en vez de escribir, cada uno se mueve para responder, charla en parejas y al final elige un gesto concreto para cuidarse.
+Los filtros de belleza usan IA para reconocer y cambiar rasgos de la cara, y los algoritmos deciden qué vemos una y otra vez en las redes. Con el tiempo, eso moldea lo que nos parece "normal" o lindo. En esta actividad el salón se convierte en una brújula: en vez de escribir, cada uno se mueve para responder, charla en parejas y al final elige un gesto concreto para cuidarse.
 
 ## Objetivos
 - Reflexionar sobre cómo los filtros y el contenido en línea influyen en la imagen que tenemos de nosotros mismos.
@@ -134,21 +134,21 @@ Los filtros de belleza usan IA para reconocer y cambiar rasgos de la cara, y los
 
 ## Preparación
 - Pegá las cuatro letras en las esquinas o repartidas por el espacio: **N** (Notar), **E** (Emoción), **O** (Ojo crítico), **S** (Sí mismo).
-- Tendé una soga, cordón o cinta desde el centro del salón hasta cada letra: cada una es una pequeña escala. Pegado al cartel es «sí, seguido»; a mitad de camino, «a veces»; cerca del centro, «casi nunca» o «nunca».
+- Tendé una soga, cordón o cinta desde el centro del salón hasta cada letra: cada una es una pequeña escala. Pegado al cartel es "sí, seguido"; a mitad de camino, "a veces"; cerca del centro, "casi nunca" o "nunca".
 
 **Preguntas de la brújula**
 | Punto | Ronda 1: ¿qué noto y qué siento? | Ronda 2: un poco más profundo |
 |---|---|---|
 | **N** de Notar | ¿Alguna vez usaste un filtro que cambiara cómo te veías? ¿Qué notaste que cambiaba? | ¿Qué mensajes nos dan los filtros sobre lo que se considera lindo? |
 | **E** de Emoción | ¿Cómo te sentiste después de usar un filtro? | ¿Cómo pueden los filtros afectar cómo te sentís o cómo te ves en la vida real? |
-| **O** de Ojo crítico | ¿Por qué creés que las apps y las redes nos siguen mostrando cierto tipo de contenido? | Si la IA nos sigue mostrando caras, cuerpos o ideas de belleza parecidas, ¿cómo cambia eso lo que empezamos a ver como «normal» o lindo? |
+| **O** de Ojo crítico | ¿Por qué creés que las apps y las redes nos siguen mostrando cierto tipo de contenido? | Si la IA nos sigue mostrando caras, cuerpos o ideas de belleza parecidas, ¿cómo cambia eso lo que empezamos a ver como "normal" o lindo? |
 | **S** de Sí mismo | ¿Alguna vez te sentiste presionado a usar filtros para que te acepten, gustar o encajar en las redes? | ¿Cómo podemos definir la belleza a nuestra manera? ¿Qué te gustaría que los chicos y las chicas recordaran sobre su belleza cuando están en internet? |
 
 ## Desarrollo
-1. Reuní al grupo en el centro y explicá: «Una brújula nos ayuda a encontrar el rumbo. Hoy la brújula N.E.O.S. nos va a llevar hacia nosotros mismos: a **Notar** lo que vemos, a pensar en nuestras **Emociones**, a mirar con **Ojo crítico** por qué pasan las cosas y a pensar en **Sí mismos**. Hoy no escribimos: nos movemos».
+1. Reuní al grupo en el centro y explicá: "Una brújula nos ayuda a encontrar el rumbo. Hoy la brújula N.E.O.S. nos va a llevar hacia nosotros mismos: a **Notar** lo que vemos, a pensar en nuestras **Emociones**, a mirar con **Ojo crítico** por qué pasan las cosas y a pensar en **Sí mismos**. Hoy no escribimos: nos movemos".
 2. **Ronda 1.** Leé en voz alta la pregunta de la N. Cada uno camina por la soga de la N y se para más cerca o más lejos del cartel según cuánto se identifica. Den 1 o 2 minutos para que charlen con quien tengan cerca por qué se pararon ahí (no hace falta contarlo a todo el grupo). Repetí con la E, la O y la S.
 3. **Ronda 2.** Lo mismo con las preguntas de la segunda columna.
-4. **Compromiso de autocuidado.** Que cada uno busque un lugar tranquilo y reciba una tarjetita. Preguntá: «Con todo lo que notaron y sintieron, escriban o dibujen una cosa que van a hacer por ustedes esta semana para cuidar cómo se sienten, en línea o fuera de línea». Si alguien se traba, ofrecé ejemplos:
+4. **Compromiso de autocuidado.** Que cada uno busque un lugar tranquilo y reciba una tarjetita. Preguntá: "Con todo lo que notaron y sintieron, escriban o dibujen una cosa que van a hacer por ustedes esta semana para cuidar cómo se sienten, en línea o fuera de línea". Si alguien se traba, ofrecé ejemplos:
    - silenciar o dejar de seguir una cuenta que te hace sentir peor;
    - pasar una hora sin scrollear;
    - salir a caminar al aire libre;
@@ -157,13 +157,13 @@ Los filtros de belleza usan IA para reconocer y cambiar rasgos de la cara, y los
    - sacarte una foto sin filtro y guardarla.
 
 ## Cierre
-- Invitá (sin obligar) a que algunos lean su tarjeta. Cerrá con: «No hace falta dejar la tecnología para cuidarse. Darse cuenta de lo que nos hace y elegir una cosa chiquita como respuesta ya es una forma poderosa de autocuidado».
-- Pueden guardarse la tarjeta o armar juntos un «muro del autocuidado» en el local.
+- Invitá (sin obligar) a que algunos lean su tarjeta. Cerrá con: "No hace falta dejar la tecnología para cuidarse. Darse cuenta de lo que nos hace y elegir una cosa chiquita como respuesta ya es una forma poderosa de autocuidado".
+- Pueden guardarse la tarjeta o armar juntos un "muro del autocuidado" en el local.
 - **Para ir más allá:** guardá las tarjetas (o una foto del muro) para detectar temas que convenga retomar en otra reunión.
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - La brújula promueve el hábito de frenar y chequear con uno mismo, algo que sirve también frente a otros contenidos generados por IA (noticias, recomendaciones, chatbots).
 - Moverse es opcional: quien prefiera puede quedarse quieto y charlar con quien tenga cerca.
 - Mantené la actividad reflexiva y sin juicios. No muestres filtros ni apps concretas: la idea es pensar, no promocionarlas.
@@ -182,9 +182,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 3: Filtros, feeds y sentimientos».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 3: Filtros, feeds y sentimientos".

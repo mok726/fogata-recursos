@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El relato «El niño pequeño» (ver nota)
+  - "El relato \"El niño pequeño\" (ver nota)"
   - Hojas y lápices de colores
 tools: []
 responsible:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -140,9 +140,9 @@ rama_rovers:
 # El Chico y la Flor Roja
 
 ## Resumen
-El relato cuenta la historia de un chico al que su maestra le enseña a dibujar todo «como se debe»: una flor roja con un tallo verde. Cuando otra maestra le da libertad, ya no sabe qué hacer. Sirve para hablar de la iniciativa y de animarse a pensar por uno mismo.
+El relato cuenta la historia de un chico al que su maestra le enseña a dibujar todo "como se debe": una flor roja con un tallo verde. Cuando otra maestra le da libertad, ya no sabe qué hacer. Sirve para hablar de la iniciativa y de animarse a pensar por uno mismo.
 
-> **Sobre el texto:** el relato «El niño pequeño» (en inglés «The Little Boy») es de Helen E. Buckley y tiene derechos de autor, así que acá no lo copiamos. Circulan muchas versiones en libros de educación: conseguí una y leela con el grupo.
+> **Sobre el texto:** el relato "El niño pequeño" (en inglés "The Little Boy") es de Helen E. Buckley y tiene derechos de autor, así que acá no lo copiamos. Circulan muchas versiones en libros de educación: conseguí una y leela con el grupo.
 
 ## Objetivos
 - Valorar la iniciativa, la creatividad y la opinión propia.
@@ -169,7 +169,7 @@ LOBATOS
 CUENTO “EL NIÑO PEQUEÑO”
 Destinatarios/as: Niños/as de 8 a 11 años
 
-*[Texto del relato «El niño pequeño», de Helen E. Buckley, omitido por derechos de autor. ASDE lo tomó de www.terra.es/personal/kokopaco/florroja.html]*
+*[Texto del relato "El niño pequeño", de Helen E. Buckley, omitido por derechos de autor. ASDE lo tomó de www.terra.es/personal/kokopaco/florroja.html]*
 
 **OBJETIVOS**
 

@@ -73,7 +73,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
-  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «Flash informativo» (referencia alternativa)"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: \"Flash informativo\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2025
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -185,12 +185,12 @@ Diseñá un periódico dedicado a cuestiones globales sobre el hambre y la pobre
 ## Cierre
 - ¿Qué noticias sobre el hambre te parecieron más importantes?
 - ¿Cómo podés contribuir a difundir información sobre el hambre?
-- ¿Qué compromiso adquieres para mantenerte informado sobre el hambre?
+- ¿Qué compromiso asumís para mantenerte informado sobre el hambre?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Flash informativo», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Flash informativo", en "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación" (2025); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

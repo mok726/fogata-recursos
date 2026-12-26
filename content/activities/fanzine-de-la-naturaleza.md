@@ -8,7 +8,7 @@ summary: "Explorar la naturaleza cercana y contarla en un fanzine para otros."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Nature Zine»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Nature Zine\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -69,7 +69,7 @@ references:
   - title: "Nature Zine"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -130,7 +130,7 @@ rama_rovers:
 # Fanzine de la Naturaleza
 
 ## Resumen
-La comunidad de **Leydy Pech** depende de abejas sanas para tener un monte que florezca, igual que nuestras aves, animales e insectos dependen de las plantas y flores del lugar. Todo en la naturaleza está conectado, y si trabajamos juntos podemos entender y proteger mejor las especies nativas. El grupo explora un lugar natural cercano y arma un fanzine para contarlo a otros. Es una actividad de la etapa «Actuar».
+La comunidad de **Leydy Pech** depende de abejas sanas para tener un monte que florezca, igual que nuestras aves, animales e insectos dependen de las plantas y flores del lugar. Todo en la naturaleza está conectado, y si trabajamos juntos podemos entender y proteger mejor las especies nativas. El grupo explora un lugar natural cercano y arma un fanzine para contarlo a otros. Es una actividad de la etapa "Actuar".
 
 ## Objetivos
 - Conocer el ambiente, la flora y la fauna del lugar y su valor como ecosistema diverso.
@@ -152,17 +152,17 @@ La comunidad de **Leydy Pech** depende de abejas sanas para tener un monte que f
 - ¿Sirvió tener distintas miradas? ¿Pensaban parecido sobre el valor del ambiente para la comunidad? ¿Por qué?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - Un fanzine se arma fácil con una hoja A4 doblada en ocho y un corte en el medio: queda un librito de ocho páginas.
 
 ## Texto original completo de la actividad
 
-Actividad «Nature Zine» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Nature Zine" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Nature Zine In this activity, learners will learn about their local environment, flora and fauna and its value as a diverse ecosystem and work as a collective to create a nature zine to share with others. Leydy Pech's local community relied on healthy bees to contribute to a thriving forest, just as our local birds, animals and insects rely on local plants and flowers to remain healthy too. Everything in nature is connected – and if we work together, we can better understand and protect our native species too. Work as a collective to raise awareness of local habitats by creating a nature zine. Mins Preparation & Materials As the leader, research some of the local flora and fauna and information about the local area to support the research element of the activity Paper Younger years As a group, explore a wild place local to you, such as a forest or park. If you can't go for a walk, do some research or talk to a local expert. Work in pairs or small groups to cover more ground; one group could look at plants, one at birds, one at insects etc. Take pictures or draw sketches to record your observations. These sketches can help you to identify the things that you find that you don't know that name of. Pens Pencils Bring the group's observations, sketches or pictures together and discuss the diversity of the things you saw. Discuss what you have learned about your local environment by doing this and see what else you can find out about the plants, insects, birds and animals you spotted. What do they need from their habitat to thrive? How are they connected to each other? Did you observe anything that threatens them? As a group, plan how you can share what you’ve learned with others to inspire them to care for their local environment. Identify a group you want to reach with what you’ve learned, such as local families, a school or community group, or group of younger children. Create a nature zine targeted at this group and share it with them. It could include a game, guide, or other activities to inspire them to learn more, and a challenge or call to action that gives ideas on how more people can act together to protect these special habitats. Discuss What is the benefit of doing this activity as a group? How did working together as a collective help to being the information together? How did you use everyone’s different skills to create the nature zine? Was there value in having a range of perspectives? Did the members of the group share similar thoughts about the value of the environment to the community? If so why?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Nature Zine». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Nature Zine". London: WAGGGS.

@@ -8,9 +8,9 @@ summary: "Foro sobre la migración de personas LGBTIQ+ con invitados y conclusio
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Hablemos sobre LGTBQI+ migrantes»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Hablemos sobre LGTBQI+ migrantes\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -124,7 +124,7 @@ rama_rovers:
 # Hablemos sobre Migrantes LGBTIQ+
 
 ## Resumen
-La migración LGBTIQ+ (también llamada «sexilio») es la de lesbianas, gays, bisexuales, personas trans, intersexuales o queer que se van de su lugar, dentro de su país o a otro, muchas veces escapando de la discriminación, la persecución o delitos de odio por su orientación sexual o identidad de género. La Comunidad organiza un foro para conversar sobre el tema y escuchar a quienes lo conocen de cerca.
+La migración LGBTIQ+ (también llamada "sexilio") es la de lesbianas, gays, bisexuales, personas trans, intersexuales o queer que se van de su lugar, dentro de su país o a otro, muchas veces escapando de la discriminación, la persecución o delitos de odio por su orientación sexual o identidad de género. La Comunidad organiza un foro para conversar sobre el tema y escuchar a quienes lo conocen de cerca.
 
 ## Objetivos
 - Conocer la realidad de las personas migrantes LGBTIQ+.
@@ -142,18 +142,18 @@ Dividan a los asistentes en grupos chicos para que cada uno arme una conclusión
 ## Notas para el educador
 - El tema puede tocar de cerca a algún participante. Cuidá un espacio seguro: nadie tiene que contar su orientación o identidad, y no se admiten burlas ni expresiones de odio.
 - Hablalo antes con las familias y con el equipo de tu grupo, según la política de tu organización sobre educación sexual integral y diversidad.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «LGBTQI+ migrantes», nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "LGBTQI+ migrantes", nivel 3 (16 a 21 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Hablemos sobre LGTBQI+ migrantes». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Hablemos sobre LGTBQI+ migrantes". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Hablemos sobre LGTBQI+ migrantes» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Hablemos sobre LGTBQI+ migrantes" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 HABLEMOS SOBRE LGTBQI+ MIGRANTES
 

@@ -166,4 +166,4 @@ La patrulla repasa: ¿dónde más se usa el nudo tensor en el campamento? Pruebe
 - **Árboles:** la cuerda tensa corta la corteza si no se protege. No se atan cuerdas a árboles chicos ni a ramas secas.
 - **Sin árboles:** dos palos con horqueta de 2 m clavados en el suelo, con un viento cada uno hacia afuera, también sirven.
 - **Con Lobatos:** con la Manada alcanza con aprender el nudo tensor en un palo y usarlo para tensar una cuerda en el patio, con un dirigente al lado.
-- **Otros nombres:** según el lugar, al nudo tensor también se lo llama «vuelta de tensión» o «nudo de vientos».
+- **Otros nombres:** según el lugar, al nudo tensor también se lo llama "vuelta de tensión" o "nudo de vientos".

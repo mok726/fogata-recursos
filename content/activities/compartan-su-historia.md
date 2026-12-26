@@ -8,7 +8,7 @@ summary: "Contar y celebrar lo que logró el proyecto de incidencia, para inspir
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «14a y 14b. ¡Compartan!» (p. 81-83)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"14a y 14b. ¡Compartan!\" (p. 81-83)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -137,14 +137,14 @@ Terminaron el proyecto y lo evaluaron: ahora toca mostrar todo el esfuerzo que p
 ## Desarrollo
 ### Manada
 1. Completen entre todos la **plantilla de historia**:
-   - *Principio:* «Somos un grupo de superhéroes digitales que queremos un mundo donde…». «El problema de internet que más nos preocupa es…». «Esto perjudica a la gente porque…».
-   - *Medio:* «Decidimos hacer algo, así que les pedimos a…».
-   - *Final:* «Lo que pasó fue…».
+   - *Principio:* "Somos un grupo de superhéroes digitales que queremos un mundo donde…". "El problema de internet que más nos preocupa es…". "Esto perjudica a la gente porque…".
+   - *Medio:* "Decidimos hacer algo, así que les pedimos a…".
+   - *Final:* "Lo que pasó fue…".
 2. Compartan las fotos, historias y datos, en una publicación o en una muestra en el local.
 3. Celebren el trabajo y los logros del equipo.
 
 ### Scouts, Caminantes y Rovers
-1. Decidan cómo mostrar el recorrido del proyecto, los desafíos y los logros. Algunas ideas: un caso de estudio, una historia escrita, un video corto, entrevistas a las personas que participaron, un álbum digital, una presentación a la comunidad, una exposición, un encuentro «Conocé a los defensores» con otros grupos, un informe formal con conclusiones y recomendaciones, o una gacetilla para los medios locales.
+1. Decidan cómo mostrar el recorrido del proyecto, los desafíos y los logros. Algunas ideas: un caso de estudio, una historia escrita, un video corto, entrevistas a las personas que participaron, un álbum digital, una presentación a la comunidad, una exposición, un encuentro "Conocé a los defensores" con otros grupos, un informe formal con conclusiones y recomendaciones, o una gacetilla para los medios locales.
 2. Compartan fotos, historias y datos, en línea o en una muestra en el local.
 3. Celebren el trabajo y los logros del equipo.
 
@@ -162,12 +162,12 @@ Terminaron el proyecto y lo evaluaron: ahora toca mostrar todo el esfuerzo que p
 - Antes de mostrar fotos o testimonios, asegurate de tener el permiso de cada persona que aparece y, en menores, de sus familias.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «14a y 14b. ¡Compartan!», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "14a y 14b. ¡Compartan!", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - El original separa una versión para los más chicos (con plantilla) y otra para los del medio y los mayores (con formatos a elegir); acá van juntas porque la actividad es la misma. La AMGS invita a mandarle las historias por correo y a compartirlas con las etiquetas #AdvocacyForGenerationDigital y #A4GD.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «14a y 14b. ¡Compartan!».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "14a y 14b. ¡Compartan!".

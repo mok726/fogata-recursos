@@ -199,7 +199,7 @@ Si vivís cerca de la costa, esta es una excelente manera de animar a tu grupo a
 - **No te lleves plantas y animales silvestres a casa. Dejalos en su hábitat; son muy difíciles de mantener vivos.**
 
 ## Cierre
-- ¿Has estado alguna vez en una playa que tenía basura por todas partes? ¿Cómo te sentiste?
+- ¿Estuviste alguna vez en una playa que tenía basura por todas partes? ¿Cómo te sentiste?
 - ¿Cómo creés que pueden verse afectadas las plantas y los animales que viven allí?
 - ¿Cómo puede afectar la basura al agua del océano?
 - ¿Por qué es importante y necesario respetar y preservar los océanos?

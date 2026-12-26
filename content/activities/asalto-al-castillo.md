@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -135,7 +135,7 @@ rama_rovers:
 # Asalto al Castillo
 
 ## Resumen
-Un juego de equipos en el que hay que meterse adentro de una ronda que defiende su «castillo».
+Un juego de equipos en el que hay que meterse adentro de una ronda que defiende su "castillo".
 
 ## Desarrollo
 1. La mayoría de los jugadores forma una ronda tomados de las manos: son las murallas del castillo.
@@ -160,7 +160,7 @@ Un juego de equipos en el que hay que meterse adentro de una ronda que defiende 
 Players form a circle, hands joined, one team outside. Team getting all its members in quickest wins. Teams “storm” in turn.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, «Storm the Castle». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, "Storm the Castle". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

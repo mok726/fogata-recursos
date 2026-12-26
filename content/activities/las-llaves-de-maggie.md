@@ -8,7 +8,7 @@ summary: "Robar las llaves de debajo de la silla sin que te escuche quien tiene 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future» (2024): «Maggie's Keys»"
+  - "AMGS – World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\" (2024): \"Maggie's Keys\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2024"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Maggie's Keys"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2023
-    series: "World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»"
+    series: "World Thinking Day 2024 Activity Pack: \"Our World, Our Thriving Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -137,10 +137,10 @@ Un juego clásico de silencio y oído para practicar la percepción del espacio.
 4. Quien está en la silla trata de atrapar a Maggie.
 
 ### Castores y Manada
-Si quien está en la silla escucha las llaves o a Maggie, la señala y dice: «¡Maggie, alto!».
+Si quien está en la silla escucha las llaves o a Maggie, la señala y dice: "¡Maggie, alto!".
 
 ### Scouts
-Después de sacar las llaves, Maggie da una vuelta por afuera de la ronda antes de acercarse a la silla [nota: en el original dice «antes de acercarse a la silla», aunque por la lógica del juego sería antes de volver a su lugar]. Cuando vuelve a su lugar, todos esconden las manos atrás de la espalda. Quien está en la silla se saca la venda y trata de adivinar quién es Maggie.
+Después de sacar las llaves, Maggie da una vuelta por afuera de la ronda antes de acercarse a la silla [nota: en el original dice "antes de acercarse a la silla", aunque por la lógica del juego sería antes de volver a su lugar]. Cuando vuelve a su lugar, todos esconden las manos atrás de la espalda. Quien está en la silla se saca la venda y trata de adivinar quién es Maggie.
 
 ### Caminantes y Rovers
 Maggie da una vuelta por afuera de la ronda después de sacar las llaves y antes de volver a su lugar. Todos esconden las manos atrás de la espalda, y quien está en la silla se saca la venda y adivina quién es Maggie.
@@ -149,17 +149,17 @@ Maggie da una vuelta por afuera de la ronda después de sacar las llaves y antes
 - ¿Por qué la percepción del espacio es una habilidad útil? ¿Cómo puede ayudar a orientarse, o en una emergencia ambiental?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS («Nuestro Mundo, Nuestro Futuro Próspero»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
-- Es una versión del juego tradicional «El guardián del tesoro» o «Las llaves del carcelero», que tiene muchas variantes en el escultismo.
-- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió «caminar el mundo» contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2024 de la AMGS ("Nuestro Mundo, Nuestro Futuro Próspero"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- Es una versión del juego tradicional "El guardián del tesoro" o "Las llaves del carcelero", que tiene muchas variantes en el escultismo.
+- **El hilo del paquete 2024:** sigue la historia de Miku, la protagonista del paquete 2023, que después de devolverle la paz a la naturaleza decidió "caminar el mundo" contando lo que aprendió. En el camino conoce a guías y scouts de todo el mundo y a algunas de las agentes de cambio del paquete 2022. Sus entradas de diario guían las actividades. El paquete tiene dos partes con actividades para elegir (conocimientos ambientales; habilidades ambientales) y una actividad final común, y se puede hacer en una reunión de 90 minutos.
 
 ## Texto original completo de la actividad
 
-Actividad «Maggie's Keys» del paquete *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Maggie's Keys" del paquete *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 47 Maggie’s keys 20 Mins ACTIVITY TYPE: MATERIALS Active Chair, blindfold, a bunch of keys/objects that make a little noise when moved INSTRUCTIONS OBJECTIVE: Practise your spatial awareness skills 1 2 3 48 Explain to the group that in the darkness of the solar eclipse, you need to be aware of what’s happening around you. One person will be chosen to sit on the chair with a blindfold over their eyes. Another person from the circle will be chosen to pick up the keys from underneath the chair as quietly as they can and return to their space without being heard; this person is Maggie. Maggie is a Magpie who lives at Pax Lodge, the WAGGGS World Centre in London, UK. Magpies are black and white birds who, according to folk tales, like to steal shiny objects, such as keys. Put one chair in the centre and everyone forms a circle around it. Put the keys (or similar items) underneath the chair. 4 5 The person sitting on the chair in the centre of the circle must try to catch Maggie. When you have finished playing the game, ask the group to think why spatial awareness is a useful skill, how might it help with navigation or in an emergency environmental situation? YOUNGER YEARS MIDDLE YEARS OLDER YEARS If the participant sitting on the chair hears the keys or Maggie, they should point at them and say “Maggie, stop!” Maggie must walk around the outside of the circle before approaching the chair. When they return to their position in the circle, everyone hides their hands behind their backs and the person in the middle can take off their blindfold and guess who Maggie is. Maggie walks around the outside of the circle after getting the keys before returning to their position. Everyone hides their hands behind their backs and the person in the middle can take off their blindfold and guess who Maggie is. 49
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: «Our World, Our Thriving Future»*. «Maggie's Keys». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2023. *World Thinking Day 2024 Activity Pack: "Our World, Our Thriving Future"*. "Maggie's Keys". London: WAGGGS.

@@ -3,14 +3,14 @@ title: "El Pan de Cada Día"
 duration: "1 mañana"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-pan-de-cada-dia/"
-description: "Una mañana de campamento, el Equipo de Unidad «confisca» los utensilios y los ingredientes del almuerzo; las patrullas los recuperan con vales que ganan en pruebas, y gana la que prepara la comida más nutritiva con menos puntos."
+description: "Una mañana de campamento, el Equipo de Unidad \"confisca\" los utensilios y los ingredientes del almuerzo; las patrullas los recuperan con vales que ganan en pruebas, y gana la que prepara la comida más nutritiva con menos puntos."
 summary: "Ganarse el almuerzo prueba por prueba, y usar bien cada punto."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «El pan de cada día», área Corporalidad, p. 23. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"El pan de cada día\", área Corporalidad, p. 23. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "puntos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -135,7 +135,7 @@ Al menos un día antes, el Equipo de Unidad:
 3. Arma un cartel con los ingredientes, su valor nutritivo y su precio en puntos.
 4. Prepara vales de distintos valores.
 5. Organiza pruebas físicas e intelectuales: combate de pañuelos, claves, rastreo, deportes populares, preguntas de ingenio, técnicas de campamento, enfermedades por mala higiene de los alimentos. Más difícil, más puntos.
-6. Instala un «centro de canje» en la intendencia.
+6. Instala un "centro de canje" en la intendencia.
 Esa mañana, junta los utensilios de cocina de cada patrulla sin que se den cuenta. El factor sorpresa es clave: mejor que no la hayan elegido al planificar el ciclo.
 
 ## Desarrollo
@@ -143,7 +143,7 @@ Esa mañana, junta los utensilios de cocina de cada patrulla sin que se den cuen
 2. Con lo primero que recuperan, uno de la patrulla puede empezar a cocinar mientras los demás siguen compitiendo.
 3. Las pruebas terminan al menos media hora antes del almuerzo, para que toda la patrulla se dedique a cocinar.
 4. Cada patrulla muestra sus platos a los dirigentes, que ven si la comida es completa y si se aprovecharon bien los recursos. Se destaca a la que hizo la comida más nutritiva con menos puntos.
-5. **Variante:** se «secuestra» a los cocineros de cada patrulla y se los rescata con el mismo sistema. Mientras tanto tienen otra tarea, que no puede ser ganar vales para rescatarse.
+5. **Variante:** se "secuestra" a los cocineros de cada patrulla y se los rescata con el mismo sistema. Mientras tanto tienen otra tarea, que no puede ser ganar vales para rescatarse.
 
 ## Cierre
 Compartiendo el almuerzo, recogé los comentarios de los chicos. Observá cómo aceptan el desafío, qué saben de nutrición, cómo se organizan, sus destrezas en las pruebas y la higiene y creatividad al cocinar.
@@ -154,11 +154,11 @@ Compartiendo el almuerzo, recogé los comentarios de los chicos. Observá cómo 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «El pan de cada día». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "El pan de cada día". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El pan de cada día» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El pan de cada día" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL PAN DE CADA DÍA**
 
@@ -220,7 +220,7 @@ Se necesita establecer un conjunto de ingredientes tal que permita la preparaci�
 
 2. Asignación de puntos a cada ingrediente y utensilio según su necesidad y demanda. Esta asignación debe ser tal que permita asegurar a todas las patrullas los ingredientes básicos para una comida nutritiva.
 
-3. Confección de un cartel donde se publiquen los ingredientes disponibles, su valor nutritivo y los puntos necesarios para recuperar los distintos utensilios e ingredientes. 4. Preparación de numerosos vales con distintas puntuaciones. 5. Organización de un conjunto de pruebas y competencias mediante las cuales se puedan obtener los vales. Para la formulación de éstas, es conveniente combinar actividades físicas con intelectuales, tales como: combate de pañuelos, descifrado de claves, seguimiento de pistas, deportes populares, preguntas de ingenio, conocimientos básicos de técnicas de vida al aire libre, conocimiento de las principales enfermedades debidas a la falta de higiene en la manipulación de los alimentos, etc. Según su complejidad, las distintas pruebas otorgan diferentes puntos los que, para mantener la coherencia de la actividad, deben guardar relación con los puntos asignados a ingredientes y utensilios. 6. Instalación de un «centro de canje» en la intendencia u otro lugar del campamento.
+3. Confección de un cartel donde se publiquen los ingredientes disponibles, su valor nutritivo y los puntos necesarios para recuperar los distintos utensilios e ingredientes. 4. Preparación de numerosos vales con distintas puntuaciones. 5. Organización de un conjunto de pruebas y competencias mediante las cuales se puedan obtener los vales. Para la formulación de éstas, es conveniente combinar actividades físicas con intelectuales, tales como: combate de pañuelos, descifrado de claves, seguimiento de pistas, deportes populares, preguntas de ingenio, conocimientos básicos de técnicas de vida al aire libre, conocimiento de las principales enfermedades debidas a la falta de higiene en la manipulación de los alimentos, etc. Según su complejidad, las distintas pruebas otorgan diferentes puntos los que, para mantener la coherencia de la actividad, deben guardar relación con los puntos asignados a ingredientes y utensilios. 6. Instalación de un "centro de canje" en la intendencia u otro lugar del campamento.
 
 Durante la mañana, antes que la actividad comience, el Equipo de Unidad se encargará de reunir los utensilios de cocina de cada patrulla, en lo posible sin que sus miembros lo noten.
 

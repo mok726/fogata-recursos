@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 15 min, información 30 min, práctica 30 min, aplicación 30 min, evaluación 15 min. Se puede partir en dos encuentros."
 layout: "layouts/activity.njk"
 permalink: "/activities/de-lo-negativo-a-lo-positivo/"
-description: "Los protagonistas sueltan la creatividad con sonidos de animales, analizan cómo unos jóvenes de Chicago convirtieron autos abandonados en arte, transforman problemas de su comunidad en oportunidades y practican muchas formas de decir «no» a la presión de los pares."
-summary: "Sesión del Cuerpo de Paz sobre pensamiento creativo y presión de pares: «Pasá el cuac», la historia «Los autos abandonados», «De lo malo a lo mejor» con problemas de la comunidad, «El idioma del no» con cinco formas de negarse y un afiche para recordar lo aprendido."
+description: "Los protagonistas sueltan la creatividad con sonidos de animales, analizan cómo unos jóvenes de Chicago convirtieron autos abandonados en arte, transforman problemas de su comunidad en oportunidades y practican muchas formas de decir \"no\" a la presión de los pares."
+summary: "Sesión del Cuerpo de Paz sobre pensamiento creativo y presión de pares: \"Pasá el cuac\", la historia \"Los autos abandonados\", \"De lo malo a lo mejor\" con problemas de la comunidad, \"El idioma del no\" con cinco formas de negarse y un afiche para recordar lo aprendido."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 5: Negative to Positive»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 5: Negative to Positive\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,9 +35,9 @@ materials:
   - "Pelota u otro objeto blando para lanzar"
   - "Papel, fibras o crayones"
   - "Papelógrafos en blanco"
-  - "Papelógrafo «Ponete creativo» (de la sesión «Ideas Creativas») y «Pensá…»"
-  - "Hoja «Formas de decir que no» (una por protagonista)"
-  - "Hoja «Practicá con PENSÁ» de la sesión «Tomar Decisiones»"
+  - "Papelógrafo \"Ponete creativo\" (de la sesión \"Ideas Creativas\") y \"Pensá…\""
+  - "Hoja \"Formas de decir que no\" (una por protagonista)"
+  - "Hoja \"Practicá con PENSÁ\" de la sesión \"Tomar Decisiones\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -160,26 +160,26 @@ Pensar en positivo sobre uno mismo y la propia vida al decidir, y poder transfor
 
 ## Preparación
 1. Prepará los papelógrafos y fotocopiá la hoja (abajo).
-2. Tené a mano el papelógrafo «Ponete creativo» de [Ideas Creativas](/activities/ideas-creativas/) y la hoja «Practicá con PENSÁ» de [Tomar Decisiones](/activities/tomar-decisiones/).
+2. Tené a mano el papelógrafo "Ponete creativo" de [Ideas Creativas](/activities/ideas-creativas/) y la hoja "Practicá con PENSÁ" de [Tomar Decisiones](/activities/tomar-decisiones/).
 3. Pensá qué recursos de la comunidad pueden ayudar con los problemas que probablemente surjan, para poder contarles a los protagonistas cómo saber más.
 
 ## Desarrollo
 ### 1. Motivación: Pasá el cuac (15 minutos)
 Los protagonistas practican la espontaneidad, una técnica de creatividad.
-1. En ronda (si son más de 20, armá dos rondas en paralelo): «La vez pasada vimos que en PENSÁ es muy importante pensar creativamente para encontrar muchas opciones y prever sus consecuencias. Este juego nos ayuda a ser más creativos. Vamos a hablar en idioma animal de un lado al otro de la ronda. Alguien hace el sonido de un animal y señala (o mira, o le sonríe) a alguien del otro lado. Esa persona contesta con el mismo sonido, después elige a otra persona y le habla con otro sonido distinto. Y así sigue. Empiezo yo…».
-2. Jueguen unos cinco minutos, hasta que todos hayan recibido y pasado al menos un sonido. «Pensemos qué tan creativos somos como personas y como grupo». Elegí entre estas preguntas:
-   - ¿Cuánto estaban planeando el sonido que iban a hacer? (Alentalos a «pensar rápido» o «no pensar tanto»).
-   - ¿Cuánto les preocupaba si su sonido era «suficientemente bueno»? (No hay forma correcta o incorrecta de hacer un sonido de animal; ni siquiera tiene que ser un animal real).
+1. En ronda (si son más de 20, armá dos rondas en paralelo): "La vez pasada vimos que en PENSÁ es muy importante pensar creativamente para encontrar muchas opciones y prever sus consecuencias. Este juego nos ayuda a ser más creativos. Vamos a hablar en idioma animal de un lado al otro de la ronda. Alguien hace el sonido de un animal y señala (o mira, o le sonríe) a alguien del otro lado. Esa persona contesta con el mismo sonido, después elige a otra persona y le habla con otro sonido distinto. Y así sigue. Empiezo yo…".
+2. Jueguen unos cinco minutos, hasta que todos hayan recibido y pasado al menos un sonido. "Pensemos qué tan creativos somos como personas y como grupo". Elegí entre estas preguntas:
+   - ¿Cuánto estaban planeando el sonido que iban a hacer? (Alentalos a "pensar rápido" o "no pensar tanto").
+   - ¿Cuánto les preocupaba si su sonido era "suficientemente bueno"? (No hay forma correcta o incorrecta de hacer un sonido de animal; ni siquiera tiene que ser un animal real).
    - ¿Cuánto les preocupaba quedar como tontos? (A nadie le importa y nadie se va a acordar de quién hizo qué. A veces un sonido tonto es más divertido; otras veces se busca que sea más realista).
    - ¿Cuánto los influyeron los sonidos de los demás?
 3. Jueguen otra vez con estos consejos: hacé el primer sonido de animal que se te ocurra; no tiene que ser un animal real; no te evalúes ni decidas si tu sonido es suficientemente bueno; tratá de no pensar ni planear antes; hacé tu turno lo más rápido posible; asegurate de que todos participen.
 4. Después de unos minutos, conversen: ¿Cómo fue esta vez comparada con la primera? ¿Cuánto pensaron el sonido antes? ¿Cuánto lo juzgaron? ¿Qué hicieron para ser más creativos? ¿Los sonidos de otros les hicieron pensar en animales distintos o parecidos? ¿El grupo fue más o menos creativo la segunda vez? ¿Qué ideas sobre la creatividad pueden usar en otras situaciones?
-5. Cerrá: «Cuando queremos ser creativos, es importante inventar muchas ideas antes de evaluar cuál funciona mejor. Ayuda pensar rápido, no juzgar si una idea es buena o mala, ¡y divertirse!».
+5. Cerrá: "Cuando queremos ser creativos, es importante inventar muchas ideas antes de evaluar cuál funciona mejor. Ayuda pensar rápido, no juzgar si una idea es buena o mala, ¡y divertirse!".
 
 ### 2. Información: Una solución sorprendentemente creativa (30 minutos)
 Los protagonistas usan la creatividad para pensar distinto un problema de la comunidad.
-1. «La próxima vez vamos a ver cómo resolver problemas, y vamos a ver que las buenas soluciones, como las buenas decisiones, empiezan por ser creativos. Les voy a contar una historia de un problema en una comunidad, que muestra cómo sirvió ser creativos. Es un problema grande en muchas ciudades de Estados Unidos; quizás acá no tengamos exactamente el mismo, pero mientras escuchan, busquen lecciones que podamos usar acá cambiándolas un poco, y ejemplos de las formas de pensar creativamente que vimos la vez pasada». También podés presentarla con una persona, un grupo o una organización de tu país que se animó a ser distinta con una solución novedosa; suelen encontrarse buenos ejemplos entre quienes usaron métodos no violentos, cooperativos o colaborativos para resolver un problema de la comunidad.
-2. Mostrá «Ponete creativo», leé «Los autos abandonados» (abajo) y conversen:
+1. "La próxima vez vamos a ver cómo resolver problemas, y vamos a ver que las buenas soluciones, como las buenas decisiones, empiezan por ser creativos. Les voy a contar una historia de un problema en una comunidad, que muestra cómo sirvió ser creativos. Es un problema grande en muchas ciudades de Estados Unidos; quizás acá no tengamos exactamente el mismo, pero mientras escuchan, busquen lecciones que podamos usar acá cambiándolas un poco, y ejemplos de las formas de pensar creativamente que vimos la vez pasada". También podés presentarla con una persona, un grupo o una organización de tu país que se animó a ser distinta con una solución novedosa; suelen encontrarse buenos ejemplos entre quienes usaron métodos no violentos, cooperativos o colaborativos para resolver un problema de la comunidad.
+2. Mostrá "Ponete creativo", leé "Los autos abandonados" (abajo) y conversen:
    - ¿Cuáles fueron las primeras ideas del grupo? (Una nota a la municipalidad firmada por muchos vecinos; organizar a los vecinos).
    - ¿Qué los ayudó a cambiar la forma de pensar los autos? (La frustración; resignarse al problema; más ganas de mejorar el barrio).
    - La solución fue más que pintar los autos. ¿Qué más hicieron? (Invitar a los vecinos a participar; avisar a la municipalidad; avisar a los medios).
@@ -187,57 +187,57 @@ Los protagonistas usan la creatividad para pensar distinto un problema de la com
    - ¿Qué creen que hizo que funcionara? (La municipalidad quedó en evidencia; a los medios y a la gente les impresionó que un grupo de jóvenes actuara).
    - ¿Cómo usaron el pensamiento creativo para conseguir recursos? (Pidieron a vecinos y comerciantes que pusieran plata para los materiales; avisaron a los medios).
    - ¿De qué formas creativas aprendieron más sobre el problema y las soluciones posibles? (Hablaron con los vecinos; averiguaron las leyes y normas de la ciudad).
-3. Pedí que resuman las estrategias creativas que usaron, mirando «Ponete creativo». Completá con esta lista, «Ser más creativos»:
+3. Pedí que resuman las estrategias creativas que usaron, mirando "Ponete creativo". Completá con esta lista, "Ser más creativos":
    - Pensá todas las ideas que puedas (más ideas, más opciones).
-   - Preguntate «¿Y si…?» (¿Y si los autos nunca se van?).
+   - Preguntate "¿Y si…?" (¿Y si los autos nunca se van?).
    - No limites ni critiques tus propias ideas (todas son buenas, sobre todo al principio).
    - Dá vuelta una idea; probá lo opuesto (si los autos son feos, ¿cómo podrían ser lindos?).
    - Ampliá una idea (si podemos pintar autos, ¿podríamos pintar un mural en un edificio abandonado?).
    - Combiná ideas (los vecinos nos ayudaron firmando la nota; quizás nos ayuden poniendo plata para pintura).
    - Reemplazá (no usaron pintura común de autos: diseñaron cada auto como una obra de arte).
-4. Cerrá: «En esta historia se ve cómo algunas personas encararon un problema de forma muy original, y todo empezó por animarse a usar algunas de estas estrategias creativas».
+4. Cerrá: "En esta historia se ve cómo algunas personas encararon un problema de forma muy original, y todo empezó por animarse a usar algunas de estas estrategias creativas".
 
 ### 3. Práctica: De lo malo a lo mejor (30 minutos)
 Los protagonistas usan el pensamiento creativo para redefinir problemas como oportunidades.
-1. «Algo interesante de la historia es que los jóvenes transformaron un problema en una oportunidad. Aunque la municipalidad no se hubiera llevado los autos, igual habrían tenido éxito, porque hicieron una mejora pequeña y temporal en el barrio: por lo menos los autos se veían mejor. Ahora ustedes van a usar las técnicas creativas para transformar un problema en una oportunidad de cambio. Pensemos algunos problemas o prioridades de su comunidad, su escuela o la vida de los jóvenes». Tené listos algunos problemas que ya conozcas: faltan bancos en la escuela, no hay computadoras en el centro juvenil, los jóvenes no tienen dónde juntarse, hay basura en la calle o en la costa, hay patotas en el barrio; o simplemente algo que se quiere cambiar.
-2. Anotá las ideas en un papelógrafo. Formá grupos de cuatro o cinco y mostrá el papelógrafo «Pensá…»: «Usen la lista "Ser más creativos" y pongan a prueba su creatividad: descubran qué oportunidades pueden estar escondidas en cada problema. Empiecen por estas preguntas: ¿A quién perjudica hoy este problema? ¿A quién beneficia hoy? ¿Quién podría beneficiarse más adelante si cambia?».
+1. "Algo interesante de la historia es que los jóvenes transformaron un problema en una oportunidad. Aunque la municipalidad no se hubiera llevado los autos, igual habrían tenido éxito, porque hicieron una mejora pequeña y temporal en el barrio: por lo menos los autos se veían mejor. Ahora ustedes van a usar las técnicas creativas para transformar un problema en una oportunidad de cambio. Pensemos algunos problemas o prioridades de su comunidad, su escuela o la vida de los jóvenes". Tené listos algunos problemas que ya conozcas: faltan bancos en la escuela, no hay computadoras en el centro juvenil, los jóvenes no tienen dónde juntarse, hay basura en la calle o en la costa, hay patotas en el barrio; o simplemente algo que se quiere cambiar.
+2. Anotá las ideas en un papelógrafo. Formá grupos de cuatro o cinco y mostrá el papelógrafo "Pensá…": "Usen la lista 'Ser más creativos' y pongan a prueba su creatividad: descubran qué oportunidades pueden estar escondidas en cada problema. Empiecen por estas preguntas: ¿A quién perjudica hoy este problema? ¿A quién beneficia hoy? ¿Quién podría beneficiarse más adelante si cambia?".
 3. Asigná un problema a cada grupo para empezar; cuando terminen, que sigan con otro, así cada problema lo trabaja al menos un grupo.
 4. Cada grupo cuenta su problema y cómo lo pensó creativamente; los demás preguntan y suman ideas. Conversen:
    - ¿Qué tan conformes están con lo que su grupo descubrió?
    - ¿Qué problemas fueron más difíciles y por qué?
    - ¿Cómo cambió lo que pensaban de su problema después de compartirlo con todos?
-   - ¿Qué ideas de «Ser más creativos» se usaron más? ¿Cuáles les gustaría probar en otras situaciones?
+   - ¿Qué ideas de "Ser más creativos" se usaron más? ¿Cuáles les gustaría probar en otras situaciones?
    - ¿Qué los sorprendió?
    - ¿Qué recursos hay en la comunidad para encarar estos problemas? (Conocelos y estate listo para contarles cómo saber más).
-   - Hay quienes dicen «No hay mal que por bien no venga» o «Todo problema se puede transformar en una oportunidad». ¿Qué tan de acuerdo están en que detrás de cada problema hay algo positivo escondido?
-5. Cerrá: «No siempre es fácil ver oportunidades en medio de una situación difícil, pero muchas veces, si pensamos creativamente, por lo menos encontramos una forma más útil de entender el problema». Si el grupo necesita más tiempo para esto, o querés más tiempo para lo que sigue, es un buen lugar para cortar la sesión y seguir en el próximo encuentro.
+   - Hay quienes dicen "No hay mal que por bien no venga" o "Todo problema se puede transformar en una oportunidad". ¿Qué tan de acuerdo están en que detrás de cada problema hay algo positivo escondido?
+5. Cerrá: "No siempre es fácil ver oportunidades en medio de una situación difícil, pero muchas veces, si pensamos creativamente, por lo menos encontramos una forma más útil de entender el problema". Si el grupo necesita más tiempo para esto, o querés más tiempo para lo que sigue, es un buen lugar para cortar la sesión y seguir en el próximo encuentro.
 
-### 4. Aplicación: El idioma del «no» (30 minutos)
+### 4. Aplicación: El idioma del "no" (30 minutos)
 Los protagonistas aplican el pensamiento creativo a resistir la presión de los pares.
-1. «Quizás una de las cosas más difíciles de ser adolescente es equilibrar lo que está bien para uno con lo que los amigos creen que está bien para uno. Cada uno tiene sus valores y venimos aprendiendo a tomar nuestras propias decisiones y a hacer lo mejor para nuestro futuro. Pero también queremos que nuestros amigos nos acepten y nos incluyan. Cuando los amigos insisten en que hagamos lo que ellos quieren, sobre todo si no encaja con nuestros valores, hablamos de presión de los pares. Un par es alguien de tu edad o parecida: un amigo, un compañero de escuela o de curso, alguien de tu grupo».
-2. Unos momentos en silencio: que recuerden al menos uno de sus valores (ver [Elegir Valores Positivos](/activities/elegir-valores-positivos/)) y una vez en que alguien los presionó para ir contra sus valores o lo que creían correcto. «Cuesta mucho resistir la presión, porque queremos caer bien y que nos acepten, y la presión hace todavía más difícil decidir bien con PENSÁ. Así que vamos a pensar creativamente cómo decir que no».
-3. Recordá que algunas personas y culturas son más directas o más indirectas, y pedí ayuda para adaptar las frases para que les resulten cómodas en su cultura. Repartí la hoja «Formas de decir que no»: «Hay muchas formas de decir que no, más directas o más indirectas. Los ejemplos de la hoja son más directos, pero se puede decir lo mismo de forma indirecta: el "no" simple también puede ser "Prefiero no" o "Yo soy más tranquilo". Lo importante no es si lo decís directo o indirecto, sino que se entienda que no vas a hacer algo que va contra tus valores».
-4. Formá cinco grupos y asigná una forma de decir que no a cada uno: «Tienen cinco minutos para escribir todas las formas que se les ocurran para su método. Usen las estrategias creativas. Si sirve, inventen una situación para que su "no" sea más concreto».
-5. A los cinco minutos: «Ahora busquen ideas para los otros métodos de la hoja. A mi señal, hablen de a uno con personas de otros grupos: compartan una idea de su método y anoten una idea que les den del suyo. Traten de hablar con cuatro personas. Cinco minutos. ¡Ya!».
-6. Vuelven a su grupo original y comparten sus notas; si escuchan un «no» que les gusta, lo suman a su hoja.
-7. Que compartan los «no» que les parezcan más efectivos. Asegurate de que todos tengan más de una alternativa por método y completá con la lista «Más formas de decir que no» (abajo). Muchas veces, sacar la palabra «no» ya hace la frase más indirecta.
-8. En ronda: «Si alguna vez aprendieron otro idioma, saben que al principio da vergüenza usarlo en público, pero cuanto más se habla, más fácil se vuelve. Con el "no" pasa lo mismo: cuanto más se practica, más fácil es y más seguros se sienten. Practiquemos: digo una frase de "no" y todos la repiten juntos». Podés contar algo tuyo: una vez que tuviste que decir que no a tus pares, o lo que te costó aprender algo nuevo hasta que la práctica te dio confianza. Leé seis a ocho frases de las hojas, con pausa para que repitan.
-9. «¡Muy bien! Ahora más difícil: les cuento una situación en la que un joven podría querer decir que no, le tiro la pelota a alguien y esa persona responde con un "no" (puede usar la hoja). Después le tira la pelota a otro». Usá las historias de «Practicá con PENSÁ», repetí si faltan o pedí sugerencias al grupo. Podés describir la situación («¿Y si un amigo te propone hacerte la rata? ¿Cómo le decís que no?») o hacer de amigo («Soy tu amigo: "Che, Magda, ¿y si nos ratamos?"»). En cualquier caso, es importante que el adulto haga de «malo» y no un joven: las dramatizaciones conviene usarlas para practicar conductas positivas, no para reforzar las negativas.
+1. "Quizás una de las cosas más difíciles de ser adolescente es equilibrar lo que está bien para uno con lo que los amigos creen que está bien para uno. Cada uno tiene sus valores y venimos aprendiendo a tomar nuestras propias decisiones y a hacer lo mejor para nuestro futuro. Pero también queremos que nuestros amigos nos acepten y nos incluyan. Cuando los amigos insisten en que hagamos lo que ellos quieren, sobre todo si no encaja con nuestros valores, hablamos de presión de los pares. Un par es alguien de tu edad o parecida: un amigo, un compañero de escuela o de curso, alguien de tu grupo".
+2. Unos momentos en silencio: que recuerden al menos uno de sus valores (ver [Elegir Valores Positivos](/activities/elegir-valores-positivos/)) y una vez en que alguien los presionó para ir contra sus valores o lo que creían correcto. "Cuesta mucho resistir la presión, porque queremos caer bien y que nos acepten, y la presión hace todavía más difícil decidir bien con PENSÁ. Así que vamos a pensar creativamente cómo decir que no".
+3. Recordá que algunas personas y culturas son más directas o más indirectas, y pedí ayuda para adaptar las frases para que les resulten cómodas en su cultura. Repartí la hoja "Formas de decir que no": "Hay muchas formas de decir que no, más directas o más indirectas. Los ejemplos de la hoja son más directos, pero se puede decir lo mismo de forma indirecta: el 'no' simple también puede ser 'Prefiero no' o 'Yo soy más tranquilo'. Lo importante no es si lo decís directo o indirecto, sino que se entienda que no vas a hacer algo que va contra tus valores".
+4. Formá cinco grupos y asigná una forma de decir que no a cada uno: "Tienen cinco minutos para escribir todas las formas que se les ocurran para su método. Usen las estrategias creativas. Si sirve, inventen una situación para que su 'no' sea más concreto".
+5. A los cinco minutos: "Ahora busquen ideas para los otros métodos de la hoja. A mi señal, hablen de a uno con personas de otros grupos: compartan una idea de su método y anoten una idea que les den del suyo. Traten de hablar con cuatro personas. Cinco minutos. ¡Ya!".
+6. Vuelven a su grupo original y comparten sus notas; si escuchan un "no" que les gusta, lo suman a su hoja.
+7. Que compartan los "no" que les parezcan más efectivos. Asegurate de que todos tengan más de una alternativa por método y completá con la lista "Más formas de decir que no" (abajo). Muchas veces, sacar la palabra "no" ya hace la frase más indirecta.
+8. En ronda: "Si alguna vez aprendieron otro idioma, saben que al principio da vergüenza usarlo en público, pero cuanto más se habla, más fácil se vuelve. Con el 'no' pasa lo mismo: cuanto más se practica, más fácil es y más seguros se sienten. Practiquemos: digo una frase de 'no' y todos la repiten juntos". Podés contar algo tuyo: una vez que tuviste que decir que no a tus pares, o lo que te costó aprender algo nuevo hasta que la práctica te dio confianza. Leé seis a ocho frases de las hojas, con pausa para que repitan.
+9. "¡Muy bien! Ahora más difícil: les cuento una situación en la que un joven podría querer decir que no, le tiro la pelota a alguien y esa persona responde con un 'no' (puede usar la hoja). Después le tira la pelota a otro". Usá las historias de "Practicá con PENSÁ", repetí si faltan o pedí sugerencias al grupo. Podés describir la situación ("¿Y si un amigo te propone hacerte la rata? ¿Cómo le decís que no?") o hacer de amigo ("Soy tu amigo: 'Che, Magda, ¿y si nos ratamos?'"). En cualquier caso, es importante que el adulto haga de "malo" y no un joven: las dramatizaciones conviene usarlas para practicar conductas positivas, no para reforzar las negativas.
 10. Conversen:
-    - ¿Qué tanto más cómodos se sienten respondiendo con un «no»? ¿Qué frases les resultan más cómodas?
+    - ¿Qué tanto más cómodos se sienten respondiendo con un "no"? ¿Qué frases les resultan más cómodas?
     - ¿Qué los sorprendió de su capacidad para decir que no?
     - ¿En qué situaciones creen que cuesta más decir que no?
     - ¿Qué pueden hacer para acordarse de usar estas frases?
     - ¿Qué consejo le darían a alguien sobre la presión de los pares?
-    - ¿Cómo encajan los «no» con los pasos de PENSÁ?
-11. Cerrá: «Aprender a decir que no te permite ser coherente con tus valores y, a la vez, mantener las amistades con las personas que te importan».
+    - ¿Cómo encajan los "no" con los pasos de PENSÁ?
+11. Cerrá: "Aprender a decir que no te permite ser coherente con tus valores y, a la vez, mantener las amistades con las personas que te importan".
 
 ## Cierre
 ### Una imagen para recordar (15 minutos)
-1. «Aprendimos a decidir mejor con PENSÁ, a pensar más creativamente con varios métodos y a decir que no de muchas formas. Todo esto es importante para que se hagan cargo y se conviertan en la persona que quieren ser. Al final, cada uno tiene que ver qué le va a servir más».
-2. Repartí papel y fibras: «Piensen en PENSÁ, en las formas creativas de transformar un problema en una oportunidad y en los "no". ¿Qué creen que les va a servir más? ¿Qué les parece más interesante? ¿Qué les gustaría usar más seguido? Hagan un afiche que lo resuma y muestre qué tan importante es para ustedes, con dibujos y palabras. ¿Hay animales, objetos, paisajes o personas que les recuerden los pasos de PENSÁ o formas de decir que no? Sean todo lo imaginativos que quieran».
+1. "Aprendimos a decidir mejor con PENSÁ, a pensar más creativamente con varios métodos y a decir que no de muchas formas. Todo esto es importante para que se hagan cargo y se conviertan en la persona que quieren ser. Al final, cada uno tiene que ver qué le va a servir más".
+2. Repartí papel y fibras: "Piensen en PENSÁ, en las formas creativas de transformar un problema en una oportunidad y en los 'no'. ¿Qué creen que les va a servir más? ¿Qué les parece más interesante? ¿Qué les gustaría usar más seguido? Hagan un afiche que lo resuma y muestre qué tan importante es para ustedes, con dibujos y palabras. ¿Hay animales, objetos, paisajes o personas que les recuerden los pasos de PENSÁ o formas de decir que no? Sean todo lo imaginativos que quieran".
 3. Dejá unos cinco minutos para que quienes quieran muestren su afiche y cuenten cómo van a usar lo aprendido. Si partiste la sesión, podés dar más tiempo para los afiches.
-4. Cerrá: «Con práctica, todos mejoramos en decidir, pensar creativamente y decir que no. Estos afiches pueden recordarles su plan para seguir aprendiendo y creciendo».
+4. Cerrá: "Con práctica, todos mejoramos en decidir, pensar creativamente y decir que no. Estos afiches pueden recordarles su plan para seguir aprendiendo y creciendo".
 
 ## Los autos abandonados
 Chicago es una ciudad de unos 2,7 millones de habitantes en el centro de Estados Unidos. Como toda ciudad del mundo, tiene mucha riqueza, pero también mucha gente que vive en la pobreza. Miles viven en barrios con edificios deteriorados, negocios vacíos y terrenos baldíos que atraen basura y ratas. En esas zonas hay mucho desempleo, las escuelas tienen poco presupuesto y casi no hay acceso a la salud.
@@ -246,19 +246,19 @@ En uno de esos barrios pobres, un grupo de jóvenes se juntaba en el centro juve
 
 Primero llamaron a la municipalidad para pedir que se los llevaran, pero los pasaban de una persona a otra. Después fueron a las oficinas municipales. Cuando por fin alguien los atendió, les dijeron que iban a tardar dos o tres años en ir a buscar los autos. Volvieron al barrio y consiguieron que más de 300 vecinos y comerciantes firmaran una nota pidiendo que se llevaran los autos. Pero en la municipalidad les dijeron que, aunque la firmara tanta gente, el trámite no iba a ser más rápido. Tenían que esperar.
 
-Ahí se frustraron. ¿Y si los autos se quedaban para siempre? ¿Y si nunca se los llevaban? «Esos autos son horribles», dijo una chica. «¡Necesitan un cambio de look!». Eso los hizo pensar. Si los autos se iban a quedar, ¿podían por lo menos hacer que se vieran mejor? ¿Cómo sería «vestir» un auto abandonado? Empezaron a hablar de decoraciones y colores fuertes y vivos. Un chico dibujó algunos diseños en un papel. Y tuvieron otra idea: ¡podían volver a ver a la gente que había firmado la nota y pedirle donaciones para comprar pintura y materiales! Uno de los comerciantes que donó plata para la pintura llamó al diario, de lo contento que estaba de que los jóvenes se interesaran por su barrio.
+Ahí se frustraron. ¿Y si los autos se quedaban para siempre? ¿Y si nunca se los llevaban? "Esos autos son horribles", dijo una chica. "¡Necesitan un cambio de look!". Eso los hizo pensar. Si los autos se iban a quedar, ¿podían por lo menos hacer que se vieran mejor? ¿Cómo sería "vestir" un auto abandonado? Empezaron a hablar de decoraciones y colores fuertes y vivos. Un chico dibujó algunos diseños en un papel. Y tuvieron otra idea: ¡podían volver a ver a la gente que había firmado la nota y pedirle donaciones para comprar pintura y materiales! Uno de los comerciantes que donó plata para la pintura llamó al diario, de lo contento que estaba de que los jóvenes se interesaran por su barrio.
 
-Un sábado de sol se juntaron a pintar. Había un periodista y un fotógrafo. Entrevistaron a los jóvenes y les sacaron fotos al «nuevo» auto lleno de colores. En la otra punta de la cuadra, unos funcionarios municipales miraban desde su auto.
+Un sábado de sol se juntaron a pintar. Había un periodista y un fotógrafo. Entrevistaron a los jóvenes y les sacaron fotos al "nuevo" auto lleno de colores. En la otra punta de la cuadra, unos funcionarios municipales miraban desde su auto.
 
 Al día siguiente, ¡la historia salió en la tapa del diario! Un equipo de televisión fue al barrio a filmar los autos y entrevistar a los jóvenes, que pudieron contar su frustración con la municipalidad y sus ganas de vivir en un lugar más lindo. Enseguida los conocían en todo Chicago y alrededores: ¡se habían vuelto famosos! El sábado siguiente se asomaron a la calle y vieron que todos los autos abandonados habían desaparecido. ¡La municipalidad por fin se los había llevado con la grúa!
 
 ## Hoja: Formas de decir que no
 Debajo de cada forma, escribí una o dos maneras de decir que no con las que te sientas cómodo.
-- **El «no» simple**: firme pero amable. «No, no quiero».
-- **El «no» con una razón**: corta. «No, eso sería robar».
-- **El «no» con una alternativa**: proponé otra cosa. «No, ¿por qué no vamos a jugar a la pelota?».
-- **Irse**: andate, pero invitá a la otra persona a venir con vos. «Yo me voy. Si querés, venite».
-- **El «no» con una excusa**: explicá por qué no podés. «No, mi papá se enojaría muchísimo conmigo». «No, me tengo que ir a casa».
+- **El "no" simple**: firme pero amable. "No, no quiero".
+- **El "no" con una razón**: corta. "No, eso sería robar".
+- **El "no" con una alternativa**: proponé otra cosa. "No, ¿por qué no vamos a jugar a la pelota?".
+- **Irse**: andate, pero invitá a la otra persona a venir con vos. "Yo me voy. Si querés, venite".
+- **El "no" con una excusa**: explicá por qué no podés. "No, mi papá se enojaría muchísimo conmigo". "No, me tengo que ir a casa".
 
 **Más formas de decir que no**
 - *Simple*: No, no quiero. · Prefiero no. · Por ahora no. · No es lo mío.
@@ -273,7 +273,7 @@ Debajo de cada forma, escribí una o dos maneras de decir que no con las que te 
 **Pensá…** ¿A quién perjudica hoy este problema? · ¿A quién beneficia hoy? · ¿Quién podría beneficiarse más adelante si cambia?
 
 ## Notas para el educador
-- La charla de «De lo malo a lo mejor» sirve para evaluar el primer objetivo; «Una imagen para recordar», los objetivos de esta sesión y de [Ideas Creativas](/activities/ideas-creativas/).
+- La charla de "De lo malo a lo mejor" sirve para evaluar el primer objetivo; "Una imagen para recordar", los objetivos de esta sesión y de [Ideas Creativas](/activities/ideas-creativas/).
 - En el original, el facilitador puede contar su experiencia como voluntario del Cuerpo de Paz recién llegado a otra cultura; lo adaptamos a una experiencia propia de decir que no o de aprender algo nuevo.
 
 ## Texto original completo de la actividad

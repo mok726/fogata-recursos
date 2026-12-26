@@ -9,7 +9,7 @@ summary: "Llegar a la reunión secreta justo a tiempo, sin que lleguen los perse
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -69,7 +69,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -82,7 +82,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -148,7 +148,7 @@ Juego de persecución pasiva: los fugitivos acuerdan un lugar secreto de reunió
 ## Desarrollo
 Es un juego de persecución pasiva. Hay el doble de **perseguidores** que de **fugitivos**.
 
-1. Al empezar, todos están en el mismo lugar. Solo los perseguidores tienen alguna «forma de vida», porque los pueden atacar.
+1. Al empezar, todos están en el mismo lugar. Solo los perseguidores tienen alguna "forma de vida", porque los pueden atacar.
 2. Mientras tanto, los fugitivos deciden el destino de su **reunión secreta**, que tiene que estar a más de medio kilómetro del lugar de partida. El lugar exacto es secreto pero visible y, si el juez lo aprueba, se escribe en un papel, se pone en un sobre cerrado y se le da al jefe de los perseguidores o a otro juez que los acompaña para reponerles vidas.
 3. A la hora acordada (la hora X), los fugitivos salen y se dispersan por los alrededores, a una distancia acordada y en cualquier dirección. El juez que los acompaña indica entonces la salida de los perseguidores.
 4. El objetivo de los fugitivos es llegar al punto secreto entre la hora X + 30 minutos y la hora X + 32 minutos, como máximo.
@@ -161,15 +161,15 @@ Es un juego de persecución pasiva. Hay el doble de **perseguidores** que de **f
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - Sincronicen los relojes antes de empezar: todo el juego depende de la hora.
-- **Sistema de vidas:** el autor deja libre cómo se «elimina» a un jugador. Lo más común es que cada uno lleve una «vida» (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
+- **Sistema de vidas:** el autor deja libre cómo se "elimina" a un jugador. Lo más común es que cada uno lleve una "vida" (una lana atada al brazo o un pañuelo en la cintura, bien a la vista): quien se la saca a otro lo elimina, y el eliminado va a buscar una vida nueva al juez. Se elige uno y se explica bien antes de empezar.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -192,6 +192,6 @@ A la Hora X + 28 minutos, los Perseguidores podrán abrir el sobre delante del j
 Ganan los Perseguidores: Si no llegan todos los Fugitivos a tiempo, o si más de la mitad han podido ubicarse en el lugar de la reunión. Ganan los Fugitivos: Si todos han podido entrar habiendo llegado menos de la mitad de los Perseguidores al lugar de la reunión.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Operaciones Secretas». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Operaciones Secretas". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

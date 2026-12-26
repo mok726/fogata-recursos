@@ -177,7 +177,7 @@ Diseñá pósteres para concienciar sobre dietas sanas para niños y adolescente
 ## Cierre
 - ¿Qué mensajes incluiste en tus pósteres?
 - ¿Cómo pueden ayudar a prevenir la malnutrición?
-- ¿Qué compromiso adquieres para seguir educando sobre nutrición?
+- ¿Qué compromiso asumís para seguir educando sobre nutrición?
 
 ---
 ## Texto original completo de la actividad

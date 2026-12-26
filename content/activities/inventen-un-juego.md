@@ -76,7 +76,7 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
-  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «Inventen un juego» (referencia alternativa)"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: \"Inventen un juego\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2025
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -186,12 +186,12 @@ Creá un juego educativo sobre nutrientes y grupos alimenticios para compartir c
 ## Cierre
 - ¿Qué parte del juego te resultó más divertida?
 - ¿Qué aprendiste sobre los nutrientes?
-- ¿Qué compromiso adquieres para seguir aprendiendo sobre nutrición?
+- ¿Qué compromiso asumís para seguir aprendiendo sobre nutrición?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Inventen un juego», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Inventen un juego", en "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación" (2025); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "2.ª Ronda de Brownies de Larisa, Asociación de Guías de Grecia"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Thinking About Peace»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Thinking About Peace\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -64,7 +64,7 @@ references:
   - title: "Thinking About Peace"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 # Pensar la Paz con Arte
 
 ## Resumen
-Solos o en grupo, los protagonistas piensan qué significa la paz y lo expresan en una obra creativa que invite a otros a pensar en la paz. Es una actividad de la etapa «Juntos» del paquete «Juntos por la Paz».
+Solos o en grupo, los protagonistas piensan qué significa la paz y lo expresan en una obra creativa que invite a otros a pensar en la paz. Es una actividad de la etapa "Juntos" del paquete "Juntos por la Paz".
 
 ## Objetivos
 - Reflexionar sobre qué significa la paz para cada uno.
@@ -140,7 +140,7 @@ Solos o en grupo, los protagonistas piensan qué significa la paz y lo expresan 
 4. El objetivo es inspirar a otros a pensar qué significa para ellos la paz y construirla.
 5. Escriban unas palabras o una descripción corta que cuente de qué se trata la obra y qué significa la paz para ustedes.
 
-**Para leer en voz alta: qué es la paz y qué es construir paz.** «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía.»
+**Para leer en voz alta: qué es la paz y qué es construir paz.** "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía."
 
 ## Cierre
 - ¿Cómo puede usarse el arte para promover la paz?
@@ -148,15 +148,15 @@ Solos o en grupo, los protagonistas piensan qué significa la paz y lo expresan 
 - **Para ir más allá:** muestren lo que hicieron. Pueden organizar una muestra por la paz e invitar a la familia y al barrio a charlar sobre cómo construirla.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 
 ## Texto original completo de la actividad
 
-Actividad «Thinking About Peace» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Thinking About Peace" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 THINKING ABOUT PEACE Reflect on what peace means to you and inspire others to think about peace. BE PREPARED If using art materials, gather supplies in advance. Ensure that protective wear is available if using messy materials. YOU WILL NEED Creative materials. IDEA PROVIDED BY 2nd Brownie Troop of Larissa from the Greek Girl Guides Association. ACTIVITY STEPS 1. Read the definition of peace and peacebuilding on page eight. 2. In a group or as an individual, reflect on what peace means to you. Write down any key thoughts, images and ideas and decide how you can present these ideas in a creative way. 3. You can choose to create a painting, collage, drawing or other piece of artwork using natural materials, perform a drama skit, write a song or a poem, it is up to you. 4. Your goal is to inspire others to think about what peace and peacebuilding means to them. 5. Write some words or a short description to tell others what your creative work is all about and what peace means to you. 6. Let’s reflect How can art be used to promote peace? How can you as a group use art to inspire other to build peace? Want to take it further? Share what you have created with others. You could even hold a peace exhibition to invite others to be part of a conversation about peacebuilding. Why not use this as an opportunity to fundraise for the World Thinking Day Fund. Share your photos and ideas and see what Girl Guides and Girl Scouts around the world are doing too. Find out more about the World Thinking Day Fund on page nine or by scanning the QR code below. #WTD2020 #WorldThinking Day #StandTogetherForPeace @WAGGGSworld bit.ly/WTDFund
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Thinking About Peace». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Thinking About Peace". London: WAGGGS.

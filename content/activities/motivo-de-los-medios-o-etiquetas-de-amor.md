@@ -134,7 +134,7 @@ rama_rovers:
 # Motivo de los Medios o Etiquetas de Amor
 
 ## Resumen
-Cuarta etapa (turquesa) del parche *Girl Powered Nutrition* para mayores. En la tanda de las 11:55 sale al aire una publicidad de «Hamburguesas Rápidas» dirigida a adolescentes; el grupo la analiza para descubrir el **motivo** detrás de cada información sobre alimentos. Después se elige una actividad: **motivo de los medios** (crear un anuncio confiable y divertido, «en nombre del gobierno», para que los chicos coman más frutas y verduras) o **etiquetas de amor** (rediseñar envases para que sean confiables).
+Cuarta etapa (turquesa) del parche *Girl Powered Nutrition* para mayores. En la tanda de las 11:55 sale al aire una publicidad de "Hamburguesas Rápidas" dirigida a adolescentes; el grupo la analiza para descubrir el **motivo** detrás de cada información sobre alimentos. Después se elige una actividad: **motivo de los medios** (crear un anuncio confiable y divertido, "en nombre del gobierno", para que los chicos coman más frutas y verduras) o **etiquetas de amor** (rediseñar envases para que sean confiables).
 
 ## Objetivos
 Mensajes clave:
@@ -150,7 +150,7 @@ Mensajes clave:
 3. Elegí la actividad principal:
    - **Motivo de los medios:** juntá ejemplos de publicidad de alimentos (capturas de redes, avisos de revistas).
    - **Etiquetas de amor:** juntá envases de bebidas y alimentos procesados (cereales de desayuno, jugos).
-4. ¡Si pueden, usen alimentos! Hagan una «prueba a ciegas» de distintas marcas del mismo alimento.
+4. ¡Si pueden, usen alimentos! Hagan una "prueba a ciegas" de distintas marcas del mismo alimento.
 
 ## Desarrollo
 ### Calentamiento (5 min)
@@ -200,7 +200,7 @@ Un juego de movimiento corto.
 4. ¿Cuál es el motivo del anuncio? *Vender más hamburguesas y ganar más plata. Es importante descubrir el motivo detrás de cada información sobre alimentos que vemos o escuchamos. Si viene de una fuente confiable que busca ayudarnos a comer mejor, podemos confiar.*
 5. ¿Podemos confiar en la información del anuncio? *No, porque su motivo es vender. Se descubrió que algunas empresas mienten o exageran en su publicidad, así que hay que tener cuidado.*
 6. ¿Escucharon alguna información sobre alimentos de la que no estén seguros? Hagan una lista de mitos. *Además de la publicidad (publicaciones de amigos, redes, tele, carteles, revistas, envases), circulan muchos mitos en la comunidad. Hay que usar fuentes confiables para verificar si son ciertos.*
-7. En los envases, ¿dónde está la información confiable? *Lo envasado casi siempre está procesado: cambiado de alguna forma, por ejemplo agregándole sal o azúcar. El envase está hecho para proteger y vender, así que mezcla publicidad e información confiable. La confiable suele estar escondida abajo o al costado, en letra chica. Los ingredientes van de mayor a menor: el primero es el principal. El «tamaño de la porción» cambia de un producto a otro: compárenlo con lo que realmente comerían, porque casi siempre comemos más de una porción. En general, lo que no viene envasado ni procesado es más sano porque es más fresco.*
+7. En los envases, ¿dónde está la información confiable? *Lo envasado casi siempre está procesado: cambiado de alguna forma, por ejemplo agregándole sal o azúcar. El envase está hecho para proteger y vender, así que mezcla publicidad e información confiable. La confiable suele estar escondida abajo o al costado, en letra chica. Los ingredientes van de mayor a menor: el primero es el principal. El "tamaño de la porción" cambia de un producto a otro: compárenlo con lo que realmente comerían, porque casi siempre comemos más de una porción. En general, lo que no viene envasado ni procesado es más sano porque es más fresco.*
 
 ## Cierre
 **Reflexión (15 min).**
@@ -214,20 +214,20 @@ Un juego de movimiento corto.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 - Si publican el anuncio que crearon, que quede claro que es un ejercicio del grupo y no una campaña oficial del gobierno.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
-- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con «EXCESO EN AZÚCARES», «EXCESO EN SODIO», «EXCESO EN GRASAS», etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
+- **En la Argentina** la Ley 27.642 de Promoción de la Alimentación Saludable obliga a poner en el frente de los envases octógonos negros con "EXCESO EN AZÚCARES", "EXCESO EN SODIO", "EXCESO EN GRASAS", etc., y prohíbe personajes infantiles y regalos en los productos que los llevan. Es una gran pista para la actividad: buscá envases con y sin octógonos, y comparen lo que dice el frente con la lista de ingredientes y la tabla nutricional.
 - La misma ley restringe la publicidad dirigida a chicos y adolescentes de los productos con octógonos: el grupo puede investigar si se cumple en su barrio o en redes.
 - **Si no se pueden reunir:** que lean el guion y cuenten todas las publicidades de alimentos que ven en un día, para presentarlas en la próxima reunión.
 - **Si tienen tecnología:** creen una encuesta en línea sobre mitos de alimentos en su comunidad y publiquen los resultados con información confiable.
@@ -235,4 +235,4 @@ Un juego de movimiento corto.
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad «Actividades turquesa: Motivo de los medios de comunicación / Etiquetas de amor».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad "Actividades turquesa: Motivo de los medios de comunicación / Etiquetas de amor".

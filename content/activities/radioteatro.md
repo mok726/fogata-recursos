@@ -4,14 +4,14 @@ duration: "2 reuniones"
 duration_detail: "Más ensayos y grabaciones durante la semana."
 layout: "layouts/activity.njk"
 permalink: "/activities/radioteatro/"
-description: "Cada equipo elige o inventa una historia, escribe el guion, reparte personajes, produce los efectos de sonido y graba un radioteatro; en la segunda reunión la Comunidad escucha todas las «transmisiones» y un jurado premia."
+description: "Cada equipo elige o inventa una historia, escribe el guion, reparte personajes, produce los efectos de sonido y graba un radioteatro; en la segunda reunión la Comunidad escucha todas las \"transmisiones\" y un jurado premia."
 summary: "Historias para escuchar: cada equipo graba su radioteatro con voces y efectos caseros."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Radioteatro», área Creatividad, p. 73. Idea original: Christian Carrión, Equipo REME Perú, y Alejandro Cataldo, Equipo REME Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Radioteatro\", área Creatividad, p. 73. Idea original: Christian Carrión, Equipo REME Perú, y Alejandro Cataldo, Equipo REME Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "expresion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -121,7 +121,7 @@ rama_rovers:
 # Radioteatro
 
 ## Resumen
-Cada equipo elige o inventa una historia y la cuenta con la técnica del radioteatro. Todo termina con la «transmisión» de los programas y la elección de un ganador.
+Cada equipo elige o inventa una historia y la cuenta con la técnica del radioteatro. Todo termina con la "transmisión" de los programas y la elección de un ganador.
 
 ## Objetivos
 - Desarrollar la capacidad de expresión.
@@ -138,7 +138,7 @@ Cada equipo elige o inventa una historia y la cuenta con la técnica del radiote
 1. **Primera reunión.** Dos tareas urgentes: escribir el guion y organizar la producción. Cada equipo arma la historia, redacta el guion, lista los materiales para los efectos, reparte personajes y tareas, y fija días para ensayar y grabar. Nada queda librado al azar.
 2. Antes de terminar, repasá con todos los compromisos.
 3. **Durante la semana**, los dirigentes arman el programa de la transmisión, consiguen el sonido, preparan la ambientación, forman el jurado y acompañan a los equipos.
-4. **Segunda reunión: «¡Estamos en el aire!».** Cada equipo entrega su grabación. Mientras la reunión sigue, los dirigentes preparan todo. En el momento previsto, la Comunidad pasa a la «sala de transmisión» como oyente de un programa especial: se presenta al jurado y… ¡al aire!
+4. **Segunda reunión: "¡Estamos en el aire!".** Cada equipo entrega su grabación. Mientras la reunión sigue, los dirigentes preparan todo. En el momento previsto, la Comunidad pasa a la "sala de transmisión" como oyente de un programa especial: se presenta al jurado y… ¡al aire!
 
 ## Cierre
 El jurado delibera y se entregan reconocimientos; conviene que todos reciban alguno (por categorías, o una distinción a la participación). En otra reunión, evaluá la actividad contra sus objetivos.
@@ -149,11 +149,11 @@ El jurado delibera y se entregan reconocimientos; conviene que todos reciban alg
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Radioteatro». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Radioteatro". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Radioteatro» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Radioteatro" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **RADIOTEATRO**
 

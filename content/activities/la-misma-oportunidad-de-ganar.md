@@ -8,7 +8,7 @@ summary: "Una carrera con trabas para ver que los mismos materiales no alcanzan 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Equal chance to win»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Equal chance to win\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -71,7 +71,7 @@ references:
   - title: "Equal chance to win"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -139,13 +139,13 @@ Una carrera de postas en la que a todos se les dice que tienen las mismas posibi
 
 ## Preparación
 - Marcá cuatro bases y prepará en cada una un desafío y sus materiales.
-- Prepará las «trabas» para todos los grupos menos uno.
+- Prepará las "trabas" para todos los grupos menos uno.
 
 ## Desarrollo
 1. Dividí a los participantes en grupos chicos de 3 o 4.
 2. A todos los grupos menos uno les das una traba distinta.
 3. Les decís a todos que tienen las mismas posibilidades de ganar, porque reciben los mismos materiales.
-4. Cada grupo empieza en una base distinta. A la voz de «¡ya!», recorren las bases en el sentido de las agujas del reloj y cumplen el desafío de cada una. Gana el primer grupo que vuelve a su base de salida.
+4. Cada grupo empieza en una base distinta. A la voz de "¡ya!", recorren las bases en el sentido de las agujas del reloj y cumplen el desafío de cada una. Gana el primer grupo que vuelve a su base de salida.
 
 **Trabas sugeridas** (podés inventar otras):
 - El grupo tiene las piernas atadas, como en una carrera de tres pies.
@@ -176,15 +176,15 @@ Lo más probable es que gane el grupo que no tenía traba.
 - Los que tienen los ojos vendados van siempre guiados por un compañero. La carrera de tres pies y la pirámide humana, sobre pasto o colchonetas. Con chicos chicos, salteá la pirámide.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 
 ## Texto original completo de la actividad
 
-Actividad «Equal chance to win» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Equal chance to win" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
-• Recognise that advantages and barriers exist. • Learn the difference between being treated equally and equitably. Sy ¢ 4marked-out bases Blindfolds or scarves • Paper • Pen or pencil • Recycled materials to build a small tower with (e.g blocks, sticks) x 20 minutes lraal Al ‘Trig WHAT HAPPENS Participants are split into small groups of 3 or 4. All but 1 group is given different constraints. 3. All groups are told they all have an equal chance of completing the race, as they are all getting the same materials. 4. Each group starts on a different base. When told “go” the group races clockwise from 1 base to the other. You can see suggestions below on how each group can move, but feel free to get creative and think of your own. The winner of the game is the first group back to the base it started at. Suggested constraints: The group has their legs tied together, as if they are doing a 3-legged race. The group has half its members blindfolded. The group can’t speak. The group can only use their non-dominant hand. The group must walk/run backwards. Suggested challenges for each base: Do 5 star jumps. Everyone must draw a trefoil. Make a human pyramid with your group. Throw a ball into a bucket 5 times from 3m away. Build the biggest tower. Sing a Guiding song. It’s likely that the winning group will be the one that was given no constraints. Reflection: • Do you think that having all the same materials made the race equal? • Why was it not equal? Even though each group was given equal materials why were there not equitable outcomes? • What extra support do you think the groups with constraints should have had? • How do you think this game reflects everyday life? «ls providing the same tools and equal opportunities always enough? Can you think of some examples when it’s not enough? • Can you find some examples where people have the same means, yet they don't achieve the same outcomes?
+• Recognise that advantages and barriers exist. • Learn the difference between being treated equally and equitably. Sy ¢ 4marked-out bases Blindfolds or scarves • Paper • Pen or pencil • Recycled materials to build a small tower with (e.g blocks, sticks) x 20 minutes lraal Al ‘Trig WHAT HAPPENS Participants are split into small groups of 3 or 4. All but 1 group is given different constraints. 3. All groups are told they all have an equal chance of completing the race, as they are all getting the same materials. 4. Each group starts on a different base. When told “go” the group races clockwise from 1 base to the other. You can see suggestions below on how each group can move, but feel free to get creative and think of your own. The winner of the game is the first group back to the base it started at. Suggested constraints: The group has their legs tied together, as if they are doing a 3-legged race. The group has half its members blindfolded. The group can’t speak. The group can only use their non-dominant hand. The group must walk/run backwards. Suggested challenges for each base: Do 5 star jumps. Everyone must draw a trefoil. Make a human pyramid with your group. Throw a ball into a bucket 5 times from 3m away. Build the biggest tower. Sing a Guiding song. It’s likely that the winning group will be the one that was given no constraints. Reflection: • Do you think that having all the same materials made the race equal? • Why was it not equal? Even though each group was given equal materials why were there not equitable outcomes? • What extra support do you think the groups with constraints should have had? • How do you think this game reflects everyday life? "ls providing the same tools and equal opportunities always enough? Can you think of some examples when it’s not enough? • Can you find some examples where people have the same means, yet they don't achieve the same outcomes?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Equal chance to win». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Equal chance to win". London: WAGGGS.

@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -75,7 +75,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -160,7 +160,7 @@ Piensen todos los detalles que puedan:
 
 Después, escriban una carta al gobierno local describiendo el problema del desperdicio en su zona y proponiendo su política como posible solución.
 
-> **Nota para el educador:** antes, revisen qué leyes ya existen en su país (en Argentina, por ejemplo, la Ley 27.454 y la «Ley Donal») para no proponer algo que ya está, o para proponer cómo mejorarlo.
+> **Nota para el educador:** antes, revisen qué leyes ya existen en su país (en Argentina, por ejemplo, la Ley 27.454 y la "Ley Donal") para no proponer algo que ya está, o para proponer cómo mejorarlo.
 
 ## Cierre
 - ¿Qué fue lo más difícil de decidir?

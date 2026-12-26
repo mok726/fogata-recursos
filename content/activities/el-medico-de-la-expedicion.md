@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ Una práctica de *Scouting for Boys* para que cada scout se imagine lejos de tod
 
 ## Desarrollo
 1. Cada scout, por turno, hace de explorador que está en un lugar alejado, con un botiquín de unos pocos remedios y elementos simples.
-2. Le traen tres «pacientes», uno después del otro. Son compañeros que actúan una enfermedad o una lesión distinta cada uno.
+2. Le traen tres "pacientes", uno después del otro. Son compañeros que actúan una enfermedad o una lesión distinta cada uno.
 3. El scout tiene que decir, o mostrar, qué haría con cada paciente.
 
 El original no dice cómo se gana; una opción es que el que dirige evalúe qué tan bien respondió cada scout ante los tres casos.

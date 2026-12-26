@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «El gorrión Valentino» (en el material original)"
+  - "El cuento \"El gorrión Valentino\" (en el material original)"
   - "Plantillas de árbol y de Valentino para fotocopiar"
   - "Fibras o crayones"
   - "Imágenes de bosques, pinares y acebos"
@@ -157,7 +157,7 @@ rama_rovers:
 Valentino es un gorrión que vive en un pinar y se alimenta de los frutos rojos del acebo. Una mañana no hay nada: en el pueblo cortaron todo el acebo para decorar en Navidad. La hormiga Manuela y una nena llamada Ángela hacen que el pueblo se entere del daño y decida plantar acebo. Antes de leer, los protagonistas conocen el bosque, arman uno de papel y hacen un paseo imaginario.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«El Gorrión Valentino»](../../material/cuento-el-gorrion-valentino/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["El Gorrión Valentino"](../../material/cuento-el-gorrion-valentino/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Los árboles y los bosques
 1. Mostrá imágenes de bosques, pinares y acebos. Preguntá: ¿qué es un bosque? ¿Qué árboles conocen y cómo son? ¿Por qué son importantes? Podés mencionar: hay mucha biodiversidad, ayudan con el ciclo del agua, las raíces sostienen el suelo y muchos remedios vienen de plantas del bosque.
@@ -294,6 +294,6 @@ Cuando Ángela terminó de hablar con su mamá las dos salieron a buscar al alca
 La hormiga Manuela ayudó a Valentino y su familia a pasar el invierno, gracias a la comida que había guardado y todos en el pueblo aprendieron a ser responsables y a respetar la naturaleza.
 
 ---
-**Fuente:** *El gorrión Valentino*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El gorrión Valentino*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

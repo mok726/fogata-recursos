@@ -11,11 +11,11 @@ summary: "Encontrar algo escondido siguiendo rumbos y pasos."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -63,20 +63,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -132,7 +132,7 @@ rama_rovers:
 # Escondite por Pasos y Rumbos
 
 ## Resumen
-El dirigente esconde un objeto y escribe cómo llegar desde la puerta: «5 pasos al norte, 3 al este, 4 al sudeste». Los jugadores entran de a uno con las instrucciones anotadas. El dirigente, parado en el medio, va diciendo «frío» cuando el jugador se aleja, pero nunca dice «caliente»: cuando se acerca, se queda callado.
+El dirigente esconde un objeto y escribe cómo llegar desde la puerta: "5 pasos al norte, 3 al este, 4 al sudeste". Los jugadores entran de a uno con las instrucciones anotadas. El dirigente, parado en el medio, va diciendo "frío" cuando el jugador se aleja, pero nunca dice "caliente": cuando se acerca, se queda callado.
 
 ## Preparación
 1. Marcá el norte en la pared con un cartel, o tené una brújula a mano.
@@ -144,7 +144,7 @@ El dirigente esconde un objeto y escribe cómo llegar desde la puerta: «5 pasos
 2. Entrá solo cuando te llamen. Los demás esperan afuera sin espiar.
 3. Parate en la puerta y ubicá el norte.
 4. Seguí cada tramo contando los pasos en voz baja.
-5. Si el dirigente dice «frío», te estás alejando. Si se queda callado, vas bien.
+5. Si el dirigente dice "frío", te estás alejando. Si se queda callado, vas bien.
 6. Cuando encontrás el objeto, avisá y se anota tu tiempo. Volvé a esconderlo en el mismo lugar sin que vean los que esperan.
 7. Gana el que tardó menos.
 
@@ -158,4 +158,4 @@ Cada patrulla esconde algo y le escribe las instrucciones a otra.
 - Es un buen juego para la primera vez que se usa la brújula o los rumbos. Para Manada, usen solo N, S, E y O.
 
 ---
-**Fuente:** inspirada en el juego «Escondite por Ángulos» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "Escondite por Ángulos" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

@@ -178,7 +178,7 @@ Investigá desastres naturales en diferentes países o regiones y su relación c
 ## Cierre
 - ¿Qué desastres naturales afectan más a las personas?
 - ¿Cómo se relacionan los desastres con el hambre?
-- ¿Qué compromiso adquieres para ayudar a las comunidades vulnerables?
+- ¿Qué compromiso asumís para ayudar a las comunidades vulnerables?
 
 ---
 ## Texto original completo de la actividad

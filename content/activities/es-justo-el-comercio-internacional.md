@@ -4,12 +4,12 @@ duration: "50 minutos"
 duration_detail: "5 minutos para armar los grupos, 5 para explicar a los observadores, 25 de fabricación y negociación y 15 de evaluación."
 layout: "layouts/activity.njk"
 permalink: "/activities/es-justo-el-comercio-internacional/"
-description: "Cuatro equipos tienen que fabricar cubos de cartulina, pero los materiales están mal repartidos: dos «países del Norte» tienen reglas, lápices y tijeras, y dos «países del Sur» casi solo cartulina. Para producir tienen que negociar."
+description: "Cuatro equipos tienen que fabricar cubos de cartulina, pero los materiales están mal repartidos: dos \"países del Norte\" tienen reglas, lápices y tijeras, y dos \"países del Sur\" casi solo cartulina. Para producir tienen que negociar."
 summary: "Fabricar cubos con materiales mal repartidos para entender el intercambio desigual entre países."
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 18-19"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 18-19"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -64,7 +64,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -73,7 +73,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -125,7 +125,7 @@ rama_rovers:
 # ¿Es Justo el Comercio Internacional?
 
 ## Resumen
-Cuatro equipos tienen que fabricar cubos de cartulina. Cada uno recibe materiales distintos según el país que representa, aunque no lo sabe: los «países del Norte» tienen herramientas y conocimiento (reglas, lápices, tijeras), y los «países del Sur», casi solo materia prima (cartulina). Para producir, tienen que negociar entre ellos. Al final se compara lo que pasó con el comercio internacional real.
+Cuatro equipos tienen que fabricar cubos de cartulina. Cada uno recibe materiales distintos según el país que representa, aunque no lo sabe: los "países del Norte" tienen herramientas y conocimiento (reglas, lápices, tijeras), y los "países del Sur", casi solo materia prima (cartulina). Para producir, tienen que negociar entre ellos. Al final se compara lo que pasó con el comercio internacional real.
 
 ## Objetivos
 - Conocer y tomar conciencia de los mecanismos de intercambio desigual habituales en las relaciones comerciales entre países del Norte y del Sur.
@@ -162,7 +162,7 @@ Hagan la evaluación del juego (15 min):
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 18-19):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 18-19):**
 
 **Actividad 1. ¿Es justo el comercio internacional?**
 
@@ -193,4 +193,4 @@ Posteriormente se realiza la evaluación del juego en la que se analiza [15 min.
 | Equipo 4 | País Sur 2 | 8 | - | - | - | 1 |
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ rama_rovers:
 Una carrera de postas en la que hay que repartir objetos a todo el equipo y volver a juntarlos.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida.
 2. Delante de cada equipo, a cierta distancia, se pone una pila de objetos varios (una gorra, una taza, un cordón, una pelota, lo que haya). Cada pila tiene un objeto menos que la cantidad de jugadores del equipo, así alcanza justo para todos los que se quedan en la fila.
@@ -164,7 +164,7 @@ En una carrera de postas (también llamada de relevos) cada jugador hace su tram
 Teams in file, a heap of sundry articles put at a given distance in front of each team, one less article than there are players in each team. Front players run and pick up articles and run down one side of their team, giving one article to each player, and then up the other side, collecting them again, and put them back on the dump, running back to send off the next player. First team to finish win. Dropper must pick up any dropped article and regain his place.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, «Articles of War Relay». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, "Articles of War Relay". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

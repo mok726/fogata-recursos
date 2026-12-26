@@ -147,7 +147,7 @@ rama_rovers:
 Se marca una zona con muchos caminos y senderos. Una patrulla, con su mejor guía, hace de bandidos: tiene que quedarse dentro de la zona dos horas sin ser capturada, con diez minutos de ventaja. El resto se divide en patrullas chicas que, coordinándose, tienen que atraparla sin caer en sus emboscadas.
 
 ## Desarrollo
-Un juego grande al aire libre: una patrulla de «bandidos» tiene que mantenerse libre durante dos horas mientras el resto de la tropa la persigue.
+Un juego grande al aire libre: una patrulla de "bandidos" tiene que mantenerse libre durante dos horas mientras el resto de la tropa la persigue.
 
 1. Se marca una zona de unos 5 km por 5 km, con muchos caminos y senderos.
 2. Se elige una patrulla, la de los bandidos, al mando del mejor guía. Su objetivo es quedarse dentro de la zona durante unas dos horas sin que la capturen.
@@ -172,10 +172,10 @@ Mark off an area plentifully supplied with roads and foot- paths about three mil
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VI (Cyclists' Games), juego 3: «Brigand Hunting». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VI (Cyclists' Games), juego 3: "Brigand Hunting". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

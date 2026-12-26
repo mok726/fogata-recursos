@@ -180,7 +180,7 @@ Creá una pancarta con dos columnas para comparar el círculo virtuoso y el cír
 ## Cierre
 - ¿Qué acciones te llevan al círculo virtuoso?
 - ¿Cómo podemos evitar caer en el círculo vicioso?
-- ¿Qué compromiso adquieres para fortalecer el círculo virtuoso?
+- ¿Qué compromiso asumís para fortalecer el círculo virtuoso?
 
 ---
 ## Texto original completo de la actividad

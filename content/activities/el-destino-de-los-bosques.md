@@ -177,7 +177,7 @@ Investigá la cubierta forestal de cada continente y cuánto ha perdido. Creá u
 ## Cierre
 - ¿Qué patrones observaste en la pérdida de bosques entre continentes?
 - ¿Cómo afecta la pérdida de bosques a la vida en cada continente?
-- ¿Qué compromiso adquieres para contribuir a la conservación de los bosques?
+- ¿Qué compromiso asumís para contribuir a la conservación de los bosques?
 
 ---
 ## Texto original completo de la actividad

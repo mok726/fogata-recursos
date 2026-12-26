@@ -3,7 +3,7 @@ title: "Adivinen los Alimentos o Desenvuelvan el Binalot"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/adivinen-los-alimentos-o-desenvuelvan-el-binalot/"
-description: "Segunda etapa del parche Girl Powered Nutrition para 16 años o más: el programa de radio de las 10 explica el plato equilibrado y los tres tipos de malnutrición; el grupo arma una lista de compras adivinando ingredientes o fabrica «binalots» (adivinadores de papel) con los grupos de alimentos."
+description: "Segunda etapa del parche Girl Powered Nutrition para 16 años o más: el programa de radio de las 10 explica el plato equilibrado y los tres tipos de malnutrición; el grupo arma una lista de compras adivinando ingredientes o fabrica \"binalots\" (adivinadores de papel) con los grupos de alimentos."
 summary: "Aprender los grupos de alimentos, el plato equilibrado y los tipos de malnutrición."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
@@ -136,7 +136,7 @@ Segunda etapa (amarilla) del parche *Girl Powered Nutrition* para mayores. En el
 ## Objetivos
 Mensajes clave:
 - Para comer sano es importante seguir la guía alimentaria de nuestro país:
-  - Comer comidas equilibradas: una variedad de alimentos de todos los grupos y en las cantidades adecuadas («plato arcoíris»).
+  - Comer comidas equilibradas: una variedad de alimentos de todos los grupos y en las cantidades adecuadas ("plato arcoíris").
   - Comer menos alimentos procesados: no ayudan a que el cuerpo crezca ni a que se mantenga sano.
 - Una buena alimentación hace que el cuerpo funcione bien, lo ayuda a crecer y fortalece el sistema inmunológico. Cuando el cuerpo no recibe los nutrientes o la energía que necesita, nos cansamos fácil, nos enfermamos y es más probable sufrir malnutrición.
 
@@ -155,7 +155,7 @@ Un juego de movimiento corto.
 ### Entrada (15 min)
 1. Repasen el programa de las 9.
 2. El grupo elige cómo presentar el guion: actuarlo, grabarlo como pódcast o leerlo en grupos chicos. Mostrá la guía alimentaria en los momentos clave.
-3. Preguntá: ¿qué aprendieron de nuevo en el programa? ¿Qué entendemos por «plato arcoíris»? ¿Por qué conviene comer menos procesados?
+3. Preguntá: ¿qué aprendieron de nuevo en el programa? ¿Qué entendemos por "plato arcoíris"? ¿Por qué conviene comer menos procesados?
 
 ### Plato principal (30 min): elijan una opción
 **Opción A: Adivinen los alimentos.**
@@ -165,16 +165,16 @@ Un juego de movimiento corto.
 4. Charlen qué alimentos comen más y de cuáles tendrían que comer más y menos.
 
 **Opción B: Desenvuelvan el binalot.**
-1. Presentá el *binalot*: una forma filipina de servir comida envuelta en hojas de banano. ¡La tarea es hacer «binalots» de papel para descubrir qué hay adentro de los alimentos!
+1. Presentá el *binalot*: una forma filipina de servir comida envuelta en hojas de banano. ¡La tarea es hacer "binalots" de papel para descubrir qué hay adentro de los alimentos!
 2. Mostrá cómo usar el binalot de ejemplo (instrucciones abajo).
 3. Formen equipos chicos, cada uno con una guía alimentaria y una plantilla en blanco. Asigná un grupo de alimentos a cada equipo.
 4. Con la guía, cada equipo completa su binalot con ocho alimentos de su grupo.
 5. Al final, compartan los binalots y charlen de cuáles alimentos conviene comer más y de cuáles menos.
 
-**Cómo hacer y usar el binalot** (es el adivinador de papel que en muchos lugares llaman «comecocos»):
-- Cada binalot representa un grupo de alimentos. En las cuatro caras de afuera va el nombre o el dibujo de un alimento; adentro, en los ocho triángulos, ocho alimentos del grupo con un dato de cada uno, y debajo de cada solapa, para qué nos sirve ese grupo. Ejemplo del original para los alimentos proteicos: «el pollo es rico en proteínas, vitaminas y minerales», «la caballa es rica en proteínas, grasas y vitaminas», «las lentejas son ricas en proteínas, fibra, vitaminas y minerales», «los langostinos son ricos en proteínas y minerales», «el huevo es rico en proteínas y vitaminas», «la carne magra es rica en proteínas, grasas y vitaminas», «las almendras son ricas en proteínas, grasas y vitaminas», «los garbanzos son ricos en proteínas, hidratos de carbono y vitaminas»; y adentro: «la proteína nos da energía y nos ayuda a crecer».
+**Cómo hacer y usar el binalot** (es el adivinador de papel que en muchos lugares llaman "comecocos"):
+- Cada binalot representa un grupo de alimentos. En las cuatro caras de afuera va el nombre o el dibujo de un alimento; adentro, en los ocho triángulos, ocho alimentos del grupo con un dato de cada uno, y debajo de cada solapa, para qué nos sirve ese grupo. Ejemplo del original para los alimentos proteicos: "el pollo es rico en proteínas, vitaminas y minerales", "la caballa es rica en proteínas, grasas y vitaminas", "las lentejas son ricas en proteínas, fibra, vitaminas y minerales", "los langostinos son ricos en proteínas y minerales", "el huevo es rico en proteínas y vitaminas", "la carne magra es rica en proteínas, grasas y vitaminas", "las almendras son ricas en proteínas, grasas y vitaminas", "los garbanzos son ricos en proteínas, hidratos de carbono y vitaminas"; y adentro: "la proteína nos da energía y nos ayuda a crecer".
 - Doblado: 1) con los dibujos hacia abajo, doblá por las dos diagonales y desdoblá; 2) doblá las cuatro puntas hacia el centro; 3) dalo vuelta; 4) volvé a doblar las cuatro puntas hacia el centro; 5) doblá por la mitad y desdoblá; 6) doblá por la mitad hacia el otro lado, sin desdoblar.
-- Para usarlo: meté el pulgar y el índice de cada mano en los cuatro «bolsillos» y juntá los dedos para cerrarlo. Abrilo alternando: separá los pulgares de los índices, y después las dos manos entre sí. Cada vez que se abre muestra cuatro cosas escritas adentro.
+- Para usarlo: meté el pulgar y el índice de cada mano en los cuatro "bolsillos" y juntá los dedos para cerrarlo. Abrilo alternando: separá los pulgares de los índices, y después las dos manos entre sí. Cada vez que se abre muestra cuatro cosas escritas adentro.
 - Para jugar en grupo: alguien deletrea su nombre moviendo el binalot y lo deja abierto en la última letra; el resto elige un alimento de adentro; se abre la solapa y se lee el dato en voz alta.
 
 ### Recurso: Guion de la radio, programa de las 10
@@ -186,7 +186,7 @@ Un juego de movimiento corto.
 
 **PRESENTADOR 1:** Así es. Empecemos por recordar el mensaje de la señora Manzanares. Una buena alimentación es comer tres comidas equilibradas y tomar mucha agua limpia todos los días.
 
-**PRESENTADOR 2:** También trajo la guía alimentaria de nuestro país. Es un documento que nos ayuda a entender mejor cómo son las «comidas equilibradas».
+**PRESENTADOR 2:** También trajo la guía alimentaria de nuestro país. Es un documento que nos ayuda a entender mejor cómo son las "comidas equilibradas".
 
 *Mostrá la guía alimentaria. Pedí al grupo que nombre cada grupo de alimentos.*
 
@@ -194,11 +194,11 @@ Un juego de movimiento corto.
 
 *Señalá las proporciones de cada grupo en la guía. Asegurate de que todos entiendan de cuáles conviene comer más y de cuáles menos.*
 
-**PRESENTADOR 1:** También necesitamos variedad: ¡no comamos siempre lo mismo! A las comidas equilibradas les dicen «platos arcoíris» porque suelen ser coloridas. Para que sus comidas tengan color, incluyan siempre verduras y vayan cambiando las frutas y verduras que comen.
+**PRESENTADOR 1:** También necesitamos variedad: ¡no comamos siempre lo mismo! A las comidas equilibradas les dicen "platos arcoíris" porque suelen ser coloridas. Para que sus comidas tengan color, incluyan siempre verduras y vayan cambiando las frutas y verduras que comen.
 
 **PRESENTADOR 2:** Queremos conocer sus comidas sanas favoritas. ¡Sobre todo queremos escuchar a nuestros oyentes de otros países! Las líneas están abiertas. ¿Invitado 1?
 
-**INVITADO 1:** Hola. Soy [nombre], de Sri Lanka. Mi «plato arcoíris» favorito es el curry de yaca: tiene yaca, pollo, leche de coco, moringa (unas hojas) y arroz.
+**INVITADO 1:** Hola. Soy [nombre], de Sri Lanka. Mi "plato arcoíris" favorito es el curry de yaca: tiene yaca, pollo, leche de coco, moringa (unas hojas) y arroz.
 
 **PRESENTADOR 1:** ¡Suena riquísimo! Muchas gracias. Ahora el invitado 2, por favor presentate.
 
@@ -234,23 +234,23 @@ Un juego de movimiento corto.
 - Seguí la política de protección de tu organización, en especial para **evitar enfermedades y lastimaduras al preparar alimentos** (cuchillos, fuego, agua caliente).
 - Si van a probar o preparar comida, preguntá antes por **alergias, celiaquía, diabetes u otras dietas** (por salud, religión o elección) y respetalas. Lavado de manos con jabón antes de tocar alimentos.
 - Puede haber en el grupo quien no tenga comida suficiente en su casa. No pidas que cuenten lo que comen si no quieren y no juzgues lo que come ninguna familia: la idea es aprender, no señalar a nadie.
-- Hablá de alimentación sin hablar de pesos ni de cuerpos «lindos» o «feos». Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
+- Hablá de alimentación sin hablar de pesos ni de cuerpos "lindos" o "feos". Si notás que alguien come muy poco, se obsesiona con lo que come o se angustia con el tema, hablalo en privado con su familia.
 
 ## Notas para el educador
 - **Sobre el original:** el parche *Girl Powered Nutrition* (GPN) de la AMGS tiene seis etapas de color que se hacen en orden: verde, amarilla, naranja, turquesa, azul y roja. En cada una se elige **una** de dos actividades principales (en la roja hay una sola). Todo el parche lleva entre seis y siete horas, más una o dos semanas para la acción final. Las actividades son para chicas y chicos por igual; la etapa naranja pone el foco en lo que necesitan las chicas.
 - **Antes de empezar:** la AMGS pide leer su *Ficha Técnica de GPN* (folleto aparte, con toda la información nutricional) y transmitir los **mensajes clave** tal como están escritos. Cambié solo palabras para que suenen a la Argentina.
-- **La guía alimentaria:** donde el original dice «la guía alimentaria de su país», usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
-- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la «Promesa del Ananá», un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
-- **Calentamiento («¡Sigan moviéndose!»):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana («¡Pelá la banana, pelá, pelá…!» con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, «el director de orquesta» (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
+- **La guía alimentaria:** donde el original dice "la guía alimentaria de su país", usá las *Guías Alimentarias para la Población Argentina* (la gráfica circular de la alimentación diaria, enlazada en esta ficha). Sus grupos son: verduras y frutas; legumbres, cereales, papa, pan y pastas; leche, yogur y queso; carnes y huevos; aceites, frutas secas y semillas; y, aparte, los alimentos opcionales (dulces y grasas), que conviene comer poco. El original trae ejemplos de Tanzania, Filipinas, Sri Lanka y Madagascar: dejalos como color, pero buscá también ejemplos locales y baratos.
+- **Rastreador del Parche (opcional):** el original propone una hoja con seis secciones de color donde cada participante anota o dibuja lo que aprendió al final de cada etapa, más dos siluetas: el **ananá** (para la "Promesa del Ananá", un compromiso personal de mejorar lo que come) y la **palta** (para la acción final). Lo podés armar en una hoja A4.
+- **Calentamiento ("¡Sigan moviéndose!"):** cada etapa empieza con un juego de movimiento corto. Ideas del original: la canción de la banana ("¡Pelá la banana, pelá, pelá…!" con gestos), escribir nombres de alimentos con el cuerpo, la ensalada de frutas (todos sentados en ronda, cada uno es una fruta y cambia de lugar cuando la nombran), la papa caliente con un globo que no tiene que tocar el piso, un pequeño baile para que todos se sumen, "el director de orquesta" (uno adivina quién inicia los movimientos que el resto copia) y un partido corto de pelota.
 - **Espacio valiente:** el original propone escribir al comienzo, entre todos, un acuerdo de convivencia: tenemos curiosidad y hacemos preguntas, somos honestos, incluimos a todos, escuchamos, no juzgamos a nadie y cuidamos la confianza en nuestro cuerpo (**comer sano no es para ser más delgados ni más lindos**, es para crecer y estar bien).
 - **Encuesta del parche (opcional):** la AMGS ofrece una encuesta de diversidad de alimentos para hacer al principio y al final. Pide iniciales y fecha de nacimiento: si la usan, que sea voluntaria y sin datos que identifiquen a nadie.
-- **«¿No se pueden reunir?»:** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
+- **"¿No se pueden reunir?":** cada etapa trae una versión para hacer en casa con un adulto; está al final de cada ficha.
 - **El parche oficial** lo vende la AMGS (wagggs-shop.org) o se pide a la organización guía o scout nacional miembro de la AMGS. Para hacerlo completo, seguí las seis etapas de esta colección en orden.
 - **Si no se pueden reunir:** que lean el guion y clasifiquen los alimentos de su casa en los grupos.
-- **Si tienen tecnología:** que cada uno comparta su comida favorita y «compre» los ingredientes en un supermercado en línea (¡solo ponerlos en el carrito!).
+- **Si tienen tecnología:** que cada uno comparta su comida favorita y "compre" los ingredientes en un supermercado en línea (¡solo ponerlos en el carrito!).
 - La guía argentina tiene seis grupos (incluidos los opcionales): un binalot por grupo da justo para seis equipos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad «Actividades amarillas: Adivinen los alimentos / Desenvuelvan el Binalot».
+Asociación Mundial de las Guías Scouts. 2021. *Paquete de Actividades de Girl Powered Nutrition – Los Mayores (16 años o más)*. Actividad "Actividades amarillas: Adivinen los alimentos / Desenvuelvan el Binalot".

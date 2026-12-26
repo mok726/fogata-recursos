@@ -178,7 +178,7 @@ Organizá un concurso sobre nutrición en tu colegio con diferentes categorías 
 ## Cierre
 - ¿Qué preguntas te resultaron más difíciles?
 - ¿Qué aprendiste sobre nutrición?
-- ¿Qué compromiso adquieres para seguir aprendiendo?
+- ¿Qué compromiso asumís para seguir aprendiendo?
 
 ---
 ## Texto original completo de la actividad

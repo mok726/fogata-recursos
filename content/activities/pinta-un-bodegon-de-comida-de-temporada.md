@@ -175,7 +175,7 @@ Creá un dibujo con frutas y verduras de temporada para usar como guía de compr
 ## Cierre
 - ¿Qué frutas y verduras son de temporada en tu zona?
 - ¿Cómo ayuda comer alimentos de temporada?
-- ¿Qué compromiso adquieres para consumir alimentos de temporada?
+- ¿Qué compromiso asumís para consumir alimentos de temporada?
 
 ---
 ## Texto original completo de la actividad

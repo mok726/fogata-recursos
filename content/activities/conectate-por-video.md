@@ -9,7 +9,7 @@ summary: "Conectarse con otro grupo por video, aprendiendo a cuidarse en las vid
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Conéctate a través de video» (p. 61-62)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Conéctate a través de video\" (p. 61-62)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -162,10 +162,10 @@ Hacer y transmitir en vivo nos da la oportunidad de ser creadores y presentadore
 - Para menores de 13 años, la llamada la organiza y la abre un adulto, con la cuenta del grupo o de la organización, y con un adulto presente durante toda la conexión.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Conéctate a través de video», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Conéctate a través de video", traducida al rioplatense y adaptada.
 - Revisá la política de tu organización scout nacional sobre reuniones en línea con menores. El original cita guías de Girlguiding (Reino Unido) y de las Guías Católicas de Irlanda.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Conéctate a través de video».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Conéctate a través de video".

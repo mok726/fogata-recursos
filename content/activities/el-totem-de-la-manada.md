@@ -160,7 +160,7 @@ Una actividad para que la Manada construya su propio tótem: un palo con la Cabe
 2. Definí qué color de cinta corresponde a cada grupo de especialidades o logros en tu Manada.
 
 ## Desarrollo
-**Qué es un tótem.** B-P explica que «tótem» es una palabra de los pueblos originarios de América del Norte y quiere decir el emblema o escudo de una familia, el dibujo que la identifica y que se pintaba en sus cosas (da como ejemplo el emblema del Príncipe de Gales: tres plumas unidas por una cinta con el lema «Ich Dien», «Sirvo»). Esas familias tallaban sus tótems en postes altos de cedro, con el emblema arriba, casi siempre un animal, un pájaro o un pez, y lo veían como una especie de protector. Los lobatos de todo el mundo somos una gran familia, y nuestro emblema es la Cabeza de Lobo, la misma que llevan en el uniforme.
+**Qué es un tótem.** B-P explica que "tótem" es una palabra de los pueblos originarios de América del Norte y quiere decir el emblema o escudo de una familia, el dibujo que la identifica y que se pintaba en sus cosas (da como ejemplo el emblema del Príncipe de Gales: tres plumas unidas por una cinta con el lema "Ich Dien", "Sirvo"). Esas familias tallaban sus tótems en postes altos de cedro, con el emblema arriba, casi siempre un animal, un pájaro o un pez, y lo veían como una especie de protector. Los lobatos de todo el mundo somos una gran familia, y nuestro emblema es la Cabeza de Lobo, la misma que llevan en el uniforme.
 
 1. Se consigue o se hace una Cabeza de Lobo. Puede ser calada en madera con sierra de calar, o algún dirigente (un Viejo Lobo) la puede tallar en un bloque de madera.
 2. Se elige el palo: puede ser un bastón de fresno o cualquier palo derecho que les guste.

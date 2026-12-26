@@ -8,7 +8,7 @@ summary: "Una improvisación con misiones que chocan para ver el papel de cada u
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Lights, Camera, Action»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Lights, Camera, Action\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -62,7 +62,7 @@ references:
   - title: "Lights, Camera, Action"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -121,7 +121,7 @@ rama_rovers:
 # Luces, Cámara, Acción
 
 ## Resumen
-Tres grupos entran en escena uno detrás de otro, cada uno con una misión que choca con la de los demás. Al final descubren qué buscaba cada grupo y piensan cuánto escucharon y cuánto sólo actuaron. Es una actividad de la etapa «De Pie».
+Tres grupos entran en escena uno detrás de otro, cada uno con una misión que choca con la de los demás. Al final descubren qué buscaba cada grupo y piensan cuánto escucharon y cuánto sólo actuaron. Es una actividad de la etapa "De Pie".
 
 ## Objetivos
 - Mirar el papel que cada uno juega en construir paz o en armar conflictos.
@@ -145,12 +145,12 @@ Tres grupos entran en escena uno detrás de otro, cada uno con una misión que c
 4. A los dos minutos, el grupo B se suma e interrumpe la escena tranquila del grupo A actuando la suya durante dos minutos más. ¡Tienen que interactuar!
 5. A los dos minutos, el grupo C se suma y sigue las instrucciones de su tarjeta.
 6. Corten a los seis minutos de escena.
-7. El narrador pide que cada grupo lea su tarjeta y después dice: «Levanten la mano si…
+7. El narrador pide que cada grupo lea su tarjeta y después dice: "Levanten la mano si…
    - trataron de entender qué buscaban los otros grupos;
    - trataron de mostrar empatía y trabajar con los demás;
-   - sólo quisieron cumplir su misión.»
+   - sólo quisieron cumplir su misión."
 
-**Para leer en voz alta: qué es la paz y qué es construir paz.** «La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía.»
+**Para leer en voz alta: qué es la paz y qué es construir paz.** "La paz no es sólo que no haya guerra: es dignidad, seguridad y bienestar para todas las personas. Cada uno la define a su manera: puede ir desde estar bien con uno mismo y ver contentos a los que queremos hasta resolver los conflictos de una comunidad y terminar con la violencia y las prácticas dañinas en el mundo. **Construir paz** es ocuparse de los motivos por los que la gente se pelea y ayudar a que las personas manejen sus diferencias y conflictos sin violencia. Es muy importante crear buenas relaciones, personales y de grupo, entre personas de distintos orígenes, creencias, culturas y clases sociales. Entender por qué somos distintos, y por qué eso vale, nos ayuda a vivir en armonía."
 
 ## Cierre
 - ¿Cómo se sintieron en su papel? ¿Sabían qué estaba haciendo cada grupo? ¿Cómo reaccionaron ante los otros?
@@ -158,15 +158,15 @@ Tres grupos entran en escena uno detrás de otro, cada uno con una misión que c
 - ¿Cómo contribuimos al conflicto cuando actuamos más de lo que escuchamos?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 
 ## Texto original completo de la actividad
 
-Actividad «Lights, Camera, Action» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Lights, Camera, Action" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 LIGHTS, CAMERA, ACTION Look at the role you play in building peace or building conflicts. BE PREPARED This is an activity works best in groups of up to 13 people. YOU WILL NEED Printed/written scenario cards. ACTIVITY STEPS 1. Choose a narrator and divide your group into three, group A, B and C. If you have odd numbers of players, group ‘A’ should have the most people. 2. The narrator should read the definition of peace and peacebuilding on page eight, and then give each group their scenario. 3. Group A performs a two-minute role play to clearly act out their scenario. 4. After two minutes group B should join group A and interrupt their peaceful setting, by acting out their scenario for a further two minutes. Remember to interact with each other. 5. After two more minutes group C joins both groups and follows the instructions on their scenario card. 6. Stop after a total of six minutes of role play. 7. The narrator then reads out the following: Each group read out your scenarios. Raise your hand if: • You tried to understand what the other groups were trying to achieve. • You tried to show empathy and work with others. • You only wanted to complete your mission. 8. Let’s reflect • How did you feel about your role? Did you know what each group was doing? Or how did you react to the other groups? • Would knowing what everyone else was trying to achieve have changed the way you reacted? • How are you contributing to conflict by acting more than you are listening? Empathy means being able to understand and share the feelings of another person.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Lights, Camera, Action». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Lights, Camera, Action". London: WAGGGS.

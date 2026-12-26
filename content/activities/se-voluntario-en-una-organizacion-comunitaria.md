@@ -163,7 +163,7 @@ rama_rovers:
 # Sé Voluntario en una Organización Comunitaria
 
 ## Resumen
-Únete como voluntario a una organización comunitaria que trabaje en temas de nutrición.
+Sumate como voluntario a una organización comunitaria que trabaje en temas de nutrición.
 
 ## Preparación
 1. Buscá una ONG o asociación que trabaje con nutrición.
@@ -181,7 +181,7 @@ rama_rovers:
 ## Cierre
 - ¿Qué aprendiste como voluntario?
 - ¿Cómo contribuís a mejorar la nutrición en tu comunidad?
-- ¿Qué compromiso adquieres para seguir sirviendo a tu comunidad?
+- ¿Qué compromiso asumís para seguir sirviendo a tu comunidad?
 
 ---
 ## Texto original completo de la actividad

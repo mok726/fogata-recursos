@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Una carrera de postas en la que cada jugador va juntando su uniforme por el camino y se lo va poniendo.
 
 ## Desarrollo
-En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, «larga» al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
+En una carrera de postas (también llamada de relevos) cada jugador hace su tramo y, cuando vuelve, "larga" al siguiente de su equipo, por ejemplo tocándole la mano; recién entonces puede salir el otro.
 
 1. Los equipos se forman en fila india, uno detrás del otro, detrás de una línea de salida. Se marca un recorrido con varias paradas.
 2. Antes de empezar, se juntan algunas prendas del uniforme o del equipo de cada jugador y se reparten por las paradas, agrupadas por tipo: por ejemplo, todos los sombreros o gorras en un lugar, todos los pañuelos scouts en otro, todos los cinturones en otro.
@@ -168,7 +168,7 @@ Teams in file; different items of each player’s uniform or gear are placed at 
 Teams in file; each team has a coat and hat. Each first player runs to and from a given point putting on the coat and hat, doing up all buttons; on regaining his team he takes them off and hands them to the next, and so on. First team to finish wins. Clothes must not be begun to be removed till the player is back with his rank.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 87, «Equipment Relay» y n.º 68, «Dressing and Undressing Race». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 87, "Equipment Relay" y n.º 68, "Dressing and Undressing Race". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

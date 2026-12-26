@@ -165,7 +165,7 @@ Antes de empezar conviene aclarar dos palabras. El **claro** es el espacio libre
 
 **En campo abierto (variante del original):** si no hay bosque, el claro se marca con una línea blanca en el pasto o con estacas en las esquinas. Como no hay dónde esconderse, los jugadores se salvan más esquivando y corriendo que escondiéndose.
 
-**Por patrullas (variante del original):** las patrullas pasan una tras otra a «tener» el claro, es decir, a ser las que manchan, y tratan de atrapar al resto de la tropa en el menor tiempo posible. Solo el guía de la patrulla puede patear la pelota fuera del claro. En esta variante los atrapados quedan eliminados y no siguen jugando; por eso, como se quedan quietos mirando, no es tan buena para un día frío de invierno. Gana la patrulla que atrapa a todos en menos tiempo.
+**Por patrullas (variante del original):** las patrullas pasan una tras otra a "tener" el claro, es decir, a ser las que manchan, y tratan de atrapar al resto de la tropa en el menor tiempo posible. Solo el guía de la patrulla puede patear la pelota fuera del claro. En esta variante los atrapados quedan eliminados y no siguen jugando; por eso, como se quedan quietos mirando, no es tan buena para un día frío de invierno. Gana la patrulla que atrapa a todos en menos tiempo.
 
 ### Variante: Por patrullas
 Cada patrulla, por turno, "tiene" el claro y trata de atrapar a toda la tropa en el menor tiempo. Solo el guía patea la pelota.
@@ -184,10 +184,10 @@ This game is best played in a clearing in a wood, but can also be played in an o
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 19: «Kick It and Run». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 19: "Kick It and Run". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

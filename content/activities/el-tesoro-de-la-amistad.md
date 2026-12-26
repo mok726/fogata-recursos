@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, El tesoro de la Amistad"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El texto «El tesoro de la Amistad» (en Material de apoyo)"
+  - "El texto \"El tesoro de la Amistad\" (en Material de apoyo)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -148,16 +148,16 @@ rama_rovers:
 Se lee un texto en verso en el que la protagonista cuenta cómo es su amiga Daniela: divertida, generosa, atenta, y la que la anima, la ayuda y le pide perdón cuando se enojan. Después se charla sobre qué hace que una amistad sea de verdad.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«El Tesoro de la Amistad»](../../material/cuento-el-tesoro-de-la-amistad/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["El Tesoro de la Amistad"](../../material/cuento-el-tesoro-de-la-amistad/). El PDF de Manos Unidas trae además las ilustraciones.
 
-1. Leé a los protagonistas «El tesoro de la amistad».
+1. Leé a los protagonistas "El tesoro de la amistad".
 2. Al terminar, conversen a partir de preguntas como estas:
    - ¿Qué le gusta hacer a la protagonista con su amiga Daniela?
    - Es muy importante demostrar el cariño: ¿les demostramos a nuestros amigos que los queremos? Si no, ¿deberíamos hacerlo?
    - ¿Qué hay que hacer cuando nos enojamos con una amiga o un amigo?
 3. Explicá que es importante estar atentos a lo que les pasa a los amigos para ayudarlos si lo necesitan, animarlos si están tristes, incluirlos en los juegos y apoyarlos en lo que necesiten. Preguntá si lo hicieron alguna vez y dejá que cuenten.
 4. Pedí que cuenten qué les gusta hacer y qué comparten con sus amigos.
-5. Para terminar, recordá el último párrafo: «Este mensaje debes valorar: COMPARTIR, QUERERSE y PERDONAR hacen que la AMISTAD sea de VERDAD. Y si la cuidas… ¡el tesoro más grande tendrás!». Preguntá si les queda claro qué quiere decir.
+5. Para terminar, recordá el último párrafo: "Este mensaje debes valorar: COMPARTIR, QUERERSE y PERDONAR hacen que la AMISTAD sea de VERDAD. Y si la cuidas… ¡el tesoro más grande tendrás!". Preguntá si les queda claro qué quiere decir.
 
 ## Cierre
 - ¿Qué hacemos para cuidar a nuestros amigos?
@@ -219,6 +219,6 @@ COMPARTIR, QUERERSE y PERDONAR hacen que la AMISTAD sea de VERDAD.
 Y si la cuidas… ¡el tesoro más grande tendrás!
 
 ---
-**Fuente:** *El tesoro de la Amistad*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El tesoro de la Amistad*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

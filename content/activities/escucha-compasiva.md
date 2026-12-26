@@ -4,7 +4,7 @@ title: "Escucha Compasiva"
 duration: "75 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/escucha-compasiva/"
-description: "En grupos de cinco, uno cuenta una experiencia difícil y los demás escuchan cada uno con una «lente» distinta: hechos, valores, emociones y valores ocultos. Después se rotan los roles."
+description: "En grupos de cinco, uno cuenta una experiencia difícil y los demás escuchan cada uno con una \"lente\" distinta: hechos, valores, emociones y valores ocultos. Después se rotan los roles."
 summary: "Uno cuenta, cuatro escuchan: hechos, valores, emociones y lo que no se dice."
 
 # ========== AUTORÍA Y FUENTES ==========

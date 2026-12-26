@@ -4,7 +4,7 @@ title: "Detectives de Fuerzas"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/detectives-de-fuerzas/"
-description: "Con lápices de colores, la patrulla «pinta» las fuerzas en dibujos de construcciones: azul lo que se aplasta, rojo lo que se estira, verde lo que se dobla. Así descubre dónde hace falta reforzar."
+description: "Con lápices de colores, la patrulla \"pinta\" las fuerzas en dibujos de construcciones: azul lo que se aplasta, rojo lo que se estira, verde lo que se dobla. Así descubre dónde hace falta reforzar."
 summary: "Analizar con colores las fuerzas de una construcción."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Engineering for Scouts 3: Analysing forces» (2013)"
+  - title: "Ropes and Poles, \"Engineering for Scouts 3: Analysing forces\" (2013)"
     url: "https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-3-analysing.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -81,7 +81,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Engineering for Scouts 3: Analysing forces» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Engineering for Scouts 3: Analysing forces\" (CC BY-NC-SA 2.5)"
     year: 2013
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -158,7 +158,7 @@ Después de conocer las cuatro fuerzas y los triángulos, toca hacer de detectiv
 
 ## Notas para el educador
 - Un tronco entero, sin cepillar, es muy resistente a la flexión: así es como el árbol aguanta el viento.
-- Es la tercera ficha de la serie de «ingeniería para scouts», después de «Las Cuatro Fuerzas» y «Triángulos que No se Caen».
+- Es la tercera ficha de la serie de "ingeniería para scouts", después de "Las Cuatro Fuerzas" y "Triángulos que No se Caen".
 
 ---
-**Fuente:** adaptada de la entrada «Engineering for Scouts 3: Analysing forces» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-3-analysing.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Engineering for Scouts 3: Analysing forces" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/08/engineering-for-scouts-3-analysing.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -173,7 +173,7 @@ Cada grupo inventa su propia pequeña cultura, con reglas para caminar, hablar, 
 4. **Fusionarse.** Cuando se entienden, combinan sus culturas en una nueva, que también siguen.
 
 ## Notas para el educador
-- **Sugerencia de cierre:** ¿qué sintieron cuando la otra cultura hacía cosas «raras»? ¿Qué reglas costó más dejar? ¿Qué pasa en la vida real cuando conviven culturas distintas?
+- **Sugerencia de cierre:** ¿qué sintieron cuando la otra cultura hacía cosas "raras"? ¿Qué reglas costó más dejar? ¿Qué pasa en la vida real cuando conviven culturas distintas?
 - La ficha original no trae preguntas de cierre: las de arriba son un agregado.
 
 ---

@@ -11,7 +11,7 @@ summary: "Imaginar el trabajo ideal y compararlo con las propias destrezas para 
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 6 — Imagina tu Trabajo Ideal»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 6 — Imagina tu Trabajo Ideal\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,7 +34,7 @@ materials:
   - "Una bolsa de caramelos u otros objetos chicos (unos tres por participante)"
   - "Papel y lápices de repuesto"
   - "Utilería para la dramatización (opcional)"
-  - "Los tableros de «Futuro Ideal» (opcional)"
+  - "Los tableros de \"Futuro Ideal\" (opcional)"
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -152,9 +152,9 @@ Si no sabés adónde vas, es difícil llegar. El grupo repasa lo aprendido con u
 ## Preparación
 1. Escribí en un afiche los temas y objetivos de la sesión.
 2. Conseguí una bolsa de caramelos u otro regalito chico típico del lugar (unos tres por participante).
-3. Prepará a dos voluntarios para la dramatización «El trabajo ideal de Emma» (o pedí que alguien la lea en voz alta, o repartí copias).
+3. Prepará a dos voluntarios para la dramatización "El trabajo ideal de Emma" (o pedí que alguien la lea en voz alta, o repartí copias).
 4. Repasá las preguntas de la visualización y adaptalas si hace falta.
-5. Colgá el afiche del Puente hacia la Empleabilidad y, si querés, los tableros de «Futuro Ideal» de la sesión «Imaginá tu Futuro Ideal».
+5. Colgá el afiche del Puente hacia la Empleabilidad y, si querés, los tableros de "Futuro Ideal" de la sesión "Imaginá tu Futuro Ideal".
 
 ## Desarrollo
 **Motivación (30 minutos)**
@@ -166,30 +166,30 @@ Si no sabés adónde vas, es difícil llegar. El grupo repasa lo aprendido con u
 
 *B. Dramatización: el trabajo ideal de Emma (10 minutos)*
 1. Los voluntarios actúan la historia (ver Notas para el educador). Agradeceles y pedí un aplauso.
-2. Preguntá: «¿Qué problemas tiene la búsqueda de Emma?». Explicá el peligro de **responder a cualquier aviso de trabajo**, que es justamente lo que hace Emma, y pedí ideas para asegurarse de que un aviso es de un trabajo real y no los pone en riesgo. «¿Qué cree Lucy que Emma debería pensar para decidir qué trabajo busca? ¿Cómo la ayudaría saber qué trabajo busca?».
+2. Preguntá: "¿Qué problemas tiene la búsqueda de Emma?". Explicá el peligro de **responder a cualquier aviso de trabajo**, que es justamente lo que hace Emma, y pedí ideas para asegurarse de que un aviso es de un trabajo real y no los pone en riesgo. "¿Qué cree Lucy que Emma debería pensar para decidir qué trabajo busca? ¿Cómo la ayudaría saber qué trabajo busca?".
 
 **Información: ¡Imaginá tu trabajo ideal! (15 minutos)**
-1. «¿Alguna vez deseaste mucho algo y después pasó? Pensar mucho en algo no hace que suceda, pero tener una imagen de tus sueños puede ayudarte a ir hacia ellos. Vamos a soñar: cierren los ojos e imaginen las respuestas a lo que voy a preguntar». Si en el grupo a alguien le incomoda cerrar los ojos, que apoye la cabeza en los brazos sobre la mesa.
+1. "¿Alguna vez deseaste mucho algo y después pasó? Pensar mucho en algo no hace que suceda, pero tener una imagen de tus sueños puede ayudarte a ir hacia ellos. Vamos a soñar: cierren los ojos e imaginen las respuestas a lo que voy a preguntar". Si en el grupo a alguien le incomoda cerrar los ojos, que apoye la cabeza en los brazos sobre la mesa.
 2. Leé despacio, con pausas:
-   - «Imaginate dentro de cinco años. Tenés un trabajo maravilloso que te encanta. Estás contento porque hacés justo lo que siempre soñaste».
-   - «Son las 7 de la mañana y te preparás para ir a trabajar. ¿Qué ropa te ponés? ¿Usás uniforme? ¿Tenés que llevar alguna herramienta o equipo especial? ¿Cuál?».
-   - «Salís de tu casa. ¿Cómo llegás al trabajo? ¿Cuánto tardás? ¿Qué ves en el camino?».
-   - «Llegaste. Mirá alrededor. ¿Dónde trabajás? ¿En una oficina? ¿En el campo? ¿En el monte? ¿En un avión? ¿Cómo es el lugar? ¿Trabajás adentro o afuera?».
-   - «¿Estás solo o con alguien? ¿Con quién trabajás? ¿Cuántas personas?».
-   - «¿Qué sonidos escuchás? ¿El teclado de una computadora? ¿Máquinas? ¿Gente que habla, que se ríe?».
-   - «¿Qué idioma usás en el trabajo?».
-   - «Volviendo a casa te cruzás con un viejo amigo, tal vez de este curso. Hace cinco años que no se ven y te pregunta a qué te dedicás. ¿Qué le contestás?».
-3. «En un minuto volvemos al presente. Aprovechen para fijar bien la imagen y lo que sienten sobre su trabajo futuro, con todos los detalles, para poder contárnoslo».
+   - "Imaginate dentro de cinco años. Tenés un trabajo maravilloso que te encanta. Estás contento porque hacés justo lo que siempre soñaste".
+   - "Son las 7 de la mañana y te preparás para ir a trabajar. ¿Qué ropa te ponés? ¿Usás uniforme? ¿Tenés que llevar alguna herramienta o equipo especial? ¿Cuál?".
+   - "Salís de tu casa. ¿Cómo llegás al trabajo? ¿Cuánto tardás? ¿Qué ves en el camino?".
+   - "Llegaste. Mirá alrededor. ¿Dónde trabajás? ¿En una oficina? ¿En el campo? ¿En el monte? ¿En un avión? ¿Cómo es el lugar? ¿Trabajás adentro o afuera?".
+   - "¿Estás solo o con alguien? ¿Con quién trabajás? ¿Cuántas personas?".
+   - "¿Qué sonidos escuchás? ¿El teclado de una computadora? ¿Máquinas? ¿Gente que habla, que se ríe?".
+   - "¿Qué idioma usás en el trabajo?".
+   - "Volviendo a casa te cruzás con un viejo amigo, tal vez de este curso. Hace cinco años que no se ven y te pregunta a qué te dedicás. ¿Qué le contestás?".
+3. "En un minuto volvemos al presente. Aprovechen para fijar bien la imagen y lo que sienten sobre su trabajo futuro, con todos los detalles, para poder contárnoslo".
 
 **Práctica: compartimos nuestro trabajo ideal (35 minutos)**
 1. Que abran los ojos y se tomen cinco minutos para escribir o dibujar en su Plan de acción lo que imaginaron.
 2. De a dos, cada uno tiene cinco minutos para contarle al otro su trabajo ideal; después cambian. Avisá el cambio y cuando falten dos minutos.
 3. En plenario, quien quiera comparte su trabajo ideal. Recordá las normas del grupo: escuchar con apertura, respeto y aprecio.
-4. Preguntá: «¿Qué sentían al imaginarse en su trabajo ideal? ¿Qué fue lo que más los entusiasmó? ¿Se permitieron "pensar en grande" o trataron de ser realistas sobre lo posible en cinco años? Si sos chica, ¿pensaste solo en trabajos a los que suelen ir las chicas? Si sos chico, ¿solo en los que suelen elegir los chicos? ¿Por qué? ¿Aparecieron en tu imaginación obstáculos para tus metas? ¿Cuáles? ¿Por qué es importante este ejercicio? ¿Cómo lo vas a usar en tu búsqueda de trabajo?».
+4. Preguntá: "¿Qué sentían al imaginarse en su trabajo ideal? ¿Qué fue lo que más los entusiasmó? ¿Se permitieron 'pensar en grande' o trataron de ser realistas sobre lo posible en cinco años? Si sos chica, ¿pensaste solo en trabajos a los que suelen ir las chicas? Si sos chico, ¿solo en los que suelen elegir los chicos? ¿Por qué? ¿Aparecieron en tu imaginación obstáculos para tus metas? ¿Cuáles? ¿Por qué es importante este ejercicio? ¿Cómo lo vas a usar en tu búsqueda de trabajo?".
 
 **Aplicación: evaluamos nuestro trabajo ideal (20 minutos)**
-1. «Con tu trabajo ideal en mente, repasá lo que tenés en tu Plan de acción sobre tus intereses, destrezas, habilidades y fortalezas: el inventario de destrezas, tu futuro ideal (el tablero y las frases)». Si hiciste la sesión «¿Qué Aporto Yo al Mundo del Trabajo?», que también la repasen.
-2. «Compará esa imagen tuya con tu trabajo ideal. ¿Qué tan bien encajan? Escribí una frase corta en tu Plan de acción sobre por qué sos la persona indicada para tu trabajo ideal».
+1. "Con tu trabajo ideal en mente, repasá lo que tenés en tu Plan de acción sobre tus intereses, destrezas, habilidades y fortalezas: el inventario de destrezas, tu futuro ideal (el tablero y las frases)". Si hiciste la sesión "¿Qué Aporto Yo al Mundo del Trabajo?", que también la repasen.
+2. "Compará esa imagen tuya con tu trabajo ideal. ¿Qué tan bien encajan? Escribí una frase corta en tu Plan de acción sobre por qué sos la persona indicada para tu trabajo ideal".
 3. Recorré el salón para ver el trabajo y aclarar dudas.
 
 ## Cierre
@@ -197,11 +197,11 @@ Si no sabés adónde vas, es difícil llegar. El grupo repasa lo aprendido con u
 2. Podés recoger los Planes de acción para leerlos antes del próximo encuentro.
 
 ## Notas para el educador
-- **El trabajo ideal de Emma (dramatización):** Lucy y Emma son amigas del mismo barrio y terminaron la primaria juntas. El mes pasado Lucy consiguió un muy buen trabajo; Emma sigue buscando y le pidió ayuda. Lucy la visita y la encuentra desanimada. Lucy: «Amiga, ¿por qué esa cara? ¿Seguís sin suerte?». Emma: «¡Nada! Estoy re desanimada. No sé qué hago mal». Lucy: «Sentémonos y hablemos. ¿Qué trabajo estuviste buscando?». Emma: «De todo un poco. Voy atrás de cualquier oferta de la que me entero. Vi un cartel para trabajar desde casa y llamé, pero me hicieron un montón de preguntas que no supe contestar. Después supe de un trabajo en una carnicería, pero me dio asco la sangre en el piso. Después pensé en la oficina de mi tío, pero me dijo que primero tenía que aprender a tipear» (adaptalo a trabajos reales de la zona). Lucy: «Emma, parece que te postulás a cualquier cosa. ¿Te tomaste tiempo para pensar qué querés hacer de verdad? ¿Pensaste para qué sos buena?». Emma, en silencio y confundida: «Yo… creo que no lo sé». Lucy: «Amiga, si no sabés adónde vas, ¿cómo pensás llegar?».
-- **Avisos de trabajo seguros:** es un buen momento para hablar de las ofertas engañosas (pagar para que te den un trabajo, «trabajo desde casa» con ganancias fáciles, pedidos de datos personales o de viajar a otra ciudad sin referencias claras). En la Argentina, ante una oferta sospechosa de explotación o trata, se puede llamar gratis al 145.
+- **El trabajo ideal de Emma (dramatización):** Lucy y Emma son amigas del mismo barrio y terminaron la primaria juntas. El mes pasado Lucy consiguió un muy buen trabajo; Emma sigue buscando y le pidió ayuda. Lucy la visita y la encuentra desanimada. Lucy: "Amiga, ¿por qué esa cara? ¿Seguís sin suerte?". Emma: "¡Nada! Estoy re desanimada. No sé qué hago mal". Lucy: "Sentémonos y hablemos. ¿Qué trabajo estuviste buscando?". Emma: "De todo un poco. Voy atrás de cualquier oferta de la que me entero. Vi un cartel para trabajar desde casa y llamé, pero me hicieron un montón de preguntas que no supe contestar. Después supe de un trabajo en una carnicería, pero me dio asco la sangre en el piso. Después pensé en la oficina de mi tío, pero me dijo que primero tenía que aprender a tipear" (adaptalo a trabajos reales de la zona). Lucy: "Emma, parece que te postulás a cualquier cosa. ¿Te tomaste tiempo para pensar qué querés hacer de verdad? ¿Pensaste para qué sos buena?". Emma, en silencio y confundida: "Yo… creo que no lo sé". Lucy: "Amiga, si no sabés adónde vas, ¿cómo pensás llegar?".
+- **Avisos de trabajo seguros:** es un buen momento para hablar de las ofertas engañosas (pagar para que te den un trabajo, "trabajo desde casa" con ganancias fáciles, pedidos de datos personales o de viajar a otra ciudad sin referencias claras). En la Argentina, ante una oferta sospechosa de explotación o trata, se puede llamar gratis al 145.
 - Revisá con otro educador si las preguntas de la visualización son adecuadas para tu grupo y modificalas si no lo son.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

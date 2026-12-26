@@ -174,7 +174,7 @@ Enumerá cosas hechas con madera en tu hogar. Discutí pros y contras de cortar 
 ## Cierre
 - ¿Qué aprendiste sobre el uso de la madera en tu hogar?
 - ¿Cómo podemos usar la madera de manera sostenible?
-- ¿Qué compromiso adquieres para consumir madera responsablemente?
+- ¿Qué compromiso asumís para consumir madera responsablemente?
 
 ---
 ## Texto original completo de la actividad

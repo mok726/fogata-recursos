@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -76,7 +76,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -139,11 +139,11 @@ rama_rovers:
 Una dinámica corta sobre la importancia de poder elegir y tomar decisiones. Los lobatos descubren que elegir siempre significa dejar algo.
 
 ## Desarrollo
-1. En grupos de 4 o 5, o de a uno, plantéenles una situación: «A la tarde puedo mirar la tele, leer o repasar matemáticas».
+1. En grupos de 4 o 5, o de a uno, plantéenles una situación: "A la tarde puedo mirar la tele, leer o repasar matemáticas".
 2. Charlen: ¿por qué elegiría una cosa y no otra?
 3. Comparen dos opciones:
-   - «Repaso matemáticas porque la maestra me dijo que tenía que practicar. Después leo y dejo la tele para el sábado».
-   - «Me paso toda la tarde jugando porque las matemáticas son aburridas. Mañana le pido la tarea a alguien y la copio».
+   - "Repaso matemáticas porque la maestra me dijo que tenía que practicar. Después leo y dejo la tele para el sábado".
+   - "Me paso toda la tarde jugando porque las matemáticas son aburridas. Mañana le pido la tarea a alguien y la copio".
 4. Compartan unos consejos: elegí con el corazón y con la cabeza; escuchá los buenos consejos de quienes te quieren; no dejes que nadie te quite la libertad de elegir.
 5. Cada uno escribe sus 3 conclusiones y, si quiere, las comparte con la Manada.
 6. **Desafío de la semana:** todos los días, elegir la mejor de dos opciones. Por ejemplo: portarme bien o mal en clase, prestar atención o no, jugar bien con mis amigos o pelearme.

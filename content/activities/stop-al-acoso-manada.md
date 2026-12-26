@@ -4,12 +4,12 @@ duration: "2 h a 2 h 15"
 duration_detail: "Descubrir las situaciones 20 a 30 min, preparar las escenas 20 min, presentarlas y charlarlas 45 a 60 min, conclusión y carta 20 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/stop-al-acoso-manada/"
-description: "Cinco situaciones de acoso entre lobatos (un pañuelo escondido, la merienda robada, una nena excluida en el comedor, sustos de noche en el campamento, las tareas más pesadas siempre para los mismos): los grupos las actúan, imaginan cómo siguen, charlan sobre víctimas, acosadores y testigos, y arman una carta «cero acoso»."
+description: "Cinco situaciones de acoso entre lobatos (un pañuelo escondido, la merienda robada, una nena excluida en el comedor, sustos de noche en el campamento, las tareas más pesadas siempre para los mismos): los grupos las actúan, imaginan cómo siguen, charlan sobre víctimas, acosadores y testigos, y arman una carta \"cero acoso\"."
 summary: "Actuar situaciones de acoso entre lobatos y pensar cómo salir de ellas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Harcel'stop» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Harcel'stop\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,16 +52,16 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1261-harcel_stop"
-    caption: "Ficha original: «Harcel'stop» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Harcel'stop\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://www.youtube.com/watch?v=zeAjp6B_DNs"
-    caption: "«C’est quoi le harcèlement à l’école ?» – 1 jour, 1 question (en francés)"
+    caption: "\"C’est quoi le harcèlement à l’école ?\" – 1 jour, 1 question (en francés)"
     icon: "youtube"
   - url: "https://www.1jour1actu.com/france/cest-quoi-le-cyberharcelement"
-    caption: "«C’est quoi le cyberharcèlement ?» – 1jour1actu (en francés)"
+    caption: "\"C’est quoi le cyberharcèlement ?\" – 1jour1actu (en francés)"
     icon: "link"
 files: []
 references:
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -123,7 +123,7 @@ rama_rovers:
 # Stop al Acoso: Escenas en la Manada
 
 ## Resumen
-Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta «cero acoso» para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «convivir» (en el original, «Harcel’Stop»: *harcèlement*, acoso, + *stop*), para Louveteaux (Manada).
+Los protagonistas descubren situaciones de acoso, las actúan en pequeñas escenas, imaginan cómo siguen y charlan sobre los personajes, sus emociones, el papel de los testigos y cómo salir de la situación. Terminan con una carta "cero acoso" para el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "convivir" (en el original, "Harcel’Stop": *harcèlement*, acoso, + *stop*), para Louveteaux (Manada).
 
 ## Objetivos
 - Fortalecer la cohesión del grupo.
@@ -161,7 +161,7 @@ Los nombres son de ejemplo (Baloo es un dirigente). La lista no es completa: sir
    - ¿Cómo reacciona Karim? ¿Y Arturo, Luis y Sam? ¿Cómo reaccionan los dirigentes cuando se enteran?
 3. **En el comedor.** En el campamento, a la hora de comer, los lobatos se sientan por seisenas. A Fatou, una nena de piel oscura, siempre la sientan en la punta. Y cuando se sienta en el medio, Paulina, la guía de seisena, y Aidan, el subguía, la empujan y le dicen que su lugar es la punta. Paulina sirve a toda la seisena y a ella siempre la sirve última. Fatou siente que los demás no se animan a mirarla. Nadie les dice nada a Paulina y Aidan.
    - ¿Cómo reacciona Fatou? ¿Y Aidan y Paulina? ¿Y los demás lobatos de la seisena? ¿Cómo reaccionan los dirigentes cuando se enteran?
-4. **Sustos de noche.** En el campamento, Baloo le pidió a Kelly, una loba del último año, que fuera la responsable de la habitación. La primera noche, Kelly le pidió a Sofía, que tenía el colchón al lado del suyo, que lo corriera al otro lado. Sofía no quiso, pero Kelly y dos amigas le movieron el colchón a la fuerza y le tiraron sus cosas encima. Como todas se reían, Sofía se hizo a un lado. Más tarde, apenas se durmió, Kelly fue a despertarla asustándola. Este «ritual» hace reír mucho a Kelly y sus amigas. Otras chicas también se ríen… ¡pero Sofía no!
+4. **Sustos de noche.** En el campamento, Baloo le pidió a Kelly, una loba del último año, que fuera la responsable de la habitación. La primera noche, Kelly le pidió a Sofía, que tenía el colchón al lado del suyo, que lo corriera al otro lado. Sofía no quiso, pero Kelly y dos amigas le movieron el colchón a la fuerza y le tiraron sus cosas encima. Como todas se reían, Sofía se hizo a un lado. Más tarde, apenas se durmió, Kelly fue a despertarla asustándola. Este "ritual" hace reír mucho a Kelly y sus amigas. Otras chicas también se ríen… ¡pero Sofía no!
    - ¿Cómo reacciona Sofía? ¿Y Kelly y sus amigas? ¿Y las demás lobas de la habitación? ¿Cómo reaccionan los dirigentes cuando se enteran?
 5. **Las ollas sucias.** En el campamento, cada mañana se reparten las tareas del día entre las seisenas. En la seisena verde, Adrián, el guía, reparte los papeles. A Kevin y Teo siempre les tocan las tareas más pesadas (como lavar las ollas enormes y las sartenes más difíciles). Es muy injusto. Y cuando Kevin y Teo se animan a decir que no están de acuerdo, Adrián los insulta de todo. Los demás se ríen mucho. Kevin ya se lo contó a Emma. A ella no le parece justo, pero no se anima a decirle nada a Adrián, porque tiene miedo de que también le toquen las tareas pesadas.
    - ¿Cómo reaccionan Kevin y Teo? ¿Y Adrián? ¿Y Emma? ¿Y los demás lobatos de la seisena? ¿Cómo reaccionan los dirigentes cuando se enteran?
@@ -171,23 +171,23 @@ Si en un grupo hay más chicos que personajes, pueden inventar otros, incluso di
 ## Cierre
 
 ### Conclusión
-El dirigente pide una conclusión corta: «Si me encuentro en una situación como las que vimos, tengo que…»
+El dirigente pide una conclusión corta: "Si me encuentro en una situación como las que vimos, tengo que…"
 - **como víctima:** hablarlo con un adulto de confianza o con otro scout de confianza;
 - **como testigo:** mi papel es muy importante, porque muchas veces la situación no se resuelve porque los testigos no hablan. Tengo que contárselo a un adulto o a otro scout que se lo haga llegar a los adultos.
 
-También se puede preguntar qué esperan de los dirigentes: «Para vos, ¿qué tendrían que hacer los dirigentes ante una situación así?», «¿Qué hacés si los adultos a los que les contaste no reaccionan?» (buscar otros adultos de confianza…).
+También se puede preguntar qué esperan de los dirigentes: "Para vos, ¿qué tendrían que hacer los dirigentes ante una situación así?", "¿Qué hacés si los adultos a los que les contaste no reaccionan?" (buscar otros adultos de confianza…).
 
 Dejá que cada uno se exprese sin juzgarlo. Si alguien no quiere hablar, no insistas. La reflexión puede seguir después de la actividad, y quizás alguno cuente algo que vivió en el grupo o en la escuela: háblenlo en el equipo de dirigentes y, si hace falta, con otras personas, para tomar la mejor actitud.
 
-### La carta «cero acoso»
-Para terminar, propongan armar una carta para que la Manada sea un lugar «cero acoso». La pregunta de partida puede ser: «¿Cómo hacemos para que estas situaciones no pasen entre nosotros y para que cada uno se sienta bien y respetado?». Los chicos proponen ideas y reglas, como «Pido permiso antes de sacarle una foto a alguien» o «Si escucho un rumor, lo freno». Las anotan en un afiche y la firman en señal de acuerdo.
+### La carta "cero acoso"
+Para terminar, propongan armar una carta para que la Manada sea un lugar "cero acoso". La pregunta de partida puede ser: "¿Cómo hacemos para que estas situaciones no pasen entre nosotros y para que cada uno se sienta bien y respetado?". Los chicos proponen ideas y reglas, como "Pido permiso antes de sacarle una foto a alguien" o "Si escucho un rumor, lo freno". Las anotan en un afiche y la firman en señal de acuerdo.
 
 ## Seguridad
 - Esta actividad puede hacer aparecer situaciones dolorosas o que algún chico esté viviendo ahora. Si alguien cuenta algo, escuchalo aparte, sin juzgar, creele y no prometas guardar el secreto. Hablalo con el equipo de dirigentes y seguí el protocolo de cuidado y protección de tu organización scout nacional.
 - Si hace falta, derivá a profesionales: en Argentina, por ejemplo, la Línea 102 de cada provincia, gratuita, para chicos y adolescentes.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Pistas de respuesta (anexo 2 del original).** Las respuestas dependen de cómo los chicos actúen los papeles. Algunas claves:
   - *Quién es quién:* quien acosa (Marie; Arturo; Paulina y Aidan; Kelly; Adrián), la víctima (Julia; Karim; Fatou; Sofía; Kevin y Teo) y dos tipos de testigos: los que ven y no hacen nada (Layla; Sam; los demás lobatos de la seisena; las otras chicas; Emma) y los que ven y se suman o se ríen (Lucía; Luis; Aidan; las amigas de Kelly; los demás de la seisena verde). Algunos personajes pueden verse como acosadores o como testigos, según cómo los actúen.
@@ -196,13 +196,13 @@ Para terminar, propongan armar una carta para que la Manada sea un lugar «cero 
   - *Los testigos:* que nadie cuestione a quien acosa lo confirma en que lo que hace está bien y lo anima a seguir.
   - *Cómo salir:* que la víctima hable con un dirigente (o con otro lobato de confianza); que los testigos, juntos, frenen a quien acosa y les cuenten a los dirigentes o a sus familias. **Todas las situaciones necesitan la intervención de adultos.**
 - **El campamento:** en el original, la situación 4 pasa en una habitación compartida. Si en tu grupo duermen en carpas, adaptala.
-- **Para ir más lejos:** la ficha original propone dos videos cortos en francés de «1 jour, 1 question» sobre el acoso y el ciberacoso (ver enlaces).
+- **Para ir más lejos:** la ficha original propone dos videos cortos en francés de "1 jour, 1 question" sobre el acoso y el ciberacoso (ver enlaces).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Harcel'stop»
+### Louveteaux: "Harcel'stop"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1261-harcel_stop>
 
@@ -243,10 +243,10 @@ Les situations (annexe 1) sont imprimées, découpées et affichées un peu par
 
 - Les scouts prennent le temps, individuellement ou par petits groupes, de découvrir les récits.
 - L’animateur interpelle les scouts :
-- « Que peut-on dire des situations que vous avez découvertes ? »
-- « Est-ce violent ? Pourquoi ? »
-- « Est-ce du harcèlement ? Pourquoi ? »
-- « Le harcèlement, qu’est-ce que c’est ? »
+- " Que peut-on dire des situations que vous avez découvertes ? "
+- " Est-ce violent ? Pourquoi ? "
+- " Est-ce du harcèlement ? Pourquoi ? "
+- " Le harcèlement, qu’est-ce que c’est ? "
 
 Point d’attention : L’animateur peut s’aider des informations de la page consacrée au harcèlement sur lesscouts.be.
 
@@ -266,40 +266,40 @@ Point d’attention : Il est conseillé que les présentations se fassent en pr
 
 Après chaque présentation, l’animateur engage la discussion en s’aidant de ces questions :
 
-1. « Qui sont les personnages de l’histoire et leur rôle dans la situation ? »
+1. " Qui sont les personnages de l’histoire et leur rôle dans la situation ? "
 
 - le(s) harceleur(s)
 - la (les) victime(s)
 - les témoins
 
-2. « Quelles sont les émotions de chaque personnage ? »
+2. " Quelles sont les émotions de chaque personnage ? "
 
-3. « Quelle forme de violence est utilisée (physique/verbale/relationnelle/matérielle) ? »
+3. " Quelle forme de violence est utilisée (physique/verbale/relationnelle/matérielle) ? "
 
-4. « Quel rôle les témoins jouent-ils ? »
+4. " Quel rôle les témoins jouent-ils ? "
 
-5. « Comment pourrait-on sortir de cette situation de harcèlement ? »
+5. " Comment pourrait-on sortir de cette situation de harcèlement ? "
 
 Point d’attention : L’annexe 2 propose des éléments de réponses pour chaque situation. L’animateur peut aussi s’appuyer sur ce qui a été échangé durant l’étape 1 pour faire des liens avec ce qui s’est vécu.
 
 Étape 4 : En conclusion…
 
-À la fin des présentations, l’animateur peut demander aux scouts une petite conclusion telle que : « Si je me retrouve dans une situation comme celles que nous avons vues, alors je dois… »
+À la fin des présentations, l’animateur peut demander aux scouts une petite conclusion telle que : " Si je me retrouve dans une situation comme celles que nous avons vues, alors je dois… "
 
 - en tant que victime (en parler à un adulte en qui j’ai confiance ou à un autre scout en qui j’ai confiance) ;
 - en tant que témoin (mon rôle est très important : c’est en partie parce que les témoins ne parlent pas que la situation ne se résout pas. Je dois en parler à un adulte ou à un autre scout qui saura relayer mon témoignage vers les adultes.).
 
-L’animateur peut également demander ce que les scouts attendent des animateurs s’ils sont confrontés à ce type de situation. « Pour toi, que devraient faire les animateurs face à ce type de situation ? », « Que faire si les adultes à qui tu as parlé ne réagissent pas ? » (trouver d’autres adultes de confiance…)
+L’animateur peut également demander ce que les scouts attendent des animateurs s’ils sont confrontés à ce type de situation. " Pour toi, que devraient faire les animateurs face à ce type de situation ? ", " Que faire si les adultes à qui tu as parlé ne réagissent pas ? " (trouver d’autres adultes de confiance…)
 
 Point d’attention : Il est important de laisser chaque scout s’exprimer sans émettre de jugement. Si certains ne souhaitent pas s’exprimer, il est inutile d’insister pour que chacun parle. La réflexion va peut-être se prolonger au-delà de l’activité. Peut-être certains vont-ils se confier sur des situations vécues ici ou à l’école. Parlez-en en staff et si nécessaire à d’autres personnes pour adopter la meilleure attitude (staff d’unité, équipe fédérale, le 21 via lesscouts@lesscouts.be).
 
 Étape 5 : Charte
 
-Pour terminer, l’animateur propose de réaliser une charte afin que le groupe soit une section « zéro harcèlement ».
+Pour terminer, l’animateur propose de réaliser une charte afin que le groupe soit une section " zéro harcèlement ".
 
-La question de départ peut être : « Comment faire pour que de telles situations n’arrivent pas au sein de notre section et que chaque scout se sente bien et respecté ? »
+La question de départ peut être : " Comment faire pour que de telles situations n’arrivent pas au sein de notre section et que chaque scout se sente bien et respecté ? "
 
-Les scouts émettent leurs idées et formulent des règles telles que : « Demande l’autorisation avant de prendre une photo de quelqu’un. », « Je stoppe les rumeurs si j’en entends. », etc. Ces règles sont notées sur un panneau et formeront une charte que les scouts signeront en guise d’accord.
+Les scouts émettent leurs idées et formulent des règles telles que : " Demande l’autorisation avant de prendre une photo de quelqu’un. ", " Je stoppe les rumeurs si j’en entends. ", etc. Ces règles sont notées sur un panneau et formeront une charte que les scouts signeront en guise d’accord.
 
 Pour aller plus loin…
 

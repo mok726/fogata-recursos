@@ -146,7 +146,7 @@ rama_rovers:
 Un juego cortito y rápido para meter en medio de otro juego o de cualquier actividad, y que todos estén atentos.
 
 ## Desarrollo
-1. Mientras se está jugando a cualquier otra cosa, el Viejo Lobo (el dirigente de la Manada) grita de golpe una orden como «¡Tocá hierro!», «¡Tocá madera!» o «¡Tocá algo amarillo!».
+1. Mientras se está jugando a cualquier otra cosa, el Viejo Lobo (el dirigente de la Manada) grita de golpe una orden como "¡Tocá hierro!", "¡Tocá madera!" o "¡Tocá algo amarillo!".
 2. Enseguida todos los lobatos corren a tocar algo de ese material o de ese color: una reja, un banco, una pelota amarilla, lo que encuentren.
 3. El último en tocar algo que corresponda pierde un punto.
 4. Después se sigue con el juego que se estaba haciendo, hasta la próxima orden.

@@ -174,7 +174,7 @@ Aprendé sobre importantes conferencias y eventos relacionados con el cambio cli
 ## Cierre
 - ¿Qué eventos te parecieron más importantes y por qué?
 - ¿Cómo han evolucionado las políticas climáticas a lo largo del tiempo?
-- ¿Qué compromiso adquieres para involucrarte en acciones climáticas?
+- ¿Qué compromiso asumís para involucrarte en acciones climáticas?
 
 ---
 ## Texto original completo de la actividad

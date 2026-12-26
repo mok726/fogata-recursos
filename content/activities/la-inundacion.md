@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -159,7 +159,7 @@ Armá una lista de objetos. Por ejemplo:
 - Tus zapatillas preferidas.
 
 ## Desarrollo
-1. Leé la situación: «Volvés de vacaciones y hace tres días que llueve en tu ciudad. Al llegar a casa, la policía avisa que hay que evacuar porque el río puede romper la represa. Te dejan entrar dos minutos. Solo podés sacar cuatro cosas. ¿Cuáles salvás?»
+1. Leé la situación: "Volvés de vacaciones y hace tres días que llueve en tu ciudad. Al llegar a casa, la policía avisa que hay que evacuar porque el río puede romper la represa. Te dejan entrar dos minutos. Solo podés sacar cuatro cosas. ¿Cuáles salvás?"
 2. Cada uno elige sus cuatro cosas en 5 minutos.
 3. En grupos de 4 o 5, tienen 15 minutos para elegir cuatro cosas **entre todos**. No se vota: se decide solo lo que todos aceptan.
 4. Cada grupo cuenta qué salvó y por qué.

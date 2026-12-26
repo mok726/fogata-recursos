@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Finding the middle of a pole» (2013)"
+  - title: "Ropes and Poles, \"Finding the middle of a pole\" (2013)"
     url: "https://ropesandpoles.blogspot.com/2013/11/finding-middle-of-pole.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -82,7 +82,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Finding the middle of a pole» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Finding the middle of a pole\" (CC BY-NC-SA 2.5)"
     year: 2013
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -161,7 +161,7 @@ Cada patrulla recibe un palo y un método al azar. Gana la que marca el medio m�
 
 ## Notas para el educador
 - Saber más de una forma de hacer algo siempre sirve. Es una buena excusa para hablar de medir, equilibrio y centro de gravedad.
-- Varios de estos métodos los propusieron lectores del blog en una segunda entrada: «More methods for finding the middle of a pole» (2013).
+- Varios de estos métodos los propusieron lectores del blog en una segunda entrada: "More methods for finding the middle of a pole" (2013).
 
 ---
-**Fuente:** adaptada de la entrada «Finding the middle of a pole» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/11/finding-middle-of-pole.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Finding the middle of a pole" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2013/11/finding-middle-of-pole.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

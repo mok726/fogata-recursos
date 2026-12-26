@@ -8,9 +8,9 @@ summary: "Un mazo de preguntas para hablar de los cambios de la adolescencia."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «¡Cuánto he cambiado!», área Afectividad, p. 147. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"¡Cuánto he cambiado!\", área Afectividad, p. 147. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -50,7 +50,7 @@ tags:
   - "autoconocimiento"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -132,7 +132,7 @@ El Equipo de Unidad prepara un mazo por patrulla. Cada carta, una pregunta sobre
 1. En un lugar cómodo y privado, sentados en ronda, el mazo circula. Alguien empieza leyendo la primera carta.
 2. Quien la lee tiene dos opciones:
    - responde, y los demás solo escuchan, sin intervenir;
-   - dice «paso».
+   - dice "paso".
    En el original, si alguien pasa, los demás dicen lo que creen que respondería, sin que esa persona pueda comentar. Ver la nota de abajo.
 3. El mazo pasa al siguiente, que saca otra carta (puede mezclar antes). Si le toca una ya leída, toma la que sigue.
 4. Cuando todos leyeron una, se puede dar otra vuelta si hay tiempo e interés.
@@ -141,18 +141,18 @@ El Equipo de Unidad prepara un mazo por patrulla. Cada carta, una pregunta sobre
 Un tiempo final en el que cada uno puede comentar lo que quiera, sobre sí mismo o sobre lo dicho por otros: es el momento de quienes pasaron o no tuvieron ocasión de hablar. El dirigente cuida que sea un diálogo de apoyo y respeto: es la parte más rica de la actividad.
 
 ## Notas para el educador
-- **Recomendación de Fogata:** cuando alguien dice «paso», que pase y listo, sin que los demás respondan por él. Que otros opinen sobre el cuerpo o los sentimientos de un compañero que eligió no hablar lo puede exponer y lastimar.
-- Revisá las preguntas antes: sacá las que no sean adecuadas para tu grupo y evitá «¿Qué cosas nunca les contaría a mis padres?» si no podés garantizar un clima muy seguro.
+- **Recomendación de Fogata:** cuando alguien dice "paso", que pase y listo, sin que los demás respondan por él. Que otros opinen sobre el cuerpo o los sentimientos de un compañero que eligió no hablar lo puede exponer y lastimar.
+- Revisá las preguntas antes: sacá las que no sean adecuadas para tu grupo y evitá "¿Qué cosas nunca les contaría a mis padres?" si no podés garantizar un clima muy seguro.
 - Si alguien cuenta algo que indica riesgo (autolesión, abuso, violencia, un trastorno alimentario), seguí el protocolo de protección de tu asociación y hablalo luego a solas.
 - Mejor por patrulla que en Unidad, y con un dirigente con quien los chicos tengan confianza.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «¡Cuánto he cambiado!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "¡Cuánto he cambiado!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¡Cuánto he cambiado!» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¡Cuánto he cambiado!" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¡CUÁNTO HE CAMBIADO!
 

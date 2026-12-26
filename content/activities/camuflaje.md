@@ -9,7 +9,7 @@ summary: "Mimetizarse a la vista y descubrir a los camuflados."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -67,7 +67,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -80,7 +80,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -146,11 +146,11 @@ Juego de observación: seis jugadores se camuflan a la vista, sin esconderse det
 Nada hay de original en el camuflaje, pero pocos acampantes lo practican o tratan de descubrir a quienes lo hacen. Este juego junta esas dos prácticas de la observación.
 
 1. El grupo se divide en equipos de seis.
-2. Mientras el resto del grupo está fuera de la zona de juego, el conductor le pide a cada uno de los seis integrantes de un equipo que se ubiquen «disimulados» dentro de un perímetro al que no van a poder entrar los que los buscan.
+2. Mientras el resto del grupo está fuera de la zona de juego, el conductor le pide a cada uno de los seis integrantes de un equipo que se ubiquen "disimulados" dentro de un perímetro al que no van a poder entrar los que los buscan.
 3. **Regla fundamental:** cada escondido tiene que mantener **contacto visual permanente** con quien lo busca y **no puede estar detrás** de ningún objeto (no es una escondida). Tienen que camuflarse o mimetizarse siempre a la vista de los buscadores.
 4. Una vez ubicados, se lleva al resto del grupo a recorrer el perímetro de la zona, sin entrar. Se les dice que los están vigilando seis acampantes ocultos y que tienen que descubrirlos en un tiempo acordado.
 5. Cuando se termina el tiempo, se les pide a los que no fueron descubiertos que se muevan y muestren dónde estaban.
-6. Cambian los roles. Gana el equipo que, al camuflarse, tuvo menos «descubiertos».
+6. Cambian los roles. Gana el equipo que, al camuflarse, tuvo menos "descubiertos".
 
 ## Cierre
 - ¿Qué delató a los que descubrieron: el color, la forma, el movimiento, el brillo?
@@ -158,13 +158,13 @@ Nada hay de original en el camuflaje, pero pocos acampantes lo practican o trata
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - Se puede jugar de día o al atardecer: con poca luz es más difícil para los dos lados.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -181,6 +181,6 @@ Una vez ubicados, se lleva el resto del Grupo a recorrer el perímetro de la zon
 Ganará aquel equipo que, al camouflagearse, haya tenido menor cantidad de "descubiertos".
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Camouflage». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Camouflage". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

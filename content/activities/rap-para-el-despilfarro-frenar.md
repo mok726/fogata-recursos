@@ -4,7 +4,7 @@ title: "Rap para el Despilfarro Frenar"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/rap-para-el-despilfarro-frenar/"
-description: "Los chicos le ponen música al rap del cuento «Esta historia es la pera» y componen su propio rap contra el desperdicio de alimentos."
+description: "Los chicos le ponen música al rap del cuento \"Esta historia es la pera\" y componen su propio rap contra el desperdicio de alimentos."
 summary: "Un rap contra el desperdicio de comida, para cantar y componer."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -31,7 +31,7 @@ age_group:
 materials:
   - "La letra del rap (en el material original)"
   - "Bases rítmicas para rap (opcional)"
-  - "Los decálogos hechos en «Haciendo campaña»"
+  - "Los decálogos hechos en \"Haciendo campaña\""
 tools: []
 responsible:
   - Educador o Scouter
@@ -166,7 +166,7 @@ En grupo grande se lee el rap, se divide la letra entre los chicos y se le pone 
 
 ## Desarrollo
 1. En grupo grande, lean en voz alta el rap y dividan la letra entre los chicos. Pónganle música.
-2. Repasen los decálogos que elaboraron en «Haciendo campaña».
+2. Repasen los decálogos que elaboraron en "Haciendo campaña".
 3. Dividí la clase en grupos y cada uno compone su rap con una letra inspirada en el decálogo y una base rítmica.
 4. Pongan en común: cada grupo interpreta su rap. Sería interesante presentarlos en distintos lugares o en un festival de la escuela, para sensibilizar al resto de los chicos, o grabarlos para difundirlos en redes.
 
@@ -174,7 +174,7 @@ En grupo grande se lee el rap, se divide la letra entre los chicos y se le pone 
 - ¿Qué mensaje queríamos dar con nuestro rap?
 
 ## Notas para el educador
-- Es aconsejable haber leído «Esta historia es la pera» y haber hecho «Despilfarro casero» y «Haciendo campaña». El material original sugiere bases rítmicas para rap en YouTube.
+- Es aconsejable haber leído "Esta historia es la pera" y haber hecho "Despilfarro casero" y "Haciendo campaña". El material original sugiere bases rítmicas para rap en YouTube.
 
 
 ## Texto original completo de la actividad
@@ -238,6 +238,6 @@ piensa en el daño que vas a causar.
 Antes de la comida tirar,  
 piensa en el daño que vas a causar.
 ---
-**Fuente:** *Rap para el despilfarro frenar*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Rap para el despilfarro frenar*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

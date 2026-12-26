@@ -4,7 +4,7 @@ title: "Cruzar el Campo de Minas"
 duration: "30 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/cruzar-el-campo-de-minas/"
-description: "Toda la patrulla tiene que cruzar una cuadrícula en el piso donde solo dos casillas por fila son seguras, de a uno y sin hablar. Si alguien pisa una «mina», vuelven a empezar todos."
+description: "Toda la patrulla tiene que cruzar una cuadrícula en el piso donde solo dos casillas por fila son seguras, de a uno y sin hablar. Si alguien pisa una \"mina\", vuelven a empezar todos."
 summary: "Un desafío en silencio para descubrir cómo lideramos y cómo aprendemos del error."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -82,7 +82,7 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente un curso de habilidades directivas y trabajo en equipo que Danone dictó para la Universitat Politècnica de Catalunya (UPC). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente un curso de habilidades directivas y trabajo en equipo que Danone dictó para la Universitat Politècnica de Catalunya (UPC). La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
   pending: "Pedir permiso (o confirmar que es un juego de dominio común) a Danone / UPC."
   status: "permiso-pendiente"
@@ -93,7 +93,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -161,7 +161,7 @@ Marcá una cuadrícula en el piso (por ejemplo, de 4 columnas por 8 filas). En t
 3. Un pie por casilla, y los dos pies en una fila antes de pasar a la siguiente.
 4. Si alguien pisa una mina, **todos** vuelven a empezar, incluso los que ya cruzaron.
 5. No se puede hablar ni señalar con las manos o los pies (esta regla se puede aflojar; con un poco de imaginación, alcanza).
-6. A los costados del campo hay «precipicios».
+6. A los costados del campo hay "precipicios".
 
 ### Variante
 Para sumar presión, agregá un tiempo límite.

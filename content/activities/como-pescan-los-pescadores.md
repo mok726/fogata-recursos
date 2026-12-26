@@ -187,7 +187,7 @@ Organizá un debate sobre la sostenibilidad de diferentes métodos y equipos de 
 ## Cierre
 - ¿Qué método de pesca es más sostenible?
 - ¿Cómo afectan los diferentes equipos al medio ambiente?
-- ¿Qué compromiso adquieres para consumir pescado sostenible?
+- ¿Qué compromiso asumís para consumir pescado sostenible?
 
 ---
 ## Texto original completo de la actividad

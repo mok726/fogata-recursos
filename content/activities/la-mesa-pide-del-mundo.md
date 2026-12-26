@@ -3,14 +3,14 @@ title: "La Mesa Pide… del Mundo"
 duration: "1.5 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-mesa-pide-del-mundo/"
-description: "Versión intercultural del juego «la mesa pide»: cada protagonista trae cosas típicas de un país distinto (comidas, objetos, palabras) y, cuando la mesa las pide, tiene que presentarlas y contar qué aprendió."
-summary: "Juego de «la mesa pide» con cosas típicas de distintos países."
+description: "Versión intercultural del juego \"la mesa pide\": cada protagonista trae cosas típicas de un país distinto (comidas, objetos, palabras) y, cuando la mesa las pide, tiene que presentarlas y contar qué aprendió."
+summary: "Juego de \"la mesa pide\" con cosas típicas de distintos países."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «La mesa pide»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"La mesa pide\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -116,7 +116,7 @@ rama_rovers: []
 # La Mesa Pide… del Mundo
 
 ## Resumen
-¡Juguemos a la mesa pide! Una persona dice «la mesa pide…» y lo que quiere (por ejemplo, «una comida típica de un país»), y los demás tienen que llevárselo. Esta vez, cada protagonista trae de su casa cosas típicas de un país distinto: ningún país ni objeto se puede repetir.
+¡Juguemos a la mesa pide! Una persona dice "la mesa pide…" y lo que quiere (por ejemplo, "una comida típica de un país"), y los demás tienen que llevárselo. Esta vez, cada protagonista trae de su casa cosas típicas de un país distinto: ningún país ni objeto se puede repetir.
 
 ## Objetivos
 - Conocer objetos, comidas y palabras típicas de otros países.
@@ -127,24 +127,24 @@ rama_rovers: []
 
 ## Desarrollo
 1. Dejen las cosas en el lugar de cada uno, lejos de la mesa.
-2. El que dirige dice: «la mesa pide… algo dulce», «algo para escuchar música», «una palabra para saludar», «algo de un país que no tiene mar».
+2. El que dirige dice: "la mesa pide… algo dulce", "algo para escuchar música", "una palabra para saludar", "algo de un país que no tiene mar".
 3. Los que tengan algo que cumpla corren a llevarlo. El primero en dejarlo explica qué es y de qué país.
 
 ## Cierre
 Al terminar, cada uno cuenta lo que aprendió del país que le tocó y de los de los demás.
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Formativas», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Formativas", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «La mesa pide». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "La mesa pide". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «La mesa pide» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "La mesa pide" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 lograr la insignia. Considera los niveles de 1 LA MESA
 

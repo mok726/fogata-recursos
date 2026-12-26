@@ -71,7 +71,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -162,7 +162,7 @@ El lazo se puede practicar bajo techo. Se pone una silla arriba de una mesa y se
 - ¿Qué técnica funcionaba mejor? ¿Girar el lazo mucho o poco?
 
 ## Notas para el educador
-- El original también propone enlazar a un compañero que hace de «paciente»: acá se enlaza solo una silla o un poste, por seguridad. Nunca se enlaza a una persona.
+- El original también propone enlazar a un compañero que hace de "paciente": acá se enlaza solo una silla o un poste, por seguridad. Nunca se enlaza a una persona.
 - Nadie se para entre la línea y el blanco.
 - Buen momento para hablar del lazo de los gauchos y de su historia.
 
@@ -180,8 +180,8 @@ Can easily be practised indoors, one boy standing as the patient. Or a chair can
 One boy stands with cane as in previous game. A second boy is armed with a number of rubber rings or quoits which he throws to first boy from a distance of 10 or 12 feet. The boys play in turn and boy catching largest number on stick wins. Requires a quick eye.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juegos «Lariat Throwing» y «Ring Catching». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juegos "Lariat Throwing" y "Ring Catching". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

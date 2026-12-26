@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ Un juego de observación: hay que descubrir qué se movió.
 **Consejo del original:** una vez, no muevan nada y miren qué pasa.
 
 ### Variante: La trampa
-Una vez cada tanto, no muevas nada. ¡Es muy divertido ver cuántos cambios «encuentran»!
+Una vez cada tanto, no muevas nada. ¡Es muy divertido ver cuántos cambios "encuentran"!
 
 ### Variante: Con una persona
 En vez de una pared, un jugador se para al frente. Se da vuelta y cambia algo de su ropa: se arremanga, se saca el pañuelo, se desata un cordón.
@@ -160,7 +160,7 @@ En vez de una pared, un jugador se para al frente. Se da vuelta y cambia algo de
 - ¿Dónde les sirve en la vida diaria darse cuenta de los cambios?
 
 ## Notas para el educador
-- La vuelta «sin cambios» enseña mucho sobre la diferencia entre ver y creer que vimos.
+- La vuelta "sin cambios" enseña mucho sobre la diferencia entre ver y creer que vimos.
 
 
 ## Texto original completo de la actividad
@@ -172,7 +172,7 @@ En vez de una pared, un jugador se para al frente. Se da vuelta y cambia algo de
 All players look at a wall of the clubroom for 2 minutes and then about turn. Certain objects are moved or removed. All look for 1 minute then about turn and teams make lists of moved or missing objects. 1 point for every correct observation. 2 off for every wrong or imaginary one. Best total wins. Move nothing, and watch result.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 42, «What's Moved». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 42, "What's Moved". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

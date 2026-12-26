@@ -57,7 +57,7 @@ tags:
   - "scouts-de-espana"
 link:
   - url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
-    caption: "«Scouts por la Paz», manual de la Federación de Escultismo en España (PDF, 2022)"
+    caption: "\"Scouts por la Paz\", manual de la Federación de Escultismo en España (PDF, 2022)"
     icon: "pdf"
   - url: "https://www.unicef.org/es/convencion-derechos-nino/texto-convencion"
     caption: "Convención sobre los Derechos del Niño (texto completo, UNICEF)"
@@ -72,11 +72,11 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Saludando a los Derechos», del manual «Scouts por la Paz» (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Saludando a los Derechos\", del manual \"Scouts por la Paz\" (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
   - entity: "Federación de Escultismo en España (FEE)"
-    role: "editora del manual «Scouts por la Paz»"
+    role: "editora del manual \"Scouts por la Paz\""
     year: 2022
   - entity: "ASDE - Scouts de España"
     role: "coautora (el manual lleva su marca)"
@@ -144,21 +144,21 @@ Contale a la colonia que vivimos en un mundo con personas de muchos países y co
 
 ### Los cuatro grupos
 Juntá a todos en el centro del salón y dividilos en cuatro grupos. Cada grupo representa una parte del mundo, se prende su dibujo distintivo y recibe un saludo y una palabra:
-- **Oriente:** saludan con una inclinación y dicen «Arigató».
-- **África:** saludan tocándose las palmas de las manos y dicen «Hakuna matata».
-- **Latinoamérica:** saludan con un beso en la mejilla (en el original, dos besos, como se saluda en España) y dicen «¡Qué chévere!».
-- **Europa:** saludan dándose la mano derecha y dicen «¿Qué tal, cómo estamos?».
+- **Oriente:** saludan con una inclinación y dicen "Arigató".
+- **África:** saludan tocándose las palmas de las manos y dicen "Hakuna matata".
+- **Latinoamérica:** saludan con un beso en la mejilla (en el original, dos besos, como se saluda en España) y dicen "¡Qué chévere!".
+- **Europa:** saludan dándose la mano derecha y dicen "¿Qué tal, cómo estamos?".
 
 A cada grupo le toca un espacio: Oriente y África tienen los dos espacios chicos, Latinoamérica el mediano y Europa todo el espacio que queda.
 
 ### El juego
-Poné música de fondo: todos caminan y bailan por el salón. Cuando nombrás un grupo (por ejemplo, «¡Oriente!»), ese grupo corre a su espacio y dice su palabra («¡Arigató!»). Lo mismo con los otros grupos. Cuando, mientras caminan, decís «¡SALUDO!», todos se saludan con la forma de su grupo.
+Poné música de fondo: todos caminan y bailan por el salón. Cuando nombrás un grupo (por ejemplo, "¡Oriente!"), ese grupo corre a su espacio y dice su palabra ("¡Arigató!"). Lo mismo con los otros grupos. Cuando, mientras caminan, decís "¡SALUDO!", todos se saludan con la forma de su grupo.
 
 ### La charla
 Para terminar el juego, pediles que se ubiquen cada uno en el espacio de su grupo y abrí una charla con preguntas como estas:
 - ¿Qué saludo les gustó más? ¿Cuál es el más cariñoso?
 - ¿Tienen amigas o amigos de otros países? ¿Conocen alguna de sus costumbres? ¿Qué comen, a qué juegan, cómo son sus escuelas?
-- Pedile a cada grupo que cuente «cómo es la vida en el lugar donde viven»: cuando se enferman, ¿adónde van? ¿Viven en pueblos o en ciudades? ¿Ayudan a sus familias a conseguir plata? ¿Hay guerras en su país? Los que no son de Europa imaginan la vida en su continente y se la cuentan al resto.
+- Pedile a cada grupo que cuente "cómo es la vida en el lugar donde viven": cuando se enferman, ¿adónde van? ¿Viven en pueblos o en ciudades? ¿Ayudan a sus familias a conseguir plata? ¿Hay guerras en su país? Los que no son de Europa imaginan la vida en su continente y se la cuentan al resto.
 - ¿Están cómodos? ¿Les parece justo cómo se repartieron los espacios en el juego? ¿Y el resto de las condiciones de vida de cada lugar?
 
 A partir de esas preguntas y de otras que se te ocurran, presentá de forma sencilla y adaptada a la edad el tema de las desigualdades y de las distintas condiciones de vida de los chicos en el mundo: las necesidades y los Derechos del Niño, y la obligación de cumplirlos en todas partes.
@@ -174,13 +174,13 @@ Para terminar, inventen entre todos una canción. La música puede ser la de una
 
 ## Notas para el educador
 - La fuente pide especialmente no caer en estereotipos ni prejuicios: contá situaciones que son comunes a los chicos de todos los países (por ejemplo, cuando se enferman, todos quieren que los cuiden y que haya un médico). Si aparecen prejuicios, llevá la charla hacia una actitud de tolerancia y comprensión. Cuidá que todos los grupos respeten el turno para hablar y que todos den su opinión.
-- La actividad viene de España, donde «Europa» es el grupo propio y el que tiene más espacio. Con un grupo latinoamericano, el reparto da para otra pregunta: ¿por qué a nosotros nos tocó un espacio mediano? También podés reemplazar los continentes por países concretos (por ejemplo, Japón, Kenia, Venezuela y España), así queda claro que un saludo no representa a todo un continente; es una opción, la fuente usa continentes.
+- La actividad viene de España, donde "Europa" es el grupo propio y el que tiene más espacio. Con un grupo latinoamericano, el reparto da para otra pregunta: ¿por qué a nosotros nos tocó un espacio mediano? También podés reemplazar los continentes por países concretos (por ejemplo, Japón, Kenia, Venezuela y España), así queda claro que un saludo no representa a todo un continente; es una opción, la fuente usa continentes.
 - La actividad se puede estirar a varios encuentros: dejá tiempo para que la colonia busque información o pregunte a otras chicas y chicos, o a sus familias, sobre las costumbres y las condiciones de vida en otros países.
 - La fuente sugiere sumar dramatizaciones, plástica, cuentos, leyendas o títeres.
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, «Scouts por la Paz», 2022, actividad para Colonia):**
+**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, "Scouts por la Paz", 2022, actividad para Colonia):**
 
 **ACTIVIDAD: SALUDANDO A LOS DERECHOS**
 

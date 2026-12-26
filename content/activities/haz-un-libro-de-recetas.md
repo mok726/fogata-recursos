@@ -178,7 +178,7 @@ Creá tu propio libro de recetas con ingredientes de temporada y consejos de sos
 ## Cierre
 - ¿Qué recetas incluiste en tu libro?
 - ¿Cómo podés hacer que tus comidas sean más sostenibles?
-- ¿Qué compromiso adquieres para cocinar de manera más saludable?
+- ¿Qué compromiso asumís para cocinar de manera más saludable?
 
 ---
 ## Texto original completo de la actividad

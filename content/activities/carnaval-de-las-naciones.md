@@ -160,7 +160,7 @@ rama_rovers:
 # Carnaval de las Naciones
 
 ## Resumen
-Cada protagonista elige un lugar del mundo, investiga qué lo caracteriza y arma un rincón para presentarlo en el «Carnaval de las Naciones». La idea es ampliar la mirada sobre el mundo y ver las diferencias como una riqueza.
+Cada protagonista elige un lugar del mundo, investiga qué lo caracteriza y arma un rincón para presentarlo en el "Carnaval de las Naciones". La idea es ampliar la mirada sobre el mundo y ver las diferencias como una riqueza.
 
 Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para la Paz.
 

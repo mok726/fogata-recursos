@@ -66,9 +66,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Testing round lashings vs German round lashing» (2011)"
+  - title: "Ropes and Poles, \"Testing round lashings vs German round lashing\" (2011)"
     url: "https://ropesandpoles.blogspot.com/2011/02/testing-round-lashings-german-round.html"
-  - title: "Ropes and Poles, «German Round Lashing» (2011)"
+  - title: "Ropes and Poles, \"German Round Lashing\" (2011)"
     url: "https://ropesandpoles.blogspot.com/2011/02/german-round-lashing.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -84,7 +84,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Testing round lashings vs German round lashing» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Testing round lashings vs German round lashing\" (CC BY-NC-SA 2.5)"
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -175,4 +175,4 @@ Para alargar un palo hay que unir dos, encimados, con un amarre redondo. Hay una
 - Un truco de la patrulla que mejor hizo el alemán: apoyar el lazo inicial sobre uno de los palos y no en el hueco entre los dos, así se traba mientras se dan las vueltas.
 
 ---
-**Fuente:** adaptada de la entrada «Testing round lashings vs German round lashing» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2011/02/testing-round-lashings-german-round.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Testing round lashings vs German round lashing" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2011/02/testing-round-lashings-german-round.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

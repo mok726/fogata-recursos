@@ -76,7 +76,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3465s/i3465s.pdf"
-  - title: "Fichas de actividad YUNGA Océano (programa Planeta Sostenible): «Disminuyamos la marea plástica» (referencia alternativa)"
+  - title: "Fichas de actividad YUNGA Océano (programa Planeta Sostenible): \"Disminuyamos la marea plástica\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2021
     url: "https://guiasyscoutsdechile.org/planeta-sostenible/"
@@ -191,7 +191,7 @@ Organizá una limpieza de playa, clasificá y pesá la basura encontrada, y cre�
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó una versión de limpieza de playa con clasificación de residuos, con el título «Disminuyamos la marea plástica», en «Fichas de actividad YUNGA Océano (programa Planeta Sostenible)» (2021); enlace en las referencias.
+- Guías y Scouts de Chile publicó una versión de limpieza de playa con clasificación de residuos, con el título "Disminuyamos la marea plástica", en "Fichas de actividad YUNGA Océano (programa Planeta Sostenible)" (2021); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Tightening lashings using a frapping mallet» (2007)"
+  - title: "Ropes and Poles, \"Tightening lashings using a frapping mallet\" (2007)"
     url: "https://ropesandpoles.blogspot.com/2007/02/tightening-lashings-using-frapping.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -82,7 +82,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Tightening lashings using a frapping mallet» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Tightening lashings using a frapping mallet\" (CC BY-NC-SA 2.5)"
     year: 2007
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -140,7 +140,7 @@ rama_rovers:
 # Ajustar y Desatar Amarres: el Mazo y el Pasador
 
 ## Resumen
-En construcciones grandes, con palos gruesos, las manos no alcanzan para dejar un amarre bien firme. El truco es usar el mango de un mazo de madera como palanca: la soga se traba en el mango con un lazo (una vuelta de soga alrededor del mango que se aprieta sola; algunos lo llaman «medio nudo») y se tira hacia uno. Y al final del campamento, cuando los amarres se mojaron y se hincharon, un pasador ayuda a aflojar el ballestrinque sin cortar la soga.
+En construcciones grandes, con palos gruesos, las manos no alcanzan para dejar un amarre bien firme. El truco es usar el mango de un mazo de madera como palanca: la soga se traba en el mango con un lazo (una vuelta de soga alrededor del mango que se aprieta sola; algunos lo llaman "medio nudo") y se tira hacia uno. Y al final del campamento, cuando los amarres se mojaron y se hincharon, un pasador ayuda a aflojar el ballestrinque sin cortar la soga.
 
 ## Desarrollo
 1. Para ajustar: después de dar una vuelta del amarre, dejá salir la soga hacia vos. Agarrá el mazo y apoyá la cabeza contra el palo, justo al lado del amarre, con el mango apuntando hacia vos.
@@ -162,8 +162,8 @@ En construcciones grandes, con palos gruesos, las manos no alcanzan para dejar u
 
 ## Notas para el educador
 - El pasador (en inglés, marlinspike) se puede hacer con una barra de hierro redondo con una punta afilada y la otra aplastada. También sirve para separar vueltas muy juntas.
-- Esta ficha combina dos entradas del blog: el ajuste con mazo y «Loosening lashings using a marlinspike» (2007).
+- Esta ficha combina dos entradas del blog: el ajuste con mazo y "Loosening lashings using a marlinspike" (2007).
 - Antes de cualquier construcción: revisá sogas y palos (sin rajaduras ni partes podridas), guantes para los que tiran de sogas, y nadie se sube a nada hasta que un dirigente lo revise.
 
 ---
-**Fuente:** adaptada de la entrada «Tightening lashings using a frapping mallet» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2007/02/tightening-lashings-using-frapping.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Tightening lashings using a frapping mallet" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2007/02/tightening-lashings-using-frapping.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

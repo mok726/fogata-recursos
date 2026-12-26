@@ -8,7 +8,7 @@ summary: "Aprender a detectar noticias falsas y contenido engañoso, y a no difu
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Verdadero o falso?» (p. 120-123)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Verdadero o falso?\" (p. 120-123)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -132,10 +132,10 @@ rama_rovers:
 # ¿Verdadero o Falso?
 
 ## Resumen
-Las **noticias falsas** son noticias inventadas que se presentan como verdaderas. No es «una noticia con la que no estoy de acuerdo». Muchas veces buscan dañar la reputación de alguien o ganar plata con la publicidad. Intentan decirnos qué pensar, pero todos podemos formar nuestra propia opinión si tenemos los hechos reales.
+Las **noticias falsas** son noticias inventadas que se presentan como verdaderas. No es "una noticia con la que no estoy de acuerdo". Muchas veces buscan dañar la reputación de alguien o ganar plata con la publicidad. Intentan decirnos qué pensar, pero todos podemos formar nuestra propia opinión si tenemos los hechos reales.
 
 ## Objetivos
-- Reconocer señales de noticias falsas y de enlaces «anzuelo» (*clickbait*).
+- Reconocer señales de noticias falsas y de enlaces "anzuelo" (*clickbait*).
 - Conocer estrategias para verificar lo que leemos.
 - Saber qué hacer para no difundir algo falso y cómo hablar con quien lo comparte.
 
@@ -150,9 +150,9 @@ Las **noticias falsas** son noticias inventadas que se presentan como verdaderas
 **El contenido engañoso** está pensado para provocar una reacción emocional, que después se comparte fácil en las redes. Puede ser: noticias en broma (sátira), enlaces anzuelo de todos los días en nuestras redes, noticias con una mirada muy partidaria o noticias totalmente inventadas.
 
 **5 señales de noticias falsas o anzuelos:**
-- **Baja calidad.** Títulos exagerados («impactante», «terrible», «increíble»), mayúsculas, errores de ortografía, muchos signos de exclamación o contenido escandaloso.
-- **Autor.** Si no aparece quién lo escribió, o la sección «Quiénes somos» no dice nada de quién está detrás, preguntate por qué no son transparentes. Mirá también direcciones o nombres de sitio raros, que imitan a medios conocidos.
-- **Fecha.** Si no tiene fecha o usa palabras vagas como «ayer» o «recientemente», puede ser falsa.
+- **Baja calidad.** Títulos exagerados ("impactante", "terrible", "increíble"), mayúsculas, errores de ortografía, muchos signos de exclamación o contenido escandaloso.
+- **Autor.** Si no aparece quién lo escribió, o la sección "Quiénes somos" no dice nada de quién está detrás, preguntate por qué no son transparentes. Mirá también direcciones o nombres de sitio raros, que imitan a medios conocidos.
+- **Fecha.** Si no tiene fecha o usa palabras vagas como "ayer" o "recientemente", puede ser falsa.
 - **Fuentes.** ¿Da datos concretos? ¿O es vaga sobre quién dijo qué y cuándo pasó?
 - **Anzuelos y emociones fuertes.** Muchas ventanas emergentes, publicidad o pedidos de comprar algo. Y si la noticia te hace enojar o te da miedo, puede ser una señal de que es inventada: buscan reacciones extremas.
 
@@ -160,12 +160,12 @@ Las **noticias falsas** son noticias inventadas que se presentan como verdaderas
 - **Buscá el original y la fuente.** Muchas historias se comparten de segunda mano: encontrá de dónde salieron para decidir cuánto confiar.
 - **Mirá otras fuentes.** ¿Lo cuentan otros medios serios? Si no, no quiere decir que sea falso, pero hay que investigar más. Un medio confiable tiene periodistas con experiencia, verifica la información y es independiente.
 - **Revisá tus propios sesgos.** ¿Lo que creés o lo que te preocupa te está nublando el juicio?
-- **Consultá lugares de confianza.** Un experto, fuentes oficiales, sitios de verificación de datos, la búsqueda inversa de imágenes (por ejemplo, en Google o TinEye) o simplemente buscar la afirmación junto con la palabra «falso».
+- **Consultá lugares de confianza.** Un experto, fuentes oficiales, sitios de verificación de datos, la búsqueda inversa de imágenes (por ejemplo, en Google o TinEye) o simplemente buscar la afirmación junto con la palabra "falso".
 
 ## Cierre
 - ¿Importa si no podemos distinguir las noticias verdaderas de las falsas?
 - ¿Qué señales nos dicen que algo es falso o un anzuelo? ¿Cómo podemos asegurarnos?
-- ¿Qué podemos hacer para que no se difunda? Si descubren que algo es falso, **denúncienlo**. No lo compartan, no le pongan «me gusta», no lo comenten, ni siquiera con la carita enojada: cualquiera de esas acciones le hace creer al algoritmo que es importante y lo muestra a más gente.
+- ¿Qué podemos hacer para que no se difunda? Si descubren que algo es falso, **denúncienlo**. No lo compartan, no le pongan "me gusta", no lo comenten, ni siquiera con la carita enojada: cualquiera de esas acciones le hace creer al algoritmo que es importante y lo muestra a más gente.
 - Aun conociendo todas las señales, cualquiera puede caer. No es tonto quien se equivoca.
 
 **Si alguien está difundiendo algo falso:**
@@ -177,12 +177,12 @@ Las **noticias falsas** son noticias inventadas que se presentan como verdaderas
 6. Si la discusión se calienta y te enojás, simplemente pará.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Verdadero o falso?», traducida al rioplatense y adaptada.
-- El original sugiere un video en inglés sobre «las cinco C del consumo crítico» y da como sitios de verificación Snopes y FactCheck.org (en inglés). En español hay alternativas: en Argentina, por ejemplo, Chequeado; en otros países, la red LatamChequea o el verificador de tu país.
-- Se sacó la pista de los dominios «.co»: hoy muchos sitios legítimos los usan, y lo importante es desconfiar de los que imitan el nombre de un medio conocido.
-- Para seguir: «Súper Difusión» muestra cómo se propaga la información entre usuarios.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Verdadero o falso?", traducida al rioplatense y adaptada.
+- El original sugiere un video en inglés sobre "las cinco C del consumo crítico" y da como sitios de verificación Snopes y FactCheck.org (en inglés). En español hay alternativas: en Argentina, por ejemplo, Chequeado; en otros países, la red LatamChequea o el verificador de tu país.
+- Se sacó la pista de los dominios ".co": hoy muchos sitios legítimos los usan, y lo importante es desconfiar de los que imitan el nombre de un medio conocido.
+- Para seguir: "Súper Difusión" muestra cómo se propaga la información entre usuarios.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Verdadero o falso?».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Verdadero o falso?".

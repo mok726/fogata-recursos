@@ -201,6 +201,6 @@ Comparación de los tres componentes del Índice de Desarrollo de Género por gr
 - Una vez analizado el cuadro, qué es lo que más te ha llamado la atención.
 - ¿Qué podría hacerse para mejorar esas cifras?
 ---
-**Fuente:** *Índice de Desarrollo de Género*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Índice de Desarrollo de Género*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

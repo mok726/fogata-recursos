@@ -8,7 +8,7 @@ summary: "Descubrir cuánta inteligencia artificial usamos sin darnos cuenta."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Detecten a la IA (con «Introducción a la IA» y «Una cronología rápida de la IA»)» (p. 38-42)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Detecten a la IA (con 'Introducción a la IA' y 'Una cronología rápida de la IA')\" (p. 38-42)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -59,7 +59,7 @@ link:
     icon: "link"
 files: []
 references:
-  - title: "Detecten a la IA (con «Introducción a la IA» y «Una cronología rápida de la IA»)"
+  - title: "Detecten a la IA (con \"Introducción a la IA\" y \"Una cronología rápida de la IA\")"
     author: "Asociación Mundial de las Guías Scouts"
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
@@ -135,8 +135,8 @@ La inteligencia artificial (IA) está en todos lados: en el celular, en los jueg
 **¿Qué es la inteligencia artificial?** Inteligencia es la capacidad de aprender, entender y usar lo que sabemos. La IA es diseñar máquinas para que hagan tareas que normalmente necesitan inteligencia humana: aprender, resolver problemas, tomar decisiones, reconocer patrones y hasta conversar. Es como un cerebro virtual para las máquinas: aprenden de la experiencia y mejoran con el tiempo. Pero la IA no tiene emociones ni pensamientos como nosotros. Lo que sí puede es procesar muchísima información, reconocer patrones y hacer predicciones mucho más rápido. Eso facilita la vida, pero también trae desafíos nuevos de seguridad, privacidad y equidad.
 
 **Una cronología rápida**
-- 1950: Alan Turing pregunta «¿pueden pensar las máquinas?» e inventa una prueba para ver si una máquina puede actuar como un humano.
-- 1956: en una reunión de científicos en el Dartmouth College nace el término «inteligencia artificial» y el campo de estudio.
+- 1950: Alan Turing pregunta "¿pueden pensar las máquinas?" e inventa una prueba para ver si una máquina puede actuar como un humano.
+- 1956: en una reunión de científicos en el Dartmouth College nace el término "inteligencia artificial" y el campo de estudio.
 - 1959: las computadoras aprenden a jugar a las damas; al principio pierden, pero con el tiempo mejoran.
 - 1997: la computadora Deep Blue, de IBM, le gana al campeón mundial de ajedrez Garry Kasparov. El mundo se sorprendió, porque se creía que el ajedrez era cosa de humanos.
 - 2011: Apple presenta Siri y empezamos a hablarles a los teléfonos.
@@ -145,7 +145,7 @@ La inteligencia artificial (IA) está en todos lados: en el celular, en los jueg
 - 2022-2023: herramientas como ChatGPT o DALL·E escriben, dibujan y hacen música parecida a la humana, y la IA se mete en la vida diaria.
 
 ## Desarrollo
-1. Arrancá con una pregunta: «¿Dónde creen que aparece la IA en lo que hacen en internet todos los días?».
+1. Arrancá con una pregunta: "¿Dónde creen que aparece la IA en lo que hacen en internet todos los días?".
 2. Armá grupos chicos y dale a cada uno los tres juegos de tarjetas.
 3. El desafío: unir cada herramienta con su función de IA y con lo que hace. Por ejemplo: Spotify → recomendaciones de música → listas personalizadas.
 4. Cuando terminan, cada grupo presenta una o dos de sus uniones y explica por qué.
@@ -153,31 +153,31 @@ La inteligencia artificial (IA) está en todos lados: en el celular, en los jueg
 
 | Herramienta | Función de IA | Qué hace | Ejemplo |
 |---|---|---|---|
-| Netflix | Recomendaciones | Te dice qué películas o series te pueden gustar | «Viste *Frozen*: ¡acá tenés *Moana*!» |
-| Corrector del celular o del procesador de texto | Revisión del idioma | Corrige ortografía y gramática | «Me gust los gatos» → «Me gustan los gatos» |
-| Facebook | Reconocimiento facial | Reconoce quién está en las fotos | «¿Esta es tu amiga Sara?» |
+| Netflix | Recomendaciones | Te dice qué películas o series te pueden gustar | "Viste *Frozen*: ¡acá tenés *Moana*!" |
+| Corrector del celular o del procesador de texto | Revisión del idioma | Corrige ortografía y gramática | "Me gust los gatos" → "Me gustan los gatos" |
+| Facebook | Reconocimiento facial | Reconoce quién está en las fotos | "¿Esta es tu amiga Sara?" |
 | Instagram | Sugerencias de contenido | Te muestra fotos y videos parecidos a los que mirás | Te gustan los cachorros → más cachorros |
-| WhatsApp | Detección de spam | Frena mensajes basura y sugiere respuestas | Bloquea un «¡Ganaste un premio!» |
+| WhatsApp | Detección de spam | Frena mensajes basura y sugiere respuestas | Bloquea un "¡Ganaste un premio!" |
 | Google Meet | Voz y ruido | Pone subtítulos y limpia el sonido | Podés leer lo que dice el profe aunque se escuche mal |
-| Spotify | Recomendaciones de música | Encuentra canciones que te pueden gustar | «Como te gusta tal cantante, acá van otras parecidas» |
-| Siri | Asistente de voz | Responde preguntas y hace cosas cuando le hablás | «¿Qué tiempo hace?» y responde |
-| Alexa | Asistente inteligente | Maneja aparatos de la casa y contesta preguntas | «¡Alexa, prendé la luz!» |
+| Spotify | Recomendaciones de música | Encuentra canciones que te pueden gustar | "Como te gusta tal cantante, acá van otras parecidas" |
+| Siri | Asistente de voz | Responde preguntas y hace cosas cuando le hablás | "¿Qué tiempo hace?" y responde |
+| Alexa | Asistente inteligente | Maneja aparatos de la casa y contesta preguntas | "¡Alexa, prendé la luz!" |
 | Duolingo | Aprendizaje adaptativo | Ajusta las lecciones a tu nivel | Si saludás bien en francés, te da palabras más difíciles |
 | Snapchat | Filtros de cara | Agrega efectos a tu cara en fotos y videos | Te pone orejas y lengua de cachorro |
 | TikTok | Recomendaciones de video | Te muestra videos que probablemente te gusten | Mirás bailes → más bailes |
 | Amazon o Mercado Libre | Sugerencias de productos | Te sugiere cosas para comprar | Buscás botines → te muestra medias que combinan |
 | YouTube | Recomendaciones de video | Sugiere videos según lo que mirás | Mirás un truco de magia → más magia |
-| Google | Búsqueda y predicción | Te ayuda a encontrar respuestas y completa tu búsqueda | Escribís «cómo hacer p» y adivina «cómo hacer pizza» |
+| Google | Búsqueda y predicción | Te ayuda a encontrar respuestas y completa tu búsqueda | Escribís "cómo hacer p" y adivina "cómo hacer pizza" |
 
 ## Cierre
 - **Más allá:** cada uno explora una aplicación que usa seguido y busca dos funciones con IA: una obvia y otra escondida. Pueden contarlo en la reunión siguiente o escribir qué hace la IA para que la herramienta sea más útil (o más complicada).
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Detecten a la IA (con «Introducción a la IA» y «Una cronología rápida de la IA»)», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Detecten a la IA (con 'Introducción a la IA' y 'Una cronología rápida de la IA')", traducida al rioplatense y adaptada.
 - Para los más grandes, sumá tarjetas trampa o pediles que piensen funciones de IA que no están en la lista.
 - Para darle más ritmo, hacelo como carrera de postas o con tiempo límite.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Detecten a la IA (con «Introducción a la IA» y «Una cronología rápida de la IA»)».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Detecten a la IA (con 'Introducción a la IA' y 'Una cronología rápida de la IA')".

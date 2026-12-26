@@ -8,7 +8,7 @@ summary: "Descubrir las propias cualidades en un caparazón de tortuga."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La carapace» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La carapace\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/911-carapace"
-    caption: "Ficha original: «La carapace» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"La carapace\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -122,7 +122,7 @@ rama_rovers:
 # Lo Mejor de Mí: el Caparazón
 
 ## Resumen
-La «jornada de las palabras lindas». Cada lobato lleva en la espalda un caparazón de tortuga donde los demás le escriben cualidades; después personaliza su propia tortuga ninja con lo que descubrió de sí mismo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Louveteaux (Manada).
+La "jornada de las palabras lindas". Cada lobato lleva en la espalda un caparazón de tortuga donde los demás le escriben cualidades; después personaliza su propia tortuga ninja con lo que descubrió de sí mismo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Louveteaux (Manada).
 
 ## Objetivos
 - Tomar conciencia de las propias características.
@@ -130,11 +130,11 @@ La «jornada de las palabras lindas». Cada lobato lleva en la espalda un capara
 
 ## Desarrollo
 
-**Palabra clave de Won-Tolla:** «Mi pata herida no me impide avanzar».
+**Palabra clave de Won-Tolla:** "Mi pata herida no me impide avanzar".
 
-1. **Lo que ya sabemos (5 min).** Expliquen que hoy es el día de las palabras lindas: todos se van a regalar cualidades. «¿Saben qué son las cualidades? ¿Cuáles conocen?» Anoten en una hoja A3 todas las que digan.
+1. **Lo que ya sabemos (5 min).** Expliquen que hoy es el día de las palabras lindas: todos se van a regalar cualidades. "¿Saben qué son las cualidades? ¿Cuáles conocen?" Anoten en una hoja A3 todas las que digan.
 2. **Cacería de cualidades (15 min).** Para que amplíen el vocabulario, escondan en el local (o en un lugar bien delimitado) papelitos con cualidades (anexo 9.1) y larguen la búsqueda. Cuando encontraron todos, cada uno lee los suyos y se suman a la hoja A3.
-3. **El caparazón de la tortuga (30 min).** «¡Se van a transformar en tortugas ninja! Todas son buenísimas, pero cada una tiene sus características. ¿Y ustedes, qué características y qué cualidades tienen?» Prendan en la espalda de cada uno un caparazón de tortuga dibujado (anexo 9.2). Con algo para escribir, circulan y en el caparazón de quien se cruzan escriben una cualidad que le corresponda, y la firman. Una sola cualidad por persona; pueden inspirarse en la hoja A3 o escribir otras. Fíjense que cada uno tenga al menos 4 casilleros completos. Propongan empezar por los que menos conocen, y aclaren que se pueden reconocer cualidades en alguien aunque no sea un amigo.
+3. **El caparazón de la tortuga (30 min).** "¡Se van a transformar en tortugas ninja! Todas son buenísimas, pero cada una tiene sus características. ¿Y ustedes, qué características y qué cualidades tienen?" Prendan en la espalda de cada uno un caparazón de tortuga dibujado (anexo 9.2). Con algo para escribir, circulan y en el caparazón de quien se cruzan escriben una cualidad que le corresponda, y la firman. Una sola cualidad por persona; pueden inspirarse en la hoja A3 o escribir otras. Fíjense que cada uno tenga al menos 4 casilleros completos. Propongan empezar por los que menos conocen, y aclaren que se pueden reconocer cualidades en alguien aunque no sea un amigo.
 4. **Leer y explicar (15 min).** Cada uno lee lo que le escribieron y elige las tres cualidades que más le gustan: las que más lo representan o las que más le importan.
 5. **¡Mi tortuga ninja! (25 min).** Cada uno recibe una tortuga para personalizar (anexo 9.3). Escribe alrededor sus tres cualidades y suma un talento (algo que hace muy bien), algo que le encanta y algo que odia. Después la dibuja y le agrega accesorios relacionados. Dejen a mano lápices de colores, marcadores, brillantina, hojas de colores, tijera y plasticola, y pongan música tranquila.
 6. **El encuentro de los ninjas (10 min).** Para cerrar, pasean y les presentan su tortuga a los que se cruzan, contando las cualidades y características que eligieron.
@@ -146,13 +146,13 @@ Para terminar, cada uno presenta su tortuga. Si el clima da, pregunten: ¿alguna
 - **Cuiden lo que se escribe.** Es una actividad de palabras lindas: antes de empezar, dejen claro que solo valen cualidades, y den una vuelta mirando las hojas. Si aparece una burla, retírenla sin hacer escena y charlen aparte con quien la escribió.
 - **Que nadie quede con la hoja vacía.** Los dirigentes también escriben, y se aseguran de que todos lleguen al mínimo de cualidades.
 - **Anexos.** El original trae la lista de cualidades para marcar, el caparazón y la tortuga para personalizar. Si no los tienen, alcanza con una hoja con una lista de cualidades escrita a mano, un caparazón dibujado en una hoja y un dibujo simple de una tortuga para personalizar. No usen imágenes protegidas para publicar: para uso interno del grupo, un dibujo hecho por ustedes alcanza.
-- **Adaptaciones:** «Won-Tolla» es el lobo solitario del Libro de la Selva que la Manada belga usa como figura de la ficha; si su Manada no lo trabaja, la frase sirve igual. Las tortugas ninja son personajes de dibujos animados; pueden reemplazarlos por otros que el grupo conozca.
+- **Adaptaciones:** "Won-Tolla" es el lobo solitario del Libro de la Selva que la Manada belga usa como figura de la ficha; si su Manada no lo trabaja, la frase sirve igual. Las tortugas ninja son personajes de dibujos animados; pueden reemplazarlos por otros que el grupo conozca.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «La carapace»
+### Louveteaux: "La carapace"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/911-carapace>
 
@@ -160,13 +160,13 @@ Prendre conscience de ses caractéristiques, du regard positif du groupe sur soi
 
 - Maitre-mot de Won-Tolla
 
-« Ma patte blessée ne m’empêche pas d’avancer ».
+"Ma patte blessée ne m’empêche pas d’avancer".
 
 Étape 1 : Représentations initiales (5 min)
 
 Explique à tes participants que c’est la journée des mots gentils, qu’ils vont tous s’attribuer des qualités !
 
-« Savez-vous ce que sont des qualités ? Quelles qualités connaissez-vous ? »
+"Savez-vous ce que sont des qualités ? Quelles qualités connaissez-vous ?"
 
 Listez avec les participants toutes les qualités qu’ils connaissent. Ecrivez-les sur une feuille A3.
 
@@ -180,7 +180,7 @@ Une fois trouvés tous les petits papiers, demande à chacun de lire les qualit�
 
 Étape 3 : La carapace d’une tortue (30 min)
 
-« Vous allez tous vous transformer en tortue Ninja !! Vous voyez qui sont les tortues Ninja ? Elles sont toutes super stylées mais ont chacune des caractéristiques différentes. Et vous quelles sont vos caractéristiques, vos qualités ? »
+"Vous allez tous vous transformer en tortue Ninja !! Vous voyez qui sont les tortues Ninja ? Elles sont toutes super stylées mais ont chacune des caractéristiques différentes. Et vous quelles sont vos caractéristiques, vos qualités ?"
 
 Accroche sur le dos des participants avec une épingle à nourrice ou du scotch, la carapace de la tortue Ninja (Annexe 9.2). Une fois munis de leur carapace et de quoi écrire, les participants circulent de l’un à l’autre et écrivent sur la carapace, de ceux qu’ils rencontrent, une qualité qui correspond à la personne. Ils peuvent s’inspirer des qualités inscrites sur la feuille A3 ou en écrire d’autres. Ils signent leur mot. Chacun écrit une seule qualité.
 

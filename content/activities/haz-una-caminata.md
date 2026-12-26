@@ -189,7 +189,7 @@ Hacé una caminata en el bosque y recolectá elementos que representen partes im
 ## Cierre
 - ¿Qué elementos recolectaste y qué representan?
 - ¿Qué aprendiste sobre las partes del bosque?
-- ¿Qué compromiso adquieres para cuidar el bosque?
+- ¿Qué compromiso asumís para cuidar el bosque?
 
 ---
 ## Texto original completo de la actividad

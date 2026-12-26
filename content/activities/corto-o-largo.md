@@ -9,7 +9,7 @@ summary: "Practicar cómo contar algo claro y corto en redes, y saber qué pasa 
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «¿Corto o largo? / ¡Compártelo!» (p. 49-50)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"¿Corto o largo? / ¡Compártelo!\" (p. 49-50)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -136,7 +136,7 @@ En redes como X (ex Twitter) cada publicación tiene como máximo 280 caracteres
 2. **¡Compartilo! (10 min).** Con la cuenta del grupo, prueben contar la historia de distintas formas en distintas redes (Instagram, TikTok, Facebook, X…). Charlen: ¿qué tipo de mensajes funcionan bien en redes? Las publicaciones cortas pueden hacer difícil que el mensaje llegue: ¿qué hay que tener en cuenta?
 
 **Lo que publicamos en internet**
-- Cuando subís algo a una red social, a un blog o a un servicio en la nube, aceptás sus «Condiciones del servicio» o «Términos de uso»: las reglas de esa empresa.
+- Cuando subís algo a una red social, a un blog o a un servicio en la nube, aceptás sus "Condiciones del servicio" o "Términos de uso": las reglas de esa empresa.
 - Si creás algo original (100 % tuyo, como una canción que escribiste y grabaste vos, no una de otro), sos dueño de ese contenido.
 - Aun así, muchos servicios pueden usar tu contenido sin quitarte la propiedad: compartirlo con gente de todo el mundo por el tiempo que quieran, modificarlo, publicarlo de cualquier forma, y dárselo o vendérselo a otras empresas. Eso vale también para posteos y comentarios. La única forma de saber si estás de acuerdo con lo que un servicio hace con tu contenido es leer sus términos de uso.
 
@@ -147,9 +147,9 @@ En redes como X (ex Twitter) cada publicación tiene como máximo 280 caracteres
 - Lo que se publique en la cuenta del grupo lo revisa un adulto antes. Nada de datos personales ni fotos de los chicos sin permiso de las familias.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «¿Corto o largo? / ¡Compártelo!», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "¿Corto o largo? / ¡Compártelo!", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «¿Corto o largo? / ¡Compártelo!».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "¿Corto o largo? / ¡Compártelo!".

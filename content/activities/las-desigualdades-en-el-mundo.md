@@ -9,7 +9,7 @@ summary: "Repartirse como la población del mundo y repartir caramelos como la r
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les inégalités dans le monde» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les inégalités dans le monde\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/las-desigualdades-en-el-mundo.jpg"
@@ -55,7 +55,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/915-inegalites_dans_monde"
-    caption: "Ficha original: «Les inégalités dans le monde» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les inégalités dans le monde\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -73,7 +73,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, el juego es una idea original de ITECO (www.iteco.be)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. Según la ficha original, el juego es una idea original de ITECO (www.iteco.be)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -153,18 +153,18 @@ Es importante que se den cuenta de que el juego no va a cambiar el mundo. Lo que
 ## Cierre
 **Para ir más lejos: una acción.** Elijan entre todos una acción de servicio (la ficha 5 de Sens'Action, [Es un Regalo (Scouts)](/activities/es-un-regalo-scouts/), ayuda a elegirla).
 
-**Para seguir: «¡Una flauta, por favor!»** (también de ITECO). En una comida, grupos de 5: cada uno representa una quinta parte (20 %) de la población mundial, de la más rica a la más pobre. El dirigente anuncia: «Este pan es la riqueza mundial. ¿Qué parte le doy al 20 % más rico? ¿20 %, 30 %, 40 %?». La respuesta, según la ficha, es 82 %: corta 4/5 del pan y se lo da al que representa al 20 % más rico. «Queda un poco menos del 20 % para el 80 % restante de la humanidad. ¿Cuánto le doy al quinto más pobre?». Corta lo que queda en dos mitades (un décimo del pan cada una) y una de ellas en ocho: ese pedacito, el 1,2 % del pan, es para el que representa al 20 % más pobre, más de 1.200 millones de personas que vivían con menos de un dólar por día.
+**Para seguir: "¡Una flauta, por favor!"** (también de ITECO). En una comida, grupos de 5: cada uno representa una quinta parte (20 %) de la población mundial, de la más rica a la más pobre. El dirigente anuncia: "Este pan es la riqueza mundial. ¿Qué parte le doy al 20 % más rico? ¿20 %, 30 %, 40 %?". La respuesta, según la ficha, es 82 %: corta 4/5 del pan y se lo da al que representa al 20 % más rico. "Queda un poco menos del 20 % para el 80 % restante de la humanidad. ¿Cuánto le doy al quinto más pobre?". Corta lo que queda en dos mitades (un décimo del pan cada una) y una de ellas en ocho: ese pedacito, el 1,2 % del pan, es para el que representa al 20 % más pobre, más de 1.200 millones de personas que vivían con menos de un dólar por día.
 
 ## Notas para el educador
 - **Datos aproximados:** la ficha original usa una grilla en un anexo con datos de 2015 (que, aclara, no le quitan pertinencia al juego). Como referencia, la población mundial se reparte aproximadamente así: Asia y Oceanía, 60 %; África, 17 %; Europa, 10 %; América Latina y el Caribe, 8 %; América del Norte, 5 %. Y la riqueza, según los informes de riqueza mundial de esos años: América del Norte, alrededor de un tercio; Europa, casi otro tercio; Asia y Oceanía, alrededor de un cuarto; América Latina y el Caribe, 3 % a 4 %; África, alrededor del 1 %. Busquen datos actualizados para que el reparto sea justo con su grupo (por ejemplo, con 20 participantes: 12 en Asia y Oceanía, 3 o 4 en África, 2 en Europa, 2 en América Latina y 1 en América del Norte).
 - **Las cifras del pan:** los datos (82 %, 1,2 %, un dólar por día) son de informes de desarrollo de los años noventa que la ficha usa como ejemplo. La desigualdad sigue siendo enorme; si quieren, actualicen las proporciones.
-- **Para actuar:** los chicos no pueden hacer mucho para cambiar esta situación por sí solos, pero sí algunas acciones; el grupo, reunido en consejo, elige las más oportunas según sus posibilidades. La ficha original sugiere apoyar organizaciones internacionales (Oxfam, Amnistía Internacional, UNICEF, o la campaña belga 11.11.11 del CNCD) o locales, como la «Operación Arco Iris» que Les Scouts apoya cada año: una colecta de alimentos no perecederos (latas, harina, arroz, fideos, galletitas, chocolate, bebidas) que llega a más de 200 organizaciones y unos 15.000 chicos de familias con pocos recursos, para que esas organizaciones ahorren en comida y puedan gastar en recreación durante las vacaciones. En su país seguro hay campañas parecidas: un banco de alimentos, una colecta para colonias de vacaciones, una organización del barrio.
+- **Para actuar:** los chicos no pueden hacer mucho para cambiar esta situación por sí solos, pero sí algunas acciones; el grupo, reunido en consejo, elige las más oportunas según sus posibilidades. La ficha original sugiere apoyar organizaciones internacionales (Oxfam, Amnistía Internacional, UNICEF, o la campaña belga 11.11.11 del CNCD) o locales, como la "Operación Arco Iris" que Les Scouts apoya cada año: una colecta de alimentos no perecederos (latas, harina, arroz, fideos, galletitas, chocolate, bebidas) que llega a más de 200 organizaciones y unos 15.000 chicos de familias con pocos recursos, para que esas organizaciones ahorren en comida y puedan gastar en recreación durante las vacaciones. En su país seguro hay campañas parecidas: un banco de alimentos, una colecta para colonias de vacaciones, una organización del barrio.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Les inégalités dans le monde»
+### Éclaireurs: "Les inégalités dans le monde"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/915-inegalites_dans_monde>
 
@@ -217,7 +217,7 @@ Tu peux lancer quelques pistes de réflexion :
 - Pour que les plus pauvres aient plus, il faudrait peut-être que les plus riches aient moins. Les plus riches, c’est nous ! Seriez-vous prêts à renoncer à une partie de votre confort pour que les plus pauvres vivent mieux, en Asie, en Amérique latine et en Afrique ? Jusqu’où sacrifieriez-vous votre propre confort ?
 - Il y a des injustices dans le monde. Notre groupe est un petit monde en soi. Quelles sont les injustices que vous pensez y voir ?
 
-Il est important que les participants prennent conscience que le jeu qu’ils viennent de vivre ne changera pas la face du monde. Ce qu’il faut, c’est surtout qu’ils gardent à l’esprit l’envie de se bouger pour les autres. C’est concrètement sur le terrain, par la réalisation d’actions de service entre autre, que nous pourrons éduquer les enfants qui nous sont confiés à une plus grande solidarité. Si tu veux continuer cette activité, on se retrouve au « Pour aller plus loin… » !
+Il est important que les participants prennent conscience que le jeu qu’ils viennent de vivre ne changera pas la face du monde. Ce qu’il faut, c’est surtout qu’ils gardent à l’esprit l’envie de se bouger pour les autres. C’est concrètement sur le terrain, par la réalisation d’actions de service entre autre, que nous pourrons éduquer les enfants qui nous sont confiés à une plus grande solidarité. Si tu veux continuer cette activité, on se retrouve au "Pour aller plus loin…" !
 
 De plus, précise aux participants que le résultat de l’activité est une moyenne, il ne faut pas en faire une généralité. Tout le monde n’est pas loti de la même manière, même en Belgique, peut-être même en section, il existe des inégalités.
 
@@ -266,11 +266,11 @@ L’animateur demande à cinq participants de le rejoindre.
 
 Chaque participant représente un cinquième, donc 20% de la population mondiale : les 20% les plus riches, puis les 20% suivants et ainsi de suite.
 
-L’animateur annonce : « Cette baguette de pain, c’est la richesse mondiale. A votre avis, j’en donne quelle part aux 20 % les plus riches ? 20%, 30%, 40% ? ». La réponse est 82%, puisque les 20% de l’humanité les plus riches se partagent 82% de la richesse mondiale.
+L’animateur annonce : "Cette baguette de pain, c’est la richesse mondiale. A votre avis, j’en donne quelle part aux 20 % les plus riches ? 20%, 30%, 40% ?". La réponse est 82%, puisque les 20% de l’humanité les plus riches se partagent 82% de la richesse mondiale.
 
 L’animateur coupe alors une part de la baguette correspondant à 4/5ème et donne le morceau au participant qui représente les 20% les plus riches.
 
-L’animateur avertit ensuite : « Il reste un peu moins de 20% de la baguette, de la richesse mondiale, à répartir entre les 80% de l’humanité restants. Sur ces 20%, combien j’en donne au cinquième de l’humanité le plus pauvre ? ».
+L’animateur avertit ensuite : "Il reste un peu moins de 20% de la baguette, de la richesse mondiale, à répartir entre les 80% de l’humanité restants. Sur ces 20%, combien j’en donne au cinquième de l’humanité le plus pauvre ?".
 
 Il coupe le reste de la baguette en deux morceaux (soit deux morceaux d’un dixième chacun), et découpe en huit l’un des morceaux, soit 1,2% de la baguette... Il le donne au participant qui représente les 20% les plus pauvres. Il représente ainsi les plus de 1,2 milliards de personnes qui vivent avec moins d’un dollar par jour.
 

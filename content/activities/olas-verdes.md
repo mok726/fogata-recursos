@@ -173,7 +173,7 @@ link:
 # Olas Verdes
 
 ## Resumen
-Organizá una celebración por la Ola Verde en el Día Internacional de la Biodiversidad. Plantá árboles y únete a una ola verde global que comienza en el lejano oriente y viaja hacia el occidente.
+Organizá una celebración por la Ola Verde en el Día Internacional de la Biodiversidad. Plantá árboles y sumate a una ola verde global que comienza en el lejano oriente y viaja hacia el occidente.
 
 ## Preparación
 1. Identificá el Día Internacional de la Diversidad Biológica (22 de mayo).

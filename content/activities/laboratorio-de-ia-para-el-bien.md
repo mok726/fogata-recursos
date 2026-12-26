@@ -3,12 +3,12 @@ title: "Laboratorio de IA para el Bien"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/laboratorio-de-ia-para-el-bien/"
-description: "Postas para probar inteligencia artificial: traductores y lectores de pantalla que derriban barreras, y un «feed» de redes para descubrir qué cree el algoritmo que somos. Cada grupo completa un cuadro de «las dos caras de la moneda» y presenta su propia idea de IA que resuelva un problema de comunicación."
+description: "Postas para probar inteligencia artificial: traductores y lectores de pantalla que derriban barreras, y un \"feed\" de redes para descubrir qué cree el algoritmo que somos. Cada grupo completa un cuadro de \"las dos caras de la moneda\" y presenta su propia idea de IA que resuelva un problema de comunicación."
 summary: "Probar cómo la IA ayuda o complica la comunicación, e inventar una IA para el bien."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Laboratorio de IA de trucos para la vida» (p. 77-80)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Laboratorio de IA de trucos para la vida\" (p. 77-80)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -27,7 +27,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Celulares, tablets o computadoras con internet (o capturas impresas de traductores, lectores de pantalla y feeds)"
-  - "Ejemplos impresos de feeds de redes («Para vos»)"
+  - "Ejemplos impresos de feeds de redes (\"Para vos\")"
   - "Papel afiche, marcadores y papelitos autoadhesivos"
 tools: []
 responsible:
@@ -134,27 +134,27 @@ Desde los asistentes de voz hasta las redes, la IA tiene un papel central en có
 ## Objetivos
 - Explorar cómo la IA puede mejorar o complicar la comunicación y las relaciones en línea.
 - Evaluar herramientas reales con sus ventajas y riesgos.
-- Inventar una idea de «IA para el bien».
+- Inventar una idea de "IA para el bien".
 
 ## Preparación
 - Prepará dos postas:
   - **Posta 1, traducción y accesibilidad:** dispositivos con el traductor de Google (o cualquier traductor) y una aplicación de texto a voz y de voz a texto (por ejemplo, el dictado por voz de Google Docs o el lector de pantalla del celular).
-  - **Posta 2, el feed:** impresiones o capturas simuladas de una página «Para vos» de Instagram, YouTube o TikTok, y papelitos o marcadores de colores.
+  - **Posta 2, el feed:** impresiones o capturas simuladas de una página "Para vos" de Instagram, YouTube o TikTok, y papelitos o marcadores de colores.
 - Dibujá en un afiche el cuadro de **las dos caras de la moneda**: tres filas (traductores, funciones de accesibilidad, algoritmos del feed) y dos columnas (¿qué tiene de bueno? / ¿qué tiene de preocupante?).
 
 ## Desarrollo
-1. **Para arrancar.** En parejas: «¿Cómo te ayudó o te perjudicó la IA en internet?».
+1. **Para arrancar.** En parejas: "¿Cómo te ayudó o te perjudicó la IA en internet?".
 2. **Las postas.** En grupos chicos, rotan por las postas.
    - **Posta 1: traducción y accesibilidad.** Objetivo: ver cómo la IA puede derribar barreras de idioma y ayudar a distintas personas.
      1. Abran el traductor.
-     2. Escriban una frase sencilla (por ejemplo, «Me encanta aprender cosas nuevas») y tradúzcanla al menos a otros dos idiomas.
+     2. Escriban una frase sencilla (por ejemplo, "Me encanta aprender cosas nuevas") y tradúzcanla al menos a otros dos idiomas.
      3. Toquen el ícono del parlante para escuchar la pronunciación.
-     4. Prueben el lector de texto del celular («Leer pantalla» en iPhone, «Seleccionar para pronunciar» en Android): marquen un texto y escuchen cómo lo lee.
+     4. Prueben el lector de texto del celular ("Leer pantalla" en iPhone, "Seleccionar para pronunciar" en Android): marquen un texto y escuchen cómo lo lee.
    - **Posta 2: el algoritmo del feed.** Objetivo: ver cómo la IA elige lo que vemos y decide por nosotros.
-     1. Miren un feed «Para vos» impreso o digital: los videos, las publicidades y las sugerencias de amistad.
+     1. Miren un feed "Para vos" impreso o digital: los videos, las publicidades y las sugerencias de amistad.
      2. Marquen con papelitos los temas que se repiten (maquillaje, fútbol, gatitos…).
      3. Piensen en su propio feed: ¿saben por qué ven ciertas cosas?
-     4. Armen el «personaje del feed»: por lo que muestra, ¿qué tipo de persona cree la IA que es el dueño de la cuenta?
+     4. Armen el "personaje del feed": por lo que muestra, ¿qué tipo de persona cree la IA que es el dueño de la cuenta?
 3. **Las dos caras.** Después de las postas, cada grupo completa el cuadro con lo bueno y lo preocupante de cada herramienta. Preguntas para guiar: ¿tenemos de verdad el control sobre lo que vemos en internet? ¿Qué pasa si sólo vemos un tipo de contenido? ¿Cómo puede afectar lo que pensamos, sentimos o cómo nos comparamos?
 4. **IA para el bien.** Cada grupo inventa una herramienta de IA que resuelva un problema de comunicación o de relaciones (la soledad, la accesibilidad, las barreras de idioma) y la presenta en una mini exposición.
 
@@ -162,7 +162,7 @@ Desde los asistentes de voz hasta las redes, la IA tiene un papel central en có
 - ¿Qué idea de IA para el bien les gustaría que exista de verdad? ¿Qué cuidados debería tener?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Laboratorio de IA de trucos para la vida», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Laboratorio de IA de trucos para la vida", traducida al rioplatense y adaptada.
 - Para los más chicos, simplificá: concentrate en los asistentes de voz.
 - Sin internet, usá capturas impresas de traductores, funciones de accesibilidad y posteos inventados; los grupos rotan igual por las postas y simulan hablar con un asistente de voz.
 - Fomentá que los grupos se ayuden entre sí con las ideas.
@@ -170,4 +170,4 @@ Desde los asistentes de voz hasta las redes, la IA tiene un papel central en có
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Laboratorio de IA de trucos para la vida».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Laboratorio de IA de trucos para la vida".

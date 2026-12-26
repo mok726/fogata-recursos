@@ -181,11 +181,11 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
 4. Explicá el objetivo: reventar los globos de los demás y cuidar el propio. Gana el último que conserva el globo.
 5. Al que le revientan el globo, sale del juego y espera al costado.
 6. Felicitá al ganador.
-7. Para empezar la reflexión, explicá que las percepciones y las identidades son como los globos: las cuidamos, pueden ser frágiles o difíciles de sacar, y muchas veces nos esforzamos por «reventar» la imagen que otros tienen de nosotros.
+7. Para empezar la reflexión, explicá que las percepciones y las identidades son como los globos: las cuidamos, pueden ser frágiles o difíciles de sacar, y muchas veces nos esforzamos por "reventar" la imagen que otros tienen de nosotros.
 
 ## Cierre
 - ¿Cuándo intentaste cambiar lo que alguien pensaba de vos?
-- ¿Qué parte de tu identidad cuidás mucho? ¿Cuál te «revientan» seguido?
+- ¿Qué parte de tu identidad cuidás mucho? ¿Cuál te "revientan" seguido?
 - ¿Qué identidad suelen aplastar los demás, como pasó con los globos?
 - ¿Por qué entender las percepciones y los supuestos sobre la identidad ayuda a prevenir conflictos?
 - ¿Cómo podés manejar tus propias percepciones y respetar las diferencias?

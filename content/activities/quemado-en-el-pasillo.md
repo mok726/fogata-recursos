@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,7 +143,7 @@ Una variante del quemado: un equipo corre por un pasillo y el otro, desde afuera
 1. Se dibujan con tiza dos líneas paralelas en el piso, a unos 3 m una de otra. Entre las dos queda un pasillo largo.
 2. Un equipo se reparte afuera del pasillo, del otro lado de las líneas, con varias pelotas de tenis. No pueden entrar al pasillo.
 3. El otro equipo corre por dentro del pasillo, de una punta a la otra, ida y vuelta, todas las veces que pueda.
-4. Los de afuera tiran las pelotas para pegarles a los corredores. El corredor al que le pegan queda «quemado» y sale del juego.
+4. Los de afuera tiran las pelotas para pegarles a los corredores. El corredor al que le pegan queda "quemado" y sale del juego.
 5. Cada vez que un corredor llega de una punta a la otra del pasillo sin que le peguen, suma un punto para su equipo.
 6. Cuando quemaron a todos los corredores, los equipos cambian de papel.
 
@@ -165,7 +165,7 @@ Una variante del quemado: un equipo corre por un pasillo y el otro, desde afuera
 Two lines are chalked parallel about 10 feet apart. One team lines up outside these lines armed with tennis balls. The other team runs up and down between the lines until hit with a ball, when they fall out. For each journey from end to end a player scores one point. Team with most successful runs before all are dead, wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 44, «Line Dodge Ball». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 44, "Line Dodge Ball". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

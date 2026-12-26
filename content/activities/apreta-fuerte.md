@@ -71,9 +71,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Sangrado. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Sangrado. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Sangrado"
-  - title: "Idea de base: «Be an emergency aider: circulation» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: circulation\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-circulation/"
 
 # ========== LICENCIA ==========
@@ -166,7 +166,7 @@ Un sangrado fuerte puede ser muy grave en pocos minutos, y lo que más ayuda es 
 
 ## Desarrollo
 1. El instructor muestra la presión directa y el cambio de gasas.
-2. En parejas, uno tiene una «herida» marcada con fibra en el antebrazo y el otro practica: guantes, gasa, presión, otra gasa encima, venda.
+2. En parejas, uno tiene una "herida" marcada con fibra en el antebrazo y el otro practica: guantes, gasa, presión, otra gasa encima, venda.
 3. Practican el sangrado de nariz: cómo sentarse y dónde apretar.
 4. **Escenas.** Un corte con un cuchillo en el campamento, un raspón grande al caerse de la bici, un sangrado de nariz en pleno juego.
 

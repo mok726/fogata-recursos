@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/salto-triple-por-patrullas.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,7 +68,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -164,8 +164,8 @@ Cada uno sale desde una línea de tiza: pique sobre el pie derecho cayendo en el
 Boys take off from a chalk line. Hop from right foot, landing on right foot, take a step forward with left foot, bring up the right foot and finish with a jump off both feet. Or a jumping competition can be arranged between Patrols. First boy makes a standing jump. Second boy carries on with a standing jump from his mark, and so on. Patrol jumping furthest wins.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Hop, Step, and Jump». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Hop, Step, and Jump". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

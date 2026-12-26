@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Salud y TIC - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -89,7 +89,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Salud y TIC» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Salud y TIC\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -175,30 +175,30 @@ Una jornada de campamento en dos partes. A la mañana, juegos en los que todos t
 1. **Foto de gala:** a la mañana, todos se ponen su mejor ropa (dentro de lo que hay en un campamento) y se les saca una foto, uno por uno.
 2. **Juegos en el barro.** En todas las pruebas, los fotógrafos sacan fotos de cada uno sin que se dé cuenta, buscando el momento en que se ríe:
    - **La papa escondida:** en un charco de barro grande, dos protagonistas buscan una papa que se confunde con las piedras.
-   - **Bandera embarrada:** dos equipos intentan quitarse la bandera. Para «atrapar» a alguien del otro equipo hay que mancharlo con barro. Cada equipo tiene un fuentón de barro.
+   - **Bandera embarrada:** dos equipos intentan quitarse la bandera. Para "atrapar" a alguien del otro equipo hay que mancharlo con barro. Cada equipo tiene un fuentón de barro.
    - **Fútbol enjabonado:** una cancha chica de lonas plásticas con agua y jabón, para que resbale.
    - **Preguntas de salud:** dos fuentones, uno con agua y jabón y otro con agua y colorante. Se hace una pregunta sobre salud: si acierta, le tiran un jarro de agua con jabón; si se equivoca, uno de agua con colorante.
    - **Caramelo en la harina:** en una fuente con harina hay un caramelo escondido. Hay que sacarlo con la boca, sin usar las manos.
 3. **Ducha:** antes del almuerzo, todos se bañan.
 4. **Reflexión (a la tarde), por grupos de edad:**
    - **Los más chicos:** miran las fotos y dicen en cuáles ven contentos a sus compañeros y en cuáles los ven lindos.
-   - **Los más grandes:** en ronda, las fotos pasan de mano en mano. Cada vez que alguien ve belleza en una foto, lo dice: «yo veo belleza acá porque…». La persona de la foto, toda embarrada, puede no verse linda.
+   - **Los más grandes:** en ronda, las fotos pasan de mano en mano. Cada vez que alguien ve belleza en una foto, lo dice: "yo veo belleza acá porque…". La persona de la foto, toda embarrada, puede no verse linda.
 5. Comparen con la foto de gala de la mañana.
 
 ## Cierre
 Quien guía la charla deja que hablen los protagonistas y saca todo el jugo de cada foto. Si en una aparece alguien limpio que no la está pasando bien, al lado de otro embarrado pero feliz, analícenla juntos. Se puede llevar la charla a los modelos de belleza de la tele, las redes y la publicidad. El tema se relaciona con la salud por la importancia de la imagen corporal y la autoestima.
 
 ### Evaluación
-1. Después de la actividad, ¿bajó la cantidad de cosas para «ponerse lindos» en el campamento?
+1. Después de la actividad, ¿bajó la cantidad de cosas para "ponerse lindos" en el campamento?
 2. ¿Cambiaron los comentarios sobre la belleza?
-3. Un «¡Ah, es verdad!» espontáneo cuando alguien ve la belleza en la sonrisa de un compañero embarrado.
+3. Un "¡Ah, es verdad!" espontáneo cuando alguien ve la belleza en la sonrisa de un compañero embarrado.
 4. Pregunten abiertamente si la pasaron bien, si algo cambió, si se ven a sí mismos o a los demás con otros ojos.
 
 > **Nota sobre las fotos:** tiene que haber al menos dos cámaras, una por grupo, y fotos de todos. Sigan las normas de cuidado de tu organización scout nacional: autorización de las familias, fotos solo para la actividad y nada publicado en redes sin permiso. Nadie está obligado a que le muestren su foto a todo el grupo.
 
 > **Nota de seguridad:** el agua para limpiarse y los fuentones tienen que ser limpios. El colorante debe ser alimentario y conviene no tirarlo a la cara. En el caramelo en la harina, vigilen que nadie respire harina ni se atragante: usen caramelos grandes y envueltos. Nadie juega en el barro si no quiere: puede sumarse de otra manera.
 
-> **Nota de adaptación:** el título original es «San Guarro». Sacamos una prueba que implicaba contacto boca-cuerpo entre compañeros. La búsqueda del macarrón en un fuentón con vinagre y picante se cambió por su equivalente argentino: el caramelo en la harina, que el original ya proponía para los más chicos.
+> **Nota de adaptación:** el título original es "San Guarro". Sacamos una prueba que implicaba contacto boca-cuerpo entre compañeros. La búsqueda del macarrón en un fuentón con vinagre y picante se cambió por su equivalente argentino: el caramelo en la harina, que el original ya proponía para los más chicos.
 
 ## Texto original completo de la actividad
 

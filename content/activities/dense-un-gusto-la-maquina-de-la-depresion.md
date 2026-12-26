@@ -8,7 +8,7 @@ summary: "Salvar los placeres del mundo en un juego de pistas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Faites-vous plaisir!» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Faites-vous plaisir!\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -26,7 +26,7 @@ materials:
   - "Disfraces de marciano y de sabio (opcional)"
   - "Las preguntas de cada posta"
   - "Caramelos o golosinas, papel y lápices"
-  - "Una «máquina de la depresión» armada con cajas"
+  - "Una \"máquina de la depresión\" armada con cajas"
 tools: []
 responsible:
   - Docente o Scouter
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/917-faites-vous_plaisir_eclaireurs_fiche_8"
-    caption: "Ficha original: «Faites-vous plaisir!» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Faites-vous plaisir!\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -122,7 +122,7 @@ rama_rovers:
 # Dense un Gusto: la Máquina de la Depresión
 
 ## Resumen
-Un viejo científico loco fabricó una máquina que aspira todos los placeres del mundo. Para salvarlo, la Tropa sale a juntar «placeres» en un juego de pistas y descubre que hay muchos tipos de placer y que cada uno disfruta cosas distintas. Es la ficha 8 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Éclaireurs (Scouts).
+Un viejo científico loco fabricó una máquina que aspira todos los placeres del mundo. Para salvarlo, la Tropa sale a juntar "placeres" en un juego de pistas y descubre que hay muchos tipos de placer y que cada uno disfruta cosas distintas. Es la ficha 8 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Éclaireurs (Scouts).
 
 ## Objetivos
 - Darse cuenta de los distintos tipos de placer, que cambian según cada persona.
@@ -138,8 +138,8 @@ Un viejo científico loco fabricó una máquina que aspira todos los placeres de
 
    Muchas veces miraba a sus amigos jugar, divertirse y reírse, todo lo que a él le estaba prohibido. Eso le daba una bronca enorme, no contra su papá, al que quería mucho, sino contra los otros chicos, que sí podían divertirse.
 
-   Emmett es muy inteligente y le encantan los libros de ciencia. Un día se le ocurrió fabricar una máquina que aspira todos los placeres, del más chiquito al más grande. La máquina funciona de maravilla: todo el que se cruza con Emmett y su máquina queda deprimido. Pero tiene una falla: si aspira demasiados «placeres» de una sola vez, ¡explota!
-3. **¡Vamos! (50 min).** En equipos de unas 8 personas, salen a buscar placeres en un juego de pistas. La meta es juntar la mayor cantidad posible de placeres (por ejemplo, caramelos o pelotitas de cotillón) para llenar la «máquina de la depresión» y hacerla explotar. Larguen los equipos cada 5 minutos o armen pistas distintas, así no van todos juntos por el mismo camino. En cada posta hay un dirigente. Siempre se llevan el pequeño placer, porque no hay respuestas buenas ni malas (pero jueguen hasta el final, con un poco de suspenso).
+   Emmett es muy inteligente y le encantan los libros de ciencia. Un día se le ocurrió fabricar una máquina que aspira todos los placeres, del más chiquito al más grande. La máquina funciona de maravilla: todo el que se cruza con Emmett y su máquina queda deprimido. Pero tiene una falla: si aspira demasiados "placeres" de una sola vez, ¡explota!
+3. **¡Vamos! (50 min).** En equipos de unas 8 personas, salen a buscar placeres en un juego de pistas. La meta es juntar la mayor cantidad posible de placeres (por ejemplo, caramelos o pelotitas de cotillón) para llenar la "máquina de la depresión" y hacerla explotar. Larguen los equipos cada 5 minutos o armen pistas distintas, así no van todos juntos por el mismo camino. En cada posta hay un dirigente. Siempre se llevan el pequeño placer, porque no hay respuestas buenas ni malas (pero jueguen hasta el final, con un poco de suspenso).
 
    Las postas:
    1. **¿Qué preferís? ¿Felicidad pasajera o duradera?** El dirigente hace preguntas; cada uno responde y después debaten qué prefieren:
@@ -157,23 +157,23 @@ Un viejo científico loco fabricó una máquina que aspira todos los placeres de
       - ¿Pasar Navidad en familia o con amigos?
       - Te ganás la lotería: ¿le das una parte a un amigo que se quedó sin trabajo para que pueda pagar el alquiler, o te la guardás para comprarle regalos de Navidad a tu familia?
    7. **¿Qué es lo que más te gustaría, lo que más soñás?** No hay respuesta buena ni mala: lo importante es charlar en grupo.
-4. **La destrucción (5 min).** Al terminar, los equipos meten todos los pequeños placeres en la «máquina de la depresión» para destruirla y salvar la Tierra.
-5. **Un proyecto de placer en patrulla (20 min).** ¡Llegó el momento de disfrutar! Denles tiempo para que cada patrulla planee un día o un fin de semana con actividades que de verdad les gusten (en Les Scouts, el «hike» de patrulla). No hay nada mejor para unir a la patrulla.
+4. **La destrucción (5 min).** Al terminar, los equipos meten todos los pequeños placeres en la "máquina de la depresión" para destruirla y salvar la Tierra.
+5. **Un proyecto de placer en patrulla (20 min).** ¡Llegó el momento de disfrutar! Denles tiempo para que cada patrulla planee un día o un fin de semana con actividades que de verdad les gusten (en Les Scouts, el "hike" de patrulla). No hay nada mejor para unir a la patrulla.
 
-**Para el dirigente:** armen la «máquina de la depresión» como quieran. ¡Sean creativos!
+**Para el dirigente:** armen la "máquina de la depresión" como quieran. ¡Sean creativos!
 
 ## Cierre
 Charlen un momento: ¿qué placeres descubrieron? ¿Hay algo que les guste y que no se habían dado cuenta de que lo disfrutaban? Y, sobre todo, ¡cumplan lo que planearon!
 
 ## Notas para el educador
 - **Golosinas:** pregunten antes por alergias o restricciones alimentarias. Las pelotitas de cotillón o fichas sirven igual.
-- **Adaptaciones:** cambiamos los euros por «una buena suma de plata» y los Chokotoff (un caramelo belga) por caramelos. Emmett Brown es el científico de «Volver al futuro»; si no lo conocen, cualquier nombre sirve.
+- **Adaptaciones:** cambiamos los euros por "una buena suma de plata" y los Chokotoff (un caramelo belga) por caramelos. Emmett Brown es el científico de "Volver al futuro"; si no lo conocen, cualquier nombre sirve.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Faites-vous plaisir!»
+### Éclaireurs: "Faites-vous plaisir!"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/917-faites-vous_plaisir_eclaireurs_fiche_8>
 
@@ -197,11 +197,11 @@ Il regardait souvent ses amis jouer, s’amuser, rigoler, toutes des choses qui 
 
 Emmett est quelqu’un de très intelligent et aimait particulièrement les livres scientifiques. Il eut un jour l’idée de confectionner une machine aspirant tous les plaisirs, du plus petit au plus grand. Sa machine était ultra performante, toute personne qui rencontrait Emmett et sa machine, devenait systématiquement déprimée.
 
-Cependant, il existe une faille à son invention. Si cette machine aspire trop de « plaisirs » en un coup, elle explose !
+Cependant, il existe une faille à son invention. Si cette machine aspire trop de "plaisirs" en un coup, elle explose !
 
 Étape 3 : Let’s go ! (50 min)
 
-Par équipe d’environ 8, les participants partent à la recherche des plaisirs en faisant un jeu de piste. Le but étant qu’ils aient le plus de plaisirs (exemple : des chokotoffs, des boules de cotillon…) pour remplir la « machine à déprime » pour la faire exploser.
+Par équipe d’environ 8, les participants partent à la recherche des plaisirs en faisant un jeu de piste. Le but étant qu’ils aient le plus de plaisirs (exemple : des chokotoffs, des boules de cotillon…) pour remplir la "machine à déprime" pour la faire exploser.
 
 Différez les départs de chaque groupe de 5 minutes ou prévoyez différentes pistes pour éviter que toute la section se retrouve à suivre la même piste en même temps.
 
@@ -231,7 +231,7 @@ Il n’y a pas de bonne ou mauvaise réponse, l’importance est de discuter en 
 
 - Tu préfères chanter seul sous la douche ou faire un karaoké avec des amis ?
 - Tu préfères regarder un film avec ton amoureux(se) ou regarder ton film tout(e) seul(e) ?
-- Tu décides d’aller à la pizzeria du coin avec tes amis, tu préfères manger une seule pizza tout(e) seul(e) ou faire « moit’ moit’ » avec ton pote pour goûter plusieurs pizzas ?
+- Tu décides d’aller à la pizzeria du coin avec tes amis, tu préfères manger une seule pizza tout(e) seul(e) ou faire "moit’ moit’" avec ton pote pour goûter plusieurs pizzas ?
 
 5. Quel est la différence entre le bonheur et le plaisir ?
 
@@ -250,17 +250,17 @@ Il n’y a pas de bonne ou mauvaise réponse, l’importance est de discuter en 
 
 Étape 4 : La destruction (5 min)
 
-Une fois le jeu de piste terminé, demande aux équipes de placer l’ensemble des petits plaisirs (chokotoff ou autre) dans la « machine à déprime » pour la détruire et ainsi sauver la Terre.
+Une fois le jeu de piste terminé, demande aux équipes de placer l’ensemble des petits plaisirs (chokotoff ou autre) dans la "machine à déprime" pour la détruire et ainsi sauver la Terre.
 
 Étape 5 : Projet plaisir en patrouille (20 min)
 
 C’est parti pour un moment plaisir !
 
-Laisse du temps aux participants pour planifier ensemble une journée ou un weekend constitué d’activités qui leur feront vraiment plaisir (cfr. Le hike de patrouille p.78 dans « Balises pour l’animation scoute »). Rien de tel que pour lier d’avantage les membres de la patrouille !
+Laisse du temps aux participants pour planifier ensemble une journée ou un weekend constitué d’activités qui leur feront vraiment plaisir (cfr. Le hike de patrouille p.78 dans "Balises pour l’animation scoute"). Rien de tel que pour lier d’avantage les membres de la patrouille !
 
 Infos pour l’animateur
 
-Libre à toi de créer la « machine à déprime » comme bon te semble, sois créatif !
+Libre à toi de créer la "machine à déprime" comme bon te semble, sois créatif !
 
 - Matériel
 - Les questions pour chaque poste.

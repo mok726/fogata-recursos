@@ -4,14 +4,14 @@ duration: "2-3 días"
 duration_detail: "Durante un campamento: una subasta el primer día y ayuda mutua el resto."
 layout: "layouts/activity.njk"
 permalink: "/activities/yo-te-ayudo/"
-description: "En el campamento, cada protagonista escribe una tarea que le cuesta (tarjeta roja) y una en la que es bueno (tarjeta verde); en una «subasta» cada uno «compra» la dificultad de un compañero pagando con su cualidad, y durante el campamento lo ayuda a superarla."
-summary: "Una subasta de dificultades en el campamento: cada uno «compra» la de otro y lo ayuda a superarla."
+description: "En el campamento, cada protagonista escribe una tarea que le cuesta (tarjeta roja) y una en la que es bueno (tarjeta verde); en una \"subasta\" cada uno \"compra\" la dificultad de un compañero pagando con su cualidad, y durante el campamento lo ayuda a superarla."
+summary: "Una subasta de dificultades en el campamento: cada uno \"compra\" la de otro y lo ayuda a superarla."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «¡Yo te ayudo!», área Carácter, p. 91. Idea original: REME Brasil y Patricia Castro, REME Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"¡Yo te ayudo!\", área Carácter, p. 91. Idea original: REME Brasil y Patricia Castro, REME Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "subasta"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -121,7 +121,7 @@ rama_rovers: []
 # ¡Yo Te Ayudo!
 
 ## Resumen
-En el campamento cada uno identifica una tarea que le cuesta y una en la que se destaca. Las dificultades se «subastan»: cada uno compra la de un compañero pagando con su cualidad, y durante el campamento lo ayuda a superarla.
+En el campamento cada uno identifica una tarea que le cuesta y una en la que se destaca. Las dificultades se "subastan": cada uno compra la de un compañero pagando con su cualidad, y durante el campamento lo ayuda a superarla.
 
 ## Objetivos
 - Reconocer capacidades y limitaciones propias que ayudan o complican la vida de campamento.
@@ -136,7 +136,7 @@ En el campamento cada uno identifica una tarea que le cuesta y una en la que se 
 1. **Primer día.** Con el campamento ya armado y en un momento tranquilo, contá la actividad. Cada uno piensa qué tareas del campamento le gustan más y cuáles le cuestan.
 2. Cada uno recibe una tarjeta roja y una verde. En la **roja** escribe una tarea que no le gusta y en la que necesita ayuda para mejorar su ganas de hacerla. En la **verde**, una que le gusta y en la que puede ayudar. Del otro lado de las dos escribe su nombre.
 3. Pega la roja en el panel con la tarea a la vista, se guarda la verde y espera en silencio.
-4. **La subasta.** El dirigente hace de martillero. Primero todos recorren el panel de «dificultades en venta» y ven cuáles podrían «comprar». Después:
+4. **La subasta.** El dirigente hace de martillero. Primero todos recorren el panel de "dificultades en venta" y ven cuáles podrían "comprar". Después:
    - El martillero elige una tarjeta, la lee y abre las ofertas.
    - Quienes quieran comprarla dan sus razones, que tienen que estar en su tarjeta verde.
    - Se adjudica al que dio las mejores razones para ser quien mejor puede ayudar (o se vota a mano alzada).
@@ -144,7 +144,7 @@ En el campamento cada uno identifica una tarea que le cuesta y una en la que se 
    - Si nadie tiene en la verde una cualidad que sirva, pueden ofrecer otras cualidades personales.
    - Quien compró pega su tarjeta verde junto a la roja, como sello del compromiso.
    - Cada uno compra una sola dificultad. Que cada subasta no se alargue: dos o tres ofertas alcanzan. Si no hay ofertas, animá a alguien a ofrecerse.
-5. **Los días siguientes.** Cada uno busca la mejor forma de ayudar, con buena onda, sin presionar y sin volverse «policía» del otro.
+5. **Los días siguientes.** Cada uno busca la mejor forma de ayudar, con buena onda, sin presionar y sin volverse "policía" del otro.
 6. Cada noche, la Manada se junta frente al panel: ¿qué hicieron para ayudar?, ¿cómo se sintieron?, ¿les sirvió la ayuda?, ¿cómo fue recibirla?
 
 ## Cierre
@@ -156,11 +156,11 @@ Antes de terminar el campamento, cada uno prepara un regalito para su compañero
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «¡Yo te ayudo!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "¡Yo te ayudo!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «¡Yo te ayudo!» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "¡Yo te ayudo!" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **¡YO TE AYUDO!**
 

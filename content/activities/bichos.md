@@ -179,7 +179,7 @@ Investigá los principales problemas de microorganismos en tu zona y su relació
 ## Cierre
 - ¿Qué microorganismos son más comunes en tu zona?
 - ¿Cómo afectan a la seguridad alimentaria?
-- ¿Qué compromiso adquieres para prevenir enfermedades?
+- ¿Qué compromiso asumís para prevenir enfermedades?
 
 ---
 ## Texto original completo de la actividad

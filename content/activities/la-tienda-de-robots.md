@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La tienda de Robots» (en el material original)"
+  - "El cuento \"La tienda de Robots\" (en el material original)"
   - "Materiales reciclables: cartón, cartulinas, tapitas de plástico"
   - "Fibras de colores"
   - "Música para bailar"
@@ -156,10 +156,10 @@ rama_rovers:
 # La Tienda de Robots
 
 ## Resumen
-Robi es un robot armado con piezas que sobraron de otros. Nunca lo eligen para la vidriera de la tienda, hasta que él mismo se cuela y baila delante de todos: ahora todos quieren comprarlo. Los protagonistas arman un robot con materiales reciclados y ensayan una coreografía. En el último ensayo viven la exclusión (primero «solo bailan los varones» y después «solo los que tienen anteojos») y la comparan con lo que le pasó a Robi.
+Robi es un robot armado con piezas que sobraron de otros. Nunca lo eligen para la vidriera de la tienda, hasta que él mismo se cuela y baila delante de todos: ahora todos quieren comprarlo. Los protagonistas arman un robot con materiales reciclados y ensayan una coreografía. En el último ensayo viven la exclusión (primero "solo bailan los varones" y después "solo los que tienen anteojos") y la comparan con lo que le pasó a Robi.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«La Tienda de Robots»](../../material/cuento-la-tienda-de-robots/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["La Tienda de Robots"](../../material/cuento-la-tienda-de-robots/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Leemos el cuento
 1. Leé el cuento apoyándote en las ilustraciones y asegurate de que lo entendieron.
@@ -274,6 +274,6 @@ Enlace 1 Enlace 2 Desarrollo
 - Finalizar la actividad bailando juntos/as para demostrar que todos y todas hemos aprendido el baile y debemos tener las mismas oportunidades de enseñar nuestro trabajo a los/as demás para que valoren el esfuerzo que hemos hecho.
 
 ---
-**Fuente:** *La tienda de Robots*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *La tienda de Robots*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -177,7 +177,7 @@ Investigá tres comunidades indígenas o religiones que valoren los bosques como
 ## Cierre
 - ¿Qué aprendiste sobre el valor sagrado de los bosques?
 - ¿Cómo influye la espiritualidad en la conservación de los bosques?
-- ¿Qué compromiso adquieres para respetar las creencias de otras culturas?
+- ¿Qué compromiso asumís para respetar las creencias de otras culturas?
 
 ---
 ## Texto original completo de la actividad

@@ -178,7 +178,7 @@ Diseñá una representación gráfica de una dieta equilibrada (pirámide, plato
 ## Cierre
 - ¿Qué formato elegiste y por qué?
 - ¿Qué mensajes incluiste?
-- ¿Qué compromiso adquieres para seguir una dieta equilibrada?
+- ¿Qué compromiso asumís para seguir una dieta equilibrada?
 
 ---
 ## Texto original completo de la actividad

@@ -186,7 +186,7 @@ Aprendé sobre el Comercio Justo, buscá productos con el sello y promové su co
 ## Cierre
 - ¿Qué productos de Comercio Justo encontraste?
 - ¿Cómo ayuda el Comercio Justo a combatir la pobreza?
-- ¿Qué compromiso adquieres para consumir de manera más justa?
+- ¿Qué compromiso asumís para consumir de manera más justa?
 
 ---
 ## Texto original completo de la actividad

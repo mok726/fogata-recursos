@@ -9,7 +9,7 @@ summary: "Entender el ciberacoso, averiguar cómo se vive cerca nuestro y difund
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Acosador cibernético» (p. 97-98)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Acosador cibernético\" (p. 97-98)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -143,7 +143,7 @@ Uno de cada tres jóvenes de 30 países contó que sufrió ciberacoso, y uno de 
 3. **La encuesta.** Hagan una encuesta en la escuela o en un grupo de la comunidad para recoger opiniones y experiencias. Por ejemplo: ¿sufriste ciberacoso? ¿Cómo lo manejaste? ¿Pediste ayuda, a quién? ¿Qué te parece que funciona mejor para frenarlo? Y lo que se les ocurra.
 4. **El informe.** Conviertan los resultados en un afiche o una infografía y traten de que la escuela o la comunidad lo publiquen, en papel, en línea o las dos cosas.
 
-**¿Qué es el ciberacoso?** Cuando alguien usa la tecnología para ser cruel con otra persona a propósito y de forma repetida. A veces no hay mala intención, puede ser «una broma»; pero si lastima, está mal. Le puede pasar a cualquiera y deja a la gente sola e insegura. Puede ser:
+**¿Qué es el ciberacoso?** Cuando alguien usa la tecnología para ser cruel con otra persona a propósito y de forma repetida. A veces no hay mala intención, puede ser "una broma"; pero si lastima, está mal. Le puede pasar a cualquiera y deja a la gente sola e insegura. Puede ser:
 - dejar a alguien afuera de las conversaciones en línea;
 - etiquetar fotos de forma ofensiva;
 - mandar mensajes, comentarios o correos con mala intención;
@@ -155,7 +155,7 @@ A nadie le gusta que lo traten mal, cara a cara o en línea. El ciberacoso duele
 **¿Y si me pasa a mí?**
 - No contestes. Cambiá la configuración de privacidad y bloqueá a la persona.
 - Guardá copias de los mensajes y las conversaciones (capturas de pantalla).
-- Usá el botón de «denunciar» si lo hay.
+- Usá el botón de "denunciar" si lo hay.
 - Contale a alguien de confianza, un buen amigo o un familiar.
 - No pienses que no se puede hacer nada: en muchos países el ciberacoso es delito.
 - Si quien te molesta va a tu escuela o comparte mensajes crueles con tus compañeros, hablá con un docente de confianza: la escuela puede tener reglas y herramientas para ayudarte.
@@ -173,10 +173,10 @@ A nadie le gusta que lo traten mal, cara a cara o en línea. El ciberacoso duele
 - La encuesta tiene que ser anónima y con permiso de la escuela o la institución. Si alguien cuenta que está sufriendo acoso, avisale a un adulto responsable para que lo acompañe.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Acosador cibernético», traducida al rioplatense y adaptada.
-- El original recomienda las guías de Internet Matters y del Safer Internet Centre (en inglés). En Argentina, por ejemplo, podés usar los materiales de Educ.ar o del programa «Con Vos en la Web».
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Acosador cibernético", traducida al rioplatense y adaptada.
+- El original recomienda las guías de Internet Matters y del Safer Internet Centre (en inglés). En Argentina, por ejemplo, podés usar los materiales de Educ.ar o del programa "Con Vos en la Web".
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Acosador cibernético».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Acosador cibernético".

@@ -194,7 +194,7 @@ Investigá y dibujá un mapa detallado de una porción de la costa.
 ## Cierre
 - ¿Qué características incluyó tu mapa?
 - ¿Qué usos humanos identificaste?
-- ¿Qué compromiso adquieres para cuidar la costa?
+- ¿Qué compromiso asumís para cuidar la costa?
 
 ---
 ## Texto original completo de la actividad

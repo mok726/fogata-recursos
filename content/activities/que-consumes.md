@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -87,7 +87,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Repensar el mundo. Educación para la Paz y el Desarrollo» de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Repensar el mundo. Educación para la Paz y el Desarrollo\" de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -176,7 +176,7 @@ Los dirigentes tienen que manejar los conceptos de comercio justo y consumo resp
 5. Para cerrar, hagan propuestas concretas para cambiar algunos productos del grupo por otros que respeten más los derechos humanos y el ambiente. Armen un mural con esas propuestas y dónde conseguir los productos, y déjenlo en el local para todo el grupo.
 6. Terminen con una merienda solidaria con productos de comercio justo (por ejemplo, una chocolatada con galletitas).
 
-> **Nota:** en Argentina y otros países de la región hay organizaciones y ferias de comercio justo y de economía social y solidaria, y productos de cooperativas y de la agricultura familiar. Averiguá qué hay cerca de tu grupo: puede ser más accesible que una «tienda de comercio justo» como las que menciona la ficha original.
+> **Nota:** en Argentina y otros países de la región hay organizaciones y ferias de comercio justo y de economía social y solidaria, y productos de cooperativas y de la agricultura familiar. Averiguá qué hay cerca de tu grupo: puede ser más accesible que una "tienda de comercio justo" como las que menciona la ficha original.
 
 ### Variantes
 - Estirala en varias reuniones, para que tengan tiempo de investigar los productos.

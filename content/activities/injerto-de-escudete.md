@@ -32,7 +32,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Plantines de semilla (pies) con el tallo del grosor de un lápiz, por ejemplo los del «Vivero de Frutales desde el Carozo»"
+  - "Plantines de semilla (pies) con el tallo del grosor de un lápiz, por ejemplo los del \"Vivero de Frutales desde el Carozo\""
   - "Varas portayemas: ramas de la temporada de un frutal sano que ya dé buena fruta"
   - "Rafia, cinta plástica de injertar o bandas elásticas finas"
   - "Ramas de sauce o de álamo para practicar"
@@ -147,7 +147,7 @@ rama_rovers:
 # Injerto de Escudete
 
 ## Resumen
-Injertar es «pegarle» a una planta un pedacito de otra para que crezcan juntas. En el **injerto de escudete** (o injerto en T) se saca una yema con un trocito de corteza de un frutal que da buena fruta y se mete debajo de la corteza de un plantín de semilla, por un corte en forma de T. Si prende, de esa yema nace la copa del árbol nuevo y va a dar la misma fruta que la planta madre. Primero se practica en ramas de sauce y después se injertan los plantines del vivero.
+Injertar es "pegarle" a una planta un pedacito de otra para que crezcan juntas. En el **injerto de escudete** (o injerto en T) se saca una yema con un trocito de corteza de un frutal que da buena fruta y se mete debajo de la corteza de un plantín de semilla, por un corte en forma de T. Si prende, de esa yema nace la copa del árbol nuevo y va a dar la misma fruta que la planta madre. Primero se practica en ramas de sauce y después se injertan los plantines del vivero.
 
 ## Objetivos
 - Aprender una técnica de vivero real, que se usa en todo el mundo para producir frutales.
@@ -157,7 +157,7 @@ Injertar es «pegarle» a una planta un pedacito de otra para que crezcan juntas
 ## Preparación
 1. **Cuándo:** en **febrero–marzo**. Para que el injerto funcione, la corteza tiene que despegarse fácil de la madera, y eso pasa cuando la planta está en pleno crecimiento. Probá en un plantín: si al hacer un corte la corteza se levanta sola, es el momento.
 2. **Los pies:** plantines de semilla con el tallo del grosor de un lápiz, a los que ya se les limpiaron hojas y brotes en la parte de abajo (ver [Vivero de Frutales desde el Carozo](../vivero-de-frutales-desde-el-carozo/)).
-3. **Las varas portayemas:** cortalas el mismo día, de un árbol sano y vigoroso que ya haya dado fruta (así se sabe cómo es). Tienen que ser ramas de la temporada, de 0,8 a 2,5 cm de diámetro, ni muy cortas ni muy vigorosas (los «chupones» no sirven). Las mejores yemas están en la parte de abajo y en la del medio de la rama. Envolvelas en un trapo húmedo hasta usarlas.
+3. **Las varas portayemas:** cortalas el mismo día, de un árbol sano y vigoroso que ya haya dado fruta (así se sabe cómo es). Tienen que ser ramas de la temporada, de 0,8 a 2,5 cm de diámetro, ni muy cortas ni muy vigorosas (los "chupones" no sirven). Las mejores yemas están en la parte de abajo y en la del medio de la rama. Envolvelas en un trapo húmedo hasta usarlas.
 4. **Las herramientas:** afilá bien las navajas. Una navaja sin filo machuca la corteza y el injerto no prende.
 
 ## Desarrollo
@@ -165,7 +165,7 @@ Injertar es «pegarle» a una planta un pedacito de otra para que crezcan juntas
 2. **Práctica en sauce (15 min).** Con ramas de sauce o de álamo, cada uno practica los dos cortes (el escudete y la T) varias veces, hasta que le salgan limpios.
 3. **Sacar el escudete.** En la vara portayemas, cortá la hoja y dejá solo el **pecíolo** (el cabito), que después sirve para agarrar el escudete y para saber si prendió. Apoyá la navaja **1 cm debajo de la yema** y cortá hacia arriba, superficial, hasta **1 cm por encima**. Hacé un corte transversal arriba para soltar el escudete: un trocito de corteza con forma de escudo y la yema en el medio.
 4. **Hacer la T en el pie.** A unos **15 cm del suelo**, en la parte limpia del tallo, hacé un corte vertical y después uno horizontal en la punta de arriba, de modo que quede una **T**. Los cortes son solo de la corteza: no hay que lastimar la madera.
-5. **Meter el escudete.** Levantá con cuidado los bordes de la corteza del corte, tomá el escudete por el pecíolo y metelo de arriba hacia abajo, empujando hasta que el borde de arriba del escudete coincida con el corte horizontal de la T. El escudete tiene que quedar cubierto por los «labios» de la corteza, con la yema hacia afuera.
+5. **Meter el escudete.** Levantá con cuidado los bordes de la corteza del corte, tomá el escudete por el pecíolo y metelo de arriba hacia abajo, empujando hasta que el borde de arriba del escudete coincida con el corte horizontal de la T. El escudete tiene que quedar cubierto por los "labios" de la corteza, con la yema hacia afuera.
 6. **Atar.** Atá firme con rafia o cinta, de abajo hacia arriba, cubriendo los cortes pero **dejando la yema al aire**.
 7. **Etiquetar.** Cada injerto lleva una etiqueta con la variedad, la fecha y quién lo hizo.
 

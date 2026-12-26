@@ -9,9 +9,9 @@ summary: "Sumarse a una fiesta religiosa del pueblo y vivirla desde adentro."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Fiesta religiosa popular», área Espiritualidad, p. 197. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Fiesta religiosa popular\", área Espiritualidad, p. 197. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -51,7 +51,7 @@ tags:
   - "espiritualidad"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -119,7 +119,7 @@ rama_rovers: []
 # Fiesta Religiosa Popular
 
 ## Resumen
-Las fiestas religiosas populares unen la espiritualidad con la expresión cultural de los pueblos. Fuera de los templos, la religiosidad popular toma formas de fiesta muy diversas, con música, danza, vestimentas, comidas y juegos que muchas veces reúnen a todos sin importar las diferencias sociales o económicas. «Hoy el noble y el villano, el prohombre y el gusano, bailan y se dan la mano…», canta Joan Manuel Serrat en «Fiesta», sobre las noches de San Juan en Cataluña.
+Las fiestas religiosas populares unen la espiritualidad con la expresión cultural de los pueblos. Fuera de los templos, la religiosidad popular toma formas de fiesta muy diversas, con música, danza, vestimentas, comidas y juegos que muchas veces reúnen a todos sin importar las diferencias sociales o económicas. "Hoy el noble y el villano, el prohombre y el gusano, bailan y se dan la mano…", canta Joan Manuel Serrat en "Fiesta", sobre las noches de San Juan en Cataluña.
 
 ## Objetivos
 - Vivir la fe en comunidad a través de una expresión popular.
@@ -142,11 +142,11 @@ Durante la fiesta y al terminar, evalúen, compartan impresiones y reflexionen s
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Fiesta religiosa popular». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Fiesta religiosa popular". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Fiesta religiosa popular» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Fiesta religiosa popular" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **FIESTA RELIGIOSA POPULAR**
 

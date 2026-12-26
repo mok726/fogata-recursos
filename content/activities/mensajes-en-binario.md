@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Las cartas binarias (ver «Las Cartas Binarias»)"
+  - "Las cartas binarias (ver \"Las Cartas Binarias\")"
   - "Una tabla con las letras numeradas: A = 1, B = 2… Z = 27 (con la Ñ)"
   - "Papel y lápiz"
   - "Una linterna o un silbato"
@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Codes for letters using binary representation»"
+  - title: "CS Unplugged, \"Codes for letters using binary representation\""
     url: "https://www.csunplugged.org/en/topics/binary-numbers/codes-for-letters-using-binary-representation/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -165,4 +165,4 @@ Hagan una pulsera o un collar con cuentas de dos colores que diga su nombre en b
 - Pueden combinarlo con las señales de linterna o de silbato de la insignia Técnica Scout.
 
 ---
-**Fuente:** adaptada de la lección «Codes for letters using binary representation» de [CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/codes-for-letters-using-binary-representation/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Codes for letters using binary representation" de [CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/codes-for-letters-using-binary-representation/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

@@ -6,13 +6,13 @@ duration_detail: "Motivación 10 min, información 20 min, práctica 15 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/escucha-activa/"
 description: "Los protagonistas descubren con un juego de pelotas que comunicarse es cosa de dos, dibujan lo que hace un buen oyente en su cultura, actúan tarjetas sin palabras y practican en parejas las cinco formas de mostrar que escuchan."
-summary: "Sesión del Cuerpo de Paz sobre escucha activa: «Que no se caiga» con varias pelotas, «¿Cómo te das cuenta?» (cuerpo, mirada, movimiento, atención, emociones y voz), la hoja «Mostrá que escuchás» (alentar, sentimientos, aclarar, preguntar y resumir), «Espejito, espejito» con tarjetas y práctica en situaciones reales."
+summary: "Sesión del Cuerpo de Paz sobre escucha activa: \"Que no se caiga\" con varias pelotas, \"¿Cómo te das cuenta?\" (cuerpo, mirada, movimiento, atención, emociones y voz), la hoja \"Mostrá que escuchás\" (alentar, sentimientos, aclarar, preguntar y resumir), \"Espejito, espejito\" con tarjetas y práctica en situaciones reales."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 1: Active Listening»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 1: Active Listening\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,7 +35,7 @@ materials:
   - "Cuatro a seis pelotas por grupo de 7 a 12 (pueden ser medias enrolladas, papel o bolsas)"
   - "Fibras o crayones"
   - "Papelógrafos en blanco y seis preparados: Cuerpo, Mirada, Movimiento, Atención, Emociones y Voz"
-  - "Hoja «Mostrá que escuchás» (una por protagonista)"
+  - "Hoja \"Mostrá que escuchás\" (una por protagonista)"
   - "Un juego de tarjetas de demostración por pareja"
 tools: []
 responsible:
@@ -147,7 +147,7 @@ image_prompt: "A circle of teenagers in a community hall tossing several colorfu
 # Escucha Activa
 
 ## Resumen
-Tanto quien habla como quien escucha pueden reducir los malentendidos mejorando su comunicación. Esta sesión, la primera de la unidad «Relacionarse con los demás», ayuda a los protagonistas a reconocer qué hace un buen oyente en su propia cultura, con el cuerpo y con las palabras, y a practicarlo en situaciones de todos los días.
+Tanto quien habla como quien escucha pueden reducir los malentendidos mejorando su comunicación. Esta sesión, la primera de la unidad "Relacionarse con los demás", ayuda a los protagonistas a reconocer qué hace un buen oyente en su propia cultura, con el cuerpo y con las palabras, y a practicarlo en situaciones de todos los días.
 
 ## Objetivos
 - Después de juntar ideas en grupo grande y trabajar en parejas, cada protagonista identifica al menos tres conductas verbales y tres no verbales que muestran que escucha bien y que son adecuadas en su cultura.
@@ -161,26 +161,26 @@ Tanto quien habla como quien escucha pueden reducir los malentendidos mejorando 
 ## Desarrollo
 ### 1. Motivación: Que no se caiga (10 minutos)
 Los protagonistas descubren actitudes básicas de quien escucha y de quien habla para comunicarse bien.
-1. «Hoy vamos a aprender formas importantes en que tanto quien escucha como quien habla pueden evitar malentendidos mejorando su comunicación».
-2. Formen una ronda, mejor parados (funciona mejor con 7 a 12; con más de 20 tarda mucho, así que partí el grupo; con menos de 7, jugá vos también): «Vamos a pasarnos la pelota hasta que todos la reciban. Levanten la mano. Cuando reciban la pelota, búsquenle a alguien del otro lado de la ronda con la mano levantada y tírensela. Al recibirla, bajen la mano. Acuérdense de quién se la tiró y a quién se la tiraron».
-3. Cuando todos la recibieron: «Ahora repitan el mismo recorrido. No hace falta saberlo entero: solo de quién la reciben y a quién se la pasan». Practiquen otra vez si hace falta.
-4. «¡Son muy buenos! Les subo el desafío: a ver qué tan rápido la pasan sin que se caiga, y cuando la pelota arranque voy a sumar una segunda y una tercera». Cuando la primera llegue a la tercera persona, largá otra; un momento después, la tercera. Al terminar el recorrido, preguntá:
+1. "Hoy vamos a aprender formas importantes en que tanto quien escucha como quien habla pueden evitar malentendidos mejorando su comunicación".
+2. Formen una ronda, mejor parados (funciona mejor con 7 a 12; con más de 20 tarda mucho, así que partí el grupo; con menos de 7, jugá vos también): "Vamos a pasarnos la pelota hasta que todos la reciban. Levanten la mano. Cuando reciban la pelota, búsquenle a alguien del otro lado de la ronda con la mano levantada y tírensela. Al recibirla, bajen la mano. Acuérdense de quién se la tiró y a quién se la tiraron".
+3. Cuando todos la recibieron: "Ahora repitan el mismo recorrido. No hace falta saberlo entero: solo de quién la reciben y a quién se la pasan". Practiquen otra vez si hace falta.
+4. "¡Son muy buenos! Les subo el desafío: a ver qué tan rápido la pasan sin que se caiga, y cuando la pelota arranque voy a sumar una segunda y una tercera". Cuando la primera llegue a la tercera persona, largá otra; un momento después, la tercera. Al terminar el recorrido, preguntá:
    - ¿Qué dificultades tuvieron? (No me miraba cuando se la iba a tirar; no estaba listo para atajar; me la tiraron muy fuerte o muy lejos).
    - ¿Qué podemos hacer para que no se caiga? (Pararnos más cerca; decir el nombre si no está mirando; concentrarnos solo en quien nos la tira e ignorar el resto del lío).
-5. Una vez más, con cuatro a seis pelotas. Felicitalos, salga como salga: «Ahora piensen distinto lo que hicimos: imaginemos que es como la comunicación, cómo nos hablamos y nos escuchamos. Si cada pelota es un mensaje que pasa de una persona a otra, ¿cómo describirían lo que pasó?» (A veces el mensaje «se cae» porque alguien no estaba atento; a veces hay que llamar la atención antes de mandarlo; cuesta concentrarse en un mensaje con mucho alrededor; aunque haya un plan, el mensaje se puede caer o malinterpretar).
-6. Cerrá: «Encontraron cosas que ayudan: quien ataja mira a quien tira y está listo; quien tira dice algo para llamar la atención y tira suave. La comunicación es parecida: cuando escuchás, tenés que mirar y prestar atención; cuando hablás, tenés que asegurarte de que el otro esté listo para escuchar y decir las cosas con suavidad, para que pueda "atajar" lo que decís».
+5. Una vez más, con cuatro a seis pelotas. Felicitalos, salga como salga: "Ahora piensen distinto lo que hicimos: imaginemos que es como la comunicación, cómo nos hablamos y nos escuchamos. Si cada pelota es un mensaje que pasa de una persona a otra, ¿cómo describirían lo que pasó?" (A veces el mensaje "se cae" porque alguien no estaba atento; a veces hay que llamar la atención antes de mandarlo; cuesta concentrarse en un mensaje con mucho alrededor; aunque haya un plan, el mensaje se puede caer o malinterpretar).
+6. Cerrá: "Encontraron cosas que ayudan: quien ataja mira a quien tira y está listo; quien tira dice algo para llamar la atención y tira suave. La comunicación es parecida: cuando escuchás, tenés que mirar y prestar atención; cuando hablás, tenés que asegurarte de que el otro esté listo para escuchar y decir las cosas con suavidad, para que pueda 'atajar' lo que decís".
 
 ### 2. Información: ¿Cómo te das cuenta? (20 minutos)
 Los protagonistas identifican formas no verbales, adecuadas a su cultura, de mostrar que escuchan.
-1. «Vimos que comunicarse bien depende de quien habla y de quien escucha. No podemos hacer mucho con cómo nos mandan el mensaje, pero sí con lo que hacemos al recibirlo. Piensen en cuando hablan con un amigo que conocen bien y que de verdad los escucha. ¿Qué hace para que se den cuenta de que recibió el mensaje? ¿Cómo muestra que lo escuchó y lo entendió?». Pausa para pensar.
-2. Formá grupos de tres o cuatro: «Conversen cómo muestra un buen oyente que presta atención con:
+1. "Vimos que comunicarse bien depende de quien habla y de quien escucha. No podemos hacer mucho con cómo nos mandan el mensaje, pero sí con lo que hacemos al recibirlo. Piensen en cuando hablan con un amigo que conocen bien y que de verdad los escucha. ¿Qué hace para que se den cuenta de que recibió el mensaje? ¿Cómo muestra que lo escuchó y lo entendió?". Pausa para pensar.
+2. Formá grupos de tres o cuatro: "Conversen cómo muestra un buen oyente que presta atención con:
    - el **cuerpo**: ¿cómo se sienta o se para, y a qué distancia?
    - la **mirada**: ¿adónde mira?
    - el **movimiento**: ¿usa gestos con las manos o con la cara?
    - la **atención**: ¿qué hace con las interrupciones?
    - las **emociones**: ¿cómo reacciona a lo que sentís?
-   - la **voz**: ¿qué palabras o sonidos hace?».
-3. Dale a cada grupo un papelógrafo con una de las áreas para que dibuje qué hace un buen oyente. No hace falta saber dibujar: parte de la gracia es interpretar los dibujos. También pueden actuarlo o armar una «foto» quieta. Con grupos muy grandes, formá seis grupos; con 10 o menos, dale dos áreas a cada grupo y completen entre todos las que falten.
+   - la **voz**: ¿qué palabras o sonidos hace?".
+3. Dale a cada grupo un papelógrafo con una de las áreas para que dibuje qué hace un buen oyente. No hace falta saber dibujar: parte de la gracia es interpretar los dibujos. También pueden actuarlo o armar una "foto" quieta. Con grupos muy grandes, formá seis grupos; con 10 o menos, dale dos áreas a cada grupo y completen entre todos las que falten.
 4. A los cinco minutos, cada grupo muestra su papelógrafo y los demás tratan de adivinar qué descubrió. Antes de pasar al siguiente, profundizá con estas preguntas y sumen ideas al papelógrafo:
    - **Cuerpo**: en algunos lugares, se escucha cara a cara; en otros, tocarse es importante. ¿Qué se espera en tu comunidad? ¿Cambia si son de distinto género o de edades muy distintas?
    - **Mirada**: ¿adónde tiene que mirar un buen oyente? ¿Es más respetuoso mirar a los ojos o mirar a otro lado?
@@ -188,17 +188,17 @@ Los protagonistas identifican formas no verbales, adecuadas a su cultura, de mos
    - **Atención**: para algunos, tomar notas muestra que se escucha; para otros, está bien hablar un momento con otra persona; hay quienes creen que está bien usar el celular mientras te escuchan. ¿Qué está bien para vos?
    - **Emociones**: ¿cómo te das cuenta de que el otro entiende lo que sentís? ¿Qué tan importante es para vos?
    - **Voz**: ¿qué diría alguien que escucha muy bien? ¿Qué sonidos que no son palabras hace un buen oyente?
-5. Preguntas generales: ¿Qué habilidad de escucha les parece más importante? ¿De cuáles cuesta más acordarse? ¿Cuál les gustaría probar más seguido? ¿Por qué es importante usarlas? «Fíjense que para todo esto no hace falta decir nada: buena parte de la comunicación no pasa por las palabras, sino por mostrar que escuchamos».
-6. «También hay cosas simples que podemos decir para mostrar que escuchamos. Además de mostrar atención y que nos importa, un buen oyente puede ayudar al otro a pensar más claro su situación, sea algo muy bueno o un problema, y a pasar de quejarse a resolverlo, o por lo menos a sentirse mejor».
-7. Repartí la hoja «Mostrá que escuchás» y explicá con tus palabras cada sugerencia: alentar, sentimientos, aclarar, preguntar y resumir. «Con estas cinco cosas podés saber más de la situación del otro y tener una mejor conversación. Ponerle nombre a lo que siente es muy importante, porque muchas veces la persona no lo tiene claro, y ya aclararlo ayuda mucho. Resumir también, porque ayuda a que empiece a ver una solución».
-8. Cerrá: «Seguramente ya usan muchas de estas habilidades sin darse cuenta. Reconocerlas les permite usarlas más seguido y mejorar su comunicación y la de los demás».
+5. Preguntas generales: ¿Qué habilidad de escucha les parece más importante? ¿De cuáles cuesta más acordarse? ¿Cuál les gustaría probar más seguido? ¿Por qué es importante usarlas? "Fíjense que para todo esto no hace falta decir nada: buena parte de la comunicación no pasa por las palabras, sino por mostrar que escuchamos".
+6. "También hay cosas simples que podemos decir para mostrar que escuchamos. Además de mostrar atención y que nos importa, un buen oyente puede ayudar al otro a pensar más claro su situación, sea algo muy bueno o un problema, y a pasar de quejarse a resolverlo, o por lo menos a sentirse mejor".
+7. Repartí la hoja "Mostrá que escuchás" y explicá con tus palabras cada sugerencia: alentar, sentimientos, aclarar, preguntar y resumir. "Con estas cinco cosas podés saber más de la situación del otro y tener una mejor conversación. Ponerle nombre a lo que siente es muy importante, porque muchas veces la persona no lo tiene claro, y ya aclararlo ayuda mucho. Resumir también, porque ayuda a que empiece a ver una solución".
+8. Cerrá: "Seguramente ya usan muchas de estas habilidades sin darse cuenta. Reconocerlas les permite usarlas más seguido y mejorar su comunicación y la de los demás".
 
 ### 3. Práctica: Espejito, espejito (15 minutos)
 Los protagonistas practican y leen la comunicación no verbal.
-1. «Vamos a practicar lo que hace un buen oyente, primero sin palabras». Mostrá cómo: mezclá un juego de tarjetas boca abajo, sacá una, actuala y que el grupo adivine qué mostrás; devolvé la tarjeta abajo del mazo.
-2. «En parejas, uno actúa una tarjeta y el otro adivina; después, al revés. Solo pueden usar el cuerpo, la mirada, el movimiento, la atención, las emociones y la voz sin palabras. Actúen todas las que puedan en cinco minutos; si se terminan, mezclen y vuelvan a empezar». Las emociones de las tarjetas son positivas a propósito: se trata de mostrarle a quien habla que lo escuchamos, no de actuar todo tipo de emociones.
+1. "Vamos a practicar lo que hace un buen oyente, primero sin palabras". Mostrá cómo: mezclá un juego de tarjetas boca abajo, sacá una, actuala y que el grupo adivine qué mostrás; devolvé la tarjeta abajo del mazo.
+2. "En parejas, uno actúa una tarjeta y el otro adivina; después, al revés. Solo pueden usar el cuerpo, la mirada, el movimiento, la atención, las emociones y la voz sin palabras. Actúen todas las que puedan en cinco minutos; si se terminan, mezclen y vuelvan a empezar". Las emociones de las tarjetas son positivas a propósito: se trata de mostrarle a quien habla que lo escuchamos, no de actuar todo tipo de emociones.
 3. Recorré las parejas. A los cinco minutos, conversen: ¿Qué tarjetas costaron más? ¿Cuáles fueron más fáciles? ¿Cuál es la forma más cómoda para vos de mostrar que escuchás? ¿Qué más se puede hacer que no hayamos dicho?
-4. Ahora con palabras: «Voy a decir algo como si estuviera escuchando a un amigo. Con su pareja, decidan qué forma de mostrar que escucho estoy usando (pueden mirar la hoja). Si saben, grítenlo». Leé frases de la lista en cualquier orden; cuando acierten, pedí a uno o dos voluntarios que inventen una frase parecida. No hace falta usar todas:
+4. Ahora con palabras: "Voy a decir algo como si estuviera escuchando a un amigo. Con su pareja, decidan qué forma de mostrar que escucho estoy usando (pueden mirar la hoja). Si saben, grítenlo". Leé frases de la lista en cualquier orden; cuando acierten, pedí a uno o dos voluntarios que inventen una frase parecida. No hace falta usar todas:
    - Me encanta escuchar lo que tenés para decir. *(Alentar)*
    - Parece que estás pasando por mucho. Me gustaría que me cuentes más. *(Alentar)*
    - ¿Qué te anda dando vueltas en la cabeza? *(Alentar)*
@@ -214,13 +214,13 @@ Los protagonistas practican y leen la comunicación no verbal.
    - O sea que pensás que tu mamá, tus hermanas y tu abuela están todas en contra tuyo con esto. *(Resumir)*
    - Después de todo lo que pasó, no se te ocurrió qué más decir, y por eso ella está tan enojada con vos. *(Resumir)*
    - O sea que como esta semana probaste un montón de cosas que no salieron como planeabas, estás muy frustrado. *(Resumir)*
-5. Preguntá si hace falta explicar algo más y cerrá: «Es muy importante usar tanto las acciones como las palabras para mostrar que escuchamos».
+5. Preguntá si hace falta explicar algo más y cerrá: "Es muy importante usar tanto las acciones como las palabras para mostrar que escuchamos".
 
 ### 4. Aplicación: Gracias por escucharme (30 minutos)
 Los protagonistas combinan las habilidades verbales y no verbales. Si podés, sumá otro dirigente (mejor alguien de la comunidad local) para observar a más protagonistas y aconsejarlos con mirada local.
-1. «Ahora vamos a juntar todo y usarlo en situaciones más parecidas a las de todos los días. ¿Qué situaciones o problemas comunes podría charlar un adolescente con un amigo? En casa, con los padres, hermanos u otros familiares; en la escuela, entre docentes y alumnos o entre grupos de alumnos; en el trabajo, con un jefe o un compañero; o en la pareja».
-2. Anotá en un papelógrafo una descripción breve de cada situación; tratá de juntar entre cuatro y ocho. Si les cuesta, sugerí: «Una chica quiere juntarse con sus amigas, pero sus padres siempre quieren que se quede cuidando a su hermano menor»; «Un chico está mal porque la chica que le gusta no le habla»; «Alguien sacó una buena nota, terminó una artesanía complicada o aprendió una canción nueva y se lo quiere contar a un amigo». No tienen que ser situaciones muy polémicas o dramáticas: alcanza con que sean cosas por las que un joven querría hablar con un amigo.
-3. Formen parejas nuevas: «Es importante practicar algo nuevo cuando no importa tanto, para estar preparados cuando sí importe. Se turnan para hablar y escuchar. Quien habla hace de cuenta que de verdad quiere hablar de una situación que le cuesta: elijan una de la lista, NO algo real de ustedes. Quien escucha usa todas las habilidades que pueda, con o sin palabras; pueden mirar la hoja y los papelógrafos». Aclará que no se trata de resolver un problema real: no es terapia.
+1. "Ahora vamos a juntar todo y usarlo en situaciones más parecidas a las de todos los días. ¿Qué situaciones o problemas comunes podría charlar un adolescente con un amigo? En casa, con los padres, hermanos u otros familiares; en la escuela, entre docentes y alumnos o entre grupos de alumnos; en el trabajo, con un jefe o un compañero; o en la pareja".
+2. Anotá en un papelógrafo una descripción breve de cada situación; tratá de juntar entre cuatro y ocho. Si les cuesta, sugerí: "Una chica quiere juntarse con sus amigas, pero sus padres siempre quieren que se quede cuidando a su hermano menor"; "Un chico está mal porque la chica que le gusta no le habla"; "Alguien sacó una buena nota, terminó una artesanía complicada o aprendió una canción nueva y se lo quiere contar a un amigo". No tienen que ser situaciones muy polémicas o dramáticas: alcanza con que sean cosas por las que un joven querría hablar con un amigo.
+3. Formen parejas nuevas: "Es importante practicar algo nuevo cuando no importa tanto, para estar preparados cuando sí importe. Se turnan para hablar y escuchar. Quien habla hace de cuenta que de verdad quiere hablar de una situación que le cuesta: elijan una de la lista, NO algo real de ustedes. Quien escucha usa todas las habilidades que pueda, con o sin palabras; pueden mirar la hoja y los papelógrafos". Aclará que no se trata de resolver un problema real: no es terapia.
 4. Recorré las parejas y tomá nota mental de las habilidades que ves.
 5. A los pocos minutos, cortá antes de cambiar los roles: los que hablaron se juntan en una punta y los que escucharon en la otra. Los que hablaron anotan en un papelógrafo lo mejor que hicieron los oyentes para que se sintieran escuchados. Los que escucharon conversan qué habilidades creen que usaron mejor y suman ejemplos que observaron, sin decir quién los hizo. Separarlos así evita señalar lo que hizo cada uno y pone el foco en lo que se aprende.
 6. Vuelven a la pareja, cambian de rol y practican otra vez; después, de nuevo la charla por separado. Sigan hasta que todos hayan escuchado al menos dos veces.
@@ -231,18 +231,18 @@ Los protagonistas combinan las habilidades verbales y no verbales. Si podés, su
    - ¿Qué habilidades cambiarían para que funcionen mejor en su cultura?
    - ¿Qué tan seguido creen que la gente las usa y qué la ayudaría a usarlas más?
    - ¿Qué habilidad te gustaría usar más seguido?
-8. Cerrá: «Todas estas habilidades se vuelven más fáciles y naturales cuanto más las practiquen en su vida diaria».
+8. Cerrá: "Todas estas habilidades se vuelven más fáciles y naturales cuanto más las practiquen en su vida diaria".
 
 ## Cierre
 ### Mezcla (15 minutos)
-1. «Ahora van a caminar mezclándose. Cuando diga "¡Estatuas!", se dan vuelta hacia quien tengan más cerca y, a mi señal, le muestran con el cuerpo que lo escuchan. Mientras caminan, vayan pensando qué van a hacer». Caminar sin pensar adónde se va ayuda a pensar creativamente: dales ese tiempo.
-2. Que caminen; «¡Estatuas!», y cada uno con quien tenga más cerca (puede quedar un trío). A tu señal, todos muestran a la vez la consigna. Después, otra consigna; mezclarse de nuevo, y así con todas:
+1. "Ahora van a caminar mezclándose. Cuando diga '¡Estatuas!', se dan vuelta hacia quien tengan más cerca y, a mi señal, le muestran con el cuerpo que lo escuchan. Mientras caminan, vayan pensando qué van a hacer". Caminar sin pensar adónde se va ayuda a pensar creativamente: dales ese tiempo.
+2. Que caminen; "¡Estatuas!", y cada uno con quien tenga más cerca (puede quedar un trío). A tu señal, todos muestran a la vez la consigna. Después, otra consigna; mezclarse de nuevo, y así con todas:
    - Mostrá que escuchás usando solo los ojos y adónde mirás.
    - Hacé una pregunta que aclare algo que podría decir quien habla.
    - Decí algo que describa lo que podría estar sintiendo quien habla.
    - Decí algo que resuma lo que dijo quien habla.
 3. Buscá ejemplos bien hechos (con ayuda del otro dirigente, si hay) e invitá a esos protagonistas a mostrarlos a todos.
-4. Cerrá: «Gracias por practicar. Ojalá prueben algunas de estas habilidades en los próximos días. Y gracias por enseñarme un poco más sobre cómo se escucha bien en su cultura».
+4. Cerrá: "Gracias por practicar. Ojalá prueben algunas de estas habilidades en los próximos días. Y gracias por enseñarme un poco más sobre cómo se escucha bien en su cultura".
 
 ## Papelógrafos
 1. **Cuerpo**: ¿cómo se sienta o se para quien escucha, y a qué distancia?
@@ -254,11 +254,11 @@ Los protagonistas combinan las habilidades verbales y no verbales. Si podés, su
 
 ## Hoja: Mostrá que escuchás
 Algunas cosas que podés decir para mostrarle a la persona que la escuchás bien:
-- **Alentar**: sé amable, cálido y paciente. Acordate de que, cuando tenés algo importante para decir, ¡querés que te escuchen! Por ejemplo: «Me alegra mucho que hayas venido a hablar conmigo».
-- **Sentimientos**: describí los sentimientos que escuchás y preguntá si entendiste bien. Por ejemplo: «Parece que todo esto te tiene bastante preocupado, ¿es así?».
-- **Aclarar**: asegurate de entender qué quiere decir la persona o cómo usa algunas palabras. Por ejemplo: «Si entiendo bien, estás diciendo que…» o «Contame qué querés decir con…».
-- **Preguntar**: hacé preguntas que no se respondan con una palabra, sobre todo con sí o no. Las preguntas como «¿Fuiste…?», «¿Estabas…?» o «¿Es…?» suelen tener respuestas de sí o no. Si te responden con una palabra, seguí con «¿Cómo te sentiste cuando…?» o «Contame más de…».
-- **Resumir**: juntá las ideas relacionadas que escuchaste y sacá una conclusión. Dejá que la persona te diga si es correcta. Por ejemplo: «O sea que, como siempre fuiste muy responsable, pensás que tus padres te tendrían que dejar ir a la fiesta».
+- **Alentar**: sé amable, cálido y paciente. Acordate de que, cuando tenés algo importante para decir, ¡querés que te escuchen! Por ejemplo: "Me alegra mucho que hayas venido a hablar conmigo".
+- **Sentimientos**: describí los sentimientos que escuchás y preguntá si entendiste bien. Por ejemplo: "Parece que todo esto te tiene bastante preocupado, ¿es así?".
+- **Aclarar**: asegurate de entender qué quiere decir la persona o cómo usa algunas palabras. Por ejemplo: "Si entiendo bien, estás diciendo que…" o "Contame qué querés decir con…".
+- **Preguntar**: hacé preguntas que no se respondan con una palabra, sobre todo con sí o no. Las preguntas como "¿Fuiste…?", "¿Estabas…?" o "¿Es…?" suelen tener respuestas de sí o no. Si te responden con una palabra, seguí con "¿Cómo te sentiste cuando…?" o "Contame más de…".
+- **Resumir**: juntá las ideas relacionadas que escuchaste y sacá una conclusión. Dejá que la persona te diga si es correcta. Por ejemplo: "O sea que, como siempre fuiste muy responsable, pensás que tus padres te tendrían que dejar ir a la fiesta".
 
 ## Tarjetas de demostración
 Imprimí una hoja por pareja y cortá las tarjetas:
@@ -267,7 +267,7 @@ Mostrá que estás interesado · Mostrá que tenés curiosidad · Mostrá que te
 
 ## Notas para el educador
 - La comunicación y la forma de escuchar cambian mucho entre culturas. Casi todo lo que se escribe sobre escucha activa está pensado desde Estados Unidos: por ejemplo, allí mirar a los ojos es positivo, pero en muchas otras culturas no se recomienda. Esta actividad busca que sean los propios protagonistas quienes digan qué es escuchar bien en su cultura; si trabajás con un grupo de una cultura que no es la tuya, conviene tener un cofacilitador o un informante local de confianza, sobre todo para la información y la aplicación.
-- «Mezcla» sirve para evaluar los dos objetivos.
+- "Mezcla" sirve para evaluar los dos objetivos.
 
 ## Texto original completo de la actividad
 

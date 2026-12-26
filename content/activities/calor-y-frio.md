@@ -72,11 +72,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Calambres y agotamiento por calor. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Calambres y agotamiento por calor. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Calambres_y_agotamiento_por_calor"
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Emergencias causadas por el frío. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Emergencias causadas por el frío. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Emergencias_causadas_por_el_fr%C3%ADo"
-  - title: "Idea de base: «Be an emergency aider: extreme temperatures» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: extreme temperatures\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-extreme-temperatures/"
 
 # ========== LICENCIA ==========
@@ -177,7 +177,7 @@ En verano, una caminata al sol puede terminar en un golpe de calor; en invierno,
 
 ## Desarrollo
 1. El instructor presenta las dos situaciones.
-2. En equipos, reciben tarjetas con señales mezcladas y las separan en «calor» y «frío».
+2. En equipos, reciben tarjetas con señales mezcladas y las separan en "calor" y "frío".
 3. **Escenas.** Cada equipo dramatiza una (una caminata de enero, una noche de lluvia en el campamento) y otro equipo actúa la ayuda.
 4. **Plan de prevención.** Cada equipo arma una lista para la próxima salida.
 

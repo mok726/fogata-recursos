@@ -9,7 +9,7 @@ summary: "Un acertijo y dos juegos para entender por qué sube el mar y cómo pr
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Elevación del nivel del mar: No te mojes los pies» (Para niñas de 7 a 10 años); «Elevación del nivel del mar: Monopolio costero» (Para niñas de 11 a 15 años); «Elevación del nivel del mar: Monopolio costero» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Elevación del nivel del mar: No te mojes los pies\" (Para niñas de 7 a 10 años); \"Elevación del nivel del mar: Monopolio costero\" (Para niñas de 11 a 15 años); \"Elevación del nivel del mar: Monopolio costero\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -98,7 +98,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -150,7 +150,7 @@ rama_rovers:
 # Sube el Nivel del Mar
 
 ## Resumen
-El cambio climático hace subir el nivel del mar: los hielos de los polos se derriten y el agua más caliente ocupa más lugar. Eso trae inundaciones, erosión de las costas y agua salada que se mete en el agua dulce. Estas propuestas lo trabajan con un acertijo, un juego de equilibrio y un juego de estrategia. Pertenece al subtema «Agua» de la etapa «Explora los problemas».
+El cambio climático hace subir el nivel del mar: los hielos de los polos se derriten y el agua más caliente ocupa más lugar. Eso trae inundaciones, erosión de las costas y agua salada que se mete en el agua dulce. Estas propuestas lo trabajan con un acertijo, un juego de equilibrio y un juego de estrategia. Pertenece al subtema "Agua" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender por qué sube el nivel del mar y qué consecuencias trae.
@@ -185,11 +185,11 @@ El cambio climático hace subir el nivel del mar: los hielos de los polos se der
 4. **Charla (15 min).** ¿Qué aprendieron? ¿Pueden explicar por qué sube el mar y por qué es un problema? Leé qué es la erosión costera. ¿Ganaron la primera vez? ¿Y la segunda? ¿Por qué? La primera vez no sabían qué iba a pasar; al jugar, aprendieron cómo protegerse de las olas. ¡En la vida real es igual! Los científicos nos avisan cómo el cambio climático hace subir el mar y erosiona las costas: hay que escucharlos para proteger los pueblos y ciudades costeras. ¿Descubrieron cómo ganar? Con cinco escudos el pueblo queda protegido de todo: cuatro para las olas grandes y uno más por el agua de los glaciares. En la vida real también se pueden hacer escudos naturales, como los manglares.
 
 **Cartas de olas** (un mazo):
-- 3 cartas «**Ola chica**»: sin escudos, perdés 10 puntos; con al menos un escudo, no pasa nada.
-- 3 cartas «**Ola grande**»: sin escudos, perdés 25 puntos; con 1 a 3 escudos, perdés 15; con más de 3, no pasa nada.
-- 2 cartas «**El océano se calienta**»: el agua más caliente ocupa más lugar y empeora la erosión. Guardá esta carta: con la próxima ola perdés el doble de puntos.
-- 1 carta «**Se derriten los glaciares**»: hay más agua en el mar y empeora la erosión. De ahora en más necesitás un escudo más de lo que indique cada carta.
-- 1 carta «**Sube el nivel del mar**»: se destruye el ambiente natural de la costa. En el turno siguiente recibís la mitad de los recursos.
+- 3 cartas "**Ola chica**": sin escudos, perdés 10 puntos; con al menos un escudo, no pasa nada.
+- 3 cartas "**Ola grande**": sin escudos, perdés 25 puntos; con 1 a 3 escudos, perdés 15; con más de 3, no pasa nada.
+- 2 cartas "**El océano se calienta**": el agua más caliente ocupa más lugar y empeora la erosión. Guardá esta carta: con la próxima ola perdés el doble de puntos.
+- 1 carta "**Se derriten los glaciares**": hay más agua en el mar y empeora la erosión. De ahora en más necesitás un escudo más de lo que indique cada carta.
+- 1 carta "**Sube el nivel del mar**": se destruye el ambiente natural de la costa. En el turno siguiente recibís la mitad de los recursos.
 
 ### Caminantes y Rovers: Monopolio costero y escudos naturales (90 min)
 1. **Monopolio costero (30 min) y charla (15 min)**, como en Scouts (sin el acertijo).
@@ -204,11 +204,11 @@ El cambio climático hace subir el nivel del mar: los hielos de los polos se der
 - Al apretarse sobre la hoja, que nadie cargue a otro en upa si no es seguro.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En nuestras costas no hay manglares, pero cumplen un papel parecido las marismas, los médanos con su vegetación (como los de la costa bonaerense) y los humedales costeros: usalos como ejemplo local.
 - El cuadernillo de 11 a 15 años tiene una errata en las reglas (dice 10 recursos y 20 puntos iniciales en un lugar, y 20 recursos y 25 puntos en otro). Usamos los valores del cartel de reglas, que coinciden con el cuadernillo de 16 años o más.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Elevación del nivel del mar: No te mojes los pies» (Para niñas de 7 a 10 años); «Elevación del nivel del mar: Monopolio costero» (Para niñas de 11 a 15 años); «Elevación del nivel del mar: Monopolio costero» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Elevación del nivel del mar: No te mojes los pies" (Para niñas de 7 a 10 años); "Elevación del nivel del mar: Monopolio costero" (Para niñas de 11 a 15 años); "Elevación del nivel del mar: Monopolio costero" (Para niñas de 16+ años).

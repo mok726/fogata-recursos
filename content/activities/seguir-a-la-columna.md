@@ -146,7 +146,7 @@ rama_rovers:
 Una patrulla tiene que seguir a la "columna enemiga" (otra patrulla o el resto de la tropa) que avanza por el terreno. Conviene mandar uno o dos scouts adelante para avisar cuándo es seguro avanzar. Si la columna ve a un perseguidor, lo puede correr: si lo alcanza, queda prisionero y marcha con ella.
 
 ## Desarrollo
-Un juego de campo: una patrulla tiene que seguir de cerca a un grupo «enemigo» sin que la descubran ni la atrapen.
+Un juego de campo: una patrulla tiene que seguir de cerca a un grupo "enemigo" sin que la descubran ni la atrapen.
 
 1. Un grupo hace de enemigo: puede ser otra patrulla o el resto de la tropa. Avanza por el terreno.
 2. Una patrulla recibe la misión de seguirlo lo más de cerca posible. Conviene que mande uno o dos exploradores adelante, para que le hagan señas cuando es seguro avanzar.
@@ -176,10 +176,10 @@ A Patrol is told off to shadow a party of the enemy, who are advancing through t
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 4: «Shadowing». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. II (Stalking Games), juego 4: "Shadowing". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

@@ -9,7 +9,7 @@ summary: "Entender por qué el cambio climático obliga a mucha gente a dejar su
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Migración: Las sillas del clima» (Para niñas de 7 a 10 años); «Migración: Ella y su travesía debido al cambio climático» (Para niñas de 11 a 15 años); «Migración: Ella y su travesía debido al cambio climático» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Migración: Las sillas del clima\" (Para niñas de 7 a 10 años); \"Migración: Ella y su travesía debido al cambio climático\" (Para niñas de 11 a 15 años); \"Migración: Ella y su travesía debido al cambio climático\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -102,7 +102,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -158,7 +158,7 @@ rama_rovers:
 # Migrar por el Clima
 
 ## Resumen
-Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regiones y encarecen el agua y la comida. Por eso mucha gente tiene que irse a otra región, otro país o incluso otro continente: son **migrantes climáticos**. A quienes ya sufren discriminación, como las mujeres o los pueblos indígenas, les pega más fuerte. Esta actividad lo trabaja con un juego de las sillas y un cuento colectivo. Es parte de la etapa «Explora los problemas».
+Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regiones y encarecen el agua y la comida. Por eso mucha gente tiene que irse a otra región, otro país o incluso otro continente: son **migrantes climáticos**. A quienes ya sufren discriminación, como las mujeres o los pueblos indígenas, les pega más fuerte. Esta actividad lo trabaja con un juego de las sillas y un cuento colectivo. Es parte de la etapa "Explora los problemas".
 
 ## Objetivos
 - Entender por qué el cambio climático obliga a algunas personas a migrar.
@@ -168,7 +168,7 @@ Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regio
 ## Preparación
 - Tené a mano un resumen de la Convención sobre los Derechos del Niño (enlazado en la ficha).
 - Manada: armá dos rondas de sillas mirando hacia afuera, con una silla menos que la cantidad de jugadores en total.
-- Scouts: dibujá la pista de 24 casilleros de la ficha «Derechos y Cambio Climático».
+- Scouts: dibujá la pista de 24 casilleros de la ficha "Derechos y Cambio Climático".
 
 **Derechos humanos:** los derechos y libertades básicos de cada persona del mundo, desde que nace hasta que muere, sin importar de dónde sea, en qué crea o cómo viva. **Discriminación:** que te traten distinto, de forma injusta o peor, por quién sos o por cosas que no podés cambiar: la edad, una discapacidad, el género, la cultura, el origen o la plata que tenés.
 
@@ -176,12 +176,12 @@ Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regio
 
 ### Manada: Las sillas del clima (60 min)
 1. **El lugar más feliz (20 min).** En grupos chicos, hagan una lista (escrita o dibujada) de lo que haría que un lugar sea el más feliz del mundo para todos.
-2. **Nuestros derechos (10 min).** Todos tenemos derecho a ser felices, y casi todos los países se comprometieron a cuidar los derechos de chicas y chicos con la Convención sobre los Derechos del Niño. Relacionen lo de su lista con los artículos y anoten el número al lado: «jugar todo el tiempo» con el derecho a jugar (art. 31), «mucha comida rica» con el derecho a la alimentación (art. 27), «nadie se enferma» con el derecho a la salud (art. 24). Con lo que ya aprendieron, ¿cómo podría afectar el cambio climático sus derechos? Por ejemplo: la sequía deja menos agua para tomar y trae problemas de salud; también hay menos agua para la huerta, no alcanza la comida y la familia pierde plata; entonces tenés que ayudar trabajando y no te queda tiempo para jugar.
-3. **Las sillas del clima (20 min).** Dos equipos iguales: cada ronda de sillas es una aldea y cada equipo vive en una. El calentamiento global trae inundaciones y sequías: hay menos agua dulce, las frutas y verduras no crecen bien, y hay menos comida y agua para cada uno. Las sillas son lo que la gente necesita para vivir. La música (o los sonidos de tormenta) es el cambio climático. Mientras suena, caminan alrededor de su aldea; cuando para, todos se sientan rápido y alguien queda parado. Sacá una silla por ronda. A mitad del juego anunciá: «¡Hubo una emergencia ambiental en una aldea!» y sacá la mitad de las sillas que le quedan; en la otra seguí sacando de a una. Si nadie se da cuenta de que se puede pasar de una aldea a la otra, avisales. Sigan hasta que quede una sola silla: quien se siente en ella gana.
+2. **Nuestros derechos (10 min).** Todos tenemos derecho a ser felices, y casi todos los países se comprometieron a cuidar los derechos de chicas y chicos con la Convención sobre los Derechos del Niño. Relacionen lo de su lista con los artículos y anoten el número al lado: "jugar todo el tiempo" con el derecho a jugar (art. 31), "mucha comida rica" con el derecho a la alimentación (art. 27), "nadie se enferma" con el derecho a la salud (art. 24). Con lo que ya aprendieron, ¿cómo podría afectar el cambio climático sus derechos? Por ejemplo: la sequía deja menos agua para tomar y trae problemas de salud; también hay menos agua para la huerta, no alcanza la comida y la familia pierde plata; entonces tenés que ayudar trabajando y no te queda tiempo para jugar.
+3. **Las sillas del clima (20 min).** Dos equipos iguales: cada ronda de sillas es una aldea y cada equipo vive en una. El calentamiento global trae inundaciones y sequías: hay menos agua dulce, las frutas y verduras no crecen bien, y hay menos comida y agua para cada uno. Las sillas son lo que la gente necesita para vivir. La música (o los sonidos de tormenta) es el cambio climático. Mientras suena, caminan alrededor de su aldea; cuando para, todos se sientan rápido y alguien queda parado. Sacá una silla por ronda. A mitad del juego anunciá: "¡Hubo una emergencia ambiental en una aldea!" y sacá la mitad de las sillas que le quedan; en la otra seguí sacando de a una. Si nadie se da cuenta de que se puede pasar de una aldea a la otra, avisales. Sigan hasta que quede una sola silla: quien se siente en ella gana.
 4. **Charla (10 min).** ¿Qué aprendieron? ¿Qué tiene que ver con la vida real? Cuando a alguien le falta comida o agua (o silla), a veces es pura mala suerte: estar en el lugar equivocado en el momento equivocado. Cuando una emergencia destruye muchos recursos, la gente puede no tener otra opción que irse lejos de su casa, adonde haya más recursos y oportunidades, a un lugar donde pueda ser feliz. ¿Qué derechos se vieron afectados cuando hubo menos comida y agua, o cuando tuvieron que irse?
 
 ### Scouts: Ella y su viaje (90 min)
-1. **La pista de obstáculos (30 min).** Jueguen la pista de 24 casilleros de la ficha «Derechos y Cambio Climático», en equipos de 4 o 5, jugando la vida de una chica que quiere ser una activista poderosa por el planeta. Si ya la jugaron, hagan un repaso corto y pasen al paso 2.
+1. **La pista de obstáculos (30 min).** Jueguen la pista de 24 casilleros de la ficha "Derechos y Cambio Climático", en equipos de 4 o 5, jugando la vida de una chica que quiere ser una activista poderosa por el planeta. Si ya la jugaron, hagan un repaso corto y pasen al paso 2.
 2. **Charla (15 min).** ¿Los sorprendió algún obstáculo? ¿Qué son los derechos humanos? Son lo que cada persona necesita para sobrevivir, ser tratada con justicia y desarrollar todo su potencial. ¿Qué derechos y libertades se vieron afectados en el juego? ¿Pasa también en la vida real?
 3. **Un cuento de migración (35 min).** El cambio climático nos hace menos libres, y sobre todo a mujeres y chicas, que pueden terminar viviendo una vida que no eligieron. También hace difícil vivir en algunos lugares y obliga a la gente a irse. ¿Por qué será? Hay más desastres (temporales, sequías, inundaciones) que vuelven peligrosas algunas regiones, y el agua y la comida se encarecen. Ahora van a inventar el cuento de **una mujer de su comunidad, madre, que tiene que irse de su casa por el cambio climático**. Entre todos definan el personaje: nombre, edad, tres rasgos de su personalidad, cuántos hijos tiene. Dividite en tres equipos (si el grupo es grande, varios tríos de equipos y varios cuentos): el **1** cuenta la partida, el **2** el viaje y el **3** la llegada. Tienen 20 minutos. Pasá por cada equipo con estas preguntas:
    - *La partida:* ¿por qué se tiene que ir? ¿Qué la decidió? Fue difícil: ¿qué razones había a favor y en contra? ¿Había otra salida? ¿Cómo se siente?
@@ -193,7 +193,7 @@ Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regio
 
 ### Caminantes y Rovers: Ella y su viaje (80 min)
 1. **Los derechos humanos (10 min).** Definan entre todos qué son los derechos humanos, den ejemplos y repasen la Convención sobre los Derechos del Niño.
-2. **La telaraña de consecuencias (30 min).** Jueguen la telaraña de lana de la ficha «Derechos y Cambio Climático»: del «cambio climático» a sus consecuencias sobre la libertad y los derechos, y después al revés, con una acción para cada paso.
+2. **La telaraña de consecuencias (30 min).** Jueguen la telaraña de lana de la ficha "Derechos y Cambio Climático": del "cambio climático" a sus consecuencias sobre la libertad y los derechos, y después al revés, con una acción para cada paso.
 3. **Charla (10 min).** ¿Fue fácil pensar consecuencias? ¿Y soluciones? ¿Alguien mencionó cómo empeoran las cosas para mujeres y chicas? El cambio climático nos hace menos libres, y sobre todo a ellas.
 4. **Un cuento de migración (20 min)** y **charla final (10 min)**, como en Scouts (pasos 3 y 4).
 
@@ -204,11 +204,11 @@ Las sequías, las inundaciones y los temporales vuelven peligrosas algunas regio
 - En el juego de las sillas, nada de empujones ni de tirar sillas; si el grupo es muy movedizo, usen almohadones o aros en el piso en lugar de sillas.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - Puede haber en el grupo chicas, chicos o familias migrantes. Cuidá que el cuento no se vuelva sobre alguien en particular y que nadie se sienta expuesto; si alguno quiere contar su experiencia, que sea por decisión propia.
 - En la Argentina hay ejemplos cercanos de comunidades que dejan sus tierras por sequías, inundaciones o desmontes, como algunas comunidades del Gran Chaco.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Migración: Las sillas del clima» (Para niñas de 7 a 10 años); «Migración: Ella y su travesía debido al cambio climático» (Para niñas de 11 a 15 años); «Migración: Ella y su travesía debido al cambio climático» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Migración: Las sillas del clima" (Para niñas de 7 a 10 años); "Migración: Ella y su travesía debido al cambio climático" (Para niñas de 11 a 15 años); "Migración: Ella y su travesía debido al cambio climático" (Para niñas de 16+ años).

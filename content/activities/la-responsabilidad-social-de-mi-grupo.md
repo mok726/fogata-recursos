@@ -4,12 +4,12 @@ duration: "50 minutos"
 duration_detail: "Unos 10 minutos de introducción, 25 de trabajo en grupos y 15 de puesta en común. Se puede extender a todo el año."
 layout: "layouts/activity.njk"
 permalink: "/activities/la-responsabilidad-social-de-mi-grupo/"
-description: "Después de una explicación breve sobre la responsabilidad social de las empresas, cada patrulla escribe la «memoria de responsabilidad social» de su propia escuela o grupo scout: proveedores, trato a los chicos, ambiente, comunidad, trabajadores, igualdad e inclusión."
+description: "Después de una explicación breve sobre la responsabilidad social de las empresas, cada patrulla escribe la \"memoria de responsabilidad social\" de su propia escuela o grupo scout: proveedores, trato a los chicos, ambiente, comunidad, trabajadores, igualdad e inclusión."
 summary: "Aplicar la responsabilidad social corporativa a la propia escuela o grupo scout y proponer mejoras."
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 34-35"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 34-35"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -63,7 +63,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -72,7 +72,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -126,7 +126,7 @@ rama_rovers:
 # La Responsabilidad Social de Mi Grupo
 
 ## Resumen
-Las empresas responsables publican cada tanto una «memoria de responsabilidad social»: un informe sobre cómo tratan a sus trabajadores, a sus clientes, al ambiente y a la comunidad. En esta actividad cada grupo escribe la memoria de su propia escuela o grupo scout: de dónde salen las cosas que se compran, cómo se trata a los chicos, cuánto se cuida la energía, qué contratos tiene el personal, si hay discriminación. Al final proponen mejoras.
+Las empresas responsables publican cada tanto una "memoria de responsabilidad social": un informe sobre cómo tratan a sus trabajadores, a sus clientes, al ambiente y a la comunidad. En esta actividad cada grupo escribe la memoria de su propia escuela o grupo scout: de dónde salen las cosas que se compran, cómo se trata a los chicos, cuánto se cuida la energía, qué contratos tiene el personal, si hay discriminación. Al final proponen mejoras.
 
 ## Objetivos
 - Conocer el concepto de responsabilidad social corporativa (RSC).
@@ -141,7 +141,7 @@ Las empresas responsables publican cada tanto una «memoria de responsabilidad s
 1. **Introducción.** Explicá qué es la RSC y qué es una memoria de RSC.
 2. **Memoria por grupos.** Formá grupos de 4 o 5. Cada uno arma la memoria de responsabilidad social de la escuela o del grupo scout. Puede incluir estos aspectos:
    - **Proveedores.** ¿Qué productos compra la institución (kiosco o máquinas expendedoras, material de librería, mantenimiento, sala de computación, materiales de campamento)? ¿Con qué criterios se eligen los proveedores? ¿Solo el precio? ¿Se tienen en cuenta criterios de responsabilidad social, como comprar insumos reciclables (papel, cartuchos) o productos de comercio justo?
-   - **Clientes.** Los «clientes» de la institución son los propios chicos. ¿Cómo los tratan? ¿Se tiene en cuenta su opinión al fijar fechas de exámenes, organizar eventos o elegir actividades? ¿Tienen suficiente representación en los espacios donde se decide (consejo de convivencia, centro de estudiantes, consejo de grupo)?
+   - **Clientes.** Los "clientes" de la institución son los propios chicos. ¿Cómo los tratan? ¿Se tiene en cuenta su opinión al fijar fechas de exámenes, organizar eventos o elegir actividades? ¿Tienen suficiente representación en los espacios donde se decide (consejo de convivencia, centro de estudiantes, consejo de grupo)?
    - **Ambiente.** ¿El material que se usa es reciclado? ¿Se fomenta el reciclaje de papel? ¿Se gasta demasiada electricidad? ¿Se cuida que las ventanas queden cerradas cuando está prendida la calefacción? ¿Se abusa de la calefacción o del aire acondicionado?
    - **Sociedad.** ¿Tu familia está bien informada de lo que hace la institución? ¿Debería involucrar más a las familias? ¿Qué fama tiene en el barrio? ¿Por qué?
    - **Trabajadores.** ¿Hay medidas para que el personal pueda conciliar trabajo y familia? ¿Son iguales para todos, sin importar el cargo? ¿Qué tipo de contrato tiene el personal del kiosco o de limpieza? ¿Qué beneficios sociales tiene?
@@ -153,13 +153,13 @@ Hagan una puesta en común de lo que encontraron. Cada grupo propone uno o dos o
 
 ## Notas para el educador
 - **Variante corta:** si no alcanza el tiempo, cada grupo le pone una nota del 1 al 10 a la institución en cada aspecto, justificada, y propone medidas para mejorarla.
-- **Variante larga:** pueden trabajar la memoria durante todo el año y «publicarla» para el resto de la escuela o del grupo.
+- **Variante larga:** pueden trabajar la memoria durante todo el año y "publicarla" para el resto de la escuela o del grupo.
 - También se puede pedir que busquen las respuestas de una reunión para la otra, o mandar a unos pocos a preguntar a la secretaría, la dirección o el kiosco.
-- En un grupo scout, la «memoria» puede terminar en un proyecto concreto: cambiar un proveedor, armar un punto de reciclaje en el local o revisar cómo se compran los víveres del campamento.
+- En un grupo scout, la "memoria" puede terminar en un proyecto concreto: cambiar un proveedor, armar un punto de reciclaje en el local o revisar cómo se compran los víveres del campamento.
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 34-35):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 34-35):**
 
 **Actividad 7. La responsabilidad social corporativa en mi instituto**
 
@@ -208,4 +208,4 @@ Se realizará una puesta en común de la información obtenida y los grupos debe
 - Otra alternativa es la posibilidad de trabajar durante todo el curso la elaboración de la memoria para "publicarla" y distribuirla entre el resto de miembros del instituto.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

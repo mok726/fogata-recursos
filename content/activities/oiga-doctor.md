@@ -176,7 +176,7 @@ Invitá a un doctor o nutricionista para que responda preguntas sobre salud, die
 ## Cierre
 - ¿Qué dato te sorprendió más?
 - ¿Qué aprendiste sobre la nutrición en tu región?
-- ¿Qué compromiso adquieres para aplicar lo aprendido?
+- ¿Qué compromiso asumís para aplicar lo aprendido?
 
 ---
 ## Texto original completo de la actividad

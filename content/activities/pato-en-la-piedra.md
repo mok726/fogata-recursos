@@ -4,8 +4,8 @@ title: "Pato en la Piedra"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pato-en-la-piedra/"
-description: "«Un buen juego de los abuelos»: derribar el pato del guardián y recuperar el propio antes de que te toquen."
-summary: "Juego de puntería y carrera con un guardián y su «pato»."
+description: "\"Un buen juego de los abuelos\": derribar el pato del guardián y recuperar el propio antes de que te toquen."
+summary: "Juego de puntería y carrera con un guardián y su \"pato\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -31,7 +31,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - Un tocón, un ladrillo o una piedra grande como base
-  - Un «pato» por jugador: bolsita de arena, alpargata vieja o botella plástica con un poco de arena
+  - "Un \"pato\" por jugador: bolsita de arena, alpargata vieja o botella plástica con un poco de arena"
   - Tiza o soga para marcar dos líneas
 tools: []
 responsible:
@@ -83,7 +83,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/29558"
   image: ""
-  note: "«Boy Scouts Handbook» se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Boy Scouts Handbook\" se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -155,7 +155,7 @@ Un juego de puntería y de correr, de los de toda la vida: cada uno tira su pied
 - **La piedra base:** es donde se apoya el pato del guardián. Puede ser una roca baja, un bloque, un tronco cortado o una lomita, en terreno plano.
 - **La línea muerta:** una línea que se marca en el suelo pasando justo por la piedra base, de costado a costado.
 - **La línea de tiro:** otra línea paralela a la primera, a unos 4,5 metros, desde donde se tira. Detrás de ella, nadie puede ser tocado.
-- **El guardián:** el que «la tiene». Cuida la piedra base.
+- **El guardián:** el que "la tiene". Cuida la piedra base.
 
 **Cómo se juega:**
 1. El guardián pone su pato encima de la piedra base y se queda cerca.
@@ -163,7 +163,7 @@ Un juego de puntería y de correr, de los de toda la vida: cada uno tira su pied
 3. Después de tirar, cada uno tiene que recuperar su pato, que en general quedó tirado más allá de la línea muerta.
 4. **Cuándo puede tocar el guardián:** solo mientras su propio pato está arriba de la piedra base, y solo a un jugador que levantó o tocó con la mano su pato cuando ese pato estaba más allá de la línea muerta. Desde ese momento lo puede tocar hasta que el jugador llegue de vuelta a la línea de tiro. El que es tocado pasa a ser el nuevo guardián.
 5. Para no correr ese riesgo, el jugador puede arrimar su pato con los pies, empujándolo hasta la línea muerta, pero no más allá. Mientras lo mueve con los pies, el guardián no lo puede tocar.
-6. Después, dice el original, el jugador «espera la oportunidad» para escaparse con su pato hasta la línea de tiro. El original no dice si al levantarlo justo sobre la línea muerta el guardián ya lo puede tocar; una opción es tomarlo así: levantarlo sobre la línea muerta es seguro, pero conviene esperar a que el guardián esté lejos o con su pato caído, porque si el pato se escapa otra vez más allá de la línea y lo toca con la mano, ya puede ser tocado.
+6. Después, dice el original, el jugador "espera la oportunidad" para escaparse con su pato hasta la línea de tiro. El original no dice si al levantarlo justo sobre la línea muerta el guardián ya lo puede tocar; una opción es tomarlo así: levantarlo sobre la línea muerta es seguro, pero conviene esperar a que el guardián esté lejos o con su pato caído, porque si el pato se escapa otra vez más allá de la línea y lo toca con la mano, ya puede ser tocado.
 7. Cuando alguien voltea el pato del guardián con un tiro limpio, el guardián no puede tocar a nadie hasta que lo vuelva a poner sobre la piedra base. Ese es el momento más seguro: casi todos lo aprovechan para levantar sus patos, aunque estén más allá de la línea muerta, y volver corriendo a la línea de tiro.
 
 ## Cierre

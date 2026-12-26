@@ -6,13 +6,13 @@ duration_detail: "Motivación 5 min, información 30 min, práctica 20 min, apli
 layout: "layouts/activity.njk"
 permalink: "/activities/mirar-el-conflicto/"
 description: "Los protagonistas descubren que cuando nos empujan empujamos, buscan lo que tienen en común con un compañero, aprenden a distinguir intereses de posiciones y conversan temas polémicos escuchando lo que de verdad le importa al otro."
-summary: "Sesión del Cuerpo de Paz sobre conflictos: «Palma con palma», buscar puntos en común, intereses (lo que de verdad nos importa) y posiciones (lo que creemos que «tiene que» pasar), el ejemplo del chico que quiere estudiar electricidad, «Temas difíciles» en grupos mixtos y «¡Gritalo!» para repasar."
+summary: "Sesión del Cuerpo de Paz sobre conflictos: \"Palma con palma\", buscar puntos en común, intereses (lo que de verdad nos importa) y posiciones (lo que creemos que \"tiene que\" pasar), el ejemplo del chico que quiere estudiar electricidad, \"Temas difíciles\" en grupos mixtos y \"¡Gritalo!\" para repasar."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 7: Looking at Conflict»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 7: Looking at Conflict\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,7 +33,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Papelógrafo y fibras o crayones"
-  - "Papelógrafos: «Intereses y posiciones» y «Temas difíciles»"
+  - "Papelógrafos: \"Intereses y posiciones\" y \"Temas difíciles\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -81,7 +81,7 @@ references:
     year: 2013
     series: "Life Skills and Leadership Manual (M0098)"
     url: "https://files.peacecorps.gov/library/M0098.pdf"
-  - title: "Jolts! (inspiró «Palma con palma»)"
+  - title: "Jolts! (inspiró \"Palma con palma\")"
     author: "Sivasailam Thiagarajan y Tracy Tagliati"
     year: 2011
 
@@ -160,29 +160,29 @@ Las habilidades para resolver conflictos son competencias sociales y fortalezas 
 ## Desarrollo
 ### 1. Motivación: Palma con palma (5 minutos)
 Los protagonistas viven la tendencia natural a resistir la presión.
-1. «Escuchen y sigan las instrucciones: pongan las manos delante del pecho, palma con palma. Voy a contar hasta tres; cuando diga "tres", empujen con fuerza la palma derecha contra la izquierda. ¿Listos? Uno, dos, tres… ¡empujen!». Esperá cinco segundos. «Gracias, pueden aflojar».
-2. Preguntá si las palmas terminaron del lado izquierdo del cuerpo o se quedaron en el medio (casi todos dirán que en el medio): «Si quedaron en el medio, quiere decir que la palma izquierda empujó de vuelta. ¿Por qué pasó, si no estaba en las instrucciones?».
-3. Escuchá algunas respuestas y explicá: «Esta actividad es, en realidad, sobre lo que hizo la palma izquierda. Casi todos resistieron automáticamente al sentirse empujados o presionados. Esto pasa en muchas otras situaciones. Cuando no conseguís lo que querés, los demás quizás empujen de vuelta. Cuando te piden algo que no querés hacer, seguramente empujás de vuelta. Cuando la gente regatea en la feria o trata de ponerse de acuerdo en un problema complicado, muchas veces llega un punto en que "se empujan" para conseguir más de lo que quieren».
-4. Pedí otros ejemplos de situaciones en las que la gente se empuja. Cerrá: «Hoy vamos a hablar de situaciones en las que las personas se empujan y pueden entrar en conflicto, y vamos a ver formas nuevas de responder para que todos consigan más de lo que quieren y necesitan».
+1. "Escuchen y sigan las instrucciones: pongan las manos delante del pecho, palma con palma. Voy a contar hasta tres; cuando diga 'tres', empujen con fuerza la palma derecha contra la izquierda. ¿Listos? Uno, dos, tres… ¡empujen!". Esperá cinco segundos. "Gracias, pueden aflojar".
+2. Preguntá si las palmas terminaron del lado izquierdo del cuerpo o se quedaron en el medio (casi todos dirán que en el medio): "Si quedaron en el medio, quiere decir que la palma izquierda empujó de vuelta. ¿Por qué pasó, si no estaba en las instrucciones?".
+3. Escuchá algunas respuestas y explicá: "Esta actividad es, en realidad, sobre lo que hizo la palma izquierda. Casi todos resistieron automáticamente al sentirse empujados o presionados. Esto pasa en muchas otras situaciones. Cuando no conseguís lo que querés, los demás quizás empujen de vuelta. Cuando te piden algo que no querés hacer, seguramente empujás de vuelta. Cuando la gente regatea en la feria o trata de ponerse de acuerdo en un problema complicado, muchas veces llega un punto en que 'se empujan' para conseguir más de lo que quieren".
+4. Pedí otros ejemplos de situaciones en las que la gente se empuja. Cerrá: "Hoy vamos a hablar de situaciones en las que las personas se empujan y pueden entrar en conflicto, y vamos a ver formas nuevas de responder para que todos consigan más de lo que quieren y necesitan".
 
 ### 2. Información: Buscar puntos en común (30 minutos)
-1. Que cada uno forme pareja con alguien con quien no suele trabajar o no conoce mucho. Dales 3 a 5 minutos: «Además de ser personas y estar en el mismo lugar, tenemos muchas cosas en común. Lo más rápido posible, encuentren todas las cosas que tienen en común con su pareja: lo que les gusta hacer, su familia, sus creencias, lo que sea… ¡Ya!».
-2. Conversen: «¿Qué los sorprendió? ¿Qué descubrieron de su compañero que no esperaban?». Si no surge, decí: «No nos damos cuenta de cuánto tenemos en común con alguien que no conocemos bien. O quizás no importa tanto cuántas cosas compartimos, sino que compartimos cosas importantes, como intereses, con alguien que creíamos distinto».
-3. Explicá la diferencia entre intereses y posiciones: «En un partido, en general uno gana y otro pierde. En otras partes de la vida, cuando la gente no está de acuerdo o tiene un conflicto, también suele haber un solo ganador, y el otro se va con poco o nada de lo que quería o necesitaba. En un conflicto solemos empujar para conseguir lo que queremos y nos olvidamos de los intereses que compartimos. Pero cuando encontramos los intereses en común, podemos crear soluciones en las que ganan todos».
-4. Contá el ejemplo: «Una chica se queja de que su papá le complica la vida porque quiere que vuelva directo a casa después de la escuela. Ella prefiere ir al centro juvenil con sus amigas, y dice que tiene que poder tomar sus propias decisiones sin su papá. El papá dice que tiene que volver enseguida para hacer las tareas de la casa y ayudar a cocinar la cena, que está siendo egoísta y que una hija tiene que obedecer a su padre. Ahora se están empujando: están en conflicto, y salvo que algo cambie, uno va a ganar y el otro va a perder. La chica tomó la *posición* de que tiene que poder decidir sola. El papá, la de que su hija tiene que hacer lo que él dice. Sus posiciones son distintas: es lo que cada uno cree que tiene que pasar».
-5. Mostrá el papelógrafo «Intereses y posiciones»: «Pero tienen algunos *intereses* parecidos: las cosas que más les importan o que esperan que pasen. Los dos quieren la casa limpia. Los dos quieren una buena cena. Los dos quieren que la chica crezca y asuma más responsabilidades. Si hablan de sus intereses, de lo que de verdad les importa, en lugar de lo que creen que tiene que pasar, quizás encuentren una solución buena para los dos. Por ejemplo, ella podría ir al centro juvenil dos días por semana en vez de cuatro, o hacer algunas tareas antes de la escuela y tener tiempo para ella después. Tu interés es lo que de verdad, en el fondo, querés que pase. Tu posición es tu opinión de lo que debería o tiene que pasar. Para descubrir intereses compartidos, imaginá qué les importa de verdad a los dos y qué querrían que pase juntos».
-6. «¿Qué conflictos posibles de su vida les parece que mejorarían si se enfocaran en los intereses y no en las posiciones?». Tené ejemplos listos:
+1. Que cada uno forme pareja con alguien con quien no suele trabajar o no conoce mucho. Dales 3 a 5 minutos: "Además de ser personas y estar en el mismo lugar, tenemos muchas cosas en común. Lo más rápido posible, encuentren todas las cosas que tienen en común con su pareja: lo que les gusta hacer, su familia, sus creencias, lo que sea… ¡Ya!".
+2. Conversen: "¿Qué los sorprendió? ¿Qué descubrieron de su compañero que no esperaban?". Si no surge, decí: "No nos damos cuenta de cuánto tenemos en común con alguien que no conocemos bien. O quizás no importa tanto cuántas cosas compartimos, sino que compartimos cosas importantes, como intereses, con alguien que creíamos distinto".
+3. Explicá la diferencia entre intereses y posiciones: "En un partido, en general uno gana y otro pierde. En otras partes de la vida, cuando la gente no está de acuerdo o tiene un conflicto, también suele haber un solo ganador, y el otro se va con poco o nada de lo que quería o necesitaba. En un conflicto solemos empujar para conseguir lo que queremos y nos olvidamos de los intereses que compartimos. Pero cuando encontramos los intereses en común, podemos crear soluciones en las que ganan todos".
+4. Contá el ejemplo: "Una chica se queja de que su papá le complica la vida porque quiere que vuelva directo a casa después de la escuela. Ella prefiere ir al centro juvenil con sus amigas, y dice que tiene que poder tomar sus propias decisiones sin su papá. El papá dice que tiene que volver enseguida para hacer las tareas de la casa y ayudar a cocinar la cena, que está siendo egoísta y que una hija tiene que obedecer a su padre. Ahora se están empujando: están en conflicto, y salvo que algo cambie, uno va a ganar y el otro va a perder. La chica tomó la *posición* de que tiene que poder decidir sola. El papá, la de que su hija tiene que hacer lo que él dice. Sus posiciones son distintas: es lo que cada uno cree que tiene que pasar".
+5. Mostrá el papelógrafo "Intereses y posiciones": "Pero tienen algunos *intereses* parecidos: las cosas que más les importan o que esperan que pasen. Los dos quieren la casa limpia. Los dos quieren una buena cena. Los dos quieren que la chica crezca y asuma más responsabilidades. Si hablan de sus intereses, de lo que de verdad les importa, en lugar de lo que creen que tiene que pasar, quizás encuentren una solución buena para los dos. Por ejemplo, ella podría ir al centro juvenil dos días por semana en vez de cuatro, o hacer algunas tareas antes de la escuela y tener tiempo para ella después. Tu interés es lo que de verdad, en el fondo, querés que pase. Tu posición es tu opinión de lo que debería o tiene que pasar. Para descubrir intereses compartidos, imaginá qué les importa de verdad a los dos y qué querrían que pase juntos".
+6. "¿Qué conflictos posibles de su vida les parece que mejorarían si se enfocaran en los intereses y no en las posiciones?". Tené ejemplos listos:
    - Una discusión con un padre sobre qué tareas hacer (o cuándo).
    - Un desacuerdo con amigos sobre a quién le toca comprar el helado o las gaseosas.
    - Un hermano menor que usa tus cosas sin pedir.
    - Necesitar un guardapolvo o un uniforme, aunque sea heredado, y querer uno nuevo.
    - Necesitar ir a la escuela en colectivo y querer ir en el auto de un amigo, o tener auto propio.
    - Necesitar una computadora para estudiar, usar una vieja de segunda mano y querer la última, la más nueva y lujosa.
-7. Cerrá: «Puede costar separar los intereses de las posiciones y distinguirlos. Tu interés es lo que más te importa; tu posición, lo que creés que debería o tiene que pasar. A veces no son lo mismo. Cuando ves la diferencia, es más fácil ver una solución».
+7. Cerrá: "Puede costar separar los intereses de las posiciones y distinguirlos. Tu interés es lo que más te importa; tu posición, lo que creés que debería o tiene que pasar. A veces no son lo mismo. Cuando ves la diferencia, es más fácil ver una solución".
 
 ### 3. Práctica: Intereses y posiciones (20 minutos)
-1. Mostrá el papelógrafo: «Les voy a contar una situación y entre todos vamos a identificar intereses y posiciones. Si creen que la frase es un interés, párense de un salto. Si creen que es una posición, siéntense en el piso con las piernas cruzadas». Practiquen primero pararse y sentarse en el piso con cuidado. «Recuerden: un interés es lo que a la persona le importa de verdad, en el fondo. Una posición es lo que cree que tiene que pasar».
-2. «Un chico que conozco quiere ir a una escuela técnica para ser electricista, pero su papá no cree que sea una buena idea. En vez de pelearse, nos pidieron ayuda para pensarlo. Voy a decir frases que podrían ser del chico o del papá. Parándose o sentándose, ayúdenlos a ver si cada una es un interés o una posición. No hace falta que estén todos de acuerdo»:
+1. Mostrá el papelógrafo: "Les voy a contar una situación y entre todos vamos a identificar intereses y posiciones. Si creen que la frase es un interés, párense de un salto. Si creen que es una posición, siéntense en el piso con las piernas cruzadas". Practiquen primero pararse y sentarse en el piso con cuidado. "Recuerden: un interés es lo que a la persona le importa de verdad, en el fondo. Una posición es lo que cree que tiene que pasar".
+2. "Un chico que conozco quiere ir a una escuela técnica para ser electricista, pero su papá no cree que sea una buena idea. En vez de pelearse, nos pidieron ayuda para pensarlo. Voy a decir frases que podrían ser del chico o del papá. Parándose o sentándose, ayúdenlos a ver si cada una es un interés o una posición. No hace falta que estén todos de acuerdo":
    - No te tendrías que ir de casa para estudiar un oficio. *(Posición)*
    - Quiero aprender a hacer un trabajo que tenga sentido. *(Interés)*
    - Vos creés que me tendría que quedar a cuidar a mi hermano menor. *(Posición)*
@@ -193,13 +193,13 @@ Los protagonistas viven la tendencia natural a resistir la presión.
    - Yo tendría que ser el que decide qué hacer con mi vida. *(Posición)*
 3. Conversen:
    - ¿Encontramos más intereses o más posiciones?
-   - ¿Qué palabras dan pistas? (Las posiciones suelen venir con «debería / no debería», «tendría que», «tiene que / no tiene que»; los intereses, con «quiero / no quiero», «necesito / no necesito», «tengo miedo», «es importante / no es importante»).
+   - ¿Qué palabras dan pistas? (Las posiciones suelen venir con "debería / no debería", "tendría que", "tiene que / no tiene que"; los intereses, con "quiero / no quiero", "necesito / no necesito", "tengo miedo", "es importante / no es importante").
    - ¿Qué solución podría hacer ganar a los dos? (Que el chico busque una escuela técnica más cerca de casa; que trabaje unos años en el negocio familiar y después estudie; que aprenda el oficio trabajando con un electricista del lugar).
-4. Cerrá: «Identificar intereses y posiciones es una estrategia que nos ayuda a ver más soluciones posibles a un problema o un conflicto, para encontrar una que todos puedan aceptar».
+4. Cerrá: "Identificar intereses y posiciones es una estrategia que nos ayuda a ver más soluciones posibles a un problema o un conflicto, para encontrar una que todos puedan aceptar".
 
 ### 4. Aplicación: Descubrir los intereses (30 minutos)
 Los protagonistas buscan intereses en común en un tema polémico.
-1. «Vamos a buscar los intereses propios y de otros en temas que viven seguido. Ayúdenme a pensar temas sobre los que la gente de este grupo podría opinar distinto». Anotalos en «Temas difíciles». Puede ayudar pensarlos con lenguaje de «debería» o «tiene que», que asociamos con las posiciones: ¿qué cosas debería o no debería hacer la gente?
+1. "Vamos a buscar los intereses propios y de otros en temas que viven seguido. Ayúdenme a pensar temas sobre los que la gente de este grupo podría opinar distinto". Anotalos en "Temas difíciles". Puede ayudar pensarlos con lenguaje de "debería" o "tiene que", que asociamos con las posiciones: ¿qué cosas debería o no debería hacer la gente?
 2. Si les cuesta, sugerí alguno, con sensibilidad cultural:
    - Los estudiantes siempre deberían hacer la tarea antes de juntarse con sus amigos.
    - Los jóvenes siempre deberían hacer lo que les dicen sus padres.
@@ -207,16 +207,16 @@ Los protagonistas buscan intereses en común en un tema polémico.
    - Una vez casado, uno nunca debería divorciarse.
    - El varón siempre debería ser el jefe de la casa.
    Pueden surgir otros, como violaciones a los derechos humanos, libertad de expresión o salud reproductiva; se pueden usar, pero conviene consultar con alguien de la comunidad qué temas son adecuados para el grupo.
-3. «Fíjense que escribí los temas como una posición (con palabras como "debería"). Algunos van a estar de acuerdo y otros no. Si están de acuerdo con el primero, vayan al lado izquierdo del lugar; si no, al derecho».
+3. "Fíjense que escribí los temas como una posición (con palabras como 'debería'). Algunos van a estar de acuerdo y otros no. Si están de acuerdo con el primero, vayan al lado izquierdo del lugar; si no, al derecho".
 4. Lo ideal es que los dos lados queden parecidos, para armar parejas o tríos con gente de ambos lados. Una diferencia de 3 a 1 en un grupo de cuatro es lo máximo; si de un lado hay muy pocos, elegí otro tema.
-5. Formá grupos de no más de cuatro, con gente de los dos lados: «Conversen el tema. No traten de convencer a nadie ni de que esté de acuerdo con ustedes. Pídanles a quienes piensan lo contrario que les expliquen cuáles son sus intereses, y escuchen para entender qué les importa en el fondo. Compartan también sus intereses. Traten de no usar "debería" o "tiene que", que suelen marcar una posición: usen "quiero". Tienen unos tres minutos».
+5. Formá grupos de no más de cuatro, con gente de los dos lados: "Conversen el tema. No traten de convencer a nadie ni de que esté de acuerdo con ustedes. Pídanles a quienes piensan lo contrario que les expliquen cuáles son sus intereses, y escuchen para entender qué les importa en el fondo. Compartan también sus intereses. Traten de no usar 'debería' o 'tiene que', que suelen marcar una posición: usen 'quiero'. Tienen unos tres minutos".
 6. Al terminar, que alguien de un lado diga con sus palabras los intereses del otro lado, y al revés. Conversen: ¿Qué ideas fueron nuevas? ¿Qué los sorprendió de los intereses del otro grupo? ¿Qué soluciones nuevas se les ocurren con lo que escucharon?
 7. Repetí con uno o dos temas más, según el tiempo.
-8. Cerrá: «Cuanto más nos importa un tema, más cuesta preguntar y escuchar los intereses de los demás. Pero cuando escuchamos lo que es importante para otros, podemos ir más allá de las posiciones y encontrar soluciones inesperadas. La próxima vez vamos a ver más formas de trabajar mejor con otros, cuando hablemos de colaboración».
+8. Cerrá: "Cuanto más nos importa un tema, más cuesta preguntar y escuchar los intereses de los demás. Pero cuando escuchamos lo que es importante para otros, podemos ir más allá de las posiciones y encontrar soluciones inesperadas. La próxima vez vamos a ver más formas de trabajar mejor con otros, cuando hablemos de colaboración".
 
 ## Cierre
 ### ¡Gritalo! (5 minutos)
-1. Que sigan en sus grupos de tres o cuatro: «Voy a decir una frase sobre lo que aprendimos hoy, pero le voy a sacar una palabra. Consulten unos segundos con quienes tienen cerca cuál falta. Cuento hasta tres y, en el "tres", la gritan todos juntos».
+1. Que sigan en sus grupos de tres o cuatro: "Voy a decir una frase sobre lo que aprendimos hoy, pero le voy a sacar una palabra. Consulten unos segundos con quienes tienen cerca cuál falta. Cuento hasta tres y, en el 'tres', la gritan todos juntos".
 2. Frases (con la respuesta posible):
    - Una posición es algo que creés que ___ pasar. *(debería, tiene que)*
    - Un interés es algo que de verdad te ___. *(importa)*
@@ -224,7 +224,7 @@ Los protagonistas buscan intereses en común en un tema polémico.
    - Es más fácil resolver problemas si compartís tus ___. *(intereses)*
    - En casi todos los deportes hay un solo ___. *(ganador)*
    - Cuando conocemos los intereses del otro, podemos encontrar una solución ___. *(en la que ganan todos)*
-3. Usá las respuestas para corregir cualquier error. Cerrá: «Distinguir los intereses de las posiciones es difícil de aprender. No se desanimen si no siempre les sale; sigan intentando, porque les puede servir para resolver problemas que parecen imposibles. Con práctica van a mejorar, y aunque les salga a medias, van a sorprender a su familia y a sus docentes con su capacidad para resolver problemas».
+3. Usá las respuestas para corregir cualquier error. Cerrá: "Distinguir los intereses de las posiciones es difícil de aprender. No se desanimen si no siempre les sale; sigan intentando, porque les puede servir para resolver problemas que parecen imposibles. Con práctica van a mejorar, y aunque les salga a medias, van a sorprender a su familia y a sus docentes con su capacidad para resolver problemas".
 
 ## Papelógrafos
 **Intereses y posiciones**
@@ -235,7 +235,7 @@ Los protagonistas buscan intereses en común en un tema polémico.
 **Temas difíciles** (en blanco, para la lista del grupo)
 
 ## Notas para el educador
-- «¡Gritalo!» sirve para evaluar el objetivo.
+- "¡Gritalo!" sirve para evaluar el objetivo.
 - En la aplicación, cuidá que nadie quede expuesto o solo de un lado en temas muy sensibles. El objetivo no es debatir quién tiene razón, sino practicar escuchar los intereses del otro.
 
 ## Texto original completo de la actividad

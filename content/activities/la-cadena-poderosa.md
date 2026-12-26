@@ -8,7 +8,7 @@ summary: "Celebrar las propias fortalezas y usarlas para cuidar el planeta."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «Powerful chain (Middle Years)»"
+- "AMGS – International Women's Day Activity Pack: \"Powerful chain (Middle Years)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -67,7 +67,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -146,8 +146,8 @@ Si en tu grupo hay chicas con poca confianza en sí mismas, o que se sienten lim
 
 Arrancá con una pregunta: ¿alguna vez te dijeron que hay cosas que no podés hacer, o maneras en que no podés ser, por ser chica (o por ser chico)? En el Movimiento creemos que cada chica tiene que poder ser ella misma, aprender cosas nuevas y hacer lo que quiere. ¡Hoy vamos a explorar todo lo que pueden ser las chicas y cómo eso sirve para proteger el planeta!
 
-1. Una persona empieza el juego diciendo su nombre y dos cosas que le gustan de sí misma. No pueden ser sobre su aspecto. Por ejemplo: «Soy Bupe, trepo árboles y soy buena amiga».
-2. Quien sienta que también tiene una de esas cualidades corre a darle la mano a Bupe. La primera persona que llega repite lo que tienen en común y suma otra cualidad suya. Por ejemplo: «Soy Aisha, soy buena amiga y soy curiosa».
+1. Una persona empieza el juego diciendo su nombre y dos cosas que le gustan de sí misma. No pueden ser sobre su aspecto. Por ejemplo: "Soy Bupe, trepo árboles y soy buena amiga".
+2. Quien sienta que también tiene una de esas cualidades corre a darle la mano a Bupe. La primera persona que llega repite lo que tienen en común y suma otra cualidad suya. Por ejemplo: "Soy Aisha, soy buena amiga y soy curiosa".
 3. El juego sigue hasta que todos compartieron lo que les gusta de sí mismos y queda una fila larguísima.
 4. Tómense un momento para reconocer y celebrar su fuerza como grupo, ¡con tantas cualidades increíbles!
 
@@ -160,11 +160,11 @@ Arrancá con una pregunta: ¿alguna vez te dijeron que hay cosas que no podés h
 Pongan los dibujos a la vista y que cada uno cuente el suyo en una frase. ¿Qué haría el grupo entero si juntara todas esas fortalezas?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- El original está pensado para un grupo de chicas («celebren su fuerza como grupo de chicas»). En un grupo mixto, cuidá que las chicas no queden solo con cualidades «de cuidado» y los chicos con las «de fuerza»: es un buen momento para notarlo y charlarlo.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- El original está pensado para un grupo de chicas ("celebren su fuerza como grupo de chicas"). En un grupo mixto, cuidá que las chicas no queden solo con cualidades "de cuidado" y los chicos con las "de fuerza": es un buen momento para notarlo y charlarlo.
 - Para hablar de por qué el cambio climático afecta más a mujeres y chicas, podés usar los datos de [Hablemos por Ellas](/activities/hablemos-por-ellas-pecera-clima-y-genero/).
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «Powerful chain (Middle Years)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "Powerful chain (Middle Years)". Traducción y adaptación: Fogata de Recursos.

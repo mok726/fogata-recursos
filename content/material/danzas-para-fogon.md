@@ -2,12 +2,12 @@
 title: "Algunas Danzas para Fogón"
 summary: "43 canciones bailadas para animar el fogón o la velada: con coreografía, en canon o con partes del cuerpo que se van sumando."
 category: fogon
-origin: "Recopilación de Juan Manuel «Gaviota Graciosa» Lourenço (Hoja de Campo N.º 2, 1997): danzas conocidas en los campamentos y algunas creadas por el autor y sus grupos"
+origin: "Recopilación de Juan Manuel \"Gaviota Graciosa\" Lourenço (Hoja de Campo N.º 2, 1997): danzas conocidas en los campamentos y algunas creadas por el autor y sus grupos"
 region: "Argentina"
 age: "Todas las edades"
-educator_note: "<p>Se reproduce tal como lo publicó el autor; solo se ordenó y se corrigieron tildes y signos. Casi todas son de autor desconocido. Cuando el folleto nombra autores o coreógrafos (Maciel, Rubén López, Zoe y Joel Lourenço, Micky Cabot, grupos CESUPI y UEINEF) va indicado en cada danza; «Macumba» y «Ven a Bailar» usan música de terceros.</p><p>Muchas son «de partes del cuerpo» (se repite sumando una parte cada vez) o en canon por grupos: conviene que la persona que conduce las haga primero sola y el grupo repita.</p>"
+educator_note: "<p>Se reproduce tal como lo publicó el autor; solo se ordenó y se corrigieron tildes y signos. Casi todas son de autor desconocido. Cuando el folleto nombra autores o coreógrafos (Maciel, Rubén López, Zoe y Joel Lourenço, Micky Cabot, grupos CESUPI y UEINEF) va indicado en cada danza; \"Macumba\" y \"Ven a Bailar\" usan música de terceros.</p><p>Muchas son \"de partes del cuerpo\" (se repite sumando una parte cada vez) o en canon por grupos: conviene que la persona que conduce las haga primero sola y el grupo repita.</p>"
 source:
-  author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
   title: "Hoja de Campo N.º 2: Algunas Danzas para Fogón"
   year: 1997
   url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
@@ -84,7 +84,7 @@ U!\
 A!\
 U!
 
-*(Puede hacerse también en «canon bailado»)*
+*(Puede hacerse también en "canon bailado")*
 
 ### Don Matías
 
@@ -457,7 +457,7 @@ Se me baja a la cadera... Ah! Ah!
 Y se menea... Ah! Ah!\
 Y cómo se menea!!!...
 
-**Variante 1 de Cachila: «Ahí Viene!»**
+**Variante 1 de Cachila: "Ahí Viene!"**
 
 Uno: Ahí viene! — Todos: Quién? *(Tris)*\
 La cuchilla a la palanca, Ah... Ahhh....\
@@ -469,7 +469,7 @@ Se me baja a las rodillas, Ah... Ahhh....\
 se me baja a los tobillos, Ah... Ahhh...\
 se me baja a los pies, y se lo paso a ...
 
-**Variante 2 de Cachila: «El Muerto Coqueto»**
+**Variante 2 de Cachila: "El Muerto Coqueto"**
 
 Uno: Ahí viene! — Todos: Quién? *(Tris)*\
 El muerto coqueto, Ah... Ahhh....\

@@ -11,7 +11,7 @@ summary: "Juego cooperativo de pasar naranjas sin trabarse."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «The Orange Game (Routing and Deadlock in Networks)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"The Orange Game (Routing and Deadlock in Networks)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -73,11 +73,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «The Orange Game (Routing and Deadlock in Networks)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"The Orange Game (Routing and Deadlock in Networks)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/routing-and-deadlock/unplugged-10-routing_and_deadlock.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Routing and Deadlock»"
+  - title: "Classic CS Unplugged, página de la actividad \"Routing and Deadlock\""
     url: "https://classic.csunplugged.org/activities/routing-and-deadlock/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -170,7 +170,7 @@ Cuando mucha gente usa un mismo recurso (autos en una calle, mensajes en interne
 - Prueben con rondas más chicas o más grandes.
 - Jueguen sin hablar.
 - Que los chicos inventen reglas nuevas.
-- Cambien la forma: sentados en fila, o con algunos chicos que tengan más de dos vecinos (por ejemplo, una ronda con una «rama» que sale hacia afuera).
+- Cambien la forma: sentados en fila, o con algunos chicos que tengan más de dos vecinos (por ejemplo, una ronda con una "rama" que sale hacia afuera).
 
 ## Cierre
 - ¿Qué estrategia usaron?
@@ -178,10 +178,10 @@ Cuando mucha gente usa un mismo recurso (autos en una calle, mensajes en interne
 - ¿Dónde vieron trabas así en la vida real? Un embotellamiento, mucha gente queriendo pasar por una puerta al mismo tiempo, o el colectivo lleno donde nadie puede bajar porque nadie se corre.
 
 ## Notas para el educador
-- Los chicos descubren rápido que si son «egoístas» (se guardan sus naranjas en cuanto las tienen) el grupo no logra el objetivo. Remarcá que nadie gana solo: el desafío se resuelve cuando todos tienen sus naranjas.
-- En las redes de computadoras y de teléfonos, decidir por dónde va cada mensaje (ruteo) y evitar que todo se trabe (bloqueo o deadlock) es un problema serio. Cuando «se cae el sistema» en un banco, a veces es por un bloqueo de la red.
-- Cuando dos personas quieren cambiar el mismo dato al mismo tiempo (por ejemplo, el saldo de una cuenta), la computadora lo «traba» mientras lo actualiza. Si dos trabas se esperan mutuamente, todo queda bloqueado.
+- Los chicos descubren rápido que si son "egoístas" (se guardan sus naranjas en cuanto las tienen) el grupo no logra el objetivo. Remarcá que nadie gana solo: el desafío se resuelve cuando todos tienen sus naranjas.
+- En las redes de computadoras y de teléfonos, decidir por dónde va cada mensaje (ruteo) y evitar que todo se trabe (bloqueo o deadlock) es un problema serio. Cuando "se cae el sistema" en un banco, a veces es por un bloqueo de la red.
+- Cuando dos personas quieren cambiar el mismo dato al mismo tiempo (por ejemplo, el saldo de una cuenta), la computadora lo "traba" mientras lo actualiza. Si dos trabas se esperan mutuamente, todo queda bloqueado.
 - Las supercomputadoras juntan miles de procesadores en red, y tienen que jugar este juego todo el tiempo (pero mucho más rápido).
 
 ---
-**Fuente:** traducción y adaptación de «The Orange Game (Routing and Deadlock in Networks)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/routing-and-deadlock/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/routing-and-deadlock/unplugged-10-routing_and_deadlock.pdf).
+**Fuente:** traducción y adaptación de "The Orange Game (Routing and Deadlock in Networks)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/routing-and-deadlock/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/routing-and-deadlock/unplugged-10-routing_and_deadlock.pdf).

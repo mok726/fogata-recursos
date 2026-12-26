@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,8 +139,8 @@ Un juego de concentración con palabras al revés.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. El que dirige señala a uno, dice una palabra (por ejemplo, «sol») y enseguida empieza a contar hasta 10 a ritmo parejo.
-3. El jugador señalado tiene que deletrear la palabra al revés antes de que llegue a 10: «L, O, S».
+2. El que dirige señala a uno, dice una palabra (por ejemplo, "sol") y enseguida empieza a contar hasta 10 a ritmo parejo.
+3. El jugador señalado tiene que deletrear la palabra al revés antes de que llegue a 10: "L, O, S".
 4. Se empieza con palabras de 3 letras y se va subiendo a 5 o más: mate, carpa, fogón, mochila.
 
 **Cómo se gana:** cada palabra bien deletreada a tiempo vale un punto.
@@ -158,7 +158,7 @@ Un juego de concentración con palabras al revés.
 Players in circle. Leader points to a player and says a word and at once starts to count 10 at a steady pace. The player pointed at must spell the word correctly backwards before 10 is reached. Best played starting with 3-letter words and getting on to 5 or more.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 105, «Spell It». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 105, "Spell It". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

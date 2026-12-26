@@ -175,7 +175,7 @@ Juego de mímica con palabras relacionadas con la seguridad alimentaria y la nut
 ## Cierre
 - ¿Qué palabras te resultaron más difíciles de representar?
 - ¿Qué aprendiste sobre seguridad alimentaria?
-- ¿Qué compromiso adquieres para seguir aprendiendo?
+- ¿Qué compromiso asumís para seguir aprendiendo?
 
 ---
 ## Texto original completo de la actividad

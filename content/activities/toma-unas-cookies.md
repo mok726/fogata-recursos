@@ -9,7 +9,7 @@ summary: "Descubrir cómo las cookies usan lo que hacemos en internet para mostr
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Toma unas cookies» (p. 131-132)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Toma unas cookies\" (p. 131-132)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -150,12 +150,12 @@ Las **cookies** son pequeños datos que ayudan a las páginas web a seguir nuest
 - Todos los navegadores tienen, en su configuración de privacidad, opciones para ver, bloquear o borrar las cookies. Buscá la del tuyo.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Toma unas cookies», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Toma unas cookies", traducida al rioplatense y adaptada.
 - Para los que no tienen redes sociales, alcanza con mirar las publicidades de los sitios que visitan.
-- El original sugiere un video en inglés («Cookies and Your Online Privacy») sobre cómo funcionan las cookies.
-- Para seguir: «Detectá el Anuncio» trabaja la publicidad en línea.
+- El original sugiere un video en inglés ("Cookies and Your Online Privacy") sobre cómo funcionan las cookies.
+- Para seguir: "Detectá el Anuncio" trabaja la publicidad en línea.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Toma unas cookies».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Toma unas cookies".

@@ -148,9 +148,9 @@ rama_rovers:
 Dos jugadores se ponen en cuclillas, con un bastón pasado por detrás de las rodillas y sostenido con los brazos por delante de las piernas. Así, saltando, cada "gallo" intenta hacer perder el equilibrio al otro.
 
 ## Desarrollo
-Un juego de lucha en parejas, muy divertido de mirar: cada «gallo» salta agachado tratando de voltear al otro.
+Un juego de lucha en parejas, muy divertido de mirar: cada "gallo" salta agachado tratando de voltear al otro.
 
-En la forma más común de la pelea de gallos, cada jugador se sienta en el piso con las rodillas dobladas, pasa un bastón por debajo de las rodillas y lo sujeta abrazándose las piernas, con las manos entrelazadas por delante. Así queda «atado» como un ovillo.
+En la forma más común de la pelea de gallos, cada jugador se sienta en el piso con las rodillas dobladas, pasa un bastón por debajo de las rodillas y lo sujeta abrazándose las piernas, con las manos entrelazadas por delante. Así queda "atado" como un ovillo.
 
 En esta forma, que propone el original:
 
@@ -178,10 +178,10 @@ Cock-fighting always proves amusing, and our illustration shows a way of playing
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 8: «Cock-fighting». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 8: "Cock-fighting". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

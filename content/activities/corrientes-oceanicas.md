@@ -181,7 +181,7 @@ Investigá cómo funcionan las corrientes oceánicas y su importancia para el cl
 ## Cierre
 - ¿Cómo funcionan las corrientes oceánicas?
 - ¿Por qué son importantes para el clima?
-- ¿Qué compromiso adquieres para aprender más sobre el océano?
+- ¿Qué compromiso asumís para aprender más sobre el océano?
 
 ---
 ## Texto original completo de la actividad

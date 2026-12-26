@@ -74,13 +74,13 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «2 Barrel Camel Raft» (2005)"
+  - title: "Ropes and Poles, \"2 Barrel Camel Raft\" (2005)"
     url: "https://ropesandpoles.blogspot.com/2005/11/2-barrel-camel-raft.html"
-  - title: "Ropes and Poles, «Three Measurements for rafts» (2006)"
+  - title: "Ropes and Poles, \"Three Measurements for rafts\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/02/three-measurements-for-rafts.html"
-  - title: "Ropes and Poles, «Anchors and Anchoring points» (2006)"
+  - title: "Ropes and Poles, \"Anchors and Anchoring points\" (2006)"
     url: "https://ropesandpoles.blogspot.com/2006/02/anchors-and-anchoring-points.html"
-  - title: "Ropes and Poles, «Raft Barrel Lashings» (2015)"
+  - title: "Ropes and Poles, \"Raft Barrel Lashings\" (2015)"
     url: "https://ropesandpoles.blogspot.com/2015/03/raft-barrel-lashings.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -96,7 +96,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de las entradas «2 Barrel Camel Raft» y «Three Measurements for rafts» y «Anchors and Anchoring points» (CC BY-NC-SA 2.5)"
+    role: "autor de las entradas \"2 Barrel Camel Raft\" y \"Three Measurements for rafts\" y \"Anchors and Anchoring points\" (CC BY-NC-SA 2.5)"
     year: 2005
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -154,7 +154,7 @@ rama_rovers:
 # Balsa Camello de Dos Tambores
 
 ## Resumen
-Es la balsa de tambores más sencilla: dos tambores, dos palos y cuatro sogas. Se la llama «camello» por la forma de atar los tambores, que un dirigente sudafricano usó en una carrera de aventura para armar una balsa en tiempo récord. Aguanta entre 180 y 200 kilos, o sea tres personas, y es estable y fácil de manejar. Es solo para agua quieta y poco profunda.
+Es la balsa de tambores más sencilla: dos tambores, dos palos y cuatro sogas. Se la llama "camello" por la forma de atar los tambores, que un dirigente sudafricano usó en una carrera de aventura para armar una balsa en tiempo récord. Aguanta entre 180 y 200 kilos, o sea tres personas, y es estable y fácil de manejar. Es solo para agua quieta y poco profunda.
 
 ## Preparación
 1. Revisá los tambores: tienen que estar limpios, bien cerrados y sin pérdidas. Probalos en el agua antes del día de la actividad: no confíes en que flotan solo porque están cerrados.
@@ -183,7 +183,7 @@ Es la balsa de tambores más sencilla: dos tambores, dos palos y cuatro sogas. S
 ## Notas para el educador
 - Tres medidas que hacen fracasar una balsa más grande si están mal, según el blog: el espacio entre palos para que entre el tambor con sus amarres; el hueco donde se apoya el tambor (que no es el ancho del tambor: si es muy ancho, el tambor se escapa para arriba, y con tambores de plástico tiene que ser más angosto todavía; si es menor de unos 30 cm, el tambor resbala de costado); y la distancia entre los apoyos del piso. En la balsa camello la segunda medida no existe.
 - Si arman una balsa con carpa, pongan la puerta de la carpa del lado contrario a las anclas: con viento, la balsa gira con las anclas hacia el viento y la lluvia entra por la puerta.
-- Para atar tambores en balsas más grandes, el blog muestra en un dibujo una forma que le funcionó bien, con una segunda soga en las esquinas opuestas para más seguridad (ver la entrada «Raft Barrel Lashings»).
+- Para atar tambores en balsas más grandes, el blog muestra en un dibujo una forma que le funcionó bien, con una segunda soga en las esquinas opuestas para más seguridad (ver la entrada "Raft Barrel Lashings").
 
 ---
-**Fuente:** adaptada de las entradas [«2 Barrel Camel Raft»](https://ropesandpoles.blogspot.com/2005/11/2-barrel-camel-raft.html); [«Three Measurements for rafts»](https://ropesandpoles.blogspot.com/2006/02/three-measurements-for-rafts.html); [«Anchors and Anchoring points»](https://ropesandpoles.blogspot.com/2006/02/anchors-and-anchoring-points.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de las entradas ["2 Barrel Camel Raft"](https://ropesandpoles.blogspot.com/2005/11/2-barrel-camel-raft.html); ["Three Measurements for rafts"](https://ropesandpoles.blogspot.com/2006/02/three-measurements-for-rafts.html); ["Anchors and Anchoring points"](https://ropesandpoles.blogspot.com/2006/02/anchors-and-anchoring-points.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

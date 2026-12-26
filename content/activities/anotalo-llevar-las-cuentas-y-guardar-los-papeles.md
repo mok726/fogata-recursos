@@ -11,7 +11,7 @@ summary: "Llevar un registro simple de lo que entra y sale, y guardar los papele
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #11: Record It! Keeping Financial Records»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #11: Record It! Keeping Financial Records\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -30,7 +30,7 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Tres cajas, canastas o sobres con los carteles «Documentos personales», «Gastos» e «Ingresos»"
+  - "Tres cajas, canastas o sobres con los carteles \"Documentos personales\", \"Gastos\" e \"Ingresos\""
   - "Afiches y marcadores"
   - "Copias del caso de Manu y de un registro en blanco"
   - "Hojas y lapiceras"
@@ -150,16 +150,16 @@ Los participantes arman su propia manera de seguir y guardar sus registros de pl
 ## Preparación
 - Conviene que el grupo ya sepa armar un presupuesto simple y conozca los tipos de gastos e ingresos.
 - Leé el caso de Manu (abajo).
-- Prepará tres cajas, canastas o sobres con los carteles **«Documentos personales»**, **«Gastos»** e **«Ingresos»** (también sirven carpetas o bolsitas con cierre, todo dentro de una sola caja).
+- Prepará tres cajas, canastas o sobres con los carteles **"Documentos personales"**, **"Gastos"** e **"Ingresos"** (también sirven carpetas o bolsitas con cierre, todo dentro de una sola caja).
 - Prepará en un afiche el **registro de gastos e ingresos** de ejemplo (abajo).
 
 ## Desarrollo
 **Motivación: tus papeles, ¿quién los guarda? (10 minutos)**
-1. «Arranco con unas preguntas. Párense si la respuesta es "sí": a. ¿Sos vos quien guarda tu partida de nacimiento? b. ¿Guardás todos los tiques de lo que comprás? c. ¿Te acordás de todo lo que compraste la semana pasada y cuánto te costó?». Llevá la cuenta y, al final, felicitá a los que se pararon en la b y la c.
-2. «¿Por qué la gente guarda los tiques de lo que compra y de lo que cobra?». Anotá las respuestas bajo el título **«Razones para llevar registros»**.
-3. «¿Por qué algunas personas no guardan los tiques ni anotan sus gastos o ingresos?». Anotá bajo **«Obstáculos para llevar registros»**.
-4. «¿Qué consecuencias puede tener no llevar registros?».
-5. Resumí: «Ya sabemos que es importante llevar los registros de la plata. Ahora vamos a ver maneras de hacerlo y de guardarlos».
+1. "Arranco con unas preguntas. Párense si la respuesta es 'sí': a. ¿Sos vos quien guarda tu partida de nacimiento? b. ¿Guardás todos los tiques de lo que comprás? c. ¿Te acordás de todo lo que compraste la semana pasada y cuánto te costó?". Llevá la cuenta y, al final, felicitá a los que se pararon en la b y la c.
+2. "¿Por qué la gente guarda los tiques de lo que compra y de lo que cobra?". Anotá las respuestas bajo el título **"Razones para llevar registros"**.
+3. "¿Por qué algunas personas no guardan los tiques ni anotan sus gastos o ingresos?". Anotá bajo **"Obstáculos para llevar registros"**.
+4. "¿Qué consecuencias puede tener no llevar registros?".
+5. Resumí: "Ya sabemos que es importante llevar los registros de la plata. Ahora vamos a ver maneras de hacerlo y de guardarlos".
 
 **Información (30 minutos)**
 
@@ -167,15 +167,15 @@ Los participantes arman su propia manera de seguir y guardar sus registros de pl
 1. En grupos de tres, respondan:
    a. ¿Qué documentos personales es importante guardar en un lugar seguro?
    b. Pensando en sus gastos e ingresos anteriores, ¿qué información de plata necesitan conocer los jóvenes como ustedes para usarla mejor? Usen esta tabla y, para cada gasto o ingreso, anoten si se puede en qué comprobante está esa información: **Cosas | ¿Hay un comprobante con el monto y la fecha?** (Gastos: plata gastada en… / Ingresos: recibido de…).
-2. Un voluntario resume: «¿Qué información de plata es importante seguir y guardar?».
-   - *Respuestas esperadas:* a. partida de nacimiento, DNI, títulos, papeles del seguro, carnet de vacunas, etc. b. **Gastos:** supermercado (tique); comida en la feria (a veces no hay); ropa (a veces no hay); estudio, libros y lapiceras (tique). **Ingresos:** sueldo (recibo de sueldo); ventas en la calle o a amigos (talonario de recibos, o «en mi cabeza»).
-3. «Aunque es importante guardar la información de gastos e ingresos, a veces es difícil conseguir un comprobante (tique, factura, etc.). Igual hay maneras de no perder esa información».
+2. Un voluntario resume: "¿Qué información de plata es importante seguir y guardar?".
+   - *Respuestas esperadas:* a. partida de nacimiento, DNI, títulos, papeles del seguro, carnet de vacunas, etc. b. **Gastos:** supermercado (tique); comida en la feria (a veces no hay); ropa (a veces no hay); estudio, libros y lapiceras (tique). **Ingresos:** sueldo (recibo de sueldo); ventas en la calle o a amigos (talonario de recibos, o "en mi cabeza").
+3. "Aunque es importante guardar la información de gastos e ingresos, a veces es difícil conseguir un comprobante (tique, factura, etc.). Igual hay maneras de no perder esa información".
 
 *B. Sistemas para llevar registros*
-1. «Escriban o dibujen algunas ideas: a. de cómo puede la gente acordarse o saber cuánto gasta y cuánto gana; b. de dónde guarda la gente los documentos personales y de plata, como la partida de nacimiento, los tiques, los recibos de sueldo o las facturas».
+1. "Escriban o dibujen algunas ideas: a. de cómo puede la gente acordarse o saber cuánto gasta y cuánto gana; b. de dónde guarda la gente los documentos personales y de plata, como la partida de nacimiento, los tiques, los recibos de sueldo o las facturas".
 2. En grupos de cuatro comparten sus ideas y cada grupo presenta: a. maneras de seguir los gastos e ingresos personales; b. lugares y maneras de guardar los documentos importantes.
-3. Resumí: «Vemos que hay distintas maneras de seguir los gastos e ingresos y de guardar seguros los documentos importantes».
-4. **Seguir tus cuentas:** «Una manera es llevar un **registro** simple donde anotás tus gastos e ingresos de cada día, con la fecha y la actividad». Mostrá el afiche y explicá cada columna con ejemplos:
+3. Resumí: "Vemos que hay distintas maneras de seguir los gastos e ingresos y de guardar seguros los documentos importantes".
+4. **Seguir tus cuentas:** "Una manera es llevar un **registro** simple donde anotás tus gastos e ingresos de cada día, con la fecha y la actividad". Mostrá el afiche y explicá cada columna con ejemplos:
 
 | Fecha | Descripción | Gasto | Ingreso | Comprobante / comentarios |
 |---|---|---|---|---|
@@ -185,12 +185,12 @@ Los participantes arman su propia manera de seguir y guardar sus registros de pl
 | 4 dic | Propinas del restaurante | | $4 | Sin comprobante |
 | Fin de semana | **Total** | **$3** | **$4** | Me queda $1 |
 
-   «A medida que anotás gastos e ingresos, podés compararlos con tu presupuesto para ver cómo vas. ¡Hasta podés dibujar la tabla detrás de la puerta de tu cuarto para no olvidarte!».
-5. **Guardar tus papeles:** «Algunas operaciones (gastos, pagos…) vienen con un comprobante (tique, libreta de ahorro, recibo de sueldo…). Es importante tenerlos ordenados y en un lugar seguro. Hay gente que usa cajas como estas». Mostrá las cajas y explicá qué va en cada una:
+   "A medida que anotás gastos e ingresos, podés compararlos con tu presupuesto para ver cómo vas. ¡Hasta podés dibujar la tabla detrás de la puerta de tu cuarto para no olvidarte!".
+5. **Guardar tus papeles:** "Algunas operaciones (gastos, pagos…) vienen con un comprobante (tique, libreta de ahorro, recibo de sueldo…). Es importante tenerlos ordenados y en un lugar seguro. Hay gente que usa cajas como estas". Mostrá las cajas y explicá qué va en cada una:
    - **Documentos personales:** cualquier documento, contrato de alquiler, papeles de un préstamo, certificados, títulos, etc.
    - **Gastos:** tiques de compras y pagos.
    - **Ingresos:** recibos de sueldo, recibos de ventas, etc.
-6. «Ahora vamos a practicar».
+6. "Ahora vamos a practicar".
 
 **Práctica: las cuentas de Manu (20 minutos)**
 1. De a dos, leen el caso de Manu y responden las preguntas del final.
@@ -213,14 +213,14 @@ Los participantes arman su propia manera de seguir y guardar sus registros de pl
    Es importante que Manu siga sus cuentas porque le da una buena idea de cuánto ganó y cuánto gasta, y de si hay diferencias con su presupuesto. También lo ayuda a decidir cuánto ahorrar o pedir prestado. En la caja de **gastos**: comprobantes de impuestos y tiques de compras; en la de **ingresos**: los recibos de lo que le pagaron los clientes.
 
 **Aplicación: ¡a anotar! (15 minutos)**
-1. «Acaban de ayudar a Manu a rehacer su registro. Ahora háganlo para ustedes: piensen en las últimas dos semanas y completen el registro en blanco».
+1. "Acaban de ayudar a Manu a rehacer su registro. Ahora háganlo para ustedes: piensen en las últimas dos semanas y completen el registro en blanco".
 2. Recorré el lugar.
 3. Preguntá quién pudo completarlo y felicitalos. Algunos voluntarios explican cómo los puede ayudar llevar registros.
 
 ## Cierre
 - Cada uno escribe (15 minutos): a. dos razones para llevar los registros de plata; b. dos comprobantes que hay que guardar en un lugar seguro; c. qué información es importante anotar en el registro de gastos e ingresos.
   - *Respuestas esperadas:* a. saber cómo uso mi plata y decidir cuánto ahorrar o pedir prestado; b. tiques de compras y comprobantes de lo que cobro (recibo de sueldo); c. fecha, monto y descripción.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

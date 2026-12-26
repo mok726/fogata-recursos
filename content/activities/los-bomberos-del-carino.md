@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -137,13 +137,13 @@ Un juego de afirmación: algunos castores son incendios y otros, bomberos que lo
 - Que todos se sientan aceptados.
 - Crear un ambiente de confianza y seguridad afectiva.
 
-> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir «no» sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
+> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir "no" sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
 
 ## Desarrollo
 1. Dividí a la colonia en dos: incendios y bomberos.
 2. Los incendios se sientan repartidos por el lugar. En silencio, empiezan a mover los brazos y el cuerpo como llamas.
 3. Los bomberos van a apagarlos con los gestos de afecto que acordaron.
-4. El incendio apagado se queda sentado, pero si quiere más cariño puede «reavivarse» y volver a hacer las llamas.
+4. El incendio apagado se queda sentado, pero si quiere más cariño puede "reavivarse" y volver a hacer las llamas.
 5. Cuando se apagaron todos, se cambian los roles.
 
 ### Variantes

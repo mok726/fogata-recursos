@@ -204,7 +204,7 @@ Trabajá con un maestro, dirigente o padre para buscar un espacio en la comunida
 ## Cierre
 - ¿Qué aprendiste sobre la importancia de plantar árboles?
 - ¿Cómo te sentiste al participar en la plantación de un árbol?
-- ¿Qué compromiso adquieres para cuidar de este árbol y de otros árboles en el futuro?
+- ¿Qué compromiso asumís para cuidar de este árbol y de otros árboles en el futuro?
 
 ---
 ## Texto original completo de la actividad

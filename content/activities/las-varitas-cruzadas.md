@@ -4,7 +4,7 @@ title: "Pasar los Palitos Cruzados"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/las-varitas-cruzadas/"
-description: "Juego de truco: se pasan dos varitas diciendo «cruzadas» o «descruzadas», pero lo que importa no son las varitas. ¿Quién descubre el secreto?"
+description: "Juego de truco: se pasan dos varitas diciendo \"cruzadas\" o \"descruzadas\", pero lo que importa no son las varitas. ¿Quién descubre el secreto?"
 summary: "Descubrir el truco escondido de las varitas cruzadas."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,9 +140,9 @@ Un juego de truco: el que dirige sabe el secreto y los demás tienen que descubr
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda. El que dirige tiene dos palitos.
-2. Se los pasa a su vecino, cruzados o no, y al hacerlo dice: «Paso estos palitos cruzados» o «Paso estos palitos descruzados».
-3. **El secreto:** lo que importa no son los palitos sino los tobillos de quien habla. Si tiene los tobillos cruzados, tiene que decir «cruzados»; si no, «descruzados». Los palitos pueden estar como quieran.
-4. El que recibe los palitos dice: «Recibo estos palitos… y los paso…» (cruzados o descruzados), y el que dirige le dice si está bien o mal.
+2. Se los pasa a su vecino, cruzados o no, y al hacerlo dice: "Paso estos palitos cruzados" o "Paso estos palitos descruzados".
+3. **El secreto:** lo que importa no son los palitos sino los tobillos de quien habla. Si tiene los tobillos cruzados, tiene que decir "cruzados"; si no, "descruzados". Los palitos pueden estar como quieran.
+4. El que recibe los palitos dice: "Recibo estos palitos… y los paso…" (cruzados o descruzados), y el que dirige le dice si está bien o mal.
 5. El juego sigue dando vueltas a la ronda hasta que todos descubren el truco y lo hacen bien. El que lo descubre no lo cuenta: lo demuestra haciéndolo bien.
 
 ## Cierre
@@ -165,7 +165,7 @@ Players in circle. Leader takes two sticks and passes them to his neighbour, cro
 saying if he is right or not. The one with the sticks may move or cross the sticks as he likes. The game continues till all have spotted the catch and are doing it right.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, «Passing Crossed Sticks». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 14, "Passing Crossed Sticks". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -178,7 +178,7 @@ Juego de adivinanzas con alimentos para aprender sobre la importancia de una die
 ## Cierre
 - ¿Qué alimentos pudiste identificar?
 - ¿Por qué es importante comer alimentos variados?
-- ¿Qué compromiso adquieres para probar nuevos alimentos?
+- ¿Qué compromiso asumís para probar nuevos alimentos?
 
 ---
 ## Texto original completo de la actividad

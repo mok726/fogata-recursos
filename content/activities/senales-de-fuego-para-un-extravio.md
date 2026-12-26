@@ -74,7 +74,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Cuaderno de Campo N.º 12: Fuegos (Campo de Desarrollo de la Técnica Básica, 2004) (idea de base; texto propio)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2004
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -91,7 +91,7 @@ attributions:
   - entity: "Mariano S. Cosentino"
     role: "creador original"
     year: 2026
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador del cuaderno de campo que inspiró la actividad"
 
 # ========== COMPONENTES (escala 1-5) ==========
@@ -172,6 +172,6 @@ La patrulla aprende qué hacer si se pierde: elegir un lugar visible, preparar t
 - **Antes de empezar:** confirmen que en el lugar y en esa época se permite hacer fuego. Si hay alerta o prohibición por riesgo de incendio, no se prende fuego aunque todo esté armado (ver [El Semáforo del Fuego](../semaforo-del-fuego/)).
 
 ## Notas para el educador
-- Para Manada, la misma actividad sin fuego: «si me pierdo, me quedo, abrazo un árbol y toco el silbato tres veces».
+- Para Manada, la misma actividad sin fuego: "si me pierdo, me quedo, abrazo un árbol y toco el silbato tres veces".
 - Hoy, lo primero es el teléfono si hay señal: compartir la ubicación y llamar al 911. Pero el silbato no se queda sin batería.
 - **Fuente de la idea:** el *Cuaderno de Campo N.º 12: Fuegos* de Juan Manuel Lourenço, una recopilación de manuales scouts y de vida al aire libre. Esta ficha es de redacción propia.

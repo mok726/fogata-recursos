@@ -9,9 +9,9 @@ summary: "Un programa de TV simulado para entrevistar a alguien de la política 
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Debate político», área Creatividad, p. 139. Idea original: Equipo REME de Costa Rica y Celio Dias M., Equipo REME Paraguay"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Debate político\", área Creatividad, p. 139. Idea original: Equipo REME de Costa Rica y Celio Dias M., Equipo REME Paraguay"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -28,7 +28,7 @@ materials:
   - "Papel y lápiz para cada uno"
   - "Tres tarjetas verdes y tres rojas por joven"
   - "Cartulina"
-  - "Elementos para las «sorpresas»"
+  - "Elementos para las \"sorpresas\""
   - "Algo para convidar al final"
 tools: []
 responsible:
@@ -58,7 +58,7 @@ tags:
   - "juventud"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -145,9 +145,9 @@ En una reunión preparada especialmente, los jóvenes entrevistan a una persona 
 3. Cada equipo propone un invitado y la Comunidad elige: un legislador, el intendente, un funcionario municipal, referentes de partidos políticos, de sociedades de fomento, etc. Empiezan a preparar las preguntas.
 4. Durante la semana, los encargados contactan al invitado y le explican los objetivos y el estilo de la entrevista para contar con su acuerdo, sin adelantarle las preguntas ni las sorpresas.
 5. **El día del encuentro.** La Comunidad llega temprano a armar el estudio y las sorpresas:
-   - **Llamada imprevista:** suena el teléfono y alguien «transmite»: «disculpe la interrupción, es el presidente, quiere saber qué opina usted de…».
+   - **Llamada imprevista:** suena el teléfono y alguien "transmite": "disculpe la interrupción, es el presidente, quiere saber qué opina usted de…".
    - **¡Llegó carta!:** un cartero entrega un mensaje urgente con otra pregunta.
-   - **Encuesta de credibilidad:** cada joven tiene tres tarjetas verdes y tres rojas. Cada tanto, quien conduce pide a la audiencia que muestre cuánto le creyó al invitado. El «ranking» se le comunica, para que pueda ampliar o reorientar sus respuestas.
+   - **Encuesta de credibilidad:** cada joven tiene tres tarjetas verdes y tres rojas. Cada tanto, quien conduce pide a la audiencia que muestre cuánto le creyó al invitado. El "ranking" se le comunica, para que pueda ampliar o reorientar sus respuestas.
    - Otras que se les ocurran, siempre con respeto, seriedad y alegría.
 6. Con el invitado presente, primero unos minutos para que hable del tema, y después el debate y las preguntas.
 
@@ -160,11 +160,11 @@ Despidan al invitado con algo para convidar en agradecimiento. Después evalúen
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Debate político». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Debate político". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Debate político» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Debate político" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **DEBATE POLÍTICO**
 

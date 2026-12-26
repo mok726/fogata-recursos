@@ -3,12 +3,12 @@ title: "Bolos de los Objetivos Globales"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/bolos-de-los-objetivos-globales/"
-description: "Un boliche casero con botellas: cada equipo lee una tarjeta de logro («Todos tienen agua limpia y baños») y tiene que adivinar qué Objetivo Global la hace posible. Si acierta, tira la pelota y suma los puntos de los bolos que voltea."
+description: "Un boliche casero con botellas: cada equipo lee una tarjeta de logro (\"Todos tienen agua limpia y baños\") y tiene que adivinar qué Objetivo Global la hace posible. Si acierta, tira la pelota y suma los puntos de los bolos que voltea."
 summary: "Un juego de bolos para conocer los 17 Objetivos Globales."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2016: «Global Goal Bowling»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2016: \"Global Goal Bowling\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2016)"
 version: "DRAFT"
@@ -80,7 +80,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2016» (texto de Jenny Giangrande). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2016\" (texto de Jenny Giangrande). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -144,7 +144,7 @@ Un juego de equipos con un boliche casero. Cada equipo saca una tarjeta de logro
 - Prepará un juego de tarjetas de los 17 objetivos por equipo (pueden ser los íconos impresos).
 - Escribí las tarjetas de logros y ponelas en una caja.
 
-**Tarjetas de logros: «Cuando se cumpla este objetivo…»** (entre paréntesis, el número del objetivo que corresponde)
+**Tarjetas de logros: "Cuando se cumpla este objetivo…"** (entre paréntesis, el número del objetivo que corresponde)
 - Todos tienen acceso a agua limpia y a baños. (6)
 - Hay suficientes trabajos bien pagos para todos. (8)
 - Todos los chicos pueden ir a la escuela y aprender lo que necesitan para la vida. (4)
@@ -176,13 +176,13 @@ Un juego de equipos con un boliche casero. Cada equipo saca una tarjeta de logro
 - ¿Qué Objetivo Global les parece el más importante?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - Con grupos grandes, divídanse en dos y armen dos boliches.
 - Con los más chicos, simplificá el lenguaje de los objetivos. Con los más grandes, tómense tiempo para conversar a fondo qué obstáculos hay y qué hace más fácil o más difícil superarlos.
-- **Otra manera de jugar:** con las tarjetas de objetivos y las de logros se pueden armar juegos de a dos, como el «¡Igual!» (*snap*), donde se gana uniendo cada objetivo con su logro, o la memoria: las tarjetas de objetivos boca abajo en el piso, cada jugador toma una de logro y, por turno, da vuelta tarjetas hasta encontrar su objetivo.
-- Es una actividad extra del paquete #TeamGirl 2016, para sumar a «Descubrir».
+- **Otra manera de jugar:** con las tarjetas de objetivos y las de logros se pueden armar juegos de a dos, como el "¡Igual!" (*snap*), donde se gana uniendo cada objetivo con su logro, o la memoria: las tarjetas de objetivos boca abajo en el piso, cada jugador toma una de logro y, por turno, da vuelta tarjetas hasta encontrar su objetivo.
+- Es una actividad extra del paquete #TeamGirl 2016, para sumar a "Descubrir".
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2016. *#TeamGirl: International Day of the Girl 2016 activity pack*: «Global Goal Bowling». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2016. *#TeamGirl: International Day of the Girl 2016 activity pack*: "Global Goal Bowling". Traducción y adaptación: Fogata de Recursos.

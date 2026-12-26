@@ -32,7 +32,7 @@ age_group:
 materials:
   - "Infografía de la pobreza multidimensional (enlace en el material original)"
   - "Proyector o pantalla"
-  - "Hojas y pizarra (para «Exprimiendo palabras»)"
+  - "Hojas y pizarra (para \"Exprimiendo palabras\")"
 tools: []
 responsible:
   - Educador o Scouter
@@ -139,10 +139,10 @@ rama_rovers:
 # Concepto de Pobreza
 
 ## Resumen
-Con la dinámica «Exprimiendo palabras» el grupo define la pobreza. Luego se analiza una infografía de pobreza multidimensional (tres dimensiones y diez indicadores: ingresos, electricidad, agua, combustible para cocinar) y se contrasta con la definición propia. Se cierra pensando situaciones cercanas de pobreza y acciones que no sean dar limosna.
+Con la dinámica "Exprimiendo palabras" el grupo define la pobreza. Luego se analiza una infografía de pobreza multidimensional (tres dimensiones y diez indicadores: ingresos, electricidad, agua, combustible para cocinar) y se contrasta con la definición propia. Se cierra pensando situaciones cercanas de pobreza y acciones que no sean dar limosna.
 
 ## Desarrollo
-1. Realizá las tres fases de la dinámica «Exprimiendo palabras» (ver ficha) con la palabra «pobreza». Pueden empezar con «La pobreza es…». Entre todos acuerdan una definición.
+1. Realizá las tres fases de la dinámica "Exprimiendo palabras" (ver ficha) con la palabra "pobreza". Pueden empezar con "La pobreza es…". Entre todos acuerdan una definición.
 2. Presentá las dos primeras pantallas de la infografía y reflexionen, siempre con la definición de la clase presente.
 3. Mirá la pantalla siguiente, con el ejemplo de la falta de leña o agua para cocinar, y las preguntas.
 4. Mirá el final de la infografía, que explica el concepto de pobreza multidimensional, y compará con la definición de la clase.
@@ -211,6 +211,6 @@ En este momento podría introducirse una reflexión sobre situaciones que consid
 - Identificad situaciones en las que podría haber personas viviendo en situación de pobreza multidimensional o cercana a ella.
 - Pensad acciones a adoptar que no sean dar limosna. Por ejemplo: si algunas de estas personas os preguntasen, ¿conocéis instituciones dónde podéis dirigirlas para que busquen ayuda?
 ---
-**Fuente:** *Concepto de pobreza*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Concepto de pobreza*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -182,7 +182,7 @@ Trabaja los requisitos **Escuchar** y **Reconocer** del desafío Diálogo para l
    - ¿Cómo llegaste a tenerlas?
 6. Otros 5 a 10 minutos para que todos compartan.
 7. Juntá a todo el grupo e invitá a una o dos personas a contar cómo se sintieron y qué aprendieron.
-8. Abrí la conversación: «¿Tu nombre se relaciona de alguna manera con alguna de tus tres identidades? ¿Cómo?». Escuchá 4 a 6 respuestas.
+8. Abrí la conversación: "¿Tu nombre se relaciona de alguna manera con alguna de tus tres identidades? ¿Cómo?". Escuchá 4 a 6 respuestas.
 9. Cerrá con la reflexión grupal.
 
 ## Cierre

@@ -172,7 +172,7 @@ Una salida por el barrio para mirarlo con otros ojos: cada uno fotografía objet
 
 ## Notas para el educador
 - **Nota de seguridad:** la salida se hace con la cantidad de adultos que pida tu organización scout nacional y por un recorrido conocido. Acuerden no fotografiar la cara de personas sin su permiso.
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

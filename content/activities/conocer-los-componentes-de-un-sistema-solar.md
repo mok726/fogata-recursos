@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Conocer los componentes de un sistema solar fotovoltaico - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -177,7 +177,7 @@ Un sistema solar fotovoltaico es más que un panel y un enchufe. Con este juego 
 
 ## Texto original completo de la actividad
 
-**Versión en español (ficha «Conocer los componentes de un sistema solar fotovoltaico», Solafrica):**
+**Versión en español (ficha "Conocer los componentes de un sistema solar fotovoltaico", Solafrica):**
 
 **Conocer los componentes de un sistema solar fotovoltaico** (Experimento, Scouts go Solar)
 
@@ -213,7 +213,7 @@ Variantes avanzadas (esto solo es posible si el dirigente tiene conocimientos de
 Coloca las cartas con imágenes sobre el papel blanco o fíjalas con imanes a una pizarra blanca y dibuja las conexiones eléctricas entre ellas. Esto facilita la comprensión de cómo interactúan los elementos y cómo se instalarían en un sistema solar real.
 
 **Explicaciones e información adicional**
-Fotovoltaico es el nombre del proceso de convertir la luz solar en electricidad. ¿Cómo funciona esto? ¿Qué ocurre dentro de un panel solar? De forma simplificada, podemos imaginar que un fotón (una «partícula de luz») de la luz solar «golpea» a un electrón (una «partícula de carga eléctrica»), el cual comienza a moverse dentro de la célula solar y a través de los cables conectados a ella. Por lo tanto, los electrones «transportan» la energía que puede hacer funcionar un dispositivo, si lo conectamos al panel solar.
+Fotovoltaico es el nombre del proceso de convertir la luz solar en electricidad. ¿Cómo funciona esto? ¿Qué ocurre dentro de un panel solar? De forma simplificada, podemos imaginar que un fotón (una "partícula de luz") de la luz solar "golpea" a un electrón (una "partícula de carga eléctrica"), el cual comienza a moverse dentro de la célula solar y a través de los cables conectados a ella. Por lo tanto, los electrones "transportan" la energía que puede hacer funcionar un dispositivo, si lo conectamos al panel solar.
 La electricidad producida se puede utilizar de dos maneras diferentes: puede hacer funcionar un sistema solar completamente independiente (que necesita una batería para almacenar energía para la noche) o se puede conectar a la red eléctrica pública. En este último caso, la red actúa como una batería virtual. El exceso de electricidad solar se suministra a la red (y lo utilizan tus vecinos), mientras que por la noche, tú recibes electricidad de la red.
 
 **Temas para reflexionar**
@@ -223,9 +223,9 @@ En el lugar donde vives, ¿crees que tendría más sentido tener un sistema sola
 **Cartas (componentes y descripciones)**
 - **Panel solar:** Mediante un proceso físico, este componente convierte la luz solar en electricidad.
 - **Regulador de carga:** Para asegurarse de que la batería nunca se descargue por completo ni se sobrecargue (lo que reduce su vida útil), se necesita este componente.
-- **Batería:** A menudo, no se necesita la energía exactamente en el momento en que se produce. Es probable que vas a querer utilizar tu linterna solar por la noche, cuando no hay sol. Por lo tanto, para «almacenar» la energía, necesitas este componente.
+- **Batería:** A menudo, no se necesita la energía exactamente en el momento en que se produce. Es probable que vas a querer utilizar tu linterna solar por la noche, cuando no hay sol. Por lo tanto, para "almacenar" la energía, necesitas este componente.
 - **Inversor:** Hay dos tipos de electricidad: corriente continua (CC) y corriente alterna (CA). Los paneles solares siempre producen CC, pero la mayoría de los dispositivos utilizan CA. Este componente sirve para transformar CC en CA.
-- **Cables:** Para que haya corriente eléctrica, los electrones deben «fluir». Solo pueden hacerlo si tienen «caminos por donde viajar», que conectan todos los componentes entre sí. Esa es la función de este componente.
+- **Cables:** Para que haya corriente eléctrica, los electrones deben "fluir". Solo pueden hacerlo si tienen "caminos por donde viajar", que conectan todos los componentes entre sí. Esa es la función de este componente.
 - **Consumidor:** No se produce electricidad solo por diversión, sino para hacer funcionar algo. Por ejemplo, una lámpara, un televisor, un ventilador, etc. Este componente es el término genérico para los dispositivos que se alimentan con la electricidad que has producido.
 - **Interruptor:** Probablemente no necesites electricidad todo el tiempo. Para no desperdiciarla, necesitas este componente que puede interrumpir el flujo de electrones y, por lo tanto, encender y apagar un dispositivo.
 - **Multímetro:** Este componente no forma parte directamente del sistema solar, al menos mientras funcione correctamente. Pero es tu mejor aliado para detectar errores si algo falla...

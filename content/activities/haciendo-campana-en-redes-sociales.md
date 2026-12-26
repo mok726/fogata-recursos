@@ -152,7 +152,7 @@ rama_rovers:
 # Haciendo Campaña en Redes Sociales
 
 ## Resumen
-Con el decálogo ya elaborado, los grupos crean una campaña de difusión en redes sociales con imágenes digitales, video o audio y mensajes cortos. Deciden qué redes usar y qué formato es más eficaz. Al terminar, evalúan el impacto: respuesta, seguidores, comentarios, «me gusta», veces compartida, interacciones.
+Con el decálogo ya elaborado, los grupos crean una campaña de difusión en redes sociales con imágenes digitales, video o audio y mensajes cortos. Deciden qué redes usar y qué formato es más eficaz. Al terminar, evalúan el impacto: respuesta, seguidores, comentarios, "me gusta", veces compartida, interacciones.
 
 ## Desarrollo
 ### Primera fase: el decálogo
@@ -162,7 +162,7 @@ Con el decálogo ya elaborado, los grupos crean una campaña de difusión en red
 ### Segunda fase: campaña en redes
 1. Cada grupo plasma el mensaje en imágenes digitales, video o audio, con una reflexión sobre el despilfarro y los puntos del decálogo, con mensajes cortos y fáciles de compartir.
 2. Deciden qué redes usarán y qué formato es más adecuado.
-3. Al terminar la campaña, la evalúan: nivel de respuesta, seguidores, comentarios, «me gusta», veces compartida e interacciones.
+3. Al terminar la campaña, la evalúan: nivel de respuesta, seguidores, comentarios, "me gusta", veces compartida e interacciones.
 
 ## Cierre
 - ¿Qué impacto tuvo nuestra campaña? ¿Qué mejoraríamos?
@@ -226,6 +226,6 @@ Es importante que, al finalizar la Campaña, hagan una evaluación de la misma y
 me gusta, cuántas personas compartieron las publicaciones, interacciones,  
 etc.
 ---
-**Fuente:** *Haciendo campaña 2: redes sociales*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Haciendo campaña 2: redes sociales*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -71,7 +71,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -139,7 +139,7 @@ translation_notice:
 # Correo contra el Desperdicio
 
 ## Resumen
-Hacé tu propia postal y decorala con un lindo dibujo de distintas comidas y un mensaje sobre la importancia de no desperdiciar. Algunas ideas: «¡A mí me pueden compostar!» o «¡No me conviertas en metano!». Elegí a un amigo para regalársela y preguntale qué piensa del mensaje.
+Hacé tu propia postal y decorala con un lindo dibujo de distintas comidas y un mensaje sobre la importancia de no desperdiciar. Algunas ideas: "¡A mí me pueden compostar!" o "¡No me conviertas en metano!". Elegí a un amigo para regalársela y preguntale qué piensa del mensaje.
 
 ## Desarrollo
 1. Piensen un mensaje corto. Los que todavía no escriben pueden dictárselo a un adulto.

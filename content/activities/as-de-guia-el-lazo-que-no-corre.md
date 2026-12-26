@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -149,7 +149,7 @@ El as de guía es un nudo que forma un lazo fijo en la punta de una soga: el laz
 1. Agarrá la punta de la soga con la mano derecha.
 2. Pasá la soga hacia vos por encima de la palma de la mano izquierda, midiendo cuánta soga necesitás para el tamaño de lazo que querés.
 3. Soltá la punta.
-4. Con la soga sobre la palma izquierda, girala hacia la punta de los dedos para formar un ojito (un pequeño bucle) en la mano. La parte larga de la soga, la que no se mueve, se llama «firme».
+4. Con la soga sobre la palma izquierda, girala hacia la punta de los dedos para formar un ojito (un pequeño bucle) en la mano. La parte larga de la soga, la que no se mueve, se llama "firme".
 5. Volvé a tomar la punta con la mano derecha.
 6. Pasala de abajo hacia arriba por adentro del ojito.
 7. Rodeá con ella el firme por detrás.

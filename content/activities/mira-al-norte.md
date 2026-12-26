@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -141,7 +141,7 @@ Un juego rápido para aprender los puntos cardinales dentro del salón.
 ## Desarrollo
 1. Los jugadores se forman en filas abiertas, es decir, en filas con bastante espacio entre uno y otro, para que todos puedan girar y saltar sin chocarse.
 2. El que dirige les muestra hacia dónde quedan el Norte, el Sur, el Este y el Oeste del salón. Conviene usar una brújula para que sea real y no inventado.
-3. Después, el que dirige dice en voz alta una dirección: «¡Norte!», «¡Oeste!», etc.
+3. Después, el que dirige dice en voz alta una dirección: "¡Norte!", "¡Oeste!", etc.
 4. Todos, al mismo tiempo, dan un salto y caen mirando hacia esa dirección.
 5. El que se equivoca, o se queda dudando, sale del juego o paga una prenda (una pequeña penitencia divertida que se cumple al final, como cantar o hacer una mímica).
 
@@ -164,7 +164,7 @@ Un juego rápido para aprender los puntos cardinales dentro del salón.
 Players form up in open ranks, leader points out the N., S., E., and W. of the room and then calls out a compass direction. All at once jump to face that way, players in error fall out or are executed as in No. 4.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, «North, South, East or West?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, "North, South, East or West?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -184,7 +184,7 @@ Escribí un poema acróstico sobre la lucha contra el hambre usando palabras cla
 ## Cierre
 - ¿Qué palabra clave elegiste y por qué?
 - ¿Cómo te ayudó la poesía a expresar tus sentimientos sobre el hambre?
-- ¿Qué compromiso adquieres para seguir alzando tu voz?
+- ¿Qué compromiso asumís para seguir alzando tu voz?
 
 ---
 ## Texto original completo de la actividad

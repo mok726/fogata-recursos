@@ -221,7 +221,7 @@ Los humedales son hábitats únicos que se encuentran en la interfase entre los 
 14. ¡Ahora podés repetir los experimentos para verlos en acción nuevamente!
 
 ## Cierre
-- ¿Alguna vez has estado en un humedal? ¿Qué te gustó de él?
+- ¿Alguna vez estuviste en un humedal? ¿Qué te gustó de él?
 - ¿Qué otras funciones de los humedales podés mencionar?
 - ¿Por qué es importante preservar estos hábitats?
 

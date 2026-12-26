@@ -4,7 +4,7 @@ title: "El Robot Scout"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-robot-scout/"
-description: "Un lobato hace de robot y solo puede moverse con órdenes exactas: «adelante», «girá a la izquierda», «girá a la derecha». Otro hace de programador y tiene que llevarlo a rescatar un muñeco."
+description: "Un lobato hace de robot y solo puede moverse con órdenes exactas: \"adelante\", \"girá a la izquierda\", \"girá a la derecha\". Otro hace de programador y tiene que llevarlo a rescatar un muñeco."
 summary: "Programar a un compañero robot para que llegue a un lugar."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -28,7 +28,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Una cuadrícula en el piso (baldosas o tiza), de 5 × 5"
-  - "Un muñeco o un pañuelo para «rescatar»"
+  - "Un muñeco o un pañuelo para \"rescatar\""
   - "Tarjetas con flechas: adelante, girar a la izquierda, girar a la derecha"
 tools: []
 responsible:
@@ -63,7 +63,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Rescue Mission»"
+  - title: "CS Unplugged, \"Rescue Mission\""
     url: "https://www.csunplugged.org/en/topics/kidbots/rescue-mission/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -138,22 +138,22 @@ rama_rovers:
 # El Robot Scout
 
 ## Resumen
-Un robot no entiende «andá para allá»: solo entiende órdenes exactas. En la cuadrícula del piso, un lobato es el robot y solo sabe tres cosas: avanzar un casillero, girar a la izquierda y girar a la derecha (sin moverse del lugar). Otro es el programador y tiene que guiarlo hasta el muñeco que hay que rescatar. Un tercero es el probador: mira y avisa cuando algo sale mal. Cuando el robot hace algo que no queríamos, ¡encontramos un error en el programa!
+Un robot no entiende "andá para allá": solo entiende órdenes exactas. En la cuadrícula del piso, un lobato es el robot y solo sabe tres cosas: avanzar un casillero, girar a la izquierda y girar a la derecha (sin moverse del lugar). Otro es el programador y tiene que guiarlo hasta el muñeco que hay que rescatar. Un tercero es el probador: mira y avisa cuando algo sale mal. Cuando el robot hace algo que no queríamos, ¡encontramos un error en el programa!
 
 ## Desarrollo
 1. Marquen la cuadrícula. Pongan el muñeco en un casillero y al robot en otro.
 2. Repartan los papeles: robot, programador y probador.
-3. El programador da las órdenes de a una: «Adelante», «Girá a la izquierda», «Girá a la derecha».
+3. El programador da las órdenes de a una: "Adelante", "Girá a la izquierda", "Girá a la derecha".
 4. El robot hace exactamente lo que le dicen, nada más. Si la orden lo saca de la cuadrícula, se queda quieto.
-5. Si el robot no llega al muñeco, el probador avisa «¡Error!» y entre los tres buscan qué orden estuvo mal.
+5. Si el robot no llega al muñeco, el probador avisa "¡Error!" y entre los tres buscan qué orden estuvo mal.
 6. Cuando el robot rescata al muñeco, se cambian los papeles.
 7. Más difícil: el programador escribe todas las órdenes con tarjetas antes de empezar, y después el robot las sigue de una.
 
 ### Variante: Obstáculos
-Pongan casilleros prohibidos (un «pantano») que el robot no puede pisar.
+Pongan casilleros prohibidos (un "pantano") que el robot no puede pisar.
 
 ## Cierre
-- ¿Por qué el robot no entiende «andá para allá»?
+- ¿Por qué el robot no entiende "andá para allá"?
 - ¿Qué hicieron cuando el programa tenía un error?
 
 ## Notas para el educador
@@ -161,4 +161,4 @@ Pongan casilleros prohibidos (un «pantano») que el robot no puede pisar.
 - Los errores son parte del juego. Las computadoras también fallan cuando el programa está mal, y los programadores pasan mucho tiempo buscándolos.
 
 ---
-**Fuente:** adaptada de la lección «Rescue Mission» de [CS Unplugged](https://www.csunplugged.org/en/topics/kidbots/rescue-mission/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Rescue Mission" de [CS Unplugged](https://www.csunplugged.org/en/topics/kidbots/rescue-mission/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

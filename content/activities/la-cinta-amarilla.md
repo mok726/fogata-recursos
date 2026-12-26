@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -147,14 +147,14 @@ Durante cualquier actividad habitual, algunos protagonistas llevan una cinta ama
 
 ## Preparación
 - Elegí la actividad: un campamento, una salida, un día entero o una reunión.
-- Elegí quiénes llevan la cinta y acordá con todo el equipo de dirigentes las «condiciones especiales». Por ejemplo: comen apartados, hacen las tareas menos queridas, se levantan primero.
+- Elegí quiénes llevan la cinta y acordá con todo el equipo de dirigentes las "condiciones especiales". Por ejemplo: comen apartados, hacen las tareas menos queridas, se levantan primero.
 
 ## Desarrollo
 1. Pone la cinta a los elegidos sin explicar para qué. Se puede decir que es para una actividad de más tarde, que es cierto.
 2. Durante la actividad se aplican las condiciones especiales.
 3. Al terminar, todos se sientan a evaluar. Pregunten cómo se sintieron unos y otros, y lleven la charla a la discriminación por color de piel, cultura o nivel económico.
 
-> **Nota de cuidado:** limitá la duración y la dureza de las «condiciones especiales». No elijas para la cinta a chicos que ya sufren exclusión o burlas en el grupo, y no la uses con quien tenga una situación personal delicada. Si alguien la pasa mal, cortá la actividad y explicá. La charla final es obligatoria y tiene que dejar claro que fue una simulación.
+> **Nota de cuidado:** limitá la duración y la dureza de las "condiciones especiales". No elijas para la cinta a chicos que ya sufren exclusión o burlas en el grupo, y no la uses con quien tenga una situación personal delicada. Si alguien la pasa mal, cortá la actividad y explicá. La charla final es obligatoria y tiene que dejar claro que fue una simulación.
 
 ### Variantes
 En lugar de cintas: una marca en la cara, un sombrero de paja o cualquier distintivo.

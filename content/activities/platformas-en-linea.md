@@ -166,7 +166,7 @@ rama_rovers:
 # ¡Plataformas en Línea!
 
 ## Resumen
-Visitá tres plataformas en línea donde los jóvenes comparten información y se apoyan mutuamente en acciones relacionadas con aspectos de la biodiversidad y del medio ambiente. Únete y contribuí con una de ellas.
+Visitá tres plataformas en línea donde los jóvenes comparten información y se apoyan mutuamente en acciones relacionadas con aspectos de la biodiversidad y del medio ambiente. Sumate y contribuí con una de ellas.
 
 ## Preparación
 1. Identificá plataformas en línea para visitar.
@@ -180,7 +180,7 @@ Visitá tres plataformas en línea donde los jóvenes comparten información y s
 ## Desarrollo
 1. Visitá las plataformas en línea.
 2. Explorá cómo los jóvenes comparten información.
-3. Únete a una de ellas.
+3. Sumate a una de ellas.
 4. Contribuí con una acción o comentario.
 
 ## Cierre

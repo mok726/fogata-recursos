@@ -4,14 +4,14 @@ title: "Saber Presentarse: Armar tu CV (Parte 1)"
 duration: "2 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/saber-presentarse-armar-tu-cv-parte-1/"
-description: "Con una cadena de memoria de lo que hay que llevar a una «cacería de trabajo», el grupo llega al CV; de a dos buscan datos en un CV de ejemplo como en una búsqueda del tesoro, definen sus secciones, dibujan la línea de tiempo de su vida para descubrir experiencias que suman y arrancan el borrador de su propio CV."
+description: "Con una cadena de memoria de lo que hay que llevar a una \"cacería de trabajo\", el grupo llega al CV; de a dos buscan datos en un CV de ejemplo como en una búsqueda del tesoro, definen sus secciones, dibujan la línea de tiempo de su vida para descubrir experiencias que suman y arrancan el borrador de su propio CV."
 summary: "Conocer para qué sirve un CV y qué lleva, y empezar el propio a partir de la línea de tiempo de la vida."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 10 — Saber Presentarse: Elaboración de un Currículo/CV, Parte 1»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 10 — Saber Presentarse: Elaboración de un Currículo/CV, Parte 1\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -142,7 +142,7 @@ image_prompt: "Teenagers at tables in a community hall each drawing a long horiz
 # Saber Presentarse: Armar tu CV (Parte 1)
 
 ## Resumen
-Un CV es el registro escrito de tu educación, tus destrezas y tus experiencias, y una forma de presentarte ante un empleador antes de conocerlo. El grupo llega al tema con un juego de memoria, busca datos en un CV de ejemplo como en una búsqueda del tesoro, arma la lista de secciones de un CV, dibuja la línea de tiempo de su vida para descubrir experiencias que suman (también las que no parecen «de trabajo») y empieza el borrador de su propio CV.
+Un CV es el registro escrito de tu educación, tus destrezas y tus experiencias, y una forma de presentarte ante un empleador antes de conocerlo. El grupo llega al tema con un juego de memoria, busca datos en un CV de ejemplo como en una búsqueda del tesoro, arma la lista de secciones de un CV, dibuja la línea de tiempo de su vida para descubrir experiencias que suman (también las que no parecen "de trabajo") y empieza el borrador de su propio CV.
 
 ## Objetivos
 - En grupos chicos, identificar tres relaciones entre el CV y la empleabilidad.
@@ -156,27 +156,27 @@ Un CV es el registro escrito de tu educación, tus destrezas y tus experiencias,
 4. Dibujá en un afiche la línea de tiempo de tu vida (o la de otro educador): desde el año en que naciste hasta hoy, con los hitos de estudio y trabajo con sus fechas, y también los menos obvios: deportes, viajes, cosas que aprendiste (tipear, usar una computadora), el scoutismo o un voluntariado.
 
 ## Desarrollo
-**Motivación: «Me voy de búsqueda de trabajo y llevo…» (15 minutos)**
-1. «Imaginen que se van de viaje. ¿Adónde?». Escuchá algunas ideas y anunciá: «¡Nos vamos de cacería… de trabajo!».
-2. Cada uno dice algo que hace falta llevar a una búsqueda de trabajo; el siguiente repite todo lo anterior y agrega una cosa. Ejemplo: «Me voy de búsqueda de trabajo y llevo ropa adecuada y una gran sonrisa». Sigan hasta que todos pasen.
-3. Seguramente alguien dice «el CV» (por la historia de Lucy y Emma); si nadie lo dice, agregalo vos al final. Remarcá que todo lo que nombraron es importante y que una de las cosas que le sirvieron a Lucy fue mandar su CV. Señalá el tablón del CV en el puente.
+**Motivación: "Me voy de búsqueda de trabajo y llevo…" (15 minutos)**
+1. "Imaginen que se van de viaje. ¿Adónde?". Escuchá algunas ideas y anunciá: "¡Nos vamos de cacería… de trabajo!".
+2. Cada uno dice algo que hace falta llevar a una búsqueda de trabajo; el siguiente repite todo lo anterior y agrega una cosa. Ejemplo: "Me voy de búsqueda de trabajo y llevo ropa adecuada y una gran sonrisa". Sigan hasta que todos pasen.
+3. Seguramente alguien dice "el CV" (por la historia de Lucy y Emma); si nadie lo dice, agregalo vos al final. Remarcá que todo lo que nombraron es importante y que una de las cosas que le sirvieron a Lucy fue mandar su CV. Señalá el tablón del CV en el puente.
 
 **Información: ¿qué es un CV? (45 minutos)**
-1. «Levanten la mano los que ya tienen un CV». Que cuenten brevemente qué tiene. Si nadie tiene, no hay problema: hoy empiezan.
+1. "Levanten la mano los que ya tienen un CV". Que cuenten brevemente qué tiene. Si nadie tiene, no hay problema: hoy empiezan.
 2. Que propongan una definición. Concluí: es un registro escrito de tu educación, tus destrezas y tus experiencias; es una herramienta importante para buscar trabajo, muchas veces la piden los empleadores para postularse y es una forma de presentarte antes de conocerlos.
 3. **Búsqueda del tesoro (20 minutos):** de a dos, con el CV de ejemplo, responden las preguntas del afiche. Recorré y avisá cuando falte poco.
-4. En plenario: «¿Encontraron todas las respuestas? ¿Cuáles no? ¿Por qué? ¿Les parece importante incluir toda esa información? ¿Cuál es la información más importante de un CV?».
+4. En plenario: "¿Encontraron todas las respuestas? ¿Cuáles no? ¿Por qué? ¿Les parece importante incluir toda esa información? ¿Cuál es la información más importante de un CV?".
 5. Hagan en un afiche la lista de las secciones más importantes: nombre y datos de contacto, educación, experiencia, premios o reconocimientos y destrezas especiales, más lo que se espere en tu país. Explicá que hay información que no corresponde o no viene al caso (por ejemplo, cuánto ganabas, tu estado civil o tu cantante favorito).
 
 **Práctica: la línea de tiempo de mi vida (35 minutos)**
 1. Recordá que en las sesiones anteriores fueron armando una evaluación de sus destrezas: la autoevaluación, el inventario de destrezas, lo que les dijeron familiares y amigos. Todo eso los prepara para un buen CV.
-2. Mostrá tu línea de tiempo y recorrela con preguntas: «¿Qué representan estos números? Sí, el año en que nací y hoy. ¿Y este punto? Fue en tal año: ¿cuántos años tenía? Sí, unos 12: fue cuando mi equipo ganó su primer torneo. ¿Y este, más reciente? Fue cuando empecé a…». Destacá los hitos, la experiencia de trabajo y de voluntariado, los estudios y los viajes, **y también lo que no parece de trabajo pero deja destrezas que suman al CV**: a muchos jóvenes les cuesta llenar un CV y necesitan mirar más allá de las ideas tradicionales de trabajo y estudio.
+2. Mostrá tu línea de tiempo y recorrela con preguntas: "¿Qué representan estos números? Sí, el año en que nací y hoy. ¿Y este punto? Fue en tal año: ¿cuántos años tenía? Sí, unos 12: fue cuando mi equipo ganó su primer torneo. ¿Y este, más reciente? Fue cuando empecé a…". Destacá los hitos, la experiencia de trabajo y de voluntariado, los estudios y los viajes, **y también lo que no parece de trabajo pero deja destrezas que suman al CV**: a muchos jóvenes les cuesta llenar un CV y necesitan mirar más allá de las ideas tradicionales de trabajo y estudio.
 3. Cada uno dibuja su propia línea de tiempo en el Plan de acción (10 minutos). Avisá cuando falte un minuto.
 4. En grupos de cuatro, se muestran las líneas de tiempo (10 minutos).
-5. En plenario: «¿Qué les llamó la atención? ¿Qué es lo más importante para destacar? ¿Qué ideas para su línea de tiempo sacaron de las de sus compañeros? ¿Qué talentos y destrezas cuesta mostrar en una línea de tiempo? (anótenlo para lo que sigue) ¿Cómo les facilita esto escribir el CV?».
+5. En plenario: "¿Qué les llamó la atención? ¿Qué es lo más importante para destacar? ¿Qué ideas para su línea de tiempo sacaron de las de sus compañeros? ¿Qué talentos y destrezas cuesta mostrar en una línea de tiempo? (anótenlo para lo que sigue) ¿Cómo les facilita esto escribir el CV?".
 
 **Aplicación: el borrador del CV (20 minutos)**
-1. Repartí la plantilla. Durante 15 minutos empiezan su CV en el Plan de acción o en la plantilla, usando también el CV de ejemplo. Que pasen los hitos de la línea de tiempo y sumen las destrezas, intereses, experiencias y estudios de las actividades anteriores, y las fortalezas que les señalaron familiares y amigos. «No tiene que quedar perfecto: es el primer intento y lo vamos a mejorar la próxima vez».
+1. Repartí la plantilla. Durante 15 minutos empiezan su CV en el Plan de acción o en la plantilla, usando también el CV de ejemplo. Que pasen los hitos de la línea de tiempo y sumen las destrezas, intereses, experiencias y estudios de las actividades anteriores, y las fortalezas que les señalaron familiares y amigos. "No tiene que quedar perfecto: es el primer intento y lo vamos a mejorar la próxima vez".
 2. Recorré ayudando. Avisá cuando falte un minuto.
 3. Seguro quedaron huecos (el año en que terminaron la escuela, la fecha de algo): que los completen antes de la próxima sesión.
 
@@ -188,9 +188,9 @@ Resumí la sesión, pedí que anoten unas líneas en su Plan de acción, present
 - **CV de ejemplo (del original, adaptado):** *Lucía Chirwa*, dirección, mail y teléfono. *Educación:* secundario completo con distinción (2011); primario completo (2007). *Experiencia:* cadete de oficina en un banco (desde 2012): entrega de documentos importantes a todas las oficinas, fotocopias, fax, programas de computación. Cajera en un supermercado del barrio (2011-2012): atención excelente al público, reposición de góndolas, control de inventario. Pasantía de repositora en otro supermercado (2010): aprendió a usar la caja registradora, atender clientes y reponer. Tutora voluntaria de matemática para chicos más chicos de su escuela (2010-2011). Voluntaria en una comisión de un centro comunitario que arma actividades para generar ingresos para familias que crían a chicos huérfanos (desde 2008). Voluntaria en su parroquia, organizando encuentros y ayudando a quien lo necesita (desde 2011). *Destrezas especiales:* excelente atención al público, muy buena comunicación, muy buena en matemática, maneja caja registradora, fax y fotocopiadora, algo de computación, aprende rápido. *Intereses:* leer, resolver rompecabezas, cantar. *Idiomas:* dos lenguas locales e inglés conversacional. *Referencias:* el dueño del supermercado y el párroco, con sus datos.
 - **Preguntas para la búsqueda del tesoro (armá las tuyas según tu CV de ejemplo):** ¿Cuál es su mail? ¿En qué escuela estudió? ¿Cuánto ganaba en su trabajo anterior? ¿Trabaja actualmente? ¿Cuándo terminó la escuela? ¿Está casada? ¿Habla más de un idioma? ¿Cuáles? ¿Cuál es su cantante favorita? ¿Sabe usar una computadora? ¿Trabajó en otro país? ¿Qué destrezas tiene? (Algunas respuestas no están, y eso sirve para hablar de lo que no va en un CV).
 - **En la Argentina,** como en muchos países, no hace falta poner foto, estado civil, religión ni fecha de nacimiento, y un empleador no puede discriminar por esos datos. Cada vez más se usan CV en línea y por mail: conviene tener uno en papel y uno en archivo.
-- Para trabajar más el CV, ver también «Los Secretos del CV» (/activities/los-secretos-del-cv/), con un CV lleno de errores para corregir.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- Para trabajar más el CV, ver también "Los Secretos del CV" (/activities/los-secretos-del-cv/), con un CV lleno de errores para corregir.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

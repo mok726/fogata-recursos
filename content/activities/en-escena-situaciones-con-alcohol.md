@@ -55,10 +55,10 @@ tags:
 - "seguridad-vial"
 link:
 - url: "https://www.educ.ar/recursos/157307/toma-la-voz"
-  caption: "«Tomá la voz» en educ.ar (ficha del recurso y licencia)"
+  caption: "\"Tomá la voz\" en educ.ar (ficha del recurso y licencia)"
   icon: "link"
 - url: "https://www.educ.ar/recursos/adjuntos/descarga/48385/toma-la-voz?disposition=inline"
-  caption: "«Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo» (PDF, 2021)"
+  caption: "\"Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo\" (PDF, 2021)"
   icon: "pdf"
 files: []
 references:
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA (Ministerio de Educación de la Nación, educ.ar)"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Tomá la voz» (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
+  note: "Actividad tomada de \"Tomá la voz\" (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Ministerio de Educación de la Nación"
@@ -138,10 +138,10 @@ Una previa, una fiesta, un amigo que tomó de más, alguien que quiere manejar d
 
 ## Preparación
 Prepará una tarjeta para cada situación. Están escritas como las contarían ellos, tal como las presenta la fuente:
-- **Situación 1:** «Caímos con las chicas y los chicos a una previa, Sofi tomó bocha desde temprano, yo no quería que se pierda la fiesta así que le preparé un café para que tome y se despierte. Martina decía que era mejor que se diera una ducha fría».
-- **Situación 2:** «Estábamos en una fiesta que organizaban los pibes y las pibas de 5.º. Cami tomó una banda, estaba dada vuelta. Yo obvio que le hago la segunda a mi amiga así que la acompañé a que vomite y volvimos ATR».
-- **Situación 3:** «Lucio se re mamó y estaba en las últimas, tirado en el piso. No sabíamos bien qué hacer... Lara decía que había que llamar a la casa o llevarlo al hospital, ¡pero lo mandábamos al muere mal! Yo pensaba que era mejor bancarla y arreglar entre nosotros».
-- **Situación 4:** «Fuimos a la fiesta en la casa de Julia. Ella llevaba un auto y dijo que no iban a tomar nada para poder volver. Pero la verdad es que sí tomó... yo le dije que estaba re bien, que podía manejar yo, pero ella insistió en que cuando agarra el auto le da adrenalina, que está más atenta, que puede, que se conoce, que sino ella avisa porque no da».
+- **Situación 1:** "Caímos con las chicas y los chicos a una previa, Sofi tomó bocha desde temprano, yo no quería que se pierda la fiesta así que le preparé un café para que tome y se despierte. Martina decía que era mejor que se diera una ducha fría".
+- **Situación 2:** "Estábamos en una fiesta que organizaban los pibes y las pibas de 5.º. Cami tomó una banda, estaba dada vuelta. Yo obvio que le hago la segunda a mi amiga así que la acompañé a que vomite y volvimos ATR".
+- **Situación 3:** "Lucio se re mamó y estaba en las últimas, tirado en el piso. No sabíamos bien qué hacer... Lara decía que había que llamar a la casa o llevarlo al hospital, ¡pero lo mandábamos al muere mal! Yo pensaba que era mejor bancarla y arreglar entre nosotros".
+- **Situación 4:** "Fuimos a la fiesta en la casa de Julia. Ella llevaba un auto y dijo que no iban a tomar nada para poder volver. Pero la verdad es que sí tomó... yo le dije que estaba re bien, que podía manejar yo, pero ella insistió en que cuando agarra el auto le da adrenalina, que está más atenta, que puede, que se conoce, que sino ella avisa porque no da".
 
 ## Desarrollo
 1. Armá cuatro grupos y dale a cada uno una situación.
@@ -172,25 +172,25 @@ Prepará una tarjeta para cada situación. Están escritas como las contarían e
 
 ## Notas para el educador
 - Clave de la actividad: un clima de confianza para que las representaciones sean genuinas. Nada de miradas que juzguen o descalifiquen las opiniones reales.
-- La fuente deja las situaciones con el lenguaje de los adolescentes («tomó bocha», «le hago la segunda», «ATR»): podés adaptarlas a cómo hablan en tu grupo.
+- La fuente deja las situaciones con el lenguaje de los adolescentes ("tomó bocha", "le hago la segunda", "ATR"): podés adaptarlas a cómo hablan en tu grupo.
 - La línea de atención de SEDRONAR en la Argentina es el 141, gratuita, anónima y las 24 horas.
 - Se puede empezar con [¿Qué Prometen las Publicidades de Alcohol?](/activities/que-prometen-las-publicidades-de-alcohol/).
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, «Tomá la voz», 2021, Capítulo 3. Propuestas de enseñanza):**
+**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, "Tomá la voz", 2021, Capítulo 3. Propuestas de enseñanza):**
 
 **Eje 2. ¿Salir a comprar?: consumos problemáticos y vida cotidiana (Nivel Secundario). Actividad 3. En escena**
 
 Les proponemos conformar pequeños grupos de estudiantes y entregar a cada uno diferentes situaciones disparadoras. Luego, les pedimos que representen la escena, y luego piensen alguna posible resolución o desenlace, planteando qué harían en cada caso. En esta propuesta es central generar un clima de confianza para que las representaciones sean genuinas y sinceras y permitan abrir un intercambio a partir de situaciones que pueden ser cotidianas para ellas y ellos.
 
-Situación 1: «Caímos con las chicas y los chicos a una previa, Sofi tomó bocha desde temprano, yo no quería que se pierda la fiesta así que le preparé un café para que tome y se despierte. Martina decía que era mejor que se diera una ducha fría».
+Situación 1: "Caímos con las chicas y los chicos a una previa, Sofi tomó bocha desde temprano, yo no quería que se pierda la fiesta así que le preparé un café para que tome y se despierte. Martina decía que era mejor que se diera una ducha fría".
 
-Situación 2: «Estábamos en una fiesta que organizaban los pibes y las pibas de 5°. Cami tomó una banda, estaba dada vuelta. Yo obvio que le hago la segunda a mi amiga así que la acompañé a que vomite y volvimos ATR».
+Situación 2: "Estábamos en una fiesta que organizaban los pibes y las pibas de 5°. Cami tomó una banda, estaba dada vuelta. Yo obvio que le hago la segunda a mi amiga así que la acompañé a que vomite y volvimos ATR".
 
-Situación 3: «Lucio se re mamó y estaba en las últimas, tirado en el piso. No sabíamos bien qué hacer... Lara decía que había que llamar a la casa o llevarlo al hospital, ¡pero lo mandábamos al muere mal! Yo pensaba que era mejor bancarla y arreglar entre nosotros».
+Situación 3: "Lucio se re mamó y estaba en las últimas, tirado en el piso. No sabíamos bien qué hacer... Lara decía que había que llamar a la casa o llevarlo al hospital, ¡pero lo mandábamos al muere mal! Yo pensaba que era mejor bancarla y arreglar entre nosotros".
 
-Situación 4: «Fuimos a la fiesta en la casa de Julia. Ella llevaba un auto y dijo que no iban a tomar nada para poder volver. Pero la verdad es que sí tomó... yo le dije que estaba re bien, que podía manejar yo, pero ella insistió en que cuando agarra el auto le da adrenalina, que está más atenta, que puede, que se conoce, que sino ella avisa porque no da».
+Situación 4: "Fuimos a la fiesta en la casa de Julia. Ella llevaba un auto y dijo que no iban a tomar nada para poder volver. Pero la verdad es que sí tomó... yo le dije que estaba re bien, que podía manejar yo, pero ella insistió en que cuando agarra el auto le da adrenalina, que está más atenta, que puede, que se conoce, que sino ella avisa porque no da".
 
 En la puesta en común invitamos a intercambiar sobre las situaciones planteadas y las alternativas posibles. Sugerimos algunas preguntas para pensar luego de actuar y ver las representaciones:
 

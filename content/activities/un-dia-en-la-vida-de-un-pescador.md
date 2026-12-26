@@ -180,7 +180,7 @@ Entrevistá a un pescador y escribí una historia sobre un día en su vida.
 ## Cierre
 - ¿Qué aprendiste sobre el trabajo de los pescadores?
 - ¿Cómo ha cambiado la pesca a lo largo de los años?
-- ¿Qué compromiso adquieres para apoyar a los pescadores locales?
+- ¿Qué compromiso asumís para apoyar a los pescadores locales?
 
 ---
 ## Texto original completo de la actividad

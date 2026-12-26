@@ -9,11 +9,11 @@ summary: "Fotos de antes y después, impro y un cadáver exquisito sobre el camb
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Ce qui change autour de moi» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Ce qui change autour de moi\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-scouts.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Comunidad"
 age: "12-16 años"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/969-ce_qui_change_autour_moi"
-    caption: "Ficha original: «Ce qui change autour de moi» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Ce qui change autour de moi\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -132,13 +132,13 @@ Juntá pares de fotos de antes y después. Les Scouts trae en un anexo lugares d
 ## Desarrollo
 
 ### 1. El juego de los 7 cambios (15 min)
-Personas, edificios, tradiciones: vivimos en una sociedad en movimiento constante. En este paso la Tropa analiza qué cambia en el mundo de afuera. Hagan una posta por equipos (patrullas u otros): repartí una o varias fotos «de antes» a cada scout. A la señal, cada uno corre a dejar su foto junto a la foto actual que le corresponde, en la otra punta. Cuando creen que tienen todos los pares, un dirigente los valida; después miran con atención cada par y tratan de encontrar siete cambios.
+Personas, edificios, tradiciones: vivimos en una sociedad en movimiento constante. En este paso la Tropa analiza qué cambia en el mundo de afuera. Hagan una posta por equipos (patrullas u otros): repartí una o varias fotos "de antes" a cada scout. A la señal, cada uno corre a dejar su foto junto a la foto actual que le corresponde, en la otra punta. Cuando creen que tienen todos los pares, un dirigente los valida; después miran con atención cada par y tratan de encontrar siete cambios.
 
 ### 2. ¿Y vos? ¿Cambiaste mucho? (20 min)
 Cada uno descubre los cambios, chicos y grandes, que vivió. Cada scout se pega una hoja en la espalda. Todos circulan libremente y escriben en la espalda de los demás un gran cambio positivo que esa persona vivió desde que se conocen. Podés participar vos también, pero sobre todo prestá atención a los que llegaron hace poco y a quienes los demás quizás conocen menos. Cuando sientas que la actividad da vueltas, cortala. Cada uno lee tranquilo lo que le escribieron; si quiere, elige algo que lo sorprendió y lo lee en voz alta.
 
 ### 3. Improvisemos juntos (30 min)
-**Improvisemos juntos (30 min).** Se representan situaciones de cambio imaginarias. Cada uno tiene que defender una postura, a favor o en contra del cambio, aunque no sea lo que piensa, con la mayor cantidad de argumentos posible. Les Scouts trae tarjetas de improvisación en un anexo; pueden adaptarlas o inventar otras con lo que vive el grupo (por ejemplo: «la Tropa decide cambiar el lugar de campamento de siempre», «la escuela pasa a usar solo tablets», «en casa deciden mudarse a otra ciudad»). Cada uno participa en al menos una situación; si puede hacerlo dos veces, una a favor y otra en contra, mejor. Cada impro dura como máximo 5 minutos. Una regla importante de la improvisación: no se puede decir un «no» seco, porque corta a los demás; si estás en contra, proponé otra idea sobre la que el resto pueda seguir.
+**Improvisemos juntos (30 min).** Se representan situaciones de cambio imaginarias. Cada uno tiene que defender una postura, a favor o en contra del cambio, aunque no sea lo que piensa, con la mayor cantidad de argumentos posible. Les Scouts trae tarjetas de improvisación en un anexo; pueden adaptarlas o inventar otras con lo que vive el grupo (por ejemplo: "la Tropa decide cambiar el lugar de campamento de siempre", "la escuela pasa a usar solo tablets", "en casa deciden mudarse a otra ciudad"). Cada uno participa en al menos una situación; si puede hacerlo dos veces, una a favor y otra en contra, mejor. Cada impro dura como máximo 5 minutos. Una regla importante de la improvisación: no se puede decir un "no" seco, porque corta a los demás; si estás en contra, proponé otra idea sobre la que el resto pueda seguir.
 
 Cuando todos actuaron, preguntá qué les pareció:
 - ¿Estuvo bueno? ¿Por qué?
@@ -166,9 +166,9 @@ Cada grupo despliega las hojas de a una, lee las respuestas y las charla.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Ce qui change autour de moi»
+### Éclaireurs: "Ce qui change autour de moi"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/969-ce_qui_change_autour_moi>
 
@@ -210,15 +210,15 @@ En annexe 2, tu trouveras des fiches d’improvisation sur le changement. Ces ca
 
 Les improvisations ne doivent pas durer plus de 5 minutes.
 
-Une règle importante en improvisation : on ne peut pas dire un « non » strict sinon on coupe les autres ; il faut, si on est contre, donner une nouvelle idée sur laquelle les autres pourront rebondir.
+Une règle importante en improvisation : on ne peut pas dire un "non" strict sinon on coupe les autres ; il faut, si on est contre, donner une nouvelle idée sur laquelle les autres pourront rebondir.
 
 Une fois que tous les éclaireurs ont tenu un rôle, demande-leur ce qu’ils en ont pensé. Tu peux leur poser des questions comme :
 
-- « Est-ce que c’était chouette ? Pourquoi ? »
-- « Est-ce que c’était facile de prendre la place de quelqu’un ? Explique ta réponse. »
-- « Comment t'es-tu senti lorsque tu as dû défendre un avis qui n’est pas le tien ? »
-- « Est-ce que les idées de changement t’intéressent ? »
-- ... »
+- "Est-ce que c’était chouette ? Pourquoi ?"
+- "Est-ce que c’était facile de prendre la place de quelqu’un ? Explique ta réponse."
+- "Comment t'es-tu senti lorsque tu as dû défendre un avis qui n’est pas le tien ?"
+- "Est-ce que les idées de changement t’intéressent ?"
+- ..."
 
 Les éclaireurs lèvent la main pour donner leur avis si tu poses plutôt des questions fermées :
 
@@ -230,10 +230,10 @@ Les éclaireurs lèvent la main pour donner leur avis si tu poses plutôt des qu
 
 Organise avec ta section un moment de réflexion sur les activités qu’ils viennent de vivre. Répartis les scouts en groupe de 4 éclaireurs. Chaque groupe reçoit 4 feuilles, chacune comprenant en entête une question :
 
-- « T’es-tu amusé-e pendant le jeu d’impro ? Oui-non ? Pourquoi ? »
-- « Comment te sens-tu dans des discussions comme celles qu’on vient de vivre, où l’on discute de changement ? »
-- « Quelles sont les attitudes qui t’ont surprises, chez toi comme chez les autres ? »
-- « Si tu devais remettre en question une des traditions de la troupe, quelle serait-elle ? »
+- "T’es-tu amusé-e pendant le jeu d’impro ? Oui-non ? Pourquoi ?"
+- "Comment te sens-tu dans des discussions comme celles qu’on vient de vivre, où l’on discute de changement ?"
+- "Quelles sont les attitudes qui t’ont surprises, chez toi comme chez les autres ?"
+- "Si tu devais remettre en question une des traditions de la troupe, quelle serait-elle ?"
 
 Chaque éclaireur prend une feuille et répond à la question. Ensuite, il plie la feuille de façon à ce que sa réponse soit cachée, mais en laissant la question visible, et la passe à son voisin. Procède de la même manière jusqu’à ce que chacun ait pu écrire sur les 4 feuilles.
 

@@ -155,10 +155,10 @@ Un lanzador tira, uno por uno y bastante rápido, seis aros de soga a otro jugad
 ## Desarrollo
 Un juego para tener buen ojo y ser ágil de pies: un jugador tira aros y otro tiene que embocarlos en su bastón. También es un buen número para una exhibición scout.
 
-Un «aro de soga» es un aro chico hecho con un trozo de soga cuyas puntas se unen. Para este juego tienen que medir unos 10 o 12 cm de diámetro.
+Un "aro de soga" es un aro chico hecho con un trozo de soga cuyas puntas se unen. Para este juego tienen que medir unos 10 o 12 cm de diámetro.
 
-1. Un scout hace de «lanzador» y tiene media docena de aros de soga.
-2. Otro scout hace de «atrapador» y sostiene su bastón con las dos manos delante del cuerpo, listo para recibir. Esa posición se llama «en guardia».
+1. Un scout hace de "lanzador" y tiene media docena de aros de soga.
+2. Otro scout hace de "atrapador" y sostiene su bastón con las dos manos delante del cuerpo, listo para recibir. Esa posición se llama "en guardia".
 3. El lanzador le tira los aros de a uno, bastante rápido, y el atrapador trata de embocar cada uno en el bastón.
 4. Entre aro y aro, el lanzador le da apenas el tiempo justo para volver a la posición de en guardia, haya atrapado o no el anterior.
 5. El lanzador no tira siempre desde el mismo lugar: se mueve y combina tiros cortos, altos y largos, para que sea más emocionante. Eso sí, nunca se acerca a menos de 3 metros del atrapador.
@@ -179,10 +179,10 @@ An effective item for a Scout display is Ring Catching. It is also an excellent 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 17: «Ring Catching». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 17: "Ring Catching". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

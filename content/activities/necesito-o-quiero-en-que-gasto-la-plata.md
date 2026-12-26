@@ -11,7 +11,7 @@ summary: "Distinguir lo que necesito de lo que quiero y ordenar mis gastos por p
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #5: Spending: What Do I Need? What Do I Want?»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #5: Spending: What Do I Need? What Do I Want?\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,7 +32,7 @@ momento: "día o noche"
 materials:
   - "Una caja o sobre con un papelito doblado por participante, cada uno con un monto entre $20 y $100"
   - "Afiches y marcadores"
-  - "Copias del caso «Los gastos de Manu»"
+  - "Copias del caso \"Los gastos de Manu\""
   - "Hojas y lapiceras"
 tools: []
 responsible:
@@ -148,20 +148,20 @@ La sesión ayuda a distinguir entre necesidades y deseos y a ordenar los gastos 
 
 ## Preparación
 - Prepará una caja o un sobre con papelitos doblados, uno por participante, cada uno con un monto distinto entre $20 y $100.
-- Prepará el afiche **«Lista de gastos»** (tabla de abajo).
-- Guardá los ejemplos de gastos que salgan en esta reunión: sirven para «El Presupuesto Personal».
+- Prepará el afiche **"Lista de gastos"** (tabla de abajo).
+- Guardá los ejemplos de gastos que salgan en esta reunión: sirven para "El Presupuesto Personal".
 
 ## Desarrollo
 **Motivación: elegir en qué gastar (20 minutos)**
-1. Decí: «La pregunta de esta reunión es: ¿en qué gastamos la plata?».
-2. Pedí que cada uno escriba: «Imagínense que acaban de recibir $200. ¿En qué los gastarían? Anoten cada cosa y cuánto gastarían en cada una».
+1. Decí: "La pregunta de esta reunión es: ¿en qué gastamos la plata?".
+2. Pedí que cada uno escriba: "Imagínense que acaban de recibir $200. ¿En qué los gastarían? Anoten cada cosa y cuánto gastarían en cada una".
 3. Después de unos minutos, algunos voluntarios comparten.
 4. Pasá con la caja por el lugar: cada uno saca un papelito sin abrirlo. Cuando todos tienen uno, que lo abran.
-5. «Ahora imagínense que en vez de los $200 tienen en realidad lo que dice el papelito. Vuelvan a la lista y saquen lo que no pueden pagar con la plata que tienen. Hagan una lista nueva de lo que van a comprar o hacer».
+5. "Ahora imagínense que en vez de los $200 tienen en realidad lo que dice el papelito. Vuelvan a la lista y saquen lo que no pueden pagar con la plata que tienen. Hagan una lista nueva de lo que van a comprar o hacer".
    - *Nota:* la idea es ponerlos en la situación de tener que elegir en qué gastar. Ajustá los montos a la moneda y los precios del lugar.
-6. Recorré el lugar preguntando: «¿Qué sacaste y por qué?».
+6. Recorré el lugar preguntando: "¿Qué sacaste y por qué?".
 7. Pedí que compartan qué se puede aprender del ejercicio.
-8. Resumí: «En general, casi todos tenemos una cantidad limitada de plata para gastar y tenemos que elegir cómo usarla. ¿Cómo elegimos? Hay muchas maneras, pero es importante conocer nuestras **necesidades** y nuestros **deseos**».
+8. Resumí: "En general, casi todos tenemos una cantidad limitada de plata para gastar y tenemos que elegir cómo usarla. ¿Cómo elegimos? Hay muchas maneras, pero es importante conocer nuestras **necesidades** y nuestros **deseos**".
 
 **Información (20 minutos)**
 
@@ -169,18 +169,18 @@ La sesión ayuda a distinguir entre necesidades y deseos y a ordenar los gastos 
 1. Algunos cuentan qué eligieron la primera vez, cuando pensaban que tenían $200 (primera lista), y qué dejaron y sacaron en la segunda, cuando supieron lo que tenían de verdad.
 2. Anotá lo que digan en una tabla de dos columnas: **Primera lista | Segunda lista**.
 3. Unos voluntarios explican la diferencia entre las dos columnas.
-4. Resumí: «Parece que la primera lista mezcla cosas necesarias y cosas que no lo son. La segunda tiene sobre todo cosas necesarias.
+4. Resumí: "Parece que la primera lista mezcla cosas necesarias y cosas que no lo son. La segunda tiene sobre todo cosas necesarias.
    - **Las necesidades** son lo que tenés que tener o pagar para vivir, como la comida, los remedios cuando estás enfermo, un techo, etc. También son responsabilidades que tenés que cumplir, como cuidar a alguien que depende de vos, poner tu parte en un grupo de ahorro o pagar una deuda.
    - **Los deseos** son cosas que satisfacen lo que querés, como música, películas o gustos como un helado, pero sin las que podés vivir.
-   - Hay cosas que pueden ser necesidad y deseo a la vez. Por ejemplo: **comida**, el agua (necesidad) y el helado o la gaseosa (deseos); **ropa**, un buzo cuando hace frío (necesidad) y una campera de cuero de marca (deseo)».
+   - Hay cosas que pueden ser necesidad y deseo a la vez. Por ejemplo: **comida**, el agua (necesidad) y el helado o la gaseosa (deseos); **ropa**, un buzo cuando hace frío (necesidad) y una campera de cuero de marca (deseo)".
 
 *B. Poner prioridades a los gastos*
-1. Mostrá el afiche: «No tenemos plata para cubrir todas nuestras necesidades y deseos, así que tenemos que elegir. Vamos a aprender una manera simple: hacer una **lista de gastos**. Puede ser para una semana, un mes o un año. Son cinco pasos:
+1. Mostrá el afiche: "No tenemos plata para cubrir todas nuestras necesidades y deseos, así que tenemos que elegir. Vamos a aprender una manera simple: hacer una **lista de gastos**. Puede ser para una semana, un mes o un año. Son cinco pasos:
    1) Escribí lo que tenés que tener o pagar todos los meses bajo el título **"Necesidades: tengo que…"**.
    2) Escribí lo que querés bajo **"Deseos, pero puedo vivir sin…"**.
    3) Poné un número de importancia a cada cosa, del 1 (lo más importante) al 5 (lo menos). Para eso preguntate: **"¿Qué pasa si no lo pago o no lo compro ahora?"**.
    4) Anotá cuánto cuesta cada gasto.
-   5) Después de cada cosa, volvé a preguntarte: "¿Qué pasa si no lo pago o no lo compro ahora?". Esa pregunta te ayuda a ver las consecuencias de tu decisión».
+   5) Después de cada cosa, volvé a preguntarte: "¿Qué pasa si no lo pago o no lo compro ahora?". Esa pregunta te ayuda a ver las consecuencias de tu decisión".
 
 | Gastos | Prioridad | Monto | ¿Qué pasa si no lo pago o no lo compro ahora? |
 |---|---|---|---|
@@ -192,21 +192,21 @@ La sesión ayuda a distinguir entre necesidades y deseos y a ordenar los gastos 
 | *Total de deseos* | | (acá) | |
 | **Total de gastos** | | (acá) | |
 
-2. «Ordenar los gastos así también se llama **poner prioridades**. Por ejemplo, pagar la comida es más importante que comprar una entrada para un recital. Más adelante, estas prioridades te van a ayudar a decidir en qué usar tu ingreso».
-   - *Nota:* puede que alguien pregunte: «¿Y qué pasa si no te alcanza el ingreso para las necesidades?». Respuesta: hay varias opciones; podés ver si comprás menos cantidad, o pedir plata prestada, y entonces devolverla pasa a ser una necesidad. Pero eso lo vamos a ver con más detalle más adelante. Recordá que la lista también se puede hacer por semana.
+2. "Ordenar los gastos así también se llama **poner prioridades**. Por ejemplo, pagar la comida es más importante que comprar una entrada para un recital. Más adelante, estas prioridades te van a ayudar a decidir en qué usar tu ingreso".
+   - *Nota:* puede que alguien pregunte: "¿Y qué pasa si no te alcanza el ingreso para las necesidades?". Respuesta: hay varias opciones; podés ver si comprás menos cantidad, o pedir plata prestada, y entonces devolverla pasa a ser una necesidad. Pero eso lo vamos a ver con más detalle más adelante. Recordá que la lista también se puede hacer por semana.
 
 **Práctica: necesidades, deseos y prioridades (25 minutos)**
-1. De a dos: uno es Manu y el otro es su amigo. «Manu es un buen amigo tuyo que te pide consejo para ordenar sus gastos del mes que viene. Cada pareja completa junta la "lista de gastos"». (Si les cuesta leer, leé vos el caso).
+1. De a dos: uno es Manu y el otro es su amigo. "Manu es un buen amigo tuyo que te pide consejo para ordenar sus gastos del mes que viene. Cada pareja completa junta la 'lista de gastos'". (Si les cuesta leer, leé vos el caso).
 2. Las parejas muestran cómo completaron la tabla.
    - *Nota:* puede haber diferencias en las prioridades, y eso es parte del aprendizaje: poner prioridades es decidir, y cada uno decide distinto. Lo más importante es ser consciente de las consecuencias de cada decisión.
-3. Cerrá: «Saber qué es necesidad y qué es deseo es algo personal que pide charlar y elegir. En una familia va a haber discusiones sobre qué es lo realmente importante. Hay que pesar lo bueno y lo malo de cada gasto, y para eso preguntarse siempre: "¿Qué pasa si no lo pago o no lo compro ahora?"».
+3. Cerrá: "Saber qué es necesidad y qué es deseo es algo personal que pide charlar y elegir. En una familia va a haber discusiones sobre qué es lo realmente importante. Hay que pesar lo bueno y lo malo de cada gasto, y para eso preguntarse siempre: '¿Qué pasa si no lo pago o no lo compro ahora?'".
 
 **Aplicación: mis necesidades y deseos del mes que viene (20 minutos)**
-1. Cada uno completa la «Lista de gastos» con sus gastos del mes que viene.
+1. Cada uno completa la "Lista de gastos" con sus gastos del mes que viene.
 2. Preguntá si pudieron. Recordales que pueden hacer lo mismo en casa con su familia, o con sus amigos en el grupo.
 
 ## Cierre
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
 - La lista de Manu y la lista propia muestran si se alcanzaron los objetivos.
 
 ## Notas para el educador

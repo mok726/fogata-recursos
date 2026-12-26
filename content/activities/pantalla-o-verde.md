@@ -4,7 +4,7 @@ title: "Pantalla o Verde"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pantalla-o-verde/"
-description: "Mancha en la que los atrapados quedan «pegados a la pantalla» hasta que alguien los libera con una actividad al aire libre, y un árbol para llevar la cuenta del tiempo verde de la semana."
+description: "Mancha en la que los atrapados quedan \"pegados a la pantalla\" hasta que alguien los libera con una actividad al aire libre, y un árbol para llevar la cuenta del tiempo verde de la semana."
 summary: "Equilibrar el tiempo de pantalla con tiempo al aire libre."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -68,7 +68,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Screen time, green time» (The Scout Association)"
+  - title: "Idea de base: \"Screen time, green time\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/screen-time-green-time/"
 
 # ========== LICENCIA ==========
@@ -136,7 +136,7 @@ rama_rovers: []
 # Pantalla o Verde
 
 ## Resumen
-Primero, una charla sobre lo que hacemos con pantallas y lo que hacemos al aire libre. Después, una mancha: quien es atrapado queda «pegado a la pantalla» (quieto, mirando un celular imaginario) hasta que un compañero lo libera proponiéndole una actividad al aire libre. Para la semana, cada uno lleva la cuenta de su «tiempo verde» en un árbol.
+Primero, una charla sobre lo que hacemos con pantallas y lo que hacemos al aire libre. Después, una mancha: quien es atrapado queda "pegado a la pantalla" (quieto, mirando un celular imaginario) hasta que un compañero lo libera proponiéndole una actividad al aire libre. Para la semana, cada uno lleva la cuenta de su "tiempo verde" en un árbol.
 
 ## Objetivos
 - Darse cuenta de cuánto tiempo pasamos frente a las pantallas.
@@ -148,8 +148,8 @@ Imprimí o dibujá un árbol con muchas hojas vacías para cada uno.
 
 ## Desarrollo
 1. **Pantalla y verde.** En ronda, cada uno nombra algo que hace con pantallas (tele, juegos, videos, celular) y algo que hace al aire libre o moviéndose (fútbol, bici, plaza, jugar en el patio).
-2. **¿Por qué hace falta equilibrio?** Charlen qué nos pasa si pasamos mucho tiempo con pantallas (cansancio, dolor de ojos, nos movemos poco) y qué ganamos con el «tiempo verde».
-3. **La mancha.** Dos personas persiguen. El que es tocado queda **pegado a la pantalla**: quieto, con las manos como si sostuviera un celular. Para liberarlo, un compañero se para enfrente, le propone una actividad al aire libre («¡vamos a trepar un árbol!») y ambos la imitan cinco segundos. Después el liberado vuelve a correr.
+2. **¿Por qué hace falta equilibrio?** Charlen qué nos pasa si pasamos mucho tiempo con pantallas (cansancio, dolor de ojos, nos movemos poco) y qué ganamos con el "tiempo verde".
+3. **La mancha.** Dos personas persiguen. El que es tocado queda **pegado a la pantalla**: quieto, con las manos como si sostuviera un celular. Para liberarlo, un compañero se para enfrente, le propone una actividad al aire libre ("¡vamos a trepar un árbol!") y ambos la imitan cinco segundos. Después el liberado vuelve a correr.
 4. Cada tanto, cambian los que persiguen.
 5. **El árbol.** Cada uno recibe su árbol. Durante la semana, pinta una hoja por cada media hora de tiempo verde. En la próxima reunión comparan.
 
@@ -164,4 +164,4 @@ Imprimí o dibujá un árbol con muchas hojas vacías para cada uno.
 
 ## Notas para el educador
 - La idea no es demonizar las pantallas, sino buscar equilibrio. No compares ni retes a nadie por su tiempo de pantalla.
-- Ficha hermana: «Unas Cuantas Horas» (Salud y TIC), que mide el tiempo de pantalla con pasos en el piso.
+- Ficha hermana: "Unas Cuantas Horas" (Salud y TIC), que mide el tiempo de pantalla con pasos en el piso.

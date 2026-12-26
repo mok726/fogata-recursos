@@ -150,14 +150,14 @@ rama_rovers:
 Dos bandos, cada uno con su campamento marcado por un banderín en el centro (unos 20 m de radio). Cada jugador tiene un palito y lleva su "vida" (un pañuelo) en el cinturón como cola. El objetivo es clavar el palito en el campamento rival y atarle el propio pañuelo. Si te sacan la vida, quedás fuera. El jefe se queda en su campamento y dirige.
 
 ## Desarrollo
-Un juego de campo entre dos bandos: cada uno trata de clavar sus «bombas» (palitos) en el campamento del otro sin que le saquen la «vida».
+Un juego de campo entre dos bandos: cada uno trata de clavar sus "bombas" (palitos) en el campamento del otro sin que le saquen la "vida".
 
 1. La tropa se divide en dos bandos, cada uno al mando de un guía, que es el líder.
-2. Cada scout, menos el líder, recibe un palito de unos 20 cm con una punta para clavarlo en la tierra (que no sea filosa): esa es su «bomba». Sirven ramitas (pidiendo permiso y sin dañar plantas) o pedazos de un atado de leña.
-3. Cada scout lleva su «vida»: un pañuelo o una cinta colgando en la parte de atrás del cinturón, como una cola, de modo que se pueda sacar fácil.
-4. El dirigente marca una zona con buen lugar para esconderse. Cada bando elige su «campamento»: el lugar que crea que puede defender mejor. El centro se marca con un banderín de patrulla en un bastón (de noche, con un farol a pilas). El campamento es todo lo que está a menos de 25 metros del banderín.
+2. Cada scout, menos el líder, recibe un palito de unos 20 cm con una punta para clavarlo en la tierra (que no sea filosa): esa es su "bomba". Sirven ramitas (pidiendo permiso y sin dañar plantas) o pedazos de un atado de leña.
+3. Cada scout lleva su "vida": un pañuelo o una cinta colgando en la parte de atrás del cinturón, como una cola, de modo que se pueda sacar fácil.
+4. El dirigente marca una zona con buen lugar para esconderse. Cada bando elige su "campamento": el lugar que crea que puede defender mejor. El centro se marca con un banderín de patrulla en un bastón (de noche, con un farol a pilas). El campamento es todo lo que está a menos de 25 metros del banderín.
 5. Para plantar una bomba, hay que clavar el palito dentro del campamento rival y atarle alrededor la propia vida. Hasta que no está atada, no cuenta.
-6. Un scout queda «eliminado» cuando un rival le saca la vida del cinturón. Ya no juega más y tiene que ir enseguida a una zona neutral acordada.
+6. Un scout queda "eliminado" cuando un rival le saca la vida del cinturón. Ya no juega más y tiene que ir enseguida a una zona neutral acordada.
 7. Cada uno puede plantar una sola bomba. El que la plantó vuelve directo a avisarle a su líder; ahí recibe otra vida y ayuda a defender.
 8. Si a uno lo atrapan volviendo, lo llevan al campamento rival, lo hacen sacar su bomba y lo eliminan.
 9. El líder dirige desde su campamento, del que no puede salir (puede subirse a un árbol) y no puede eliminar a nadie. Decide cuántos atacan y cuántos defienden.
@@ -184,10 +184,10 @@ An excellent game for the country is " Bomb-Laying." It is most exciting if the 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 15: «Bomb-laying». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 15: "Bomb-laying". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). Los palitos van sin punta filosa, y «matar» se cambió por «eliminar».
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). Los palitos van sin punta filosa, y "matar" se cambió por "eliminar".
 
 ---

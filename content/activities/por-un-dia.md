@@ -4,7 +4,7 @@ title: "Por un Día"
 duration: "40 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/por-un-dia/"
-description: "«Imaginen que por un día pueden hacer lo que quieran.» Cada uno lo escribe y lo comparte con la ronda, sin juicios del dirigente. Para trabajar la autoimagen, la libertad y la comunicación."
+description: "\"Imaginen que por un día pueden hacer lo que quieran.\" Cada uno lo escribe y lo comparte con la ronda, sin juicios del dirigente. Para trabajar la autoimagen, la libertad y la comunicación."
 summary: "¿Qué harías si por un día pudieras hacer lo que quisieras?"
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -82,7 +82,7 @@ license:
   name: "© Junta de Andalucía – Sin autorización todavía"
   url: "https://www.juntadeandalucia.es/educacion/"
   image: ""
-  note: "Actividad tomada de «Aprendiendo a ser II» (ASDE - Scouts de España, 2011), que la atribuye a el «Proyecto Gades: Acción tutorial en Educación Infantil y Primaria» (José Antonio Pacheco Calvo, coord., Consejería de Educación de la Junta de Andalucía, Sevilla, 2000). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
+  note: "Actividad tomada de \"Aprendiendo a ser II\" (ASDE - Scouts de España, 2011), que la atribuye a el \"Proyecto Gades: Acción tutorial en Educación Infantil y Primaria\" (José Antonio Pacheco Calvo, coord., Consejería de Educación de la Junta de Andalucía, Sevilla, 2000). La licencia CC BY-NC 3.0 de ASDE cubre solo su propio aporte, no el material de terceros."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC 3.0). No cubre el material original de terceros."
   pending: "Consejería de Educación de la Junta de Andalucía (Proyecto Gades): autorización solicitada el 19/11/2026, esperando respuesta."
   status: "permiso-pendiente"
@@ -93,7 +93,7 @@ attributions:
     role: "autor de la actividad original"
     year: 2000
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -154,7 +154,7 @@ Una actividad para estimular la autoimagen, el sentido de la libertad y la comun
 
 ## Desarrollo
 1. En ronda, repartan una hoja a cada uno.
-2. Propongan: «Imaginen que por un día pueden hacer lo que quieran: nadie los va a retar, ni se va a enojar, ni se los va a impedir. ¿Qué harían? Piénsenlo dos minutos y escríbanlo sin miedo hasta que les avise».
+2. Propongan: "Imaginen que por un día pueden hacer lo que quieran: nadie los va a retar, ni se va a enojar, ni se los va a impedir. ¿Qué harían? Piénsenlo dos minutos y escríbanlo sin miedo hasta que les avise".
 3. Por turnos y libremente, cada uno lee o cuenta lo que haría. Los demás pueden preguntar o comentar.
 4. El dirigente no opina ni juzga: solo modera, para que todos se expresen con libertad.
 

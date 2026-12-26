@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ Un juego de atención y memoria auditiva, que se hace por sorpresa.
 - ¿Qué pasa con los chismes cuando alguien cuenta algo que escuchó a medias?
 
 ## Notas para el educador
-- Que el «plan» sea gracioso y no dé miedo: nada de violencia ni amenazas.
+- Que el "plan" sea gracioso y no dé miedo: nada de violencia ni amenazas.
 - Sirve para hablar de rumores y de la diferencia entre lo que se escuchó y lo que se interpretó.
 
 
@@ -169,7 +169,7 @@ Un juego de atención y memoria auditiva, que se hace por sorpresa.
 During the meeting two loud hoarse voices are heard plotting outside the door. Each team, after they have finished, is asked to produce a report for the police. No warning should be given, but the leader calls for silence as soon as the plotting is first heard.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 67, «Overheard Plot». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 67, "Overheard Plot". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

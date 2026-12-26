@@ -178,7 +178,7 @@ Descubrí cómo partes de un bosque se transformaron en carbón. Creá una tira 
 ## Cierre
 - ¿Qué aprendiste sobre la formación del carbón?
 - ¿Cómo se relaciona el carbón con los bosques?
-- ¿Qué compromiso adquieres para usar la energía de manera sostenible?
+- ¿Qué compromiso asumís para usar la energía de manera sostenible?
 
 ---
 ## Texto original completo de la actividad

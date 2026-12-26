@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 10 min, información 35 min, práctica 30 min, aplicación 30 min, evaluación 15 min. Se puede partir en dos encuentros."
 layout: "layouts/activity.njk"
 permalink: "/activities/comunicacion-positiva/"
-description: "Los protagonistas distinguen la comunicación directa de la indirecta, aprenden a armar «mensajes yo» que separan lo que el otro hizo de lo que uno siente, los practican y hacen un plan para usarlos."
-summary: "Sesión del Cuerpo de Paz sobre comunicación positiva: el juego «Zum, zip», comunicación directa e indirecta, los «mensajes yo» («Cuando…, me siento…, me gustaría…, ¿te parece?»), práctica en grupos, un plan de comunicación charlado caminando y una autoevaluación como oyente."
+description: "Los protagonistas distinguen la comunicación directa de la indirecta, aprenden a armar \"mensajes yo\" que separan lo que el otro hizo de lo que uno siente, los practican y hacen un plan para usarlos."
+summary: "Sesión del Cuerpo de Paz sobre comunicación positiva: el juego \"Zum, zip\", comunicación directa e indirecta, los \"mensajes yo\" (\"Cuando…, me siento…, me gustaría…, ¿te parece?\"), práctica en grupos, un plan de comunicación charlado caminando y una autoevaluación como oyente."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 2: Positive Communication»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 2: Positive Communication\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -34,9 +34,9 @@ momento: "día o noche"
 materials:
   - "Papelógrafos y fibras o crayones"
   - "Lapiceras o lápices"
-  - "Carteles «Siempre», «Casi siempre», «A veces» y «Nunca»"
-  - "Papelógrafos: «Comunicación directa», «Comunicación indirecta» y «Mensajes yo»"
-  - "Hojas: «Comunicación directa e indirecta», «Mensajes yo», «Cambiá la frase», «Practicá los mensajes yo» y «Mi plan de comunicación»"
+  - "Carteles \"Siempre\", \"Casi siempre\", \"A veces\" y \"Nunca\""
+  - "Papelógrafos: \"Comunicación directa\", \"Comunicación indirecta\" y \"Mensajes yo\""
+  - "Hojas: \"Comunicación directa e indirecta\", \"Mensajes yo\", \"Cambiá la frase\", \"Practicá los mensajes yo\" y \"Mi plan de comunicación\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -146,7 +146,7 @@ image_prompt: "Two teenagers walking side by side along a tree-lined path in a p
 # Comunicación Positiva
 
 ## Resumen
-Aunque escuchemos bien, otras cosas «se meten» en la comunicación: lo que hacen los demás y nuestras propias emociones. En esta sesión los protagonistas aprenden dos técnicas de comunicación positiva: reconocer cuándo alguien habla de forma directa o indirecta (y elegir cuál conviene), y armar «mensajes yo», que separan la conducta del otro de lo que uno siente para pedir un cambio sin pelear.
+Aunque escuchemos bien, otras cosas "se meten" en la comunicación: lo que hacen los demás y nuestras propias emociones. En esta sesión los protagonistas aprenden dos técnicas de comunicación positiva: reconocer cuándo alguien habla de forma directa o indirecta (y elegir cuál conviene), y armar "mensajes yo", que separan la conducta del otro de lo que uno siente para pedir un cambio sin pelear.
 
 ## Objetivos
 - Después de practicar en pareja, cada protagonista muestra al menos dos técnicas de comunicación positiva adecuadas a su cultura.
@@ -154,77 +154,77 @@ Aunque escuchemos bien, otras cosas «se meten» en la comunicación: lo que hac
 
 ## Preparación
 1. Practicá cómo hacer una frase más o menos indirecta, y cómo separar las acciones de los sentimientos para armar mensajes yo.
-2. Hacé y colgá cuatro carteles: «Siempre», «Casi siempre», «A veces» y «Nunca».
+2. Hacé y colgá cuatro carteles: "Siempre", "Casi siempre", "A veces" y "Nunca".
 3. Prepará los papelógrafos y fotocopiá las hojas (abajo).
-4. Podés relacionar los mensajes yo con la hoja «De la descalificación al aliento» de [Confiar en Uno Mismo](/activities/confiar-en-uno-mismo/).
+4. Podés relacionar los mensajes yo con la hoja "De la descalificación al aliento" de [Confiar en Uno Mismo](/activities/confiar-en-uno-mismo/).
 
 ## Desarrollo
 ### 1. Motivación: Zum, zip (10 minutos)
 Un juego corto que muestra lo complicado de manejar todo lo que influye en la comunicación.
-1. En ronda: «Hoy seguimos aprendiendo formas positivas de comunicarnos. Para empezar, vamos a usar una sola palabra. Me doy vuelta hacia [nombre], a mi derecha, y le digo "¡Zum!". Esa persona se da vuelta hacia la siguiente y le dice "¡Zum!", y así la palabra da toda la vuelta». Empezá.
-2. Cuando dé la vuelta, repitan lo más rápido que puedan. Cuando vayan bien rápido: «Ahora más difícil: mando "¡Zum!" a la derecha y también "¡Zip!" a la izquierda. A ver qué tan rápido mantenemos los dos».
-3. Mirá qué pasa cuando se cruzan «Zum» y «Zip». Si se arma lío, que vuelvan a empezar. Cortá cuando se hayan reído bastante.
-4. Cerrá: «La vez pasada aprendimos a escuchar con y sin palabras para mejorar la comunicación. Este juego se parece: aunque se dijeran solo una o dos palabras, igual se armaba lío. A veces escuchar bien no alcanza, porque otras cosas "se meten" en el medio. Hoy vamos a ver cómo lo que hacen los demás, y nuestras propias emociones, pueden confundir la comunicación, y algunas formas de evitarlo».
+1. En ronda: "Hoy seguimos aprendiendo formas positivas de comunicarnos. Para empezar, vamos a usar una sola palabra. Me doy vuelta hacia [nombre], a mi derecha, y le digo '¡Zum!'. Esa persona se da vuelta hacia la siguiente y le dice '¡Zum!', y así la palabra da toda la vuelta". Empezá.
+2. Cuando dé la vuelta, repitan lo más rápido que puedan. Cuando vayan bien rápido: "Ahora más difícil: mando '¡Zum!' a la derecha y también '¡Zip!' a la izquierda. A ver qué tan rápido mantenemos los dos".
+3. Mirá qué pasa cuando se cruzan "Zum" y "Zip". Si se arma lío, que vuelvan a empezar. Cortá cuando se hayan reído bastante.
+4. Cerrá: "La vez pasada aprendimos a escuchar con y sin palabras para mejorar la comunicación. Este juego se parece: aunque se dijeran solo una o dos palabras, igual se armaba lío. A veces escuchar bien no alcanza, porque otras cosas 'se meten' en el medio. Hoy vamos a ver cómo lo que hacen los demás, y nuestras propias emociones, pueden confundir la comunicación, y algunas formas de evitarlo".
 
 ### 2. Información (35 minutos)
 **Comunicación directa e indirecta**
-1. «Acá van dos frases con el mismo mensaje: "¿Me pasás el pan?" y "¡Qué rico está el pan hoy!". ¿En qué se diferencian? (La primera es más directa; la segunda, más indirecta). ¿Qué quieren decir las dos? (Que quien habla quiere más pan). ¿Cuál es la mejor forma de pedir pan?». Señalá que depende de muchas cosas: la cultura, el contexto, la intención de quien habla, el modelo mental de quien escucha.
-2. Repartí la hoja «Comunicación directa e indirecta»: «Hay muchos estilos de comunicación. Esta tabla muestra dos. En la comunicación directa, las ideas, los sentimientos, los deseos, las necesidades y los pedidos se dicen de forma simple, con pocas palabras, y casi no hay dudas sobre qué se quiso decir. En la indirecta, se dicen dando más vueltas, menos al grano, más como una pista o una sugerencia, y quien escucha tiene más responsabilidad para entender el mensaje: si no está acostumbrado, se lo puede perder».
-3. «Si digo "Apurate a vestirte que llegamos tarde", hablo de forma directa: lo haría cuando importa el tiempo. El otro sabría exactamente qué quiero decir, pero podría pensar que estoy impaciente o enojado, o enojarse porque no confío en que se vista solo. Si digo "Tenés una opinión muy original sobre el tema", hablo de forma indirecta: lo haría cuando hay más de una respuesta correcta o quiero discrepar con cortesía. Pero no sabrías qué pienso de verdad salvo que estés acostumbrado a este tipo de mensajes».
+1. "Acá van dos frases con el mismo mensaje: '¿Me pasás el pan?' y '¡Qué rico está el pan hoy!'. ¿En qué se diferencian? (La primera es más directa; la segunda, más indirecta). ¿Qué quieren decir las dos? (Que quien habla quiere más pan). ¿Cuál es la mejor forma de pedir pan?". Señalá que depende de muchas cosas: la cultura, el contexto, la intención de quien habla, el modelo mental de quien escucha.
+2. Repartí la hoja "Comunicación directa e indirecta": "Hay muchos estilos de comunicación. Esta tabla muestra dos. En la comunicación directa, las ideas, los sentimientos, los deseos, las necesidades y los pedidos se dicen de forma simple, con pocas palabras, y casi no hay dudas sobre qué se quiso decir. En la indirecta, se dicen dando más vueltas, menos al grano, más como una pista o una sugerencia, y quien escucha tiene más responsabilidad para entender el mensaje: si no está acostumbrado, se lo puede perder".
+3. "Si digo 'Apurate a vestirte que llegamos tarde', hablo de forma directa: lo haría cuando importa el tiempo. El otro sabría exactamente qué quiero decir, pero podría pensar que estoy impaciente o enojado, o enojarse porque no confío en que se vista solo. Si digo 'Tenés una opinión muy original sobre el tema', hablo de forma indirecta: lo haría cuando hay más de una respuesta correcta o quiero discrepar con cortesía. Pero no sabrías qué pienso de verdad salvo que estés acostumbrado a este tipo de mensajes".
 4. Leé las frases que haga falta para que se entienda la diferencia (o pedí ejemplos propios) y que digan cuál es más directa y cuál más indirecta:
    - ¿Me das un té? *(Directa)* / Un té siempre me hace entrar en calor. *(Indirecta)*
    - ¿Dejaste la puerta abierta? *(Directa)* / A ver, ¿cómo se habrá abierto esa puerta? *(Indirecta)*
    - La gente debería tener más cuidado al dar su opinión. *(Indirecta)* / Él siempre tiene opiniones muy fuertes. *(Directa)*
    - ¿Por qué no hiciste tus tareas? *(Directa)* / Parece que alguien estuvo demasiado ocupado para ayudar en casa. *(Indirecta)*
    - No me gusta su vestido. *(Directa)* / ¡Cómo cambió la moda últimamente! *(Indirecta)*
-5. «Cada situación puede pedir más o menos franqueza: quizás está bien que un docente sea directo con un alumno, pero no que un alumno sea directo con un docente». Conversen:
+5. "Cada situación puede pedir más o menos franqueza: quizás está bien que un docente sea directo con un alumno, pero no que un alumno sea directo con un docente". Conversen:
    - ¿En qué situaciones conviene ser directo? (En una emergencia; al dar instrucciones).
    - ¿Y ser indirecto? (Cuando no sabés cuál es la mejor respuesta; cuando no querés hacer pasar vergüenza al otro).
    - ¿Qué desventajas tiene cada estilo? (La directa puede herir o avergonzar; la indirecta puede hacer que algo importante no se haga o que haya malentendidos).
    - ¿Qué ejemplos de comunicación directa o indirecta vivieron esta semana?
-6. «Cada cultura prefiere comunicarse de forma más directa o más indirecta; los estadounidenses, por ejemplo, suelen ser más directos que muchas otras culturas. Pero además cada uno tiene su preferencia dentro de su cultura. ¿Su cultura es más directa o más indirecta? ¿Qué estilo prefieren ustedes? ¿Por qué? Darse cuenta de si alguien nos habla de forma directa o indirecta nos ayuda a comunicarnos mejor».
+6. "Cada cultura prefiere comunicarse de forma más directa o más indirecta; los estadounidenses, por ejemplo, suelen ser más directos que muchas otras culturas. Pero además cada uno tiene su preferencia dentro de su cultura. ¿Su cultura es más directa o más indirecta? ¿Qué estilo prefieren ustedes? ¿Por qué? Darse cuenta de si alguien nos habla de forma directa o indirecta nos ayuda a comunicarnos mejor".
 
 **Mensajes yo**
-1. «Imaginen que tienen un hermano que no hace su parte de las tareas de la casa. ¿Qué pensarían, cómo reaccionarían, qué le dirían, cómo se sentirían?». Podés usar otro ejemplo de la cultura del grupo entre jóvenes de igual a igual: una hermana que no ayuda en la cocina cuando le toca, un amigo que nunca deja que otros elijan a qué jugar.
-2. Escuchá algunas reacciones: «Por lo que cuentan, no solo tendrían sentimientos fuertes (enojo, frustración, resentimiento), sino también una opinión sobre su hermano (vago, irresponsable, desconsiderado). ¡Y algunas cosas que le dirían podrían terminar en pelea! ¿Cómo podrían lograr que ayude sin pelearse?».
-3. Repartí la hoja «Mensajes yo» y mostrá el papelógrafo: «Otra cosa que complica la comunicación son nuestros sentimientos. Si separamos lo que hizo la persona de lo que sentimos, muchas veces nos comunicamos mejor. Para eso sirve un mensaje yo. Comparen: "Cuando ayer no limpiaste la cocina, me enojé. Me gustaría que hoy hagas tu parte, ¿te parece?" y "¡Sos un vago! ¡Nunca limpiás la cocina! ¡Más vale que hoy lo hagas, o vas a ver!"». Preguntá: ¿Cuál es la acción que causa el problema? ¿Cómo se siente quien habla? ¿Qué frase sigue el formato del mensaje yo? ¿Cuál tiene más chances de terminar bien?
-4. Cerrá: «Si sabemos más de comunicación directa e indirecta y de mensajes yo, podemos empezar a manejar cómo nos comunicamos para que todo termine mejor».
+1. "Imaginen que tienen un hermano que no hace su parte de las tareas de la casa. ¿Qué pensarían, cómo reaccionarían, qué le dirían, cómo se sentirían?". Podés usar otro ejemplo de la cultura del grupo entre jóvenes de igual a igual: una hermana que no ayuda en la cocina cuando le toca, un amigo que nunca deja que otros elijan a qué jugar.
+2. Escuchá algunas reacciones: "Por lo que cuentan, no solo tendrían sentimientos fuertes (enojo, frustración, resentimiento), sino también una opinión sobre su hermano (vago, irresponsable, desconsiderado). ¡Y algunas cosas que le dirían podrían terminar en pelea! ¿Cómo podrían lograr que ayude sin pelearse?".
+3. Repartí la hoja "Mensajes yo" y mostrá el papelógrafo: "Otra cosa que complica la comunicación son nuestros sentimientos. Si separamos lo que hizo la persona de lo que sentimos, muchas veces nos comunicamos mejor. Para eso sirve un mensaje yo. Comparen: 'Cuando ayer no limpiaste la cocina, me enojé. Me gustaría que hoy hagas tu parte, ¿te parece?' y '¡Sos un vago! ¡Nunca limpiás la cocina! ¡Más vale que hoy lo hagas, o vas a ver!'". Preguntá: ¿Cuál es la acción que causa el problema? ¿Cómo se siente quien habla? ¿Qué frase sigue el formato del mensaje yo? ¿Cuál tiene más chances de terminar bien?
+4. Cerrá: "Si sabemos más de comunicación directa e indirecta y de mensajes yo, podemos empezar a manejar cómo nos comunicamos para que todo termine mejor".
 
 ### 3. Práctica: Practicar, practicar, practicar (30 minutos)
 **Directa e indirecta**
-1. Formá grupos de cuatro o cinco y repartí la hoja «Cambiá la frase»: «Si la frase es directa, reescríbanla más indirecta; si es indirecta, más directa. Hagamos las dos primeras juntos». Leé la primera, escuchá propuestas y da la tuya (por ejemplo: «Te pido que termines todas tus tareas antes de salir»). Repetí con la tercera («Qué respuesta tan interesante pusiste en la prueba» se puede cambiar por «Tu respuesta en la prueba está mal»).
+1. Formá grupos de cuatro o cinco y repartí la hoja "Cambiá la frase": "Si la frase es directa, reescríbanla más indirecta; si es indirecta, más directa. Hagamos las dos primeras juntos". Leé la primera, escuchá propuestas y da la tuya (por ejemplo: "Te pido que termines todas tus tareas antes de salir"). Repetí con la tercera ("Qué respuesta tan interesante pusiste en la prueba" se puede cambiar por "Tu respuesta en la prueba está mal").
 2. A los 10 minutos, cada grupo actúa o lee al menos una frase reescrita; van a aparecer distintas formas de entender lo directo y lo indirecto. Conversen:
    - ¿Cuándo es importante ser más directo o más indirecto?
    - ¿Qué se valora más en su cultura?
    - ¿Ustedes son más directos o más indirectos?
    - Describan una ocasión en la que podrían probar decir algo al revés de como lo dirían normalmente.
-3. Cerrá: «Hay más de una forma de decir lo mismo, y varias formas de ser más o menos directo. Pueden elegir la que haga más probable que la conversación termine bien».
+3. Cerrá: "Hay más de una forma de decir lo mismo, y varias formas de ser más o menos directo. Pueden elegir la que haga más probable que la conversación termine bien".
 
 **Mensajes yo**
-1. Repartí la hoja «Practicá los mensajes yo». Hagan juntos las dos primeras: «¿Cuál es la conducta que se observa? ¿Qué podría sentir la persona y qué sería un pedido razonable?». Los grupos siguen con el resto.
-2. A los 10 minutos, cada grupo actúa sus mensajes yo. Usá las sugerencias de abajo para ayudarlos. Va a hacer falta bastante ayuda: cuesta describir una situación como una observación sin agregarle un juicio negativo, y también cuesta reconocer y nombrar los sentimientos. Si una respuesta no llega, evitá decir que está mal: «Es una forma de verlo, ¿y qué tal si…?».
+1. Repartí la hoja "Practicá los mensajes yo". Hagan juntos las dos primeras: "¿Cuál es la conducta que se observa? ¿Qué podría sentir la persona y qué sería un pedido razonable?". Los grupos siguen con el resto.
+2. A los 10 minutos, cada grupo actúa sus mensajes yo. Usá las sugerencias de abajo para ayudarlos. Va a hacer falta bastante ayuda: cuesta describir una situación como una observación sin agregarle un juicio negativo, y también cuesta reconocer y nombrar los sentimientos. Si una respuesta no llega, evitá decir que está mal: "Es una forma de verlo, ¿y qué tal si…?".
 3. Conversen:
    - ¿Qué cuesta más: describir la conducta observada o nombrar lo que se siente?
    - ¿En qué otras situaciones les serviría un mensaje yo?
    - Hay gente a la que los mensajes yo le resultan menos estresantes. ¿Por qué será?
    - ¿Cómo se pueden adaptar a una cultura más indirecta? (Describir la observación y el sentimiento, pero sin hacer el pedido). Ser indirecto no significa no dar nunca la opinión ni pedir un cambio: muchas veces significa que otras personas se suman a la cadena de comunicación.
-4. Cerrá: «Para comunicarnos mejor, ayuda separar lo que sentimos de la conducta del otro. A veces lo que alguien dice o hace nos despierta emociones fuertes, y respondemos con algo fuerte. Las emociones confunden la comunicación: si el otro se da cuenta de que estamos enojados, quizás no quiera escuchar; y si estamos enojados, quizás no elijamos las mejores palabras. Queremos usar palabras y formas que hagan que el otro quiera escuchar nuestro mensaje importante».
+4. Cerrá: "Para comunicarnos mejor, ayuda separar lo que sentimos de la conducta del otro. A veces lo que alguien dice o hace nos despierta emociones fuertes, y respondemos con algo fuerte. Las emociones confunden la comunicación: si el otro se da cuenta de que estamos enojados, quizás no quiera escuchar; y si estamos enojados, quizás no elijamos las mejores palabras. Queremos usar palabras y formas que hagan que el otro quiera escuchar nuestro mensaje importante".
 
 ### 4. Aplicación: Caminar y charlar (30 minutos)
 Los protagonistas arman un plan para comunicarse mejor.
-1. «Vamos a armar un plan para practicar estas habilidades por su cuenta. Elijan una pareja y salgan a caminar. Cuando nos movemos relajados, el cerebro funciona distinto y se nos ocurren ideas que no tendríamos de otra forma. Mientras caminan, charlen sobre momentos o situaciones concretas en las que podrían usar la comunicación directa, la indirecta y los mensajes yo, y por qué podrían costarles. Repartan el tiempo y ¡usen las habilidades de escucha! Vuelvan en cinco minutos». Fijá límites físicos claros para que sea seguro. Si no es adecuado para tu grupo (protagonistas muy chicos o un lugar inseguro), pueden charlar sentados en parejas, cada una en un rincón tranquilo.
-2. Al volver, cada pareja se junta con otra (grupos de cuatro; de seis si son impares): «Resuman lo que charlaron. Después, cada uno completa su hoja "Mi plan de comunicación"; pueden compartir ideas y usar dibujos y palabras».
+1. "Vamos a armar un plan para practicar estas habilidades por su cuenta. Elijan una pareja y salgan a caminar. Cuando nos movemos relajados, el cerebro funciona distinto y se nos ocurren ideas que no tendríamos de otra forma. Mientras caminan, charlen sobre momentos o situaciones concretas en las que podrían usar la comunicación directa, la indirecta y los mensajes yo, y por qué podrían costarles. Repartan el tiempo y ¡usen las habilidades de escucha! Vuelvan en cinco minutos". Fijá límites físicos claros para que sea seguro. Si no es adecuado para tu grupo (protagonistas muy chicos o un lugar inseguro), pueden charlar sentados en parejas, cada una en un rincón tranquilo.
+2. Al volver, cada pareja se junta con otra (grupos de cuatro; de seis si son impares): "Resuman lo que charlaron. Después, cada uno completa su hoja 'Mi plan de comunicación'; pueden compartir ideas y usar dibujos y palabras".
 3. Quienes quieran, cuentan su plan. Conversen:
    - ¿Qué temas se repiten en los planes? ¿Qué ideas nuevas sacaron de los demás?
    - ¿Qué pueden hacer para acordarse de usar los mensajes yo o la comunicación directa e indirecta?
    - ¿Cómo creen que reaccionará la gente cuando le digan un mensaje yo?
    - ¿Qué pueden hacer para acordarse de los tres pasos del mensaje yo?
    - ¿Les sirvió caminar (o estar tranquilos) mientras charlaban? ¿Qué habilidades de escucha usó su compañero?
-4. Cerrá: «Ojalá prueben estas técnicas y nos cuenten qué pasó la próxima vez».
+4. Cerrá: "Ojalá prueben estas técnicas y nos cuenten qué pasó la próxima vez".
 
 ## Cierre
 ### ¿Sabés escuchar? (15 minutos)
-1. Con los carteles colgados: «Vamos a pensar en lo que aprendieron sobre escuchar y comunicarse en este encuentro y el anterior. Leo una frase y ustedes se paran debajo del cartel que mejor los describe».
+1. Con los carteles colgados: "Vamos a pensar en lo que aprendieron sobre escuchar y comunicarse en este encuentro y el anterior. Leo una frase y ustedes se paran debajo del cartel que mejor los describe".
 2. Leé de a una, dando tiempo para moverse:
    - Me fijo adónde miro cuando escucho a alguien.
    - Me cuesta entender qué siente la persona mientras habla.
@@ -235,8 +235,8 @@ Los protagonistas arman un plan para comunicarse mejor.
    - No me resulta fácil usar la voz, sin palabras, para mostrar que escucho.
    - Sé cómo alentar a alguien a que hable más.
    - Me confundo cuando trato de resumir lo que dice alguien.
-3. Repartí papel y lápiz: «Acaban de evaluarse como oyentes. Escriban una habilidad de escucha que hagan bien y los ponga contentos, y una que les gustaría mejorar». Que firmen el papel.
-4. Cerrá: «Aprendieron mucho sobre comunicación positiva. Me interesa saber qué pasa cuando usen estas habilidades afuera. Recuerden que la comunicación directa, la indirecta y los mensajes yo son formas de asegurarse de que el mensaje llegue y de que las emociones fuertes no se metan en el medio».
+3. Repartí papel y lápiz: "Acaban de evaluarse como oyentes. Escriban una habilidad de escucha que hagan bien y los ponga contentos, y una que les gustaría mejorar". Que firmen el papel.
+4. Cerrá: "Aprendieron mucho sobre comunicación positiva. Me interesa saber qué pasa cuando usen estas habilidades afuera. Recuerden que la comunicación directa, la indirecta y los mensajes yo son formas de asegurarse de que el mensaje llegue y de que las emociones fuertes no se metan en el medio".
 
 ## Hoja: Comunicación directa e indirecta
 | | Directa | Indirecta |
@@ -248,14 +248,14 @@ Los protagonistas arman un plan para comunicarse mejor.
 
 ## Hoja: Mensajes yo, una herramienta de comunicación
 **El formato:**
-> «Cuando ______ *(describí la situación: lo que observaste)*,
+> "Cuando ______ *(describí la situación: lo que observaste)*,
 > me siento ______ *(describí tus sentimientos con palabras de sentimientos)*.
 > Me gustaría ______ *(pedile algo a la otra persona)*.
-> ¿Te parece?» *(asegurate de que se entendió; abrite a ideas nuevas)*
+> ¿Te parece?" *(asegurate de que se entendió; abrite a ideas nuevas)*
 
 **Dónde nos equivocamos:**
-1. Muchas veces la «descripción» de la situación es en realidad una evaluación o un juicio sobre la otra persona. «Cuando dejás la cocina hecha un desastre…» es una evaluación. «Cuando quedan los platos sucios del desayuno en la pileta…» es una observación.
-2. Muchas veces, después de «me siento», no decimos un sentimiento. «Siento que esto es una tontería», «siento que no te importa» o «siento que te faltan habilidades para hacer el trabajo» no expresan sentimientos. Otros juicios que confundimos con emociones: «me siento traicionado», «me siento incomprendido». Decir «me siento traicionado» es decir «me traicionaste»; el sentimiento de fondo puede ser enojo o dolor.
+1. Muchas veces la "descripción" de la situación es en realidad una evaluación o un juicio sobre la otra persona. "Cuando dejás la cocina hecha un desastre…" es una evaluación. "Cuando quedan los platos sucios del desayuno en la pileta…" es una observación.
+2. Muchas veces, después de "me siento", no decimos un sentimiento. "Siento que esto es una tontería", "siento que no te importa" o "siento que te faltan habilidades para hacer el trabajo" no expresan sentimientos. Otros juicios que confundimos con emociones: "me siento traicionado", "me siento incomprendido". Decir "me siento traicionado" es decir "me traicionaste"; el sentimiento de fondo puede ser enojo o dolor.
 3. Muchas veces creemos que hacemos un pedido cuando en realidad hacemos una exigencia. Ante un pedido, el otro siempre es libre de decir que sí o que no.
 
 Cuando uso mensajes yo, el foco está en lo que siento yo: acepto que es mi problema. Nadie puede hacerme sentir nada. Al aceptar que mis sentimientos son mi problema, hago menos probable que el otro se ponga a la defensiva.
@@ -278,7 +278,7 @@ Decidan en grupo si cada frase es directa o indirecta. Si es directa, reescríba
 - Mis padres se enojaron cuando mi hermana volvió tarde.
 
 ## Hoja: Practicá los mensajes yo
-Leé cada situación. Decidí cuál es el problema y qué podrías sentir. Después escribí un mensaje yo: «Cuando ___, me siento ___. Me gustaría ___. ¿Te parece?».
+Leé cada situación. Decidí cuál es el problema y qué podrías sentir. Después escribí un mensaje yo: "Cuando ___, me siento ___. Me gustaría ___. ¿Te parece?".
 1. Un vecino prometió ayudarte a cuidar una huerta que comparten, pero nunca hizo nada.
 2. Un amigo frenó a un chico que estaba cargando y maltratando a un nene.
 3. Tu mamá te dijo que podías salir con tus amigos, pero después te dijo que tenías que quedarte a cuidar a tu hermana menor.
@@ -288,13 +288,13 @@ Leé cada situación. Decidí cuál es el problema y qué podrías sentir. Despu
 7. Viste a tu amiga (o amigo) con otro grupo de amigos y ni siquiera te saludó.
 
 **Sugerencias para el educador** (por si necesitan ayuda):
-1. *Problema*: no ayuda. *Sentimiento*: desilusión. «Cuando no sacás los yuyos de la huerta, me siento desilusionado, porque quedamos en compartir esa tarea. Me gustaría que esta semana saques los yuyos, ¿te parece?».
-2. *Problema*: maltratar a un nene. *Sentimientos*: enojo, miedo. «Cuando frenaste a ese chico que cargaba al nene, me sentí agradecido y contento de ser tu amigo. Me gustaría que sigamos siendo buenos con los demás, ¿te parece?».
-3. *Problema*: cambiar de opinión. *Sentimiento*: enojo. «Cuando cambiás de opinión a último momento, me enojo, porque les había dicho a mis amigos que iba. Me gustaría que seas coherente para que yo pueda hacer planes, ¿te parece?».
-4. *Problema*: crueldad con los animales. *Sentimiento*: tristeza. «Cuando le pediste a esa persona que dejara de patear al perro, me sentí orgulloso de vos. Me gustaría que sigas siendo bueno con los animales, ¿te parece?».
-5. *Problema*: no se encontraron. *Sentimientos*: soledad, tristeza. «Cuando no apareciste la otra noche, me sentí solo y triste, porque tenía muchas ganas de verte. Me gustaría que me avises cuando cambian los planes, ¿te parece?».
-6. *Problema*: ver a alguien que necesita ayuda. *Sentimientos*: vergüenza, orgullo. «Cuando le diste plata a esa persona en la calle, me sentí contento y sorprendido de que fueras tan generoso. Me gustaría que me sigas enseñando a ayudar a otros en la comunidad, ¿te parece?».
-7. *Problema*: que te ignoren. *Sentimiento*: resentimiento. «Cuando el otro día pasaste al lado mío sin saludarme, me sentí resentido, porque pensé que te importaban más tus otros amigos que yo. Me gustaría que me sonrías y me saludes cuando nos cruzamos, ¿te parece?».
+1. *Problema*: no ayuda. *Sentimiento*: desilusión. "Cuando no sacás los yuyos de la huerta, me siento desilusionado, porque quedamos en compartir esa tarea. Me gustaría que esta semana saques los yuyos, ¿te parece?".
+2. *Problema*: maltratar a un nene. *Sentimientos*: enojo, miedo. "Cuando frenaste a ese chico que cargaba al nene, me sentí agradecido y contento de ser tu amigo. Me gustaría que sigamos siendo buenos con los demás, ¿te parece?".
+3. *Problema*: cambiar de opinión. *Sentimiento*: enojo. "Cuando cambiás de opinión a último momento, me enojo, porque les había dicho a mis amigos que iba. Me gustaría que seas coherente para que yo pueda hacer planes, ¿te parece?".
+4. *Problema*: crueldad con los animales. *Sentimiento*: tristeza. "Cuando le pediste a esa persona que dejara de patear al perro, me sentí orgulloso de vos. Me gustaría que sigas siendo bueno con los animales, ¿te parece?".
+5. *Problema*: no se encontraron. *Sentimientos*: soledad, tristeza. "Cuando no apareciste la otra noche, me sentí solo y triste, porque tenía muchas ganas de verte. Me gustaría que me avises cuando cambian los planes, ¿te parece?".
+6. *Problema*: ver a alguien que necesita ayuda. *Sentimientos*: vergüenza, orgullo. "Cuando le diste plata a esa persona en la calle, me sentí contento y sorprendido de que fueras tan generoso. Me gustaría que me sigas enseñando a ayudar a otros en la comunidad, ¿te parece?".
+7. *Problema*: que te ignoren. *Sentimiento*: resentimiento. "Cuando el otro día pasaste al lado mío sin saludarme, me sentí resentido, porque pensé que te importaban más tus otros amigos que yo. Me gustaría que me sonrías y me saludes cuando nos cruzamos, ¿te parece?".
 
 ## Hoja: Mi plan de comunicación
 | Tipo de comunicación | Un momento en que la podría usar | Una situación en la que podría probarla |
@@ -304,9 +304,9 @@ Leé cada situación. Decidí cuál es el problema y qué podrías sentir. Despu
 | Mensajes yo | | |
 
 ## Notas para el educador
-- Qué es «comunicación positiva» depende de los valores de cada cultura. La comunicación directa que valoran los estadounidenses puede no ser bien vista en otras culturas. Reconocelo y, si sirve, señaláselo al grupo; explorá con los protagonistas qué técnicas son más adecuadas en su cultura y adaptá las de esta sesión para reforzar lo que ya funciona.
+- Qué es "comunicación positiva" depende de los valores de cada cultura. La comunicación directa que valoran los estadounidenses puede no ser bien vista en otras culturas. Reconocelo y, si sirve, señaláselo al grupo; explorá con los protagonistas qué técnicas son más adecuadas en su cultura y adaptá las de esta sesión para reforzar lo que ya funciona.
 - Para dar más tiempo de práctica, podés partir la sesión en dos: en un encuentro, solo la comunicación directa e indirecta (la primera parte de la información y de la práctica); en otro, solo los mensajes yo. Podés repetir la misma motivación, aplicación y evaluación en los dos: la familiaridad ayuda a relacionar las técnicas.
-- Las preguntas de la práctica sirven para evaluar el primer objetivo; «¿Sabés escuchar?», los dos objetivos y lo visto en [Escucha Activa](/activities/escucha-activa/).
+- Las preguntas de la práctica sirven para evaluar el primer objetivo; "¿Sabés escuchar?", los dos objetivos y lo visto en [Escucha Activa](/activities/escucha-activa/).
 
 ## Texto original completo de la actividad
 

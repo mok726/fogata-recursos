@@ -191,7 +191,7 @@ Investigá recetas de otros países y cocina una comida. Compará los ingredient
 ## Cierre
 - ¿Qué aprendiste sobre los alimentos de otros países?
 - ¿Cómo se comparan con la comida de tu país?
-- ¿Qué compromiso adquieres para explorar más sobre la diversidad alimentaria?
+- ¿Qué compromiso asumís para explorar más sobre la diversidad alimentaria?
 
 ---
 ## Texto original completo de la actividad

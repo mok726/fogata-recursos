@@ -9,11 +9,11 @@ summary: "Árbol familiar, mapas y fiestas de cada casa para planificar una vela
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Quelle veillée !» (Baladins); «Quelle veillée !» (Louveteaux); «Quelle veillée !» (Éclaireurs); «Quelle veillée !» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Quelle veillée !\" (Baladins); \"Quelle veillée !\" (Louveteaux); \"Quelle veillée !\" (Éclaireurs); \"Quelle veillée !\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/que-velada.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Comunidad"
 age: "6-18 años"
@@ -55,16 +55,16 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/906-quelle_veillee_"
-    caption: "Ficha original: «Quelle veillée !» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quelle veillée !\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/912-quelle_veillee_"
-    caption: "Ficha original: «Quelle veillée !» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quelle veillée !\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/934-quelle_veillee_"
-    caption: "Ficha original: «Quelle veillée !» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quelle veillée !\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/926-quelle_veillee_"
-    caption: "Ficha original: «Quelle veillée !» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Quelle veillée !\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -91,7 +91,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -170,7 +170,7 @@ Según el tamaño del grupo, prevean hacer algunos pasos en grupos chicos, sobre
 
    Anotá lo principal en un rotafolio. Marcá el ritmo para que nadie se extienda demasiado. Con Scouts y Caminantes, preparen un afiche por pregunta para que los completen libremente y después recórranlos de a uno.
 5. **¿Qué es lo más importante? (15 min).** Entre todas esas lindas ideas, eligen las que quieren conservar para organizar su velada. Algunas técnicas:
-   - **Con el brazo (Castores y Manada):** leé las propuestas de a una; brazo arriba, «¡me encanta!» (+2 puntos); brazo horizontal, «me gusta» (+1); brazo abajo, «no me importa» (0). Tiene que ir bastante rápido.
+   - **Con el brazo (Castores y Manada):** leé las propuestas de a una; brazo arriba, "¡me encanta!" (+2 puntos); brazo horizontal, "me gusta" (+1); brazo abajo, "no me importa" (0). Tiene que ir bastante rápido.
    - **Dibujar dos ideas (Castores):** leé todas las propuestas; cada uno dibuja las dos que más le gustan y las nombra rápido. Marcá una rayita junto a cada idea nombrada.
    - **Puntos de color (Manada, Scouts y Caminantes):** cada uno marca con un círculo de color sus 3 ideas preferidas. Ganan las que tengan más círculos.
    - **Intercambio de notas (Scouts y Caminantes):** cada uno escribe sus 3 ideas favoritas en notas adhesivas (una por nota). Caminan por el lugar; cuando se cruzan con otro, juntan sus notas y ordenan las 6 ideas del 1 al 6 (6 = la preferida), anotando el número. Lo hacen cinco veces. Después suman los puntos de cada nota y ponen todo en común: gana la idea con más puntos.
@@ -184,9 +184,9 @@ Ahora te toca a vos: planificá la velada según lo que eligieron los protagonis
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Quelle veillée !»
+### Baladins: "Quelle veillée !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/906-quelle_veillee_>
 
@@ -242,7 +242,7 @@ A toi de jouer maintenant pour planifier la veillée selon les envies de tes bal
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Louveteaux: «Quelle veillée !»
+### Louveteaux: "Quelle veillée !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/912-quelle_veillee_>
 
@@ -304,7 +304,7 @@ A toi de jouer maintenant pour planifier la veillée selon les envies de tes lou
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Éclaireurs: «Quelle veillée !»
+### Éclaireurs: "Quelle veillée !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/934-quelle_veillee_>
 
@@ -367,7 +367,7 @@ A toi de jouer maintenant pour planifier la veillée selon les envies de tes éc
 - Mise à jour le : 07/10/2022
 - Auteur : Les Scouts
 
-### Pionniers: «Quelle veillée !»
+### Pionniers: "Quelle veillée !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/926-quelle_veillee_>
 

@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuadro «¿A quién proponemos para…?» del anexo, proyectado o impreso"
+  - "El cuadro \"¿A quién proponemos para…?\" del anexo, proyectado o impreso"
 tools: []
 responsible:
   - Educador o Scouter
@@ -145,7 +145,7 @@ rama_rovers:
 Los grupos son una empresa de recursos humanos que debe asignar diez puestos de trabajo a cinco hombres y cinco mujeres ya preseleccionados. Cada uno defiende su elección y el grupo consensúa una lista, argumentando. Al comparar las decisiones aparecen los estereotipos de género. La conclusión es que lo importante es que la persona sea adecuada para el puesto, sin importar su sexo.
 
 ## Desarrollo
-1. Proyectá o entregá el cuadro del anexo y explicá: «Son responsables de una empresa de recursos humanos. Les llegó una serie de personas, ya seleccionadas por su currículum como adecuadas para distintos puestos. Ahora deben elegir a las definitivas, asignando el mismo número de puestos (cinco) a hombres y a mujeres. Asignen cinco hombres y cinco mujeres a los distintos puestos».
+1. Proyectá o entregá el cuadro del anexo y explicá: "Son responsables de una empresa de recursos humanos. Les llegó una serie de personas, ya seleccionadas por su currículum como adecuadas para distintos puestos. Ahora deben elegir a las definitivas, asignando el mismo número de puestos (cinco) a hombres y a mujeres. Asignen cinco hombres y cinco mujeres a los distintos puestos".
 2. Dividí a los chicos en varios grupos. Dentro de cada uno ponen en común sus decisiones y consensúan la lista definitiva. Cada persona da razones para defender su opción, y el grupo argumenta las razones que lo llevan a tomar su decisión.
 3. Cuando todos terminaron, pedí a cada grupo que responda a las preguntas sobre su trabajo y después dialoguen con todos.
 
@@ -230,6 +230,6 @@ Anexo ¿A quién proponemos para…?                       Hombre Mujer
 - Dirigir la cocina de un buen restaurante.
 - Dirigir la cocina de unas colonias de verano para niños y niñas.
 ---
-**Fuente:** *Elegir a la persona adecuada*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Elegir a la persona adecuada*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

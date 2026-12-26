@@ -149,7 +149,7 @@ rama_rovers:
 Una patrulla "enemiga" acampó en un lugar y encendió un fuego para cocinar. Al escuchar ruidos sospechosos, lo apaga, pero no puede frenar el humo. En una noche oscura y sin viento, los demás tienen que llegar hasta ella guiándose por el olor, mientras la patrulla escondida se queda completamente quieta.
 
 ## Desarrollo
-Un juego nocturno para aprender a orientarse con el olfato: hay que encontrar un «campamento enemigo» siguiendo el olor del humo.
+Un juego nocturno para aprender a orientarse con el olfato: hay que encontrar un "campamento enemigo" siguiendo el olor del humo.
 
 La historia del juego es esta: una patrulla enemiga acampó en un lugar y, creyéndose segura, prendió un fuego para cocinar. Pero su centinela oyó ruidos sospechosos, así que apagaron el fuego. Lo que no pudieron frenar fue el humo, y por ese olor los van a encontrar.
 
@@ -179,10 +179,10 @@ Tracking by smell at night is a very important part of scouting. An enemy's patr
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 3: «Tracking by Smell». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 3: "Tracking by Smell". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

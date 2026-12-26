@@ -177,7 +177,7 @@ Investigá qué alimentos enriquecidos se producen en tu país y para qué sirve
 ## Cierre
 - ¿Qué alimentos enriquecidos encontraste?
 - ¿Para qué sirven y a quién benefician?
-- ¿Qué compromiso adquieres para informarte sobre la nutrición?
+- ¿Qué compromiso asumís para informarte sobre la nutrición?
 
 ---
 ## Texto original completo de la actividad

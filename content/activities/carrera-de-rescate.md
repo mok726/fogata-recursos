@@ -4,7 +4,7 @@ title: "Carrera de Arrastre"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/carrera-de-rescate/"
-description: "Juego de salvamento de Baden-Powell: una patrulla corre hasta sus «pacientes», los ata correctamente y los arrastra de vuelta, cuidando que tengan algo bajo la cabeza."
+description: "Juego de salvamento de Baden-Powell: una patrulla corre hasta sus \"pacientes\", los ata correctamente y los arrastra de vuelta, cuidando que tengan algo bajo la cabeza."
 summary: "Llegar a los pacientes, atarlos con el nudo correcto y traerlos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,7 +148,7 @@ rama_rovers:
 Una carrera por patrullas para practicar cómo llevar a un herido arrastrándolo con una soga, hecha rápido pero con los nudos bien atados.
 
 ## Desarrollo
-1. Los jugadores de una patrulla hacen de «pacientes»: es decir, de heridos que no pueden caminar. Se acuestan en el suelo en fila, a unos 90 metros de la línea de largada.
+1. Los jugadores de una patrulla hacen de "pacientes": es decir, de heridos que no pueden caminar. Se acuestan en el suelo en fila, a unos 90 metros de la línea de largada.
 2. Los de la otra patrulla esperan en la largada, cada uno con una soga.
 3. A la señal, cada uno corre hasta un paciente, le ata la soga con un nudo bien hecho y lo arrastra de vuelta hasta la largada.
 4. Antes de arrastrarlo, tiene que ponerle al paciente su propio abrigo doblado debajo de la cabeza, para protegérsela.

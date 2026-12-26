@@ -4,12 +4,12 @@ duration: "1 h 30"
 duration_detail: "Cinco postas de 15 a 20 min, más los traslados."
 layout: "layouts/activity.njk"
 permalink: "/activities/siempre-listos/"
-description: "Un juego de postas por patrulla para hacer un alto: cómo me siento, qué necesito para estar bien (la pirámide de Maslow), cuáles son mis valores (una rosa de los vientos personal), qué significa «Siempre listos» para mí y para la patrulla, y qué quiero vivir de acá al campamento."
-summary: "Cinco postas para pensar qué me importa y qué significa «Siempre listos»."
+description: "Un juego de postas por patrulla para hacer un alto: cómo me siento, qué necesito para estar bien (la pirámide de Maslow), cuáles son mis valores (una rosa de los vientos personal), qué significa \"Siempre listos\" para mí y para la patrulla, y qué quiero vivir de acá al campamento."
+summary: "Cinco postas para pensar qué me importa y qué significa \"Siempre listos\"."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Toujours prêts !» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Toujours prêts !\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/siempre-listos.jpg"
@@ -25,8 +25,8 @@ momento: "día o noche"
 materials:
   - "Tres hojas blancas por scout, dobladas al medio como un cuadernito"
   - "Una lapicera por scout"
-  - "La ilustración del «árbol de los sentimientos» (Blob Tree) impresa"
-  - "Textos sobre el lema «Siempre listos»"
+  - "La ilustración del \"árbol de los sentimientos\" (Blob Tree) impresa"
+  - "Textos sobre el lema \"Siempre listos\""
   - "Una hoja por patrulla cortada como rompecabezas, con tantas piezas como integrantes"
 tools: []
 responsible:
@@ -56,7 +56,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/940-toujours_prets_"
-    caption: "Ficha original: «Toujours prêts !» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Toujours prêts !\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -65,7 +65,7 @@ link:
     caption: "Pirámide de Maslow (Wikipedia)"
     icon: "link"
   - url: "https://sympa-sympa.com/admiration-cest-curieux/quelle-est-ta-place-sur-cet-arbre-13405/"
-    caption: "«Quelle est ta place sur cet arbre ?»: la ilustración del árbol (en francés)"
+    caption: "\"Quelle est ta place sur cet arbre ?\": la ilustración del árbol (en francés)"
     icon: "link"
 files: []
 references:
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -130,18 +130,18 @@ rama_rovers:
 # ¡Siempre Listos!
 
 ## Resumen
-Un juego de postas por patrulla para hacer un alto y ver qué es importante para uno, para la patrulla y para la Tropa, y para proyectarse. ¿Qué significa «Siempre listos» para tus scouts? Cada uno completa un cuadernito personal a lo largo de cinco postas. Es una ficha Sens'Action de Les Scouts (Bélgica) para Éclaireurs (Scouts), pensada en tiempos de incertidumbre (la pandemia) para encarar con tranquilidad la vuelta a la vida de grupo y el campamento.
+Un juego de postas por patrulla para hacer un alto y ver qué es importante para uno, para la patrulla y para la Tropa, y para proyectarse. ¿Qué significa "Siempre listos" para tus scouts? Cada uno completa un cuadernito personal a lo largo de cinco postas. Es una ficha Sens'Action de Les Scouts (Bélgica) para Éclaireurs (Scouts), pensada en tiempos de incertidumbre (la pandemia) para encarar con tranquilidad la vuelta a la vida de grupo y el campamento.
 
 ## Objetivos
 - Identificar lo que es importante para uno, para la patrulla y para la Tropa.
-- Proyectarse y darle sentido personal al lema «Siempre listos».
+- Proyectarse y darle sentido personal al lema "Siempre listos".
 
 ## Preparación
 Prepará cinco lugares para las postas. En el original, por las medidas sanitarias de ese momento, un mismo dirigente acompaña a cada patrulla con el material; pueden hacerlo así o dejar un dirigente fijo en cada posta. Cada scout arma su cuadernito doblando tres hojas al medio.
 
 ## Desarrollo
 
-**Puesta en contexto (5 min).** Explicales que, en un contexto de incertidumbre, les proponen una actividad para hacer un alto sobre lo que sienten y lo que es importante para ellos, y para proyectarse y estar «siempre listos» para convivir bien y salir de campamento tranquilos. Repartí los cuadernitos: los van a completar a lo largo de la actividad.
+**Puesta en contexto (5 min).** Explicales que, en un contexto de incertidumbre, les proponen una actividad para hacer un alto sobre lo que sienten y lo que es importante para ellos, y para proyectarse y estar "siempre listos" para convivir bien y salir de campamento tranquilos. Repartí los cuadernitos: los van a completar a lo largo de la actividad.
 
 ### Posta 1: ¿Cómo me siento? (15 min)
 Poné en el piso la ilustración del árbol de los sentimientos (el Blob Tree, con muchos personajitos en distintas posiciones sobre un árbol). Cada scout busca de uno a cuatro personajes que describan mejor su estado de ánimo actual. Dales un momento a solas, en calma; pueden cerrar los ojos. Explicales que siempre nos habitan muchos sentimientos a la vez, unos con más lugar que otros. Lo anotan en la primera página del cuadernito.
@@ -165,8 +165,8 @@ Cada uno dibuja una brújula o rosa de los vientos ocupando la tercera y la cuar
 - **Sudeste:** tres cosas en las que te destacás.
 - **Sudoeste:** el lema que orienta tu vida.
 
-### Posta 4: ¿Qué significa «Siempre listos» para mí y para mi patrulla? (15 min)
-La patrulla recibe textos sobre el lema «Siempre listos» (Les Scouts los trae en un anexo; pueden usar lo que dice Baden-Powell en «Escultismo para muchachos» o los textos de su organización). Primero hacen una lluvia de ideas sobre el sentido del lema; después cada uno elige la palabra (el valor) que mejor le corresponde y la escribe en una pieza del rompecabezas, que simboliza lo que significa «estar listos» para la patrulla. También la anotan en la quinta página del cuadernito. Después pueden colgar los rompecabezas de todas las patrullas en el local.
+### Posta 4: ¿Qué significa "Siempre listos" para mí y para mi patrulla? (15 min)
+La patrulla recibe textos sobre el lema "Siempre listos" (Les Scouts los trae en un anexo; pueden usar lo que dice Baden-Powell en "Escultismo para muchachos" o los textos de su organización). Primero hacen una lluvia de ideas sobre el sentido del lema; después cada uno elige la palabra (el valor) que mejor le corresponde y la escribe en una pieza del rompecabezas, que simboliza lo que significa "estar listos" para la patrulla. También la anotan en la quinta página del cuadernito. Después pueden colgar los rompecabezas de todas las patrullas en el local.
 
 ### Posta 5: ¿Qué quiero para lo que viene? (20 min)
 Cada uno completa, solo, la sexta página:
@@ -186,9 +186,9 @@ Las propuestas de cada patrulla pueden llevarse al Consejo de Patrulla y tenerse
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Toujours prêts !»
+### Éclaireurs: "Toujours prêts !"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/940-toujours_prets_>
 

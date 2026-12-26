@@ -175,7 +175,7 @@ Investigá sobre un desastre en el cual los bosques jugaron un papel importante.
 ## Cierre
 - ¿Qué aprendiste sobre el rol de los bosques en los desastres naturales?
 - ¿Cómo pueden los bosques proteger a las comunidades?
-- ¿Qué compromiso adquieres para apoyar la conservación de los bosques?
+- ¿Qué compromiso asumís para apoyar la conservación de los bosques?
 
 ---
 ## Texto original completo de la actividad

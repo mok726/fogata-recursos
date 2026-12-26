@@ -3,14 +3,14 @@ title: "Contacto en Mi Ciudad"
 duration: "2 reuniones"
 layout: "layouts/activity.njk"
 permalink: "/activities/contacto-en-mi-ciudad/"
-description: "Cada equipo recibe una carta misteriosa con una cita, como en una película de espías: su «contacto» lo lleva a conocer un proyecto social o comunitario de la ciudad, donde participa unas horas; en la reunión siguiente la Comunidad comparte y reflexiona sobre lo vivido."
+description: "Cada equipo recibe una carta misteriosa con una cita, como en una película de espías: su \"contacto\" lo lleva a conocer un proyecto social o comunitario de la ciudad, donde participa unas horas; en la reunión siguiente la Comunidad comparte y reflexiona sobre lo vivido."
 summary: "Una misión secreta que termina en un proyecto social real de la ciudad."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Contacto en mi ciudad», área Sociabilidad, p. 101. Idea original: Michael Rodríguez Pérez, Equipo REME Perú"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Contacto en mi ciudad\", área Sociabilidad, p. 101. Idea original: Michael Rodríguez Pérez, Equipo REME Perú"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "comunidad"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -139,13 +139,13 @@ Cada equipo recibe una carta misteriosa que le indica un lugar donde se va a enc
 - Juntá información de proyectos de desarrollo o asistencia en tu ciudad, sobre todo hechos por jóvenes o para jóvenes. Sirven la red de apoyo de la Comunidad, el municipio o las organizaciones sociales.
 - Elegí tantos proyectos como equipos y contactá a sus responsables: explicales la actividad y pediles que los chicos observen y, si se puede, participen unas horas.
 - Mejor proyectos que resolvieron un problema concreto y buscan que sus destinatarios salgan adelante por sí mismos (un centro juvenil, una cooperativa, un emprendimiento comunitario, un taller de rehabilitación de adicciones, un taller laboral). No se descartan los asistenciales: hogares, comedores, refugios.
-- Si se puede, alguien de cada proyecto hace de «contacto»: espera al equipo a una hora y en un lugar, con una señal (una flor en el ojal, un diario bajo el brazo, un sombrero raro) o una contraseña, como en las películas de espías. Si no, prepará sobres con pistas para que lleguen solos.
+- Si se puede, alguien de cada proyecto hace de "contacto": espera al equipo a una hora y en un lugar, con una señal (una flor en el ojal, un diario bajo el brazo, un sombrero raro) o una contraseña, como en las películas de espías. Si no, prepará sobres con pistas para que lleguen solos.
 - Visitá antes cada proyecto para formarte opinión.
 - Escribí una carta por equipo: qué van a hacer o adónde ir, sin revelar la misión, y qué materiales llevar.
 
 ## Desarrollo
 1. **Reunión anterior.** Al final de una reunión normal, hablá brevemente de las desigualdades en la comunidad y de la importancia de comprometerse. Con algo de misterio, entregá las cartas. Recordales venir con uniforme, dinero para viajar y más tiempo libre que de costumbre.
-2. **Primera reunión.** Desde el local, después de algunas recomendaciones de conducta y actitud, cada equipo sale a encontrarse con su «contacto» y cumplir su misión.
+2. **Primera reunión.** Desde el local, después de algunas recomendaciones de conducta y actitud, cada equipo sale a encontrarse con su "contacto" y cumplir su misión.
 3. Mantenete en contacto con cada organización: recordales la visita, enterate de cambios de último momento y pediles su opinión sobre la participación de los chicos.
 4. **Segunda reunión.** Cada equipo cuenta a la Comunidad su experiencia de punta a punta. Comparan lo que vieron, sus semejanzas y diferencias, y las distintas formas de acción social.
 5. Puede nacer un vínculo más estable con alguna organización para un servicio prolongado. Si pasa, acompañá el compromiso, aunque sea individual.
@@ -159,11 +159,11 @@ Evalúen después de las visitas, si se puede con los responsables de los proyec
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Contacto en mi ciudad». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Contacto en mi ciudad". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Contacto en mi ciudad» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Contacto en mi ciudad" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CONTACTO EN MI CIUDAD**
 

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Boy Scouts Handbook - Boy Scouts of America (1911)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ references:
     year: 1911
     series: "Project Gutenberg, eBook #29558"
     url: "https://www.gutenberg.org/ebooks/29558"
-  - title: "Juegos de noche: «Caza nocturna» (versión parecida del mismo juego)"
+  - title: "Juegos de noche: \"Caza nocturna\" (versión parecida del mismo juego)"
     author: "Ágora Marianista"
     url: "https://www.marianistas.org/"
 
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/29558"
   image: ""
-  note: "«Boy Scouts Handbook» se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Boy Scouts Handbook\" se publicó en Estados Unidos en 1911, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ rama_rovers:
 # Fuego Fatuo
 
 ## Resumen
-Un juego nocturno de persecución a campo traviesa. Se llama así por el «fuego fatuo», esa lucecita que, según las leyendas, aparece y desaparece de noche en el campo y nadie logra alcanzar.
+Un juego nocturno de persecución a campo traviesa. Se llama así por el "fuego fatuo", esa lucecita que, según las leyendas, aparece y desaparece de noche en el campo y nadie logra alcanzar.
 
 ## Preparación
 1. Elegí un terreno conocido, sin pozos, alambrados, agua ni barrancas, y marcá los límites. Recorrelo de día con el grupo.

@@ -155,7 +155,7 @@ Dos sogas de unos 3 m se atan a una estaca. El tejón sostiene una y el cazador 
 Un juego de dos jugadores con los ojos vendados, atados cada uno a una soga: uno hace ruido y escapa, el otro lo busca para pegarle con un almohadón. Es muy divertido de mirar y queda muy bien en una exhibición scout, en un salón o al aire libre.
 
 1. Se atan dos sogas, de unos 3 metros cada una, a un peso grande puesto en el centro, o se clavan las dos al suelo con una estaca de carpa.
-2. Un jugador hace de «tejón» (un animal que vive en cuevas) y agarra la punta suelta de una soga. El otro hace de «cazador» y agarra la punta de la otra.
+2. Un jugador hace de "tejón" (un animal que vive en cuevas) y agarra la punta suelta de una soga. El otro hace de "cazador" y agarra la punta de la otra.
 3. El tejón lleva una lata con una piedrita adentro. El cazador lleva un almohadón o una almohada.
 4. A los dos se les vendan los ojos.
 5. El tejón corre alrededor del centro haciendo sonar la piedrita en la lata. El cazador lo sigue por el ruido y trata de pegarle con el almohadón.
@@ -177,10 +177,10 @@ This is an excellent game for a Scout display, and can be played either in a hal
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 16: «Baiting the Badger». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. V (General Games for Camp or Playground), juego 16: "Baiting the Badger". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

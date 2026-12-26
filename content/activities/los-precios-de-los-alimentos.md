@@ -181,7 +181,7 @@ Visitá el supermercado semanalmente durante un par de meses para anotar los pre
 ## Cierre
 - ¿Qué alimentos cambiaron más de precio?
 - ¿Cómo afectan estos cambios a las personas pobres?
-- ¿Qué compromiso adquieres para ser un consumidor consciente?
+- ¿Qué compromiso asumís para ser un consumidor consciente?
 
 ---
 ## Texto original completo de la actividad

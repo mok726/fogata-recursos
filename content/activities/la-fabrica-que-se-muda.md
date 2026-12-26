@@ -9,7 +9,7 @@ summary: "Juego de roles sobre una empresa que piensa mudar su fábrica a otro p
 author:
 - "Economistas sin Fronteras (EsF)"
 source:
-- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo «Por una economía más justa» (Granada, 2013), p. 38-39"
+- "Economistas sin Fronteras - Guía didáctica de educación para el desarrollo \"Por una economía más justa\" (Granada, 2013), p. 38-39"
 original: false
 Origin: "Economistas sin Fronteras - Por una economía más justa (2013)"
 version: "DRAFT"
@@ -61,7 +61,7 @@ link:
   icon: "link"
 files: []
 references:
-- title: "Guía didáctica de educación para el desarrollo «Por una economía más justa»"
+- title: "Guía didáctica de educación para el desarrollo \"Por una economía más justa\""
   author: "Economistas sin Fronteras"
   year: 2013
   series: "Educación para el desarrollo (edición de Granada; original de Madrid, 2009)"
@@ -70,7 +70,7 @@ license:
   name: "© Economistas sin Fronteras – Todos los derechos reservados"
   url: "https://ecosfron.org/"
   image: ""
-  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía «Por una economía más justa» (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron «recopiladas de diversas fuentes» sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
+  note: "Titular de los derechos: Economistas sin Fronteras (EsF), guía \"Por una economía más justa\" (Granada, 2013; edición original de Madrid, 2009). La guía dice que sus actividades fueron \"recopiladas de diversas fuentes\" sin nombrarlas. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos."
   pending: "Autorización de Economistas sin Fronteras para adaptar y publicar estas actividades: solicitada el 23/12/2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -154,12 +154,12 @@ Salgan de los roles y conversen: ¿cómo se sintió cada equipo? ¿La decisión 
 
 ## Notas para el educador
 - **Opción local:** podés ubicar el caso en tu país, por ejemplo una empresa con fábricas en una provincia que piensa producir en otro país, o al revés, una empresa extranjera que piensa instalarse en tu ciudad. Así el grupo puede verse en los dos lados.
-- Cuidá que el equipo de los trabajadores del Sur no quede reducido a «los que aceptan cualquier cosa»: también tienen intereses, necesidades y derechos.
+- Cuidá que el equipo de los trabajadores del Sur no quede reducido a "los que aceptan cualquier cosa": también tienen intereses, necesidades y derechos.
 - Para ver la misma cuestión desde el lado de las empresas, ver [El Juego de las Multinacionales](/activities/el-juego-de-las-multinacionales/).
 
 ## Texto original completo de la actividad
 
-**Versión original (Economistas sin Fronteras, «Por una economía más justa», Granada, 2013, p. 38-39):**
+**Versión original (Economistas sin Fronteras, "Por una economía más justa", Granada, 2013, p. 38-39):**
 
 **Actividad 9. El papel de las empresas multinacionales**
 
@@ -193,4 +193,4 @@ Preguntas para guiar el debate:
 **Materiales necesarios:** copias del caso para cada grupo.
 
 ---
-**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo «Por una economía más justa».* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/
+**Cita:** Economistas sin Fronteras (2013). *Guía didáctica de educación para el desarrollo "Por una economía más justa".* Granada: Economistas sin Fronteras (proviene de la edición de Madrid, 2009). Ilustraciones de Eba Armendáriz Echániz. https://ecosfron.org/

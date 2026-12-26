@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -142,7 +142,7 @@ Las **bolitas** fueron, durante décadas, el juego de bolsillo de los chicos arg
 
 ## Preparación
 1. Buscá un lugar de tierra firme y lisa.
-2. Acordá desde el principio que se juega **«de mentiritas»**: al final, cada uno se lleva sus propias bolitas.
+2. Acordá desde el principio que se juega **"de mentiritas"**: al final, cada uno se lleva sus propias bolitas.
 
 ## Desarrollo
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -164,7 +164,7 @@ El ozono nos protege allá arriba, en la estratósfera, pero a nivel del suelo e
 2. Asegúrense de tener acceso a internet o a una biblioteca.
 
 ## Desarrollo
-1. Pregunten al grupo: ¿alguna vez vieron o sintieron el «smog de verano»?
+1. Pregunten al grupo: ¿alguna vez vieron o sintieron el "smog de verano"?
 2. Averigüen si el servicio meteorológico o la agencia ambiental de su región mide el ozono del aire, y consigan los datos de medición.
 3. Investiguen qué significa un nivel alto de ozono para la salud.
 4. Repasen por qué el ozono es importante para nosotros: ¿dónde nos protege y dónde nos hace daño?
@@ -174,7 +174,7 @@ El ozono nos protege allá arriba, en la estratósfera, pero a nivel del suelo e
 2. ¿Qué podemos hacer los días de ozono alto?
 3. ¿Qué actividades humanas aumentan el ozono a nivel del suelo?
 
-> **Nota para el educador:** esta ficha complementa «Ozono y Quemaduras de Sol», que trata la capa de ozono que nos protege de los rayos UV. Si en su zona no se mide el ozono, busquen los datos de la ciudad más cercana que sí lo mida.
+> **Nota para el educador:** esta ficha complementa "Ozono y Quemaduras de Sol", que trata la capa de ozono que nos protege de los rayos UV. Si en su zona no se mide el ozono, busquen los datos de la ciudad más cercana que sí lo mida.
 
 ## Texto original completo de la actividad
 

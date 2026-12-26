@@ -158,17 +158,17 @@ rama_rovers:
 # Goles para los Objetivos
 
 ## Resumen
-Un partido para generar ideas: cada vez que un equipo mete un gol, gana un «gol» en forma de idea o palabra relacionada con el problema o desafío que está trabajando, y la usa como inspiración para su proyecto.
+Un partido para generar ideas: cada vez que un equipo mete un gol, gana un "gol" en forma de idea o palabra relacionada con el problema o desafío que está trabajando, y la usa como inspiración para su proyecto.
 
 ## Desarrollo
 1. Los protagonistas juegan en equipos un partido de fútbol, básquet u otro deporte con arcos.
 2. Cada vez que un equipo hace un gol, recibe una idea o palabra relacionada con el problema en el que está trabajando.
-3. Los equipos juntan esos «goles» y los usan como inspiración para generar más ideas para su proyecto.
+3. Los equipos juntan esos "goles" y los usan como inspiración para generar más ideas para su proyecto.
 4. Opcional: compiten por juntar más goles, ideas, presupuesto u otros recursos para su proyecto.
 
 ## Notas para el educador
 - **Sugerencia:** prepará antes un mazo de tarjetas con palabras disparadoras (agua, reciclar, vecinos, plaza, energía, escuela…) y al final del partido cada equipo arma una propuesta usando sus tarjetas.
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

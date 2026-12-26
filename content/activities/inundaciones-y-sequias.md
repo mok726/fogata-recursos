@@ -9,7 +9,7 @@ summary: "Prepararse jugando para inundaciones y sequías, que el cambio climát
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Todas por el Planeta (2022): «Inundaciones y sequías: Tu lugar imaginario» (Para niñas de 7 a 10 años); «Inundaciones y sequías: ¿Demasiado húmedo o demasiado seco?» (Para niñas de 11 a 15 años); «Inundaciones y sequías (cuento de una vida y lugar resiliente)» (Para niñas de 16+ años)"
+  - "AMGS – Todas por el Planeta (2022): \"Inundaciones y sequías: Tu lugar imaginario\" (Para niñas de 7 a 10 años); \"Inundaciones y sequías: ¿Demasiado húmedo o demasiado seco?\" (Para niñas de 11 a 15 años); \"Inundaciones y sequías (cuento de una vida y lugar resiliente)\" (Para niñas de 16+ años)"
 original: false
 Origin: "AMGS - Todas por el Planeta"
 version: "DRAFT"
@@ -99,7 +99,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Todas por el Planeta» para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Todas por el Planeta\" para Latinoamérica y el Caribe, financiado por la Fundación Sueca del Código Postal, con asesoría técnica de la FAO (alianza YUNGA). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -152,7 +152,7 @@ rama_rovers:
 # Inundaciones y Sequías
 
 ## Resumen
-El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequías más largas. Esta actividad ayuda a reconocer los desastres naturales más comunes en la zona y a pensar cómo prepararse para inundaciones y sequías, con una propuesta distinta para cada rama. Pertenece al subtema «El tiempo» de la etapa «Explora los problemas».
+El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequías más largas. Esta actividad ayuda a reconocer los desastres naturales más comunes en la zona y a pensar cómo prepararse para inundaciones y sequías, con una propuesta distinta para cada rama. Pertenece al subtema "El tiempo" de la etapa "Explora los problemas".
 
 ## Objetivos
 - Reconocer distintos tipos de desastres naturales y cuáles son comunes en la zona.
@@ -171,7 +171,7 @@ El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequí
 
 ### Manada: Tu lugar imaginario (60 min)
 1. **¿Qué son los desastres naturales? (10 min)** En equipos, armen una definición con ejemplos. ¿Escucharon de desastres en nuestro país? ¿Por qué el cambio climático los hace más frecuentes? Leé la explicación del ciclo del agua.
-2. **Desastres con el cuerpo (15 min).** En equipos de 4 o 5, tienen 10 segundos para representar un desastre sólo con el cuerpo, sin hablar. Contá de 10 a 0 y gritá «¡Estatuas!». Los otros equipos adivinan qué representaron. Si les cuesta, dales ideas: tornado, incendio forestal, inundación, ola de frío, sequía, ciclón, ola de calor, alud, nevada. Jueguen algunas rondas.
+2. **Desastres con el cuerpo (15 min).** En equipos de 4 o 5, tienen 10 segundos para representar un desastre sólo con el cuerpo, sin hablar. Contá de 10 a 0 y gritá "¡Estatuas!". Los otros equipos adivinan qué representaron. Si les cuesta, dales ideas: tornado, incendio forestal, inundación, ola de frío, sequía, ciclón, ola de calor, alud, nevada. Jueguen algunas rondas.
 3. **Charla (10 min).** ¿Qué aprendieron? Si pasara un desastre así, ¿qué necesitarían para estar preparados? Piensen en cosas, pero también en habilidades, conocimientos y actitudes.
 4. **Proteger el lugar (20 min).** Cada uno dibuja un lugar imaginario donde vive gente (una casa, un pueblo, una chacra), con sus personas, animales y plantas. Después se dividen en dos grupos:
    - Grupo 1: se acerca una tormenta que va a traer una gran inundación. Agreguen al dibujo todo lo que proteja el lugar para que el agua no entre y no haga daño. ¡Piensen en la gente, las casas, los animales y las plantas!
@@ -182,7 +182,7 @@ El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequí
 
 ### Scouts: ¿Demasiado húmedo o demasiado seco? (90 min)
 1. **Definición (5 min).** Definan juntos qué es un desastre natural. ¿Conocen alguno que haya pasado en el país?
-2. **Desastres con el cuerpo (10 min).** El mismo juego de la Manada, con cuenta regresiva y «¡Estatuas!».
+2. **Desastres con el cuerpo (10 min).** El mismo juego de la Manada, con cuenta regresiva y "¡Estatuas!".
 3. **Charla (15 min).** ¿Fue fácil? ¿Conocían todos los desastres? ¿Saben por qué el cambio climático los provoca? Al subir la temperatura de la Tierra cambia el ciclo del agua: los desastres y los fenómenos extremos son más frecuentes y más graves, con lluvias muy fuertes en poco tiempo o sequías muy largas. ¿Vivieron o escucharon de alguna inundación o sequía? ¿Qué daños causó a personas, edificios, plantas y animales? ¿Cómo reaccionó la gente durante y después? Cuidá que la charla sea segura y respetuosa.
 4. **Prepararse para una inundación (20 min).** Imaginen que viven todos en un pueblo y se enteran de que viene una tormenta que va a provocar una gran inundación. ¡Tienen 15 minutos para prepararse! En cuatro grupos, con los materiales disponibles: el grupo 1 protege a las personas; el 2, las casas y edificios; el 3, los campos y cultivos; el 4, los animales. Después, cada grupo presenta lo que construyó.
 5. **Charla (5 min).** ¿Fue fácil o difícil? ¿Qué lo habría hecho más fácil (tiempo, materiales, forma de construir)? ¿Qué facilitaría prepararse en la vida real? ¿Los cuatro grupos pudieron coordinarse?
@@ -190,7 +190,7 @@ El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequí
 7. **Charla final (15 min).** ¿Cómo trabajaron juntos esta vez? ¿Cómo fue con tan pocos materiales? Armen una lista de al menos cinco cosas para preparar a la familia y a la comunidad. Las mujeres y las chicas viven los desastres de otra forma: como no se las trata igual, muchas veces tienen menos información sobre cómo prepararse, no pueden usar los refugios públicos o tienen menos chances de saber nadar. Por eso es tan importante compartir lo aprendido con las chicas y mujeres de la comunidad.
 
 ### Caminantes y Rovers: Una vida, muchos desastres (90 min)
-1. **Contar una historia (20 min).** Definan juntos qué es un desastre natural y qué desastres vivió la comunidad. En parejas, armen en cinco minutos el perfil de una chica de nuestro país: nombre, de dónde es, su familia, sus sueños, sus cualidades. Después cuenten su vida, desde su punto de vista, desde que nace hasta el final: uno empieza por el nacimiento, con todo el detalle posible y sin apurarse. Cada tanto, quien coordina anuncia un hecho («En esa época hubo una sequía que duró meses»); ahí cambia el narrador, que cuenta cómo ese hecho afecta la vida de la chica y cómo responde. Sigan unos 10 minutos. Usá los fenómenos más probables en tu zona: ola de calor o de frío, tornado, alud, lluvias intensas, sequía, nevada, incendio forestal, inundación. Si una pareja se traba, preguntá: ¿puede cumplir sus sueños? ¿Cómo se siente? ¿Qué les pasa a su familia y amigos? ¿Cómo sería su historia si fuera varón?
+1. **Contar una historia (20 min).** Definan juntos qué es un desastre natural y qué desastres vivió la comunidad. En parejas, armen en cinco minutos el perfil de una chica de nuestro país: nombre, de dónde es, su familia, sus sueños, sus cualidades. Después cuenten su vida, desde su punto de vista, desde que nace hasta el final: uno empieza por el nacimiento, con todo el detalle posible y sin apurarse. Cada tanto, quien coordina anuncia un hecho ("En esa época hubo una sequía que duró meses"); ahí cambia el narrador, que cuenta cómo ese hecho afecta la vida de la chica y cómo responde. Sigan unos 10 minutos. Usá los fenómenos más probables en tu zona: ola de calor o de frío, tornado, alud, lluvias intensas, sequía, nevada, incendio forestal, inundación. Si una pareja se traba, preguntá: ¿puede cumplir sus sueños? ¿Cómo se siente? ¿Qué les pasa a su familia y amigos? ¿Cómo sería su historia si fuera varón?
 2. **Charla (10 min).** ¿Cómo se sintió tener que cambiar la historia con cada hecho? ¿Qué consecuencias tuvo cada uno? ¿La vida habría sido distinta si fuera un varón?
 3. **La resiliencia (5 min).** La vida de la chica podría haber sido muy distinta en una comunidad mejor preparada. ¿Qué significa estar preparado? ¿Quiénes tienen que estarlo? Una comunidad **resiliente a los desastres** puede adaptarse y recuperarse: avisa con tiempo, protege a su gente durante el desastre y se recupera rápido después, sin esfuerzos extraordinarios. Los gobiernos y comunidades que trabajan en esto se preparan mejor para los desastres que trae el cambio climático.
 4. **Diseñar un lugar resiliente (45 min).** En equipos chicos, diseñen un lugar imaginario (ciudad, pueblo o paraje) perfectamente resiliente, con dibujos, planos o mapas. ¡No tiene que ser realista! Preguntas guía: ¿qué necesita para resistir cada tipo de desastre? ¿Cómo puede evitarlos, prepararse o avisar? ¿Qué personas, edificios, trabajos y servicios (como la salud) necesitan más protección? Ideas: juntar agua de lluvia para evitar la erosión y las inundaciones; no construir cerca de la costa; un buen sistema de agua con reservas para la sequía; edificios firmes contra tornados; refugios en toda la ciudad; centros comunitarios que avisen de los riesgos y organicen la respuesta; una universidad que investigue y junte datos para prever fenómenos. A los 20 minutos, cada equipo presenta su lugar en dos minutos.
@@ -207,11 +207,11 @@ El cambio climático altera el ciclo del agua: hay lluvias más fuertes y sequí
 - Esta actividad puede movilizar a quien haya vivido un desastre: tené en cuenta el bienestar del grupo y, si te parece mejor, elegí otra actividad del subtema.
 
 ## Notas para el educador
-- **Sobre el original:** «Todas por el Planeta» es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
+- **Sobre el original:** "Todas por el Planeta" es un programa de la AMGS pensado para grupos de Guías (sólo chicas) de Latinoamérica y el Caribe, con un cuadernillo por edad: 7 a 10, 11 a 15 y 16 años o más. Acá va para grupos mixtos: el enfoque de género se mantiene, porque es el corazón del programa. Cada rama tiene su propia actividad: elegí la de tu rama, o la de la rama vecina si tu grupo es más chico o más grande.
 - En Argentina, las alertas oficiales las emite el Servicio Meteorológico Nacional; vale mostrarles dónde consultarlas.
 - En línea, el original usa una ruleta virtual con categorías (comida, ropa, herramientas, conocimientos, primeros auxilios) para que cada uno nombre algo de su casa que sirva para prepararse.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. «Inundaciones y sequías: Tu lugar imaginario» (Para niñas de 7 a 10 años); «Inundaciones y sequías: ¿Demasiado húmedo o demasiado seco?» (Para niñas de 11 a 15 años); «Inundaciones y sequías (cuento de una vida y lugar resiliente)» (Para niñas de 16+ años).
+Asociación Mundial de las Guías Scouts. 2022. *Todas por el Planeta*. "Inundaciones y sequías: Tu lugar imaginario" (Para niñas de 7 a 10 años); "Inundaciones y sequías: ¿Demasiado húmedo o demasiado seco?" (Para niñas de 11 a 15 años); "Inundaciones y sequías (cuento de una vida y lugar resiliente)" (Para niñas de 16+ años).

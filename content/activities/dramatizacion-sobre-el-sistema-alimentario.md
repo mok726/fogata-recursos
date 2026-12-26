@@ -178,7 +178,7 @@ Asigná roles de personas en el sistema alimentario y dramatiza situaciones dond
 ## Cierre
 - ¿Qué roles te parecieron más difíciles?
 - ¿Cómo afectan los desafíos a las personas del sistema alimentario?
-- ¿Qué compromiso adquieres para valorar a quienes producen nuestros alimentos?
+- ¿Qué compromiso asumís para valorar a quienes producen nuestros alimentos?
 
 ---
 ## Texto original completo de la actividad

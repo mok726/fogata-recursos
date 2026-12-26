@@ -8,9 +8,9 @@ summary: "Un día viviendo el poder feudal desde arriba y desde abajo."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Señores feudales», área Sociabilidad, p. 183. Idea original: «15 juegos de educación en el desarrollo para scouts», Oficina Scout Mundial"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Señores feudales\", área Sociabilidad, p. 183. Idea original: \"15 juegos de educación en el desarrollo para scouts\", Oficina Scout Mundial"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "edad-media"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -75,7 +75,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2003
-  - entity: "Idea original: «15 juegos de educación en el desarrollo para scouts», Oficina Scout Mundial"
+  - entity: "Idea original: \"15 juegos de educación en el desarrollo para scouts\", Oficina Scout Mundial"
     role: "idea original y redacción (según el libro)"
     year: 2003
   - entity: "Mariano S. Cosentino"
@@ -142,7 +142,7 @@ El feudalismo fue el sistema social y económico de gran parte de Europa en la E
 5. El Equipo de Unidad cuida que se cumplan los papeles y evita situaciones riesgosas u ofensivas. Observa cómo actúa cada uno: si interpreta bien su papel, si acepta órdenes, cómo reacciona ante la autoridad, si tiende a la justicia o al abuso.
 
 ## Cierre
-A la noche, la Unidad se reúne. Cada uno cuenta libremente cómo le fue, cómo se vio a sí mismo y a los demás. El Equipo motiva una reflexión sobre el poder, la autoridad, los prejuicios y los derechos: la historia, cómo se ejerce hoy la autoridad, la discriminación y la desigualdad de oportunidades que siguen existiendo, las actitudes «feudales» que vieron en sí mismos, la dignidad de las personas. Cierra hablando del respeto por los derechos humanos y de ejercer la autoridad con justicia y prudencia, que se aprende en los actos más chicos, sobre todo cuando uno tiene autoridad sobre otros.
+A la noche, la Unidad se reúne. Cada uno cuenta libremente cómo le fue, cómo se vio a sí mismo y a los demás. El Equipo motiva una reflexión sobre el poder, la autoridad, los prejuicios y los derechos: la historia, cómo se ejerce hoy la autoridad, la discriminación y la desigualdad de oportunidades que siguen existiendo, las actitudes "feudales" que vieron en sí mismos, la dignidad de las personas. Cierra hablando del respeto por los derechos humanos y de ejercer la autoridad con justicia y prudencia, que se aprende en los actos más chicos, sobre todo cuando uno tiene autoridad sobre otros.
 
 ## Seguridad
 - Límites claros desde el principio: nada de humillaciones, castigos físicos, privar de comida, agua o descanso, ni tareas riesgosas. Los siervos comen lo mismo que todos, solo que después.
@@ -151,11 +151,11 @@ A la noche, la Unidad se reúne. Cada uno cuenta libremente cómo le fue, cómo 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Señores feudales». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Señores feudales". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Señores feudales» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Señores feudales" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **SEÑORES FEUDALES**
 

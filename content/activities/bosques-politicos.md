@@ -181,7 +181,7 @@ Elegí un ejemplo de cómo ha sido usado el bosque como un sitio de resistencia 
 ## Cierre
 - ¿Qué aprendiste sobre los movimientos de resistencia en los bosques?
 - ¿Cómo pueden los bosques ser sitios de lucha por la justicia social?
-- ¿Qué compromiso adquieres para apoyar movimientos de justicia ambiental?
+- ¿Qué compromiso asumís para apoyar movimientos de justicia ambiental?
 
 ---
 ## Texto original completo de la actividad

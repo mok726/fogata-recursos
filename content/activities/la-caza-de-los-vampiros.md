@@ -11,7 +11,7 @@ summary: "Vampiros que convierten, cazadores que liberan."
 author:
   - "Ágora Marianista"
 source:
-  - "«Juegos de noche» (Ágora Marianista, marianistas.org)"
+  - "\"Juegos de noche\" (Ágora Marianista, marianistas.org)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -80,7 +80,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ágora Marianista"
-    role: "autor del texto original («Juegos de noche»)"
+    role: "autor del texto original (\"Juegos de noche\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -146,7 +146,7 @@ Los vampiros cazan víctimas y las convierten; los cazadores cazan vampiros y lo
 2. Para empezar, las víctimas tienen un tiempo para esconderse. Después se suelta a los vampiros, que tienen que cazar a las víctimas agarrándolas. Las víctimas atrapadas pasan a ser **vampiros convertidos**.
 3. Un rato después de soltar a los vampiros, salen los cazadores a cazarlos. Se caza igual, y el vampiro cazado se lleva a una zona llamada **santuario**, donde nadie puede cazar.
 4. En el santuario, un dirigente le dice al cazador si es un vampiro original o convertido. Si es original, queda atrapado en el santuario. Si es convertido, vuelve a ser víctima.
-5. El vampiro atrapado queda así hasta que otro vampiro le traiga una víctima al santuario para que la «muerda».
+5. El vampiro atrapado queda así hasta que otro vampiro le traiga una víctima al santuario para que la "muerda".
 6. El juego termina cuando lo decide el dirigente: ganan los vampiros si hay más vampiros que víctimas, y al revés.
 
 ## Cierre
@@ -154,12 +154,12 @@ Los vampiros cazan víctimas y las convierten; los cazadores cazan vampiros y lo
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
-- La «mordida» es un toque en el hombro: nada de morder de verdad.
+- La "mordida" es un toque en el hombro: nada de morder de verdad.
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
 - El original es muy breve: los detalles que faltan (tiempos, límites, cómo se gana) se acuerdan según el lugar y el grupo.
 
@@ -172,6 +172,6 @@ En este juego se divide a la gente en 2 grupos iguales. Un grupo será el grupo 
 Cuando pase un pequeño tiempo desde la suelta de los vampiros, los cazadores van a la caza de los mismos. Se caza del mismo modo y el vampiro cazado se lleva a una zona llamada santuario en la cual ninguno podrá cazar. En esta zona un monitor preguntará al cazador si es vampiro original o convertido. Si es vampiro original se queda atrapado en el santuario. Si es convertido pasa a ser de nuevo víctima. El vampiro atrapado queda en este estado hasta que un vampiro le traiga una víctima al santuario para que el atrapado lo "muerda". El juego termina cuando quiera el monitor y ganan los vampiros si hay más vampiros que víctimas y viceversa.
 
 ---
-**Fuente:** «Juegos de noche», documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego «La caza de los vampiros».
+**Fuente:** "Juegos de noche", documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego "La caza de los vampiros".
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

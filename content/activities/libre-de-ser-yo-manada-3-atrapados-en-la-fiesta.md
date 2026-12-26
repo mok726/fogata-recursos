@@ -67,7 +67,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). «Libre de Ser Yo» fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). \"Libre de Ser Yo\" fue desarrollado por la AMGS junto con un programa de autoestima de una empresa de cosmética y el Centro de Investigación de la Apariencia (Reino Unido); acá no se menciona ni se promociona ninguna marca. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -137,14 +137,14 @@ Cuando nos comparamos con otros, solemos fijarnos en lo que no nos gusta de noso
 ## Desarrollo
 ### Calentamiento (10 min)
 1. Recordá el mensaje de la sesión 2 sobre los medios. Contá que hoy van a pensar cómo evitar compararse con los estándares de belleza que vemos y escuchamos.
-2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta «¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?».
-3. Un momento para recordar el desafío «Sos una estrella» del diario.
+2. **Promesa Libre de Ser Yo:** con la pose acordada, el grupo responde a la pregunta "¿Están listos para ser Aliados de la Confianza en la Apariencia Física y ayudar a todo el mundo a sentirse libres de ser como son?".
+3. Un momento para recordar el desafío "Sos una estrella" del diario.
 4. Mancha con cuatro que persiguen: quien es tocado hace forma de estrella (brazos y piernas abiertos) y cuenta un ejemplo de su desafío.
 5. A los pocos minutos, preguntá: ¿cuántos ejemplos eran sobre el aspecto y cuántos sobre la forma de ser o lo que esa persona sabe hacer? Remarcá que queremos a nuestra familia y amigos sin importar cómo se ven, y que nuestros amigos tampoco nos eligen por el aspecto.
 
 ### Actividad 1: Atrapados en la fiesta (20 min)
 1. Leé la historia:
-   > Hana escucha la música antes de ver las luces: ¡parece una fiestaza! Al entrar ve a su amiga Rafa. Trata de sonreírle, pero sólo puede pensar en cuánto le gustaría ser tan flaca como ella y tener la piel tan suave. De golpe se le van las ganas de bailar y se queda sola en un rincón. Otro amigo, Khalil, se le acerca. Hablan de lo buena que está la música, pero Khalil murmura: «¡Mirá qué alta y flaca es esa chica! Si nos sacan una foto, yo no me pongo al lado: soy muy petiso». Rafa se suma y grita: «¡Hana, tu pelo está divino! ¡Ojalá el mío fuera así de largo y sedoso!».
+   > Hana escucha la música antes de ver las luces: ¡parece una fiestaza! Al entrar ve a su amiga Rafa. Trata de sonreírle, pero sólo puede pensar en cuánto le gustaría ser tan flaca como ella y tener la piel tan suave. De golpe se le van las ganas de bailar y se queda sola en un rincón. Otro amigo, Khalil, se le acerca. Hablan de lo buena que está la música, pero Khalil murmura: "¡Mirá qué alta y flaca es esa chica! Si nos sacan una foto, yo no me pongo al lado: soy muy petiso". Rafa se suma y grita: "¡Hana, tu pelo está divino! ¡Ojalá el mío fuera así de largo y sedoso!".
 2. Charla de cinco minutos: ¿cómo se compararon Hana y sus amigos con otros? ¿Cómo los hizo sentir?
 3. Presentá el término **trampa de la comparación**: los amigos de Hana se comparan entre sí, siempre piensan que otro se ve mejor y eso los hace sentir mal.
 4. Rafa dice que le gustaría verse como Hana. ¿Qué nos dice eso de lo tonta que es la trampa? *Mientras Hana quería parecerse a Rafa, Rafa quería parecerse a Hana: ¡nadie gana comparándose! Dan vueltas en círculo.*
@@ -153,28 +153,28 @@ Cuando nos comparamos con otros, solemos fijarnos en lo que no nos gusta de noso
 ### Actividad 2: El gran escape (20 min)
 1. Como Aliados, ¡a ayudar a Hana a salir del rincón y sumarse a la pista! Unos voluntarios marcan la pista de baile en el centro con tiza o soga.
 2. En parejas alrededor de la pista: uno es **Hana** y el otro su **Aliado**. Las Hanas se quedan afuera de la pista con cara triste; los Aliados bailan en el centro.
-3. Los Aliados tienen que convencer a su Hana de entrar con las ideas que charlaron: «No te compares. Acordate de que sos mi amiga porque sos buena y divertida, no por cómo te ves. ¡Vení a bailar, bailás bárbaro!». Regla: el Aliado puede hablar; Hana sólo puede hacer mímica.
+3. Los Aliados tienen que convencer a su Hana de entrar con las ideas que charlaron: "No te compares. Acordate de que sos mi amiga porque sos buena y divertida, no por cómo te ves. ¡Vení a bailar, bailás bárbaro!". Regla: el Aliado puede hablar; Hana sólo puede hacer mímica.
 4. A los cinco minutos, cambian de rol. Los nuevos Aliados tienen que usar una razón distinta de la de su compañero.
 5. Al final, siéntense en la pista. Algunos voluntarios cuentan la forma favorita (¡o más convincente!) en que los Aliados invitaron a Hana.
 
 ### Reflexión (10 min)
 1. Con el diario, cada uno se convierte en su propio Aliado: piensa una frase que podría decirse para sentirse bien, sobre todo si alguna vez se siente como Hana.
-2. La escriben en el diario. Ideas: «Acordate: mis amigos me quieren porque…», «Soy muy bueno en…», «¡Mi cuerpo es increíble porque…!», «¡Soy mucho más que mi aspecto!», «Todos somos lindos de una forma especial».
+2. La escriben en el diario. Ideas: "Acordate: mis amigos me quieren porque…", "Soy muy bueno en…", "¡Mi cuerpo es increíble porque…!", "¡Soy mucho más que mi aspecto!", "Todos somos lindos de una forma especial".
 
 ## Cierre
 **Desafío para casa: Mi espejo.** Pararse frente a un espejo en un lugar tranquilo y seguro, mirarse y leer la frase del diario. Repetirla algunas veces durante la semana.
 
 ## Notas para el educador
-- **Sobre el original:** «Libre de Ser Yo» es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
+- **Sobre el original:** "Libre de Ser Yo" es un programa de la AMGS basado en investigación sobre la confianza en la apariencia física. Tiene cinco sesiones de alrededor de una hora que se hacen **todas y en orden**: sólo así se logra el efecto que buscan, y así se gana la insignia. El original pide no saltear ni cambiar actividades; en esta adaptación sólo se cambió el lenguaje y algún ejemplo.
 - **Para quien coordina:** escriban al inicio un **acuerdo de espacio seguro** y tengánlo a la vista en cada sesión; empiecen cada sesión con la **promesa Libre de Ser Yo**; dejen silencios en las charlas (si no sale nada, reformulá la pregunta o pasá a parejas); y nunca dejes que los chicos digan en voz alta ejemplos de estándares de belleza o de burlas, ni siquiera actuando: esos ejemplos los lee sólo quien coordina.
 - Guardá cualquier ejemplo visual de estándares de belleza (fotos de publicidad) apenas termines de usarlo.
 - La comparación es una trampa: cuando nos comparamos, baja la confianza en nuestra apariencia; y cuando la confianza es baja, nos comparamos más. Es un círculo vicioso.
 - Si al grupo le cuesta, preguntá: ¿están comparando cosas que les gustan o que no les gustan de su cuerpo?
-- Si alguien dice «pero las manchas de nacimiento se ven raras», preguntá si una mancha hace a alguien buena o mala persona, y explicá que somos mucho más que nuestro aspecto: los estándares nos dicen que todos deberíamos vernos iguales, pero todos somos distintos, ¡y el mundo sería aburridísimo si no!
-- Evitá los mensajes superficiales («todos somos perfectos»): que piensen en serio en lo que ellos, y su cuerpo, pueden hacer.
+- Si alguien dice "pero las manchas de nacimiento se ven raras", preguntá si una mancha hace a alguien buena o mala persona, y explicá que somos mucho más que nuestro aspecto: los estándares nos dicen que todos deberíamos vernos iguales, pero todos somos distintos, ¡y el mundo sería aburridísimo si no!
+- Evitá los mensajes superficiales ("todos somos perfectos"): que piensen en serio en lo que ellos, y su cuerpo, pueden hacer.
 - Animalos a buscar un momento y un lugar tranquilo para el desafío del espejo: es una de las formas que más ayudan a mejorar la confianza en la apariencia.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), «Sesión 3: Atrapados en la Fiesta / El Gran Escape».
+Asociación Mundial de las Guías Scouts. *Libre de Ser Yo*. Libre de Ser Yo – Paquete de actividades para edades menores (7-10 años), "Sesión 3: Atrapados en la Fiesta / El Gran Escape".

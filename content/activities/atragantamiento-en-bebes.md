@@ -81,7 +81,7 @@ references:
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP/preguntas"
   - title: "Ministerio de Salud de la Nación: Atragantamiento"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/situaciones/atragantamiento"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -163,7 +163,7 @@ Se aprende a distinguir un atragantamiento leve de uno grave en un bebé (menor 
 - Tener claro que esto es una orientación y que el entrenamiento real se hace en un curso.
 
 ## Preparación
-- Conviene haber hecho antes **[«¡Se Atragantó!»](/activities/se-atraganto/)** (la versión de adultos).
+- Conviene haber hecho antes **["¡Se Atragantó!"](/activities/se-atraganto/)** (la versión de adultos).
 - Conseguí al instructor y los muñecos. Ubicá una silla por grupo.
 
 ## Desarrollo
@@ -173,10 +173,10 @@ Se aprende a distinguir un atragantamiento leve de uno grave en un bebé (menor 
 2. **La secuencia (10 min).** El instructor la muestra con el muñeco, sentado o arrodillado:
    1. **Boca abajo:** apoyá al bebé boca abajo a lo largo de tu antebrazo, con el antebrazo sobre tu muslo y **la cabeza más baja que el cuerpo**. Sostenele la cabeza tomándolo de la mandíbula, sin apretarle el cuello.
    2. **5 golpes en la espalda:** con el talón de la otra mano, 5 golpes firmes **entre los omóplatos**. Fijate después de cada uno si salió el objeto.
-   3. **Darlo vuelta:** poné la otra mano en su espalda sosteniéndole la nuca, «hacé un sándwich» con el bebé entre tus dos antebrazos y giralo boca arriba sobre el otro antebrazo, con la cabeza siempre más baja.
+   3. **Darlo vuelta:** poné la otra mano en su espalda sosteniéndole la nuca, "hacé un sándwich" con el bebé entre tus dos antebrazos y giralo boca arriba sobre el otro antebrazo, con la cabeza siempre más baja.
    4. **5 compresiones en el pecho:** con **dos dedos** en el centro del pecho, **justo debajo de la línea de las tetillas**, 5 compresiones firmes, un poco más lentas que en la RCP.
    5. **Alterná** 5 golpes y 5 compresiones hasta que salga el objeto, el bebé llore o tosa, o pierda el conocimiento.
-   6. **Si pierde el conocimiento:** apoyalo sobre una superficie firme, que llamen al 107 si nadie lo hizo y empezá la RCP de bebé (ver **[«RCP en Chicos y Bebés»](/activities/rcp-en-chicos-y-bebes/)**). Antes de cada par de respiraciones, mirale la boca: si **ves** el objeto, sacalo con el dedo; si no lo ves, no lo busques.
+   6. **Si pierde el conocimiento:** apoyalo sobre una superficie firme, que llamen al 107 si nadie lo hizo y empezá la RCP de bebé (ver **["RCP en Chicos y Bebés"](/activities/rcp-en-chicos-y-bebes/)**). Antes de cada par de respiraciones, mirale la boca: si **ves** el objeto, sacalo con el dedo; si no lo ves, no lo busques.
    7. **Después:** aunque se recupere, **siempre** lo tiene que ver un médico.
 3. **Qué no hacer nunca (5 min).** Compresiones en la panza (pueden lastimarle los órganos), meter los dedos a ciegas (empujan el objeto más adentro), sacudirlo, colgarlo de los pies o darle agua.
 4. **Práctica (25 min).** En la silla, cada uno hace la secuencia completa con el muñeco, en voz alta, mientras el compañero cuenta y controla: ¿la cabeza quedó más baja?, ¿sostuvo la mandíbula sin apretar el cuello?, ¿los dedos están debajo de la línea de las tetillas? Golpes y compresiones **solo sobre el muñeco**.
@@ -194,7 +194,7 @@ Se aprende a distinguir un atragantamiento leve de uno grave en un bebé (menor 
 
 ## Notas para el educador
 - Esta ficha es una **orientación**: el objetivo es que, si nadie más actúa, quien la hizo se anime a intentarlo. El instructor tiene que insistir en que el entrenamiento real se hace en un curso con práctica supervisada.
-- En **chicos de más de 1 año** se usa la técnica de adultos de **[«¡Se Atragantó!»](/activities/se-atraganto/)**, adaptando la fuerza al tamaño.
+- En **chicos de más de 1 año** se usa la técnica de adultos de **["¡Se Atragantó!"](/activities/se-atraganto/)**, adaptando la fuerza al tamaño.
 - Es una muy buena actividad para invitar a las familias del Grupo con bebés o hermanitos.
 
 > **Importante:** esta ficha es una orientación y **no reemplaza un curso ni el entrenamiento** de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o un muñeco, **nunca sobre un bebé, un chico o un compañero**. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).

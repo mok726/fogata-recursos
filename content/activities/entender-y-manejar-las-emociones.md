@@ -8,7 +8,7 @@ summary: "Correr al cartel de la emoción que despierta cada situación."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Comprendre et gérer ses émotions» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Comprendre et gérer ses émotions\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/entender-y-manejar-las-emociones.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1212-comprendre_et_gerer_ses_emotions"
-    caption: "Ficha original: «Comprendre et gérer ses émotions» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Comprendre et gérer ses émotions\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -113,7 +113,7 @@ rama_rovers:
 # Entender y Manejar las Emociones
 
 ## Resumen
-Con tarjetas de emociones, los Castores aprenden a reconocer lo que sienten y descubren que ante una misma situación no todos sentimos lo mismo, y que el cuerpo reacciona distinto según la emoción. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía», para Baladins (Castores).
+Con tarjetas de emociones, los Castores aprenden a reconocer lo que sienten y descubren que ante una misma situación no todos sentimos lo mismo, y que el cuerpo reacciona distinto según la emoción. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía", para Baladins (Castores).
 
 ## Objetivos
 - Aprender a expresar las propias emociones.
@@ -122,10 +122,10 @@ Con tarjetas de emociones, los Castores aprenden a reconocer lo que sienten y de
 - Ilustrar, hacer entender y vivir las distintas emociones.
 
 ## Preparación
-En grupos chicos, a lo largo del año y en el campamento, usen tarjetas de emociones y necesidades para descubrirlas (Les Scouts propone actividades como «el clima de las necesidades» y «mis emociones están ligadas a mis necesidades»).
+En grupos chicos, a lo largo del año y en el campamento, usen tarjetas de emociones y necesidades para descubrirlas (Les Scouts propone actividades como "el clima de las necesidades" y "mis emociones están ligadas a mis necesidades").
 
 ## Desarrollo
-1. En grupos chicos, empiecen con dos actividades cortas con las tarjetas: expresar las propias necesidades («el clima de las necesidades») e identificar necesidades y emociones («mis emociones están ligadas a mis necesidades»).
+1. En grupos chicos, empiecen con dos actividades cortas con las tarjetas: expresar las propias necesidades ("el clima de las necesidades") e identificar necesidades y emociones ("mis emociones están ligadas a mis necesidades").
 2. Recordales que las emociones se agrupan en cinco grandes familias y poné cada tarjeta grande en un espacio (marcado con conos, tiza…). Leé una situación y pediles que piensen unos segundos, desde su lugar, qué emoción les despierta. A tu señal, cada uno va al espacio de esa emoción. Preguntale a algunos por qué eligieron esa emoción: así ven que ante una misma situación no todos sienten lo mismo.
 
 Ejemplos de situaciones:
@@ -156,15 +156,15 @@ Ejemplos de situaciones:
 Charlen sobre lo que descubrieron: ¿todos sintieron lo mismo? ¿Dónde se siente en el cuerpo el miedo, el enojo, la alegría?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Tarjetas de emociones:** Les Scouts usa su propio juego de «cartes Émotions-Besoins» (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
+- **Tarjetas de emociones:** Les Scouts usa su propio juego de "cartes Émotions-Besoins" (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Comprendre et gérer ses émotions»
+### Baladins: "Comprendre et gérer ses émotions"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1212-comprendre_et_gerer_ses_emotions>
 

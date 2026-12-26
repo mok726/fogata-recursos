@@ -30,7 +30,7 @@ age_group:
 materials:
   - "Hojas cuadriculadas"
   - "Lápiz"
-  - "Fichas con dibujos «apretados» preparadas"
+  - "Fichas con dibujos \"apretados\" preparadas"
 tools: []
 responsible:
   - "Scouter"
@@ -64,7 +64,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «Squeezing pictures into less space»"
+  - title: "CS Unplugged, \"Squeezing pictures into less space\""
     url: "https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -138,7 +138,7 @@ rama_rovers:
 # Apretar Imágenes
 
 ## Resumen
-Dictar un dibujo cuadradito por cuadradito es largo. Hay una forma más corta: en cada fila, en lugar de «blanco, blanco, blanco, negro, negro», se dice «3 blancos, 2 negros», o directamente «3, 2». Siempre se arranca por el blanco (si la fila empieza en negro, el primer número es 0). Así un dibujo ocupa muchos menos números, y se puede reconstruir igualito. Las computadoras hacen algo parecido para que las imágenes ocupen menos lugar.
+Dictar un dibujo cuadradito por cuadradito es largo. Hay una forma más corta: en cada fila, en lugar de "blanco, blanco, blanco, negro, negro", se dice "3 blancos, 2 negros", o directamente "3, 2". Siempre se arranca por el blanco (si la fila empieza en negro, el primer número es 0). Así un dibujo ocupa muchos menos números, y se puede reconstruir igualito. Las computadoras hacen algo parecido para que las imágenes ocupen menos lugar.
 
 ## Preparación
 1. Prepará dos o tres dibujos sencillos ya escritos en este código: cada fila es una lista de números.
@@ -149,7 +149,7 @@ Dictar un dibujo cuadradito por cuadradito es largo. Hay una forma más corta: e
 3. Si la fila empieza con 0, quiere decir que arranca directo en negro.
 4. Pintá cada fila siguiendo los números.
 5. ¿Qué dibujo apareció?
-6. Ahora tomá el dibujo de «Pintar con Números» y escribilo apretado. ¿Cuántos números usaste antes y cuántos ahora?
+6. Ahora tomá el dibujo de "Pintar con Números" y escribilo apretado. ¿Cuántos números usaste antes y cuántos ahora?
 
 ## Cierre
 - ¿Qué dibujos se aprietan mucho y cuáles casi nada?
@@ -157,8 +157,8 @@ Dictar un dibujo cuadradito por cuadradito es largo. Hay una forma más corta: e
 
 ## Notas para el educador
 - No hace falta saber nada de computación, ni para el dirigente ni para los chicos: la gracia es descubrir cómo piensa una computadora jugando.
-- Esta forma de comprimir se llama «codificación por longitud de serie». Los fax, por ejemplo, la usaban.
-- Conviene jugar primero «Pintar con Números», de esta misma insignia.
+- Esta forma de comprimir se llama "codificación por longitud de serie". Los fax, por ejemplo, la usaban.
+- Conviene jugar primero "Pintar con Números", de esta misma insignia.
 
 ---
-**Fuente:** adaptada de la lección «Squeezing pictures into less space» de [CS Unplugged](https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "Squeezing pictures into less space" de [CS Unplugged](https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

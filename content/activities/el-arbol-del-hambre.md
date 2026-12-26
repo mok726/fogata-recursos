@@ -75,7 +75,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
-  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: «El árbol del hambre» (referencia alternativa)"
+  - title: "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación: \"El árbol del hambre\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2025
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -184,12 +184,12 @@ Creá un árbol donde las raíces representan las causas del hambre, el tronco l
 ## Cierre
 - ¿Qué causas del hambre identificaste?
 - ¿Cómo se conectan las causas, efectos y soluciones?
-- ¿Qué compromiso adquieres para ayudar a combatir el hambre?
+- ¿Qué compromiso asumís para ayudar a combatir el hambre?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «El árbol del hambre», en «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "El árbol del hambre", en "Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación" (2025); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

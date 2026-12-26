@@ -74,7 +74,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Bunny Park tensegrity cube» (2013)"
+  - title: "Ropes and Poles, \"Bunny Park tensegrity cube\" (2013)"
     url: "https://ropesandpoles.blogspot.com/2013/07/bunny-park-tensegrity-cube.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -90,7 +90,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Bunny Park tensegrity cube» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Bunny Park tensegrity cube\" (CC BY-NC-SA 2.5)"
     year: 2013
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -149,7 +149,7 @@ rama_rovers:
 # Cubo de Tensegridad
 
 ## Resumen
-La tensegridad es una forma de construir en la que los palos no se tocan entre sí: quedan «flotando», sostenidos solo por cuerdas tensas. Este cubo usa seis cañas y 24 cordeles. Lo probaron quince equipos de rovers con cañas de un metro en una competencia en el parque Bunny Park de Benoni (Sudáfrica), y por eso el autor del blog le puso ese nombre.
+La tensegridad es una forma de construir en la que los palos no se tocan entre sí: quedan "flotando", sostenidos solo por cuerdas tensas. Este cubo usa seis cañas y 24 cordeles. Lo probaron quince equipos de rovers con cañas de un metro en una competencia en el parque Bunny Park de Benoni (Sudáfrica), y por eso el autor del blog le puso ese nombre.
 
 ## Preparación
 1. Hacé una muesca en las dos puntas de cada caña para que el cordel se enganche ahí.
@@ -179,4 +179,4 @@ La tensegridad es una forma de construir en la que los palos no se tocan entre s
 - El mismo blog tiene un portal de tensegridad de seis palos y una torre de tensegridad paso a paso, para seguir con algo más grande.
 
 ---
-**Fuente:** adaptada de la entrada [«Bunny Park tensegrity cube»](https://ropesandpoles.blogspot.com/2013/07/bunny-park-tensegrity-cube.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Bunny Park tensegrity cube"](https://ropesandpoles.blogspot.com/2013/07/bunny-park-tensegrity-cube.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

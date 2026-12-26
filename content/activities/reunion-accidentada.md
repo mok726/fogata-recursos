@@ -4,14 +4,14 @@ title: "Reunión Accidentada"
 duration: "1 h"
 layout: "layouts/activity.njk"
 permalink: "/activities/reunion-accidentada/"
-description: "Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una y otra vez con pequeñas «emergencias» en las que los lobatos tienen que ayudar."
+description: "Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una y otra vez con pequeñas \"emergencias\" en las que los lobatos tienen que ayudar."
 summary: "Una reunión llena de pequeñas emergencias simuladas."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -77,7 +77,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -132,10 +132,10 @@ rama_rovers:
 # Reunión Accidentada
 
 ## Resumen
-Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una y otra vez con pequeñas «emergencias» en las que los lobatos tienen que ayudar.
+Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una y otra vez con pequeñas "emergencias" en las que los lobatos tienen que ayudar.
 
 ## Desarrollo
-1. Si consiguen la ayuda de varios adultos (o de la Unidad Scout), pueden hacer una reunión «accidentada»: el programa se interrumpe todo el tiempo para atender pequeñas emergencias, en las que los lobatos tienen que ayudar.
+1. Si consiguen la ayuda de varios adultos (o de la Unidad Scout), pueden hacer una reunión "accidentada": el programa se interrumpe todo el tiempo para atender pequeñas emergencias, en las que los lobatos tienen que ayudar.
 2. Es una buena oportunidad para practicar lo que aprendieron de primeros auxilios y de cómo pedir ayuda.
 
 ## Cierre
@@ -145,7 +145,7 @@ Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una 
 ## Notas para el educador
 - Las emergencias tienen que ser leves y adecuadas a la edad: un raspón, alguien que se siente mal, un objeto perdido. El mensaje central es siempre buscar a un adulto y pedir ayuda (en la Argentina, por ejemplo, 107 o 911).
 - El original habla de la Segunda Estrella y de la especialidad de Primeros Auxilios del esquema de progresión chileno de la época: usen las metas o especialidades de su propia organización scout.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -154,6 +154,6 @@ Con ayuda de varios adultos o de la Unidad Scout, la reunión se interrumpe una 
 Si se obtiene la ayuda de varios adultos (o la Tropa) Ud., podría hacer una reunión accidentada, con constantes interrupciones del programa para atender a pequeñas emergencias que ocurrirían, en las cuales los Lobatos tuvieran que ayudar. Es una buena oportunidad para practicar gran parte de la Segunda Estrella y la especialidad de Primeros Auxilios.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 10.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 10.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

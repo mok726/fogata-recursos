@@ -4,14 +4,14 @@ duration: "1 día de campamento"
 duration_detail: "Cartas preparadas antes por las familias; lectura a la mañana y escritura al atardecer del segundo día."
 layout: "layouts/activity.njk"
 permalink: "/activities/correo-de-campamento/"
-description: "En un campamento largo, un «cartero» despierta a la Manada con cartas que las familias escribieron en secreto; por la tarde cada protagonista escribe la suya a su familia contando lo vivido, y la carta llega a casa antes que él."
+description: "En un campamento largo, un \"cartero\" despierta a la Manada con cartas que las familias escribieron en secreto; por la tarde cada protagonista escribe la suya a su familia contando lo vivido, y la carta llega a casa antes que él."
 summary: "Cartas sorpresa de las familias en el campamento, y cartas de vuelta que llegan antes que los chicos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Correo de campamento», área Afectividad, p. 107. Idea original: Equipo REME, Costa Rica. Redacción: Carolina Carrasco"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Correo de campamento\", área Afectividad, p. 107. Idea original: Equipo REME, Costa Rica. Redacción: Carolina Carrasco"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "comunicacion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -132,7 +132,7 @@ En un campamento largo, los chicos reciben cartas que sus familias escribieron y
 - Armá un buzón de cartón.
 
 ## Desarrollo
-1. **Segundo día, temprano.** El «cartero» (un dirigente caracterizado, con su bolsa) despierta al campamento anunciando su llegada y junta a todos para repartir las cartas. Antes de abrirlas, contá que las cartas son una buena forma de comunicarse cuando estamos lejos: se pueden leer una y otra vez para sentirse cerca de quien las escribió.
+1. **Segundo día, temprano.** El "cartero" (un dirigente caracterizado, con su bolsa) despierta al campamento anunciando su llegada y junta a todos para repartir las cartas. Antes de abrirlas, contá que las cartas son una buena forma de comunicarse cuando estamos lejos: se pueden leer una y otra vez para sentirse cerca de quien las escribió.
 2. Cada uno elige un lugar tranquilo para leer su carta en silencio.
 3. La Manada se junta a compartir cómo se sintieron (para muchos será la primera carta dirigida a ellos).
 4. **Al atardecer.** Con las aventuras del día encima, cada uno recibe papel y lápiz para escribirle a su familia (u otra persona querida) algo de lo vivido.
@@ -148,11 +148,11 @@ En la reunión de la noche se comparte el día y surge la actividad. Ya de vuelt
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Correo de campamento». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Correo de campamento". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Correo de campamento» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Correo de campamento" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CORREO DE CAMPAMENTO**
 

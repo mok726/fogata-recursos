@@ -8,7 +8,7 @@ summary: "Mancha de gatos y ratones para descubrir que podemos ayudar a los dem�
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Où ça se passe ?» (Baladins et Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Où ça se passe ?\" (Baladins et Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/donde-sucede.jpg"
@@ -49,13 +49,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1225-ou_ca_se_passe_"
-    caption: "Ficha original: «Où ça se passe ?» – Baladins et Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Où ça se passe ?\" – Baladins et Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://lespetitscitoyens.com/nonauharcelement/"
-    caption: "«Non au harcèlement» (Les Petits Citoyens, en francés)"
+    caption: "\"Non au harcèlement\" (Les Petits Citoyens, en francés)"
     icon: "link"
 files: []
 references:
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la propuesta «Non au harcèlement» de Les Petits Citoyens (lespetitscitoyens.com)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente la propuesta \"Non au harcèlement\" de Les Petits Citoyens (lespetitscitoyens.com)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -118,7 +118,7 @@ rama_rovers:
 # ¿Dónde Sucede?
 
 ## Resumen
-Una variante de la clásica mancha de gatos y ratones, jugada dos veces con reglas distintas, para que los chicos descubran su poder de actuar a favor de los demás en situaciones difíciles. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+Una variante de la clásica mancha de gatos y ratones, jugada dos veces con reglas distintas, para que los chicos descubran su poder de actuar a favor de los demás en situaciones difíciles. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -126,7 +126,7 @@ Una variante de la clásica mancha de gatos y ratones, jugada dos veces con regl
 - Identificar adultos de referencia.
 
 ## Desarrollo
-Contales que van a jugar una versión un poco especial de «gatos y ratones». La van a jugar dos veces, con reglas que cambian, y después de cada partida hay un rato para charlar.
+Contales que van a jugar una versión un poco especial de "gatos y ratones". La van a jugar dos veces, con reglas que cambian, y después de cada partida hay un rato para charlar.
 
 ### Versión A
 1. Dos o tres chicos son los gatos. Tienen que atrapar a los ratones (el resto del grupo) tocándolos.
@@ -157,14 +157,14 @@ Contales que van a jugar una versión un poco especial de «gatos y ratones». L
 Al final de la segunda charla, señalá las diferencias entre lo que sintieron en cada juego. Preguntales qué se llevan de la actividad y si aprendieron algo. Si no lo dicen ellos, remarcá su poder de actuar a favor de los demás en situaciones difíciles.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins et Louveteaux: «Où ça se passe ?»
+### Baladins et Louveteaux: "Où ça se passe ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1225-ou_ca_se_passe_>
 
@@ -204,7 +204,7 @@ Activité
 
 Ce jeu est une variante du célèbre ‘Chat – souris’.
 
-Informe les scouts qu’ils vont jouer à une version un peu spéciale du jeu « chat – souris ». Ils vont y jouer deux fois mais les règles vont un peu évoluer. Un temps d’échange est prévu à la fin de chacune des deux parties.
+Informe les scouts qu’ils vont jouer à une version un peu spéciale du jeu "chat – souris". Ils vont y jouer deux fois mais les règles vont un peu évoluer. Un temps d’échange est prévu à la fin de chacune des deux parties.
 
 1. Propose à deux ou trois scouts de jouer les rôles des chats. Ils doivent capturer les souris jouées par le reste du groupe. Pour cela, il suffit de les toucher.
 

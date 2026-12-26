@@ -162,10 +162,10 @@ Una práctica de B-P para que los lobatos sepan qué hacer si a alguien se le pr
 
 **La práctica:**
 
-1. Sin aviso, el dirigente da la alarma: «¡A tal chico se le prendió la ropa!». No hay fuego de verdad, es un simulacro.
+1. Sin aviso, el dirigente da la alarma: "¡A tal chico se le prendió la ropa!". No hay fuego de verdad, es un simulacro.
 2. Los lobatos que están cerca hacen que se acueste y lo envuelven con lo más cercano que encuentren: una frazada, una campera, las camperas de otros chicos, una alfombra.
 3. Que cada lobato lo practique haciéndolo como si fuera de verdad: B-P dice que es la manera de que se les grabe en la cabeza y en la memoria.
-4. El original terminaba la práctica atendiendo al «paciente» como si tuviera una quemadura y limpiando y vendando un dedo cortado. Hoy se enseña distinto: consultá un curso de primeros auxilios vigente.
+4. El original terminaba la práctica atendiendo al "paciente" como si tuviera una quemadura y limpiando y vendando un dedo cortado. Hoy se enseña distinto: consultá un curso de primeros auxilios vigente.
 
 ## Cierre
 - ¿Qué es lo primero que hay que hacer? ¿Y lo que nunca hay que hacer?

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Shelters, Shacks and Shanties - Daniel Carter Beard (1914)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -88,7 +88,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28255"
   image: ""
-  note: "«Shelters, Shacks and Shanties» se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Shelters, Shacks and Shanties\" se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -169,12 +169,12 @@ La gran ventaja es que es mucho más fácil techar en el suelo que sobre paredes
 
 **La choza de fajinas.** Una **fajina** es un atado de ramitas. Esta choza está pensada para lugares donde no hay árboles grandes pero sí abundan los arbustos, las cañas, los sauces bajos u otro monte bajo.
 1. Juntá una buena cantidad de ramitas y, con un cordel o una atadura improvisada, armá atados todos del mismo tamaño.
-2. Usá esos atados como si fueran ladrillos o piedras para levantar la pared. Colocalos «trabando las juntas», es decir, que la unión entre dos atados de una fila quede sobre el medio de un atado de la fila de abajo, nunca en línea continua.
+2. Usá esos atados como si fueran ladrillos o piedras para levantar la pared. Colocalos "trabando las juntas", es decir, que la unión entre dos atados de una fila quede sobre el medio de un atado de la fila de abajo, nunca en línea continua.
 3. Sostené la pared con estacas clavadas a los costados.
 4. Usá ramaje, ramitas chicas con sus hojas, como si fuera el cemento: sirve para nivelar los atados y que no se bamboleen sobre el suelo desparejo.
 5. Para las ventanas y la puerta, dejá el hueco y poné varas atravesadas por arriba. Sobre esas varas se siguen apoyando los atados. En la ventana, otras varas puestas sobre las fajinas sirven de alféizar firme.
 
-El autor aclara que conviene pensar en «ramitas» más que en palos: los palos más gruesos son duros y difíciles de manejar.
+El autor aclara que conviene pensar en "ramitas" más que en palos: los palos más gruesos son duros y difíciles de manejar.
 
 **El techo.** Sobre las paredes se puede poner un techo de estera de castor, o un marco cubierto con palitos y, encima, una capa de paja, pasto seco, juncos o ramaje que haga escurrir la lluvia.
 
@@ -183,7 +183,7 @@ El autor aclara que conviene pensar en «ramitas» más que en palos: los palos 
 ## Cierre
 - ¿Qué fue más difícil: el panel o la pared? ¿Por qué?
 - ¿Cómo se organizaron? ¿Hubiera salido igual con una sola persona?
-- Beard dice que estas chozas recomiendan «a los amantes de la naturaleza». ¿Por qué?
+- Beard dice que estas chozas recomiendan "a los amantes de la naturaleza". ¿Por qué?
 
 > **Nota ambiental:** Beard sugiere usar las ramas bajas de los árboles, cortadas al ras del tronco, y atar con raíces verdes o tiras de corteza. Hoy no se corta ni se descorteza nada vivo: usá restos de poda que te dé el encargado del lugar, cañas, juncos secos o material muerto caído, y ataduras de sisal. Seguí las normas del lugar y, al terminar, devolvé todo.
 

@@ -155,14 +155,14 @@ Dos scouts recorren un camino dejando señales con tiza (números, palabras, dib
 Un juego de observación en recorrido: hay que encontrar y anotar las señales que dejaron dos compañeros, y reconocer los objetos marcados con una señal especial.
 
 1. Dos jugadores (si es posible, que tengan la especialidad de Naturalista) salen primero. Por el camino van dejando señales con tiza en los árboles o en la vereda: un número, una palabra, el dibujo de un animal o de un pájaro. También pueden dibujarlas en la tierra, en el barro o en las barrancas.
-2. Antes de salir, los dos acuerdan una señal poco común que quiere decir «¿Qué es esto?», por ejemplo un círculo atravesado por una línea. La dibujan sobre algunos objetos: un árbol, una reja, una planta. Donde no se puede marcar con tiza, clavan o atan un pedacito de madera con esa señal dibujada.
+2. Antes de salir, los dos acuerdan una señal poco común que quiere decir "¿Qué es esto?", por ejemplo un círculo atravesado por una línea. La dibujan sobre algunos objetos: un árbol, una reja, una planta. Donde no se puede marcar con tiza, clavan o atan un pedacito de madera con esa señal dibujada.
 3. Unos diez minutos después sale el resto de la tropa, todos juntos o por separado, con cuaderno y lápiz.
 4. Cada uno anota en su cuaderno todas las señales que ve.
-5. Cuando encuentra la señal «¿Qué es esto?», tiene que anotar qué es la cosa que la lleva, por ejemplo «un roble», «un sauce» o «una reja de hierro».
+5. Cuando encuentra la señal "¿Qué es esto?", tiene que anotar qué es la cosa que la lleva, por ejemplo "un roble", "un sauce" o "una reja de hierro".
 6. Cada uno trabaja por su cuenta: no vale ayudarse.
 7. Al terminar el juego, hay que volver a borrar todas las marcas de tiza, y cuidar de no ensuciar ni dañar la propiedad privada.
 
-**Puntaje:** se dan puntos por la cantidad de señales observadas y por cada respuesta correcta a las señales «¿Qué es esto?».
+**Puntaje:** se dan puntos por la cantidad de señales observadas y por cada respuesta correcta a las señales "¿Qué es esto?".
 
 **Consejo del original:** además de ser muy entretenido, el juego desarrolla la observación, ejercita la memoria y sirve para aprender botánica.
 
@@ -182,10 +182,10 @@ Two Scouts (preferably ones with the Naturalist Badge) start out and make certai
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 23: «What Is It ?». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 23: "What Is It ?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

@@ -5,7 +5,7 @@ duration: "1 hora"
 duration_detail: "Lectura y canción: 20 minutos. Carteles: 20 minutos. Medallas y compromisos: 20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/una-palabra-magica-compromiso/"
-description: "Un texto y una canción que descubren la palabra «compromiso» letra por letra, con carteles y una medalla para asumir compromisos en la sala y en casa."
+description: "Un texto y una canción que descubren la palabra \"compromiso\" letra por letra, con carteles y una medalla para asumir compromisos en la sala y en casa."
 summary: "Una palabra de diez letras que nos hace responsables."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El texto y la canción «Una palabra mágica» (en el material original)"
+  - "El texto y la canción \"Una palabra mágica\" (en el material original)"
   - "Plantillas de las letras de la palabra COMPROMISO"
   - "Plantilla de medalla"
   - "Fibras o crayones"
@@ -156,15 +156,15 @@ rama_rovers:
 Se lee un texto adivinanza en el que cada letra de la palabra COMPROMISO es un ejemplo de conducta responsable (cuido el material, ordeno mis juguetes, reconozco cuando me equivoco, escucho a los demás…). Se aprende la canción, se colorean las letras para armar un cartel y cada protagonista elige un compromiso para la sala y recibe una medalla para llevar a casa.
 
 ## Desarrollo
-> **El texto del cuento en verso** está en el material de apoyo: [«Una Palabra Mágica»](../../material/cuento-una-palabra-magica/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento en verso** está en el material de apoyo: ["Una Palabra Mágica"](../../material/cuento-una-palabra-magica/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Leemos y cantamos
-1. Leé el texto «Una palabra mágica» hasta que aparezca por primera vez la palabra COMPROMISO. Preguntá si la escucharon y qué creen que significa. Seguí leyendo hasta el final.
+1. Leé el texto "Una palabra mágica" hasta que aparezca por primera vez la palabra COMPROMISO. Preguntá si la escucharon y qué creen que significa. Seguí leyendo hasta el final.
 2. Escuchen la canción y repasen sus contenidos con el texto, aclarando dudas.
 3. Pedí que piensen si alguien cumplió algún compromiso y lo cuente. Entre todos aprendan las estrofas para repasar el significado de la palabra.
 
 ### Compromiso y responsabilidad
-1. Explicá que ser responsable es preocuparse por hacer las cosas bien («soy responsable cuando me preocupo de colorear lo mejor que puedo para que mi dibujo quede bien»).
+1. Explicá que ser responsable es preocuparse por hacer las cosas bien ("soy responsable cuando me preocupo de colorear lo mejor que puedo para que mi dibujo quede bien").
 2. Dividí al grupo y entregá a cada equipo las letras de la palabra compromiso, de modo que se repita completa varias veces. Las colorean y decoran con creatividad, siendo responsables: usando bien las fibras, organizando el trabajo y ayudándose.
 3. Con las letras coloreadas repasen en ronda las frases del texto y expliquen por qué somos responsables si cumplimos lo que dice cada una.
 
@@ -265,6 +265,6 @@ Reflexión
 - Debo asumir las consecuencias negativas que pueda tener. Por ejemplo, si no cuido el material de clase me regañarán y mis compañeros/as se enfadarán conmigo.
 
 ---
-**Fuente:** *Una palabra mágica*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Una palabra mágica*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

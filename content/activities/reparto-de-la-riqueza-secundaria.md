@@ -159,7 +159,7 @@ Se imagina que la riqueza mundial son 1000 euros por día para cada 100 adultos.
 
 ## Desarrollo
 1. Dividí el grupo en tres según el cuadro del material original: A con el 13 % de los participantes, B con el 34 % y C con el 53 %. Si el grupo C queda muy grande, armá dos y dividí también su dinero.
-2. Explicá: «Imaginen que la riqueza mundial son 1000 euros por día para cada 100 personas adultas. Cada grupo representa, en porcentaje, a esas 100 personas. Vamos a repartir entre los tres grupos la parte de la riqueza que les toca: A recibe 860, B 130 y C 10. Dividan lo que les tocó entre las personas del grupo y piensen cómo vivirían un día con ese dinero. Representan a adultos, así que tienen que sumar a los menores a su cargo: piensen en sus hermanos».
+2. Explicá: "Imaginen que la riqueza mundial son 1000 euros por día para cada 100 personas adultas. Cada grupo representa, en porcentaje, a esas 100 personas. Vamos a repartir entre los tres grupos la parte de la riqueza que les toca: A recibe 860, B 130 y C 10. Dividan lo que les tocó entre las personas del grupo y piensen cómo vivirían un día con ese dinero. Representan a adultos, así que tienen que sumar a los menores a su cargo: piensen en sus hermanos".
 3. Dejá un rato para los cálculos. Empezando por el grupo C, que cada grupo cuente cuánto le tocó, cómo lo dividió, cómo se sintió y de qué habló.
 
 ## Cierre
@@ -168,13 +168,13 @@ Se imagina que la riqueza mundial son 1000 euros por día para cada 100 adultos.
 - Busquen una forma más justa de repartir: ¿cuánto le tocaría a cada uno? ¿Están todos contentos? ¿Alguien siente que perdió?
 - ¿Hace falta un reparto más justo de la riqueza en el mundo? ¿Por qué?
 - Con la tabla del ingreso nacional bruto de los países de desarrollo humano bajo: calculen cuánto es por mes. ¿Cómo sería vivir con eso? ¿A qué tendrían que renunciar? Hagan la misma cuenta con el dato de nuestro país: ¿refleja la realidad de muchas personas?
-- Somos parte de la población del mundo con más recursos. ¿Estarían dispuestos a ese nuevo reparto? ¿Buscar la justicia puede significar desprenderse de parte de nuestro «bienestar»? ¿Lo pensaron alguna vez en su día a día?
+- Somos parte de la población del mundo con más recursos. ¿Estarían dispuestos a ese nuevo reparto? ¿Buscar la justicia puede significar desprenderse de parte de nuestro "bienestar"? ¿Lo pensaron alguna vez en su día a día?
 
 ## Notas para el educador
 - Los datos son del Informe de la Riqueza Global de Credit Suisse 2022: el 1 % más rico de la población adulta tiene el 48 % de la riqueza; el 12 % siguiente, el 38 %; el 34 %, el 13 %; y el 53 %, el 1 %. Como el 1 % no se puede representar en un grupo chico, se juntan los dos primeros en el grupo A. Conviene actualizar los datos y, si querés, usar pesos en lugar de euros.
 - Los datos se calculan sobre adultos; como muchos tienen menores a cargo, en realidad son más las personas que comparten esos recursos.
 - El original compara con el ingreso de España; acá usá el de la Argentina.
-- Hay una versión para chicos más chicos: «Reparto de la Riqueza».
+- Hay una versión para chicos más chicos: "Reparto de la Riqueza".
 
 
 ## Texto original completo de la actividad
@@ -240,6 +240,6 @@ Pensando en el dato de INB de España, somos parte de la población mundial con 
 ¿os lo habéis planteado?
 
 ---
-**Fuente:** *Reparto de la riqueza*, de Manos Unidas (2026), sección «Desigualdad y Pobreza» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Reparto de la riqueza*, de Manos Unidas (2026), sección "Desigualdad y Pobreza" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

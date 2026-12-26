@@ -3,12 +3,12 @@ title: "Hablar por las Mujeres"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/hablar-por-las-mujeres/"
-description: "Un debate en «pecera»: cuatro debaten en el centro, mitad a favor y mitad en contra de «¿El cambio climático afecta más a las mujeres y las niñas?», y los de afuera pueden entrar tocando un hombro. Antes recorren datos sobre mujeres y clima."
+description: "Un debate en \"pecera\": cuatro debaten en el centro, mitad a favor y mitad en contra de \"¿El cambio climático afecta más a las mujeres y las niñas?\", y los de afuera pueden entrar tocando un hombro. Antes recorren datos sobre mujeres y clima."
 summary: "Un debate en pecera sobre si el cambio climático afecta más a las mujeres."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Speak up for women»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Speak up for women\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Speak up for women"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -124,7 +124,7 @@ rama_rovers:
 # Hablar por las Mujeres
 
 ## Resumen
-Como abogada, **Tessa Khan** tiene que saber debatir y presentar sus argumentos con seguridad. En este debate «en pecera», el grupo discute si el cambio climático afecta más a las mujeres y las niñas que a los varones. Es una actividad de la etapa «Practicar la igualdad de género».
+Como abogada, **Tessa Khan** tiene que saber debatir y presentar sus argumentos con seguridad. En este debate "en pecera", el grupo discute si el cambio climático afecta más a las mujeres y las niñas que a los varones. Es una actividad de la etapa "Practicar la igualdad de género".
 
 ## Objetivos
 - Investigar cómo el cambio climático afecta la vida de las mujeres en el mundo.
@@ -153,7 +153,7 @@ Como abogada, **Tessa Khan** tiene que saber debatir y presentar sus argumentos 
 ## Desarrollo
 1. Recorran el local leyendo los datos sobre cómo el cambio climático afecta a las mujeres en el mundo.
 2. Armen dos rondas. En la ronda de adentro (la pecera) se sientan cuatro debatientes; en la de afuera, el resto escucha. Si alguien de afuera quiere debatir, le toca el hombro a uno de adentro y ocupa su lugar.
-3. El tema es: **«¿El cambio climático afecta más a las mujeres y las niñas que a los varones?»**. Siempre tiene que haber la mitad de los debatientes del lado del «sí» y la mitad del «no». ¡Animense a defender un lado aunque no estén de acuerdo!
+3. El tema es: **"¿El cambio climático afecta más a las mujeres y las niñas que a los varones?"**. Siempre tiene que haber la mitad de los debatientes del lado del "sí" y la mitad del "no". ¡Animense a defender un lado aunque no estén de acuerdo!
 4. Se puede entrar en cualquier momento y de cualquier lado. Traten de entrar a la pecera al menos una vez.
 
 **Para los más chicos:** en lugar de debatir, armen una obra de cinco minutos que cuente la vida de una mujer a medida que cambia el clima de su lugar.
@@ -163,18 +163,18 @@ Como abogada, **Tessa Khan** tiene que saber debatir y presentar sus argumentos 
 - ¿Cómo fue defender una postura que no compartían?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - Con grupos grandes, armen varias peceras a la vez.
 - Los datos son los del paquete (2021); si querés actualizarlos, ONU Mujeres publica cifras nuevas cada año.
 
 ## Texto original completo de la actividad
 
-Actividad «Speak up for women» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Speak up for women" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Speak up for women In this activity, learners will investigate how climate change affects the lives of women around the world and practise active debating. As a lawyer, Tessa Khan has to know how to debate and present her point confidently. Practice your debating skills during this fishbowl discussion activity! Mins Preparation & Materials Display the facts in the fact sheet around your meeting space. Tip for the leader: If at some point the conversation starts to stall, you can use the below facts to help facilitate the discussion: Women spend 3 times as many hours doing unpaid domestic and care work as men each day, like taking care of the house, children, food, water, etc. Information about women and climate change on page 6 & 7 Tip for the leader: Women earn 23% less than men globally. Globally, women are just 13 per cent of agricultural land holders. Middle years Younger years Two thirds of illiterate adults in the world are women. 1 in 3 women worldwide has experienced physical or sexual violence - mostly by an intimate partner. Learn about how women around the world are being affected by climate change by going around the meeting space. Create two circles. In the inner circle (the fishbowl), four debaters will have a discussion, and in the outer circle, the rest of the group will listen. If you’re in the outer circle and want to become a debater, go and tap someone on the shoulder to take their place in the inner circle. Women only occupy 24% of parliamentary seats worldwide. The theme of the debate is “Are women and girls more affected by climate change than men and boys?”. Half of the debaters at all times must be on the “yes” side and half on the “no” side. Don’t hesitate to play out a debater on a side you don’t personally agree with! You can come into the discussion at any time and on either side. Try to enter the inner circle at least once! Adaptation for younger years Instead of debating, the group can create a five-minute play. Tell the story of a woman’s life as she experiences changes to her local climate. Did you know? In the countries most affected by climate change, droughts cause a lack of access to clean water, which can impact menstrual hygiene. We have a badge about managing your period with confidence. Find out more Adaptation for online/face to face If you have a large group, break into smaller groups to do several debates. See Activities Like Tessa Kahn, you can use your persuasion skills to demand more form decision-makers. Walk in her footsteps by doing the “Advocating for change” activity on page 52. Women are making their voice heard and demanding to be taken into account in environmental action. Explore how you can educate women and raise awareness for environmental action by doing the “Trash into treasure” activity on page 50.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Speak up for women». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Speak up for women". London: WAGGGS.

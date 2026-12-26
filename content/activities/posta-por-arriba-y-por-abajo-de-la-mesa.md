@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/posta-por-arriba-y-por-abajo-de-la-mesa.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -68,7 +68,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -136,12 +136,12 @@ rama_rovers:
 # Posta con Obstáculo
 
 ## Resumen
-Las patrullas se forman en fila india en un extremo del salón. En el medio se cruza un obstáculo, por ejemplo una mesa larga. A la voz de «¡Ya!», los n.º 1 corren hasta el fondo y vuelven: a la ida pasan por arriba de la mesa y a la vuelta, por abajo. Siguen los n.º 2, y así. También se pueden usar bancos o caballetes como obstáculos.
+Las patrullas se forman en fila india en un extremo del salón. En el medio se cruza un obstáculo, por ejemplo una mesa larga. A la voz de "¡Ya!", los n.º 1 corren hasta el fondo y vuelven: a la ida pasan por arriba de la mesa y a la vuelta, por abajo. Siguen los n.º 2, y así. También se pueden usar bancos o caballetes como obstáculos.
 
 ## Desarrollo
 1. Crucen una mesa larga y firme en el medio del salón.
 2. Cada patrulla se forma en fila india en un extremo del salón.
-3. A la voz de «¡Ya!», el n.º 1 de cada patrulla corre hasta el fondo del salón pasando por arriba de la mesa.
+3. A la voz de "¡Ya!", el n.º 1 de cada patrulla corre hasta el fondo del salón pasando por arriba de la mesa.
 4. Vuelve pasando por abajo de la mesa.
 5. Al llegar, sale el n.º 2, y así hasta el último.
 6. Gana la primera patrulla que termina.
@@ -167,8 +167,8 @@ En lugar de la mesa se usan bancos o caballetes como obstáculos.
 Patrols fall in at one end of hall in Indian file. An obstacle such as a long table is placed across centre of hall. On word – Go, No. 1's run down hall and back, passing over table on way down and under on way back. No. 2's carry on, and so on. Can be varied by using forms or trestles as obstacles. This game goes down well.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Obstacle Relay». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Obstacle Relay". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

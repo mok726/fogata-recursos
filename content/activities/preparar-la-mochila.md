@@ -72,7 +72,7 @@ link:
     caption: "Actividad relacionada: Qué Llevar en el Neceser"
     icon: "link"
   - url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17286/concurso-de-actividades-de-salud-y-tics_2017_cmp.pdf"
-    caption: "Actividad similar: «Taller de Mochila», en Fichas de actividades. Concurso de Salud y TIC (ASDE - Scouts de España, 2017)"
+    caption: "Actividad similar: \"Taller de Mochila\", en Fichas de actividades. Concurso de Salud y TIC (ASDE - Scouts de España, 2017)"
     icon: "pdf"
 files: []
 
@@ -161,7 +161,7 @@ Un texto de B-P para los lobatos que van a su primer campamento: qué llevar y e
 ## Desarrollo
 **1. Hacé un ensayo antes.** Conviene probar en casa antes del día de salida. Tal vez descubrís que necesitás una mochila o un bolso más grande, y es mejor saberlo a tiempo para conseguir uno.
 
-**2. Escribí tu lista y armá «el negocio».** Aunque el dirigente de la manada te haya dado una lista, escribí la tuya. Después convertí la cama en un negocio: poné todo arriba, como en un mostrador. Más o menos esto:
+**2. Escribí tu lista y armá "el negocio".** Aunque el dirigente de la manada te haya dado una lista, escribí la tuya. Después convertí la cama en un negocio: poné todo arriba, como en un mostrador. Más o menos esto:
 - dos frazadas (las de lana abrigan más que las lisas);
 - pijama, o una remera abrigada para dormir;
 - zapatillas para los juegos;

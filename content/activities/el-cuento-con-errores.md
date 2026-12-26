@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,14 +139,14 @@ rama_rovers:
 
 ## Preparación
 1. Escribí un cuento de una carilla sobre un campamento o una salida.
-2. Metele entre 10 y 15 errores: cosas imposibles, cosas que se contradicen («los cuatro de la patrulla: Ana, Leo y Sofi»), errores de técnica scout («el pañuelo se ata con nudo de rizo… en los cordones»).
+2. Metele entre 10 y 15 errores: cosas imposibles, cosas que se contradicen ("los cuatro de la patrulla: Ana, Leo y Sofi"), errores de técnica scout ("el pañuelo se ata con nudo de rizo… en los cordones").
 
 ## Resumen
 Un juego de atención: hay que cazar los errores de un cuento.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. El que dirige lee un cuento en el que metió a propósito muchos errores y contradicciones: por ejemplo, «era una noche de sol», o un personaje que al principio es pelado y después se peina.
+2. El que dirige lee un cuento en el que metió a propósito muchos errores y contradicciones: por ejemplo, "era una noche de sol", o un personaje que al principio es pelado y después se peina.
 3. Cada jugador o equipo anota todos los errores que descubre.
 
 **Cómo se gana:** al final se comparan las listas y gana el que encontró más errores.
@@ -171,7 +171,7 @@ Cada patrulla escribe un cuento con diez errores para que las demás los descubr
 Players in circle; leader reads a story into which are introduced numerous inaccuracies and contradictions. The team or player with the best list of faults at the end wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 91, «Queer Story». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 91, "Queer Story". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

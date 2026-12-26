@@ -11,7 +11,7 @@ summary: "Encontrar al dirigente siguiendo el silbato."
 author:
   - "Ágora Marianista"
 source:
-  - "«Juegos de noche» (Ágora Marianista, marianistas.org)"
+  - "\"Juegos de noche\" (Ágora Marianista, marianistas.org)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -80,7 +80,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ágora Marianista"
-    role: "autor del texto original («Juegos de noche»)"
+    role: "autor del texto original (\"Juegos de noche\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -153,7 +153,7 @@ Un dirigente escondido toca el silbato de vez en cuando; los scouts lo buscan gu
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
@@ -171,6 +171,6 @@ Un dirigente con varios pañuelines en su mano debe esconderse y tocar brevement
 Gana el equipo que consiga la mayor cantidad de pañuelines.
 
 ---
-**Fuente:** «Juegos de noche», documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego «Pito loco».
+**Fuente:** "Juegos de noche", documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego "Pito loco".
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

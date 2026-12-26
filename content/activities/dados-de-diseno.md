@@ -173,7 +173,7 @@ Una forma lúdica de generar ideas: cada tirada de dados combina al azar un prob
 
 ## Notas para el educador
 - **Sugerencia:** para hacer los dados, dibujá el desarrollo de un cubo en cartulina. Un dado con problemas de la comunidad (los que salieron en el Mapa o la Recorrida), otro con presupuestos (sin plata, poca plata, mucha) y otro con resultados (más gente ayudada, menos residuos, más seguridad…).
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

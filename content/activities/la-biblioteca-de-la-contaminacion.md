@@ -4,7 +4,7 @@ title: "La Biblioteca de la Contaminación"
 duration: "90 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-biblioteca-de-la-contaminacion/"
-description: "Cada seisena tiene que hacer un mural sobre un tipo de contaminación. Para buscar información en la «biblioteca» de diarios y folletos necesita tiempo, y el tiempo se gana respondiendo preguntas."
+description: "Cada seisena tiene que hacer un mural sobre un tipo de contaminación. Para buscar información en la \"biblioteca\" de diarios y folletos necesita tiempo, y el tiempo se gana respondiendo preguntas."
 summary: "Un concurso de preguntas y una biblioteca de recortes para entender la contaminación."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -84,7 +84,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -164,7 +164,7 @@ Un juego en el que los lobatos usan la información que les damos para explicar 
 ## Preguntas para el concurso
 Las del original son de la vida española de 2001. Usá preguntas cercanas a la manada, por ejemplo:
 - ¿Cuál es el lema de la Manada? ¿Quién es Raksha? ¿Y Hathi? ¿Qué es la Flor Roja? ¿Qué es el Waingunga?
-- Completá: «El lobato escucha y obedece al Viejo Lobo y no solo…»
+- Completá: "El lobato escucha y obedece al Viejo Lobo y no solo…"
 - ¿Cómo se llama la serpiente de *El libro de las tierras vírgenes*?
 - ¿Qué hay más en la superficie del planeta: tierra o agua?
 - ¿Con qué provincias limita la tuya? Nombrá tres países más grandes y tres más chicos que la Argentina.

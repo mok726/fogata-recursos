@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Infografía «Conceptos de violencia-paz» (enlace en el material original)"
+  - "Infografía \"Conceptos de violencia-paz\" (enlace en el material original)"
   - "Papel, lápices y pizarra"
 tools: []
 responsible:
@@ -209,6 +209,6 @@ Reflexionar a partir de preguntas como estas:
 - ¿Habéis pensado la cantidad de personas que, en nuestra sociedad, no pueden disfrutar de lo que para nosotros y nosotras es una existencia en paz?
 - ¿Qué podemos hacer ante las situaciones en la vida diaria en las que vemos amenazada nuestra paz?
 ---
-**Fuente:** *En busca de la paz desconocida*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *En busca de la paz desconocida*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

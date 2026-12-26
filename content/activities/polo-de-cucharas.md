@@ -77,7 +77,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,11 +138,11 @@ rama_rovers:
 # Pelota de Piso, o Polo
 
 ## Resumen
-Un polo de salón: los jugadores «montan» en sillas como si fueran caballos y le pegan a una pelota de tenis con una cuchara, como si fuera el taco de polo.
+Un polo de salón: los jugadores "montan" en sillas como si fueran caballos y le pegan a una pelota de tenis con una cuchara, como si fuera el taco de polo.
 
 ## Desarrollo
 1. Se marca un arco en cada punta del salón. Se arman dos equipos y cada uno defiende un arco.
-2. Cada jugador va «montado» en una silla, sentado a caballo, y se desplaza arrastrándola o dando saltitos con ella. Lleva una cuchara en la mano, que es su taco.
+2. Cada jugador va "montado" en una silla, sentado a caballo, y se desplaza arrastrándola o dando saltitos con ella. Lleva una cuchara en la mano, que es su taco.
 3. Se pone una pelota de tenis en el centro. Los jugadores le pegan con la cuchara para llevarla hasta el arco del otro equipo.
 4. No se permite patear la pelota ni cargar contra los otros, es decir, empujarlos o chocarlos a propósito.
 
@@ -161,7 +161,7 @@ Un polo de salón: los jugadores «montan» en sillas como si fueran caballos y 
 A goal is marked at each end of the room, each team is mounted on chairs, with a spoon as a polo stick. They try to propel a tennis ball through the other goal. Kicking or charging is not allowed.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 48, «Floor Ball, or Polo». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 48, "Floor Ball, or Polo". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

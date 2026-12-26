@@ -9,7 +9,7 @@ author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
   - "The PeaceJam Foundation"
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Decoder»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Decoder\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -66,13 +66,13 @@ references:
   - title: "Decoder"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo «Compassion in Action» de The PeaceJam Foundation, incluida por la AMGS en su paquete."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete de actividades del Día Mundial del Pensamiento 2021, en inglés. Traducción al rioplatense y adaptación de Fogata de Recursos. La actividad viene del currículo \"Compassion in Action\" de The PeaceJam Foundation, incluida por la AMGS en su paquete."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -80,7 +80,7 @@ attributions:
     role: "autora y titular de los derechos de autor"
     year: 2020
   - entity: "The PeaceJam Foundation"
-    role: "autora de la actividad original (currículo «Compassion in Action»), incluida por la AMGS en su paquete"
+    role: "autora de la actividad original (currículo \"Compassion in Action\"), incluida por la AMGS en su paquete"
   - entity: "Mariano S. Cosentino"
     role: "Traducción, adaptación y compilación para publicación WEB"
     year: 2026
@@ -128,7 +128,7 @@ rama_rovers:
 # Decodificar los Medios
 
 ## Resumen
-En parejas, los protagonistas eligen una canción, un afiche o avance de película, una nota de un diario sensacionalista o una publicidad de redes, y la «decodifican»: qué mensaje da, a quién incluye y a quién deja afuera. Así ven cómo los medios pueden ser una herramienta o un obstáculo para la paz. Es una actividad de la etapa «Firmes».
+En parejas, los protagonistas eligen una canción, un afiche o avance de película, una nota de un diario sensacionalista o una publicidad de redes, y la "decodifican": qué mensaje da, a quién incluye y a quién deja afuera. Así ven cómo los medios pueden ser una herramienta o un obstáculo para la paz. Es una actividad de la etapa "Firmes".
 
 ## Objetivos
 - Analizar con mirada crítica los mensajes de los medios y de la cultura popular.
@@ -138,7 +138,7 @@ En parejas, los protagonistas eligen una canción, un afiche o avance de pelícu
 - Elegí de antemano los ejemplos de medios. Funciona mejor en parejas.
 - Tené a mano estas definiciones:
   - **Estereotipo:** una categoría o grupo en el que metemos a la gente. Es pensar que alguien va a actuar, hablar o pensar de cierta manera por cómo nació o de dónde viene.
-  - **Prejuicio:** quiere decir «juzgar antes». Es formarse una opinión o un sentimiento negativo sobre una persona o un grupo sin entender el panorama completo.
+  - **Prejuicio:** quiere decir "juzgar antes". Es formarse una opinión o un sentimiento negativo sobre una persona o un grupo sin entender el panorama completo.
 
 ## Desarrollo
 1. Cada pareja elige un medio o un producto de la cultura popular: la letra o el audio de una canción conocida, el afiche o el avance de una película, una nota de un diario sensacionalista sobre personas, una publicidad de redes sociales.
@@ -147,23 +147,23 @@ En parejas, los protagonistas eligen una canción, un afiche o avance de pelícu
    - ¿Cómo promueve que se incluya a ciertos grupos de personas, o que se deje afuera a otros y a sus ideas? ¿Acerca a la gente o la separa más?
    - ¿Les parece que representa a la mayoría de lo que escuchan, leen o miran? ¿Por qué?
 3. ¿Cómo creen que estos mensajes ayudan a armar estereotipos y prejuicios, o a romperlos?
-4. ¿Qué pueden hacer de ahora en más para «decodificar» los medios, así tienen menos influencia en su vida diaria?
+4. ¿Qué pueden hacer de ahora en más para "decodificar" los medios, así tienen menos influencia en su vida diaria?
 
 ## Cierre
 - Cada pareja cuenta en una frase qué descubrió de su ejemplo.
 - Entre todos, armen una lista de tres preguntas para hacerse frente a cualquier publicidad, canción o noticia.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - Elegí ejemplos actuales y cercanos al grupo: lo que escuchan, las series que miran, las redes que usan.
 
 ## Texto original completo de la actividad
 
-Actividad «Decoder» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Decoder" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 DECODER Explore how messages in the media can be a tool or obstacle for peacebuilding. ALL BE PREPARED Choose your source of media beforehand. This activity works best in pairs. YOU WILL NEED Selection of media examples e.g. newspapers, magazines, films/trailers, songs, posters access to internet (optional). IDEA PROVIDED BY The PeaceJam Foundation ACTIVITY STEPS 1. Choose a source of media or pop culture such as: Lyrics or audio of a popular song. A poster or trailer of a film/movie . A tabloid newspaper article about people. A social media advertisement . 2. Spend five minutes reading, listening to or looking at your media source and answer these questions: What is its main message? How does it promote the inclusion of specific groups of people or the exclusion of others and their ideas? (Does this bring people together or push people further apart?) Do you think this represents most of the media you listen to, read or see? Why? 3. How do you think these messages help build stereotypes of prejudice, or help to break them? 4. What is one way you can decode media in the future so that it has less on an impact on your daily life? A Stereotype is a category, or a group, that we put people into. It is when we think that people will act, talk or think in a certain way because of how they were born and where they are from. Prejudice means ‘to judge before’. It is when we form a negative opinion or feeling about a person or group of people without understanding the bigger picture. This activity is from the PeaceJam Foundation Compassion in Action curriculum
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Decoder». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Decoder". London: WAGGGS.

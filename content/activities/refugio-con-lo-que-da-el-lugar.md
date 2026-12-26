@@ -88,7 +88,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28255"
   image: ""
-  note: "«Shelters, Shacks and Shanties» se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Shelters, Shacks and Shanties\" se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========

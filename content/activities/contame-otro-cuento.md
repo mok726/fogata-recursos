@@ -9,9 +9,9 @@ summary: "Un taller literario de cuatro reuniones que termina en cuentos propios
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Cuéntame otro cuento», área Creatividad, p. 129. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Cuéntame otro cuento\", área Creatividad, p. 129. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "lectura"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -136,7 +136,7 @@ Un pequeño taller literario donde los jóvenes hacen ejercicios básicos y desp
 - Prepará comienzos, partes centrales y finales de historias, propios o tomados de buenos cuentos.
 
 ## Desarrollo
-1. **Primera reunión.** Explicá el taller. Primer ejercicio: dictá el comienzo de una historia con misterio o humor y cada uno la completa en no más de 10 minutos. Por ejemplo: «Gaspar abrió lentamente la puerta. En la oscuridad se distinguían las siluetas deformes y amenazantes de los muebles cubiertos con sábanas. Con mano temblorosa buscó en el bolsillo una caja de fósforos. El primero falló y solo dio una chispa que lo encandiló. Pero al encender el segundo…».
+1. **Primera reunión.** Explicá el taller. Primer ejercicio: dictá el comienzo de una historia con misterio o humor y cada uno la completa en no más de 10 minutos. Por ejemplo: "Gaspar abrió lentamente la puerta. En la oscuridad se distinguían las siluetas deformes y amenazantes de los muebles cubiertos con sábanas. Con mano temblorosa buscó en el bolsillo una caja de fósforos. El primero falló y solo dio una chispa que lo encandiló. Pero al encender el segundo…".
 2. Lee quien quiera: nunca se obliga. Repitan una o dos veces con otros comienzos. Para la semana, que intercambien entre ellos textos sin terminar.
 3. **Segunda y tercera reunión.** Además de imaginación hace falta estilo: descriptivo o de acción, romántico, histórico, policial, de suspenso, serio, cómico, irónico, o mezclas. Ejercicios a elegir:
    - Dar la parte central para que inventen el comienzo y el final, o el final para que reconstruyan toda la historia.
@@ -150,15 +150,15 @@ Un pequeño taller literario donde los jóvenes hacen ejercicios básicos y desp
 Evaluá con cuidado: no todos van a ser escritores. Mirá si construyen historias coherentes y originales, si traducen ideas en palabras, qué emociones transmiten, si se expresan sin miedo, si reciben y aprecian el trabajo de otros y si critican con fundamento. Y evalúen la actividad contra sus objetivos.
 
 ## Notas para el educador
-- Puede nacer una publicación de la Comunidad con los mejores cuentos, en papel o digital, o un «diario narrativo» donde los temas de interés se cuenten como cuentos.
+- Puede nacer una publicación de la Comunidad con los mejores cuentos, en papel o digital, o un "diario narrativo" donde los temas de interés se cuenten como cuentos.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Cuéntame otro cuento». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Cuéntame otro cuento". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Cuéntame otro cuento» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Cuéntame otro cuento" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CUÉNTAME OTRO CUENTO**
 

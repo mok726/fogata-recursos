@@ -8,7 +8,7 @@ summary: "Una historia y una dramatización para descubrir qué hace un buen med
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 47, «Que prevalezca la justicia»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 47, \"Que prevalezca la justicia\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "http://www.unescoapceiu.org/board/bbs/board.php?bo_table=m412&wr_id=86"
-  caption: "Material completo en que se basa: Centro de Formación a Distancia de Lesoto, «Peace, The Best Way» (APCEIU, 2017), pp. 31-33"
+  caption: "Material completo en que se basa: Centro de Formación a Distancia de Lesoto, \"Peace, The Best Way\" (APCEIU, 2017), pp. 31-33"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Centro de Formación a Distancia de Lesoto, «Peace, The Best Way» (APCEIU, 2017), pp. 31-33"
+- title: "Centro de Formación a Distancia de Lesoto, \"Peace, The Best Way\" (APCEIU, 2017), pp. 31-33"
   url: "http://www.unescoapceiu.org/board/bbs/board.php?bo_table=m412&wr_id=86"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Que prevalezca la justicia», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Centro de Formación a Distancia de Lesoto, «Peace, The Best Way» (APCEIU, 2017), pp. 31-33; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Que prevalezca la justicia\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Centro de Formación a Distancia de Lesoto, \"Peace, The Best Way\" (APCEIU, 2017), pp. 31-33; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -126,7 +126,7 @@ Se cuenta una historia tradicional en la que un conflicto chico entre dos person
 - Abrirse a puntos de vista distintos.
 
 ## Preparación
-Prepará la historia. La original es un relato oral de Lesoto que está en el libro «Peace, The Best Way» (en inglés y sesoto). Si no la conseguís, usá otra historia, leyenda o fábula en la que un conflicto chico crezca y alguien ayude a resolverlo mediando.
+Prepará la historia. La original es un relato oral de Lesoto que está en el libro "Peace, The Best Way" (en inglés y sesoto). Si no la conseguís, usá otra historia, leyenda o fábula en la que un conflicto chico crezca y alguien ayude a resolverlo mediando.
 
 ## Desarrollo
 1. Leé o contá la historia.
@@ -146,7 +146,7 @@ Después de cada representación, que el resto diga qué hizo bien el mediador y
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 47):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 47):**
 
 **Que prevalezca la justicia**
 

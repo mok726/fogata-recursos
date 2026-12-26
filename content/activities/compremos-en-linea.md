@@ -1,7 +1,7 @@
 ---
 title: "Compremos en Línea"
 duration: "20 minutos"
-duration_detail: "20 minutos, y otros 20 para «Compras éticas»."
+duration_detail: "20 minutos, y otros 20 para \"Compras éticas\"."
 layout: "layouts/activity.njk"
 permalink: "/activities/compremos-en-linea/"
 description: "Revisar una tienda en línea real o un folleto de tienda trucha con una lista de preguntas (¿tiene https?, ¿datos de contacto?, ¿te redirige?, ¿qué datos pide?) y armar las reglas del grupo para comprar seguro. Después, buscar qué hacen las marcas favoritas por las personas, el planeta y los animales."
@@ -9,7 +9,7 @@ summary: "Aprender a comprar en internet de forma segura y responsable."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Compremos en línea / Compras éticas» (p. 52-54)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Compremos en línea / Compras éticas\" (p. 52-54)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -134,7 +134,7 @@ Por internet se compra de todo: comida, ropa, aparatos, remedios. Es fácil y r�
 - Conocer qué son las compras éticas y cómo hacerlas en línea.
 
 ## Preparación
-- Sin internet: armá dos o tres folletos de tiendas en línea truchas que tengan todo «mal»: una dirección que empieza con http (sin la s) y te redirige a otra página, sin datos de contacto ni política de devolución, faltas de ortografía e imágenes de baja calidad, ofertas increíbles, casillas ya marcadas para recibir publicidad, pedido de datos de más.
+- Sin internet: armá dos o tres folletos de tiendas en línea truchas que tengan todo "mal": una dirección que empieza con http (sin la s) y te redirige a otra página, sin datos de contacto ni política de devolución, faltas de ortografía e imágenes de baja calidad, ofertas increíbles, casillas ya marcadas para recibir publicidad, pedido de datos de más.
 
 ## Desarrollo
 1. **¿Qué compramos?** Piensen en las compras en línea: ¿qué cosas compran ustedes o sus familias?
@@ -151,7 +151,7 @@ Por internet se compra de todo: comida, ropa, aparatos, remedios. Es fácil y r�
 
 **Lo que se pregunta un ciudadano digital antes de comprar**
 - **¿Dónde estoy comprando?** Que no te redirijan a otra página que se quede con tus datos.
-- **¿Es segura?** La «s» de https o el candadito junto a la dirección indican que la conexión está cifrada.
+- **¿Es segura?** La "s" de https o el candadito junto a la dirección indican que la conexión está cifrada.
 - **¿Cómo se ve?** Mala ortografía o imágenes pobres son una señal de alerta.
 - **¿Qué estoy compartiendo?** Números de cuenta, de documento o contraseñas son datos privados.
 - **¿Estoy en un lugar público?** En la escuela o en una compu compartida, alguien podría quedarse con tus datos.
@@ -162,7 +162,7 @@ Por internet se compra de todo: comida, ropa, aparatos, remedios. Es fácil y r�
 - **¿Dónde busco consejos?** Las reseñas sirven si son muchas. Buscá opiniones confiables sobre el producto, y dejá también la tuya.
 
 ### Compras éticas (20 min)
-Cada vez que compramos, le damos un «me gusta» con la billetera a esa empresa. Si elegimos marcas con impacto positivo, tomamos partido por un mundo mejor. ¿Cómo podemos usar las compras en línea para hacer el bien? ¿Qué productos podemos elegir? Visiten sus tiendas favoritas y busquen qué hacen esas marcas por las personas y el ambiente.
+Cada vez que compramos, le damos un "me gusta" con la billetera a esa empresa. Si elegimos marcas con impacto positivo, tomamos partido por un mundo mejor. ¿Cómo podemos usar las compras en línea para hacer el bien? ¿Qué productos podemos elegir? Visiten sus tiendas favoritas y busquen qué hacen esas marcas por las personas y el ambiente.
 
 **Opciones para comprar éticamente**
 1. **Por el ambiente:** productos orgánicos, que reducen el uso de agroquímicos que dañan los ecosistemas.
@@ -180,12 +180,12 @@ Cada vez que compramos, le damos un «me gusta» con la billetera a esa empresa.
 - Nunca completen datos personales ni de pago durante la actividad.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Compremos en línea / Compras éticas», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Compremos en línea / Compras éticas", traducida al rioplatense y adaptada.
 - En Argentina, por ejemplo, los reclamos se hacen ante Defensa del Consumidor (nacional o de tu provincia o municipio).
 - El original adapta los consejos de compra segura de 4-H Georgia y los de compras éticas de Ethical Consumer.
-- **Consejo del original:** si alguien se porta mal en un chat, un mensaje o un juego en línea, sacá una captura de pantalla (en el celular, con los botones laterales; en la computadora, con «Impr Pant») y guardala como prueba.
+- **Consejo del original:** si alguien se porta mal en un chat, un mensaje o un juego en línea, sacá una captura de pantalla (en el celular, con los botones laterales; en la computadora, con "Impr Pant") y guardala como prueba.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Compremos en línea / Compras éticas».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Compremos en línea / Compras éticas".

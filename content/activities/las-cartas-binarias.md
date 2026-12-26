@@ -63,7 +63,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «How binary digits work»"
+  - title: "CS Unplugged, \"How binary digits work\""
     url: "https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -166,4 +166,4 @@ Con cada dedo levantado o bajado, como si fueran cartas, ¿hasta cuánto se pued
 - La carta de 1 es la que cambia siempre: por eso todos los números impares la tienen mostrando.
 
 ---
-**Fuente:** adaptada de la lección «How binary digits work» de [CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "How binary digits work" de [CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

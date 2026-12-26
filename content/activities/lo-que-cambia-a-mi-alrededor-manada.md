@@ -4,16 +4,16 @@ duration: "1 h 30"
 duration_detail: "Juegos 15 a 30 min, puesta en común 20 min, el muro del cambio 30 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/lo-que-cambia-a-mi-alrededor-manada/"
-description: "Con el juego «¿Qué preferís?» y unas sillas musicales que cambian de reglas, la Manada piensa cómo vive cada uno los cambios. Al final arman entre todos un muro con ladrillos de papel: cada uno escribe un cambio que quiere hacer en su casa y en la Manada."
+description: "Con el juego \"¿Qué preferís?\" y unas sillas musicales que cambian de reglas, la Manada piensa cómo vive cada uno los cambios. Al final arman entre todos un muro con ladrillos de papel: cada uno escribe un cambio que quiere hacer en su casa y en la Manada."
 summary: "Juegos que cambian de reglas y un muro de ladrillos con cambios para el año."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Ce qui change autour de moi» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Ce qui change autour de moi\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-manada.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Salud"
 age: "8-12 años"
@@ -22,7 +22,7 @@ age_group:
   - "scouts"
 momento: "día o noche"
 materials:
-  - "Tarjetas «¿Qué preferís?» (anexo de Les Scouts o propias)"
+  - "Tarjetas \"¿Qué preferís?\" (anexo de Les Scouts o propias)"
   - "Tarjetas de emociones"
   - "Sillas"
   - "Parlante y música"
@@ -57,7 +57,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/968-ce_qui_change_autour_moi"
-    caption: "Ficha original: «Ce qui change autour de moi» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"Ce qui change autour de moi\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -72,7 +72,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -135,24 +135,24 @@ Todo cambia a nuestro alrededor. Con juegos, cada lobato se pregunta por su capa
 ### 1. Juegos cortos
 
 **¿Qué preferís? (15 min).** Para pensar cómo reaccionamos ante el cambio, en grupos chicos (seisenas u otros) con un dirigente, los lobatos eligen entre dos propuestas disparatadas. Antes de empezar, recordales que no hay respuestas buenas ni malas y que toda opinión vale, para evitar juicios. Les Scouts trae ideas de frases en un anexo. Dos formas:
-- el dirigente lee la tarjeta para todos; cada uno responde y explica su elección (para ordenarlo, pueden usar un «voto en el espacio», ubicándose en un lado u otro del lugar);
+- el dirigente lee la tarjeta para todos; cada uno responde y explica su elección (para ordenarlo, pueden usar un "voto en el espacio", ubicándose en un lado u otro del lugar);
 - un lobato saca una tarjeta y responde solo, explicando cómo se imagina viviendo con eso y qué le cambiaría.
 
-Ejemplo: «¿Preferís tener el pelo azul o la lengua verde?». «Prefiero la lengua verde, porque se nota menos y no cambia mucho, y además para las muecas en las fotos va a ser más divertido».
+Ejemplo: "¿Preferís tener el pelo azul o la lengua verde?". "Prefiero la lengua verde, porque se nota menos y no cambia mucho, y además para las muecas en las fotos va a ser más divertido".
 
 Antes de seguir, el dirigente les pregunta qué tan fácil fue imaginarse la vida con esas propuestas, qué problema real les traería el cambio y qué elecciones los sorprendieron.
 
 **Las sillas musicales y sus variantes.**
-**La silla musical clásica.** Uno maneja la música. Las sillas van en ronda, respaldo contra respaldo, con lugar para circular y sentarse cómodos, y siempre una silla menos que jugadores (9 sillas para 10, por ejemplo). Arrancan todos parados, sin música. Cuando suena, caminan alrededor de las sillas; cuando se corta, se sientan lo más rápido posible. El que queda parado sale del juego y se saca una silla. Se sigue hasta la «final», con dos jugadores y una silla: gana el que se sienta cuando para la música.
+**La silla musical clásica.** Uno maneja la música. Las sillas van en ronda, respaldo contra respaldo, con lugar para circular y sentarse cómodos, y siempre una silla menos que jugadores (9 sillas para 10, por ejemplo). Arrancan todos parados, sin música. Cuando suena, caminan alrededor de las sillas; cuando se corta, se sientan lo más rápido posible. El que queda parado sale del juego y se saca una silla. Se sigue hasta la "final", con dos jugadores y una silla: gana el que se sienta cuando para la música.
 
-**Variante 1: la bomba escondida.** Tantas sillas como jugadores. Todos son aventureros y caminan alrededor de las sillas. Antes, pegá con cinta debajo de una silla un papel que diga «La bomba escondida» o el dibujo de una bomba. Cuando para la música, todos buscan silla: pierde la vuelta el que encuentra la bomba debajo de su asiento. Antes de seguir, todos cierran los ojos y cambiás la bomba de silla.
+**Variante 1: la bomba escondida.** Tantas sillas como jugadores. Todos son aventureros y caminan alrededor de las sillas. Antes, pegá con cinta debajo de una silla un papel que diga "La bomba escondida" o el dibujo de una bomba. Cuando para la música, todos buscan silla: pierde la vuelta el que encuentra la bomba debajo de su asiento. Antes de seguir, todos cierran los ojos y cambiás la bomba de silla.
 
 **Variante 2: sin eliminación.** Como la clásica, pero cuando para la música todos tienen que estar sentados: a medida que se sacan sillas, se sientan en las rodillas de sus compañeros, porque acá lo que cuenta es colaborar. Corten antes de que se vuelva peligroso: evaluá vos el momento o fijen un máximo de chicos por silla (7, por ejemplo).
 
 Pueden usar otro juego como punto de partida: lo importante es ir cambiándole las reglas varias veces.
 
 ### 2. Puesta en común
-**Mostranos tu mejor sonrisa (20 min).** Es la puesta en común de los juegos. Distribuí por el lugar tarjetas de emociones (Les Scouts usa sus «Cartes Émotions»; sirven caritas o fotos que muestren alegría, enojo, miedo, tristeza, sorpresa…). El dirigente dice una frase y cada uno se ubica junto a la imagen que mejor expresa lo que siente:
+**Mostranos tu mejor sonrisa (20 min).** Es la puesta en común de los juegos. Distribuí por el lugar tarjetas de emociones (Les Scouts usa sus "Cartes Émotions"; sirven caritas o fotos que muestren alegría, enojo, miedo, tristeza, sorpresa…). El dirigente dice una frase y cada uno se ubica junto a la imagen que mejor expresa lo que siente:
 - Durante los juegos me sentí…
 - Con las reglas nuevas me sentí…
 - Me sentí … de cambiar todo el tiempo.
@@ -160,11 +160,11 @@ Pueden usar otro juego como punto de partida: lo importante es ir cambiándole l
 Si varios eligieron la misma tarjeta, se explican entre ellos por qué y un vocero le cuenta al resto. Si alguien quedó solo, acercate y pedile que te cuente; si no se anima a hablar delante de todos, podés decirlo vos por él. Repitan varias veces. Al final, explicales que acaban de ver que cada uno vive el cambio a su manera, que es normal y que hay que respetar lo que siente cada uno.
 
 ### 3. Actuar paso a paso (30 min)
-Todos juntos escuchan una canción sobre cambiar el mundo entre todos (en el original, «Pour changer le monde»). Después, por seisena y con un dirigente, piensan en el sentido del estribillo, escrito en grande para poder mirarlo en todo momento. El del original dice, más o menos:
+Todos juntos escuchan una canción sobre cambiar el mundo entre todos (en el original, "Pour changer le monde"). Después, por seisena y con un dirigente, piensan en el sentido del estribillo, escrito en grande para poder mirarlo en todo momento. El del original dice, más o menos:
 
 > Para cambiar el mundo, / mi mano en tu mano, / a cada segundo / construimos el mañana. / Un ladrillo a la vez / inventamos juntos, / a cada segundo / construimos el mañana.
 
-Propongan construir un **muro del cambio** con toda la Manada. Cada seisena recibe varios ladrillos de papel (al menos dos por lobato) y cada uno piensa un cambio en un gesto de su vida diaria y un cambio para sí mismo como scout. Por ejemplo: «Voy a ayudar en casa vaciando el lavaplatos» o «Cuando hagamos juegos, voy a invitar siempre a un lobato que no conozco mucho». Si alguno no sabe qué responder, no pasa nada: la seisena y el dirigente están para ayudarlo. Cada idea se escribe en un ladrillo.
+Propongan construir un **muro del cambio** con toda la Manada. Cada seisena recibe varios ladrillos de papel (al menos dos por lobato) y cada uno piensa un cambio en un gesto de su vida diaria y un cambio para sí mismo como scout. Por ejemplo: "Voy a ayudar en casa vaciando el lavaplatos" o "Cuando hagamos juegos, voy a invitar siempre a un lobato que no conozco mucho". Si alguno no sabe qué responder, no pasa nada: la seisena y el dirigente están para ayudarlo. Cada idea se escribe en un ladrillo.
 
 Después la Manada se junta a construir el muro y cada lobato pega sus ladrillos. Puede leer lo que escribió o no: que no se sienta obligado.
 
@@ -175,14 +175,14 @@ Durante el año, vuelvan al muro para ver qué pudo cambiar y qué no.
 En la variante sin eliminación de las sillas musicales, corten el juego antes de que se vuelva peligroso o fijen un máximo de chicos por silla.
 
 ## Notas para el educador
-- **Anexos:** la ficha original trae en anexos las tarjetas «¿Qué preferís?» y los ladrillos del cambio (en francés, en la página de Les Scouts). También sugiere la técnica de «voto en el espacio» de sus kits para decidir en grupo.
+- **Anexos:** la ficha original trae en anexos las tarjetas "¿Qué preferís?" y los ladrillos del cambio (en francés, en la página de Les Scouts). También sugiere la técnica de "voto en el espacio" de sus kits para decidir en grupo.
 - **La canción:** sirve cualquier canción conocida por el grupo que hable de construir juntos o de cambiar el mundo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «Ce qui change autour de moi»
+### Louveteaux: "Ce qui change autour de moi"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/968-ce_qui_change_autour_moi>
 
@@ -202,10 +202,10 @@ Avant de commencer, rappelle à tous les louveteaux que dans ce jeu, il n'y a pa
 
 La meute est divisée en petits groupes (sizaines ou autre) dans lequel un membre du staff est présent. En annexe 1, se trouvent des idées de phrases dont tu peux t’inspirer pour mener ce petit jeu.
 
-- Soit l’animateur lit la carte pour l’ensemble du groupe : tout le monde y répond et tente d’expliquer son choix. Pour structurer ce moment, utilise une technique, comme le « Vote dans l’espace » présentée dans les kits Conseils > Décider ensemble.
+- Soit l’animateur lit la carte pour l’ensemble du groupe : tout le monde y répond et tente d’expliquer son choix. Pour structurer ce moment, utilise une technique, comme le "Vote dans l’espace" présentée dans les kits Conseils > Décider ensemble.
 - Soit un loup pioche une carte et doit répondre seul à la question en expliquant comment il s’imagine vivre avec cette contrainte, ce que changeraient, pour lui, ces deux propositions.
 
-Exemple de réponse : « Tu préfères avoir les cheveux bleus ou la langue verte ? » « Je préfère avoir la langue verte parce que ça se voit moins et du coup ça ne change pas grand-chose, en plus pour les grimaces des photos ça sera plus marrant. »
+Exemple de réponse : "Tu préfères avoir les cheveux bleus ou la langue verte ?" "Je préfère avoir la langue verte parce que ça se voit moins et du coup ça ne change pas grand-chose, en plus pour les grimaces des photos ça sera plus marrant."
 
 Avant de passer à la suite, l’animateur questionne les louveteaux sur :
 
@@ -226,7 +226,7 @@ Les chaises doivent être installées en rond et dossier contre dossier. Veille 
 
 À chaque début de séquence, les joueurs sont debout autour des chaises, musique éteinte. Lorsque le meneur de jeu lance la musique, les louveteaux doivent se mettre en marche et tourner autour des chaises. Lorsque la musique s’arrête, les joueurs doivent s’assoir au plus vite. Le joueur restant debout est éliminé du jeu et une chaise est retirée du cercle.
 
-La partie continue, ainsi de suite jusqu’à ce qu’il ne reste plus que deux participants. C’est la « finale », il n'y a plus qu’une chaise en jeu. Le joueur qui arrive à s’assoir sur la chaise à la fin de la musique remporte la partie et le jeu des chaises musicales est terminé.
+La partie continue, ainsi de suite jusqu’à ce qu’il ne reste plus que deux participants. C’est la "finale", il n'y a plus qu’une chaise en jeu. Le joueur qui arrive à s’assoir sur la chaise à la fin de la musique remporte la partie et le jeu des chaises musicales est terminé.
 
 Variante 1 : la bombe cachée
 
@@ -269,7 +269,7 @@ En groupe, le staff fait écouter la chanson Pour changer le monde.
 
 Ensuite, en sizaine accompagnée d’un animateur, les loups réfléchissent au sens des paroles du refrain. Celui-ci est affiché en grand pour qu’il puisse être consulté à tout moment.
 
-« Pour changer le monde
+"Pour changer le monde
 
 Ma main dans ta main
 
@@ -283,9 +283,9 @@ On invente ensemble
 
 À chaque seconde
 
-On construit demain »
+On construit demain"
 
-Propose ensuite aux louveteaux de construire un mur du changement avec l’ensemble de la section. Chaque sizaine reçoit plusieurs briques (au minimum deux par louveteau) et chaque membre de la sizaine réfléchit à un changement par rapport à un geste de son quotidien et un changement pour lui en tant que scout. Exemple de réponse : « Je vais rendre service à la maison en vidant le lave-vaisselle. » ou « Je vais systématiquement inviter un loup que je ne connais pas trop quand on organisera des p’tits jeux. »
+Propose ensuite aux louveteaux de construire un mur du changement avec l’ensemble de la section. Chaque sizaine reçoit plusieurs briques (au minimum deux par louveteau) et chaque membre de la sizaine réfléchit à un changement par rapport à un geste de son quotidien et un changement pour lui en tant que scout. Exemple de réponse : "Je vais rendre service à la maison en vidant le lave-vaisselle." ou "Je vais systématiquement inviter un loup que je ne connais pas trop quand on organisera des p’tits jeux."
 
 Si le louveteau ne sait pas répondre, ce n’est pas grave, le reste de la sizaine et l’animateur sont là pour l’aider et le soutenir. Chaque idée est notée sur une brique.
 
@@ -299,7 +299,7 @@ Durant l’année, revenez dessus pour évaluer ce qui a pu changer ou non.
 - Cartes Émotions Les Scouts
 - Chaises
 - Baffle
-- Feuille « Bombe »
+- Feuille "Bombe"
 - Plusieurs affiches (ou page A3) sur lesquelles est noté le refrain de la chanson "Pour changer le monde"
 - Support en carton
 - Colle

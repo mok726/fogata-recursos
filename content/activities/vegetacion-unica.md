@@ -182,7 +182,7 @@ Durante una caminata por el bosque, dibuja cinco tipos diferentes de vegetación
 ## Cierre
 - ¿Qué tipos de vegetación encontraste?
 - ¿Qué rasgos únicos observaste en cada uno?
-- ¿Qué compromiso adquieres para seguir observando la naturaleza?
+- ¿Qué compromiso asumís para seguir observando la naturaleza?
 
 ---
 ## Texto original completo de la actividad

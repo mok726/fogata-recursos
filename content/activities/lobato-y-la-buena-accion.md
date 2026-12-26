@@ -4,7 +4,7 @@ title: "Lobato y la Buena Acción"
 duration: "35-45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/lobato-y-la-buena-accion/"
-description: "Carrera de relevos por seisenas: cada lobato toma una frase y la pega en «buena acción» o en «obligación». Al final, debate sobre la diferencia."
+description: "Carrera de relevos por seisenas: cada lobato toma una frase y la pega en \"buena acción\" o en \"obligación\". Al final, debate sobre la diferencia."
 summary: "Relevos para distinguir una buena acción de una obligación."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -27,7 +27,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Una cartulina grande por seisena, dividida en «Buena acción» y «Obligación»
+  - "Una cartulina grande por seisena, dividida en \"Buena acción\" y \"Obligación\""
   - Frases escritas en tarjetas (plastificadas o no)
   - Abrojo o cinta para pegarlas
   - Marcadores
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ rama_rovers:
 Una carrera de relevos para diferenciar las obligaciones de las buenas acciones. Muestra que tenemos obligaciones en casa y en la escuela, y que la buena acción es otra cosa.
 
 ## Desarrollo
-1. Preparen una cartulina por seisena con dos columnas: «Buena acción» y «Obligación».
+1. Preparen una cartulina por seisena con dos columnas: "Buena acción" y "Obligación".
 2. Cada seisena se ubica a 10 metros de su cartulina. Debajo de la cartulina están las frases.
 3. De a uno, por turnos, cada lobato corre, toma una frase y la pega en la columna que le parece.
 4. Cuando se pegaron todas, abran un debate: ¿qué es una obligación? ¿Qué es una buena acción? ¿Por qué pusimos esta acá?

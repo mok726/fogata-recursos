@@ -195,7 +195,7 @@ Un circuito de desafíos (o una pista de obstáculos) que los equipos solo puede
 3. **Supervivencia:** ante una situación imaginaria (por ejemplo, naufragar en una isla), decidir un plan de acción con recursos limitados. Pide pensar estrategias y liderazgo.
 
 **De 15 años en adelante**
-1. **Escape room:** resolver una serie de acertijos para «escapar» de una sala cerrada en un tiempo límite.
+1. **Escape room:** resolver una serie de acertijos para "escapar" de una sala cerrada en un tiempo límite.
 2. **Liderazgo rotativo:** durante una tarea (por ejemplo, armar un refugio con los materiales que se les dan), cada integrante pasa por el rol de líder.
 3. **Caída de confianza:** por turnos, cada uno se deja caer hacia atrás y sus compañeros lo atajan (ver Seguridad).
 
@@ -210,7 +210,7 @@ Invitalos a compartir sus momentos favoritos. Remarcá la importancia del trabaj
 ## Seguridad
 - **Caída de confianza:** el original propone dejarse caer desde una plataforma. Es una actividad con riesgo de golpes en la cabeza y la espalda: hacela solo con alguien con experiencia, desde el piso o una altura muy baja (nunca más alta que la cintura de quienes atajan), con suficientes personas atajando en dos filas y sobre colchonetas, y siguiendo las normas de tu organización scout nacional. Si no se dan esas condiciones, reemplazala por otro desafío.
 - **Laberinto a ciegas:** despejá el lugar de obstáculos peligrosos y que siempre haya alguien sin vendas cerca de quien camina.
-- **Escape room:** no cierres la puerta con llave; la «sala cerrada» es parte del juego.
+- **Escape room:** no cierres la puerta con llave; la "sala cerrada" es parte del juego.
 
 ## Notas para el educador
 - **Nota para el educador:** las actividades de bienestar emocional no reemplazan la atención profesional. Si un protagonista muestra señales de malestar persistente, hablalo con su familia según el protocolo de cuidado de tu organización scout nacional.

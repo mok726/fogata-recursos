@@ -9,9 +9,9 @@ summary: "Un programa de radio propio, pensado, escrito y conducido por la Comun
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), proyecto «Programa de radio», área Proyectos, p. 53. Idea original: Central de Coordinación REME, en base a propuestas de Pedro Aliaga (Equipo REME Bolivia) y Gustavo Torres (Equipo REME Paraguay)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), proyecto \"Programa de radio\", área Proyectos, p. 53. Idea original: Central de Coordinación REME, en base a propuestas de Pedro Aliaga (Equipo REME Bolivia) y Gustavo Torres (Equipo REME Paraguay)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "medios"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -128,7 +128,7 @@ rama_rovers:
 # Programa de Radio
 
 ## Resumen
-Con micrófonos, auriculares y pautas, en la cabina lista para salir «al aire», manejando la consola y con despachos en vivo desde distintos puntos de la ciudad, los equipos preparan y sostienen un programa en una radio local.
+Con micrófonos, auriculares y pautas, en la cabina lista para salir "al aire", manejando la consola y con despachos en vivo desde distintos puntos de la ciudad, los equipos preparan y sostienen un programa en una radio local.
 
 ## Objetivos
 - Investigar sobre temas de interés, valorar críticamente la información y formarse una opinión propia.
@@ -151,7 +151,7 @@ Antes de empezar, conviene visitar una radio y ver cómo trabajan. Tres **activi
 **Actividades conexas:**
 - **Sonido y controles:** ayudar al operador bajo su supervisión, para conocer la profesión y cómo se complementan los oficios.
 - **Telecomunicaciones:** aprender cómo funcionan la radiocomunicación, el cable o los satélites, acotando el tema. Puede despertar una vocación.
-- **Auspicios:** un equipo que consiga apoyos (dinero, entradas, premios para los oyentes, descuentos, materiales), aprendiendo a presentar y «vender» el proyecto.
+- **Auspicios:** un equipo que consiga apoyos (dinero, entradas, premios para los oyentes, descuentos, materiales), aprendiendo a presentar y "vender" el proyecto.
 - **Producción periodística:** investigar, contactar entrevistados, preparar pautas y salir a la calle. Si el programa trata temas de actualidad, pasa a ser actividad central.
 - **Gestión de una emisora:** conocer estructura, línea editorial, autorizaciones legales, publicidad, archivos, derechos de autor y ética de los medios.
 
@@ -166,11 +166,11 @@ Escuchar las grabaciones juntos y evaluar: contenido, voz, ritmo, trabajo en equ
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Programa de radio». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Programa de radio". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Proyecto «Programa de radio» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Proyecto "Programa de radio" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 PROGRAMA DE RADIO
 

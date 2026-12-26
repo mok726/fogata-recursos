@@ -178,7 +178,7 @@ Escribí una canción sobre el hambre y la desigualdad para compartir con tu gru
 ## Cierre
 - ¿Qué mensaje querías transmitir con tu canción?
 - ¿Cómo te hizo sentir expresar tu opinión a través de la música?
-- ¿Qué compromiso adquieres para seguir alzando tu voz contra el hambre?
+- ¿Qué compromiso asumís para seguir alzando tu voz contra el hambre?
 
 ---
 ## Texto original completo de la actividad

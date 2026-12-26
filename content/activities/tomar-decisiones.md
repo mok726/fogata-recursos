@@ -6,13 +6,13 @@ duration_detail: "Motivación 10 min, información 35 min, práctica 30 min, apl
 layout: "layouts/activity.njk"
 permalink: "/activities/tomar-decisiones/"
 description: "Los protagonistas descubren que deciden con la cabeza, el corazón, las manos y la esperanza, y aprenden los cinco pasos de PENSÁ para decidir mejor, practicándolos con historias y con decisiones propias."
-summary: "Sesión del Cuerpo de Paz sobre toma de decisiones: las sillas trampa, «Decidir con todo el cuerpo» (cabeza, corazón, manos y esperanza), el método PENSÁ (Pará, Explorá, Notá las consecuencias, Seleccioná, Analizá), ocho historias para practicar, decisiones propias en tríos y tarjetas de preguntas para ordenar."
+summary: "Sesión del Cuerpo de Paz sobre toma de decisiones: las sillas trampa, \"Decidir con todo el cuerpo\" (cabeza, corazón, manos y esperanza), el método PENSÁ (Pará, Explorá, Notá las consecuencias, Seleccioná, Analizá), ocho historias para practicar, decisiones propias en tríos y tarjetas de preguntas para ordenar."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 3: Making Decisions»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 3: Making Decisions\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -32,11 +32,11 @@ momento: "día o noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Un puñado de piedras y un cartel «Reservado»"
+  - "Un puñado de piedras y un cartel \"Reservado\""
   - "Cuatro sillas preparadas (ver Preparación)"
   - "Papelógrafo y fibras o crayones"
-  - "Papelógrafos: «Nuestras decisiones» y «La figura de palitos»"
-  - "Hojas: «Decidir», «PENSÁ antes de decidir» (varias por grupo) y «Practicá con PENSÁ»"
+  - "Papelógrafos: \"Nuestras decisiones\" y \"La figura de palitos\""
+  - "Hojas: \"Decidir\", \"PENSÁ antes de decidir\" (varias por grupo) y \"Practicá con PENSÁ\""
   - "Tarjetas de preguntas (un juego por trío)"
   - "Hojas cortadas en cuatro y lapiceras"
 tools: []
@@ -86,7 +86,7 @@ references:
     year: 2013
     series: "Life Skills and Leadership Manual (M0098)"
     url: "https://files.peacecorps.gov/library/M0098.pdf"
-  - title: "Making Choices: Supporting People in Decision Making (origen de «cabeza, corazón, manos y esperanza»)"
+  - title: "Making Choices: Supporting People in Decision Making (origen de \"cabeza, corazón, manos y esperanza\")"
     author: "The Council on Quality and Leadership"
 
 # ========== LICENCIA ==========
@@ -157,40 +157,40 @@ Identificar y practicar habilidades para decidir es parte de una identidad posit
 - Usando los pasos para tomar decisiones y reflexionando sobre sus propias decisiones, cada protagonista muestra al menos una forma de identificar problemas o prioridades y sus posibles causas, proponer soluciones, analizar los pros y contras de cada una y decidir de acuerdo con sus valores.
 
 ## Preparación
-1. Antes de que lleguen, prepará cuatro sillas especiales (si no hay sillas, poné los objetos en almohadones o donde se suelen sentar): una con piedras en el asiento; una adelante de todo, mirando al grupo; una con un cartel «Reservado» o «No sentarse»; y una mirando a un rincón o hacia afuera.
-2. Prepará los papelógrafos (abajo). Para «La figura de palitos», dibujá una figura humana grande exagerando la cabeza, el corazón y las manos, y representá la esperanza con alas o una nube de pensamiento sobre la cabeza.
-3. Fotocopiá las hojas: una de cada por protagonista y varias de «PENSÁ antes de decidir» por grupo. Si no podés fotocopiar tanto, pasalas a un papelógrafo y que copien lo principal en sus cuadernos.
-4. Leé las historias de «Practicá con PENSÁ» y adaptalas a tu grupo si hace falta.
+1. Antes de que lleguen, prepará cuatro sillas especiales (si no hay sillas, poné los objetos en almohadones o donde se suelen sentar): una con piedras en el asiento; una adelante de todo, mirando al grupo; una con un cartel "Reservado" o "No sentarse"; y una mirando a un rincón o hacia afuera.
+2. Prepará los papelógrafos (abajo). Para "La figura de palitos", dibujá una figura humana grande exagerando la cabeza, el corazón y las manos, y representá la esperanza con alas o una nube de pensamiento sobre la cabeza.
+3. Fotocopiá las hojas: una de cada por protagonista y varias de "PENSÁ antes de decidir" por grupo. Si no podés fotocopiar tanto, pasalas a un papelógrafo y que copien lo principal en sus cuadernos.
+4. Leé las historias de "Practicá con PENSÁ" y adaptalas a tu grupo si hace falta.
 5. Imprimí y cortá un juego de tarjetas de preguntas por trío.
-6. Tené a mano la hoja «El desarrollo en la adolescencia» de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/).
+6. Tené a mano la hoja "El desarrollo en la adolescencia" de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/).
 
 ## Desarrollo
 ### 1. Motivación: Decisiones, decisiones (10 minutos)
 Los protagonistas descubren cuántas decisiones toman en el día a día.
 1. Dejá que entren y se sienten como siempre.
-2. «Tomamos un montón de decisiones por día: qué comer, qué ponernos, con qué amigos estar. Es tan parte de la vida que casi nunca nos damos cuenta de que decidimos algo. Seguramente ustedes tomaron varias decisiones apenas entraron, sin darse cuenta. Por ejemplo, acá hay una silla con piedras: ¿por qué nadie se sentó?» (Parece incómoda o sucia). «Hay razones *lógicas* para no sentarse en una silla con piedras. ¿Y en esta silla de adelante de todo?» (No quiero que todos me miren). «Estar en el centro de la atención puede incomodar: hay razones *emocionales*. Esta otra tiene un cartel de reservado: ¿por qué no se sienta nadie?» (La están guardando para alguien). «Solemos respetar las reglas *sociales*. Y nadie eligió la silla que mira al rincón (o, si alguien la eligió, seguro la dio vuelta). ¿Por qué?» (Quería ver qué pasaba, ser parte de la clase). «Si venís a una clase, seguramente querés ver y participar: muestra cómo elegimos de acuerdo con nuestras *metas*, nuestro propósito y lo que esperamos del futuro». Mostrá el papelógrafo «Nuestras decisiones»: lógica, emociones, reglas sociales y metas.
+2. "Tomamos un montón de decisiones por día: qué comer, qué ponernos, con qué amigos estar. Es tan parte de la vida que casi nunca nos damos cuenta de que decidimos algo. Seguramente ustedes tomaron varias decisiones apenas entraron, sin darse cuenta. Por ejemplo, acá hay una silla con piedras: ¿por qué nadie se sentó?" (Parece incómoda o sucia). "Hay razones *lógicas* para no sentarse en una silla con piedras. ¿Y en esta silla de adelante de todo?" (No quiero que todos me miren). "Estar en el centro de la atención puede incomodar: hay razones *emocionales*. Esta otra tiene un cartel de reservado: ¿por qué no se sienta nadie?" (La están guardando para alguien). "Solemos respetar las reglas *sociales*. Y nadie eligió la silla que mira al rincón (o, si alguien la eligió, seguro la dio vuelta). ¿Por qué?" (Quería ver qué pasaba, ser parte de la clase). "Si venís a una clase, seguramente querés ver y participar: muestra cómo elegimos de acuerdo con nuestras *metas*, nuestro propósito y lo que esperamos del futuro". Mostrá el papelógrafo "Nuestras decisiones": lógica, emociones, reglas sociales y metas.
 3. Si no pueden elegir dónde sentarse, simulalo: mostrá las piedras y preguntá si se sentarían en una silla con eso (razones lógicas); señalá una silla al frente (emocionales); el cartel de reservado (sociales); una silla mirando al rincón (las metas: no podés cumplir con lo que viniste a hacer si estás de espaldas). Con chicos en situación de calle o desplazados, usá otros ejemplos de elecciones: adónde ir, qué hacer, con quién estar; por ejemplo, todos decidieron venir hoy.
 4. Conversen: ¿Sobre qué cosas deciden todos los días sin pensarlo mucho? ¿Cuándo decidieron con la lógica, con las emociones, por las reglas sociales o por sus metas?
-5. Cerrá: «A veces cuesta saber cuál es la mejor decisión, y nos confundimos cuando hay muchas cosas para considerar. Hoy vamos a aprender a reconocer qué influye en lo que pensamos y vamos a practicar, para que confíen más en sus elecciones».
+5. Cerrá: "A veces cuesta saber cuál es la mejor decisión, y nos confundimos cuando hay muchas cosas para considerar. Hoy vamos a aprender a reconocer qué influye en lo que pensamos y vamos a practicar, para que confíen más en sus elecciones".
 
 ### 2. Información (35 minutos)
 **Decidir con todo el cuerpo**
-1. «Vimos que para decidir usamos la lógica, las emociones, las reglas sociales y las metas. Para acordarnos, podemos pensar en partes del cuerpo». Mostrá la figura de palitos y repartí la hoja «Decidir»:
+1. "Vimos que para decidir usamos la lógica, las emociones, las reglas sociales y las metas. Para acordarnos, podemos pensar en partes del cuerpo". Mostrá la figura de palitos y repartí la hoja "Decidir":
    - **La cabeza**, donde empieza el pensamiento, para el lado lógico: ¿Está bien? ¿Tiene sentido? ¿Qué me dice mi experiencia? ¿Cuánto cuesta? ¿Es seguro?
    - **El corazón**, centro de los sentimientos, para el lado emocional: ¿Qué siento? ¿Se me hace un nudo en el estómago cuando pienso en esta decisión? ¿Qué me dice mi instinto?
    - **Las manos**, con las que saludamos y ayudamos a otros, para el lado social: ¿Quién me puede aconsejar? ¿A quién puede afectar mi decisión? ¿Qué esperan los demás? ¿Quién la va a aprobar o desaprobar?
    - **La esperanza** (las alas o la nube), para los sueños y las metas: ¿Cómo me va a afectar a largo plazo? ¿Me ayuda a llegar a mi meta? ¿Me ayuda a ser mejor persona?
-2. «Es importante saber qué estamos usando para decidir. Si usás solo la cabeza e ignorás lo que te dice el corazón, quizás al final no estés tan contento. Piensen en una decisión reciente: ¿qué usaron más? ¿Cabeza, corazón, manos o esperanza?». Escuchá algunos ejemplos: «Cada uno usó varias, a veces todas. Quizás prefieran una, pero en general es mejor usar más de una para decidir bien».
+2. "Es importante saber qué estamos usando para decidir. Si usás solo la cabeza e ignorás lo que te dice el corazón, quizás al final no estés tan contento. Piensen en una decisión reciente: ¿qué usaron más? ¿Cabeza, corazón, manos o esperanza?". Escuchá algunos ejemplos: "Cada uno usó varias, a veces todas. Quizás prefieran una, pero en general es mejor usar más de una para decidir bien".
 
 **PENSÁ antes de decidir**
-1. «Decidir bien en la adolescencia puede ser difícil. Lo que al principio parece bueno quizás no salga como esperabas, y a veces ni nos damos cuenta de que podríamos haber decidido algo y evitado problemas. Parte de la dificultad es que, en la adolescencia, el cerebro funciona distinto que en la adultez: acuérdense de los cambios mentales, emocionales, físicos y sociales que vimos. Con tantos cambios juntos, decidir se complica. Pero hay esperanza: se puede aprender a decidir mejor mientras el cerebro crece. Hoy van a aprender pasos simples que mejoran las decisiones».
-2. Repartí la hoja «PENSÁ antes de decidir» y explicá los cinco pasos: «Para decidir bien, en general conviene pensar antes que apurarse. Podemos evitar una mala decisión yendo más despacio. Cada letra de PENSÁ es un paso:
+1. "Decidir bien en la adolescencia puede ser difícil. Lo que al principio parece bueno quizás no salga como esperabas, y a veces ni nos damos cuenta de que podríamos haber decidido algo y evitado problemas. Parte de la dificultad es que, en la adolescencia, el cerebro funciona distinto que en la adultez: acuérdense de los cambios mentales, emocionales, físicos y sociales que vimos. Con tantos cambios juntos, decidir se complica. Pero hay esperanza: se puede aprender a decidir mejor mientras el cerebro crece. Hoy van a aprender pasos simples que mejoran las decisiones".
+2. Repartí la hoja "PENSÁ antes de decidir" y explicá los cinco pasos: "Para decidir bien, en general conviene pensar antes que apurarse. Podemos evitar una mala decisión yendo más despacio. Cada letra de PENSÁ es un paso:
    - **P**: *Pará*. ¿Qué hay que decidir? (A veces no nos damos cuenta de que hay una decisión para tomar. Andá más despacio. Puede costar darse cuenta de que uno puede hacerse cargo y tener el control).
    - **E**: *Explorá* las opciones. (Hacé una lista con todas las que puedas. Fijate en cuáles dependen de vos y cuáles no).
    - **N**: *Notá* las consecuencias. (Tratá de adivinar qué va a pasar con cada opción. Es algo difícil para el cerebro adolescente en crecimiento, pero se mejora con práctica).
    - **S**: *Seleccioná* una opción con la cabeza, el corazón, las manos y la esperanza. (Consultate en todos los niveles: ¿cómo encaja cada opción en lo lógico, lo emocional, lo social y tus metas?).
-   - **Á**: *Analizá* cómo salió. (Planeá cuándo revisar la decisión y asegurarte de que sigue siendo lo que querés. Muchas veces creemos que una decisión es definitiva, pero por suerte casi todas se pueden cambiar, y con el tiempo aparecen soluciones que antes no veíamos)».
-3. Repartí más copias de la hoja para que tomen notas y leé la situación de Lena: «Lena vive con su mamá y tres hermanos menores. Después de la escuela ayuda a su tía arreglando y modificando la ropa que le traen amigos y vecinos. Así gana algo de plata para ayudar a su familia, pero no alcanza para quedarse con mucho. La semana pasada, un sastre que tiene un negocio en el pueblo le propuso trabajar para él todos los días después de la escuela».
+   - **Á**: *Analizá* cómo salió. (Planeá cuándo revisar la decisión y asegurarte de que sigue siendo lo que querés. Muchas veces creemos que una decisión es definitiva, pero por suerte casi todas se pueden cambiar, y con el tiempo aparecen soluciones que antes no veíamos)".
+3. Repartí más copias de la hoja para que tomen notas y leé la situación de Lena: "Lena vive con su mamá y tres hermanos menores. Después de la escuela ayuda a su tía arreglando y modificando la ropa que le traen amigos y vecinos. Así gana algo de plata para ayudar a su familia, pero no alcanza para quedarse con mucho. La semana pasada, un sastre que tiene un negocio en el pueblo le propuso trabajar para él todos los días después de la escuela".
 4. Recorran PENSÁ con Lena, preguntando qué podría estar pasándole en cada paso:
    - *Pará*: aceptar el trabajo con el sastre o seguir con su tía.
    - *Explorá*: seguir con su tía; dejar a su tía y trabajar con el sastre; buscar otro trabajo; trabajar para los dos en días distintos; dejar de trabajar. (Puede costar: alentalos a ir más allá de las dos opciones obvias).
@@ -202,33 +202,33 @@ Los protagonistas descubren cuántas decisiones toman en el día a día.
    - Si fueran Lena, ¿qué paso les costaría más? ¿Y cuál menos?
    - Después de pensarlo con PENSÁ, ¿qué decidirían y por qué? ¿Más con la cabeza, el corazón, las manos o la esperanza?
    - ¿Qué desventaja puede tener PENSÁ? (Lleva más tiempo; quizás no te acuerdes de usarlo o de todos los pasos).
-6. Cerrá: «Es fácil preocuparse por si estamos decidiendo bien. Por eso es importante saber qué nos dicen la cabeza, el corazón, las manos y la esperanza: así miramos la decisión desde más de un lado. Y con los pasos de PENSÁ pensamos todas las opciones y sus consecuencias, y tenemos más chances de lograr lo que queremos. Y si hay que cambiar de opinión, ¡vamos a saber a qué cambiarla!».
+6. Cerrá: "Es fácil preocuparse por si estamos decidiendo bien. Por eso es importante saber qué nos dicen la cabeza, el corazón, las manos y la esperanza: así miramos la decisión desde más de un lado. Y con los pasos de PENSÁ pensamos todas las opciones y sus consecuencias, y tenemos más chances de lograr lo que queremos. Y si hay que cambiar de opinión, ¡vamos a saber a qué cambiarla!".
 
 ### 3. Práctica: PENSÁ antes de decidir, segunda parte (30 minutos)
-1. Formá grupos de cuatro o cinco. Dales tres o cuatro copias de «PENSÁ antes de decidir» y la hoja «Practicá con PENSÁ» (asigná de una a tres historias por grupo): «Cada grupo tiene situaciones en las que alguien tiene que decidir. Recorran juntos los pasos de PENSÁ, usando una hoja por situación para tomar notas. Después les voy a pedir que cuenten qué pensaron». Las historias son a propósito poco polémicas; revisalas y cambiá nombres y detalles para que tengan sentido en tu grupo.
+1. Formá grupos de cuatro o cinco. Dales tres o cuatro copias de "PENSÁ antes de decidir" y la hoja "Practicá con PENSÁ" (asigná de una a tres historias por grupo): "Cada grupo tiene situaciones en las que alguien tiene que decidir. Recorran juntos los pasos de PENSÁ, usando una hoja por situación para tomar notas. Después les voy a pedir que cuenten qué pensaron". Las historias son a propósito poco polémicas; revisalas y cambiá nombres y detalles para que tengan sentido en tu grupo.
 2. A los 15 minutos, cada grupo cuenta lo principal de al menos una situación; los demás pueden comentar si llegaron a otra conclusión. Podés usar las ideas para el educador (abajo).
 3. Conversen:
    - ¿Qué historia fue la más difícil?
-   - ¿Qué tan difícil fue pensar opciones en «Explorá»? ¿Y prever consecuencias en «Notá»?
+   - ¿Qué tan difícil fue pensar opciones en "Explorá"? ¿Y prever consecuencias en "Notá"?
    - ¿Qué decisiones de otros grupos les gustaron?
    - ¿Qué les parece PENSÁ? ¿Qué aprendieron al usarlo? ¿Qué tan fácil sería usarlo en sus propias decisiones?
-4. Cerrá: «Es muy importante darse cuenta de cuándo hay que tomar una decisión y pensar las opciones y las consecuencias para lograr lo mejor».
+4. Cerrá: "Es muy importante darse cuenta de cuándo hay que tomar una decisión y pensar las opciones y las consecuencias para lograr lo mejor".
 
 ### 4. Aplicación: ¿Cuándo PENSÁ? (30 minutos)
 Los protagonistas usan PENSÁ en sus propias situaciones.
-1. «Piensen en una situación de su vida en la que les serviría PENSÁ: una decisión pasada que les gustaría revisar, una que tengan que tomar pronto o una situación que les pasa seguido. No tiene que ser tan dramática como los ejemplos: puede ser tan simple como elegir entre salir con amigos o estudiar para una prueba».
-2. Formá tríos y repartí una hoja «PENSÁ antes de decidir» a cada uno: «Escriban su decisión arriba de la hoja». Si a alguien no se le ocurre, que use una historia de la práctica.
-3. Que intercambien las hojas dentro del trío: «Miren la hoja nueva. El siguiente paso es *Explorá*: escriban al menos tres opciones que alguien podría elegir para esa decisión».
-4. Unos momentos después, otro intercambio: «Lean la decisión y las opciones y completen el paso *Notá*: traten de adivinar qué pasaría con cada opción». Dales tres a cinco minutos.
-5. «Devuelvan las hojas a sus dueños. Lean todo y hagan el paso *Seleccioná*. Después charlen en el trío: ¿Qué opción eligieron y por qué? ¿Les sirvió que sus amigos aportaran ideas? ¿Usaron la cabeza, el corazón, las manos o la esperanza para elegir? ¿Cómo y cuándo van a revisar la decisión?» (eso es el paso *Analizá*).
+1. "Piensen en una situación de su vida en la que les serviría PENSÁ: una decisión pasada que les gustaría revisar, una que tengan que tomar pronto o una situación que les pasa seguido. No tiene que ser tan dramática como los ejemplos: puede ser tan simple como elegir entre salir con amigos o estudiar para una prueba".
+2. Formá tríos y repartí una hoja "PENSÁ antes de decidir" a cada uno: "Escriban su decisión arriba de la hoja". Si a alguien no se le ocurre, que use una historia de la práctica.
+3. Que intercambien las hojas dentro del trío: "Miren la hoja nueva. El siguiente paso es *Explorá*: escriban al menos tres opciones que alguien podría elegir para esa decisión".
+4. Unos momentos después, otro intercambio: "Lean la decisión y las opciones y completen el paso *Notá*: traten de adivinar qué pasaría con cada opción". Dales tres a cinco minutos.
+5. "Devuelvan las hojas a sus dueños. Lean todo y hagan el paso *Seleccioná*. Después charlen en el trío: ¿Qué opción eligieron y por qué? ¿Les sirvió que sus amigos aportaran ideas? ¿Usaron la cabeza, el corazón, las manos o la esperanza para elegir? ¿Cómo y cuándo van a revisar la decisión?" (eso es el paso *Analizá*).
 6. Con todos: ¿En qué se parecen las situaciones que eligieron en su trío? ¿Qué tanta confianza sienten para usar PENSÁ en otras situaciones?
-7. Cerrá: «No siempre es fácil acordarse de PENSÁ. Practicar así ayuda a conocer cada paso y a usarlo con más confianza».
+7. Cerrá: "No siempre es fácil acordarse de PENSÁ. Practicar así ayuda a conocer cada paso y a usarlo con más confianza".
 
 ## Cierre
 ### Ordenar las preguntas (15 minutos)
-1. Formá tríos y dale a cada uno un juego de tarjetas de preguntas: «Con PENSÁ paramos, analizamos la situación, pensamos opciones, las comparamos, elegimos y vemos si hay que cambiar la decisión. En cada paso nos hacemos preguntas. Cada tarjeta tiene una pregunta: decidan en qué paso la usarían y armen cinco pilas: Pará, Explorá, Notá, Seleccioná y Analizá».
-2. A los cinco a siete minutos, dos o tres grupos dicen qué tarjetas pusieron en «Pará». Confirmá las correctas con la guía (abajo). Si un grupo puso una tarjeta en otro paso, en vez de decir que está mal, pedí que expliquen su razonamiento: algunas preguntas sirven para más de un paso («Esa pregunta también sirve en…»). Repetí con los otros cuatro pasos. Que escriban en cada tarjeta el nombre de su paso.
-3. Cada uno se queda con una tarjeta de cada paso como recordatorio. Cerrá: «Cuantas más veces se acuerden de PENSÁ, más opciones van a ver y más contentos van a estar con sus decisiones. Vamos a volver a PENSÁ cuando veamos el pensamiento creativo y cómo resolver problemas».
+1. Formá tríos y dale a cada uno un juego de tarjetas de preguntas: "Con PENSÁ paramos, analizamos la situación, pensamos opciones, las comparamos, elegimos y vemos si hay que cambiar la decisión. En cada paso nos hacemos preguntas. Cada tarjeta tiene una pregunta: decidan en qué paso la usarían y armen cinco pilas: Pará, Explorá, Notá, Seleccioná y Analizá".
+2. A los cinco a siete minutos, dos o tres grupos dicen qué tarjetas pusieron en "Pará". Confirmá las correctas con la guía (abajo). Si un grupo puso una tarjeta en otro paso, en vez de decir que está mal, pedí que expliquen su razonamiento: algunas preguntas sirven para más de un paso ("Esa pregunta también sirve en…"). Repetí con los otros cuatro pasos. Que escriban en cada tarjeta el nombre de su paso.
+3. Cada uno se queda con una tarjeta de cada paso como recordatorio. Cerrá: "Cuantas más veces se acuerden de PENSÁ, más opciones van a ver y más contentos van a estar con sus decisiones. Vamos a volver a PENSÁ cuando veamos el pensamiento creativo y cómo resolver problemas".
 
 ## Papelógrafos
 **Nuestras decisiones**: lógica · emociones · reglas sociales · metas
@@ -261,18 +261,18 @@ Preguntas para tomar decisiones:
 4. Paula acaba de llegar a la casa de una amiga. Pensaba que iban a estar las dos solas un rato, así que se sorprende al ver a tanta gente, algunos que nunca vio. Parece que podría ser una fiesta divertida. Hay cerveza y ningún adulto, pero Paula también vio a algunos con drogas.
 5. Hace bastante que Ramón trata de evitar a Lucas, otro chico de su curso. Al principio Lucas solo lo seguía y lo cargaba, pero con el tiempo empeoró: últimamente le exige plata y lo amenaza. Hoy, al salir de casa, Ramón vio la navaja de su papá y se preguntó si llevarla para defenderse.
 6. Esteban iba a encontrarse con unos amigos después de la escuela. Al doblar la esquina vio una bicicleta apoyada en un árbol, sin nadie a la vista. ¿Quién deja una bici y se va? ¡Quizás nadie la quiere! A Esteban le vendría muy bien una bici, o podría venderla y quedarse con la plata.
-7. Micaela estudió muchas horas para la prueba de matemática de esta semana. Le pidió ayuda a su hermana mayor y hasta se quedó después de clase a consultar a la profesora. Pero ahora su amiga Tamara la presiona para que se copien en la prueba: «¡Si sos buena amiga, me vas a pasar algunas respuestas!».
-8. Omar pasa mucho tiempo con un par de amigos nuevos. Son bastante salvajes y locos, siempre buscando lío y metiéndose en problemas. Casi todas sus «aventuras» fueron divertidas e inofensivas, pero el otro día tenían algo que podían ser drogas. Eso asustó a Omar, pero tampoco quería que se burlaran de él por preocuparse.
+7. Micaela estudió muchas horas para la prueba de matemática de esta semana. Le pidió ayuda a su hermana mayor y hasta se quedó después de clase a consultar a la profesora. Pero ahora su amiga Tamara la presiona para que se copien en la prueba: "¡Si sos buena amiga, me vas a pasar algunas respuestas!".
+8. Omar pasa mucho tiempo con un par de amigos nuevos. Son bastante salvajes y locos, siempre buscando lío y metiéndose en problemas. Casi todas sus "aventuras" fueron divertidas e inofensivas, pero el otro día tenían algo que podían ser drogas. Eso asustó a Omar, pero tampoco quería que se burlaran de él por preocuparse.
 
 **Ideas para el educador** (para orientar a los grupos):
 1. *Juan*. Pará: decidir si ayuda a sus amigos a hacer algo ilegal. Explorá: ayudarlos; no ayudarlos; irse; cambiar de tema. Notá: robar tiene consecuencias graves con la ley; podría perder a sus amigos; podría desafiarlos a ser mejores personas. Seleccioná: cabeza, no es lógico enfrentar las consecuencias de un robo; corazón, quiere conservar sus amistades; manos, su familia podría quedar avergonzada; esperanza, es difícil ver cómo un robo encaja con sus metas. Analizá: si no los ayuda, va a poder ver si Rafa y Ariel son el tipo de amigos que quiere.
 2. *Mónica*. Pará: ¿por qué el chisme lastima a otros? ¿Cómo podría volverse en contra de Mónica? Explorá: pedirle a Silvia que no chusmee; cambiar de tema; explicarle por qué no le gustan los chismes. Notá: Silvia podría enojarse o no querer ser más su amiga; Mónica podría perder otras amistades. Seleccioná: cabeza, el chisme lastima; corazón, sé que no está bueno cuando chusmean sobre mí, así que a los otros tampoco les gustará; manos, el chisme podría dañar otras amistades; esperanza, Mónica seguramente no quiere lastimar a otros a largo plazo. Analizá: puede probar planteárselo una vez a Silvia y ver qué pasa.
 3. *Marco*. Pará: ¿se queda a jugar? Explorá: quedarse; ir directo a casa; ir a casa y volver en unos minutos; quedar con sus amigos para otro día. Notá: su mamá se va a enojar si no vuelve; sus amigos podrían cargarlo si no juega; en casa no se va a divertir mucho. Seleccioná: cabeza, su mamá lo espera ya; corazón, tiene muchas ganas de estar con sus amigos; manos, no los ve muy seguido; esperanza, quiere dejar contenta a su mamá Y tener buenos amigos. Analizá: ¿cómo reaccionó su mamá? ¿Qué tan comprensivos fueron sus amigos?
-4. *Paula*. Pará: la situación tiene mucho riesgo de terminar mal, con posible consumo y sin adultos. Explorá: quedarse y divertirse; quedarse y evitar el alcohol y las drogas; irse; preguntarle a su amiga por qué invitó a los demás; invitar a otra amiga de la fiesta a hacer otra cosa. Notá: ofender a su amiga; meterse en problemas, incluso legales; poner en riesgo su seguridad; pasar la noche sola, sin amigos ni diversión. Seleccioná: cabeza, es una situación insegura; corazón, su amiga tendría que haberle dicho la verdad sobre la fiesta; manos, es difícil irse de un lugar con muchos amigos; esperanza, que te descubran o te detengan tiene consecuencias a largo plazo. Analizá: podría «probar» una de sus opciones con otra amiga de la fiesta.
+4. *Paula*. Pará: la situación tiene mucho riesgo de terminar mal, con posible consumo y sin adultos. Explorá: quedarse y divertirse; quedarse y evitar el alcohol y las drogas; irse; preguntarle a su amiga por qué invitó a los demás; invitar a otra amiga de la fiesta a hacer otra cosa. Notá: ofender a su amiga; meterse en problemas, incluso legales; poner en riesgo su seguridad; pasar la noche sola, sin amigos ni diversión. Seleccioná: cabeza, es una situación insegura; corazón, su amiga tendría que haberle dicho la verdad sobre la fiesta; manos, es difícil irse de un lugar con muchos amigos; esperanza, que te descubran o te detengan tiene consecuencias a largo plazo. Analizá: podría "probar" una de sus opciones con otra amiga de la fiesta.
 5. *Ramón*. Pará: ¿cuál es la mejor forma de enfrentar a Lucas? Explorá: amenazarlo con la navaja; hablar con un adulto; pedirles a otros chicos que lo enfrenten; irse sin hacer ruido cuando Lucas anda cerca; decirle con firmeza que lo deje en paz. Notá: Lucas o Ramón podrían salir lastimados con la navaja; podrían cargarlo si pide ayuda a un adulto o a amigos; podría meterse en un problema grave por llevar la navaja. Seleccioná: cabeza, amenazar o lastimar a Lucas podría ser ilegal; corazón, Ramón está muy estresado; manos, lo que hace Lucas va claramente contra las normas sociales; esperanza, lastimar a Lucas no le conviene a largo plazo. Analizá: probar una opción menos amenazante y evaluar el resultado.
 6. *Esteban*. Pará: ¿qué responsabilidad tiene cuando encuentra algo que no es suyo? Explorá: llevarse la bici; dejarla; buscar al dueño; usarla y devolverla donde estaba. Notá: si se la lleva, lo podrían acusar de robo; si encuentra al dueño, quizás le den una recompensa; si la deja, siempre se va a preguntar cómo hubiera sido tenerla. Seleccioná: cabeza, se está tratando de convencer de que está bien llevársela; corazón, quiere mucho la bici, pero también se pondría mal si alguien se llevara la suya; manos, nadie abandona algo valioso: seguro tiene dueño; esperanza, tiene que haber una mejor forma de conseguir una bici propia. Analizá: ¿cómo se va a sentir apenas le dé la espalda a la bici?
 7. *Micaela*. Pará: ¿tiene que ser deshonesta para ayudar a una amiga? Explorá: pasarle respuestas; ayudarla a estudiar para que le vaya mejor sola; decirle que pida ayuda extra a la profesora; contarle a la profesora que Tamara se quiere copiar. Notá: podría perder la amistad de Tamara si no le pasa las respuestas; podrían desaprobar si las descubren; la amistad podría hacerse más fuerte si la ayuda a estudiar. Seleccioná: cabeza, copiarse está mal; corazón, tener que elegir entre cumplir las reglas y ayudar a una amiga es muy estresante; manos, los amigos (siempre) se ayudan; esperanza, Micaela quiere que le vaya bien en la escuela Y tener amigas cercanas. Analizá: podría ir planteándole las cosas a Tamara de a poco y ver cómo reacciona.
-8. *Omar*. Pará: ¿son el tipo de amigos que le conviene? Explorá: enfrentarlos por las drogas; dejar de juntarse con ellos sin hacer ruido; contarle a un adulto; involucrarse más en consumir o vender. Notá: estos chicos hacen muchas cosas riesgosas que podrían ser ilegales; está «bien visto» andar con gente que se arriesga; los adolescentes pueden ser crueles cuando alguien no hace lo que ellos quieren. Seleccioná: cabeza, podría meterse fácilmente en problemas legales; corazón, quiere tener amigos «copados»; manos, estos amigos hacen muchas cosas antisociales; esperanza, quiere pasar la adolescencia con la menor cantidad de problemas posible. Analizá: enfrentarlos le va a mostrar mucho de cómo son en realidad.
+8. *Omar*. Pará: ¿son el tipo de amigos que le conviene? Explorá: enfrentarlos por las drogas; dejar de juntarse con ellos sin hacer ruido; contarle a un adulto; involucrarse más en consumir o vender. Notá: estos chicos hacen muchas cosas riesgosas que podrían ser ilegales; está "bien visto" andar con gente que se arriesga; los adolescentes pueden ser crueles cuando alguien no hace lo que ellos quieren. Seleccioná: cabeza, podría meterse fácilmente en problemas legales; corazón, quiere tener amigos "copados"; manos, estos amigos hacen muchas cosas antisociales; esperanza, quiere pasar la adolescencia con la menor cantidad de problemas posible. Analizá: enfrentarlos le va a mostrar mucho de cómo son en realidad.
 
 ## Tarjetas de preguntas
 Fotocopiá una hoja por trío y cortá las tarjetas. Esta es la guía para el educador con el paso recomendado (algunas pueden ir en más de uno según cómo se las entienda):
@@ -285,7 +285,7 @@ Fotocopiá una hoja por trío y cortá las tarjetas. Esta es la guía para el ed
 ## Notas para el educador
 - En el original el método se llama PAUSE (*Pause, Ask, Understand, Select, Evaluate*). Lo pasamos a PENSÁ para que la sigla funcione en castellano, manteniendo los mismos cinco pasos.
 - Cambiamos los nombres de los personajes por nombres comunes en la Argentina, como sugiere el manual.
-- «¿Cuándo PENSÁ?» y «Ordenar las preguntas» sirven para evaluar el objetivo.
+- "¿Cuándo PENSÁ?" y "Ordenar las preguntas" sirven para evaluar el objetivo.
 - Volvé a PENSÁ en [Ideas Creativas](/activities/ideas-creativas/) y [Resolver Problemas](/activities/resolver-problemas/).
 
 ## Seguridad

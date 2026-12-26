@@ -170,7 +170,7 @@ Las acciones vinculadas a los Objetivos de Desarrollo Sostenible están conectad
 
 ## Notas para el educador
 - **Sugerencia:** si no tienen dominó, sirven cajas de fósforos o tarjetas plegadas paradas.
-- **Nota para el educador:** la ficha original es breve. Lo que está marcado como «Sugerencia» es un agregado de esta adaptación.
+- **Nota para el educador:** la ficha original es breve. Lo que está marcado como "Sugerencia" es un agregado de esta adaptación.
 
 ---
 **Citación requerida / Required citation:**

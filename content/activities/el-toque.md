@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -153,7 +153,7 @@ Un juego de desafío y carrera entre dos equipos: uno va, le da un toque en la m
 - ¿A quién convenía tocar: al más lento o al que estaba distraído?
 
 ## Notas para el educador
-- Es pariente del «Martín Pescador» y de la «Bandera»: si ya los juegan, este es una buena variante.
+- Es pariente del "Martín Pescador" y de la "Bandera": si ya los juegan, este es una buena variante.
 
 
 ## Texto original completo de la actividad
@@ -165,7 +165,7 @@ Un juego de desafío y carrera entre dos equipos: uno va, le da un toque en la m
 Two teams line up facing each other at opposite ends of the room. One team holds out its hands, palms down, the other sends a representative who flips the palm of one of the other side with his finger and races back to his place; if he is caught he is his opponent's prisoner, if not, the one flipped is prisoner. The other team then sends a flipper. The capture of an enemy also releases one prisoner. The team to first take all their opponents wins. No player may be flipped twice till all his side have had a turn.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, «Flip». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 18, "Flip". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -160,7 +160,7 @@ Una carrera de observación: además de correr rápido, hay que mirar bien y esc
 3. Si hay otra gente por la zona, se les pide a estos grupos que se pongan con una rodilla en el suelo o en alguna postura que los distinga de la gente que pasa.
 
 **Desarrollo:**
-1. Los competidores salen y corren hasta el punto 1. Ahí el árbitro les dice hacia qué rumbo de la brújula está el grupo que tienen que observar (por ejemplo, «al noreste»).
+1. Los competidores salen y corren hasta el punto 1. Ahí el árbitro les dice hacia qué rumbo de la brújula está el grupo que tienen que observar (por ejemplo, "al noreste").
 2. Cada competidor busca ese grupo con la vista y escribe un informe que diga: cuántos son; cómo están vestidos o cómo se los reconoce; dónde están respecto de alguna referencia cercana (un árbol, una casa, un alambrado); y a qué distancia calcula que están de donde él está parado.
 3. Después corre al punto 2, donde le indican otro grupo, y hace lo mismo. Y así con el punto 3.
 4. Al final corre hasta la meta y entrega su informe.

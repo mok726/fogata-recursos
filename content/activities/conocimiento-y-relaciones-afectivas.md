@@ -4,7 +4,7 @@ title: "Conocimiento y Relaciones Afectivas"
 duration: "1 hora y media"
 layout: "layouts/activity.njk"
 permalink: "/activities/conocimiento-y-relaciones-afectivas/"
-description: "«¿Qué haría X en esta situación?»: cada uno responde poniéndose en el lugar de un compañero, y después ese compañero cuenta qué haría de verdad. Para trabajar la empatía y las relaciones de amistad y de pareja."
+description: "\"¿Qué haría X en esta situación?\": cada uno responde poniéndose en el lugar de un compañero, y después ese compañero cuenta qué haría de verdad. Para trabajar la empatía y las relaciones de amistad y de pareja."
 summary: "Ponerse en el lugar del otro ante situaciones difíciles de amistad y pareja."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -149,7 +149,7 @@ Una dinámica para ponerse en el lugar de los compañeros, analizar cómo son la
 
 ## Desarrollo
 1. Escriban un papelito con el nombre de cada participante y repártanlos de modo que a nadie le toque el suyo.
-2. Lean una situación y pregunten: «¿Qué haría X?». Cada uno responde como si fuera la persona que le tocó.
+2. Lean una situación y pregunten: "¿Qué haría X?". Cada uno responde como si fuera la persona que le tocó.
 3. Pongan en común y, después, la persona en cuestión cuenta qué haría ella de verdad.
 4. Para cada pregunta, vuelvan a repartir los papeles, así cada uno se pone en la piel de varios compañeros.
 
@@ -168,7 +168,7 @@ Pueden cambiarlas como les parezca. Estas son una adaptación de las que propone
 
 > **Nota para el educador:** la publicación original plantea situaciones en bares y salidas nocturnas pensadas para la realidad española de 2011. Acá las llevamos a situaciones más cercanas a chicos de 14 a 17 años, sin cambiar el espíritu de cada pregunta. Lean el texto original al pie si quieren comparar.
 >
-> Cuiden la intimidad: cualquiera puede pasar si no quiere contestar, y nadie tiene que contar nada que lo exponga. Eviten que la ronda se convierta en burlas o en «escrache». Si aparece algo serio (consumo, una relación violenta, algo que preocupa), no lo resuelvan en la ronda: retómenlo después en privado y, si hace falta, con el apoyo adecuado.
+> Cuiden la intimidad: cualquiera puede pasar si no quiere contestar, y nadie tiene que contar nada que lo exponga. Eviten que la ronda se convierta en burlas o en "escrache". Si aparece algo serio (consumo, una relación violenta, algo que preocupa), no lo resuelvan en la ronda: retómenlo después en privado y, si hace falta, con el apoyo adecuado.
 
 ## Cierre
 ¿Cómo se sintieron? ¿Qué aprendimos? ¿Les gustó la actividad? ¿Les costó expresarse? ¿Participaron?

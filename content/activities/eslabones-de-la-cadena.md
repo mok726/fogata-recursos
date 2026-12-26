@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Eslabones de la cadena"
 image: "/imagenes/actividades/eslabones-de-la-cadena.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -143,7 +143,7 @@ rama_rovers:
 # Eslabones de la Cadena
 
 ## Resumen
-Todos forman una gran U pegados a las paredes, brazos en cruz tocándose con la punta de los dedos. Hay que pasar dos objetos de un extremo al otro, mano a mano, sin mover los pies ni lanzarlos. Luego una persona del medio abandona la cadena y el desafío se vuelve imposible: «una cadena no es más fuerte que el más débil de sus eslabones».
+Todos forman una gran U pegados a las paredes, brazos en cruz tocándose con la punta de los dedos. Hay que pasar dos objetos de un extremo al otro, mano a mano, sin mover los pies ni lanzarlos. Luego una persona del medio abandona la cadena y el desafío se vuelve imposible: "una cadena no es más fuerte que el más débil de sus eslabones".
 
 ## Desarrollo
 1. Pedí que se pongan en fila, con los brazos extendidos en cruz de modo que se toquen con la punta de los dedos, formando una gran U pegada a las paredes. La U nunca se puede cerrar.
@@ -154,7 +154,7 @@ Todos forman una gran U pegados a las paredes, brazos en cruz tocándose con la 
 
 ## Cierre
 - ¿Llegaron los objetos a su destino? ¿Cuál fue la causa? ¿Puede una sola persona que falta impedir que el grupo logre el objetivo?
-- «Una cadena no es más fuerte que el más débil de sus eslabones»: ¿qué significa? ¿Son todos los eslabones imprescindibles?
+- "Una cadena no es más fuerte que el más débil de sus eslabones": ¿qué significa? ¿Son todos los eslabones imprescindibles?
 - Leé el texto final sobre el teclado con letras faltantes (en el material original) para reforzar que cada uno cuenta.
 
 ## Notas para el educador
@@ -206,6 +206,6 @@ Así puxs, tú podrías dxcirtx qux sólo xrxs una unidad y qux xsto hacx qux no
 La próxima vxz qux pixnsxs qux tú no xrxs importantx o qux cualquixr otro (sxr humano, animal, país...) tampoco lo xs, acuxrdatx dx xstx txclado.  
 Y más aún, %mag%natx qux hay dos txclas qux func%onan mal... ¿y qux d%r%&s s% fuxr&n trxs? ¿y s% f$xr&n c$&tro?”.
 ---
-**Fuente:** *Eslabones de la cadena*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Eslabones de la cadena*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

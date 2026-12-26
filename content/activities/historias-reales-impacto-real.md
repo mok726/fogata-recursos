@@ -58,7 +58,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -74,7 +74,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -147,7 +147,7 @@ La IA puede crear formas nuevas de abuso y también hacer que las que ya existí
 ### Historias para la Manada (5 a 10 años)
 Estas versiones no mencionan desnudos ni contenido sexual. Se centran en pedir permiso antes de sacar, editar o compartir la foto de alguien, en que las herramientas hechas para ayudar a veces se usan mal, y en que siempre está bien contarle a un adulto de confianza si algo en una pantalla nos hace sentir inseguros, avergonzados o confundidos. Leelas en voz alta; si el grupo es muy chico, usá una sola.
 
-1. **Juego limpio en internet: las apps de «imagen falsa» (mundial, 2024-2026).** Algunas personas hicieron aplicaciones que agarran la foto común de una mujer o una nena y la convierten en una imagen falsa que la puede avergonzar, sin pedirle permiso. Muchos adultos estuvieron de acuerdo en que eso estaba muy mal, y autoridades de ciudades de Estados Unidos llevaron a juicio a quienes las hicieron. Ya se cerraron muchas y en todo el mundo se trabaja en reglas nuevas. *¿Quién lo hizo?* Los adultos que crearon y vendieron las apps, no las chicas y mujeres de las fotos. *Para charlar:* ¿por qué es importante pedir permiso antes de sacar, editar o compartir la foto de alguien?
+1. **Juego limpio en internet: las apps de "imagen falsa" (mundial, 2024-2026).** Algunas personas hicieron aplicaciones que agarran la foto común de una mujer o una nena y la convierten en una imagen falsa que la puede avergonzar, sin pedirle permiso. Muchos adultos estuvieron de acuerdo en que eso estaba muy mal, y autoridades de ciudades de Estados Unidos llevaron a juicio a quienes las hicieron. Ya se cerraron muchas y en todo el mundo se trabaja en reglas nuevas. *¿Quién lo hizo?* Los adultos que crearon y vendieron las apps, no las chicas y mujeres de las fotos. *Para charlar:* ¿por qué es importante pedir permiso antes de sacar, editar o compartir la foto de alguien?
 2. **Amigas que se defendieron (España, 2023-2024).** En un pueblo, más de veinte chicas descubrieron que compañeros habían cambiado fotos suyas con una aplicación para hacer imágenes falsas y feas, sin pedirles permiso. Una mamá habló en público para ayudar a otras familias. Al final, un juzgado decidió que los responsables tenían que aprender a tratar a los demás de manera justa y amable, y hacerse cargo de lo que hicieron. *¿Quién lo hizo?* Los compañeros que usaron la app, no las chicas, que no hicieron nada malo. *Para charlar:* ¿por qué es importante que los adultos y los jueces tomen en serio estas cosas aunque pasen en un celular o una compu?
 3. **Cuando los adultos escucharon (Corea del Sur, 2024-2025).** Muchas estudiantes descubrieron que compañeros usaban una aplicación para hacer imágenes falsas y vergonzosas de ellas y de sus maestras, y las compartían en grupos de chat enormes. Tanta gente se enojó que todo el país habló del tema y el gobierno hizo una ley nueva. *¿Quién lo hizo?* Los que armaron los grupos y usaron la app, no las alumnas ni las maestras. *Para charlar:* si se enteraran de que algo así pasa en su escuela, ¿qué sería lo primero que harían?
 4. **Una prueba para ver si las reglas funcionan (Sudáfrica, 2023).** Unos investigadores quisieron saber si las redes sociales de verdad frenan los mensajes de odio contra las mujeres, como prometen. Mandaron mensajes feos de prueba en distintos idiomas y casi todos se publicaron, aunque rompían las reglas. *¿Quién falló?* Las empresas de redes, cuyos sistemas y revisores tenían que detectarlos. *Para charlar:* ¿por qué a un programa le costaría más detectar mensajes feos en algunos idiomas que en otros?
@@ -157,7 +157,7 @@ Estas versiones no mencionan desnudos ni contenido sexual. Se centran en pedir p
 ### Historias para la Unidad Scout (11 a 15 años)
 Mencionan los *deepfakes* (imágenes o videos falsos hechos con IA que parecen reales) y el uso de imágenes sin consentimiento con palabras simples, sin descripciones explícitas. Se pueden leer en grupos o en voz alta.
 
-1. **Los sitios hechos para «desvestir» mujeres (mundial, 2024-2026).** En 2024, las autoridades de San Francisco iniciaron acciones legales contra quienes manejaban 16 sitios que usaban IA para convertir fotos comunes de mujeres y chicas en desnudos falsos sin su consentimiento. En seis meses habían tenido más de 200 millones de visitas; once cerraron poco después de la demanda. Los responsables estaban en varios países. Después se reclamó también a Apple y Google por permitir apps parecidas en sus tiendas y ganar plata con ellas. *¿Quién lo hizo?* Quienes crearon y manejaron los sitios, y las tiendas de apps que los permitieron y se beneficiaron. *Para charlar:* ¿por qué es importante actuar contra quienes crearon estas herramientas y no sólo contra quienes las usaron?
+1. **Los sitios hechos para "desvestir" mujeres (mundial, 2024-2026).** En 2024, las autoridades de San Francisco iniciaron acciones legales contra quienes manejaban 16 sitios que usaban IA para convertir fotos comunes de mujeres y chicas en desnudos falsos sin su consentimiento. En seis meses habían tenido más de 200 millones de visitas; once cerraron poco después de la demanda. Los responsables estaban en varios países. Después se reclamó también a Apple y Google por permitir apps parecidas en sus tiendas y ganar plata con ellas. *¿Quién lo hizo?* Quienes crearon y manejaron los sitios, y las tiendas de apps que los permitieron y se beneficiaron. *Para charlar:* ¿por qué es importante actuar contra quienes crearon estas herramientas y no sólo contra quienes las usaron?
 2. **Un pueblo chico, un gran llamado de atención (España, 2023-2024).** En 2023, más de veinte chicas de Almendralejo, de 11 a 17 años, descubrieron que circulaban en grupos de WhatsApp desnudos falsos de ellas, hechos con una app gratuita a partir de fotos de sus redes. Una madre, Miriam Al Adib, habló en público y el caso dio la vuelta al mundo. En 2024 un juzgado de menores condenó a 15 compañeros a un año de libertad vigilada y a clases obligatorias sobre igualdad de género y uso de la tecnología. La app sigue disponible. *¿Quién lo hizo?* Quienes desarrollaron la app y los compañeros que la usaron, no las chicas. *Para charlar:* si la app sigue disponible después del juicio y de las noticias, ¿qué nos dice eso sobre los límites de castigar sólo a los usuarios sin hacer leyes sobre las herramientas?
 3. **Cuando llegó a miles de salas de chat (Corea del Sur, 2024-2025).** En 2024, periodistas descubrieron salas de Telegram, sobre todo de varones adolescentes, donde se compartían imágenes explícitas hechas con IA de compañeras y profesoras; una tenía más de 220.000 miembros. Hubo protestas en todo el país y cientos de detenidos. Una activista de 18 años, Bang Seo Yoon, juntó testimonios de las víctimas y ayudó a impulsar una ley que prohíbe incluso mirar ese contenido. *¿Quién lo hizo?* Quienes manejaban las salas y los alumnos que crearon y compartieron las imágenes. *Para charlar:* la nueva ley prohíbe también mirar este contenido. ¿Te parece una buena forma de reducir la demanda? ¿Por qué?
 4. **¿La seguridad de quién se protege en internet? (Sudáfrica, 2023).** Investigadores mandaron 40 avisos de prueba con amenazas reales contra periodistas mujeres, en inglés, afrikáans, xhosa y zulú, a Facebook, TikTok, X y YouTube. Casi todos fueron aprobados, aunque violaban las reglas. Una de las plataformas dijo que su sistema los había marcado, pero un revisor humano lo desestimó. *¿Quién falló?* Las plataformas, cuyos sistemas de IA y revisores tenían que frenarlos. *Para charlar:* ¿por qué la moderación funciona distinto según el idioma?
@@ -173,7 +173,7 @@ Usá las mismas seis historias con todo el contexto: las demandas y acuerdos jud
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - Elegí cuánto detalle es adecuado para la edad y el contexto de tu grupo. Con la Manada, mejor que leas vos las historias.
 - Cuidá el tono: el formato de periodistas es para que compartir sea dinámico, no para convertir lo que le pasó a alguien en un espectáculo.
 - Mantené el foco en quienes crearon, vendieron o usaron mal la tecnología y en los sistemas que tenían que responder, nunca en culpar a quien sufrió el daño.
@@ -181,7 +181,7 @@ Usá las mismas seis historias con todo el contexto: las demandas y acuerdos jud
 - En un grupo mixto, la historia de Corea o la de Almendralejo abren una charla necesaria sobre el papel de los varones: no reenviar, no reírse, frenar al amigo.
 - Cada tarjeta original trae la nota periodística de referencia (Engadget, CNN, Gulf News, Global Witness, Institute for Justice, Al-Masry Al-Youm y la OCDE): son para el educador, no para los chicos.
 
-- El paquete habla de daños **reales y documentados** (sesgos, mal uso, falta de consentimiento), no de la «IA que toma el control» de las películas. Si la charla va para ese lado, reconducila con suavidad.
+- El paquete habla de daños **reales y documentados** (sesgos, mal uso, falta de consentimiento), no de la "IA que toma el control" de las películas. Si la charla va para ese lado, reconducila con suavidad.
 - Mantené el foco en la responsabilidad de quienes crean, venden y usan mal estas herramientas, nunca en las personas afectadas.
 
 ## Seguridad
@@ -192,9 +192,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 5: Historias reales, impacto real».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 5: Historias reales, impacto real".

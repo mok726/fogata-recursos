@@ -180,7 +180,7 @@ Analizá cómo el cumplimiento o incumplimiento de cada ODM afecta la erradicaci
 ## Cierre
 - ¿Qué ODM tiene el mayor impacto en la erradicación del hambre?
 - ¿Cómo se conectan los ODM entre sí?
-- ¿Qué compromiso adquieres para apoyar el cumplimiento de los ODM?
+- ¿Qué compromiso asumís para apoyar el cumplimiento de los ODM?
 
 ---
 ## Texto original completo de la actividad

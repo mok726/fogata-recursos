@@ -11,13 +11,13 @@ summary: "Dar y seguir instrucciones exactas, como un programa."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Marching Orders (Programming Languages)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Marching Orders (Programming Languages)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/ordenes-de-marcha.jpg"
-version: "1.01"
+version: "1.02"
 permiso_opcional:
   - rrhh-coyoacan
 
@@ -73,13 +73,13 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Marching Orders (Programming Languages)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Marching Orders (Programming Languages)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/programming-languages/unplugged-12-programming_languages.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Programming Languages»"
+  - title: "Classic CS Unplugged, página de la actividad \"Programming Languages\""
     url: "https://classic.csunplugged.org/activities/programming-languages/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
-  - title: "Actividad parecida: «Veo a través de los ojos de otro», ficha REME de Claudia Ramírez Muñoz (Comisión de Recursos Humanos de Coyoacán, México, 2009). Sólo se menciona: no se reproduce."
+  - title: "Actividad parecida: \"Veo a través de los ojos de otro\", ficha REME de Claudia Ramírez Muñoz (Comisión de Recursos Humanos de Coyoacán, México, 2009). Sólo se menciona: no se reproduce."
     url: "https://rhprovcoy.wordpress.com/wp-content/uploads/2009/12/veo-a-traves-de-los-ojos-de-otro.pdf"
 
 # ========== LICENCIA ==========
@@ -157,7 +157,7 @@ Las computadoras funcionan siguiendo listas de instrucciones, y las cumplen al p
 1. Prepará tarjetas con dibujos simples, hechos con líneas rectas, círculos y triángulos. Algunos bien fáciles y otros un poco más complicados.
 
 ## Desarrollo
-1. Charlen: ¿estaría bueno que la gente cumpliera las órdenes al pie de la letra? ¿Qué pasaría si alguien señala una puerta cerrada y dice «pasá por esa puerta»?
+1. Charlen: ¿estaría bueno que la gente cumpliera las órdenes al pie de la letra? ¿Qué pasaría si alguien señala una puerta cerrada y dice "pasá por esa puerta"?
 2. Demostración: pedí a todos que dibujen siguiendo estas instrucciones:
    - Dibujá un punto en el centro de la hoja.
    - Desde la esquina de arriba a la izquierda, trazá con regla una línea recta que pase por el punto y termine en la esquina de abajo a la derecha.
@@ -173,7 +173,7 @@ Las computadoras funcionan siguiendo listas de instrucciones, y las cumplen al p
 Escriban las instrucciones para doblar un avión de papel y prueben si otro lo puede armar solo leyéndolas.
 
 ### Variante: Lugar misterioso
-Escriban instrucciones para llegar a un lugar secreto del predio usando solo «avanzá X pasos», «girá a la izquierda» y «girá a la derecha» (giros de un cuarto de vuelta). Prueben, corrijan y vuelvan a probar hasta que funcionen.
+Escriban instrucciones para llegar a un lugar secreto del predio usando solo "avanzá X pasos", "girá a la izquierda" y "girá a la derecha" (giros de un cuarto de vuelta). Prueben, corrijan y vuelvan a probar hasta que funcionen.
 
 ### Variante: A ciegas
 Con un chico con los ojos vendados, los demás lo guían por el salón solo con instrucciones.
@@ -187,9 +187,9 @@ Con un chico con los ojos vendados, los demás lo guían por el salón solo con 
 - En la variante a ciegas, el terreno tiene que estar despejado y un dirigente acompaña de cerca al chico vendado.
 
 ## Notas para el educador
-- Los programas se escriben en lenguajes con un conjunto limitado de instrucciones. Sea cual sea el lenguaje, el programador tiene que decir exactamente lo que quiere, porque la computadora no «interpreta» como una persona.
-- A los errores de los programas se les dice «bugs» (bichos). Según se cuenta, el nombre viene de una polilla que sacaron de un relé de una calculadora electrónica de la década de 1940.
+- Los programas se escriben en lenguajes con un conjunto limitado de instrucciones. Sea cual sea el lenguaje, el programador tiene que decir exactamente lo que quiere, porque la computadora no "interpreta" como una persona.
+- A los errores de los programas se les dice "bugs" (bichos). Según se cuenta, el nombre viene de una polilla que sacaron de un relé de una calculadora electrónica de la década de 1940.
 - Cuanto más largo y complicado es un programa, más errores suele tener; por eso hay que probarlo con cuidado.
 
 ---
-**Fuente:** traducción y adaptación de «Marching Orders (Programming Languages)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/programming-languages/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/programming-languages/unplugged-12-programming_languages.pdf).
+**Fuente:** traducción y adaptación de "Marching Orders (Programming Languages)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/programming-languages/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/programming-languages/unplugged-12-programming_languages.pdf).

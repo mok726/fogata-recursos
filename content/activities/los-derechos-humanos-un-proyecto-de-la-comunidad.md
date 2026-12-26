@@ -9,7 +9,7 @@ summary: "Descubrir los derechos humanos con un juego de pistas y comprometerse 
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les droits humains» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les droits humains\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/974-droits_humains"
-    caption: "Ficha original: «Les droits humains» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les droits humains\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original indica como fuentes al Réseau In-terre-actif y a Amnistía Internacional Bélgica francófona («Fiches d’activités générales pour découvrir la DUDH» y «Focus sur la situation des droits de l’enfant en Belgique», 2019); la versión simplificada de la Declaración Universal y los videos de Amnistía no se reproducen, solo se enlazan."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original indica como fuentes al Réseau In-terre-actif y a Amnistía Internacional Bélgica francófona (\"Fiches d’activités générales pour découvrir la DUDH\" y \"Focus sur la situation des droits de l’enfant en Belgique\", 2019); la versión simplificada de la Declaración Universal y los videos de Amnistía no se reproducen, solo se enlazan."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -137,14 +137,14 @@ Una jornada para que la Comunidad conozca los derechos humanos y, si quiere, se 
 - (Etapa 2) Comprometerse con un proyecto concreto para hacerlos vivir.
 
 ## Preparación
-- Prepará el video de Amnistía Internacional «Los derechos humanos en dos minutos» (o cualquier video corto que explique la Declaración Universal) y el equipo para verlo.
+- Prepará el video de Amnistía Internacional "Los derechos humanos en dos minutos" (o cualquier video corto que explique la Declaración Universal) y el equipo para verlo.
 - Imprimí la Declaración Universal de Derechos Humanos en versión simplificada (una por caminante) y las cinco tarjetas de las postas.
 - Marcá el recorrido del juego de pistas y un mapa por equipo con el orden de sus postas.
 
 ## Desarrollo
 
 ### 1. ¿Qué pensamos de los derechos humanos? (20 min)
-Los caminantes se sientan en ronda y reciben algunos pósits. En un afiche está escrito «derechos humanos». Preguntá: «Cuando les digo "derechos humanos", ¿en qué piensan?». Durante diez minutos anotan todas las ideas que quieran (una por pósit) y las pegan en el afiche. Si no se les ocurre nada, ayudalos:
+Los caminantes se sientan en ronda y reciben algunos pósits. En un afiche está escrito "derechos humanos". Preguntá: "Cuando les digo 'derechos humanos', ¿en qué piensan?". Durante diez minutos anotan todas las ideas que quieran (una por pósit) y las pegan en el afiche. Si no se les ocurre nada, ayudalos:
 - ¿Alguna vez oyeron hablar de los derechos humanos? ¿Dónde? ¿Con quién?
 - ¿Qué saben de los derechos humanos?
 - ¿Qué derechos conocen?
@@ -157,12 +157,12 @@ Miren el video y charlen: ¿qué vieron? ¿Qué entendieron y qué no? Asegurate
 - Es el texto más traducido del mundo (a más de 500 idiomas).
 - Los derechos son universales (son de todas las personas del mundo), innatos (todos los tenemos por el solo hecho de ser humanos) y de igual importancia.
 - Están relacionados entre sí: si no se respeta uno, se afectan otros. Forman un todo.
-- La Declaración no es una ley: no sirve por sí sola ante un tribunal. En cambio, hay tratados regionales que sí obligan a los Estados (ver «Notas para el educador»).
+- La Declaración no es una ley: no sirve por sí sola ante un tribunal. En cambio, hay tratados regionales que sí obligan a los Estados (ver "Notas para el educador").
 
 ### Etapa 1. Juego de pistas (2 h)
 Organizá un juego de pistas a pie o en bici, según la costumbre de la Comunidad, con cinco postas a igual distancia. La Comunidad se divide en equipos de 5 a 7 que siguen un recorrido fijo por las cinco postas, cada uno en un orden distinto para no cruzarse. La posta 5 es la última para todos: para que no se amontonen, cada equipo lee la consigna y se aleja un poco para pensarla. Cada equipo va con un dirigente: hace falta acompañar las charlas de cada posta. Antes de salir, cada equipo recibe una copia de la Declaración Universal de Derechos Humanos en versión simplificada, hojas y una birome.
 
-En cada posta hay una tarjeta con una consigna y un «tema para pensar» que el equipo charla mientras camina hasta la siguiente:
+En cada posta hay una tarjeta con una consigna y un "tema para pensar" que el equipo charla mientras camina hasta la siguiente:
 1. **Juego de roles.** El equipo se divide en dos. Cada mitad recibe una situación, tiene cinco minutos para prepararla y la actúa para la otra, que identifica qué derechos están en juego:
    - en una venta para juntar fondos para el campamento, alguien que pasa les dice que los scouts son irrespetuosos y que el mundo estaría mejor sin ustedes;
    - en el campamento, los dirigentes les piden a los caminantes que hagan las compras y la comida… mientras ellos descansan;
@@ -220,16 +220,16 @@ Según el tamaño del grupo, se puede hacer por escrito. Si es oral, que cada un
 - **Después de la actividad:** tu papel es acompañar a los equipos a concretar el proyecto. En las reuniones siguientes, tomate un rato para ver cómo va y mantenerlo vivo en la Comunidad.
 - **El papel del Estado:** respetar y hacer respetar los derechos humanos es, ante todo, responsabilidad del Estado, que es su garante. Pero los scouts pueden ayudar a que se respeten más si los conocen y los charlan.
 - **Decidir y planificar en grupo:** para elegir las propuestas y repartir las tareas, usá las técnicas de decisión en grupo de tu organización scout nacional.
-- **Datos de Bélgica:** los «temas para pensar» de cada posta usan datos de Bélgica (pobreza infantil, suicidio juvenil, accesibilidad, acoso escolar, controles policiales por apariencia). Reemplazalos por datos de tu país: en Argentina, por ejemplo, el INDEC publica la pobreza infantil y UNICEF Argentina publica informes sobre la situación de los chicos.
+- **Datos de Bélgica:** los "temas para pensar" de cada posta usan datos de Bélgica (pobreza infantil, suicidio juvenil, accesibilidad, acoso escolar, controles policiales por apariencia). Reemplazalos por datos de tu país: en Argentina, por ejemplo, el INDEC publica la pobreza infantil y UNICEF Argentina publica informes sobre la situación de los chicos.
 - **Tratados regionales:** el original menciona el Convenio Europeo de Derechos Humanos. En América, el equivalente es la Convención Americana sobre Derechos Humanos (Pacto de San José de Costa Rica); en Argentina, además, los tratados de derechos humanos tienen jerarquía constitucional.
-- **Para ir más lejos:** en el campamento, la Comunidad puede armar su carta de convivencia incluyendo los derechos humanos. También pueden sumarse a la «Maratón de cartas» de Amnistía Internacional o a sus acciones para jóvenes (tarjetas para apoyar a defensores de derechos humanos en peligro o a presos de opinión). El original propone además entregar un parche («Un monde meilleur») a quienes hicieron la actividad; podés hacer algo parecido con un recuerdo propio.
+- **Para ir más lejos:** en el campamento, la Comunidad puede armar su carta de convivencia incluyendo los derechos humanos. También pueden sumarse a la "Maratón de cartas" de Amnistía Internacional o a sus acciones para jóvenes (tarjetas para apoyar a defensores de derechos humanos en peligro o a presos de opinión). El original propone además entregar un parche ("Un monde meilleur") a quienes hicieron la actividad; podés hacer algo parecido con un recuerdo propio.
 - **Anexos:** la versión simplificada de la Declaración y las tarjetas de las postas están como adjuntos en la ficha original (ver enlaces). Las tarjetas están resumidas arriba; la Declaración simplificada es de Amnistía Internacional y no se reproduce.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Les droits humains»
+### Pionniers: "Les droits humains"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/974-droits_humains>
 
@@ -239,7 +239,7 @@ Fiche 12
 
 LES DROITS HUMAINS Objectif : Sensibiliser les pionniers aux droits humains et leur faire prendre conscience de leurs droits.
 
-Les pionniers sont assis en cercle et reçoivent chacun quelques post-it. Sur une affiche, l’expression « droits humains » est inscrite. Les animateurs réalisent un brainstorming avec les pionniers. Pour ce faire, les animateurs leur demandent : « Quand je vous dis « droits humains », à quoi pensez-vous ? ».
+Les pionniers sont assis en cercle et reçoivent chacun quelques post-it. Sur une affiche, l’expression "droits humains" est inscrite. Les animateurs réalisent un brainstorming avec les pionniers. Pour ce faire, les animateurs leur demandent : "Quand je vous dis 'droits humains', à quoi pensez-vous ?".
 
 1h45 - 4h
 
@@ -278,7 +278,7 @@ Découvrir le contexte des droits humains
 
 10 min
 
-Ensuite, les animateurs invitent les pionniers à regarder la vidéo « Les droits humains en deux minutes » d’Amnesty International. S’ensuit un moment d’échange en posant les questions suivantes aux pionniers :
+Ensuite, les animateurs invitent les pionniers à regarder la vidéo "Les droits humains en deux minutes" d’Amnesty International. S’ensuit un moment d’échange en posant les questions suivantes aux pionniers :
 
 - Qu’avez-vous vu dans cette vidéo ?
 - Qu’avez-vous compris ? Pas compris ?
@@ -296,8 +296,8 @@ Les animateurs peuvent également attirer l’attention des pionniers sur le fai
 Matériel
 
 - Un ordinateur, un smartphone ou une tablette (tout support permettant de visionner la vidéo)
-- La vidéo d’Amnesty International « Les droits humains en deux minutes » (Amnesty International Switzerland, 2016)
-- La vidéo d’Amnesty International « Comprendre les droits humains » (Amnesty International France, 2018)
+- La vidéo d’Amnesty International "Les droits humains en deux minutes" (Amnesty International Switzerland, 2016)
+- La vidéo d’Amnesty International "Comprendre les droits humains" (Amnesty International France, 2018)
 
 Activité modulable pour sensibiliser et mettre en projet les pionniers sur les droits humains
 
@@ -325,7 +325,7 @@ Matériel
 - Des feuilles de papier en suffisance
 - De quoi écrire (marqueurs, crayons, bics…)
 - Annexe 1 : Jeu de piste
-- Annexe 2 : « Déclaration universelle des droits de l’homme »
+- Annexe 2 : "Déclaration universelle des droits de l’homme"
 - Plusieurs affiches
 
 Etape 2 : Le Poste s’engage à faire vivre les Droits Humains
@@ -367,7 +367,7 @@ Infos pour l’animateur ou l’animatrice Ton rôle d’animateur pour la suite
 Pour aller plus loin…
 
 - Lors du camp, le poste pourrait élaborer une série de règles (une charte) à respecter pour vivre en communauté, en intégrant les droits humains dans celle-ci.
-- Après avoir vécu cette sensibilisation aux droits humains, chaque scout pourrait recevoir l’écusson du CAF « Un monde meilleur » en le commandant sur ce site.
+- Après avoir vécu cette sensibilisation aux droits humains, chaque scout pourrait recevoir l’écusson du CAF "Un monde meilleur" en le commandant sur ce site.
 - Les animateurs pourraient inviter les scouts à participer au marathon des lettres d’Amnesty International ou à d’autres actions proposées tout au long de l’année par le programme jeunesse d’Amnesty International (des cartes-postales d’action à compléter avec des messages et des dessins pour soutenir des défenseurs des droits humains en danger ou des prisonniers d’opinion sont notamment proposées aux jeunes).
 - Les animateurs peuvent également indiquer aux scouts qui souhaitent en savoir plus sur les actions proposées aux jeunes par Amnesty International de suivre son actualité sur les réseaux sociaux notamment sur son compte Instagram @ amnestygroupesjeunes UNICEF Belgique
 
@@ -383,7 +383,7 @@ Matériel
 - Des post-it en suffisance
 - De quoi écrire (marqueurs, crayons, bics…) Des feuilles de papier en suffisance
 - De quoi écrire (marqueurs, crayons, bics…) Annexe 1 : Jeu de piste
-- Annexe 2 : « Déclaration universelle des droits de l’homme simplifiée » (1 par pionnier)
+- Annexe 2 : "Déclaration universelle des droits de l’homme simplifiée" (1 par pionnier)
 - Plusieurs affiches
 - Feuilles et plusieurs affiches
 - De quoi écrire (marqueurs, crayons, bics…)
@@ -428,7 +428,7 @@ BALISE N°1
 
 JEU DE RÔLE
 
-Vous voilà arrivés à la première balise de votre aventure « À la découverte des droits humains ». Divisez-vous en deux groupes. Chaque équipe reçoit une situation parmi celles qui suivent. Vous avez cinq minutes pour vous préparer. Ensuite, chaque groupe joue sa situation devant l’autre et ceux qui observent, identifient les droits qui sont en jeu.
+Vous voilà arrivés à la première balise de votre aventure "À la découverte des droits humains". Divisez-vous en deux groupes. Chaque équipe reçoit une situation parmi celles qui suivent. Vous avez cinq minutes pour vous préparer. Ensuite, chaque groupe joue sa situation devant l’autre et ceux qui observent, identifient les droits qui sont en jeu.
 
 - Situation n°1 : Lors d’une réunion pour récolter des fonds pour le camp, un passant vous interpelle pour vous dire que les scouts sont irrespectueux et que le monde se porterait mieux sans vous.
 - Situation n°2 : Lors du camp, les animateurs demandent aux pionniers de faire les courses, de préparer le repas… pendant qu’ils se reposent

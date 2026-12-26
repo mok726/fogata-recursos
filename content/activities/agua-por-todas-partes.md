@@ -157,7 +157,7 @@ translation_notice:
 # ¡Agua, Agua por Todas Partes!
 
 ## Resumen
-¿Has notado que nuestro planeta es azul? ¡Eso es porque el 70 por ciento está cubierto de agua! Sin embargo, del total de agua de la Tierra, el 97.5 por ciento es agua salada y solo el 2.5 por ciento es agua dulce. Además, casi el 70 por ciento de esta agua dulce está congelada en glaciares y casquetes polares; esto significa que menos del 1 por ciento del agua del mundo está disponible para humanos, animales, plantas y todas las demás formas de vida.
+¿Notaste que nuestro planeta es azul? ¡Eso es porque el 70 por ciento está cubierto de agua! Sin embargo, del total de agua de la Tierra, el 97.5 por ciento es agua salada y solo el 2.5 por ciento es agua dulce. Además, casi el 70 por ciento de esta agua dulce está congelada en glaciares y casquetes polares; esto significa que menos del 1 por ciento del agua del mundo está disponible para humanos, animales, plantas y todas las demás formas de vida.
 
 ## Preparación
 1. Conseguí un globo terráqueo.

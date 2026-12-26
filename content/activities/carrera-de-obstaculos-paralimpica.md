@@ -8,7 +8,7 @@ summary: "Una carrera de obstáculos para ponerse en el lugar de las personas co
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 56, «Carrera de obstáculos paralímpica [Travessia paralímpica]»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 56, \"Carrera de obstáculos paralímpica [Travessia paralímpica]\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -55,7 +55,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://promundoglobal.org/resources/education-sports-equality-activity-guide-practicing-sports-winning-life-project/"
-  caption: "Material completo en que se basa: Instituto Promundo, «Educação e esporte para a igualdade» (2016), p. 45"
+  caption: "Material completo en que se basa: Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), p. 45"
   icon: "link"
 files: []
 references:
@@ -64,14 +64,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Instituto Promundo, «Educação e esporte para a igualdade» (2016), p. 45"
+- title: "Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), p. 45"
   url: "https://promundoglobal.org/resources/education-sports-equality-activity-guide-practicing-sports-winning-life-project/"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Carrera de obstáculos paralímpica [Travessia paralímpica]», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Instituto Promundo, «Educação e esporte para a igualdade» (2016), p. 45; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Carrera de obstáculos paralímpica [Travessia paralímpica]\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Instituto Promundo, \"Educação e esporte para a igualdade\" (2016), p. 45; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -136,19 +136,19 @@ Armá un circuito de obstáculos con conos, sogas, vallas bajas y lo que tengas.
 
 ## Cierre
 Guiá una charla sobre:
-- Qué dificultades vivió cada equipo con su «discapacidad».
+- Qué dificultades vivió cada equipo con su "discapacidad".
 - Qué dificultades tienen en la vida diaria las personas con discapacidad.
 - Cómo lograr espacios más inclusivos.
 - Qué derechos tienen las personas con discapacidad.
 
 ## Notas para el educador
 - El material original cita la ley brasileña. Contá las leyes del lugar: en la Argentina, por ejemplo, la Ley 22.431 de protección integral de las personas con discapacidad y la Convención sobre los Derechos de las Personas con Discapacidad, que tiene jerarquía constitucional.
-- La idea no es «sentir lástima», sino descubrir las barreras del entorno y cómo sacarlas.
+- La idea no es "sentir lástima", sino descubrir las barreras del entorno y cómo sacarlas.
 - **Seguridad:** con los ojos vendados o los brazos atados, cada participante va con un compañero que lo cuida. Obstáculos bajos y sin bordes duros, y nada de correr en esas condiciones.
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 56):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 56):**
 
 **Carrera de obstáculos paralímpica [Travessia paralímpica]**
 
@@ -178,7 +178,7 @@ Esta clase elaborada por Instituto Promundo (2016) ayuda a los alumnos a desarro
 En primer lugar, el profesor divide a los alumnos en cuatro grupos más pequeños y asigna a cada uno una discapacidad (ceguera, sordera, discapacidad física y mudez).
 Las discapacidades se simulan mediante vendas, orejeras, brazos atados a la espalda, etc. Los alumnos deben hacer una carrera de obstáculos.
 Posteriormente, el profesor dirige un debate en grupo sobre:
-- Cómo los grupos han experimentado retos dentro de su «discapacidad»;
+- Cómo los grupos han experimentado retos dentro de su "discapacidad";
 - Retos de la vida diaria a la que se enfrentan en la sociedad las personas con discapacidad;
 - Cómo garantizar espacios más inclusivos;
 - Qué derechos tienen las personas con discapacidad en la sociedad.

@@ -185,7 +185,7 @@ Con tu grupo, mira un documental sobre un bosque. Después, discutan sobre las c
 ## Cierre
 - ¿Qué aprendiste sobre los bosques que no sabías antes?
 - ¿Cómo podés aplicar lo aprendido en tu vida cotidiana?
-- ¿Qué compromiso adquieres para actuar en favor de los bosques?
+- ¿Qué compromiso asumís para actuar en favor de los bosques?
 
 ---
 ## Texto original completo de la actividad

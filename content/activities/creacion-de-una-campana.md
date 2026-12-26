@@ -5,7 +5,7 @@ duration: "3 horas"
 duration_detail: "Varias sesiones, según el grupo; conviene revisar los compromisos cada cierto tiempo"
 layout: "layouts/activity.njk"
 permalink: "/activities/creacion-de-una-campana/"
-description: "A partir del cuestionario de «Investigación de conductas», los grupos proponen acciones concretas para vivir de forma más sostenible, arman un decálogo de clase y crean una campaña en redes sociales para difundirlo."
+description: "A partir del cuestionario de \"Investigación de conductas\", los grupos proponen acciones concretas para vivir de forma más sostenible, arman un decálogo de clase y crean una campaña en redes sociales para difundirlo."
 summary: "Un decálogo de hábitos sostenibles y una campaña en redes sociales para difundirlo."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -148,11 +148,11 @@ rama_rovers:
 # Creación de una Campaña
 
 ## Resumen
-Después de la actividad «Investigación de conductas», los grupos proponen acciones concretas, al menos una por tema (consumo de energía, hábitos de consumo y reducción de basuras y desperdicios). Entre todos arman un decálogo único de compromiso para la clase y, en la tercera fase, cada grupo diseña un eslogan e imagen para un punto y lo difunde por redes sociales. Tiempo después se evalúa el impacto.
+Después de la actividad "Investigación de conductas", los grupos proponen acciones concretas, al menos una por tema (consumo de energía, hábitos de consumo y reducción de basuras y desperdicios). Entre todos arman un decálogo único de compromiso para la clase y, en la tercera fase, cada grupo diseña un eslogan e imagen para un punto y lo difunde por redes sociales. Tiempo después se evalúa el impacto.
 
 ## Desarrollo
 **1ª fase**
-1. Dividí la clase en los mismos grupos que en la actividad «Investigación de conductas» y explicá el propósito: reaccionar ante lo que nos toca cambiar en consumo de energía, hábitos de consumo y reducción de basuras y desperdicios. Repartí las hojas de trabajo y dejá que los grupos elaboren su propuesta.
+1. Dividí la clase en los mismos grupos que en la actividad "Investigación de conductas" y explicá el propósito: reaccionar ante lo que nos toca cambiar en consumo de energía, hábitos de consumo y reducción de basuras y desperdicios. Repartí las hojas de trabajo y dejá que los grupos elaboren su propuesta.
 
 **2ª fase**
 2. Cuando terminan, una persona de cada grupo comparte una de sus acciones por vez. Anotalas en la pizarra clasificadas por apartado e identificá las similares para anotar solo los matices. Entre todos las trabajan y pulen hasta tener un decálogo único para la clase. Ese decálogo es la base de un compromiso de todo el grupo.
@@ -166,7 +166,7 @@ Después de la actividad «Investigación de conductas», los grupos proponen ac
 - ¿Se van cumpliendo los compromisos del decálogo? Conviene revisarlos cada cierto tiempo.
 
 ## Notas para el educador
-- Requiere haber hecho antes «Investigación de conductas». Si difunden en redes, acordá antes quién administra la cuenta y cuidá la privacidad de los chicos (sin nombres completos ni fotos de rostros sin autorización).
+- Requiere haber hecho antes "Investigación de conductas". Si difunden en redes, acordá antes quién administra la cuenta y cuidá la privacidad de los chicos (sin nombres completos ni fotos de rostros sin autorización).
 
 
 ## Texto original completo de la actividad
@@ -226,6 +226,6 @@ Los tres temas Consumo de energía:
 Reducción de basuras y desperdicios:  
 Hábitos de consumo:
 ---
-**Fuente:** *Creación de una campaña*, de Manos Unidas (2026), sección «Consumo y Ambiente» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Creación de una campaña*, de Manos Unidas (2026), sección "Consumo y Ambiente" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -187,7 +187,7 @@ Llevá un registro detallado de tu alimentación durante una semana para evaluar
 ## Cierre
 - ¿Qué aspectos de tu dieta te sorprendieron?
 - ¿Qué cambios podés implementar?
-- ¿Qué compromiso adquieres para mejorar tu alimentación?
+- ¿Qué compromiso asumís para mejorar tu alimentación?
 
 ---
 ## Texto original completo de la actividad

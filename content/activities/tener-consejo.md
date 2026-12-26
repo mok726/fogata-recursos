@@ -4,12 +4,12 @@ duration: "15 min"
 duration_detail: "La ronda de apertura, al comienzo de cada reunión; el consejo, cuando haga falta."
 layout: "layouts/activity.njk"
 permalink: "/activities/tener-consejo/"
-description: "El consejo como lugar para escuchar, decidir y evaluar juntos, y una «ronda de apertura» al comienzo de cada reunión en la que cada uno cuenta su «clima interior» con una imagen: un animal, un lugar, una comida, un personaje de historieta."
+description: "El consejo como lugar para escuchar, decidir y evaluar juntos, y una \"ronda de apertura\" al comienzo de cada reunión en la que cada uno cuenta su \"clima interior\" con una imagen: un animal, un lugar, una comida, un personaje de historieta."
 summary: "Una ronda de apertura para que cada uno cuente cómo llega a la reunión."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Tenir conseil» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Tenir conseil\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/tener-consejo.jpg"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1211-tenir_conseil"
-    caption: "Ficha original: «Tenir conseil» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Tenir conseil\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -120,7 +120,7 @@ rama_rovers:
 # Tener Consejo
 
 ## Resumen
-El consejo es el punto de partida de toda acción colectiva en el escultismo, y también un lugar para aprender a decir lo que uno siente. Esta ficha propone tenerlo presente todo el año y sumar, al comienzo de cada reunión, una «ronda de apertura» en la que cada uno cuenta su «clima interior». Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+El consejo es el punto de partida de toda acción colectiva en el escultismo, y también un lugar para aprender a decir lo que uno siente. Esta ficha propone tenerlo presente todo el año y sumar, al comienzo de cada reunión, una "ronda de apertura" en la que cada uno cuenta su "clima interior". Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Aprender a expresar las propias emociones.
@@ -132,29 +132,29 @@ El consejo es el punto de partida de toda acción colectiva en el escultismo, y 
 Con toda la rama, seguido durante el año y en el campamento. El consejo es el lugar donde cada uno, escuchando, participa activamente de las charlas, las decisiones y la evaluación de las actividades del pequeño grupo o de la rama. Organiza la vida diaria del grupo, define los proyectos y tiene en cuenta los deseos de cada uno. También es un lugar donde se aprende a expresar las propias opiniones y a respetar las de los demás. Para las actitudes clave de un buen consejo y técnicas concretas (decidir, hacer lluvias de ideas, evaluar…), usen los recursos de su organización scout nacional.
 
 ### La ronda de apertura
-Al comienzo de cada reunión es importante dejarle a cada chico el tiempo de «aterrizar» y hacer la transición entre el momento en que deja a su familia y el momento en que llega a su rama. Después de la formación, hagan una ronda en la que cada uno cuenta su clima interior, sus emociones: así todos escuchan y entienden mejor lo que vive quien habla, sea chico o dirigente. Algunas herramientas:
-- tarjetas de emociones, o un «parte meteorológico» (soleado, nublado, tormenta…);
+Al comienzo de cada reunión es importante dejarle a cada chico el tiempo de "aterrizar" y hacer la transición entre el momento en que deja a su familia y el momento en que llega a su rama. Después de la formación, hagan una ronda en la que cada uno cuenta su clima interior, sus emociones: así todos escuchan y entienden mejor lo que vive quien habla, sea chico o dirigente. Algunas herramientas:
+- tarjetas de emociones, o un "parte meteorológico" (soleado, nublado, tormenta…);
 - dibujos o fotos con los que cada uno se pueda identificar, variando el tema de reunión en reunión (aprovechen el tema de la reunión o del campamento):
-  - animales: «Me siento tranquilo, como una oveja»;
-  - lugares al aire libre: «Me siento grande, como un árbol»;
-  - casas o partes de la casa: «Elijo la imagen del dormitorio porque estoy cansado»;
-  - comidas: «Elijo la mousse de frutilla porque hoy me siento liviano, bien conmigo mismo»;
-  - personajes de historieta: «Hoy estoy como Astérix con la poción mágica: ¡lleno de energía!»;
+  - animales: "Me siento tranquilo, como una oveja";
+  - lugares al aire libre: "Me siento grande, como un árbol";
+  - casas o partes de la casa: "Elijo la imagen del dormitorio porque estoy cansado";
+  - comidas: "Elijo la mousse de frutilla porque hoy me siento liviano, bien conmigo mismo";
+  - personajes de historieta: "Hoy estoy como Astérix con la poción mágica: ¡lleno de energía!";
 - en internet hay muchas otras herramientas para expresar emociones.
 
 ## Cierre
 Este espacio de palabra no admite juicios ni comentarios: decir cómo me siento aquí y ahora me pertenece solo a mí y no se discute.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Tarjetas de emociones:** Les Scouts usa su propio juego de «cartes Émotions-Besoins» (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
+- **Tarjetas de emociones:** Les Scouts usa su propio juego de "cartes Émotions-Besoins" (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Tenir conseil»
+### Tous: "Tenir conseil"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1211-tenir_conseil>
 
@@ -200,15 +200,15 @@ Le conseil est le point de départ de toute action collective dans le scoutisme.
 
 Petit+
 
-Au début de chaque réunion, il est important de laisser au scout le temps d’atterrir et de faire la transition entre le moment où il quitte sa famille et celui où il rejoint sa section. Dès lors, après le rassemblement, organise un tour de partage de la météo intérieure, des émotions de chacun : cela permet à tous d’entendre et de mieux comprendre ce que vit celui qui s’exprime, scout ou animateur. Certains appellent ce moment la « ronde d’ouverture ». Voici quelques outils pour soutenir cette démarche :
+Au début de chaque réunion, il est important de laisser au scout le temps d’atterrir et de faire la transition entre le moment où il quitte sa famille et celui où il rejoint sa section. Dès lors, après le rassemblement, organise un tour de partage de la météo intérieure, des émotions de chacun : cela permet à tous d’entendre et de mieux comprendre ce que vit celui qui s’exprime, scout ou animateur. Certains appellent ce moment la "ronde d’ouverture". Voici quelques outils pour soutenir cette démarche :
 
 - Utilise les cartes Émotions, ainsi que la piste d’activités Découvrir des émotions : la météo.
 - Propose une série de dessins ou de photos auxquels les scouts peuvent s’identifier : varie-les sujets à l’infini (profite du thème de la réunion ou du camp pour personnaliser les supports), de réunion en réunion :
-- des animaux : « Je me sens doux, comme un mouton. » ;
-- des lieux extérieurs : « Je me sens grand, comme un arbre. » ;
-- des types de maison, ou des pièces de la maison : « Je choisis l’image d’une chambre parce que je me sens fatigué. » ;
-- de la nourriture : « Je choisis la mousse aux fraises car aujourd’hui, je me sens tout léger, bien dans ma peau. » ;
-- des personnages de BD : « Aujourd’hui, je suis comme Astérix avec la potion magique : j’ai plein d’énergie. » ;
+- des animaux : "Je me sens doux, comme un mouton." ;
+- des lieux extérieurs : "Je me sens grand, comme un arbre." ;
+- des types de maison, ou des pièces de la maison : "Je choisis l’image d’une chambre parce que je me sens fatigué." ;
+- de la nourriture : "Je choisis la mousse aux fraises car aujourd’hui, je me sens tout léger, bien dans ma peau." ;
+- des personnages de BD : "Aujourd’hui, je suis comme Astérix avec la potion magique : j’ai plein d’énergie." ;
 - …
 - Va faire un tour sur internet : d’autres outils d’expression des émotions s’y trouvent.
 

@@ -8,9 +8,9 @@ summary: "Carrera de obstáculos con preguntas sobre frutas y verduras de estaci
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025), actividad «Desafío de estación»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación\" (2025), actividad \"Desafío de estación\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación» (2025)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación\" (2025)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -75,7 +75,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "El set no trae licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "El set no trae licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -142,29 +142,29 @@ Comer frutas y verduras de estación y moverse seguido da energía, hace bien y 
 - Entender por qué los alimentos de estación y de cercanía cuidan el ambiente.
 
 ## Preparación
-- Prepará tarjetas con desafíos físicos y preguntas. Ejemplos de preguntas: «¿Qué fruta de estación te da más energía para entrenar?», «¿Por qué al preferir productos de estación cuidás el ambiente?», «¿Qué verdura ayuda a fortalecer los músculos?», «¿Qué es la huella de carbono de un producto?». ¡Inventen más!
+- Prepará tarjetas con desafíos físicos y preguntas. Ejemplos de preguntas: "¿Qué fruta de estación te da más energía para entrenar?", "¿Por qué al preferir productos de estación cuidás el ambiente?", "¿Qué verdura ayuda a fortalecer los músculos?", "¿Qué es la huella de carbono de un producto?". ¡Inventen más!
 - Marcá el recorrido con conos o botellas.
 
 ## Desarrollo
 1. Cada equipo elige una estación (otoño-invierno o primavera-verano) y averigua qué frutas y verduras se producen cerca de su ciudad en esa época.
 2. Eligen una de esas frutas o verduras como nombre del equipo.
-3. Corren la carrera de obstáculos. En cada estación del circuito puede haber un desafío (saltar, bailar la «danza de las frutas», lanzar una pelota).
+3. Corren la carrera de obstáculos. En cada estación del circuito puede haber un desafío (saltar, bailar la "danza de las frutas", lanzar una pelota).
 4. Al llegar a la meta, el equipo contesta una pregunta sobre los alimentos de estación y sus beneficios.
 
 ## Cierre
 Comenten qué cosas no sabían y cómo van a empezar a cuidar el planeta eligiendo alimentos de estación (por ejemplo, en el menú del próximo campamento).
 
 ## Notas para el educador
-- Es una de las actividades del set de la «Semana de la Vida Sana» por el Día Mundial de la Alimentación 2025 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa «Vida Sana» de AGSCh; en Fogata no otorga ninguna insignia.
-- En el mismo set, «Inventen un juego» y «Baile feliz» vienen de actividades de la FAO que ya están en Fogata: [Inventen un Juego](/activities/inventen-un-juego/) y [Baile Feliz o Búsqueda Saludable](/activities/baile-feliz-o-busqueda-saludable/).
+- Es una de las actividades del set de la "Semana de la Vida Sana" por el Día Mundial de la Alimentación 2025 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa "Vida Sana" de AGSCh; en Fogata no otorga ninguna insignia.
+- En el mismo set, "Inventen un juego" y "Baile feliz" vienen de actividades de la FAO que ya están en Fogata: [Inventen un Juego](/activities/inventen-un-juego/) y [Baile Feliz o Búsqueda Saludable](/activities/baile-feliz-o-busqueda-saludable/).
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2025). *Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación*. «Desafío de estación». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2025). *Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación*. "Desafío de estación". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Desafío de estación» de *Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación* (AGSCh, 2025), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Desafío de estación" de *Semana de la Vida Sana: set de actividades Día Mundial de la Alimentación* (AGSCh, 2025), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 Desafío de estación Objetivo:
 Fomentar en niños, niñas, adolescentes y jóvenes la importancia de una alimentación saludable basada en frutas y verduras de estación, junto con la práctica regular de actividad física para mantener energía y bienestar y cuidar el medio ambiente.

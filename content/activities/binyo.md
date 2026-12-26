@@ -8,9 +8,9 @@ summary: "Un bingo de rasgos personales para conocerse y ayudarse entre compañe
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Binyo», área Carácter, p. 155. Idea original: Vania D’Angelo Dohme, Equipo REME Brasil"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Binyo\", área Carácter, p. 155. Idea original: Vania D’Angelo Dohme, Equipo REME Brasil"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "equipo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -147,7 +147,7 @@ Un bingo sobre características personales bien puede llamarse BINYO. Los partic
    - **Y, Yo quisiera ser:** rasgos positivos que no tengo y me gustaría desarrollar.
    - **O, Ofrezco ayuda:** rasgos positivos que tengo afianzados y con los que puedo ayudar.
 3. **El cartón.** En equipos, charlan brevemente sobre cada uno. El primer rasgo de cada columna se lo asignan los compañeros; los otros dos los elige cada uno, sin repetir y solo de la lista.
-4. **¡A jugar!** Se sacan los papelitos de a uno y se leen en voz alta; un secretario los anota. Cada uno marca con un poroto el rasgo cantado si lo tiene en su cartón. Quien completa grita «¡BINYO!» y los dirigentes verifican.
+4. **¡A jugar!** Se sacan los papelitos de a uno y se leen en voz alta; un secretario los anota. Cada uno marca con un poroto el rasgo cantado si lo tiene en su cartón. Quien completa grita "¡BINYO!" y los dirigentes verifican.
 5. El ganador cuenta su cartón y un compañero explica por qué el equipo le asignó los rasgos de la primera fila. Vuelven los papelitos a la bolsa y otra vuelta, tantas como sostenga el interés.
 
 ## Cierre
@@ -158,11 +158,11 @@ De nuevo en equipos, quienes no ganaron leen sus columnas y explican por qué el
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Binyo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Binyo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Binyo» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Binyo" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **BINYO**
 

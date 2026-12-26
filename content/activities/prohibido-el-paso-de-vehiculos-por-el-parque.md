@@ -3,12 +3,12 @@ title: "Prohibido el Paso de Vehículos por el Parque"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/prohibido-el-paso-de-vehiculos-por-el-parque/"
-description: "Hay una ley nueva: «Prohibido el paso de vehículos por el parque». ¿Y la ambulancia? ¿Y la bici de un nene? En grupos, los chicos deciden si cada caso rompe la ley y descubren por qué a veces hay que cambiar las normas para que sean justas."
+description: "Hay una ley nueva: \"Prohibido el paso de vehículos por el parque\". ¿Y la ambulancia? ¿Y la bici de un nene? En grupos, los chicos deciden si cada caso rompe la ley y descubren por qué a veces hay que cambiar las normas para que sean justas."
 summary: "Interpretar una ley con casos dudosos para descubrir por qué a veces hay que mejorarla."
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 36, «Prohibido el paso de vehículos por el parque»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 36, \"Prohibido el paso de vehículos por el parque\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://www.americanbar.org/groups/public_education/resources/lesson-plans/elementary/law---society/no-vehicles-in-the-park/"
-  caption: "Material completo en que se basa: American Bar Association, «No Vehicles in the Park» (2014)"
+  caption: "Material completo en que se basa: American Bar Association, \"No Vehicles in the Park\" (2014)"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "American Bar Association, «No Vehicles in the Park» (2014)"
+- title: "American Bar Association, \"No Vehicles in the Park\" (2014)"
   url: "https://www.americanbar.org/groups/public_education/resources/lesson-plans/elementary/law---society/no-vehicles-in-the-park/"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Prohibido el paso de vehículos por el parque», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en American Bar Association, «No Vehicles in the Park» (2014); sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Prohibido el paso de vehículos por el parque\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en American Bar Association, \"No Vehicles in the Park\" (2014); sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -125,7 +125,7 @@ Los chicos ayudan a interpretar una ley nueva en situaciones concretas. Así des
 ## Preparación
 Escribí la ley y una serie de casos. Por ejemplo (los casos son de Fogata de Recursos; los del material original son de los Estados Unidos):
 
-**La ley:** «Prohibido el paso de vehículos por el parque».
+**La ley:** "Prohibido el paso de vehículos por el parque".
 
 - Una ambulancia entra para atender a una persona que se desmayó.
 - Un nene de cuatro años anda en triciclo por el sendero.
@@ -150,7 +150,7 @@ Comparen las versiones mejoradas. ¿Alguna resuelve todos los casos? ¿Qué pasa
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 36):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 36):**
 
 **Prohibido el paso de vehículos por el parque**
 

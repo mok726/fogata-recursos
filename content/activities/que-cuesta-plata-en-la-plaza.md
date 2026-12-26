@@ -8,9 +8,9 @@ summary: "Distinguir lo que cuesta plata de lo que es gratis, y ver que lo grati
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Knowing what costs us money»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Knowing what costs us money\""
 original: false
-Origin: "CFPB - Building Blocks «Knowing what costs us money»"
+Origin: "CFPB - Building Blocks \"Knowing what costs us money\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -53,7 +53,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/knowing-what-costs-money/"
-  caption: "«Knowing what costs us money», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Knowing what costs us money\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_knowing-what-costs-money_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -62,11 +62,11 @@ link:
   caption: "Hoja de trabajo original (PDF, en inglés)"
   icon: "pdf"
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/spending-money-trip/"
-  caption: "«Spending money on a trip», variante del CFPB con la misma plaza (en inglés)"
+  caption: "\"Spending money on a trip\", variante del CFPB con la misma plaza (en inglés)"
   icon: "link"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Knowing what costs us money»"
+- title: "Building Blocks Teacher Guide: \"Knowing what costs us money\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -75,7 +75,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -147,10 +147,10 @@ Prepará un dibujo de una plaza o parque con cosas pagas y gratis. El original m
 - Si hay tiempo: si fueran a esta plaza, ¿qué les gustaría hacer o tener? ¿Elegirían más cosas gratis o pagas? ¿Por qué?
 
 ## Variante: ¿En Qué Gasto en la Plaza?
-El CFPB tiene una segunda actividad con la misma plaza, «Spending money on a trip» (5 a 7 años). Cuando viajamos, cerca o lejos, hay muchas cosas para hacer, ver y comprar, así que hay que elegir en qué gastar y en qué no. Esta vez cada chico elige, de a pares de opciones, en qué gastaría: ¿barrilete o globo?, ¿pescar o remar en el lago?, ¿helado o pochoclo? Antes de marcar cada elección se pregunta: ¿qué me gusta más?, ¿cuánta plata quiero gastar en esto?, ¿lo quiero compartir con un amigo y, si es así, qué es más fácil de compartir? Al final, de a dos, cuentan qué eligieron en cada par y por qué, y algunos voluntarios lo comparten con todos: ¿en qué pensaron antes de elegir?
+El CFPB tiene una segunda actividad con la misma plaza, "Spending money on a trip" (5 a 7 años). Cuando viajamos, cerca o lejos, hay muchas cosas para hacer, ver y comprar, así que hay que elegir en qué gastar y en qué no. Esta vez cada chico elige, de a pares de opciones, en qué gastaría: ¿barrilete o globo?, ¿pescar o remar en el lago?, ¿helado o pochoclo? Antes de marcar cada elección se pregunta: ¿qué me gusta más?, ¿cuánta plata quiero gastar en esto?, ¿lo quiero compartir con un amigo y, si es así, qué es más fácil de compartir? Al final, de a dos, cuentan qué eligieron en cada par y por qué, y algunos voluntarios lo comparten con todos: ¿en qué pensaron antes de elegir?
 
 ## Notas para el educador
-- La «carnival ride» del original pasó a ser la calesita.
+- La "carnival ride" del original pasó a ser la calesita.
 - Se puede hacer en una plaza de verdad: recorrerla en patrulla o seisena y anotar qué cuesta plata y qué no, y quién paga lo que es gratis (la municipalidad con los impuestos de todos).
 - Abre la puerta a hablar de lo público: juegos, árboles y bancos se cuidan porque son de todos.
 
@@ -437,6 +437,6 @@ PO
 7
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Knowing what costs us money»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/knowing-what-costs-money/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Knowing what costs us money"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/knowing-what-costs-money/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

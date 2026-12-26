@@ -11,7 +11,7 @@ summary: "Construir un barco con lo que hay y ver si flota."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -144,7 +144,7 @@ Cada seisena recibe los mismos materiales (maderitas, carretes, cajas de fósfor
 
 ## Notas para el educador
 - Las cajas de fósforos, vacías. La cola vinílica tarda en secar: conviene cinta adhesiva o cola de secado rápido, o probar los barcos la semana siguiente.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -153,6 +153,6 @@ Cada seisena recibe los mismos materiales (maderitas, carretes, cajas de fósfor
 Entregue a cada Seisena un número igual de pedazos de madera, carrete de hilo, cola, cajitas de fósforos, cartón, etc. Y con estos deben construir un bote en un tiempo dado que flotará. Hay que probar los botes en un lavatorio de agua. Si se puede hacer la prueba afuera, organice una batalla a ver cual de los botes queda flotando al terminar la pelea.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 57.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 57.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

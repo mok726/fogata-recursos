@@ -164,7 +164,7 @@ rama_rovers:
 # ¡No Desperdicies y Nada Te Faltará!
 
 ## Resumen
-¿Sabías que aproximadamente un tercio de los alimentos producidos para que las personas coman se pierden o se desechan? ¿Alguna vez has pensado sobre cuánta energía se desperdicia junto con estos?
+¿Sabías que aproximadamente un tercio de los alimentos producidos para que las personas coman se pierden o se desechan? ¿Alguna vez pensaste sobre cuánta energía se desperdicia junto con estos?
 
 ## Preparación
 1. Prepará un diario para registrar observaciones.

@@ -9,7 +9,7 @@ summary: "Ver sin ser visto en la telaraña."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
-  - "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - "Juan Manuel \"Gaviota Graciosa\" Lourenço"
 source:
   - "Hoja de Campo N.º 1: Juegos Nocturnos (Juan Manuel Lourenço, 1997)"
 
@@ -31,7 +31,7 @@ momento: "noche"
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Vinchas con un número o «patente» por jugador"
+  - "Vinchas con un número o \"patente\" por jugador"
   - "Papel y lápiz por bando"
   - "Linternas para los jueces"
 tools: []
@@ -69,7 +69,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Hoja de Campo N.º 1: Juegos Nocturnos, 2.ª recopilación (Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997; también en el Cuaderno de Campo N.º 10)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 1997
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -82,7 +82,7 @@ license:
 
 # ========== ATRIBUCIONES ==========
 attributions:
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador y autor del texto original (Hoja de Campo N.º 1, 1997)"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -143,14 +143,14 @@ rama_rovers:
 Las arañas se esconden en la zona; las moscas salen después a buscarlas. Los dos bandos anotan los nombres de los rivales que ven, y gana el que identifica más.
 
 ## Preparación
-- Junten el material: vinchas con un número o «patente» por jugador; papel y lápiz por bando; linternas para los jueces.
+- Junten el material: vinchas con un número o "patente" por jugador; papel y lápiz por bando; linternas para los jueces.
 
 ## Desarrollo
-1. Busquen una zona de juego amplia que va a ser la «telaraña», con los límites muy bien marcados y visibles. Acuerden cuánto dura el juego.
+1. Busquen una zona de juego amplia que va a ser la "telaraña", con los límites muy bien marcados y visibles. Acuerden cuánto dura el juego.
 2. El grupo se divide en dos bandos: las **arañas** y las **moscas**. Cada bando va con un juez.
 3. Las arañas salen primero a esconderse donde les parezca para que no las descubran. Las moscas salen un rato después a buscarlas.
 4. Los dos bandos se pueden repartir como les convenga para cumplir su objetivo, pero tienen que informarle a su juez todo lo que descubren.
-5. Las arañas anotan los nombres de las moscas que logran ver, y lo mismo hacen las moscas. Para comprobar si alguien realmente identificó a otro, todos llevan «vinchas con patente».
+5. Las arañas anotan los nombres de las moscas que logran ver, y lo mismo hacen las moscas. Para comprobar si alguien realmente identificó a otro, todos llevan "vinchas con patente".
 6. Si en el tiempo de juego las moscas no encontraron a ninguna araña, ganan las arañas. Si, en cambio, a las arañas les quedan menos integrantes de los acordados, ganan las moscas.
 7. Al terminar se pueden cambiar los roles para una segunda parte.
 
@@ -159,13 +159,13 @@ Las arañas se esconden en la zona; las moscas salen después a buscarlas. Los d
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
 ## Notas para el educador
 - Miren el pronóstico y la fase de la luna: un juego que es buenísimo en una noche oscura puede arruinarse con luna llena, y al revés.
-- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas («X metros», «X minutos») se acuerdan según el lugar y el grupo.
+- Según el autor, un juego nocturno dura menos que un gran juego: lo ideal es entre 45 y 60 minutos, según el terreno, la cantidad de jugadores y lo complicada que sea la historia. Las cifras que el original deja abiertas ("X metros", "X minutos") se acuerdan según el lugar y el grupo.
 
 ## Texto original completo de la actividad
 
@@ -186,6 +186,6 @@ Los Araña anotan los nombres de los Moscas que logren ver, y de igual manera ha
 Finalizado el juego podrán alternarse los roles para una 2º Parte del juego.
 
 ---
-**Fuente:** Juan Manuel «Gaviota Graciosa» Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego «Telaraña». El autor aclara que es una recopilación «de material bibliográfico diverso». [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
+**Fuente:** Juan Manuel "Gaviota Graciosa" Lourenço, *Hoja de Campo N.º 1: Juegos Nocturnos* (2.ª recopilación, Curso de Capacitación y Perfeccionamiento en Juegos Nocturnos al Aire Libre, julio de 1997), juego "Telaraña". El autor aclara que es una recopilación "de material bibliográfico diverso". [Sitio del autor](https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm).
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

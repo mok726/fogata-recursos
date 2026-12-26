@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/investigaciones-locales-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -187,7 +187,7 @@ Tomá fotos y notas de lo que encuentres. Creá un informe o presentación con t
 Compartí tus hallazgos con el grupo. ¿Qué similitudes y diferencias encontraron en diferentes áreas?
 
 ### Parte IV - Acción (opcional)
-Basado en tus hallazgos, identifica una acción que podrías tomar para mejorar la situación del plástico en tu comunidad.
+Basado en tus hallazgos, elegí una acción que podrías tomar para mejorar la situación del plástico en tu comunidad.
 
 ## Cierre
 1. ¿Qué fue lo que más te llamó la atención de tu comunidad?

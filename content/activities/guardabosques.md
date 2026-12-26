@@ -179,7 +179,7 @@ Hacé una entrevista a un guardabosques o guarda parques. Compartí los hallazgo
 ## Cierre
 - ¿Qué aprendiste sobre el trabajo de los guardabosques?
 - ¿Cómo ayudan a proteger los bosques?
-- ¿Qué compromiso adquieres para apoyar su trabajo?
+- ¿Qué compromiso asumís para apoyar su trabajo?
 
 ---
 ## Texto original completo de la actividad

@@ -71,7 +71,7 @@ references:
     year: 2013
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/docrep/018/i3466s/i3466s.pdf"
-  - title: "Set de actividades Prosperidad y Vida Sana: «Entrenamiento cerebral» (referencia alternativa)"
+  - title: "Set de actividades Prosperidad y Vida Sana: \"Entrenamiento cerebral\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -181,12 +181,12 @@ Creá un crucigrama, sopa de letras u otra prueba con vocabulario sobre el hambr
 ## Cierre
 - ¿Qué palabras nuevas aprendiste sobre el hambre?
 - ¿Cómo te ayudó el juego a entender mejor el tema?
-- ¿Qué compromiso adquieres para seguir aprendiendo sobre el hambre?
+- ¿Qué compromiso asumís para seguir aprendiendo sobre el hambre?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título «Entrenamiento cerebral», en «Set de actividades Prosperidad y Vida Sana» (2024); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material, con el título "Entrenamiento cerebral", en "Set de actividades Prosperidad y Vida Sana" (2024); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

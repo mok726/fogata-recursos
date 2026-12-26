@@ -178,7 +178,7 @@ Marcá en el piso tres círculos concéntricos; el de afuera, de 3 a 5 metros de
 1. Presentá la actividad: sirve para entender el propio espacio seguro y que cambia de persona a persona.
 2. Explicá brevemente las tres zonas; la explicación completa queda para el cierre.
 3. **Confort:** todos al círculo del centro. Cada uno dice su color favorito.
-4. **Aprendizaje:** todos al anillo del medio. Mostrá palabras de colores escritas en otro color (por ejemplo, «rojo» escrito en azul). En parejas, dicen el color de la tinta, no la palabra, y se turnan.
+4. **Aprendizaje:** todos al anillo del medio. Mostrá palabras de colores escritas en otro color (por ejemplo, "rojo" escrito en azul). En parejas, dicen el color de la tinta, no la palabra, y se turnan.
 5. **Pánico:** todos al anillo de afuera. Pasá palabras de colores rápido y sin parar; dicen el color de la tinta todas las veces que puedan. El que se equivoca o no llega, se sienta.
 6. Todos vuelven al centro.
 
@@ -187,7 +187,7 @@ Marcá en el piso tres círculos concéntricos; el de afuera, de 3 a 5 metros de
 8. Remarcá que es un espacio seguro y que el objetivo es aprender sobre las diferencias, sobre uno y sobre los otros.
 9. Leé una lista de frases. Cada uno se para en la zona que corresponde a cómo se siente. Hacé una pausa después de cada frase para que miren alrededor.
 
-**De 11 a 14 años: «¿En qué zona estoy cuando…»**
+**De 11 a 14 años: "¿En qué zona estoy cuando…"**
 - hablo de mi comida favorita
 - hablo de mi vida en casa
 - hablo de mi cuerpo
@@ -199,7 +199,7 @@ Marcá en el piso tres círculos concéntricos; el de afuera, de 3 a 5 metros de
 - hablo de las diferencias entre personas
 - le cuento lo que siento a un adulto
 
-**De 15 años en adelante: «¿En qué zona estoy cuando…»**
+**De 15 años en adelante: "¿En qué zona estoy cuando…"**
 - hablo de mi vida en casa
 - hablo de mi comida favorita
 - hablo de mi religión

@@ -160,8 +160,8 @@ La idea del original es esta:
 
 1. Tener una mascota, aunque sea chiquita, ayuda mucho a estudiar y entender cómo viven y cómo se comportan los animales y las aves. Para empezar alcanza con algo chico, como unos ratoncitos o un cobayo.
 2. Antes de traer un animal a casa, claro, hay que preguntarles a los padres.
-3. Una de las Leyes Scouts dice que «el Scout es amigo de los animales». Los lobatos se van preparando para cuando sean scouts siendo amables con todos los animales que se cruzan.
-4. El que tiene una mascota tiene muchas cosas para hacer por ella: darle de comer siempre a horario (como dice B-P, «a vos te gusta comer a tu hora, ¿no?»), y mantener limpios al animal y al lugar donde vive.
+3. Una de las Leyes Scouts dice que "el Scout es amigo de los animales". Los lobatos se van preparando para cuando sean scouts siendo amables con todos los animales que se cruzan.
+4. El que tiene una mascota tiene muchas cosas para hacer por ella: darle de comer siempre a horario (como dice B-P, "a vos te gusta comer a tu hora, ¿no?"), y mantener limpios al animal y al lugar donde vive.
 
 En la reunión se puede leer el texto con la manada y charlar: quién tiene mascota, qué necesita cada animal y qué tareas hace cada uno para cuidarlo.
 

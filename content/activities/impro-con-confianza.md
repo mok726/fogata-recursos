@@ -4,12 +4,12 @@ duration: "1 h 25"
 duration_detail: "Match de impro 45 min, sobres 25 min, citas 15 min."
 layout: "layouts/activity.njk"
 permalink: "/activities/impro-con-confianza/"
-description: "Un match de improvisación con situaciones de confianza dada o negada, con medias limpias como «abucheo». Después, la Comunidad hace circular sobres con preguntas sobre qué es la confianza y en qué condiciones la damos, y cierra reaccionando a una cita."
+description: "Un match de improvisación con situaciones de confianza dada o negada, con medias limpias como \"abucheo\". Después, la Comunidad hace circular sobres con preguntas sobre qué es la confianza y en qué condiciones la damos, y cierra reaccionando a una cita."
 summary: "Match de impro sobre la confianza, sobres con preguntas y citas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Impro en toute confiance» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Impro en toute confiance\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/impro-con-confianza.jpg"
@@ -24,7 +24,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Situaciones de improvisación sobre la confianza (anexo de Les Scouts o propias)"
-  - "Medias o pantuflas limpias para «votar»"
+  - "Medias o pantuflas limpias para \"votar\""
   - "Cuatro sobres, hojas y lapiceras"
   - "Citas sobre la confianza"
 tools: []
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/920-impro_toute_confiance"
-    caption: "Ficha original: «Impro en toute confiance» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Impro en toute confiance\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -139,7 +139,7 @@ Pueden agregar reglas para manejar el tamaño de los equipos: sumar o restar pun
 Prepará cuatro sobres, cada uno con una pregunta:
 1. ¿Es fácil lanzarse a improvisar frente al grupo?
 2. ¿Qué es la confianza? ¿De qué depende?
-3. Pensá en un momento concreto en que tuviste que confiar: ¿cómo te sentiste en ese momento? ¿Cómo salió tu «apuesta de confianza»?
+3. Pensá en un momento concreto en que tuviste que confiar: ¿cómo te sentiste en ese momento? ¿Cómo salió tu "apuesta de confianza"?
 4. ¿En qué condiciones das tu confianza?
 
 Dividí el grupo en cuatro subgrupos (con un dirigente, si se puede) y dale un sobre a cada uno. Tienen unos minutos para anotar una o varias ideas en una hoja. Al terminar, guardan la hoja en el sobre, que pasa a otro subgrupo; este suma ideas sin mirar lo que ya hay. Los sobres pasan por todos los grupos. El último abre el sobre, saca lo repetido y arma una síntesis para presentar a todos.
@@ -152,9 +152,9 @@ Dividí el grupo en cuatro subgrupos (con un dirigente, si se puede) y dale un s
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Impro en toute confiance»
+### Pionniers: "Impro en toute confiance"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/920-impro_toute_confiance>
 
@@ -178,7 +178,7 @@ Prépare quatre enveloppes et note dessus les questions suivantes :
 - C’est quoi la confiance ? A quoi cela tient-il ?
 - Réfléchis à un moment précis où tu as dû faire confiance et réponds aux deux questions :
 - Comment t’es-tu senti sur le moment ?
-- Quel a été le résultat de ton « pari de confiance » ?
+- Quel a été le résultat de ton "pari de confiance" ?
 
 4. Dans quelles conditions accordes-tu ta confiance ?
 

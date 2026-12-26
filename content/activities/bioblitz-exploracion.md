@@ -190,7 +190,7 @@ Los participantes colaborarán en la organización y ejecución de un BioBlitz, 
 3. Antes o después de la observación en silencio, haz que los jóvenes elijan un área para estudiar. Indícales que usen el aro de hula hula o la cuerda para marcar su área de estudio.
 4. Mientras llevan a cabo el BioBlitz, los participantes deben marcar sus hallazgos en un mapa del área de estudio y también deben añadir tanta información como sea posible sobre las especies encontradas en la hoja de trabajo de las Tarjetas de identificación de especies.
 5. Cuando los participantes hayan terminado de identificar las especies con el inventario, regresen al lugar de reunión de la unidad.
-6. Antes de irse a casa, analicen cualquier desafío encontrado, como la toma de muestras de organismos muy pequeños o de organismos voladores o que se arrastran, o factores físicos como la lluvia y el viento —y analicen los posibles efectos en los datos.
+6. Antes de irse a casa, analicen cualquier desafío encontrado, como la toma de muestras de organismos muy pequeños o de organismos voladores o que se arrastran, o factores físicos como la lluvia y el viento, y analicen los posibles efectos en los datos.
 
 ### Semana 3 - Investigación
 1. Hacé que los jóvenes consulten recursos de expertos, como guías de campo, para identificar los organismos observados en el BioBlitz y agreguen más información a sus tarjetas de identificación de especies, creando un inventario que represente la diversidad del área estudiada.

@@ -11,7 +11,7 @@ summary: "Prepararse en lo económico para lo que pasa sin aviso."
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #12: Things Happen! Dealing With Life Cycle Events»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #12: Things Happen! Dealing With Life Cycle Events\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -31,7 +31,7 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Afiches y marcadores (o pizarrón y tizas)"
-  - "Copias del cuadro «Cómo enfrentar los imprevistos»"
+  - "Copias del cuadro \"Cómo enfrentar los imprevistos\""
   - "Hojas y lapiceras"
 tools: []
 responsible:
@@ -148,13 +148,13 @@ Los participantes piensan en imprevistos que pueden afectar su situación econó
 
 ## Preparación
 - Conviene haber hecho antes las sesiones de metas, presupuesto, ahorro y préstamos.
-- Prepará los afiches **«Tipos de imprevistos»**, **«Cómo enfrentar los imprevistos»**, **«Cómo prepararse para los imprevistos»** y **«Preguntas para prepararme»** (textos abajo).
+- Prepará los afiches **"Tipos de imprevistos"**, **"Cómo enfrentar los imprevistos"**, **"Cómo prepararse para los imprevistos"** y **"Preguntas para prepararme"** (textos abajo).
 
 ## Desarrollo
 **Motivación: imprevistos en tu vida (10 minutos)**
-1. Decí: «Hoy vamos a ver cómo enfrentar los imprevistos, que es otra forma de decir las cosas que nos pasan sin aviso».
+1. Decí: "Hoy vamos a ver cómo enfrentar los imprevistos, que es otra forma de decir las cosas que nos pasan sin aviso".
 2. Preguntá a algunos: a. ¿Alguno nos cuenta algo que le pasó sin aviso? b. ¿Cómo lo afectó?
-3. Concluí: «Nos pasan cosas que no esperábamos. Pueden tener consecuencias económicas, y es importante saber cómo enfrentarlas».
+3. Concluí: "Nos pasan cosas que no esperábamos. Pueden tener consecuencias económicas, y es importante saber cómo enfrentarlas".
 
 **Información (25 minutos)**
 
@@ -162,13 +162,13 @@ Los participantes piensan en imprevistos que pueden afectar su situación econó
 1. En grupos de tres discuten: a. ¿Qué imprevistos les pasan a los jóvenes del barrio? b. ¿Cómo los afectan? c. ¿Los pueden agrupar en categorías?
 2. Cada grupo cuenta sus respuestas.
    - *Respuestas esperadas:* emergencias médicas (enfermedad, accidentes, etc.), robos; regalos de amigos y familiares (de cumpleaños, una ayuda de plata). Dos grandes categorías: **imprevistos con consecuencias económicas positivas**, que nos hacen bien, y **con consecuencias económicas negativas**, que nos hacen mal o duelen y nos obligan a gastar plata que no teníamos prevista.
-3. Concluí: «Nos pueden pasar muchas cosas inesperadas, buenas o malas. Así que hay dos grandes tipos:
+3. Concluí: "Nos pueden pasar muchas cosas inesperadas, buenas o malas. Así que hay dos grandes tipos:
    - **Con consecuencias económicas positivas:** traen oportunidades nuevas de ganar plata o nos ahorran gastos que íbamos a tener en necesidades, por ejemplo.
    - **Con consecuencias económicas negativas:** pueden preocupar, a veces duelen, y obligan a gastar plata.
-   Pero no todo lo que te obliga a gastar es malo. Algunas cosas pueden ser oportunidades de inversión (empezar un emprendimiento) o de gastar en necesidades (un descuento sorpresa en comida si comprás cierta cantidad)».
+   Pero no todo lo que te obliga a gastar es malo. Algunas cosas pueden ser oportunidades de inversión (empezar un emprendimiento) o de gastar en necesidades (un descuento sorpresa en comida si comprás cierta cantidad)".
 
 *B. Enfrentar los imprevistos*
-1. En los mismos grupos de tres, piensan cómo enfrentan los jóvenes estos imprevistos, con el cuadro «Cómo enfrentar los imprevistos» (afiche y copias).
+1. En los mismos grupos de tres, piensan cómo enfrentan los jóvenes estos imprevistos, con el cuadro "Cómo enfrentar los imprevistos" (afiche y copias).
 2. Cada grupo comparte.
    - *Respuestas esperadas:*
 
@@ -177,16 +177,16 @@ Los participantes piensan en imprevistos que pueden afectar su situación econó
 | Con consecuencias económicas positivas | Un regalo sorpresa de un familiar o un amigo | Lo guardan; lo gastan en necesidades; lo invierten en una pequeña actividad que da ingresos | Tienen una meta de ahorro; conocen sus necesidades; tienen una idea de emprendimiento, una manera de ganar algo de plata |
 | Con consecuencias económicas negativas | Una enfermedad | Usan sus ahorros; piden un préstamo; se apoyan en otras personas | Tienen ahorros para emergencias; conocen a alguien que les puede prestar o a quien le pueden devolver |
 
-3. Concluí: «Cada uno enfrenta las consecuencias económicas de los imprevistos de una manera distinta, según sean buenos o malos. Ante los buenos, se puede decidir ahorrar, gastar en necesidades que no se podían cubrir o invertir en una pequeña actividad que dé ingresos. Ante los malos, se puede usar los ahorros (si los hay); pedir un préstamo, si la gente o las entidades confían en que lo vas a devolver; o contar con la ayuda de otros (solidaridad). Pero lo más importante es:
+3. Concluí: "Cada uno enfrenta las consecuencias económicas de los imprevistos de una manera distinta, según sean buenos o malos. Ante los buenos, se puede decidir ahorrar, gastar en necesidades que no se podían cubrir o invertir en una pequeña actividad que dé ingresos. Ante los malos, se puede usar los ahorros (si los hay); pedir un préstamo, si la gente o las entidades confían en que lo vas a devolver; o contar con la ayuda de otros (solidaridad). Pero lo más importante es:
    a. Reconocer algunos imprevistos previsibles que tienen más chances de afectarte, preguntándote: "¿Qué me podría pasar que quizás no vea venir?".
    b. ¡Ahorrar! Preguntate: "¿Tengo ahorros para emergencias, o una cuenta de ahorro donde poner cualquier ingreso extra?".
    c. Armar un presupuesto que te deje anticipar tus gastos e ingresos futuros.
    d. Saber a qué personas o lugares podés acudir para un préstamo.
-   e. Tener buenas relaciones con la gente, para apoyarse y ayudarse mutuamente».
+   e. Tener buenas relaciones con la gente, para apoyarse y ayudarse mutuamente".
 
 **Práctica: tu prima está en el pueblo (15 minutos)**
 1. De a dos.
-2. Leé la historia: «Tu prima, que no ves hace años, te llama para contarte que está en el pueblo. No pensaba parar acá, pero el micro en el que viajaba se rompió y parece que va a quedar parado una noche, si no varios días. Tu prima no tiene plata ni dónde quedarse, y cuenta con vos. Estás contento porque la vas a ver: tienen un montón de cosas para charlar y querés mostrarle el pueblo. Pero te das cuenta de que vas a tener que ayudarla los próximos dos días».
+2. Leé la historia: "Tu prima, que no ves hace años, te llama para contarte que está en el pueblo. No pensaba parar acá, pero el micro en el que viajaba se rompió y parece que va a quedar parado una noche, si no varios días. Tu prima no tiene plata ni dónde quedarse, y cuenta con vos. Estás contento porque la vas a ver: tienen un montón de cosas para charlar y querés mostrarle el pueblo. Pero te das cuenta de que vas a tener que ayudarla los próximos dos días".
    - *Nota:* si este ejemplo no tiene sentido en tu lugar, adaptalo a un imprevisto común para los jóvenes de ahí.
 3. De a dos discuten: a. ¿Cómo te podría afectar en lo económico? Explicá. b. ¿Qué tenés que hacer de acá en adelante para estar preparado ante algo así?
 4. Algunas parejas comparten.
@@ -202,7 +202,7 @@ Los participantes piensan en imprevistos que pueden afectar su situación econó
 
 ## Cierre
 - La práctica y la aplicación muestran si se alcanzaron los objetivos.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

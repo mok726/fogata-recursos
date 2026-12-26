@@ -3,12 +3,12 @@ title: "Construí una Teoría"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/construi-una-teoria/"
-description: "Después de escuchar en voz baja un «secreto» que resulta ser una teoría conspirativa, el grupo conoce sus cuatro ingredientes. En equipos sacan un papelito de cada uno de cuatro recipientes y en 10 minutos arman la teoría más convincente posible, para después desarmarla y ver por qué engancha y qué daño hace."
+description: "Después de escuchar en voz baja un \"secreto\" que resulta ser una teoría conspirativa, el grupo conoce sus cuatro ingredientes. En equipos sacan un papelito de cada uno de cuatro recipientes y en 10 minutos arman la teoría más convincente posible, para después desarmarla y ver por qué engancha y qué daño hace."
 summary: "Aprender a reconocer las teorías conspirativas armando una a propósito."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Construye una teoría» (p. 124-125)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Construye una teoría\" (p. 124-125)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -140,11 +140,11 @@ Cuando pasan cosas grandes, el mundo puede parecer incierto o caótico, y nuestr
 1. **El secreto.** Decile al grupo que tenés algo importante que contarles y que no mucha gente sabe. Con voz baja y tono misterioso, contales la teoría de ejemplo.
 2. Preguntales qué opinan. Después contales que no es cierto: es una teoría conspirativa. ¿Qué saben de ellas? ¿Por qué creen que aparecen?
 3. **Los cuatro ingredientes.** Explicá que las teorías conspirativas suelen tener cuatro partes:
-   1. **Un grupo** (muchas veces uno distinto al «nuestro» por religión, origen, cultura, orientación sexual…). *Ejemplo: todos los gobiernos del mundo…*
+   1. **Un grupo** (muchas veces uno distinto al "nuestro" por religión, origen, cultura, orientación sexual…). *Ejemplo: todos los gobiernos del mundo…*
    2. **que actúa en secreto…** *…se pusieron de acuerdo en secreto con las grandes empresas de tecnología para poner chips en los barbijos…*
-   3. **para cambiar «nuestras» instituciones, tomar el poder u ocultar la verdad…** *…que mandan mensajes subliminales para que obedezcamos…*
-   4. **a costa de «nuestro» grupo, de otro grupo o del bien común.** *…a cualquiera que piense distinto en política.*
-4. **A armar.** En equipos chicos, cada uno saca un papelito de cada recipiente: 1) un grupo, 2) una figura pública o entidad con la que se reúne en secreto, 3) lo que intentan hacer y 4) a costa de quién. Con esas cuatro piezas y 10 minutos de preparación, gana el equipo que presente la teoría más convincente. Pueden sumar «pruebas»: algo que hayan escuchado o, si hay internet, que encuentren.
+   3. **para cambiar "nuestras" instituciones, tomar el poder u ocultar la verdad…** *…que mandan mensajes subliminales para que obedezcamos…*
+   4. **a costa de "nuestro" grupo, de otro grupo o del bien común.** *…a cualquiera que piense distinto en política.*
+4. **A armar.** En equipos chicos, cada uno saca un papelito de cada recipiente: 1) un grupo, 2) una figura pública o entidad con la que se reúne en secreto, 3) lo que intentan hacer y 4) a costa de quién. Con esas cuatro piezas y 10 minutos de preparación, gana el equipo que presente la teoría más convincente. Pueden sumar "pruebas": algo que hayan escuchado o, si hay internet, que encuentren.
 5. Presentan las teorías. ¿Cuál fue la más convincente? ¿Qué tenía de fuerte y qué de débil?
 
 **Teorías de ejemplo (todas falsas):**
@@ -162,15 +162,15 @@ Cuando pasan cosas grandes, el mundo puede parecer incierto o caótico, y nuestr
 
 ## Cierre
 - ¿Qué riesgos tiene difundir teorías conspirativas? Pueden generar impotencia, desilusión, desconfianza, sospecha y miedo, y desestabilizar a toda una sociedad. Incluso entre quienes no se las creen, dañan la confianza en el Estado, las instituciones, las organizaciones y en grupos enteros de personas.
-- ¿Qué ingrediente fue el más fácil de «vender»? ¿Cuál sería la primera pregunta para desarmar una teoría así? (¿Quién lo dice? ¿Qué pruebas hay? ¿A quién culpa?)
+- ¿Qué ingrediente fue el más fácil de "vender"? ¿Cuál sería la primera pregunta para desarmar una teoría así? (¿Quién lo dice? ¿Qué pruebas hay? ¿A quién culpa?)
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Construye una teoría», traducida al rioplatense y adaptada.
-- El original está adaptado de un material escolar británico (Tower Hamlets, «Conspiracy Theories Lesson»).
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Construye una teoría", traducida al rioplatense y adaptada.
+- El original está adaptado de un material escolar británico (Tower Hamlets, "Conspiracy Theories Lesson").
 - El original nombra a personas reales (una cantante famosa, la ex primera ministra de Nueva Zelanda, un multimillonario de la tecnología, grandes empresas). Acá se dejan genéricas: si usás nombres reales, aclará siempre que la teoría es inventada y evitá a cualquiera que pueda ser blanco de agresiones en tu comunidad.
-- El primer ingrediente suele ser «un grupo distinto al nuestro»: no uses religiones, etnias ni orientaciones sexuales en los papelitos, aunque el mecanismo se explique. Así se muestra cómo las teorías conspirativas alimentan la discriminación sin reproducirla.
+- El primer ingrediente suele ser "un grupo distinto al nuestro": no uses religiones, etnias ni orientaciones sexuales en los papelitos, aunque el mecanismo se explique. Así se muestra cómo las teorías conspirativas alimentan la discriminación sin reproducirla.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Construye una teoría».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Construye una teoría".

@@ -4,12 +4,12 @@ duration: "20 minutos"
 duration_detail: "20 minutos para el plan; llevarlo a cabo, el tiempo que el grupo decida."
 layout: "layouts/activity.njk"
 permalink: "/activities/es-hora-de-actuar-plan-de-accion/"
-description: "El grupo junta el árbol de problemas, el mapa del poder, la meta y los objetivos en un plan de acción con forma de pantalla de computadora («404: ¡problema detectado!», «Reinicio del sistema», «¡Enviar!»): problema, evidencia, meta, público, mensajes, tres acciones con quién y cuándo. Después, ¡a llevarlo a cabo!"
+description: "El grupo junta el árbol de problemas, el mapa del poder, la meta y los objetivos en un plan de acción con forma de pantalla de computadora (\"404: ¡problema detectado!\", \"Reinicio del sistema\", \"¡Enviar!\"): problema, evidencia, meta, público, mensajes, tres acciones con quién y cuándo. Después, ¡a llevarlo a cabo!"
 summary: "Armar el plan de acción del proyecto de incidencia y ponerlo en marcha."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación» (p. 74-77)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación\" (p. 74-77)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -160,13 +160,13 @@ Detallen qué formas de incidencia van a usar. Hagan una **evaluación de riesgo
 Presenten el proyecto en 3 a 5 minutos a los educadores y al resto del grupo, con confianza. Y entrevisten a alguien de la comunidad con experiencia en incidencia: preparen preguntas sobre desafíos, logros y consejos, y piensen cómo cambia su plan.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
-- El original separa «Es hora de actuar» (planificar) y «Aventuras en la propugnación» (llevar a cabo el proyecto); acá van juntas porque la segunda solo indica poner en marcha el plan.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
+- El original separa "Es hora de actuar" (planificar) y "Aventuras en la propugnación" (llevar a cabo el proyecto); acá van juntas porque la segunda solo indica poner en marcha el plan.
 - Si el proyecto incluye salir a la calle, contactar autoridades o publicar, seguí las normas de tu organización y pedí las autorizaciones que correspondan.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "11. Es hora de actuar (planificar) y 12. Aventuras en la propugnación".

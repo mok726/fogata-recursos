@@ -184,7 +184,7 @@ Creá niebla en una jarra usando agua caliente y cubos de hielo para entender la
 ## Cierre
 - ¿Qué sucede cuando el aire frío se encuentra con el aire cálido?
 - ¿Cómo se relaciona este experimento con el ciclo del agua?
-- ¿Qué compromiso adquieres para cuidar el agua?
+- ¿Qué compromiso asumís para cuidar el agua?
 
 ---
 ## Texto original completo de la actividad

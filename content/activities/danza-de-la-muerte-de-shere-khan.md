@@ -154,21 +154,21 @@ Una danza de la Manada en tres partes que celebra el final de Shere Khan, el tig
 **La historia (para contar antes):** Shere Khan dormía en un barranco seco del río Waingunga, pesado después de haber comido mucho. Mowgli, con ayuda de Akela y del Hermano Gris, separó una manada de búfalos en dos y los hizo entrar al barranco por los dos extremos. Shere Khan, que después de semejante comida no pudo trepar por las paredes, quedó aplastado bajo los búfalos asustados. Después Mowgli le sacó el cuero (antes tuvo que pedirle al Hermano Gris que sujetara en el suelo al viejo cazador Buldeo hasta que prometiera irse) y lo llevó a la Roca del Consejo.
 
 **Primera parte: la canción.**
-1. La Manada forma una ronda y camina hacia la izquierda cantando, con la música de *Frère Jacques* («Martinillo»): «Mowgli caza, Mowgli caza, mató a Shere Khan, mató a Shere Khan, cuereó al come-vacas, cuereó al come-vacas, ¡Ra-ra-ra! ¡Ra-ra-ra!». Los dos últimos versos se gritan.
+1. La Manada forma una ronda y camina hacia la izquierda cantando, con la música de *Frère Jacques* ("Martinillo"): "Mowgli caza, Mowgli caza, mató a Shere Khan, mató a Shere Khan, cuereó al come-vacas, cuereó al come-vacas, ¡Ra-ra-ra! ¡Ra-ra-ra!". Los dos últimos versos se gritan.
 2. Se da un paso por cada verso, con un gesto para cada uno: verso 1, se arranca con el pie derecho y se pone la mano derecha haciendo visera sobre los ojos, como un scout que mira a lo lejos; verso 2, lo mismo con la mano izquierda; versos 3 y 4, un movimiento enérgico hacia adelante con la mano derecha, como si se atacara al tigre; versos 5 y 6, las dos manos frente a la cara, como separando el cuero; versos 7 y 8, se gira bailando hacia la derecha con los brazos en alto.
 3. Enseguida todos dan media vuelta y repiten la canción caminando para el otro lado.
 
 **Segunda parte: las burlas.**
 1. Los lobatos se ponen en cuatro patas mirando al centro de la ronda. El guía de la danza se queda afuera.
-2. El guía le grita cuatro burlas al tigre muerto, una por vez: «¡Lungri (el Rengo)!», «¡Come-ranas!», «¡Bestia chamuscada de la Selva!» y «¡Cazador de cachorritos de hombre desnudos!».
+2. El guía le grita cuatro burlas al tigre muerto, una por vez: "¡Lungri (el Rengo)!", "¡Come-ranas!", "¡Bestia chamuscada de la Selva!" y "¡Cazador de cachorritos de hombre desnudos!".
 3. Después de cada burla, la Manada responde con un gruñido y avanza gateando un poco hacia el centro. Entre gruñido y gruñido nadie se mueve ni hace ruido.
 4. Las burlas y los gruñidos empiezan bajito y van subiendo de volumen y de enojo. Con el cuarto gruñido, la Manada tiene que haber llegado al Círculo de la Roca, la ronda chica alrededor de la Roca del Consejo.
 
 **Tercera parte: el final.**
 1. Todos se arrodillan sentados sobre los talones, con las manos colgando a los costados. El guía ya está en el centro, junto a la Roca del Consejo, en la misma posición.
-2. El guía levanta los dos brazos sobre la cabeza y dice despacio y con mucho drama: «¡Shere Khan está MUERTO!».
-3. Todos levantan los brazos igual y, siguiendo su ritmo, se inclinan tres veces hacia adelante hasta tocar el suelo con la cabeza y las manos, diciendo: «¡Muerto, muerto, muerto!».
-4. Después todos saltan y gritan «¡Hurra!» tres veces, con entusiasmo, y se dejan caer al suelo de golpe.
+2. El guía levanta los dos brazos sobre la cabeza y dice despacio y con mucho drama: "¡Shere Khan está MUERTO!".
+3. Todos levantan los brazos igual y, siguiendo su ritmo, se inclinan tres veces hacia adelante hasta tocar el suelo con la cabeza y las manos, diciendo: "¡Muerto, muerto, muerto!".
+4. Después todos saltan y gritan "¡Hurra!" tres veces, con entusiasmo, y se dejan caer al suelo de golpe.
 5. Se quedan en silencio total unos cinco segundos, hasta que el guía da la señal de levantarse. Ahí termina la danza.
 
 **Consejo del original:** para mostrarles a los padres y amigos, queda muy bien hacer la Danza de Tabaqui y, enseguida después, esta.

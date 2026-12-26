@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -148,7 +148,7 @@ Dos cosas básicas para trabajar con cuerdas: cómo se llaman sus partes, para e
 ## Desarrollo
 **Las tres partes de una cuerda:**
 1. **El chicote:** la punta de la cuerda, la parte que se mueve y con la que se va haciendo el nudo.
-2. **El seno:** la curva o «U» que se forma al doblar la cuerda sobre sí misma y sostenerla así.
+2. **El seno:** la curva o "U" que se forma al doblar la cuerda sobre sí misma y sostenerla así.
 3. **El firme:** la parte larga de la cuerda, la que queda quieta y no se usa para hacer el nudo.
 
 **Cómo rematar la punta de una cuerda scout:**

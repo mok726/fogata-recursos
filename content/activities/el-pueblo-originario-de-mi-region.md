@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -176,12 +176,12 @@ Antes de las ciudades, en casi todo el territorio argentino vivían pueblos orig
 ### Discusión grupal
 - ¿Qué les sorprendió? ¿Qué no sabían?
 - ¿Qué palabras de esos pueblos usamos todos los días sin saberlo?
-- ¿Por qué es importante decir «viven» y no solo «vivían»?
+- ¿Por qué es importante decir "viven" y no solo "vivían"?
 
 ### Seguimiento
 - Si es posible, invitar a alguien de una comunidad de la zona o visitar un museo regional.
 - Buscar en el Material de apoyo leyendas de ese pueblo.
 
 ## Notas para el educador
-- **Respeto:** evitá los estereotipos (plumas, «indios», pueblos «extinguidos»). Si se invita a alguien de una comunidad, que sea quien cuente su historia en sus propios términos.
+- **Respeto:** evitá los estereotipos (plumas, "indios", pueblos "extinguidos"). Si se invita a alguien de una comunidad, que sea quien cuente su historia en sus propios términos.
 - **Fuentes:** priorizá museos, universidades y organismos oficiales. Algunos textos viejos usan un lenguaje que hoy se considera ofensivo: es una buena oportunidad para hablarlo.

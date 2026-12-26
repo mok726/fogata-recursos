@@ -3,12 +3,12 @@ title: "Cruzar el Río hasta Kusafiri"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/cruzar-el-rio-hasta-kusafiri/"
-description: "Cada grupo tiene que cruzar un «río» pisando hojas de diario, pero a cada uno le toca al azar entre una y nueve «piedras». Para ver que con los mismos tiempos y reglas no todos llegan igual, y qué es la equidad."
+description: "Cada grupo tiene que cruzar un \"río\" pisando hojas de diario, pero a cada uno le toca al azar entre una y nueve \"piedras\". Para ver que con los mismos tiempos y reglas no todos llegan igual, y qué es la equidad."
 summary: "Cruzar un río con distinta cantidad de piedras para entender la equidad."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Cross the river to Kusafiri»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Cross the river to Kusafiri\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Cross the river to Kusafiri"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -126,15 +126,15 @@ rama_rovers:
 # Cruzar el Río hasta Kusafiri
 
 ## Resumen
-Kusafiri quiere decir «viajar» en suajili: es el Centro Mundial de la AMGS que no tiene sede fija y se arma en distintos países de África. Cada grupo tiene que cruzar un «río» para llegar a Kusafiri pisando «piedras» de papel, pero a cada uno le toca una cantidad distinta. Sirve para entender qué es la equidad.
+Kusafiri quiere decir "viajar" en suajili: es el Centro Mundial de la AMGS que no tiene sede fija y se arma en distintos países de África. Cada grupo tiene que cruzar un "río" para llegar a Kusafiri pisando "piedras" de papel, pero a cada uno le toca una cantidad distinta. Sirve para entender qué es la equidad.
 
 ## Objetivos
 - Entender qué es la equidad.
 - Reconocerla, buscar formas de lograrla en el juego y pensar cómo hacerlo en la vida diaria.
 
 ## Preparación
-1. Marquen un «río» con dos líneas paralelas en el piso, separadas por una distancia fija.
-2. Preparen las «piedras» con las hojas de papel. Cada grupo va a recibir al azar entre 1 y 9 piedras (9 es el máximo porque es la cantidad de países donde estuvo Kusafiri).
+1. Marquen un "río" con dos líneas paralelas en el piso, separadas por una distancia fija.
+2. Preparen las "piedras" con las hojas de papel. Cada grupo va a recibir al azar entre 1 y 9 piedras (9 es el máximo porque es la cantidad de países donde estuvo Kusafiri).
 
 ## Desarrollo
 1. Cada grupo recibe al azar una cantidad distinta de piedras, entre 1 y 9.
@@ -149,18 +149,18 @@ Kusafiri quiere decir «viajar» en suajili: es el Centro Mundial de la AMGS que
 - ¿Cómo refleja este juego la vida de todos los días?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - Dato del original: Kusafiri estuvo en Ghana, Sudáfrica, Ruanda, Kenia, Nigeria, Benín, Madagascar, Uganda y Tanzania. Podés preguntar al grupo si sabe ubicarlos en el mapa.
 - Si nadie lo propone, no lo digas: a veces un grupo con muchas piedras le presta a otro. Es una gran puerta para la charla.
 - **Centros Mundiales de la AMGS:** son cinco lugares de encuentro para Guías y Guías Scouts de todo el mundo: Pax Lodge (Londres, Reino Unido), Sangam (Pune, India), Nuestra Cabaña (Cuernavaca, México), Nuestro Chalet (Adelboden, Suiza) y Kusafiri, que no tiene sede fija y va cambiando de país en la región África. Varias actividades de este paquete llevan el nombre de uno de ellos.
 
 ## Texto original completo de la actividad
 
-Actividad «Cross the river to Kusafiri» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Cross the river to Kusafiri" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
 Kusafiri means ‘TO JOURNEY’ in Swahili. Can you name the 9 countries that Kusafiri has been to? (Ghana, South Africa, Rwanda, Kenya, Nigeria, Benin, Madagascar, Uganda, Tanzania) Find out more here: http sgs.org/en/our-world/world-centres/kusafiri/ • Develop an understanding of equity. • Recognise equity, find ways to achieve it through the activities, and reflect on how you can do so in your daily life. Up to 9 pieces of paper per group (ideally newspaper) Something to make 2 ‘river banks’ e.g. a rope, sticks, marking a line in the ground. 1. Make a ‘river’ by making 2 parallel lines on the ground a set distance apart. 2. Prepare “stepping stones” with the pieces of paper. Each group will randomly get between 1-9 stepping stones. x 20 minutes oo°0 Small groups WHAT HAPPENS Each group is given a random number of stepping stones (between 1- 9 stepping stones per group). 9 is the maximum number as this represents the number of Kusafiri locations. All groups are given the same time limit to cross the river. Using the stepping stones, participants need to try and cross the river to reach Kusafiri. If participants fall off the stepping stones and into the river they go back to the beginning and start again. The group can move all together or 1 by 1. It is on the group to decide the most effective way to achieve their goal and reach to Kusafiri. Debrief the activity: Lead the discussion using the following questions: Did the number of stepping stones make it easier or harder to cross the river? How could all groups cross the river more equally? Would all the groups cross at the same time even if they had the same number of stepping stones? How do you think this game reflects everyday life?
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Cross the river to Kusafiri». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Cross the river to Kusafiri". London: WAGGGS.

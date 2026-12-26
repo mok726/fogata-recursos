@@ -3,12 +3,12 @@ title: "¿Qué Ofrecen los Emprendedores? La Estrella de Mar"
 duration: "1 hora 30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/que-ofrecen-los-emprendedores-la-estrella-de-mar/"
-description: "En equipos, el grupo lee historias de jóvenes emprendedores y analiza qué ofrecen y si funcionarían en su comunidad; después debate preguntas sobre emprender en la «estrella de mar»: cuatro sillas en el centro donde solo habla quien está sentado y el equipo releva tocándole el hombro."
+description: "En equipos, el grupo lee historias de jóvenes emprendedores y analiza qué ofrecen y si funcionarían en su comunidad; después debate preguntas sobre emprender en la \"estrella de mar\": cuatro sillas en el centro donde solo habla quien está sentado y el equipo releva tocándole el hombro."
 summary: "Conocer qué bienes y servicios ofrecen los emprendedores y debatir sobre emprender."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session EP2: What do entrepreneurs provide?»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session EP2: What do entrepreneurs provide?\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -68,7 +68,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -123,7 +123,7 @@ rama_rovers:
 # ¿Qué Ofrecen los Emprendedores? La Estrella de Mar
 
 ## Resumen
-Un emprendedor puede ofrecer bienes, pero también servicios, y los dos generan ingresos. Además, asociarse con otros que saben cosas distintas multiplica lo que uno puede hacer (es la especialización del trabajo). En esta sesión el grupo conoce historias de jóvenes emprendedores y después debate en la «estrella de mar».
+Un emprendedor puede ofrecer bienes, pero también servicios, y los dos generan ingresos. Además, asociarse con otros que saben cosas distintas multiplica lo que uno puede hacer (es la especialización del trabajo). En esta sesión el grupo conoce historias de jóvenes emprendedores y después debate en la "estrella de mar".
 
 ## Objetivos
 - Explorar la variedad de servicios y productos que un emprendedor puede ofrecer a su comunidad y más allá.
@@ -150,7 +150,7 @@ Un emprendedor puede ofrecer bienes, pero también servicios, y los dos generan 
 - Si tuvieran que asociarse para emprender, ¿qué habilidad aportaría cada uno?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - Ejemplos de jóvenes emprendedores del original (listas de Forbes, 2012 y 2013):
   - **Jonathan Liebmann** (Sudáfrica, 28 años) transformó un barrio abandonado de fábricas de Johannesburgo, Maboneng, en un distrito cultural con galerías, negocios, oficinas y talleres de artistas.
   - **Seth Bannon y Ben Lamothe** (28) fundaron Amicus, una herramienta en línea que convierte a los voluntarios de las organizaciones sin fines de lucro en recaudadores, usando sus contactos para llegar a nuevos donantes.
@@ -163,4 +163,4 @@ Un emprendedor puede ofrecer bienes, pero también servicios, y los dos generan 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session EP2: What do entrepreneurs provide?». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session EP2: What do entrepreneurs provide?". Traducción y adaptación: Fogata de Recursos.

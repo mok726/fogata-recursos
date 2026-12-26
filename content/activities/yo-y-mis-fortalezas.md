@@ -12,7 +12,7 @@ summary: "Sesión del Cuerpo de Paz para empezar a construir la resiliencia: con
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 1: Me and My Assets»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 1: Me and My Assets\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,8 +35,8 @@ materials:
   - "Lapiceras o lápices"
   - "Afiches o papel grueso grande"
   - "Fibras, lápices de colores, crayones o témperas, pegamento o cinta, recortes de revistas"
-  - "Hoja «Ser resiliente» (una por protagonista)"
-  - "Papelógrafos: «Éxitos» y «Factores que ayudaron»"
+  - "Hoja \"Ser resiliente\" (una por protagonista)"
+  - "Papelógrafos: \"Éxitos\" y \"Factores que ayudaron\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -153,40 +153,40 @@ Reconocer y valorar las propias fortalezas es parte de una identidad positiva. L
 
 ## Preparación
 1. Juntá los materiales de la lista.
-2. Fotocopiá la hoja «Ser resiliente» (abajo), una por protagonista.
-3. Prepará dos papelógrafos: uno titulado «Éxitos» y otro «Factores que ayudaron».
+2. Fotocopiá la hoja "Ser resiliente" (abajo), una por protagonista.
+3. Prepará dos papelógrafos: uno titulado "Éxitos" y otro "Factores que ayudaron".
 4. Pensá cómo te vas a presentar en la motivación (la historia de tu nombre).
 
 ## Desarrollo
 ### 1. Motivación: Me llamo… (15 minutos)
 Los protagonistas se presentan contando algo único de ellos: muchas de nuestras características se ven en una sola palabra, nuestro nombre.
-1. Da la bienvenida al curso. Por ejemplo: «Estoy muy contento de empezar este curso con ustedes, porque es una gran oportunidad para aprender habilidades y fortalecer amistades que les van a servir por años. Esta primera sesión empieza mirándolos a ustedes: quiénes son, qué fortalezas tienen y con qué recursos cuentan para convertirse en adultos exitosos y en referentes de su comunidad».
+1. Da la bienvenida al curso. Por ejemplo: "Estoy muy contento de empezar este curso con ustedes, porque es una gran oportunidad para aprender habilidades y fortalecer amistades que les van a servir por años. Esta primera sesión empieza mirándolos a ustedes: quiénes son, qué fortalezas tienen y con qué recursos cuentan para convertirse en adultos exitosos y en referentes de su comunidad".
 2. Formen una ronda. Pedí que cada uno diga su nombre y cuente brevemente la historia detrás: qué significa, cómo lo eligieron sus padres, en honor a quién se lo pusieron. Puede hablar de su nombre completo, de una parte o de un apodo. No tiene que ser gracioso ni ingenioso: cada uno conoce su nombre mejor que nadie.
 3. Empezá vos, en 30 segundos o menos, para mostrar que hay que ser breve, y tirale la pelota a otro. Asegurate de que todos tengan su turno.
-4. Cerrá preguntando: «¿Qué cosas nuevas aprendieron de los demás? Cada uno tiene características, habilidades y fortalezas únicas. Vamos a seguir conociéndonos durante esta sesión».
+4. Cerrá preguntando: "¿Qué cosas nuevas aprendieron de los demás? Cada uno tiene características, habilidades y fortalezas únicas. Vamos a seguir conociéndonos durante esta sesión".
 
 ### 2. Información: Fue un gran éxito (30 minutos)
 Cada protagonista recuerda un logro personal e identifica qué fortalezas muestra.
-1. Invitá a pensar en algo que hayan logrado: «Piensen en alguna vez que hicieron algo de lo que están orgullosos. Quizás sacaron una buena nota en un trabajo de la escuela, ayudaron a un vecino o a un amigo, hicieron algo con un hermano menor o asumieron una responsabilidad en el barrio o en su comunidad de fe».
+1. Invitá a pensar en algo que hayan logrado: "Piensen en alguna vez que hicieron algo de lo que están orgullosos. Quizás sacaron una buena nota en un trabajo de la escuela, ayudaron a un vecino o a un amigo, hicieron algo con un hermano menor o asumieron una responsabilidad en el barrio o en su comunidad de fe".
    - Si sirve, pueden escribirlo. Aclará que puede ser tan privado como quieran y que nadie va a leer sus papeles, pero que los animás a compartirlo.
-2. Anotá en el papelógrafo «Éxitos» los ejemplos que quieran compartir, sin pedir mucho detalle.
-   - Si les cuesta, pedí que levanten la mano por temas: «¿Quiénes pensaron en un logro en la escuela? ¿Y en casa? ¿Con un amigo o un vecino? ¿En su comunidad de fe? ¿Dónde más?».
-3. Pregunten qué los ayudó: «¿Qué o quién los ayudó a tener éxito? ¿Superaron algún desafío? ¿Cómo? ¿Qué habilidades usaron? ¿Quién los ayudó y qué hizo?». Anotá las respuestas en «Factores que ayudaron».
-4. Repartí la hoja «Ser resiliente»: «Todos tenemos fortalezas que nos permiten lograr lo que queremos y necesitamos hacer, y que nos sostienen en los momentos difíciles. Vamos a recorrer juntos esta lista y, mientras tanto, rodeen con un círculo las fortalezas que los ayudaron en el éxito que recordaron».
+2. Anotá en el papelógrafo "Éxitos" los ejemplos que quieran compartir, sin pedir mucho detalle.
+   - Si les cuesta, pedí que levanten la mano por temas: "¿Quiénes pensaron en un logro en la escuela? ¿Y en casa? ¿Con un amigo o un vecino? ¿En su comunidad de fe? ¿Dónde más?".
+3. Pregunten qué los ayudó: "¿Qué o quién los ayudó a tener éxito? ¿Superaron algún desafío? ¿Cómo? ¿Qué habilidades usaron? ¿Quién los ayudó y qué hizo?". Anotá las respuestas en "Factores que ayudaron".
+4. Repartí la hoja "Ser resiliente": "Todos tenemos fortalezas que nos permiten lograr lo que queremos y necesitamos hacer, y que nos sostienen en los momentos difíciles. Vamos a recorrer juntos esta lista y, mientras tanto, rodeen con un círculo las fortalezas que los ayudaron en el éxito que recordaron".
    - Elegí cómo leerla: que cada uno la lea solo (y marque lo que no entienda), que algunos voluntarios lean partes en voz alta o leerla vos.
-5. Cerrá verificando que se entendió: «Como todas las preguntas son buenas preguntas, avísenme si algo de la lista no se entiende». Si hay dudas, devolvé la pregunta al grupo («¿Quién puede ayudar a responder esto?»): así ves cuánto entendieron.
+5. Cerrá verificando que se entendió: "Como todas las preguntas son buenas preguntas, avísenme si algo de la lista no se entiende". Si hay dudas, devolvé la pregunta al grupo ("¿Quién puede ayudar a responder esto?"): así ves cuánto entendieron.
 
 ### 3. Práctica: Sí, tengo fortalezas (30 minutos)
-1. Con la hoja, cada uno marca sus fortalezas: «Nadie tiene todas. Pongan una X al lado de las que tienen; si sienten que alguna es muy fuerte, pongan XX».
+1. Con la hoja, cada uno marca sus fortalezas: "Nadie tiene todas. Pongan una X al lado de las que tienen; si sienten que alguna es muy fuerte, pongan XX".
 2. En parejas (si son impares, un trío), cuentan rápido dos o tres fortalezas que tienen. A los dos minutos, verificá que hablaron los dos; si no, dales un minuto más. Después, algunos voluntarios comparten con el grupo grande.
 3. Con la misma hoja, marcan con una carita feliz ☺ al menos dos fortalezas que quieren desarrollar o hacer más fuertes.
 4. Vuelven a la pareja y cuentan dos o tres fortalezas que quieren desarrollar y por qué. Algunos voluntarios las comparten con todos.
-   - Alternativa: cada uno escribe dos fortalezas que tiene en un papelito autoadhesivo y dos que quiere desarrollar en otro, y los pegan en dos papelógrafos («Fortalezas que tengo» y «Fortalezas para desarrollar»). Mientras conversan en parejas, agrupá los papelitos y comentá con todos las coincidencias y diferencias.
-5. Cerrá diciendo: «Entre todos tenemos muchísimas fortalezas; algunas en común y otras distintas. Cuando planeen desarrollar las suyas, acuérdense de que sus amigos de acá pueden ser "factores que ayudan" a mejorar y a fortalecer su resiliencia, su capacidad de atravesar situaciones difíciles».
+   - Alternativa: cada uno escribe dos fortalezas que tiene en un papelito autoadhesivo y dos que quiere desarrollar en otro, y los pegan en dos papelógrafos ("Fortalezas que tengo" y "Fortalezas para desarrollar"). Mientras conversan en parejas, agrupá los papelitos y comentá con todos las coincidencias y diferencias.
+5. Cerrá diciendo: "Entre todos tenemos muchísimas fortalezas; algunas en común y otras distintas. Cuando planeen desarrollar las suyas, acuérdense de que sus amigos de acá pueden ser 'factores que ayudan' a mejorar y a fortalecer su resiliencia, su capacidad de atravesar situaciones difíciles".
 
 ### 4. Aplicación: ¡Vos también tenés fortalezas! (15 minutos)
 Cada uno recibe de un compañero ideas sobre otras fortalezas que quizás tiene.
-1. Formen parejas nuevas: «Podemos aprender mucho de nosotros viéndonos desde los ojos de otro. Cuéntenle a su compañero el éxito que recordaron y las fortalezas que los ayudaron. Cuando terminen, el compañero comenta qué hicieron bien y sugiere otras fortalezas que usaron. Después cambian».
+1. Formen parejas nuevas: "Podemos aprender mucho de nosotros viéndonos desde los ojos de otro. Cuéntenle a su compañero el éxito que recordaron y las fortalezas que los ayudaron. Cuando terminen, el compañero comenta qué hicieron bien y sugiere otras fortalezas que usaron. Después cambian".
 2. Dales unos 5 minutos y da una señal para que cambien de rol.
 3. Cerrá pidiendo que actualicen la hoja: más X (o XX) donde ahora se dan cuenta de que tienen esa fortaleza, y caritas felices en las que quieren desarrollar.
 
@@ -198,8 +198,8 @@ Cada uno recibe de un compañero ideas sobre otras fortalezas que quizás tiene.
    - ¿Qué te ayudaría a fortalecer las que querés desarrollar?
    - ¿Quién te puede ayudar a desarrollar alguna?
    - ¿Cómo te pueden ayudar estas fortalezas a tener éxito en la escuela, en el trabajo o en casa?
-2. Pedí que identifiquen al menos dos adultos, fuera del grupo, a quienes puedan pedirles ideas para fortalecerlas, y que anoten su nombre o su rol (docente, guía espiritual…) al lado de la fortaleza en la que más los pueden ayudar: «Hablar con un adulto sobre esto no solo les va a dar buenas ideas: además fortalece la primera de la lista, "Conozco adultos que me pueden ayudar"».
-3. Cerrá con la imagen que acompaña el curso: «Durante estas sesiones vamos a comparar cómo construimos nuestra vida con cómo se construye una casa. Igual que para una casa, para construir quiénes vamos a ser necesitamos materiales: las fortalezas son los ladrillos con los que armamos el piso, las paredes y el techo de nuestro carácter, nuestra "casa" para el futuro».
+2. Pedí que identifiquen al menos dos adultos, fuera del grupo, a quienes puedan pedirles ideas para fortalecerlas, y que anoten su nombre o su rol (docente, guía espiritual…) al lado de la fortaleza en la que más los pueden ayudar: "Hablar con un adulto sobre esto no solo les va a dar buenas ideas: además fortalece la primera de la lista, 'Conozco adultos que me pueden ayudar'".
+3. Cerrá con la imagen que acompaña el curso: "Durante estas sesiones vamos a comparar cómo construimos nuestra vida con cómo se construye una casa. Igual que para una casa, para construir quiénes vamos a ser necesitamos materiales: las fortalezas son los ladrillos con los que armamos el piso, las paredes y el techo de nuestro carácter, nuestra 'casa' para el futuro".
 
 ## Hoja: Ser resiliente
 Todos pasamos por momentos duros y situaciones difíciles, y la mayoría las supera. Somos como árboles fuertes que se doblan y se mecen con el viento en vez de quebrarse. La resiliencia es la capacidad de recuperarse después de que pasa algo malo y de seguir adelante con éxito. Tenés muchas fortalezas que te permiten ser resiliente, y ya usaste muchas para lograr cosas buenas. Marcá las tuyas con este código:
@@ -216,8 +216,8 @@ Todos pasamos por momentos duros y situaciones difíciles, y la mayoría las sup
 - **Me siento bien conmigo y con mi futuro.** Por ejemplo: confío en mí; estoy orgulloso de lo que hago; mi vida tiene sentido; tengo esperanza en mi futuro.
 
 ## Notas para el educador
-- La hoja «Ser resiliente» es una versión accesible para adolescentes de los «40 elementos fundamentales del desarrollo» de Search Institute. El manual original incluye esa lista completa como material para el facilitador; no se reproduce porque tiene derechos reservados de Search Institute (ver Referencias).
-- Las puestas en común de «Éxitos» y «Factores que ayudaron» sirven como evaluación parcial del primer objetivo; la actualización de la hoja, del segundo; y la ronda final, de ambos.
+- La hoja "Ser resiliente" es una versión accesible para adolescentes de los "40 elementos fundamentales del desarrollo" de Search Institute. El manual original incluye esa lista completa como material para el facilitador; no se reproduce porque tiene derechos reservados de Search Institute (ver Referencias).
+- Las puestas en común de "Éxitos" y "Factores que ayudaron" sirven como evaluación parcial del primer objetivo; la actualización de la hoja, del segundo; y la ronda final, de ambos.
 - Adaptá la imagen de la casa a las viviendas de los protagonistas (departamentos, barrios populares, casas rurales, viviendas compartidas). Tené en cuenta a quienes puedan estar en situación de calle o hayan tenido que dejar su casa: distinguí entre la casa, el edificio que nos protege, y el hogar, las personas y redes que nos hacen sentir seguros. También podés usar la imagen de una caja de herramientas, o ninguna imagen: simplemente decir que el curso los va a ayudar a crecer como jóvenes completos y adultos con buenas habilidades de liderazgo.
 - El manual del Cuerpo de Paz es un curso de 25 sesiones en cuatro unidades (desarrollo personal, relacionarse con los demás, metas y liderazgo). Cada ficha de esta colección es una sesión y se puede usar sola.
 

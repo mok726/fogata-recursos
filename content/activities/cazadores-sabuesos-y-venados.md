@@ -11,7 +11,7 @@ summary: "Los sabuesos ladran, los cazadores atrapan."
 author:
   - "Ágora Marianista"
 source:
-  - "«Juegos de noche» (Ágora Marianista, marianistas.org)"
+  - "\"Juegos de noche\" (Ágora Marianista, marianistas.org)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -67,7 +67,7 @@ references:
   - title: "Juegos de noche (documento descargable)"
     author: "Ágora Marianista"
     url: "https://www.marianistas.org/"
-  - title: "Juegos de Stalking, juego 15 «La Caza» (perros, cazadores y ciervos; versión parecida del mismo juego)"
+  - title: "Juegos de Stalking, juego 15 \"La Caza\" (perros, cazadores y ciervos; versión parecida del mismo juego)"
     author: "boyscouts.cl"
     url: "https://boyscouts.cl/download/juegos-de-stalking/"
 
@@ -81,7 +81,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ágora Marianista"
-    role: "autor del texto original («Juegos de noche»)"
+    role: "autor del texto original (\"Juegos de noche\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -153,7 +153,7 @@ Los venados se esconden; los sabuesos los buscan y, cuando los encuentran, avisa
 
 ## Seguridad
 - Todos recorren el terreno de día antes de jugar, para conocer sus límites, sus características y sus riesgos (pozos, barrancos, alambrados, espinas, agua).
-- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): «falta poco para empezar», «empezó el juego», «terminó: nos juntamos en…», «pausa: paramos y nos juntamos en…» y «falta poco para terminar».
+- Acuerden antes de empezar las señales del juego (por ejemplo, con silbato): "falta poco para empezar", "empezó el juego", "terminó: nos juntamos en…", "pausa: paramos y nos juntamos en…" y "falta poco para terminar".
 - Avisen a las autoridades del lugar o del establecimiento que van a jugar de noche; hasta pueden darles una mano.
 - Cada jugador lleva linterna (apagada si el juego lo pide) y silbato, y nadie sale de los límites. Al final, se cuenta a todos antes de volver.
 
@@ -169,6 +169,6 @@ Los venados se esconden; los sabuesos los buscan y, cuando los encuentran, avisa
 Se divide la unidad en dos grupos de los cuales uno de ellos serán los venados y el otro se dividirá en cazadores y sabuesos. Los venados tendrán un tiempo para ir a esconderse mientras se les explica como cazar a los traviesos venados. La cacería consiste en que los sabuesos buscan a los vendos y una vez que los encuentran avisaran a los cazadores con ladridos (sin hablar) y perseguirán al venado hasta que llegue el cazador y lo atrape.
 
 ---
-**Fuente:** «Juegos de noche», documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego «Cazadores, sabuesos y venados».
+**Fuente:** "Juegos de noche", documento descargado de Ágora Marianista ([marianistas.org](https://www.marianistas.org/)), juego "Cazadores, sabuesos y venados".
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos, sin cambiar las reglas; los agregados (preparación, cierre, notas y seguridad) son de Fogata.

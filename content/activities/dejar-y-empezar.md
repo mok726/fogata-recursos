@@ -9,7 +9,7 @@ summary: "Una campaña para dejar un hábito que daña el ambiente y empezar uno
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2018 Activity Pack: «Impact» (2018): «Impact your Environmental Footprint»"
+  - "AMGS – World Thinking Day 2018 Activity Pack: \"Impact\" (2018): \"Impact your Environmental Footprint\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2018"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Impact your Environmental Footprint"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -150,21 +150,21 @@ Una de las mejores formas de proteger el planeta es usar menos recursos: se gene
 4. Sostengan la campaña una semana, un mes o más, y lleven un registro de lo logrado.
 
 ## Cierre
-- En las reuniones siguientes, compartan cómo les va con su campaña de «dejar y empezar». ¿Qué fue lo más difícil? ¿Qué cambio notaron?
+- En las reuniones siguientes, compartan cómo les va con su campaña de "dejar y empezar". ¿Qué fue lo más difícil? ¿Qué cambio notaron?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS («Impacto»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
-- El original propone pedir a la gente que «patrocine» la campaña con donaciones para el Fondo del Día Mundial del Pensamiento; acá se omitió.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2018 de la AMGS ("Impacto"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- El original propone pedir a la gente que "patrocine" la campaña con donaciones para el Fondo del Día Mundial del Pensamiento; acá se omitió.
 - Actividad relacionada del mismo paquete: [El Desafío Eco de Our Chalet](/activities/el-desafio-eco-de-our-chalet/).
-- **El paquete 2018:** cierra el trienio «Conectar, Crecer, Impactar» de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
+- **El paquete 2018:** cierra el trienio "Conectar, Crecer, Impactar" de la AMGS celebrando el impacto del Movimiento: el personal (lo que cambia en cada uno) y el más amplio (lo que cambia en la comunidad). Propone hacer las actividades al aire libre, en un espacio público e invitando a chicos del barrio, y armar entre todos un mosaico mundial del cambio. Se elige una actividad de cada parte del trébol mundial: la **Llama** (la chispa que inspira el cambio), las **Dos Estrellas** (las habilidades), la **Brújula** (el camino para el cambio) y las **Hojas del Trébol** (el mural final). En el original, después de cada actividad se invita a reflexionar sobre los cambios positivos que se viven y los que se quieren lograr.
 
 ## Texto original completo de la actividad
 
-Actividad «Impact your Environmental Footprint» del paquete *World Thinking Day 2018 Activity Pack: «Impact»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Impact your Environmental Footprint" del paquete *World Thinking Day 2018 Activity Pack: "Impact"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 1. IMPACT YOUR ENVIRONMENTAL FOOTPRINT Learning outcome: Explore daily activities that can save our environment. One of the best ways to protect the planet is to use fewer resources. This produces less waste and requires less energy, helping the environment and the planet in the process. World Thinking Day Fund Idea - Double the Impact: Ask people to sponsor you to stop doing something that has a negative impact on the environment and to start a good habit. You can do this for a week, month or longer. Keep a record of what you have achieved to show your sponsors, collect some donations and send them to the World Thinking Day Fund! Stop: • Using your phone, TV or computer for one hour each day. Switch it off and save energy and maybe spend the time doing some Guiding/Scouting activities. • Wasting food. Keep a record of how much you are throwing away, then try buying or cooking less. If you produce too much, see if you can donate it to those who could use it in your community, or compost it if possible. • Wasting water. Keep the tap off while you brush your teeth, or cut your shower time in half. Start: • Using a reusable bottle, instead of buying a bottle or bag of water whenever you’re thirsty. Less bottles = less waste • Using a reusable bag. Buy or even make your own and keep it with you at all times for shopping. Fewer plastic bags keep the environment clean and beautiful. • Turning rubbish into art. Instead of throwing away that plastic container, polystyrene wrapping, or plastic bottle get creative and turn it into something useful or beautiful. • Growing your own food. Maybe growing all your own food is a challenge, but see what vegetables, herbs or even fruit grow in your local climate. Food from the supermarket has to be transported and covered in packaging. Food from the garden goes straight to your stomach. • Repairing and wearing. Holes in your clothes or a rip in your jeans? Instead of buying a new pair, why not just fix them. You’ll be saving energy, resources and money. Share your progress of your ‘Stop and Start Campaign’ with your group in the meetings leading to or after World Thinking Day. 29
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: «Impact»*. «Impact your Environmental Footprint». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2017. *World Thinking Day 2018 Activity Pack: "Impact"*. "Impact your Environmental Footprint". London: WAGGGS.

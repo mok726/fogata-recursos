@@ -177,7 +177,7 @@ Aprendé cómo cuatro especies diferentes logran encontrar agua o sobrevivir sin
 ## Cierre
 - ¿Qué estrategias de supervivencia te parecieron más sorprendentes?
 - ¿Cómo afectará el cambio climático la disponibilidad de agua en los bosques?
-- ¿Qué compromiso adquieres para cuidar el agua en tu comunidad?
+- ¿Qué compromiso asumís para cuidar el agua en tu comunidad?
 
 ---
 ## Texto original completo de la actividad

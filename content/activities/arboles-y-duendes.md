@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -168,7 +168,7 @@ Al terminar, una reflexión guiada con preguntas como:
 - ¿Sentiste que invadían tu espacio personal? ¿Te agobió que te tocaran sin verlo?
 - ¿Te gustó que interactuaran con vos sin verlos?
 
-> **Nota para el educador:** es una actividad de contacto y de confianza: hagan que sea voluntaria. Antes de empezar, acuerden con los árboles una señal simple (por ejemplo, levantar una mano) para decir «no me toquen» o «paren», y respétenla siempre. Con castores, lobatos y scouts, que los duendes sean chicos de la misma unidad y que los dirigentes acompañen sin participar del contacto, según los protocolos de cuidado de su organización. La reflexión final sobre el espacio personal es una buena oportunidad para hablar de consentimiento.
+> **Nota para el educador:** es una actividad de contacto y de confianza: hagan que sea voluntaria. Antes de empezar, acuerden con los árboles una señal simple (por ejemplo, levantar una mano) para decir "no me toquen" o "paren", y respétenla siempre. Con castores, lobatos y scouts, que los duendes sean chicos de la misma unidad y que los dirigentes acompañen sin participar del contacto, según los protocolos de cuidado de su organización. La reflexión final sobre el espacio personal es una buena oportunidad para hablar de consentimiento.
 
 ## Texto original completo de la actividad
 

@@ -8,7 +8,7 @@ summary: "Arreglar y transformar el equipo de campamento viejo."
 author:
   - "Guías y Scouts de Dinamarca (Det Danske Spejderkorps)"
 source:
-  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #12 «Reduce, Reuse, Recycle, Rethink»"
+  - "Guías y Scouts de Dinamarca – Build a Better World: activities based on the Sustainable Development Goals (2018), actividad #12 \"Reduce, Reuse, Recycle, Rethink\""
 original: false
 Origin: "Guías y Scouts de Dinamarca - Build a Better World (2018)"
 version: "DRAFT"
@@ -135,15 +135,15 @@ Los recursos del planeta son escasos. Si todo el mundo viviera como se vive en D
 
 ## Notas para el educador
 - **Otra opción del original:** armar una feria de trueque para intercambiar juguetes o ropa, sólo entre scouts o abierta a la comunidad.
-- Para remendar ropa, mirá «Coser y Remendar Ropa».
+- Para remendar ropa, mirá "Coser y Remendar Ropa".
 
 ---
 
 **Citación requerida / Required citation:**
-The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #12: «Reduce, Reuse, Recycle, Rethink». Traducción y adaptación de Fogata de Recursos.
+The Guides and Scouts of Denmark. 2018. *Build a Better World: activities based on the Sustainable Development Goals*. Activity #12: "Reduce, Reuse, Recycle, Rethink". Traducción y adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad #12 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro «Fun facts» de la página vecina.
+Actividad #12 del cuadernillo *Build a Better World: activities based on the Sustainable Development Goals* (The Guides and Scouts of Denmark, 2018), en inglés, tal como sale del PDF. El PDF está armado en columnas: algunos párrafos pueden aparecer en otro orden y puede colarse algún recuadro "Fun facts" de la página vecina.
 
 Activity #12 Reduce, Reuse, Recycle, Rethink Global goals: 9, 12 Time: 30 min. – 1 day Introduction: The resources of our planet are scarce. If everyone lived the way Danes live, it would take over three times as many resources as can currently be produced on our planet. That is why it is important that we recycle as much as possible. We have to think about the way we consume and how we can make products which can be recycled or reused in a sustainable way. Through innovation and cooperation across sectors and borders, the resource challenge can be solved. The key words “Reduce, Reuse, Recycle, Rethink” are essential! Activity: Start by sorting your camping equipment. Fix whatever is broken or damaged, or use it to create something new. If you have an old and worndown tent, start by looking at the possibilities of mending it. If that is not possible, it can be reused and transformed into a lot of different things that you can use in your scout/guide house: • Shopping bags (so you do not have to use/buy singleuse plastic bags at the supermarket) • Make bags in different sizes for different things (tent pegs, pans, first aid kit etc.) • The mosquito net from the tent can be reused as a mosquito net for your head. While sorting through your camping equipment, be mindful of how it is stored. Equipment lasts much longer when it is stored properly and taken care of. Reflections: We are facing a huge challenge. The number of people on the earth is constantly increasing, and the middle class is growing as well. This means that more people can afford to buy and consume more products. This requires a lot of resources and creates huge amounts of waste. We have to think of smart and innovative solutions to a different way to design products, and to consider waste as a resource for the next production stage. Other options: Arrange a flea market at which you can swap/recycle thing for example toys or clothes. It could be just for the scouts and guides, or you could arrange a big market for your local community. Do you throw out your stuff when it is broken? Or do you try to fix it? Do you always buy new things, or do you buy recycled products? Have you heard about companies that succeed in selling recycled products? Also technological products like computers and phones?

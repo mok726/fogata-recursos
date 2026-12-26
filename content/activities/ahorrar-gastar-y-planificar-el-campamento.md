@@ -8,7 +8,7 @@ summary: "Hacer cuentas reales con un presupuesto y entender que el valor de la 
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Fit for Work, Fit for Life (2014): «Session FL3: Saving, spending and planning»"
+- "AMGS – Fit for Work, Fit for Life (2014): \"Session FL3: Saving, spending and planning\""
 original: false
 Origin: "AMGS - Fit for Work, Fit for Life"
 version: "DRAFT"
@@ -67,7 +67,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa «Fit for Work, Fit for Life» (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Programa \"Fit for Work, Fit for Life\" (2014), escrito por Abel Polese, con el apoyo de Arlene Bartlow y la colaboración de las Guías de Ghana y de Togo. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -163,7 +163,7 @@ Pregunta para arrancar: *¿por qué el mismo producto o servicio puede tener pre
 1. **Lo que vale mi trabajo.** De a dos, hacen una lista de 10 tareas (organizar una fiesta, escribir una nota para el diario del barrio, enseñarle algo que saben a una clase, trabajar un día de cocinero o de mozo en un restaurante). Después se preguntan uno al otro: ¿por cuánta plata harías cada tarea? Buscan el **mínimo**: por debajo de eso, preferirían quedarse en casa leyendo o salir con amigos.
 2. **Lo que valen las cosas.** Las mismas parejas anotan cosas cuyo precio cambia mucho. Si no se les ocurren, sugerí: un café en un lugar elegante y en un bar de esquina (aunque sea la misma marca); una botella de agua en el súper y en un puesto callejero; un helado en el centro y en un barrio alejado; un paraguas cuando llueve y cuando no; una bebida donde no hay otro negocio y donde hay varios. Conversan: ¿por qué cambia el precio? ¿Cuánto puede cambiar? ¿Qué factores pesan más? ¿Les parece justo? ¿Cuánto les cambian las ganas de comprar?
 3. **Puesta en común (20 minutos).** Anotá en el afiche qué factores influyen en: a) lo que vale su trabajo; b) el precio de algo según el momento y el lugar; c) sus ganas o su posibilidad de comprar algo. Si hace falta, ayudalos con estas ideas:
-   - *Lo que pido por mi trabajo depende de:* cuánto me gusta la tarea y cada cuánto la hago (algo que me encanta lo hago gratis, mientras no sea todo el tiempo); qué tan difícil es y cuánto tiempo lleva; si compite con algo que me gusta (no poder ir a un recital) o que me pagan (me ofrecieron cuidar chicos por hora), lo que sube mi «precio mínimo»; cuánto necesito la plata; si me da otros beneficios que no son plata (conocer gente, un posible empleador, contactos).
+   - *Lo que pido por mi trabajo depende de:* cuánto me gusta la tarea y cada cuánto la hago (algo que me encanta lo hago gratis, mientras no sea todo el tiempo); qué tan difícil es y cuánto tiempo lleva; si compite con algo que me gusta (no poder ir a un recital) o que me pagan (me ofrecieron cuidar chicos por hora), lo que sube mi "precio mínimo"; cuánto necesito la plata; si me da otros beneficios que no son plata (conocer gente, un posible empleador, contactos).
    - *El precio de algo cambia porque:* el negocio está en un barrio caro (el alquiler es alto) o paga más impuestos o seguridad; productos parecidos no son de la misma calidad (mejor atención, mejor leche); un negocio grande compra mucho y paga menos por unidad (economía de escala); un negocio paga buenos sueldos y tiene que cobrar más; un negocio te asegura el producto donde o cuando es difícil (en un lugar aislado paga más flete, uno que abre de noche paga seguridad); hay un **monopolio** (uno solo vende eso y pone el precio que quiere: el agua en un lugar aislado, la comprás o te quedás con sed); hay **especulación** (aprovechar una posición privilegiada, como el taxista que te cobra el doble porque sabe que estás apurado).
    - *Las ganas o la posibilidad de comprar dependen de:* cuánto y qué tan urgente lo necesito; si lo consigo más barato en otro lado, y qué tan fácil; si me sirve para dar un servicio o producir algo que me deje plata para pagarlo; si siento que me están tratando injustamente o si el precio responde a una necesidad real del vendedor.
 
@@ -171,10 +171,10 @@ Pregunta para arrancar: *¿por qué el mismo producto o servicio puede tener pre
 Prever y entender los precios es clave para que una actividad crezca y se sostenga. ¿Qué se llevan de hoy para cuando tengan que armar el presupuesto de un campamento, una salida o un proyecto propio?
 
 ## Notas para el educador
-- **Sobre el original:** «Fit for Work, Fit for Life» es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
+- **Sobre el original:** "Fit for Work, Fit for Life" es un programa modular de la AMGS para jóvenes de 14 años en adelante: cinco módulos de cuatro sesiones de una hora y media, cada una con dos partes de 45 minutos. Cada sesión funciona sola, pero dentro de un módulo van de menor a mayor: la 1 introduce, la 2 profundiza, la 3 va más lejos y la 4 es práctica. Los montos de los ejemplos son orientativos: pasalos a pesos y a precios de hoy.
 - El caso es muy parecido a armar el presupuesto real de un campamento scout: si el grupo tiene uno por delante, pueden repetir el ejercicio con sus números.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: «Session FL3: Saving, spending and planning». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2014. *Fit for Work, Fit for Life*: "Session FL3: Saving, spending and planning". Traducción y adaptación: Fogata de Recursos.

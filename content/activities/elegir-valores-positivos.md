@@ -6,13 +6,13 @@ duration_detail: "Motivación 5 min, información 35 min, práctica 30 min, apli
 layout: "layouts/activity.njk"
 permalink: "/activities/elegir-valores-positivos/"
 description: "Los protagonistas descubren qué valores transmiten las actividades de su comunidad, entrevistan a sus compañeros sobre cómo los aprendieron y, en un viaje imaginario, van dejando valores hasta quedarse con el más importante."
-summary: "Sesión del Cuerpo de Paz sobre los valores: el aplauso «a la de tres», los mensajes que dejan las actividades de la comunidad, entrevistas de «periodistas» sobre dónde se aprenden los valores, el viaje «¿Qué es lo más valioso?» en el que hay que ir dejando valores, y la ronda «espalda con espalda, cara a cara»."
+summary: "Sesión del Cuerpo de Paz sobre los valores: el aplauso \"a la de tres\", los mensajes que dejan las actividades de la comunidad, entrevistas de \"periodistas\" sobre dónde se aprenden los valores, el viaje \"¿Qué es lo más valioso?\" en el que hay que ir dejando valores, y la ronda \"espalda con espalda, cara a cara\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 4: Choosing Positive Values»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 4: Choosing Positive Values\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,9 +35,9 @@ materials:
   - "Papeles, lapiceras o lápices, chinches o cinta"
   - "Cinco papelitos por protagonista (fichas o hojas cortadas en cuatro)"
   - "Fibras, crayones, recortes de revistas, pegamento, cinta"
-  - "Papelógrafos: «Actividades y mensajes de la comunidad» y «Preguntas para la entrevista»"
-  - "Hoja «Lista de valores» (una por protagonista)"
-  - "Afiches personales de la sesión «Las Etapas de la Adolescencia»"
+  - "Papelógrafos: \"Actividades y mensajes de la comunidad\" y \"Preguntas para la entrevista\""
+  - "Hoja \"Lista de valores\" (una por protagonista)"
+  - "Afiches personales de la sesión \"Las Etapas de la Adolescencia\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -159,21 +159,21 @@ Reconocer los valores personales y culturales es parte de una identidad positiva
 - Después de una actividad de elección forzada, cada protagonista identifica al menos dos principios que quiere que guíen cómo vivir y quién ser.
 
 ## Preparación
-1. Prepará cinco papelitos por protagonista para «¿Qué es lo más valioso?».
-2. Prepará los dos papelógrafos y fotocopiá la «Lista de valores» (abajo).
+1. Prepará cinco papelitos por protagonista para "¿Qué es lo más valioso?".
+2. Prepará los dos papelógrafos y fotocopiá la "Lista de valores" (abajo).
 3. Tené a mano los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/).
 
 ## Desarrollo
 ### 1. Motivación: Sigan las instrucciones (5 minutos)
 Los protagonistas descubren que muchas veces nos influye más lo que otros hacen que lo que nos dicen.
-1. Todos parados mirándote: «Quiero que aplaudan todos juntos al mismo tiempo. ¡Ya!». El aplauso no va a salir parejo.
-2. «Bien, pero quiero un solo aplauso, todos exactamente juntos. Voy a contar hasta tres y cuando diga "tres", aplauden. ¿Listos? Uno. Dos». Aplaudí vos, esperá un segundo y decí: «¡Tres!».
-3. La mayoría va a aplaudir con vos, antes del «tres», y se va a dar cuenta. Preguntá por qué aplaudieron antes: dirán que te vieron, que siguieron lo que hiciste o que se confundieron.
-4. Cerrá: «Muchas veces no nos damos cuenta de que estamos aprendiendo una forma de pensar: los mensajes pueden ser muy sutiles. Y cuando no nos damos cuenta de que aprendimos algo, creemos que siempre fue así, que es la verdad absoluta. Lo que creemos verdadero lo aprendemos de la familia, la comunidad y la sociedad. Hoy vamos a hablar de las verdades, creencias y valores que nos parecen más importantes, en nuestra comunidad y para cada uno».
+1. Todos parados mirándote: "Quiero que aplaudan todos juntos al mismo tiempo. ¡Ya!". El aplauso no va a salir parejo.
+2. "Bien, pero quiero un solo aplauso, todos exactamente juntos. Voy a contar hasta tres y cuando diga 'tres', aplauden. ¿Listos? Uno. Dos". Aplaudí vos, esperá un segundo y decí: "¡Tres!".
+3. La mayoría va a aplaudir con vos, antes del "tres", y se va a dar cuenta. Preguntá por qué aplaudieron antes: dirán que te vieron, que siguieron lo que hiciste o que se confundieron.
+4. Cerrá: "Muchas veces no nos damos cuenta de que estamos aprendiendo una forma de pensar: los mensajes pueden ser muy sutiles. Y cuando no nos damos cuenta de que aprendimos algo, creemos que siempre fue así, que es la verdad absoluta. Lo que creemos verdadero lo aprendemos de la familia, la comunidad y la sociedad. Hoy vamos a hablar de las verdades, creencias y valores que nos parecen más importantes, en nuestra comunidad y para cada uno".
 
 ### 2. Información: Mensajes valiosos (35 minutos)
-1. Recordá que lo que nos dice la comunidad nos forma: «La vez pasada, con Sammy y Samanta, vimos cómo lo que alguien dice de nosotros influye en nuestra autoestima y nuestra confianza. De la misma forma, los mensajes que aprendemos de la familia y la comunidad son los ladrillos y la mezcla con los que construimos nuestra "casa". Y también al revés: nuestras elecciones y acciones construyen la comunidad, y sumadas le dan forma».
-2. Repartí papeles: «En su comunidad pasan muchas cosas buenas que de una forma u otra los formaron. Piensen en actividades, celebraciones o recursos que la comunidad ofrece a sus miembros. Escriban cada idea en un papel distinto». Si les cuesta, ayudalos con preguntas (y tené ejemplos propios):
+1. Recordá que lo que nos dice la comunidad nos forma: "La vez pasada, con Sammy y Samanta, vimos cómo lo que alguien dice de nosotros influye en nuestra autoestima y nuestra confianza. De la misma forma, los mensajes que aprendemos de la familia y la comunidad son los ladrillos y la mezcla con los que construimos nuestra 'casa'. Y también al revés: nuestras elecciones y acciones construyen la comunidad, y sumadas le dan forma".
+2. Repartí papeles: "En su comunidad pasan muchas cosas buenas que de una forma u otra los formaron. Piensen en actividades, celebraciones o recursos que la comunidad ofrece a sus miembros. Escriban cada idea en un papel distinto". Si les cuesta, ayudalos con preguntas (y tené ejemplos propios):
    - ¿Qué fiestas o acontecimientos celebra la comunidad? (Fiestas patrias, religiosas, Día de la Madre, del Padre o del Niño, Día del Trabajador, fiestas regionales, ferias de artesanos o del libro, jornadas solidarias…).
    - ¿Cómo se acompañan los grandes momentos de la vida, como nacimientos, egresos, casamientos y muertes?
    - ¿Qué obras públicas se hicieron, como centros comunitarios, pozos de agua o plazas?
@@ -181,32 +181,32 @@ Los protagonistas descubren que muchas veces nos influye más lo que otros hacen
    - ¿Qué compromisos hay con la seguridad, la salud, la vivienda, la educación o la alimentación?
    - ¿Qué espacios positivos hay para el recreo, el tiempo libre, el deporte o el arte?
 3. Peguen los papeles en la pared o pónganlos en el centro. Revísenlos entre todos, saquen los repetidos y junten los que se puedan combinar. Formá grupos de tres o cuatro y repartí los papeles en partes iguales (si hay más grupos que actividades, duplicá papeles).
-4. Explicá: «Cuando les pedí aplaudir en el "tres", mis acciones convencieron más que mis palabras: siguieron lo que hice, no lo que dije. Mis acciones mandaron un mensaje. Igual que estas actividades de su comunidad. Piensen qué mensaje le manda cada una a sus miembros; algunas mandan más de uno. Por ejemplo, si hubiera una escuela nueva, un mensaje podría ser que la educación es importante, y otro, que los chicos tienen la responsabilidad de superarse. Escriban los mensajes en el papel de cada actividad». Mostrá el papelógrafo con las preguntas guía: ¿Para quién es la actividad? ¿Qué brinda? ¿Qué esperan quienes participan?
+4. Explicá: "Cuando les pedí aplaudir en el 'tres', mis acciones convencieron más que mis palabras: siguieron lo que hice, no lo que dije. Mis acciones mandaron un mensaje. Igual que estas actividades de su comunidad. Piensen qué mensaje le manda cada una a sus miembros; algunas mandan más de uno. Por ejemplo, si hubiera una escuela nueva, un mensaje podría ser que la educación es importante, y otro, que los chicos tienen la responsabilidad de superarse. Escriban los mensajes en el papel de cada actividad". Mostrá el papelógrafo con las preguntas guía: ¿Para quién es la actividad? ¿Qué brinda? ¿Qué esperan quienes participan?
 5. Cada grupo lee sus mensajes y conversen:
    - ¿Qué mensaje sobre los valores les gusta más o les parece más importante? (No hay respuestas incorrectas).
    - ¿Cuáles los sorprendieron o no se les habían ocurrido?
    - ¿Cuáles son especialmente importantes para los jóvenes? ¿Y para toda la comunidad?
    - ¿Qué actividades de la comunidad mandan los mensajes más fuertes a los jóvenes?
-6. Cerrá: «Estos mensajes muestran aspectos positivos de su comunidad y de su cultura: ideas que su cultura valora. Su importancia la aprendemos de los padres y la familia, de la escuela y de otras organizaciones comunitarias o espirituales».
+6. Cerrá: "Estos mensajes muestran aspectos positivos de su comunidad y de su cultura: ideas que su cultura valora. Su importancia la aprendemos de los padres y la familia, de la escuela y de otras organizaciones comunitarias o espirituales".
 
 ### 3. Práctica: ¿De dónde vienen los valores? (30 minutos)
-1. Juntá los papeles con actividades y mensajes y repartí uno a cada uno al azar (si no alcanzan, duplicalos o que trabajen en parejas): «Imaginen que son periodistas de un diario o de una radio. Su desafío es descubrir cómo aprendieron otras personas los valores y mensajes de su papel. Muévanse por el lugar y entrevisten al menos a tres personas: pídanles ejemplos de cómo o de quién aprendieron ese mensaje. Por ejemplo, si el mensaje es que la educación es importante, alguien puede decir que lo aprendió cuando su hermana mayor lo ayudaba con la tarea». Mostrá el papelógrafo «Preguntas para la entrevista»: ¿Cómo aprendiste este mensaje o valor? ¿Quién te lo enseñó?
+1. Juntá los papeles con actividades y mensajes y repartí uno a cada uno al azar (si no alcanzan, duplicalos o que trabajen en parejas): "Imaginen que son periodistas de un diario o de una radio. Su desafío es descubrir cómo aprendieron otras personas los valores y mensajes de su papel. Muévanse por el lugar y entrevisten al menos a tres personas: pídanles ejemplos de cómo o de quién aprendieron ese mensaje. Por ejemplo, si el mensaje es que la educación es importante, alguien puede decir que lo aprendió cuando su hermana mayor lo ayudaba con la tarea". Mostrá el papelógrafo "Preguntas para la entrevista": ¿Cómo aprendiste este mensaje o valor? ¿Quién te lo enseñó?
 2. Va a haber mucho movimiento. A los pocos minutos, algunos cuentan su mensaje y lo que encontraron. Conversen:
    - ¿Cuál era tu valor y de qué formas lo aprendió la gente?
-   - ¿Quiénes fueron los «maestros» de ese valor? (Padres, parientes, docentes, guías espirituales, amigos, medios: televisión, radio, libros, música…).
+   - ¿Quiénes fueron los "maestros" de ese valor? (Padres, parientes, docentes, guías espirituales, amigos, medios: televisión, radio, libros, música…).
    - ¿Qué instituciones u organizaciones ayudan a enseñarlo? (Escuelas, comunidades de fe, el centro de salud…).
    - ¿Cuántas veces se dieron cuenta de que estaban aprendiendo un valor mientras pasaba?
-3. Cerrá: «Fíjense: no nos dimos cuenta de que aprendíamos estos mensajes, ¡y sin embargo los usamos para construir nuestra "casa"!».
+3. Cerrá: "Fíjense: no nos dimos cuenta de que aprendíamos estos mensajes, ¡y sin embargo los usamos para construir nuestra 'casa'!".
 
 ### 4. Aplicación: ¿Qué es lo más valioso? (45 minutos)
-1. Preguntá: «¿Qué creen que son los valores? ¿Cuáles son algunos de los suyos?». Escuchá algunas respuestas y da tu definición: «Los valores son las cualidades y los principios que guían nuestra vida: lo que creemos que "está bien", "cómo deberían ser las cosas" o "cómo podrían ser". Son la base de nuestras decisiones y de cómo tratamos a los demás. Si valorás la honestidad, seguramente vas a jugar limpio con tus amigos y respetar las reglas de la escuela. Si valorás la paciencia, vas a mantener la calma cuando tengas que esperar tu turno. Si valorás el coraje, es más probable que te defiendas cuando no consigas lo que necesitás o cuando alguien se haga el matón».
-2. Repartí la «Lista de valores»: «Léanla, pregúntenme lo que no esté claro y rodeen con un círculo los cinco valores más importantes para ustedes». Respondé las dudas.
+1. Preguntá: "¿Qué creen que son los valores? ¿Cuáles son algunos de los suyos?". Escuchá algunas respuestas y da tu definición: "Los valores son las cualidades y los principios que guían nuestra vida: lo que creemos que 'está bien', 'cómo deberían ser las cosas' o 'cómo podrían ser'. Son la base de nuestras decisiones y de cómo tratamos a los demás. Si valorás la honestidad, seguramente vas a jugar limpio con tus amigos y respetar las reglas de la escuela. Si valorás la paciencia, vas a mantener la calma cuando tengas que esperar tu turno. Si valorás el coraje, es más probable que te defiendas cuando no consigas lo que necesitás o cuando alguien se haga el matón".
+2. Repartí la "Lista de valores": "Léanla, pregúntenme lo que no esté claro y rodeen con un círculo los cinco valores más importantes para ustedes". Respondé las dudas.
 3. Repartí cinco papelitos: cada uno escribe uno de sus cinco valores en cada papelito.
-4. «Imaginen que salen a un viaje largo y lleno de aventuras. Tienen que salir temprano y, con tan poco aviso, solo pueden llevar un bolso. Les gustaría llevar sus cinco valores, pero solo entran cuatro. Miren sus papelitos, elijan el que ya no necesitan y dénmelo». Juntá un papelito de cada uno (les va a costar elegir).
-5. «Gracias. Sé que fue difícil, pero todavía les quedan cuatro valores para guiarlos. Lamentablemente, el puente se lo llevó la creciente y tuvieron que cruzar el río a pie: uno de sus valores se empapó y, si lo dejan en el bolso, va a arruinar lo demás. Elijan uno sin el que puedan vivir y dénmelo». Si a alguien le cuesta, sé amable pero insistente.
-6. «¡Qué mala suerte! Por lo menos les quedan tres valores firmes que los van a ayudar a decidir sobre su familia y sus amigos, cómo usar su tiempo, cómo gastar su plata y muchas cosas más. Pero ahora el viaje cruza un desierto seco. Con este calor, tanto peso y tan poca agua, es mejor dejar otro valor antes de quedarse sin fuerzas. Elijan uno de los tres, déjenlo en el desierto y levántenlo para que lo junte». A esta altura van a resistirse más: insistí, pero no obligues a nadie que se niegue rotundamente. Tomá nota mental de las reacciones para la charla.
-7. «Sé que fue difícil, pero el desierto es muy duro. Me imagino que quieren cuidar los dos que les quedan. Por eso lamento mucho contarles que el viaje los llevó a una montaña empinada: para trepar las paredes de roca tienen que alivianar la carga. Piénsenlo bien y denme el valor sin el que pueden seguir». Juntá el cuarto papelito, insistiendo si hace falta, y observá reacciones como dudas, incomodidad, risas o discusiones.
-8. «Fueron viajeros muy comprometidos en un viaje durísimo, con decisiones difíciles. Ahora tienen un valor muy importante para ustedes, el que guardaron más tiempo. Mírenlo bien, porque… (pausa dramática) ¡llegaron a la cima y al final del viaje, así que se lo pueden quedar!».
+4. "Imaginen que salen a un viaje largo y lleno de aventuras. Tienen que salir temprano y, con tan poco aviso, solo pueden llevar un bolso. Les gustaría llevar sus cinco valores, pero solo entran cuatro. Miren sus papelitos, elijan el que ya no necesitan y dénmelo". Juntá un papelito de cada uno (les va a costar elegir).
+5. "Gracias. Sé que fue difícil, pero todavía les quedan cuatro valores para guiarlos. Lamentablemente, el puente se lo llevó la creciente y tuvieron que cruzar el río a pie: uno de sus valores se empapó y, si lo dejan en el bolso, va a arruinar lo demás. Elijan uno sin el que puedan vivir y dénmelo". Si a alguien le cuesta, sé amable pero insistente.
+6. "¡Qué mala suerte! Por lo menos les quedan tres valores firmes que los van a ayudar a decidir sobre su familia y sus amigos, cómo usar su tiempo, cómo gastar su plata y muchas cosas más. Pero ahora el viaje cruza un desierto seco. Con este calor, tanto peso y tan poca agua, es mejor dejar otro valor antes de quedarse sin fuerzas. Elijan uno de los tres, déjenlo en el desierto y levántenlo para que lo junte". A esta altura van a resistirse más: insistí, pero no obligues a nadie que se niegue rotundamente. Tomá nota mental de las reacciones para la charla.
+7. "Sé que fue difícil, pero el desierto es muy duro. Me imagino que quieren cuidar los dos que les quedan. Por eso lamento mucho contarles que el viaje los llevó a una montaña empinada: para trepar las paredes de roca tienen que alivianar la carga. Piénsenlo bien y denme el valor sin el que pueden seguir". Juntá el cuarto papelito, insistiendo si hace falta, y observá reacciones como dudas, incomodidad, risas o discusiones.
+8. "Fueron viajeros muy comprometidos en un viaje durísimo, con decisiones difíciles. Ahora tienen un valor muy importante para ustedes, el que guardaron más tiempo. Mírenlo bien, porque… (pausa dramática) ¡llegaron a la cima y al final del viaje, así que se lo pueden quedar!".
 9. Conversen, eligiendo entre estas preguntas:
    - ¿Cómo se sintieron al ir dejando o perdiendo sus valores? (Enojo, incomodidad, tristeza, no querer dejar un valor).
    - ¿Qué reacciones vieron en los demás? (Enojo, frustración, a algunos les costó menos).
@@ -215,22 +215,22 @@ Los protagonistas descubren que muchas veces nos influye más lo que otros hacen
    - ¿Qué aprendieron de sus valores y de tener valores en general? (Al elegir, sirve saber cuáles son importantes, o cuáles importan más en esa situación; puede costar aclarar qué es lo más importante para uno).
    - Si lo hiciéramos de nuevo, ¿qué harían distinto? (Preguntar más antes de dejar un valor, negarme a dejar tantos, agrupar varios valores bajo uno).
    - Sabiendo lo que saben ahora, ¿cómo reaccionarían si alguien les pide algo que va contra sus valores? (Pensar qué valores son más importantes para mí, si tengo que dejar uno para seguirle la corriente a esa persona, cómo me voy a sentir, si vale la pena).
-10. Pensar, en pareja, compartir: cada uno piensa en silencio en una situación en la que podría ser importante «dejar», revisar o ceder en uno de sus valores, y lo comparte con quien tenga al lado o en un trío.
-11. Repasá: «Esto fue una simulación: tienen todos sus valores todo el tiempo. Pero que nos los saquen en forma simbólica nos permite hablar de qué se siente dejarlos en situaciones reales. Nunca es fácil ceder en lo que creemos, aunque a veces sintamos que no hay otra opción. Ahí tenemos que enfocarnos en los valores más importantes para nosotros».
-12. Relacioná los valores con el afiche personal: «Miren su lista original: ¿cómo encajan y se complementan los cinco valores que eligieron?». Escuchá dos o tres ejemplos y elegí entre:
+10. Pensar, en pareja, compartir: cada uno piensa en silencio en una situación en la que podría ser importante "dejar", revisar o ceder en uno de sus valores, y lo comparte con quien tenga al lado o en un trío.
+11. Repasá: "Esto fue una simulación: tienen todos sus valores todo el tiempo. Pero que nos los saquen en forma simbólica nos permite hablar de qué se siente dejarlos en situaciones reales. Nunca es fácil ceder en lo que creemos, aunque a veces sintamos que no hay otra opción. Ahí tenemos que enfocarnos en los valores más importantes para nosotros".
+12. Relacioná los valores con el afiche personal: "Miren su lista original: ¿cómo encajan y se complementan los cinco valores que eligieron?". Escuchá dos o tres ejemplos y elegí entre:
    - Den un ejemplo de cómo sus valores los ayudaron a tomar una decisión importante.
    - ¿Qué desafíos tienen los jóvenes para ser coherentes con sus valores?
    - ¿Cómo encajan sus valores con su afiche personal?
    - Agreguen a su afiche palabras, dibujos o imágenes que representen dos de sus valores más preciados.
-13. Dales tiempo para completar los afiches y cerrá: «Cada vez que sentimos que nuestros valores se ponen a prueba, tenemos la oportunidad de volver a pensar qué es lo realmente importante. Así tenemos más claro quiénes somos, la imagen de nosotros mismos se completa y la casa que construimos para el futuro se hace más fuerte». Guardá los afiches.
+13. Dales tiempo para completar los afiches y cerrá: "Cada vez que sentimos que nuestros valores se ponen a prueba, tenemos la oportunidad de volver a pensar qué es lo realmente importante. Así tenemos más claro quiénes somos, la imagen de nosotros mismos se completa y la casa que construimos para el futuro se hace más fuerte". Guardá los afiches.
 
 ## Cierre
 ### Espalda con espalda, cara a cara (5 minutos)
-1. En parejas, parados espalda con espalda (si son impares, sumate vos): «Les voy a hacer una pregunta. De espaldas, piensen la respuesta. Cuando diga "cara a cara", dense vuelta y compártanla».
-2. Primera pregunta: «¿Qué se les ocurrió sobre los valores que nunca habían pensado?». Pausa, «cara a cara», charla breve.
-3. «Espalda con espalda: ¿Qué dos valores elegirían como principios que guíen su vida, y por qué?». Pausa, «cara a cara».
-4. «Espalda con espalda: ¿Qué aprendieron de sus valores que van a usar en los próximos días?». Pausa, «cara a cara». Que se agradezcan por compartir y por escuchar.
-5. Cerrá: «Gracias por todas sus ideas. Hoy vimos que aprendemos los valores de los padres, los amigos, la comunidad y la cultura, que los usamos para decidir, y cada uno identificó varios valores especialmente importantes. La próxima vez vamos a ver cómo nuestros valores y otras cosas influyen en la forma en que vemos e interpretamos el mundo».
+1. En parejas, parados espalda con espalda (si son impares, sumate vos): "Les voy a hacer una pregunta. De espaldas, piensen la respuesta. Cuando diga 'cara a cara', dense vuelta y compártanla".
+2. Primera pregunta: "¿Qué se les ocurrió sobre los valores que nunca habían pensado?". Pausa, "cara a cara", charla breve.
+3. "Espalda con espalda: ¿Qué dos valores elegirían como principios que guíen su vida, y por qué?". Pausa, "cara a cara".
+4. "Espalda con espalda: ¿Qué aprendieron de sus valores que van a usar en los próximos días?". Pausa, "cara a cara". Que se agradezcan por compartir y por escuchar.
+5. Cerrá: "Gracias por todas sus ideas. Hoy vimos que aprendemos los valores de los padres, los amigos, la comunidad y la cultura, que los usamos para decidir, y cada uno identificó varios valores especialmente importantes. La próxima vez vamos a ver cómo nuestros valores y otras cosas influyen en la forma en que vemos e interpretamos el mundo".
 
 ## Hoja: Lista de valores
 Estos son ejemplos de valores personales. Podés agregar los que quieras.
@@ -238,8 +238,8 @@ Estos son ejemplos de valores personales. Podés agregar los que quieras.
 Aventura · Libertad · Optimismo · Asertividad · Simpatía · Paciencia · Calma · Diversión · Ganas de jugar · Cuidado de los demás · Gratitud · Privacidad · Alegría · Trabajo duro · Calidad · Compromiso · Ganas de ayudar · Confiabilidad · Competencia · Honestidad · Ingenio · Confianza en uno mismo · Esperanza · Respeto · Cooperación · Humor · Seguridad · Coraje · Individualidad · Autocontrol · Responsabilidad · Inteligencia · Servicio · Determinación · Justicia · Rapidez · Franqueza · Aprendizaje · Compasión · Resistencia · Amor · Trabajo en equipo · Entusiasmo · Lealtad · Verdad · Equidad · Mente abierta · Unidad
 
 ## Notas para el educador
-- Las preguntas sobre los mensajes de la comunidad sirven para evaluar el primer objetivo; la charla de las entrevistas, el primero y el segundo; las últimas preguntas del paso 12, el primero; y «espalda con espalda», el tercero.
-- Adaptá la imagen de «ladrillos y mezcla» a los materiales de construcción de tu zona (madera y clavos, adobe…).
+- Las preguntas sobre los mensajes de la comunidad sirven para evaluar el primer objetivo; la charla de las entrevistas, el primero y el segundo; las últimas preguntas del paso 12, el primero; y "espalda con espalda", el tercero.
+- Adaptá la imagen de "ladrillos y mezcla" a los materiales de construcción de tu zona (madera y clavos, adobe…).
 - En un grupo scout, es un buen momento para relacionar los valores elegidos con la Ley y la Promesa.
 - Guardá los afiches personales: se usan en [Entender los Modelos Mentales](/activities/entender-los-modelos-mentales/) y en [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/).
 

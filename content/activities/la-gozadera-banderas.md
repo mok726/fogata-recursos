@@ -9,9 +9,9 @@ summary: "Dibujar la bandera de un país a partir de pistas sobre ese país."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Set de actividades Prosperidad y Vida Sana» (2024), actividad «La gozadera»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Set de actividades Prosperidad y Vida Sana\" (2024), actividad \"La gozadera\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Set de actividades Prosperidad y Vida Sana» (2024)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Set de actividades Prosperidad y Vida Sana\" (2024)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -71,7 +71,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "El set no trae licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "El set no trae licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -145,16 +145,16 @@ Conocer los países del mundo, su cultura y sus símbolos es importante: muchos 
 Conversen sobre las banderas y los países que no conocían, o las características que más les llamaron la atención, y despídanse como en Japón: *¡Sayonara!*
 
 ## Notas para el educador
-- Es una de las actividades del set «Mes de la Prosperidad y Vida Sana» 2024 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa «Olympia» de AGSCh; en Fogata no otorga ninguna insignia.
+- Es una de las actividades del set "Mes de la Prosperidad y Vida Sana" 2024 de Guías y Scouts de Chile, pensado para que cualquier Unidad lo sume a su programa sin cortar su ciclo. En el original corresponde al programa "Olympia" de AGSCh; en Fogata no otorga ninguna insignia.
 - Una actividad cercana, con otra mecánica, es [Descubriendo Banderas](/activities/descubriendo-banderas/).
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2024). *Set de actividades Prosperidad y Vida Sana*. «La gozadera». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2024). *Set de actividades Prosperidad y Vida Sana*. "La gozadera". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «La gozadera» de *Set de actividades Prosperidad y Vida Sana* (AGSCh, 2024), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "La gozadera" de *Set de actividades Prosperidad y Vida Sana* (AGSCh, 2024), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 La gozadera TIEMPO: 45 – 60 minutos RECURSOS MATERIALES:
 Hojas o pizarras, lápices o plumones según cantidad de personas en la unidad.

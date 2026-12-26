@@ -8,9 +8,9 @@ summary: "Comparar ventajas y riesgos de los lugares donde se pueden guardar los
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Storing my savings»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Storing my savings\""
 original: false
-Origin: "CFPB - Building Blocks «Storing my savings»"
+Origin: "CFPB - Building Blocks \"Storing my savings\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -56,7 +56,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/storing-my-savings/"
-  caption: "«Storing my savings», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Storing my savings\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_storing-my-savings_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -69,7 +69,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Storing my savings»"
+- title: "Building Blocks Teacher Guide: \"Storing my savings\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -157,7 +157,7 @@ Prepará la lista de opciones. Para cada una, cada participante anota al menos u
 
 ## Cierre
 - Vuelvan a juntarse a responder entre todos las preguntas que anotaron. Explicá bien las opciones que no conocían.
-- Si hay tiempo, cada uno completa una tarjeta de salida: «En los próximos dos años me veo guardando mis ahorros en ___ y ___ porque… Lo que seguramente no voy a usar es ___ porque…».
+- Si hay tiempo, cada uno completa una tarjeta de salida: "En los próximos dos años me veo guardando mis ahorros en ___ y ___ porque… Lo que seguramente no voy a usar es ___ porque…".
 
 ## Notas para el educador
 - Las opciones se adaptaron a la Argentina: se quitaron las propias de EE. UU. (bonos de ahorro del Tesoro, cuentas de ahorro para salud, *money market accounts*) y se sumaron la billetera virtual y la cuenta remunerada, que acá son muy comunes. El original explica que en EE. UU. los depósitos están asegurados hasta 250.000 dólares; en la Argentina también hay una garantía de depósitos (SEDESA) con un tope que cambia: buscalo actualizado si preguntan.
@@ -323,6 +323,6 @@ No
 Storing my savings
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Storing my savings»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/storing-my-savings/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Storing my savings"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/storing-my-savings/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

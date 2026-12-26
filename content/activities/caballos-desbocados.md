@@ -11,7 +11,7 @@ summary: "Unir los cordeles con nudos y salir galopando."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -135,7 +135,7 @@ Carrera de nudos por seisenas: unen sus cordeles en un círculo, cada lobato hac
 
 ## Desarrollo
 1. Después de una instrucción de nudos en los rincones de seisena, las seisenas forman círculos separados.
-2. A la voz de «¡Ya!», unen sus cordeles haciendo un círculo.
+2. A la voz de "¡Ya!", unen sus cordeles haciendo un círculo.
 3. Cuando cada lobato de la seisena hizo su nudo correctamente, se mete adentro del cordel.
 4. Cuando están todos adentro, dan una vuelta al local o al patio como caballos desbocados, con el seisenero manejando.
 5. Gana la seisena que termina primero.
@@ -145,7 +145,7 @@ Carrera de nudos por seisenas: unen sus cordeles en un círculo, cada lobato hac
 
 ## Notas para el educador
 - Usen un nudo que sirva para unir dos cuerdas (por ejemplo, el nudo llano), y revísenlo antes de que salgan.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -154,6 +154,6 @@ Carrera de nudos por seisenas: unen sus cordeles en un círculo, cada lobato hac
 De instrucciones de nudos en los rincones de Seisenas, las Seisenas forman círculos separados y a la palabra “Ya” unen sus cordeles haciendo un círculo. Una vez que cada Lobato de la Seisena ha hecho su nudo correctamente pasa adentro del cordel y cuando todos estén adentro dan una vuelta al local o patio como caballos descabellados, el Seisenero manejando. La Seisena que termina primero gana.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 31.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 31.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

@@ -9,9 +9,9 @@ summary: "Un juego-debate sobre los roles de varones y mujeres, ayer y hoy, arma
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «En tiempos de mi abuelo», área Afectividad, p. 69. Idea original: Equipo REME de Costa Rica, a partir de la Guía Didáctica de la Sexualidad Humana, y Sergio Hernández, Equipo REME Guatemala"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"En tiempos de mi abuelo\", área Afectividad, p. 69. Idea original: Equipo REME de Costa Rica, a partir de la Guía Didáctica de la Sexualidad Humana, y Sergio Hernández, Equipo REME Guatemala"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "historia"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -137,11 +137,11 @@ Preguntando a sus padres y abuelos, los equipos investigan qué papel tuvieron v
 
 ## Preparación
 - **Reunión previa.** Presentá el tema con una charla: qué roles asumieron varones y mujeres, sus derechos y deberes, cómo cambiaron y por qué. Preguntas que ayudan: ¿cómo era en la época de los abuelos?, ¿cómo lo vivieron nuestros padres?, ¿qué opinamos nosotros? Pedí que durante la semana lo charlen en familia.
-- **Durante la semana**, cada equipo junta información (educación, voto y participación ciudadana, estudios universitarios, tareas de la casa, crianza) y prepara tarjetas con preguntas, afirmaciones o situaciones breves y directas. Ejemplos: «con el mismo puesto, ¿varones y mujeres cobran lo mismo?»; «¿los varones pueden mostrar sus sentimientos?»; «si ves a un varón llorando, ¿qué es lo primero que pensás?»; «las mujeres siempre votaron»; «a las mujeres no les interesa la política»; «cualquier trabajo lo puede hacer un varón o una mujer»; «el fútbol femenino no tiene futuro». Ayudalos a que las frases reflejen su realidad concreta.
+- **Durante la semana**, cada equipo junta información (educación, voto y participación ciudadana, estudios universitarios, tareas de la casa, crianza) y prepara tarjetas con preguntas, afirmaciones o situaciones breves y directas. Ejemplos: "con el mismo puesto, ¿varones y mujeres cobran lo mismo?"; "¿los varones pueden mostrar sus sentimientos?"; "si ves a un varón llorando, ¿qué es lo primero que pensás?"; "las mujeres siempre votaron"; "a las mujeres no les interesa la política"; "cualquier trabajo lo puede hacer un varón o una mujer"; "el fútbol femenino no tiene futuro". Ayudalos a que las frases reflejen su realidad concreta.
 - Repartan tareas de ambientación y materiales.
 
 ## Desarrollo
-1. La Comunidad se sienta en ronda, con los equipos juntos. Cada equipo recibe dos tarjetas de color: una para «de acuerdo» y otra para «en desacuerdo». Se sortea el orden.
+1. La Comunidad se sienta en ronda, con los equipos juntos. Cada equipo recibe dos tarjetas de color: una para "de acuerdo" y otra para "en desacuerdo". Se sortea el orden.
 2. El equipo 1 pone sus tarjetas boca abajo frente al equipo 2, que elige una al azar. El vocero del equipo 1 la lee y la aparta.
 3. El equipo 2 responde enseguida, sin justificar.
 4. Los demás equipos (incluido el 1) votan si están de acuerdo según lo que investigaron. Si la mayoría acuerda, el equipo 2 suma un punto. Si no, tiene un minuto para justificar y se vuelve a votar; si sigue sin acuerdo, no suma.
@@ -153,15 +153,15 @@ Invitá a argumentar desde la propia experiencia: ¿qué roles les toca hoy como
 
 ## Notas para el educador
 - Mirá cómo argumentan, si respetan las opiniones de otros, cómo interpretan lo que les contaron las familias y si están dispuestos a revisar prejuicios.
-- Que el debate no quede en «varones contra mujeres»: también hay jóvenes que no se sienten representados por esas dos categorías, y todos merecen respeto.
+- Que el debate no quede en "varones contra mujeres": también hay jóvenes que no se sienten representados por esas dos categorías, y todos merecen respeto.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «En tiempos de mi abuelo». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "En tiempos de mi abuelo". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «En tiempos de mi abuelo» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "En tiempos de mi abuelo" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EN TIEMPOS DE MI ABUELO**
 

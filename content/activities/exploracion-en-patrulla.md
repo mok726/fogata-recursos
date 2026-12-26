@@ -9,9 +9,9 @@ summary: "La patrulla elige qué explorar, se organiza y sale a descubrir."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Exploración en patrulla», área Corporalidad, p. 28. Idea original: Jinny Cascante, Equipo REME Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Exploración en patrulla\", área Corporalidad, p. 28. Idea original: Jinny Cascante, Equipo REME Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -52,7 +52,7 @@ tags:
   - "descubrimiento"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -134,18 +134,18 @@ Emprender una exploración es un gran desafío para una patrulla: fijarse una me
 4. Definan los pasos para llevarla adelante y… a explorar el mundo.
 
 ## Cierre
-Al volver, miren con calma lo que lograron y cuánto crecieron. Como dijo T. S. Eliot: «el fin de toda exploración será volver al punto de partida y conocer el lugar por primera vez». Anótenlo en el Libro de Patrulla.
+Al volver, miren con calma lo que lograron y cuánto crecieron. Como dijo T. S. Eliot: "el fin de toda exploración será volver al punto de partida y conocer el lugar por primera vez". Anótenlo en el Libro de Patrulla.
 
 ## Notas para el educador
 - Una salida de patrulla sin dirigentes requiere la autorización del Grupo y de las familias, un plan escrito con horarios y contactos, y que la patrulla esté preparada para hacerla. Si no, que la acompañe un adulto.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Exploración en patrulla». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Exploración en patrulla". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Exploración en patrulla» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Exploración en patrulla" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 EXPLORACIÓN
 

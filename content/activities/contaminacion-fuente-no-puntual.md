@@ -203,11 +203,11 @@ Los desagües pluviales son una medida de control de inundaciones, pero también
 
 **Escenario #1:** La Sra. Howard tiene dos árboles pequeños junto al porche de la casa. Los árboles atraen avispas, mosquitos y orugas. Roció los árboles con un químico para matar o ahuyentar a los insectos. Una tormenta ocurre poco después de rociar y la mayor parte del químico se lava de las hojas y llega a la vereda y al camino de entrada. Desde allí es arrastrado con el agua de lluvia hacia el desagüe pluvial.
 
-**Contaminación simulada:** Mezcla dos o tres gotas de colorante alimenticio verde con el agua en uno de los vasos. Vaciá esta agua verde en la abertura en la parte superior del acuario.
+**Contaminación simulada:** Mezclá dos o tres gotas de colorante alimenticio verde con el agua en uno de los vasos. Vaciá esta agua verde en la abertura en la parte superior del acuario.
 
 **Escenario #2:** Un pequeño arroyo serpentea a través de un campo de golf popular. Durante una lluvia intensa, el arroyo se llena de agua que fluye rápidamente. En ciertos lugares, los lados del arroyo se están desgastando y las raíces de los árboles están expuestas. Durante y después de cada lluvia, la tierra, arena, hojas, piedritas y otros desechos naturales son arrastrados por el fuerte flujo de agua mientras las orillas del arroyo se derrumban lentamente. Este material es finalmente arrastrado por el arroyo hacia el río en el que desemboca.
 
-**Contaminación simulada:** Agrega la mezcla de tierra, arena, hojas y piedritas en la abertura en la parte superior del acuario.
+**Contaminación simulada:** Agregá la mezcla de tierra, arena, hojas y piedritas en la abertura en la parte superior del acuario.
 
 **Escenario #3:** Susan disfruta ayudar a su padre a cambiar el aceite del motor del automóvil familiar. Torpemente, lleva la enorme sartén de aceite de motor usado, negro y espeso, al desagüe pluvial frente a su edificio de apartamentos, donde lo vierte. ¡Desapareció! Eventualmente, el aceite se mezclará con el agua de un arroyo o río cercano; y cualquier aceite de motor que derrame en el suelo irá al suelo y se mezclará con el agua subterránea.
 
@@ -215,23 +215,23 @@ Los desagües pluviales son una medida de control de inundaciones, pero también
 
 **Escenario #4:** Una tarde de invierno nevada, la familia Palmer escuchó mapaches afuera abriendo y volcando sus tachos de basura dejados junto al bordillo, pero estaba demasiado oscuro y frío para salir a ahuyentarlos. A la mañana siguiente, nadie en la familia tuvo tiempo para limpiar la basura que estaba esparcida por toda la calle. Cuando la nieve se derritió, la mayor parte de la basura flotó con el agua hacia el desagüe pluvial.
 
-**Contaminación simulada:** Agrega los residuos de papel a través de la abertura en la parte superior del acuario.
+**Contaminación simulada:** Agregá los residuos de papel a través de la abertura en la parte superior del acuario.
 
 **Escenario #5:** Uno de los trabajos de Mateo en casa es cortar el césped cada semana después de la escuela. Cuando el recolector de césped está lleno, vaciá los recortes de césped en la zanja o alcantarilla cercana, la que esté más cerca de la cortadora de césped en ese momento. Mientras están en la zanja o desagüe, los recortes se vuelven amarillos y comienzan a pudrirse y oler hasta que el agua de la próxima tormenta los arrastra.
 
-**Contaminación simulada:** Agrega recortes de césped a través de la abertura en la parte superior del acuario.
+**Contaminación simulada:** Agregá recortes de césped a través de la abertura en la parte superior del acuario.
 
 **Escenario #6:** María disfruta pasear al perro de la familia, Spot. Cuando Spot necesita ir al baño, ella se asegura de que Spot vaya al pavimento junto al bordillo para que Spot no ensucie el césped de los vecinos. No se preocupa por recoger los desechos porque sabe que eventualmente los desechos del perro serán arrastrados por la lluvia hacia el desagüe pluvial cercano.
 
-**Contaminación simulada:** Coloca las tres ramitas a través de la abertura en la parte superior del acuario.
+**Contaminación simulada:** Poné las tres ramitas a través de la abertura en la parte superior del acuario.
 
 **Escenario #7:** La familia Smith disfruta detenerse en un restaurante de comida rápida para cenar mientras viajan a la playa para el fin de semana. Para ahorrar tiempo, la familia come dentro de su minivan estacionada en el estacionamiento del restaurante. Para mantener el auto limpio, dejan sus bolsas de basura de comida en el pavimento del estacionamiento para que los trabajadores las recojan, ya que no hay tachos de basura en el estacionamiento. Esta familia puede no darse cuenta de que los animales y el viento eventualmente abrirán las bolsas y esparcirán esta basura. Si no se recoge, puede ser arrastrada por el agua de lluvia durante la próxima tormenta hacia un desagüe pluvial cercano.
 
-**Contaminación simulada:** Agrega restos de comida y envoltorios de comida a través de la abertura en la parte superior del acuario.
+**Contaminación simulada:** Agregá restos de comida y envoltorios de comida a través de la abertura en la parte superior del acuario.
 
 **Escenario #8:** Un trabajador de mantenimiento empleado por una asociación de residentes para algunas casas adosadas debe asumir nuevas tareas de verano para el paisajista mientras está enfermo. Estas tareas incluyen el cuidado del césped para cada una de las residencias. El procedimiento de esparcir herbicida toma unos tres días para completar y dos días después de comenzar, una tormenta de lluvia que duró todo el día lo mantuvo en el interior. El trabajador de mantenimiento no se dio cuenta de que el aguacero lavaría la mayor parte del herbicida que ya se había aplicado en los céspedes. De hecho, los productos químicos probablemente serían arrastrados por las plantas y el pavimento hacia los desagües pluviales cercanos.
 
-**Contaminación simulada:** Mezcla dos o tres gotas de colorante alimenticio rojo con el agua en uno de los vasos. Vaciá esta agua roja en la abertura en la parte superior del acuario.
+**Contaminación simulada:** Mezclá dos o tres gotas de colorante alimenticio rojo con el agua en uno de los vasos. Vaciá esta agua roja en la abertura en la parte superior del acuario.
 
 ## Cierre
 - ¿Qué tipos de contaminación son naturales?

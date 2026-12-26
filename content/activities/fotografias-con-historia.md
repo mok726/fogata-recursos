@@ -3,14 +3,14 @@ title: "Fotografías con Historia"
 duration: "3 horas"
 layout: "layouts/activity.njk"
 permalink: "/activities/fotografias-con-historia/"
-description: "Con cuatro fotos de distintos momentos de su vida, cada joven arma la «historia de su vida», la cuenta a su equipo, y entre todos arman un álbum del equipo que crece con cada integrante nuevo."
+description: "Con cuatro fotos de distintos momentos de su vida, cada joven arma la \"historia de su vida\", la cuenta a su equipo, y entre todos arman un álbum del equipo que crece con cada integrante nuevo."
 summary: "Cuatro fotos, una historia de vida y un álbum que une al equipo."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Fotografías con historia», área Carácter, p. 97. Idea original: Central de Coordinación REME, a partir de ideas de Vera Lucía Silva (Equipo REME Brasil), Equipo REME Argentina y Equipo REME Costa Rica"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Fotografías con historia\", área Carácter, p. 97. Idea original: Central de Coordinación REME, a partir de ideas de Vera Lucía Silva (Equipo REME Brasil), Equipo REME Argentina y Equipo REME Costa Rica"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "equipo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -134,7 +134,7 @@ Apoyándose en fotos de momentos que recuerdan con cariño, cada participante cu
 
 ## Desarrollo
 1. Recordá de qué se trata y motivá a compartir las historias.
-2. De a uno, cada participante arma la «historia de su vida» con sus fotos y los materiales.
+2. De a uno, cada participante arma la "historia de su vida" con sus fotos y los materiales.
 3. Cada equipo se reúne en un lugar tranquilo, sin interrupciones, y cada integrante cuenta su historia.
 4. El equipo junta todas las historias en un álbum hecho por ellos: tapa, contratapa, separadores, una breve biografía de cada uno y una presentación.
 5. Cada integrante nuevo arma su historia, la presenta y se suma al álbum. Si quieren, presentan el álbum a la Comunidad.
@@ -149,11 +149,11 @@ Favorecé la autoevaluación. Una charla aparte con cada joven ayuda a entender 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Fotografías con historia». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Fotografías con historia". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Fotografías con historia» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Fotografías con historia" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **FOTOGRAFÍAS CON HISTORIA**
 

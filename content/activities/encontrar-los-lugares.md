@@ -155,7 +155,7 @@ Un día o dos antes, el dirigente sale a caminar y escribe en tarjetas descripci
 Un juego de observación y de orientación: cada scout tiene que encontrar un lugar a partir de una descripción corta.
 
 1. Uno o dos días antes del juego, el dirigente sale a caminar por la zona con varias tarjetas en blanco.
-2. En cada tarjeta escribe una descripción breve de un lugar por el que pasa. Por ejemplo: «Puente de madera sobre un arroyo, con tres sauces cerca» o «Tranquera blanca de cinco barras, cerca de una casita en ruinas».
+2. En cada tarjeta escribe una descripción breve de un lugar por el que pasa. Por ejemplo: "Puente de madera sobre un arroyo, con tres sauces cerca" o "Tranquera blanca de cinco barras, cerca de una casita en ruinas".
 3. El día del juego reparte las tarjetas entre los scouts.
 4. Cada scout tiene un tiempo determinado, según cómo sea el lugar, para encontrar el sitio de su tarjeta y volver a avisarle al dirigente qué encontró.
 5. El dirigente se queda todo el tiempo en el punto de partida.
@@ -178,10 +178,10 @@ The Scoutmaster goes for a walk in the country a day or two before this game is 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 24: «Finding Places». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 24: "Finding Places". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

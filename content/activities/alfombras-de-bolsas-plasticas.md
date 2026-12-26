@@ -3,12 +3,12 @@ title: "Alfombras de Bolsas Plásticas"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/alfombras-de-bolsas-plasticas/"
-description: "Cortando bolsas de plástico en tiras y trenzándolas, cada uno arma una alfombra, como en el proyecto «One Plastic Bag» de Isatou Ceesay en Gambia. Para ver cómo las mujeres pueden ser agentes de cambio en su casa y su comunidad."
+description: "Cortando bolsas de plástico en tiras y trenzándolas, cada uno arma una alfombra, como en el proyecto \"One Plastic Bag\" de Isatou Ceesay en Gambia. Para ver cómo las mujeres pueden ser agentes de cambio en su casa y su comunidad."
 summary: "Trenzar bolsas de plástico para hacer una alfombra y hablar de las mujeres como agentes de cambio."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Plastic bag mats»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Plastic bag mats\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Plastic bag mats"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -125,7 +125,7 @@ rama_rovers:
 # Alfombras de Bolsas Plásticas
 
 ## Resumen
-En 1998, **Isatou Ceesay** empezó cerca de su pueblo natal, en Gambia, un proyecto de reciclaje llamado *One Plastic Bag* («Una Bolsa de Plástico»), para enseñar a las comunidades a recuperar lo que se tira y convertirlo en ingresos. En esta actividad cada uno arma una alfombra trenzando bolsas de plástico. Es una actividad de la etapa «Practicar la igualdad de género».
+En 1998, **Isatou Ceesay** empezó cerca de su pueblo natal, en Gambia, un proyecto de reciclaje llamado *One Plastic Bag* ("Una Bolsa de Plástico"), para enseñar a las comunidades a recuperar lo que se tira y convertirlo en ingresos. En esta actividad cada uno arma una alfombra trenzando bolsas de plástico. Es una actividad de la etapa "Practicar la igualdad de género".
 
 ## Objetivos
 - Ser creativos con el plástico y darle una segunda vida.
@@ -154,18 +154,18 @@ En 1998, **Isatou Ceesay** empezó cerca de su pueblo natal, en Gambia, un proye
 - ¿Qué otras cosas se podrían hacer con lo que se tira? ¿Cómo podríamos enseñarlo a otros, como hizo Isatou?
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - Isatou Ceesay formó un grupo de mujeres para juntar bolsas y reutilizarlas; según el paquete, ya capacitó a más de 11.000 personas.
 - La alfombra puede usarse después en el campamento o donarse.
 
 ## Texto original completo de la actividad
 
-Actividad «Plastic bag mats» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Plastic bag mats" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Older years Plastic bag mats In this activity, learners will be creative with plastic by creating a mat and discover how women can be the agents of change in their community. Isatou Ceesay initiated a recycling project called One Plastic Bag in 1998 near her native village, which aimed to educate communities on the necessity to reclaim the waste that is usually thrown away and turn it into revenue. Women have the power to be the agents of change in their households and communities. In a lot of the world, women are the purchasers of food for the household. Through education, they can limit the single use plastic they buy. They do the majority of the housework, deciding what to throw away and what can be recycled. Younger years Mins Preparation & Materials Make a plastic bag mat and have it on hand for the session. Atleast 20 plastic bags per person When you get to the end of the strip, tie the next strip on and continue braiding. When making a pattern, change direction and loop the strip through the previous braid to connect the sides. A few pair of scissors Continue braiding and connecting until you have a mat. To finish tie your braid in a knot and tuck the ends into the braid. Through community projects such as One Plastic Bag, women are encouraged to recycle their plastic waste, and educate their communities to create a positive impact on the environment. Let’s try creating a mat out of plastic bags! Flatten down your plastic bags. Cut the bottoms off the bag – you can cut more than one bag at a time. Cut the handles off the bag – you can cut more than one bag at a time. Fold the bags into strips about 2 inches/5 cm wide Tie the first three strips together. Begin braiding the bags. See Activities Do you want to learn more about plastic upcycling? Continue exploring Isatou Ceesay’s work by doing the “Trash into treasure” activity on page 50. Like Isatou Ceesay, work collectively to raise awareness of environmental issues by doing the “Nature zine” activity on page 54. Isatou Ceesay has been really creative to find a solution to plastic pollution. You’re your own creative idea for the environment by doing the “Change the rules” activity on page 62.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Plastic bag mats». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Plastic bag mats". London: WAGGGS.

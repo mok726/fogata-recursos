@@ -154,7 +154,7 @@ Un scout sale con media cebolla cruda y deja un rastro de olor frotándola en po
 Un juego de rastreo con el olfato: hay que seguir, con los ojos vendados, un rastro de olor a cebolla.
 
 1. Un scout sale primero con media cebolla cruda.
-2. Va dejando un «rastro de olor»: frota la cebolla en postes de tranqueras, piedras, troncos de árboles, postes de luz, etc.
+2. Va dejando un "rastro de olor": frota la cebolla en postes de tranqueras, piedras, troncos de árboles, postes de luz, etc.
 3. Al final del recorrido se queda esperando hasta que llega el primer rastreador.
 4. Después sale el resto de la tropa con los ojos vendados y sigue el rastro solo con el olfato.
 5. El dirigente va sin venda, acompañando, para avisar de cualquier peligro, por ejemplo al cruzar calles.
@@ -177,10 +177,10 @@ One Scout goes off with half a raw onion. 'He lays a "scent " by rubbing, the on
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 6: «"sharp-nose."». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. III (Tracking Games), juego 6: "'sharp-nose.'". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

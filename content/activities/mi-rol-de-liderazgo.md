@@ -6,13 +6,13 @@ duration_detail: "Motivación 5 min, información 20 min, práctica 40 min, apli
 layout: "layouts/activity.njk"
 permalink: "/activities/mi-rol-de-liderazgo/"
 description: "Los protagonistas sienten lo incómodo de cruzar los dedos al revés, eligen una acción de liderazgo que no suelen usar y la practican mientras un equipo construye una torre de tarjetas y el otro un arco de papel, observándose y dándose devoluciones."
-summary: "Tercera sesión (optativa) de la unidad de liderazgo del Cuerpo de Paz: «Cruzado y descruzado», repaso de las acciones y cualidades de liderazgo, «Equipo amarillo, equipo verde» (torre de tarjetas y arco de papel con observación en silencio) y devoluciones en parejas con la hoja «Práctica de acciones de liderazgo»."
+summary: "Tercera sesión (optativa) de la unidad de liderazgo del Cuerpo de Paz: \"Cruzado y descruzado\", repaso de las acciones y cualidades de liderazgo, \"Equipo amarillo, equipo verde\" (torre de tarjetas y arco de papel con observación en silencio) y devoluciones en parejas con la hoja \"Práctica de acciones de liderazgo\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 4, Session 3: My Leadership Role (Optional)»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 4, Session 3: My Leadership Role (Optional)\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -35,8 +35,8 @@ materials:
   - "Tarjetas o papelitos gruesos (150 a 200 por equipo verde y otros tantos por equipo amarillo)"
   - "Cinta adhesiva o clips (para el equipo amarillo)"
   - "Reloj o cronómetro"
-  - "Papelógrafos «Acciones de liderazgo», «Cualidades de un buen líder» (de «¿Qué Es un Líder?») y «Preguntas sobre el trabajo en equipo»"
-  - "Las Hojas «Soy líder» completadas en «Liderazgo en Equipo»"
+  - "Papelógrafos \"Acciones de liderazgo\", \"Cualidades de un buen líder\" (de \"¿Qué Es un Líder?\") y \"Preguntas sobre el trabajo en equipo\""
+  - "Las Hojas \"Soy líder\" completadas en \"Liderazgo en Equipo\""
   - "Hoja 1: Práctica de acciones de liderazgo (una por protagonista)"
   - "Papel y lapiceras"
 tools: []
@@ -158,50 +158,50 @@ Identificar y aplicar habilidades de liderazgo en un equipo es parte de una iden
 ## Preparación
 1. Juntá los materiales de las tareas de los equipos verde y amarillo.
 2. Tené listo el papelógrafo de cualidades de un buen líder que armó el grupo en [¿Qué Es un Líder?](/activities/que-es-un-lider/).
-3. Traé las Hojas «Soy líder» que completaron en la sesión anterior.
-4. Prepará los papelógrafos «Acciones de liderazgo» y «Preguntas sobre el trabajo en equipo», y copiá la Hoja 1 (ver abajo).
+3. Traé las Hojas "Soy líder" que completaron en la sesión anterior.
+4. Prepará los papelógrafos "Acciones de liderazgo" y "Preguntas sobre el trabajo en equipo", y copiá la Hoja 1 (ver abajo).
 
 ## Desarrollo
 ### 1. Motivación: Cruzado y descruzado (5 minutos)
 Los protagonistas descubren que hacer algo distinto puede ser incómodo hasta que lo nuevo se aprende y se vuelve propio.
-1. «Siéntense cómodos. Junten las manos entrelazando los dedos, de modo que se alternen los de una mano con los de la otra. Apóyenlas en las piernas. Miren qué pulgar quedó arriba. Ahora cambien los dedos para que quede arriba el otro pulgar, siempre alternando. ¿Qué diferencia sienten con la primera vez?». También podés pedir que crucen los brazos sobre el pecho, miren qué mano queda arriba y cambien, o lo mismo con las piernas, o brazos y piernas a la vez. Pidas lo que pidas, que mantengan la posición un rato, para remarcar que no es fácil sostener una «posición» nueva mucho tiempo: es fácil volver a los hábitos viejos.
-2. Escuchá respuestas («Es incómodo», «Se siente raro»). «Esta posición nueva se siente incómoda, o quizás hasta divertida, por un rato. Pero ¿cuánto tiempo podrían tener las manos así sin volver a la forma de siempre? Si las separan y les pido que las vuelvan a juntar, ¿cómo lo harían?».
+1. "Siéntense cómodos. Junten las manos entrelazando los dedos, de modo que se alternen los de una mano con los de la otra. Apóyenlas en las piernas. Miren qué pulgar quedó arriba. Ahora cambien los dedos para que quede arriba el otro pulgar, siempre alternando. ¿Qué diferencia sienten con la primera vez?". También podés pedir que crucen los brazos sobre el pecho, miren qué mano queda arriba y cambien, o lo mismo con las piernas, o brazos y piernas a la vez. Pidas lo que pidas, que mantengan la posición un rato, para remarcar que no es fácil sostener una "posición" nueva mucho tiempo: es fácil volver a los hábitos viejos.
+2. Escuchá respuestas ("Es incómodo", "Se siente raro"). "Esta posición nueva se siente incómoda, o quizás hasta divertida, por un rato. Pero ¿cuánto tiempo podrían tener las manos así sin volver a la forma de siempre? Si las separan y les pido que las vuelvan a juntar, ¿cómo lo harían?".
 3. Conversen (la segunda, la tercera y la última son las más importantes):
    - ¿Cuándo les pasó algo así, que hicieron un cambio al principio pero no pudieron sostenerlo?
    - ¿Por qué cuesta tanto hacer un cambio y que dure? (Los hábitos viejos cuestan; lo nuevo es muy incómodo; puede que a otros no les guste el cambio).
    - ¿Qué tiene que pasar para que un cambio sea más permanente? (Practicar las habilidades nuevas; tener apoyo para que lo nuevo se haga hábito).
    - ¿Qué consejo le darían a alguien que quiere hacer un cambio permanente?
    - ¿En qué se parece esta actividad a cambiar para ser un mejor líder? (Probé formas nuevas de hacer las cosas pero no pude seguir; después de un tiempo no siempre te acordás de hacer lo nuevo).
-4. Cerrá: «Hoy vamos a seguir aprendiendo a ser mejores líderes y mejores integrantes de un grupo. Van a trabajar juntos en un equipo y practicar algunas de las acciones de liderazgo de las que venimos hablando. Al principio va a ser incómodo, pero siempre hay algo de incomodidad cuando aprendemos algo nuevo. Por suerte, cuanto más practiquen las acciones nuevas, antes se van a sentir como su forma normal de hacer las cosas».
+4. Cerrá: "Hoy vamos a seguir aprendiendo a ser mejores líderes y mejores integrantes de un grupo. Van a trabajar juntos en un equipo y practicar algunas de las acciones de liderazgo de las que venimos hablando. Al principio va a ser incómodo, pero siempre hay algo de incomodidad cuando aprendemos algo nuevo. Por suerte, cuanto más practiquen las acciones nuevas, antes se van a sentir como su forma normal de hacer las cosas".
 
 > **Nota para el educador:** adaptá la consigna al contexto y la cultura: por ejemplo, en algunas culturas cruzar las piernas en público no es de buena educación.
 
 ### 2. Información: Repaso de las acciones de liderazgo (20 minutos)
 Los protagonistas repasan lo más importante de la sesión anterior.
-1. Señalá el papelógrafo «Acciones de liderazgo»: «La última vez aprendimos las acciones que puede tomar un líder, sea el líder formal o un integrante más del grupo. Acá está otra vez la lista. Desde la última vez, ¿qué ejemplos vieron de alguien que usó una de estas acciones? ¿Dio un buen resultado?».
-2. Escuchá algunas ideas y devolvé a cada uno su Hoja «Soy líder»: «Se acuerdan de que cada uno vio cuáles de estas ya hace bien y eligió al menos una que le gustaría hacer más. Miren su hoja y recuerden qué acción les gustaría probar, porque hoy van a tener la oportunidad».
-3. Dejá que elijan y respondé dudas. «Acuérdense también de que un líder puede ser más o menos directo al tomar estas acciones. Hablamos de situaciones en que hay que actuar rápido y un liderazgo más directo es importante, y de otras en que es importante que los integrantes tengan más control o tomen las decisiones: ahí sirve un liderazgo menos directo».
-4. Mostrá el papelógrafo de cualidades de un buen líder de la primera sesión: «En nuestra primera sesión sobre liderazgo armaron esta lista de cualidades de un buen líder a partir de frases. Mírenla y díganme si tienen alguna duda». Respondé.
-5. Cerrá: «Es mucha información para recordar, pero cuando empecemos la próxima actividad se van a ir sintiendo más cómodos, y creo que les va a sorprender lo bien que la usan».
+1. Señalá el papelógrafo "Acciones de liderazgo": "La última vez aprendimos las acciones que puede tomar un líder, sea el líder formal o un integrante más del grupo. Acá está otra vez la lista. Desde la última vez, ¿qué ejemplos vieron de alguien que usó una de estas acciones? ¿Dio un buen resultado?".
+2. Escuchá algunas ideas y devolvé a cada uno su Hoja "Soy líder": "Se acuerdan de que cada uno vio cuáles de estas ya hace bien y eligió al menos una que le gustaría hacer más. Miren su hoja y recuerden qué acción les gustaría probar, porque hoy van a tener la oportunidad".
+3. Dejá que elijan y respondé dudas. "Acuérdense también de que un líder puede ser más o menos directo al tomar estas acciones. Hablamos de situaciones en que hay que actuar rápido y un liderazgo más directo es importante, y de otras en que es importante que los integrantes tengan más control o tomen las decisiones: ahí sirve un liderazgo menos directo".
+4. Mostrá el papelógrafo de cualidades de un buen líder de la primera sesión: "En nuestra primera sesión sobre liderazgo armaron esta lista de cualidades de un buen líder a partir de frases. Mírenla y díganme si tienen alguna duda". Respondé.
+5. Cerrá: "Es mucha información para recordar, pero cuando empecemos la próxima actividad se van a ir sintiendo más cómodos, y creo que les va a sorprender lo bien que la usan".
 
 ### 3. Práctica: Equipo amarillo, equipo verde (40 minutos)
 Los protagonistas practican acciones de liderazgo mientras cumplen una tarea en equipo.
-1. Repartí la Hoja 1 (o señalá el papelógrafo): «Miren la lista y elijan una o dos acciones que no suelen hacer pero que van a tratar de hacer en la próxima actividad. Escriban su nombre en el casillero "¡Lo probé!" al lado de la acción o las acciones que quieren practicar».
-2. «En casi todas las situaciones estamos tan concentrados en lo que hacemos con el grupo que no prestamos atención a cómo podríamos ayudar actuando como líderes. Hoy es su oportunidad de practicar de verdad, sin preocuparse por si les sale bien o mal. Les voy a pedir a ustedes y a su equipo una tarea simple, y si no la terminan no hay problema, porque el verdadero objetivo es practicar acciones y cualidades de liderazgo nuevas. Acuérdense: puede ser incómodo, como cruzar las manos "al revés", pero aprender de verdad siempre es un poco incómodo, arriesgado o hasta da miedo al principio».
-3. Dividí al grupo en dos equipos, verde y amarillo. Si quedan equipos de más de cinco, armá dos verdes y dos amarillos, que trabajan a la par. «En su equipo, tómense un minuto para que cada uno cuente qué acción de liderazgo va a tratar de practicar».
-4. «Le voy a dar una tarea al equipo verde. Mientras la hace, el amarillo lo va a observar en silencio, buscando ejemplos de acciones y cualidades de liderazgo que ayudaron al equipo verde a incluir a todos y a tener éxito. La tarea del equipo verde: construir una torre lo más alta posible usando solo tarjetas. Pueden doblarlas o romperlas como quieran, pero no pueden usar ningún otro material. ¡Acuérdense de practicar sus acciones y cualidades de liderazgo! Tienen 10 minutos».
+1. Repartí la Hoja 1 (o señalá el papelógrafo): "Miren la lista y elijan una o dos acciones que no suelen hacer pero que van a tratar de hacer en la próxima actividad. Escriban su nombre en el casillero '¡Lo probé!' al lado de la acción o las acciones que quieren practicar".
+2. "En casi todas las situaciones estamos tan concentrados en lo que hacemos con el grupo que no prestamos atención a cómo podríamos ayudar actuando como líderes. Hoy es su oportunidad de practicar de verdad, sin preocuparse por si les sale bien o mal. Les voy a pedir a ustedes y a su equipo una tarea simple, y si no la terminan no hay problema, porque el verdadero objetivo es practicar acciones y cualidades de liderazgo nuevas. Acuérdense: puede ser incómodo, como cruzar las manos 'al revés', pero aprender de verdad siempre es un poco incómodo, arriesgado o hasta da miedo al principio".
+3. Dividí al grupo en dos equipos, verde y amarillo. Si quedan equipos de más de cinco, armá dos verdes y dos amarillos, que trabajan a la par. "En su equipo, tómense un minuto para que cada uno cuente qué acción de liderazgo va a tratar de practicar".
+4. "Le voy a dar una tarea al equipo verde. Mientras la hace, el amarillo lo va a observar en silencio, buscando ejemplos de acciones y cualidades de liderazgo que ayudaron al equipo verde a incluir a todos y a tener éxito. La tarea del equipo verde: construir una torre lo más alta posible usando solo tarjetas. Pueden doblarlas o romperlas como quieran, pero no pueden usar ningún otro material. ¡Acuérdense de practicar sus acciones y cualidades de liderazgo! Tienen 10 minutos".
 5. Repartí los materiales y largá el reloj. A los 10 minutos, pará, que todos aplaudan y conversen:
    - Al equipo verde: ¿Cómo se sienten con lo que lograron? ¿Qué tan bien creen que incluyeron a todos los integrantes? ¿Qué ejemplos hubo de cuando usaron una acción de liderazgo?
    - Al equipo amarillo: ¿Qué ejemplos de acciones o cualidades de liderazgo vieron mientras el equipo verde construía su torre?
-6. Inviertan los roles: «Ahora le toca al equipo amarillo, mientras el verde observa en silencio buscando ejemplos de acciones y cualidades de liderazgo. El desafío del equipo amarillo es construir un puente o un arco lo bastante grande como para que uno de sus integrantes pase gateando por debajo. Pueden doblar o romper las tarjetas y usar cinta (o clips), pero ningún otro material. ¡Acuérdense de practicar! Tienen 10 minutos».
+6. Inviertan los roles: "Ahora le toca al equipo amarillo, mientras el verde observa en silencio buscando ejemplos de acciones y cualidades de liderazgo. El desafío del equipo amarillo es construir un puente o un arco lo bastante grande como para que uno de sus integrantes pase gateando por debajo. Pueden doblar o romper las tarjetas y usar cinta (o clips), pero ningún otro material. ¡Acuérdense de practicar! Tienen 10 minutos".
 7. A los 10 minutos, pará, aplausos y las mismas preguntas, ahora para el equipo amarillo sobre su puente y para el verde sobre lo que observó.
-8. Cerrá: «Es difícil acordarse de practicar acciones y cualidades de liderazgo en medio de una tarea complicada, con el reloj corriendo y poco tiempo. Pero todos hicieron un buen esfuerzo por probar estrategias nuevas para liderar».
+8. Cerrá: "Es difícil acordarse de practicar acciones y cualidades de liderazgo en medio de una tarea complicada, con el reloj corriendo y poco tiempo. Pero todos hicieron un buen esfuerzo por probar estrategias nuevas para liderar".
 
 ### 4. Aplicación: Equipo amarillo, equipo verde (continuación) (25 minutos)
 Los protagonistas analizan cómo les fue en el equipo para entender mejor lo complejo que es trabajar en equipo.
-1. «Miren su Hoja 1 y la acción en la que pusieron su nombre. Piensen qué pasó cuando la probaron. Quizás pudieron hacerla, quizás no llegaron a probarla. Si la probaron, ¿les salió o no? Anoten una o dos palabras sobre lo que pasó. Pase lo que haya pasado, está bien». Dales unos 3 minutos.
-2. «Integrantes del equipo verde, busquen una pareja del equipo amarillo que los observó construir la torre (pueden ser grupos de tres). Cuenten lo que intentaron con su acción de liderazgo nueva: qué probaron, qué pasó y qué podrían hacer distinto la próxima vez. Los del equipo amarillo, escuchen lo que les cuenta su pareja. Si quieren, usen las preguntas del papelógrafo. Si la otra persona quiere, denle sugerencias para la próxima».
-3. A los cinco minutos, que cambien los roles: ahora los del equipo amarillo cuentan lo que probaron construyendo el puente. A los cinco minutos: «Antes de escuchar lo que aprendieron, tómense un par de minutos para escribir en la columna de la derecha de la hoja algunas ideas de lo que podrían probar la próxima vez que estén en un grupo, sobre cualquier acción de liderazgo».
+1. "Miren su Hoja 1 y la acción en la que pusieron su nombre. Piensen qué pasó cuando la probaron. Quizás pudieron hacerla, quizás no llegaron a probarla. Si la probaron, ¿les salió o no? Anoten una o dos palabras sobre lo que pasó. Pase lo que haya pasado, está bien". Dales unos 3 minutos.
+2. "Integrantes del equipo verde, busquen una pareja del equipo amarillo que los observó construir la torre (pueden ser grupos de tres). Cuenten lo que intentaron con su acción de liderazgo nueva: qué probaron, qué pasó y qué podrían hacer distinto la próxima vez. Los del equipo amarillo, escuchen lo que les cuenta su pareja. Si quieren, usen las preguntas del papelógrafo. Si la otra persona quiere, denle sugerencias para la próxima".
+3. A los cinco minutos, que cambien los roles: ahora los del equipo amarillo cuentan lo que probaron construyendo el puente. A los cinco minutos: "Antes de escuchar lo que aprendieron, tómense un par de minutos para escribir en la columna de la derecha de la hoja algunas ideas de lo que podrían probar la próxima vez que estén en un grupo, sobre cualquier acción de liderazgo".
 4. A los dos o tres minutos, en ronda, conversen (la primera, la tercera, la séptima, la décima y las tres últimas son las más importantes):
    - ¿Qué cosas hizo cada equipo que lo ayudaron a tener éxito?
    - ¿Surgieron líderes? ¿Quiénes?
@@ -217,13 +217,13 @@ Los protagonistas analizan cómo les fue en el equipo para entender mejor lo com
    - Si pudieran hacer la actividad otra vez, ¿qué harían distinto para practicar las acciones de liderazgo que eligieron?
    - Piensen en un equipo o grupo en el que trabajaron antes: en la escuela, en el trabajo o un grupo de amigos decidiendo qué hacer el fin de semana. ¿Qué aprendieron hoy sobre estar en un equipo que les habría servido entonces?
    - Piensen en un equipo o grupo del que son parte y en una tarea o proyecto que van a hacer pronto (puede ser un grupo formal de la escuela o los amigos con los que se juntan). ¿Qué aprendieron hoy que pueden usar con ese grupo? Que compartan y anoten las ideas en su Hoja 1.
-5. Cerrá: «Hoy reforzamos la idea de que cada persona de un equipo tiene algo importante que el grupo necesita y que puede aportar: una sugerencia, ayudar a llegar a una decisión, abrir lugar para que otros aporten, escuchar o resumir lo que se dijo. También aprendimos que, en medio de una tarea complicada o con presión de tiempo, cuesta usar bien estas habilidades. Ser un líder efectivo es algo que se puede aprender. Enfocándose en las cualidades de los buenos líderes y buscando oportunidades para practicar acciones de liderazgo, pueden ir siendo líderes más efectivos. Guarden la hoja de hoy junto con "Soy líder". Los animo a practicar las acciones que eligieron cada vez que estén en un grupo. También vamos a poder practicarlas la próxima sesión, cuando miremos más de cerca el liderazgo y el trabajo en un proyecto en grupo».
+5. Cerrá: "Hoy reforzamos la idea de que cada persona de un equipo tiene algo importante que el grupo necesita y que puede aportar: una sugerencia, ayudar a llegar a una decisión, abrir lugar para que otros aporten, escuchar o resumir lo que se dijo. También aprendimos que, en medio de una tarea complicada o con presión de tiempo, cuesta usar bien estas habilidades. Ser un líder efectivo es algo que se puede aprender. Enfocándose en las cualidades de los buenos líderes y buscando oportunidades para practicar acciones de liderazgo, pueden ir siendo líderes más efectivos. Guarden la hoja de hoy junto con 'Soy líder'. Los animo a practicar las acciones que eligieron cada vez que estén en un grupo. También vamos a poder practicarlas la próxima sesión, cuando miremos más de cerca el liderazgo y el trabajo en un proyecto en grupo".
 
 ## Cierre
 La evaluación va integrada en la sesión: el primer objetivo se evalúa en las conversaciones de los pasos 5 y 7 de la práctica y en los pasos 1 y 2 de la aplicación; los dos objetivos, en la conversación final de la aplicación (sobre todo en las preguntas marcadas como más importantes).
 
 ### Papelógrafo: Acciones de liderazgo
-Completalo con las cualidades de liderazgo que identificó el grupo en «¿Qué Es un Líder?».
+Completalo con las cualidades de liderazgo que identificó el grupo en "¿Qué Es un Líder?".
 - Compartir una visión, una meta o un plan.
 - Inspirar y alentar a otros.
 - Aportar ideas.
@@ -252,7 +252,7 @@ Completalo con las cualidades de liderazgo que identificó el grupo en «¿Qué 
 
 ## Notas para el educador
 - Esta sesión es optativa. Si el tiempo es corto, se puede saltear y pasar directo a [El Ciclo del Proyecto](/activities/el-ciclo-del-proyecto/): puede alcanzar con que entiendan que hay distintos roles en un equipo que pueden elegir en el futuro.
-- La actividad «Equipo amarillo, equipo verde» está inspirada en *Design Your Own Games and Activities*, de Sivasailam Thiagarajan (2003), sin copiar ni adaptar su texto.
+- La actividad "Equipo amarillo, equipo verde" está inspirada en *Design Your Own Games and Activities*, de Sivasailam Thiagarajan (2003), sin copiar ni adaptar su texto.
 - En un grupo scout, la torre y el arco de papel son un buen anticipo de las construcciones de campamento: el mismo ejercicio de observación sirve después con bastones y sogas.
 
 ## Texto original completo de la actividad

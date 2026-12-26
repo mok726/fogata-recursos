@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/manualidades-con-plastico.jpg"
 original: false
 Origin: "Plastics Challenge Badge - FAO"
-version: "1.02"
+version: "1.03"
 permiso_opcional:
   - wagggs
 
@@ -85,7 +85,7 @@ references:
   - title: "Trash into treasure (actividad similar, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========

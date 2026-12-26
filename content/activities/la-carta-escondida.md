@@ -155,7 +155,7 @@ En un bosque, dos bandos acampan en lados opuestos. Un "traidor" del bando Rojo 
 ## Desarrollo
 Un gran juego de bosque entre dos bandos: uno trata de recuperar una carta secreta y el otro de conseguirla, siguiendo pistas.
 
-**La historia:** la tropa se divide en dos bandos, los «franceses» y los «prusianos» (los prusianos eran los habitantes de un antiguo reino alemán). Entre los prusianos hay un traidor que arregló con los franceses dejarles una carta con los planes prusianos escondida en un árbol, con una marca convenida.
+**La historia:** la tropa se divide en dos bandos, los "franceses" y los "prusianos" (los prusianos eran los habitantes de un antiguo reino alemán). Entre los prusianos hay un traidor que arregló con los franceses dejarles una carta con los planes prusianos escondida en un árbol, con una marca convenida.
 
 1. El mejor lugar es un bosque o un monte, aunque se puede jugar en otro terreno. Cada bando arma su campamento en un lado distinto del bosque.
 2. El traidor (en secreto, con los franceses) elige una marca para el árbol. El árbol tiene que estar cerca del centro del bosque.
@@ -184,10 +184,10 @@ The best situation for this game is a wood or copse, but it can be played on oth
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 12: «The Traitor's Letter». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 12: "The Traitor's Letter". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»). El «fusilamiento» del traidor se cambió por quedar eliminado, y se tiran pelotas de tenis o de papel en lugar de piñas.
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente"). El "fusilamiento" del traidor se cambió por quedar eliminado, y se tiran pelotas de tenis o de papel en lugar de piñas.
 
 ---

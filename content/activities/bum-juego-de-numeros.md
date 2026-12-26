@@ -4,8 +4,8 @@ title: "Buzz"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/bum-juego-de-numeros/"
-description: "En ronda se cuenta en voz alta, pero en lugar del 7, de los números que tienen un 7 y de los múltiplos de 7 hay que decir «Buzz»."
-summary: "Contar en ronda y decir «Buzz» en el 7 y sus múltiplos."
+description: "En ronda se cuenta en voz alta, pero en lugar del 7, de los números que tienen un 7 y de los múltiplos de 7 hay que decir \"Buzz\"."
+summary: "Contar en ronda y decir \"Buzz\" en el 7 y sus múltiplos."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -135,19 +135,19 @@ rama_rovers:
 # Buzz
 
 ## Resumen
-Un juego de números para pensar rápido. Se dice «Buzz» (se pronuncia «bas») en lugar de ciertos números.
+Un juego de números para pensar rápido. Se dice "Buzz" (se pronuncia "bas") en lugar de ciertos números.
 
 ## Desarrollo
 1. Los jugadores se sientan en ronda.
-2. Empiezan a contar en voz alta, uno por vez: el primero dice «1», el siguiente «2», y así.
-3. Cuando al que le toca le corresponde decir el 7, un número que tiene un 7 (17, 27, 70…) o un múltiplo de 7 (14, 21, 28…), en lugar del número tiene que decir «Buzz».
-4. Algunos casos especiales: el 71 se dice «buzz uno» y el 77, «buzz buzz».
-5. Si alguien se equivoca (dice el número en lugar de «Buzz», o dice «Buzz» donde no va), se vuelve a contar desde 1.
+2. Empiezan a contar en voz alta, uno por vez: el primero dice "1", el siguiente "2", y así.
+3. Cuando al que le toca le corresponde decir el 7, un número que tiene un 7 (17, 27, 70…) o un múltiplo de 7 (14, 21, 28…), en lugar del número tiene que decir "Buzz".
+4. Algunos casos especiales: el 71 se dice "buzz uno" y el 77, "buzz buzz".
+5. Si alguien se equivoca (dice el número en lugar de "Buzz", o dice "Buzz" donde no va), se vuelve a contar desde 1.
 6. Con dos errores, el jugador sale de la ronda.
 
 **Cómo se gana:** gana el último que queda.
 
-**Whizz Buzz (variante del original, más difícil):** además de «Buzz» para el 7, se dice «Whizz» (se pronuncia «uis») para el 5, los números con 5 y los múltiplos de 5. Por ejemplo: 57 es «whizz buzz»; 75 es «buzz whizz»; 35 es «whizz whizz buzz», porque tiene un 5, es múltiplo de 5 y es múltiplo de 7.
+**Whizz Buzz (variante del original, más difícil):** además de "Buzz" para el 7, se dice "Whizz" (se pronuncia "uis") para el 5, los números con 5 y los múltiplos de 5. Por ejemplo: 57 es "whizz buzz"; 75 es "buzz whizz"; 35 es "whizz whizz buzz", porque tiene un 5, es múltiplo de 5 y es múltiplo de 7.
 
 ### Variante: Para los más chicos
 Con lobatos, usá solo el 3 o el 5, que son más fáciles.
@@ -178,7 +178,7 @@ Players in circle. They count in turn, but whenever the number 7 comes, or a mul
 Exactly as for No. 2, except that as well as saying “ Buzz” for 7, the players also say “Whizz” for 5. E.g. 57 is “whizz buzz.” 75 is “buzz whizz.” 35 is “ whizz whizz buzz.” Being both a number with 5 in it, a multiple of 5, and a multiple of 7. For further details see No. 2.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 2, «Buzz» y n.º 26, «Whizz Buzz». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 2, "Buzz" y n.º 26, "Whizz Buzz". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -4,7 +4,7 @@ title: "Termómetro de Emociones"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/termometro-de-emociones/"
-description: "Un termómetro grande en el piso, de «tranquilo» a «a punto de explotar»: ante cada situación, cada uno se ubica según cuánto lo afectaría, y el grupo piensa cómo bajar la temperatura."
+description: "Un termómetro grande en el piso, de \"tranquilo\" a \"a punto de explotar\": ante cada situación, cada uno se ubica según cuánto lo afectaría, y el grupo piensa cómo bajar la temperatura."
 summary: "Medir cuánto nos afecta cada situación y cómo calmarnos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Feelings thermometer» (The Scout Association)"
+  - title: "Idea de base: \"Feelings thermometer\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/feelings-thermometer/"
 
 # ========== LICENCIA ==========
@@ -133,7 +133,7 @@ rama_rovers: []
 # Termómetro de Emociones
 
 ## Resumen
-En el piso hay un termómetro grande que va de azul («tranquilo») a rojo («a punto de explotar»). El dirigente lee situaciones y cada uno se para donde estaría su temperatura. Así se ve que la misma situación nos afecta distinto, y entre todos piensan cómo bajar la temperatura.
+En el piso hay un termómetro grande que va de azul ("tranquilo") a rojo ("a punto de explotar"). El dirigente lee situaciones y cada uno se para donde estaría su temperatura. Así se ve que la misma situación nos afecta distinto, y entre todos piensan cómo bajar la temperatura.
 
 ## Objetivos
 - Reconocer la intensidad de nuestras emociones.
@@ -162,7 +162,7 @@ En el piso hay un termómetro grande que va de azul («tranquilo») a rojo («a 
 ## Cierre
 - ¿Les sorprendió que alguien se ubicara muy distinto de ustedes?
 - ¿Qué técnica para bajar la temperatura les sirve más?
-- ¿Cómo podemos ayudar a un compañero que está «en rojo»?
+- ¿Cómo podemos ayudar a un compañero que está "en rojo"?
 
 ## Notas para el educador
 - Nadie está obligado a explicar su ubicación.

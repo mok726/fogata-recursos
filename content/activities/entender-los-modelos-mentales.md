@@ -5,14 +5,14 @@ duration: "2 horas"
 duration_detail: "Motivación 10 min, información 30 min, práctica 35 min, aplicación 35 min, evaluación 10 min. Se puede partir en dos encuentros."
 layout: "layouts/activity.njk"
 permalink: "/activities/entender-los-modelos-mentales/"
-description: "Los protagonistas descubren que actúan según la «imagen» que tienen en la cabeza: dibujan una mano sin mirarla, se ubican entre «de acuerdo» y «en desacuerdo», miran una situación desde varios puntos de vista y repasan con un visitante de otro planeta."
-summary: "Sesión del Cuerpo de Paz sobre los modelos mentales: «Dibujá una mano», el continuo de valores, «Distintos puntos de vista», «¿Quién construyó tu casa?» con el afiche personal y el juego del «Visitante de otro planeta»."
+description: "Los protagonistas descubren que actúan según la \"imagen\" que tienen en la cabeza: dibujan una mano sin mirarla, se ubican entre \"de acuerdo\" y \"en desacuerdo\", miran una situación desde varios puntos de vista y repasan con un visitante de otro planeta."
+summary: "Sesión del Cuerpo de Paz sobre los modelos mentales: \"Dibujá una mano\", el continuo de valores, \"Distintos puntos de vista\", \"¿Quién construyó tu casa?\" con el afiche personal y el juego del \"Visitante de otro planeta\"."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 1, Session 5: Understanding Mental Models»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 1, Session 5: Understanding Mental Models\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,14 +33,14 @@ momento: "día o noche"
 # ========== LOGÍSTICA ==========
 materials:
   - "Papel y lapiceras o lápices"
-  - "Carteles «De acuerdo», «En desacuerdo» y «No estoy seguro»"
+  - "Carteles \"De acuerdo\", \"En desacuerdo\" y \"No estoy seguro\""
   - "Fibras o crayones"
-  - "Papelógrafos: «Distintos puntos de vista» e «Influencias en mi modelo mental»"
-  - "Afiches personales de la sesión «Las Etapas de la Adolescencia»"
+  - "Papelógrafos: \"Distintos puntos de vista\" e \"Influencias en mi modelo mental\""
+  - "Afiches personales de la sesión \"Las Etapas de la Adolescencia\""
 tools: []
 responsible:
   - "Dirigente o docente"
-prep_time: "15 minutos (carteles, papelógrafos y preparar al «visitante»)"
+prep_time: "15 minutos (carteles, papelógrafos y preparar al \"visitante\")"
 participants: "8-30"
 participants_detail: "Grupo completo y equipos de 4 a 6"
 location: "Interior"
@@ -84,10 +84,10 @@ references:
     year: 2013
     series: "Life Skills and Leadership Manual (M0098)"
     url: "https://files.peacecorps.gov/library/M0098.pdf"
-  - title: "Jolts! Activities to Wake Up and Engage Your Participants (inspiró «Dibujá una mano»)"
+  - title: "Jolts! Activities to Wake Up and Engage Your Participants (inspiró \"Dibujá una mano\")"
     author: "Sivasailam Thiagarajan y Tracy Tagliati"
     year: 2011
-  - title: "Training to Imagine (inspiró «Visitante de otro planeta»)"
+  - title: "Training to Imagine (inspiró \"Visitante de otro planeta\")"
     author: "Kat Koppett"
     year: 2001
 
@@ -160,28 +160,28 @@ Identificar y entender los modelos mentales ayuda a conocerse a uno mismo y a la
 - En grupos chicos, cada protagonista identifica y describe al menos dos influencias importantes en sus valores personales.
 
 ## Preparación
-1. Hacé tres carteles: «De acuerdo», «En desacuerdo» y «No estoy seguro».
+1. Hacé tres carteles: "De acuerdo", "En desacuerdo" y "No estoy seguro".
 2. Prepará los papelógrafos (abajo) y tené a mano los afiches personales de [Las Etapas de la Adolescencia](/activities/etapas-de-la-adolescencia/). Quien no tenga afiche puede empezar uno mientras los demás completan el suyo.
-3. Antes de la evaluación, pedile a un voluntario (o a otro dirigente) que haga de visitante de otro planeta: solo tiene que decir algunas palabras en un idioma inventado; vos las vas a «traducir».
+3. Antes de la evaluación, pedile a un voluntario (o a otro dirigente) que haga de visitante de otro planeta: solo tiene que decir algunas palabras en un idioma inventado; vos las vas a "traducir".
 
 ## Desarrollo
 ### 1. Motivación: Dibujá una mano (10 minutos)
 Los protagonistas descubren que su mirada siempre es limitada.
-1. Repartí papel y lápiz: «Dibujen una mano. En unos segundos veo cómo van».
+1. Repartí papel y lápiz: "Dibujen una mano. En unos segundos veo cómo van".
 2. A los 45 segundos, cortá aunque haya quienes sigan dibujando. Preguntá cuántos miraron su mano o la de un compañero para dibujarla: seguramente muy pocos. Conversen:
    - Si no miraron su mano, ¿cómo la dibujaron? (Pensé cómo es una mano; la dibujé como siempre).
    - ¿Por qué tan pocos aprovecharon para mirar su mano? (Ya sabemos cómo es; no se nos ocurrió).
    - Es común que actuemos según una imagen o una idea que tenemos en la cabeza, en vez de mirar lo que nos rodea. ¿En qué otras situaciones hacemos algo o le respondemos a alguien sin usar la información que tenemos cerca? (Terminarle la frase a un amigo; contestar antes de que terminen la pregunta; decidir si alguien nos cae bien antes de conocerlo; decidir que no podemos hacer algo antes de probar; hacer un trabajo sin averiguar qué quería el docente o los padres).
    - ¿Qué imagen tenían de mí (o de los dirigentes, o de este curso) antes de conocernos? ¿Cómo la fueron cambiando?
-3. Explicá: «Cuando actuamos o hablamos según la "imagen" que tenemos en la cabeza, decimos que usamos un modelo mental: la forma en que miramos y pensamos el mundo. Se basa en nuestras experiencias, lo que nos dijeron nuestros padres, lo que aprendimos en la escuela, las enseñanzas de nuestra religión, nuestra cultura y muchas cosas más. Tener modelos mentales nos permite responder rápido y bien en muchas situaciones sin tener que detenernos a pensarlas: si el docente avisa que hay prueba la semana que viene, sabés qué esperar y cómo prepararte. Pero también nos puede hacer suponer cosas o ignorar información útil. Si alguien tiene el modelo mental de que "los médicos son varones", quizás respete menos a una médica. O le preste menos atención a una intendenta muy joven, si su modelo de intendente es una persona mayor. No podemos dejar de usar modelos mentales, pero sí podemos frenar y preguntarnos si nuestro modelo es correcto o si tenemos que sumar la información que nos rodea».
+3. Explicá: "Cuando actuamos o hablamos según la 'imagen' que tenemos en la cabeza, decimos que usamos un modelo mental: la forma en que miramos y pensamos el mundo. Se basa en nuestras experiencias, lo que nos dijeron nuestros padres, lo que aprendimos en la escuela, las enseñanzas de nuestra religión, nuestra cultura y muchas cosas más. Tener modelos mentales nos permite responder rápido y bien en muchas situaciones sin tener que detenernos a pensarlas: si el docente avisa que hay prueba la semana que viene, sabés qué esperar y cómo prepararte. Pero también nos puede hacer suponer cosas o ignorar información útil. Si alguien tiene el modelo mental de que 'los médicos son varones', quizás respete menos a una médica. O le preste menos atención a una intendenta muy joven, si su modelo de intendente es una persona mayor. No podemos dejar de usar modelos mentales, pero sí podemos frenar y preguntarnos si nuestro modelo es correcto o si tenemos que sumar la información que nos rodea".
 4. Invitá a hacer preguntas o a dar otros ejemplos de modelos mentales.
-5. Cerrá: «Es muy común actuar según nuestros modelos mentales sin fijarnos si hay más información. Por eso muchas veces deforman la realidad y nos llevan a decisiones poco realistas. Hoy vamos a ver de dónde vienen y cómo reconocerlos para no decidir a las apuradas».
+5. Cerrá: "Es muy común actuar según nuestros modelos mentales sin fijarnos si hay más información. Por eso muchas veces deforman la realidad y nos llevan a decisiones poco realistas. Hoy vamos a ver de dónde vienen y cómo reconocerlos para no decidir a las apuradas".
 
 ### 2. Información: El continuo de valores (30 minutos)
 Los protagonistas responden a una serie de frases ubicándose en el lugar que mejor expresa lo que piensan.
-1. Pegá «De acuerdo» en una punta del lugar, «En desacuerdo» en la otra y «No estoy seguro» en el medio: «Voy a decir algunas frases. Decidan si están de acuerdo o no y párense junto al cartel que corresponda. Si no saben qué piensan, vayan al del medio».
-2. Leé la primera frase (abajo) y dales tiempo para moverse: «No hay respuestas correctas o incorrectas, porque cada uno decidió según su modelo mental, y el de cada uno es un poco distinto. Miren dónde quedaron respecto de los demás. Formen un grupito con los que tienen cerca y cuéntense por qué se pararon ahí».
-3. Después de unos momentos, que algún grupito cuente sus razones: «Fíjense cómo los distintos modelos mentales explican que tengamos opiniones distintas, incluso sobre temas muy simples».
+1. Pegá "De acuerdo" en una punta del lugar, "En desacuerdo" en la otra y "No estoy seguro" en el medio: "Voy a decir algunas frases. Decidan si están de acuerdo o no y párense junto al cartel que corresponda. Si no saben qué piensan, vayan al del medio".
+2. Leé la primera frase (abajo) y dales tiempo para moverse: "No hay respuestas correctas o incorrectas, porque cada uno decidió según su modelo mental, y el de cada uno es un poco distinto. Miren dónde quedaron respecto de los demás. Formen un grupito con los que tienen cerca y cuéntense por qué se pararon ahí".
+3. Después de unos momentos, que algún grupito cuente sus razones: "Fíjense cómo los distintos modelos mentales explican que tengamos opiniones distintas, incluso sobre temas muy simples".
 4. Seguí con las demás frases. No hace falta conversar cada una; a medida que se vuelven más importantes o polémicas, pedí charlas breves para mostrar las diferencias. Podés cortar cuando hayan entendido la idea.
 5. Sentados, conversen:
    - ¿Cómo se sintieron al tener que opinar? ¿Y al estar en un grupo grande, en uno chico o solos?
@@ -189,41 +189,41 @@ Los protagonistas responden a una serie de frases ubicándose en el lugar que me
    - ¿Cómo fue compartir sus razones con quienes pensaban parecido? ¿Y escuchar a quienes eligieron lo contrario?
    - ¿Entendieron mejor a alguien, o cambiaron un poco de opinión, después de escuchar a alguien del otro lado?
    - ¿Cómo explican que haya opiniones tan distintas?
-6. Cerrá: «Las diferencias de opinión vienen de las distintas formas de ver el mundo: nuestros modelos mentales. A veces ni nos damos cuenta de cuánto influyen. Hablando de los nuestros y pidiéndoles a otros que expliquen los suyos, vemos más del mundo. Es como dibujar una mano mirándola, en vez de confiar solo en el recuerdo de cómo es».
+6. Cerrá: "Las diferencias de opinión vienen de las distintas formas de ver el mundo: nuestros modelos mentales. A veces ni nos damos cuenta de cuánto influyen. Hablando de los nuestros y pidiéndoles a otros que expliquen los suyos, vemos más del mundo. Es como dibujar una mano mirándola, en vez de confiar solo en el recuerdo de cómo es".
 
 ### 3. Práctica: Distintos puntos de vista (35 minutos)
-1. Explicá: «Venimos comparando cómo crecemos con cómo se construye una casa. Lo que ves desde la ventana de tu casa hacia la calle se ve muy distinto desde la ventana de la casa de enfrente. Vamos a imaginar cómo se ve una misma situación según el modelo mental de cada persona».
+1. Explicá: "Venimos comparando cómo crecemos con cómo se construye una casa. Lo que ves desde la ventana de tu casa hacia la calle se ve muy distinto desde la ventana de la casa de enfrente. Vamos a imaginar cómo se ve una misma situación según el modelo mental de cada persona".
 2. Entre todos, armen una lista de cinco o seis situaciones en las que podría haber desacuerdo y anotalas (por ejemplo: un amigo te pide ropa prestada; tus padres quieren que vuelvas temprano; un docente te reta en la escuela; alguien en la calle te pide plata).
-3. Mostrá el papelógrafo «Distintos puntos de vista» y formá grupos de tres a cinco: «Piensen cada situación desde el punto de vista de al menos tres personas distintas y conversen cuál podría ser el modelo mental de cada una (en el caso de la ropa: el amigo, quien tiene la ropa linda y los padres de esa persona). Traten de responder las preguntas del papelógrafo para cada una». Si querés, asigná una situación distinta a cada grupo.
+3. Mostrá el papelógrafo "Distintos puntos de vista" y formá grupos de tres a cinco: "Piensen cada situación desde el punto de vista de al menos tres personas distintas y conversen cuál podría ser el modelo mental de cada una (en el caso de la ropa: el amigo, quien tiene la ropa linda y los padres de esa persona). Traten de responder las preguntas del papelógrafo para cada una". Si querés, asigná una situación distinta a cada grupo.
 4. Cada grupo cuenta al menos una situación y los demás opinan. Conversen:
    - ¿Qué los sorprendió de los modelos mentales de los otros?
    - ¿Qué les costó al describir otros modelos mentales y puntos de vista?
    - ¿Qué entienden distinto de estas situaciones después de considerar más de un modelo mental?
    - ¿Qué le dirían a cada persona de las situaciones?
-5. Cerrá: «Cada uno tiene su "casa", con ventanas que deciden hacia dónde mira y cuánto ve. Aunque desde adentro, cómodos, veamos mucho, nunca vemos todo. Es importante "asomarse a la ventana" o "salir de la casa" y preguntarnos qué nos estamos perdiendo».
+5. Cerrá: "Cada uno tiene su 'casa', con ventanas que deciden hacia dónde mira y cuánto ve. Aunque desde adentro, cómodos, veamos mucho, nunca vemos todo. Es importante 'asomarse a la ventana' o 'salir de la casa' y preguntarnos qué nos estamos perdiendo".
 
 ### 4. Aplicación: ¿Quién construyó tu casa? (35 minutos)
 Los protagonistas identifican y describen al menos dos influencias importantes en sus valores.
-1. Explicá que los modelos mentales no son correctos ni incorrectos: «El modelo mental de una persona no es mejor que el de otra. Lo que yo veo desde mi ventana no es mejor ni peor que lo que ves vos: es distinto, porque construimos casas distintas, con ventanas que miran hacia distintos lados. Cuando tenemos claro cómo construimos nuestra "casa", podemos manejar mejor cómo respondemos a las personas distintas a nosotros».
-2. Devolvé los afiches personales. Armá parejas de gente que no se conozca mucho o que haya charlado poco hasta ahora. Mostrá el papelógrafo «Influencias en mi modelo mental»: «Cuéntenle a su compañero su afiche: los elementos, imágenes y palabras. Después hablen de los acontecimientos de su vida, las personas cercanas, sus experiencias y lo que aprendieron de la escuela, los parientes, los amigos, su religión y su cultura».
+1. Explicá que los modelos mentales no son correctos ni incorrectos: "El modelo mental de una persona no es mejor que el de otra. Lo que yo veo desde mi ventana no es mejor ni peor que lo que ves vos: es distinto, porque construimos casas distintas, con ventanas que miran hacia distintos lados. Cuando tenemos claro cómo construimos nuestra 'casa', podemos manejar mejor cómo respondemos a las personas distintas a nosotros".
+2. Devolvé los afiches personales. Armá parejas de gente que no se conozca mucho o que haya charlado poco hasta ahora. Mostrá el papelógrafo "Influencias en mi modelo mental": "Cuéntenle a su compañero su afiche: los elementos, imágenes y palabras. Después hablen de los acontecimientos de su vida, las personas cercanas, sus experiencias y lo que aprendieron de la escuela, los parientes, los amigos, su religión y su cultura".
 3. Dales unos 20 minutos. Después conversen todos (es algo personal: no insistas en que cuenten detalles; pueden responder sin contar su situación):
    - ¿Cómo se sintieron al describir las influencias que los hicieron quienes son?
    - ¿Qué aprendieron de ustedes al compartir su afiche?
    - ¿Qué los sorprendió de su compañero?
-4. Repartí fibras: «Ahora saben cosas nuevas de ustedes y de la "casa" que están construyendo. Agreguen al afiche palabras o frases sobre los acontecimientos, personas, tradiciones y demás que más los influyeron». Después, quienes quieran lo muestran.
-5. Cerrá: «Algunas influencias no las elegimos, como la familia en la que nacimos, nuestro género, la comunidad o la cultura. Otras sí, como los amigos con los que andamos o los valores que nos guían. Lo importante es que podemos usar todas para construir la "casa" que queremos para nuestro futuro». Guardá los afiches.
+4. Repartí fibras: "Ahora saben cosas nuevas de ustedes y de la 'casa' que están construyendo. Agreguen al afiche palabras o frases sobre los acontecimientos, personas, tradiciones y demás que más los influyeron". Después, quienes quieran lo muestran.
+5. Cerrá: "Algunas influencias no las elegimos, como la familia en la que nacimos, nuestro género, la comunidad o la cultura. Otras sí, como los amigos con los que andamos o los valores que nos guían. Lo importante es que podemos usar todas para construir la 'casa' que queremos para nuestro futuro". Guardá los afiches.
 
 ## Cierre
 ### Visitante de otro planeta (10 minutos)
-1. Presentá al invitado: «Hoy tenemos una visita muy especial, de un planeta del otro lado de la galaxia con una civilización muy inteligente. Estuvieron mirando nuestra clase y entendió todo lo que hablamos. Lamentablemente no habla ningún idioma de la Tierra, pero su idioma se aprende fácil: yo lo conozco bien y ustedes lo van a aprender rápido».
-2. «Distinguido visitante, ¿tiene alguna pregunta para el grupo sobre los valores y cómo los aprendemos?». El visitante habla en su idioma inventado y vos traducís: «Creo que pregunta si alguien puede nombrar dos o tres cosas que influyeron en su modelo mental». Respondan algunos.
-3. «Muy buena pregunta. ¿Tiene alguna otra?». Esta vez, en lugar de traducir, preguntá si alguien se anima a hacerlo (cualquier pregunta que se le ocurra vale como traducción) y que respondan.
+1. Presentá al invitado: "Hoy tenemos una visita muy especial, de un planeta del otro lado de la galaxia con una civilización muy inteligente. Estuvieron mirando nuestra clase y entendió todo lo que hablamos. Lamentablemente no habla ningún idioma de la Tierra, pero su idioma se aprende fácil: yo lo conozco bien y ustedes lo van a aprender rápido".
+2. "Distinguido visitante, ¿tiene alguna pregunta para el grupo sobre los valores y cómo los aprendemos?". El visitante habla en su idioma inventado y vos traducís: "Creo que pregunta si alguien puede nombrar dos o tres cosas que influyeron en su modelo mental". Respondan algunos.
+3. "Muy buena pregunta. ¿Tiene alguna otra?". Esta vez, en lugar de traducir, preguntá si alguien se anima a hacerlo (cualquier pregunta que se le ocurra vale como traducción) y que respondan.
 4. Seguí así. Si no se les ocurren preguntas, usá estas:
    - ¿Por qué es importante conocer nuestros modelos mentales? (Influyen en lo que pensamos y hacemos de formas que no siempre notamos).
    - ¿Cuáles son dos principios o valores que guían tu vida?
    - ¿De qué formas aprendiste tus valores? (De los padres, los mayores, los docentes, la comunidad).
    - ¿Qué factores influyeron en la formación de tus valores? (Género, edad, situación familiar, cultura).
-5. Cerrá: «¡Gracias por compartir con nuestro distinguido invitado lo que aprendieron! Ojalá esta charla les haya reforzado cómo se formaron nuestros valores y cómo nuestros modelos mentales siguen afectando cómo vemos el mundo. Tengan esto presente, porque la próxima vez vamos a ver cómo también nuestras emociones le dan forma a cómo vemos el mundo».
+5. Cerrá: "¡Gracias por compartir con nuestro distinguido invitado lo que aprendieron! Ojalá esta charla les haya reforzado cómo se formaron nuestros valores y cómo nuestros modelos mentales siguen afectando cómo vemos el mundo. Tengan esto presente, porque la próxima vez vamos a ver cómo también nuestras emociones le dan forma a cómo vemos el mundo".
 
 ## Frases para el continuo
 Elegí las adecuadas para tu grupo y cambiá las palabras que haga falta por otras de tu cultura. Lo importante es ir de frases poco importantes y poco polémicas a otras que despierten opiniones más fuertes.
@@ -255,7 +255,7 @@ Elegí las adecuadas para tu grupo y cambiá las palabras que haga falta por otr
 ## Notas para el educador
 - Las preguntas del visitante sirven para evaluar los dos objetivos.
 - Si la charla de la práctica se alarga y va bien, podés terminar ahí y hacer la aplicación en el encuentro siguiente. En ese caso, empezá repasando qué es un modelo mental: pueden volver a dibujar una mano y comentar qué hicieron distinto la segunda vez, y cómo usaron o cuestionaron su modelo mental.
-- En el original, el facilitador es un voluntario del Cuerpo de Paz y pregunta qué imagen tenían de un «voluntario estadounidense» antes de conocerlo; lo adaptamos a la imagen que tenían de los dirigentes o del curso.
+- En el original, el facilitador es un voluntario del Cuerpo de Paz y pregunta qué imagen tenían de un "voluntario estadounidense" antes de conocerlo; lo adaptamos a la imagen que tenían de los dirigentes o del curso.
 - Guardá los afiches personales: se usan en [Salir Adelante en los Momentos Difíciles](/activities/salir-adelante-en-los-momentos-dificiles/).
 
 ## Texto original completo de la actividad

@@ -5,14 +5,14 @@ duration: "1 hora 30 minutos"
 duration_detail: "Motivación 15 min, información 15 min, práctica 15 min, aplicación 30 min, evaluación 15 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/colaboracion/"
-description: "Los protagonistas cambian el «sí, pero» por el «sí, y además», aprenden a medir el nivel de acuerdo de un grupo del 1 al 4, lo usan para planear una salida y juegan a transformar contratiempos en oportunidades."
-summary: "Sesión del Cuerpo de Paz que cierra la unidad «Relacionarse con los demás»: «Sí, y además», los cuatro niveles de acuerdo, «Nos ponemos de acuerdo para una salida», el juego «¿Y si…? ¿Entonces qué?» con contratiempos y oportunidades, el visitante de otro planeta y un plan personal para resolver problemas."
+description: "Los protagonistas cambian el \"sí, pero\" por el \"sí, y además\", aprenden a medir el nivel de acuerdo de un grupo del 1 al 4, lo usan para planear una salida y juegan a transformar contratiempos en oportunidades."
+summary: "Sesión del Cuerpo de Paz que cierra la unidad \"Relacionarse con los demás\": \"Sí, y además\", los cuatro niveles de acuerdo, \"Nos ponemos de acuerdo para una salida\", el juego \"¿Y si…? ¿Entonces qué?\" con contratiempos y oportunidades, el visitante de otro planeta y un plan personal para resolver problemas."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Life Skills and Leadership Manual (M0098): «Unit 2, Session 8: Collaboration»"
+  - "Peace Corps – Life Skills and Leadership Manual (M0098): \"Unit 2, Session 8: Collaboration\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -36,8 +36,8 @@ materials:
   - "Papelógrafo, cinta o chinches"
   - "Lapiceras o lápices y papel"
   - "Reloj o cronómetro"
-  - "Papelógrafos: «Repaso» y «Los pasos para resolver problemas»"
-  - "Hojas: «Niveles de acuerdo» y «Resuelvo problemas a mi manera»"
+  - "Papelógrafos: \"Repaso\" y \"Los pasos para resolver problemas\""
+  - "Hojas: \"Niveles de acuerdo\" y \"Resuelvo problemas a mi manera\""
 tools: []
 responsible:
   - "Dirigente o docente"
@@ -149,7 +149,7 @@ image_prompt: "Teenagers in a community hall standing next to four large numbere
 # Colaboración
 
 ## Resumen
-Reconocer y valorar la colaboración es parte de una identidad positiva y de las competencias sociales. En esta sesión, la última de la unidad «Relacionarse con los demás», los protagonistas descubren cómo el «sí, pero» frena las ideas y el «sí, y además» las multiplica, aprenden una forma simple de medir cuánto acuerdo hay en un grupo y practican transformar los contratiempos en oportunidades.
+Reconocer y valorar la colaboración es parte de una identidad positiva y de las competencias sociales. En esta sesión, la última de la unidad "Relacionarse con los demás", los protagonistas descubren cómo el "sí, pero" frena las ideas y el "sí, y además" las multiplica, aprenden una forma simple de medir cuánto acuerdo hay en un grupo y practican transformar los contratiempos en oportunidades.
 
 ## Objetivos
 - Después de responder a una serie de frases cortas, cada protagonista practica al menos una forma constructiva de manejar los conflictos con sus amigos sin violencia ni peleas.
@@ -162,80 +162,80 @@ Reconocer y valorar la colaboración es parte de una identidad positiva y de las
 
 ## Desarrollo
 ### 1. Motivación: Sí, y además… (15 minutos)
-Los protagonistas practican el «sí, y además» en lugar del «sí, pero» para colaborar.
-1. En parejas: «Imaginen que van a planear algo divertido para hacer juntos el fin de semana. Antes, decidan quién es el "rojo" y quién el "azul". ¡Ya!».
-2. «Empieza el rojo: propone algo divertido para hacer juntos. El azul escucha y responde, pero su respuesta siempre tiene que empezar con "Sí, pero…" y dar una razón por la que no va a funcionar. El rojo propone otra cosa y el azul vuelve a decir "Sí, pero…". Sigan así hasta que les diga».
-3. Cortá a los dos minutos: «Rojos, ¿cómo se sintieron con el azul diciendo siempre "Sí, pero"?» (Desanimados; no fue divertido; cada vez costaba más pensar ideas). «¿Qué tan buenas les parecieron sus ideas? ¿Alguien decidió algo para hacer?» (Casi nadie habrá podido decidir).
-4. «Probemos otra vez. El rojo empieza igual, con una idea. Ahora el azul responde "Sí, y además podríamos…" y completa con otra idea. El rojo suma otra y el azul vuelve con "Sí, y además…", agregando cada vez. Por ejemplo: Rojo: "Salgamos a caminar". Azul: "Sí, y además podríamos llevar algo para comer". Rojo: "Yo puedo hacer sándwiches". Azul: "Sí, y además podríamos parar a tomar un helado después"».
+Los protagonistas practican el "sí, y además" en lugar del "sí, pero" para colaborar.
+1. En parejas: "Imaginen que van a planear algo divertido para hacer juntos el fin de semana. Antes, decidan quién es el 'rojo' y quién el 'azul'. ¡Ya!".
+2. "Empieza el rojo: propone algo divertido para hacer juntos. El azul escucha y responde, pero su respuesta siempre tiene que empezar con 'Sí, pero…' y dar una razón por la que no va a funcionar. El rojo propone otra cosa y el azul vuelve a decir 'Sí, pero…'. Sigan así hasta que les diga".
+3. Cortá a los dos minutos: "Rojos, ¿cómo se sintieron con el azul diciendo siempre 'Sí, pero'?" (Desanimados; no fue divertido; cada vez costaba más pensar ideas). "¿Qué tan buenas les parecieron sus ideas? ¿Alguien decidió algo para hacer?" (Casi nadie habrá podido decidir).
+4. "Probemos otra vez. El rojo empieza igual, con una idea. Ahora el azul responde 'Sí, y además podríamos…' y completa con otra idea. El rojo suma otra y el azul vuelve con 'Sí, y además…', agregando cada vez. Por ejemplo: Rojo: 'Salgamos a caminar'. Azul: 'Sí, y además podríamos llevar algo para comer'. Rojo: 'Yo puedo hacer sándwiches'. Azul: 'Sí, y además podríamos parar a tomar un helado después'".
 5. Cortá a los dos minutos y conversen:
    - Rojos, ¿cómo se sintieron esta vez? (Más divertido; me tomó en serio; fue más fácil; menos presión).
-   - Azules, ¿cómo fue pasar del «Sí, pero» al «Sí, y además»?
+   - Azules, ¿cómo fue pasar del "Sí, pero" al "Sí, y además"?
    - ¿Qué tan buenas fueron las ideas? ¿Más o menos interesantes y divertidas?
    - ¿Alguien decidió algo? (Casi todos habrán tenido por lo menos más ideas).
-   - ¿Por qué creen que el «Sí, y además» es más fácil o más divertido? (Porque abre la puerta a más posibilidades).
-6. «Decir "Sí, pero…" es como decir "No": desanima al otro a compartir ideas, frena la conversación y hace más difícil decidir o ponerse de acuerdo. Con "Sí, y además…" se abren más posibilidades: la gente tiene más ideas, se siente menos criticada y la solución aparece más fácil. Cuando las personas trabajan bien juntas, decimos que *colaboran*: están enfocadas en las mismas metas, que son buenas para todos».
-7. Cerrá: «Hoy vamos a hablar más de colaboración y a aprender formas de trabajar juntos para decidir o resolver problemas en un grupo o un equipo».
+   - ¿Por qué creen que el "Sí, y además" es más fácil o más divertido? (Porque abre la puerta a más posibilidades).
+6. "Decir 'Sí, pero…' es como decir 'No': desanima al otro a compartir ideas, frena la conversación y hace más difícil decidir o ponerse de acuerdo. Con 'Sí, y además…' se abren más posibilidades: la gente tiene más ideas, se siente menos criticada y la solución aparece más fácil. Cuando las personas trabajan bien juntas, decimos que *colaboran*: están enfocadas en las mismas metas, que son buenas para todos".
+7. Cerrá: "Hoy vamos a hablar más de colaboración y a aprender formas de trabajar juntos para decidir o resolver problemas en un grupo o un equipo".
 
 ### 2. Información: Niveles de acuerdo (15 minutos)
 Los protagonistas aprenden una forma de ver cuánto acuerdo hay en un grupo y de favorecer la colaboración.
-1. «Con el "Sí, y además" tuvieron más ideas y fue divertido; si hubieran planeado algo real, habrían logrado más. Cuando colaboramos, solemos lograr más y divertirnos en el proceso. Lo vimos también la vez pasada con los intereses (lo que de verdad queremos) y las posiciones (lo que creemos que tiene que pasar). Pero no se puede decir que sí todo el tiempo: quizás el otro propuso algo poco práctico o riesgoso, a veces cuesta encontrar los intereses en común, o el otro solo quiere aferrarse a su posición. ¿Cómo lograr más cuando la gente no parece querer colaborar? Les voy a mostrar una herramienta para cuando a un grupo le cuesta colaborar».
-2. Repartí la hoja «Niveles de acuerdo» y que un voluntario la lea.
-3. Adaptala con el grupo si hace falta: «¿Tienen sentido los niveles? ¿Los definirían de otra forma? Por ejemplo, el nivel 3 podría ser "más o menos de acuerdo" o "me parece bien y acompaño al grupo"». Para hacerlo más activo, los niveles se pueden mostrar con el cuerpo: 4, parado; 3, en cuclillas o apoyado en la pared; 2, sentado; 1, sentado con los brazos cruzados o la cabeza apoyada en la mesa. O que el grupo proponga posturas, recordando la comunicación no verbal de [Escucha Activa](/activities/escucha-activa/).
-4. Pegá los carteles en la pared (o ponelos en el piso): «Les voy a decir frases de ejemplo. Después de cada una, vayan al cartel que mejor describe su nivel de acuerdo: si están totalmente de acuerdo, al 4, y así». Si hay tiempo, que algunos cuenten por qué eligieron ese nivel. Usá dos o más:
+1. "Con el 'Sí, y además' tuvieron más ideas y fue divertido; si hubieran planeado algo real, habrían logrado más. Cuando colaboramos, solemos lograr más y divertirnos en el proceso. Lo vimos también la vez pasada con los intereses (lo que de verdad queremos) y las posiciones (lo que creemos que tiene que pasar). Pero no se puede decir que sí todo el tiempo: quizás el otro propuso algo poco práctico o riesgoso, a veces cuesta encontrar los intereses en común, o el otro solo quiere aferrarse a su posición. ¿Cómo lograr más cuando la gente no parece querer colaborar? Les voy a mostrar una herramienta para cuando a un grupo le cuesta colaborar".
+2. Repartí la hoja "Niveles de acuerdo" y que un voluntario la lea.
+3. Adaptala con el grupo si hace falta: "¿Tienen sentido los niveles? ¿Los definirían de otra forma? Por ejemplo, el nivel 3 podría ser 'más o menos de acuerdo' o 'me parece bien y acompaño al grupo'". Para hacerlo más activo, los niveles se pueden mostrar con el cuerpo: 4, parado; 3, en cuclillas o apoyado en la pared; 2, sentado; 1, sentado con los brazos cruzados o la cabeza apoyada en la mesa. O que el grupo proponga posturas, recordando la comunicación no verbal de [Escucha Activa](/activities/escucha-activa/).
+4. Pegá los carteles en la pared (o ponelos en el piso): "Les voy a decir frases de ejemplo. Después de cada una, vayan al cartel que mejor describe su nivel de acuerdo: si están totalmente de acuerdo, al 4, y así". Si hay tiempo, que algunos cuenten por qué eligieron ese nivel. Usá dos o más:
    - La jornada escolar debería ser más larga.
    - El fútbol es el mejor deporte para jugar o mirar.
    - A nuestra comunidad le haría falta mejor transporte para llegar a la ciudad más cercana.
    - La familia es lo más importante del mundo.
-   - Creo que soy bueno resolviendo problemas y conflictos. (El «yo» es cada protagonista, no el educador).
-5. Cerrá: «Los niveles de acuerdo ayudan a que la gente siga trabajando junta, porque le dan la oportunidad de explicar por qué algo le gusta o no. También sirven para resolver conflictos y buscar soluciones con otros. Vamos a practicar más. Quizás quieran probarlos también con su familia».
+   - Creo que soy bueno resolviendo problemas y conflictos. (El "yo" es cada protagonista, no el educador).
+5. Cerrá: "Los niveles de acuerdo ayudan a que la gente siga trabajando junta, porque le dan la oportunidad de explicar por qué algo le gusta o no. También sirven para resolver conflictos y buscar soluciones con otros. Vamos a practicar más. Quizás quieran probarlos también con su familia".
 
 ### 3. Práctica: Nos ponemos de acuerdo para una salida (15 minutos)
-1. «Los niveles de acuerdo sirven para decidir con una sola persona o con un grupo. Probemos todos juntos planeando una salida». Puede ser una salida real del grupo o imaginaria: aclará cuál es.
-2. Conversen: «¿Adónde les gustaría ir? ¿Qué les gustaría hacer?».
+1. "Los niveles de acuerdo sirven para decidir con una sola persona o con un grupo. Probemos todos juntos planeando una salida". Puede ser una salida real del grupo o imaginaria: aclará cuál es.
+2. Conversen: "¿Adónde les gustaría ir? ¿Qué les gustaría hacer?".
 3. Cuando hayan hecho una lista y conversado, anunciá vos una decisión sobre adónde ir y qué hacer (no hace falta que se haga; es para practicar los niveles).
-4. «Vamos a ver el nivel de acuerdo de cada uno: levanten 1, 2, 3 o 4 dedos. Primero, ¿qué tan de acuerdo están con adónde vamos?». Repetí con las actividades, qué van a hacer, qué materiales necesitan, etc.
+4. "Vamos a ver el nivel de acuerdo de cada uno: levanten 1, 2, 3 o 4 dedos. Primero, ¿qué tan de acuerdo están con adónde vamos?". Repetí con las actividades, qué van a hacer, qué materiales necesitan, etc.
 5. Si una o más personas no pueden apoyar la decisión (nivel 1), conversen qué hacer: volver a revisar la decisión, conversar más o dejarla unos días. Si nadie marcó 1, conversen qué pasaría si alguien lo hubiera hecho. Y preguntá:
    - ¿Cómo podrían servir los niveles de acuerdo en los pasos para resolver problemas? (Al definir el problema; al pesar pros y contras; al decidir qué opción tomar).
    - ¿Y en PENSÁ? (En *Pará*, para acordar qué hay que decidir; en *Seleccioná*, para asegurarse de que a todos les guste la opción; en *Analizá*, para ver si a todos les gustó cómo salió).
    - ¿Cómo podrían adaptarlos para manejar conflictos con sus amigos? (Una vez que descubrieron los intereses de cada uno, pueden ver qué tan conforme está cada uno con la solución).
-6. Cerrá: «Los acuerdos aumentan la colaboración y son la base de una relación. Ser flexible con las propias ideas y aceptar las de otros ayuda a construir comunidad. Los niveles de acuerdo ayudan a evitar o resolver conflictos y a resolver problemas, porque aumentan la colaboración».
+6. Cerrá: "Los acuerdos aumentan la colaboración y son la base de una relación. Ser flexible con las propias ideas y aceptar las de otros ayuda a construir comunidad. Los niveles de acuerdo ayudan a evitar o resolver conflictos y a resolver problemas, porque aumentan la colaboración".
 
 ### 4. Aplicación: ¿Y si…? ¿Entonces qué? (30 minutos)
 Los protagonistas analizan contratiempos y descubren las oportunidades que esconden.
-1. «En la primera ronda, los azules decían siempre "Sí, pero": era como poner un gran cartel de "PARE". A veces todos están en el nivel 4, colaborando, y aun así aparece un "no" o un "PARE". Y no siempre viene de una persona: a veces algo que no controlamos sale mal. Por más que planeemos, pasa algo inesperado. Estos contratiempos pueden aparecer al resolver problemas, pero muchas veces crean una oportunidad para que pase algo bueno. Es como decirle "Sí, y además" a una idea loca y transformarla en algo útil. ¡Hace falta práctica!».
-2. Contá los ejemplos: «En un pueblo estaban construyendo un centro juvenil y el que hacía casi toda la obra se lastimó la espalda. Fue un contratiempo. La gente se dio cuenta de cuánto quería el centro, y se sumaron todos, de abuelas a chiquitos, jóvenes y adultos fuertes. Cada uno encontró algo para aportar y entre todos terminaron la obra mientras el constructor daba indicaciones desde una silla. Todo el pueblo quedó orgulloso y agradecido, y durante años trabajaron para mantenerlo en buen estado. Otro ejemplo: un pueblo se inundó y se quedó sin luz. La gente iba a perder la comida de las heladeras, así que se juntaron y compartieron todo: hicieron grandes desayunos y cenas comunitarias. Algunos se conocieron por primera vez. Fue tan lindo que, cuando volvió la luz, siguieron compartiendo comidas. Años después, todavía hacen una cena comunitaria una vez por mes».
+1. "En la primera ronda, los azules decían siempre 'Sí, pero': era como poner un gran cartel de 'PARE'. A veces todos están en el nivel 4, colaborando, y aun así aparece un 'no' o un 'PARE'. Y no siempre viene de una persona: a veces algo que no controlamos sale mal. Por más que planeemos, pasa algo inesperado. Estos contratiempos pueden aparecer al resolver problemas, pero muchas veces crean una oportunidad para que pase algo bueno. Es como decirle 'Sí, y además' a una idea loca y transformarla en algo útil. ¡Hace falta práctica!".
+2. Contá los ejemplos: "En un pueblo estaban construyendo un centro juvenil y el que hacía casi toda la obra se lastimó la espalda. Fue un contratiempo. La gente se dio cuenta de cuánto quería el centro, y se sumaron todos, de abuelas a chiquitos, jóvenes y adultos fuertes. Cada uno encontró algo para aportar y entre todos terminaron la obra mientras el constructor daba indicaciones desde una silla. Todo el pueblo quedó orgulloso y agradecido, y durante años trabajaron para mantenerlo en buen estado. Otro ejemplo: un pueblo se inundó y se quedó sin luz. La gente iba a perder la comida de las heladeras, así que se juntaron y compartieron todo: hicieron grandes desayunos y cenas comunitarias. Algunos se conocieron por primera vez. Fue tan lindo que, cuando volvió la luz, siguieron compartiendo comidas. Años después, todavía hacen una cena comunitaria una vez por mes".
 3. Formá dos equipos: a la derecha, los que cumplen años de enero a junio; a la izquierda, de julio a diciembre. Si alguien no sabe su fecha de nacimiento (consultalo antes con alguien de la comunidad), usá la estación preferida. Si quedan muy desparejos, pasá un mes de un equipo al otro. Con grupos muy grandes, armá tres o cuatro equipos, para que cada uno pueda aportar más.
-4. «Piensen cosas que les gustaría cambiar en su comunidad, en la escuela o incluso problemas más grandes de la sociedad. Elijan con su grupo varias situaciones en las que estén todos de acuerdo, que:
+4. "Piensen cosas que les gustaría cambiar en su comunidad, en la escuela o incluso problemas más grandes de la sociedad. Elijan con su grupo varias situaciones en las que estén todos de acuerdo, que:
    - tengan algún conflicto: gente con ideas muy distintas, en lados opuestos, o situaciones que hay que mejorar o que causan incomodidad o daño;
    - tengan soluciones posibles: que se les ocurran rápido formas de encararlas, aunque no sean fáciles;
-   - a todos les parezcan importantes: con los niveles de acuerdo, todos tienen que estar en 3 o 4».
+   - a todos les parezcan importantes: con los niveles de acuerdo, todos tienen que estar en 3 o 4".
    Por ejemplo: crear o mejorar un lugar de encuentro para jóvenes (una plaza, una cancha, un club); más oportunidades de trabajo o emprendimientos en la comunidad; sacar el basural del pueblo de al lado de un arroyo o una fuente de agua.
-5. Dales unos 10 minutos para elegir al menos cinco problemas concretos. Si les cuesta decidir: «Con la próxima idea que alguien diga, todos aplauden y dicen "¡Sí! ¡Buenísima idea!" (es como el "Sí, y además"). Esa será uno de sus problemas para el juego. Sigan así hasta tener cinco».
-6. Explicá el juego: «Cada equipo va a resolver problemas y a desafiar al otro proponiendo contratiempos. Gana el equipo que mejor transforme los contratiempos en oportunidades y siga resolviendo su problema. Empieza el equipo que tenga al más alto (o al más bajo). Alguien del equipo cuenta uno de sus problemas y cómo se podría resolver, y sus compañeros pueden ayudar a explicar. Apenas alguien del otro equipo tiene un contratiempo, grita: "¿Y si ___? ¿Entonces qué oportunidad ven?". Por ejemplo: "¿Y si viene una tormenta fuerte y los recursos tienen que ir para ahí en vez de a su proyecto? ¿Entonces qué oportunidad ven?". El equipo tiene que ponerse de acuerdo rápido en cómo darlo vuelta para que sea una oportunidad. Si la respuesta tiene sentido, gana un punto. Después le toca al otro equipo contar un problema, y el primero trata de complicarlo con un contratiempo. Cuando vuelve el turno, el equipo puede seguir con el mismo problema o elegir otro de su lista. Vamos a ir y venir entre los equipos durante 15 a 20 minutos, así que piensen rápido y mantengan el ritmo». Con más de dos equipos, cuando uno cuenta su problema, cualquier otro puede gritar un contratiempo; asegurate de que todos tengan su turno.
-7. Algunos consejos: hagan una o dos rondas de prueba hasta que tome ritmo; alentalos a pensar rápido y a no «sobrepensar», pero que las respuestas tengan sentido; alentá a todos los equipos y mantené la energía.
-8. Sería genial que los ganadores tuvieran un premio, aunque sea un rol de liderazgo, algún privilegio en el grupo o en el lugar, o pasar un rato más con vos. Como mínimo, un aplauso bien fuerte. Felicitá al ganador y a todos, y cerrá: «Puede ser divertido transformar algo que parece negativo en algo positivo, y da más energía que pasarse el tiempo hablando de lo que no anda. Cuando el "Sí, pero" o el "PARE" vienen de cosas que no podemos controlar, hace falta la colaboración de gente que trabaje junta y comparta ideas para encontrar una solución. Es como ver el elefante entero: todos tienen algo para aportar. ¡Eso es colaborar!».
+5. Dales unos 10 minutos para elegir al menos cinco problemas concretos. Si les cuesta decidir: "Con la próxima idea que alguien diga, todos aplauden y dicen '¡Sí! ¡Buenísima idea!' (es como el 'Sí, y además'). Esa será uno de sus problemas para el juego. Sigan así hasta tener cinco".
+6. Explicá el juego: "Cada equipo va a resolver problemas y a desafiar al otro proponiendo contratiempos. Gana el equipo que mejor transforme los contratiempos en oportunidades y siga resolviendo su problema. Empieza el equipo que tenga al más alto (o al más bajo). Alguien del equipo cuenta uno de sus problemas y cómo se podría resolver, y sus compañeros pueden ayudar a explicar. Apenas alguien del otro equipo tiene un contratiempo, grita: '¿Y si ___? ¿Entonces qué oportunidad ven?'. Por ejemplo: '¿Y si viene una tormenta fuerte y los recursos tienen que ir para ahí en vez de a su proyecto? ¿Entonces qué oportunidad ven?'. El equipo tiene que ponerse de acuerdo rápido en cómo darlo vuelta para que sea una oportunidad. Si la respuesta tiene sentido, gana un punto. Después le toca al otro equipo contar un problema, y el primero trata de complicarlo con un contratiempo. Cuando vuelve el turno, el equipo puede seguir con el mismo problema o elegir otro de su lista. Vamos a ir y venir entre los equipos durante 15 a 20 minutos, así que piensen rápido y mantengan el ritmo". Con más de dos equipos, cuando uno cuenta su problema, cualquier otro puede gritar un contratiempo; asegurate de que todos tengan su turno.
+7. Algunos consejos: hagan una o dos rondas de prueba hasta que tome ritmo; alentalos a pensar rápido y a no "sobrepensar", pero que las respuestas tengan sentido; alentá a todos los equipos y mantené la energía.
+8. Sería genial que los ganadores tuvieran un premio, aunque sea un rol de liderazgo, algún privilegio en el grupo o en el lugar, o pasar un rato más con vos. Como mínimo, un aplauso bien fuerte. Felicitá al ganador y a todos, y cerrá: "Puede ser divertido transformar algo que parece negativo en algo positivo, y da más energía que pasarse el tiempo hablando de lo que no anda. Cuando el 'Sí, pero' o el 'PARE' vienen de cosas que no podemos controlar, hace falta la colaboración de gente que trabaje junta y comparta ideas para encontrar una solución. Es como ver el elefante entero: todos tienen algo para aportar. ¡Eso es colaborar!".
 
 ## Cierre
 ### Visitante de otro planeta (15 minutos)
-1. Pedí un voluntario que haga de visitante de otro planeta y traelo al frente: «Observaste a nuestro grupo mientras trabajábamos en resolver problemas, buscar soluciones, colaborar y resolver conflictos. En un minuto, en el idioma de tu planeta, contanos lo principal que viste y aprendiste. Como sos de otro planeta no te vamos a entender, pero no te preocupes: vamos a tener un traductor».
-2. Pedí otro voluntario para traducir: «Gracias por ofrecer tus servicios de traducción. Escuchá con atención al visitante y después contanos en nuestro idioma lo que observó sobre resolver problemas, buscar soluciones, colaborar y resolver conflictos. Podés mirar el papelógrafo "Repaso"».
-3. El visitante habla unos segundos en su idioma (seguramente el grupo se ría). Después, ya más en serio, el traductor cuenta lo que «dijo», con las ideas clave de la unidad. Según el tiempo, otro voluntario puede traducir otro comentario.
-4. Repartí la hoja «Resuelvo problemas a mi manera»: «Tener un plan para manejar conflictos o resolver problemas antes de que se vayan de las manos es una gran forma de evitar que se pongan feos o violentos. Tener presentes las estrategias hace más fácil usarlas cuando llega el momento. Tómense unos minutos para completar la hoja, que es como su plan de acción personal: qué estrategias quieren usar, en qué situación les servirían y con quién pueden practicarlas o necesitar usarlas».
+1. Pedí un voluntario que haga de visitante de otro planeta y traelo al frente: "Observaste a nuestro grupo mientras trabajábamos en resolver problemas, buscar soluciones, colaborar y resolver conflictos. En un minuto, en el idioma de tu planeta, contanos lo principal que viste y aprendiste. Como sos de otro planeta no te vamos a entender, pero no te preocupes: vamos a tener un traductor".
+2. Pedí otro voluntario para traducir: "Gracias por ofrecer tus servicios de traducción. Escuchá con atención al visitante y después contanos en nuestro idioma lo que observó sobre resolver problemas, buscar soluciones, colaborar y resolver conflictos. Podés mirar el papelógrafo 'Repaso'".
+3. El visitante habla unos segundos en su idioma (seguramente el grupo se ría). Después, ya más en serio, el traductor cuenta lo que "dijo", con las ideas clave de la unidad. Según el tiempo, otro voluntario puede traducir otro comentario.
+4. Repartí la hoja "Resuelvo problemas a mi manera": "Tener un plan para manejar conflictos o resolver problemas antes de que se vayan de las manos es una gran forma de evitar que se pongan feos o violentos. Tener presentes las estrategias hace más fácil usarlas cuando llega el momento. Tómense unos minutos para completar la hoja, que es como su plan de acción personal: qué estrategias quieren usar, en qué situación les servirían y con quién pueden practicarlas o necesitar usarlas".
 5. Cerrá pidiendo que cada uno comparta una estrategia que piensa usar. Recordales que en una o dos semanas les vas a preguntar cómo les va.
 
 ## Papelógrafos
 **Repaso**
-- Buscar los puntos de vista de los demás (para ver el «elefante» entero).
+- Buscar los puntos de vista de los demás (para ver el "elefante" entero).
 - Seguir los pasos para resolver problemas.
 - Pesar los pros y los contras de las opciones.
-- Usar el «Sí, y además…» en lugar del «Sí, pero…».
+- Usar el "Sí, y además…" en lugar del "Sí, pero…".
 - Usar los niveles de acuerdo.
 - Encontrar las oportunidades positivas en los contratiempos.
 
 **Los pasos para resolver problemas**: 1. Definir el problema · 2. Sumar a otros · 3. Describir el mejor resultado posible · 4. Hacer una lista de opciones · 5. Pesar los pros y los contras · 6. Decidir qué opción tomar
 
 ## Hoja: Niveles de acuerdo
-Al decidir en grupo, primero se conversa y cada uno puede plantear dudas y apoyos. Cuando se propone una decisión o un rumbo, llega el momento de «votar» para ver qué tan de acuerdo está cada uno con avanzar. Cada uno dice el número que corresponde:
+Al decidir en grupo, primero se conversa y cada uno puede plantear dudas y apoyos. Cuando se propone una decisión o un rumbo, llega el momento de "votar" para ver qué tan de acuerdo está cada uno con avanzar. Cada uno dice el número que corresponde:
 
 | N.º | Nivel de acuerdo | Qué significa |
 |---|---|---|
@@ -246,10 +246,10 @@ Al decidir en grupo, primero se conversa y cada uno puede plantear dudas y apoyo
 
 ## Hoja: Resuelvo problemas a mi manera
 1. Elegí las dos estrategias que más te gustan para resolver problemas y conflictos, y tratá de practicarlas en los próximos días y semanas para tener mejores relaciones. Marcalas con una X:
-   - ☐ Buscar los puntos de vista de los demás (para ver el «elefante» entero).
+   - ☐ Buscar los puntos de vista de los demás (para ver el "elefante" entero).
    - ☐ Seguir los pasos para resolver problemas.
    - ☐ Pesar los pros y los contras de las opciones.
-   - ☐ Usar el «Sí, y además…» en lugar del «Sí, pero…».
+   - ☐ Usar el "Sí, y además…" en lugar del "Sí, pero…".
    - ☐ Usar los niveles de acuerdo.
    - ☐ Encontrar las oportunidades positivas en los contratiempos.
    - ☐ Una estrategia propia: ______
@@ -259,7 +259,7 @@ Al decidir en grupo, primero se conversa y cada uno puede plantear dudas y apoyo
 ¡En unas semanas te preguntamos cómo te están funcionando!
 
 ## Notas para el educador
-- «Nos ponemos de acuerdo para una salida» sirve para evaluar el primer objetivo; el visitante y la hoja final, el segundo.
+- "Nos ponemos de acuerdo para una salida" sirve para evaluar el primer objetivo; el visitante y la hoja final, el segundo.
 - Los niveles de acuerdo son muy útiles en el Consejo de Patrulla o la Asamblea de la Unidad.
 
 ## Texto original completo de la actividad

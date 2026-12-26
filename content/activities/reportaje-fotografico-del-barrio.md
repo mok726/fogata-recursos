@@ -9,9 +9,9 @@ summary: "Un día recorriendo y fotografiando el barrio para contarlo en una mue
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Reportaje fotográfico», área Sociabilidad, p. 188. Idea original: Luis Felipe Fantini, Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Reportaje fotográfico\", área Sociabilidad, p. 188. Idea original: Luis Felipe Fantini, Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "muestra"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -135,17 +135,17 @@ Cada patrulla elige un lugar de su barrio y, durante un día entero, lo recorre 
 De la muestra pueden salir actividades de servicio: arreglar una plaza, plantar árboles, limpiar un baldío, crear un espacio de juegos, llevar una carpeta a las autoridades, colaborar con una escuela o una parroquia, hacer algo junto a otras organizaciones del barrio.
 
 ## Notas para el educador
-- Para Caminantes y Rovers, la colección tiene una versión con más foco artístico: «Safari Fotográfico Urbano».
+- Para Caminantes y Rovers, la colección tiene una versión con más foco artístico: "Safari Fotográfico Urbano".
 - Permiso antes de fotografiar a alguien de cerca, y más para exponer la foto. Con chicos, nunca sin el permiso de sus adultos.
 - Que cada patrulla vaya con un adulto o con autorización, plan de horarios y puntos de encuentro.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Reportaje fotográfico». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Reportaje fotográfico". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Reportaje fotográfico» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Reportaje fotográfico" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 REPORTAJE
 

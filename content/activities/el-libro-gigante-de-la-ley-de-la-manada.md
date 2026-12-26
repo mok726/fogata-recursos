@@ -8,9 +8,9 @@ summary: "Cada seisena charla un artículo de la Ley y lo dibuja en una página 
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «El libro gigante de la ley de la Manada», área Carácter, p. 87. REME, en base a una idea del libro «Campamento urbano, una propuesta para el tiempo libre en la ciudad» de H. Otero y X. Iglesias (Editorial CCS, Madrid)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"El libro gigante de la ley de la Manada\", área Carácter, p. 87. REME, en base a una idea del libro \"Campamento urbano, una propuesta para el tiempo libre en la ciudad\" de H. Otero y X. Iglesias (Editorial CCS, Madrid)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "dibujo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -77,7 +77,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2001
-  - entity: "REME, en base a una idea del libro «Campamento urbano, una propuesta para el tiempo libre en la ciudad» de H. Otero y X. Iglesias (Editorial CCS, Madrid)"
+  - entity: "REME, en base a una idea del libro \"Campamento urbano, una propuesta para el tiempo libre en la ciudad\" de H. Otero y X. Iglesias (Editorial CCS, Madrid)"
     role: "idea original y redacción (según el libro)"
     year: 2001
   - entity: "Mariano S. Cosentino"
@@ -133,7 +133,7 @@ La Manada arma un libro gigante con su Ley, contada desde la mirada de lobatos y
 1. Recordá la actividad, explicá cómo van a trabajar y aclarás dudas. Se arman tantos grupos como artículos tiene la Ley: cada grupo recibe uno y los materiales.
 2. **Charla.** Cada grupo conversa sobre su artículo: qué significa, por qué es importante vivirlo, en qué se nota, cómo nos sentimos cuando hacemos algo que va en contra, cómo se ve en la familia y con los amigos, cómo podemos ayudar a que otros lo vivan. Los dirigentes acompañan para enfocar la charla y responder dudas.
 3. **La página.** Con los materiales, cada grupo deja volar la imaginación y presenta en forma gráfica sus conclusiones. El estilo y la técnica los elige cada grupo: lo único importante es que se vea cómo entienden ese artículo.
-4. Se unen las páginas y se arma el libro. Si quieren, agregan portada, dedicatoria, presentación de «los autores», etc.
+4. Se unen las páginas y se arma el libro. Si quieren, agregan portada, dedicatoria, presentación de "los autores", etc.
 5. El libro viaja por turnos a la casa de cada uno, para compartirlo con la familia: así las familias conocen lo que se hace en la Manada.
 
 ## Cierre
@@ -141,11 +141,11 @@ A la semana siguiente, charlen sobre la actividad. Más adelante, cuando el libr
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «El libro gigante de la ley de la Manada». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "El libro gigante de la ley de la Manada". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El libro gigante de la ley de la Manada» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El libro gigante de la ley de la Manada" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL LIBRO GIGANTE DE LA LEY DE LA MANADA**
 

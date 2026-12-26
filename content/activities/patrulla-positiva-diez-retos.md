@@ -9,7 +9,7 @@ summary: "Diez retos cortos de bienestar, empatía y liderazgo para hacer en pat
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – Positivity Patrol (2020): «Join the Positivity Patrol: ten challenges»"
+- "AMGS – Positivity Patrol (2020): \"Join the Positivity Patrol: ten challenges\""
 original: false
 Origin: "AMGS - Patrulla Positiva"
 version: "DRAFT"
@@ -71,7 +71,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «Join the Positivity Patrol» (2020), respuesta de las Guías y Guías Scouts a la pandemia de COVID-19. Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"Join the Positivity Patrol\" (2020), respuesta de las Guías y Guías Scouts a la pandemia de COVID-19. Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -160,7 +160,7 @@ Elegí con la patrulla en qué orden hacer los retos y cuándo compartir los res
 
 **Reto 2: valores en acción.** En los momentos difíciles es todavía más importante elegir según nuestros valores. Pensá en tu Promesa: ¿cómo actuar siguiendo la Ley?
 1. Grabá un video o prepará una presentación corta diciendo tu Promesa o haciendo algo positivo por vos, por los demás o por tu comunidad.
-2. *Inspirá a otros:* contá cuál va a ser tu acción. Empezá diciendo tu nombre y «Prometo…».
+2. *Inspirá a otros:* contá cuál va a ser tu acción. Empezá diciendo tu nombre y "Prometo…".
 3. Hacelo con tu uniforme y tu saludo, para que tus hermanos scouts te reconozcan.
 4. Después, empezá tu acción y contá cómo te fue.
 
@@ -198,7 +198,7 @@ Compartí tus consejos para ser la mejor versión de vos, aunque las cosas esté
 Al terminar los diez retos, la patrulla se junta: ¿qué reto les costó más? ¿Cuál les gustó más? ¿Qué cambió en ustedes y en su patrulla? Se pueden reconocer los logros en un fogón o en la reunión de la Unidad.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - El original se escribió durante el aislamiento por la COVID-19 y proponía compartir cada reto en redes con las etiquetas #PositivityPatrol y la de cada reto (#TreatYourselfKindly, #ValuesIntoAction, #UnderstandOthers, #TheBestYou, #LeaderLikeYou, #PictureThis, #ImpactFromHome, #WonderfulWomen, #InThePicture, #LearningFromMyself). Acá se cambió el aislamiento por cualquier momento difícil o de cambio, y las redes por la patrulla.
 - Los retos 3 y 5 implican hablar con otras personas o contar cosas de ellas: pedir siempre su permiso antes.
 - Con los Caminantes y Rovers, los diez retos pueden ser parte de su progresión personal o de un desafío de liderazgo.
@@ -206,4 +206,4 @@ Al terminar los diez retos, la patrulla se junta: ¿qué reto les costó más? �
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2020. *Join the Positivity Patrol: a Girl Guide Girl Scout response to COVID-19*: «Join the Positivity Patrol: ten challenges». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2020. *Join the Positivity Patrol: a Girl Guide Girl Scout response to COVID-19*: "Join the Positivity Patrol: ten challenges". Traducción y adaptación: Fogata de Recursos.

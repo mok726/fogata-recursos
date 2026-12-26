@@ -183,7 +183,7 @@ Talla una escultura en un pedazo de madera usando como inspiración un desastre.
 ## Cierre
 - ¿Qué aprendiste sobre los desastres naturales y su impacto?
 - ¿Cómo puede el arte ayudar a las personas a lidiar con la tragedia?
-- ¿Qué compromiso adquieres para apoyar a las comunidades afectadas por desastres?
+- ¿Qué compromiso asumís para apoyar a las comunidades afectadas por desastres?
 
 ---
 ## Texto original completo de la actividad

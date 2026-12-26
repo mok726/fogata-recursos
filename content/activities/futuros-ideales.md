@@ -8,7 +8,7 @@ summary: "Imaginar en afiches un mundo mejor dentro de diez años y pensar cómo
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 32, «Futuros ideales»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 32, \"Futuros ideales\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -54,7 +54,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (secundaria), en español (PDF)"
   icon: "pdf"
 - url: "https://www.oxfam.org.uk/education/resources/get-global"
-  caption: "Material completo en que se basa: Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 18"
+  caption: "Material completo en que se basa: Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 18"
   icon: "link"
 files: []
 references:
@@ -63,14 +63,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300125-1, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Secondary_School_Teachers_Spanish.pdf"
-- title: "Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 18"
+- title: "Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 18"
   url: "https://www.oxfam.org.uk/education/resources/get-global"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Futuros ideales», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, «Get Global! A skills-based approach to active global citizenship» (2003), p. 18; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Futuros ideales\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Oxfam, \"Get Global! A skills-based approach to active global citizenship\" (2003), p. 18; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -119,7 +119,7 @@ rama_rovers:
 # Futuros Ideales
 
 ## Resumen
-Una charla y una actividad creativa para que los chicos imaginen un «mundo mejor».
+Una charla y una actividad creativa para que los chicos imaginen un "mundo mejor".
 
 ## Objetivos
 - Sentirse responsables como ciudadanos del mundo cuyas acciones afectan a los demás.
@@ -138,7 +138,7 @@ Guiá una charla sobre qué ideas les parecen más importantes y cómo se podrí
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria», 2019, p. 32):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria", 2019, p. 32):**
 
 **Futuros ideales**
 
@@ -164,7 +164,7 @@ Papel de gran tamaño, rotuladores
 
 **Descripción de la actividad**
 
-Esta actividad elaborada por Oxfam (2003) consta de un debate y una actividad creativa para que los alumnos imaginen un «mundo mejor».
+Esta actividad elaborada por Oxfam (2003) consta de un debate y una actividad creativa para que los alumnos imaginen un "mundo mejor".
 El profesor pregunta a los alumnos cómo les gustaría que fuese su escuela, su comunidad, su país o el mundo dentro de diez años.
 Los alumnos trabajan de forma individual, en parejas o en grupos pequeños, para proponer ideas sobre pósteres o mapas donde pueden aparecer texto, dibujos o ambos. Posteriormente, ponen en común los resultados con el resto de clase.
 El profesor dirige un debate sobre las ideas que consideran de máxima prioridad y cómo podrían materializarse.

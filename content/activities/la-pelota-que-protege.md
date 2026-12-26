@@ -8,9 +8,9 @@ summary: "Pensar qué son los riesgos y cómo nos protegemos de ellos, jugando c
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Bouncing ball protection game»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Bouncing ball protection game\""
 original: false
-Origin: "CFPB - Building Blocks «Bouncing ball protection game»"
+Origin: "CFPB - Building Blocks \"Bouncing ball protection game\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -51,14 +51,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-protection-game/"
-  caption: "«Bouncing ball protection game», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Bouncing ball protection game\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_bouncing-ball-protection-game_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Bouncing ball protection game»"
+- title: "Building Blocks Teacher Guide: \"Bouncing ball protection game\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -129,7 +129,7 @@ Un **riesgo** es algo que puede causar un daño o una pérdida: enfermarse, perd
    - **Proteger:** asegurarse de que alguien o algo no se dañe, no se lastime, no se rompa o no se pierda.
    - **Riesgo:** estar expuesto a un peligro, un daño o una pérdida.
 2. **El juego.** La pelota tiene los números del 1 al 10 y cada número es una pregunta. Las preguntas se pueden repetir, pero las va a contestar otra persona.
-3. Tirá o hacé picar la pelota hacia un chico. Al agarrarla, dice el primer número que ve y vos le hacés esa pregunta. Tiene hasta 30 segundos para responder; si hace falta, ayudalo con preguntas y sumá lo que dice la columna «Para ampliar».
+3. Tirá o hacé picar la pelota hacia un chico. Al agarrarla, dice el primer número que ve y vos le hacés esa pregunta. Tiene hasta 30 segundos para responder; si hace falta, ayudalo con preguntas y sumá lo que dice la columna "Para ampliar".
 4. Cuando termina, devuelve la pelota o se la tira a alguien que todavía no jugó. Seguí hasta que se termine el tiempo o hayan jugado todos. Tiene que sentirse como un juego: rápido y con energía.
 
 | N.º | Pregunta | Para ampliar |
@@ -143,7 +143,7 @@ Un **riesgo** es algo que puede causar un daño o una pérdida: enfermarse, perd
 | 7 | ¿Cómo cuidamos el auto? | Cerrándolo con llave para que no se lo lleven ni roben lo de adentro. El seguro del auto protege al dueño si se lo roban o se daña. |
 | 8 | ¿Cómo evitamos enfermarnos? | Lavarse seguido las manos mata los gérmenes. Comer bien, dormir lo necesario y hacer ejercicio ayudan a estar sanos, igual que ir al médico a hacer controles. |
 | 9 | ¿Cómo protegemos la casa y lo que hay adentro? | Cerrando las puertas con llave. El seguro de hogar protege la casa y las cosas si hay un robo o un daño. |
-| 10 | ¿Cómo nos protegemos en internet? | No dando datos personales (nombre, dirección, teléfono), no usando redes wifi abiertas y no aceptando de «amigos» a gente que no conocés: puede no ser quien dice. |
+| 10 | ¿Cómo nos protegemos en internet? | No dando datos personales (nombre, dirección, teléfono), no usando redes wifi abiertas y no aceptando de "amigos" a gente que no conocés: puede no ser quien dice. |
 
 ## Cierre
 Si hay tiempo, cada uno cuenta algo que es importante para él y cómo lo cuida.
@@ -276,6 +276,6 @@ This helps protect your identity. Don’t use open wi-fi networks because you ca
 Bouncing ball protection game
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Bouncing ball protection game»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-protection-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Bouncing ball protection game"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/bouncing-ball-protection-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

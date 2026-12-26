@@ -58,7 +58,7 @@ tags:
   - "genero"
 link:
   - url: "https://www.wagggs.org/en/what-we-do/stop-the-violence/16-days-of-activism-2025/"
-    caption: "Campaña «Alto a la Violencia» y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
+    caption: "Campaña \"Alto a la Violencia\" y 16 Días de Activismo de la AMGS (descarga del paquete #AINeedsHer)"
     icon: "link"
   - url: "https://www.wagggs.org/es/"
     caption: "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
@@ -74,7 +74,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/es/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña «Alto a la Violencia» (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete escrito por Nefeli Themeli y Kabwe Yambayamba para la campaña \"Alto a la Violencia\" (16 Días de Activismo). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -139,16 +139,16 @@ Cuidarse en internet no es tenerle miedo a todo: es notar las señales de alerta
 **Tarjetas de situaciones y guía de respuestas**
 | Situación | Acción sugerida | Por qué |
 |---|---|---|
-| Te llega un audio que suena igual a tu amiga y te pide tu contraseña porque «necesita ayuda urgente». | Alzar la voz, avisar | Las voces se pueden copiar o falsificar con IA. Nunca compartas contraseñas. Hablá con tu amiga por otro medio para chequear que es ella. |
+| Te llega un audio que suena igual a tu amiga y te pide tu contraseña porque "necesita ayuda urgente". | Alzar la voz, avisar | Las voces se pueden copiar o falsificar con IA. Nunca compartas contraseñas. Hablá con tu amiga por otro medio para chequear que es ella. |
 | Alguien con quien chateás parece buena onda, pero empieza a pedirte fotos personales y te dice que no le cuentes a nadie. | Alzar la voz, avisar | Pedir fotos en privado y pedir secreto son señales de alerta. Dejá de hablar y contale a un adulto de confianza o a tu dirigente. No mandes nada que te incomode. |
 | Un test divertido te pide tu nombre completo, fecha de nacimiento, escuela y dónde vivís antes de mostrarte el resultado. | Sospechoso, evitar | Cuidado con los sitios que piden datos que no necesitan. Cerrá la página. |
 | Alguien te manda una imagen editada graciosa de una chica que conocés y te pide que la compartas. Parece que ella no sabe que existe. | Alzar la voz, avisar | No compartas imágenes que puedan avergonzar o dañar a alguien sin su consentimiento. Contale a un adulto de confianza y denunciá el contenido. |
 | Tu escuela recomienda una herramienta de IA para estudiar y explica cómo usarla de forma segura. | Seguro | Viene de una fuente confiable. Igual, seguí las reglas de la escuela y no compartas datos personales que no hagan falta. |
-| Una nueva «amistad» en línea te pregunta todo el tiempo dónde vivís, a qué escuela vas y cuándo estás solo o sola. | Alzar la voz, avisar | Estas preguntas pasan límites importantes. No des la información, dejá de responder y contale a alguien de confianza. |
+| Una nueva "amistad" en línea te pregunta todo el tiempo dónde vivís, a qué escuela vas y cuándo estás solo o sola. | Alzar la voz, avisar | Estas preguntas pasan límites importantes. No des la información, dejá de responder y contale a alguien de confianza. |
 | Un mensaje dice que ganaste un celular nuevo y te pide abrir un enlace raro y dar tu contraseña ya para reclamarlo. | Sospechoso, evitar | Premios inesperados y pedidos urgentes de contraseña son señales típicas de estafa. No abras el enlace ni des tus datos. |
-| Alguien que conocés te manda un enlace: «¡Mirá esta foto tuya!». Viene de su cuenta, pero no reconocés el sitio. | Sospechoso, evitar | Hasta los mensajes de conocidos pueden ser peligrosos si les hackearon la cuenta o compartieron algo inseguro sin saber. No lo abras: preguntale por otro medio. |
+| Alguien que conocés te manda un enlace: "¡Mirá esta foto tuya!". Viene de su cuenta, pero no reconocés el sitio. | Sospechoso, evitar | Hasta los mensajes de conocidos pueden ser peligrosos si les hackearon la cuenta o compartieron algo inseguro sin saber. No lo abras: preguntale por otro medio. |
 | Alguien con quien venís chateando te propone pasar a un chat privado. No dijo nada feo ni te pidió datos todavía. | Sospechoso, evitar: pausa y revisá | Un chat privado no es peligroso en sí, pero alejarse de espacios visibles y moderados puede ser una señal. No compartas datos, fotos ni ubicación. Si empieza a pedirte secretos, presionarte o incomodarte, cortá y hablá con alguien de confianza. |
-| Alguien publica una imagen cruel hecha con IA de una chica de tu barrio y la gente la comparte y se burla. | Alzar la voz, avisar | Lo generado con IA también hace daño real. No le des «me gusta», no comentes ni compartas. Denunciá el contenido y avisale a un adulto de confianza que pueda ayudar a la víctima. |
+| Alguien publica una imagen cruel hecha con IA de una chica de tu barrio y la gente la comparte y se burla. | Alzar la voz, avisar | Lo generado con IA también hace daño real. No le des "me gusta", no comentes ni compartas. Denunciá el contenido y avisale a un adulto de confianza que pueda ayudar a la víctima. |
 
 ## Desarrollo
 1. Explicá las tres categorías.
@@ -165,11 +165,11 @@ Cuidarse en internet no es tenerle miedo a todo: es notar las señales de alerta
 
 ## Notas para el educador
 - **Sobre el original:** el paquete #AINeedsHer de la AMGS está escrito para grupos de Guías (sólo chicas) de cualquier edad, con notas para simplificar o ampliar cada actividad. Acá va para grupos mixtos: el foco en cómo la IA afecta a mujeres y chicas se mantiene, porque es el corazón del paquete, y los varones del grupo tienen un rol clave como aliados.
-- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver «Seguridad»).
+- Las siete actividades se pueden hacer juntas en una sola reunión larga (unas 3 horas) o repartidas en varias. Conviene leer antes el paquete completo, en especial la parte de **espacio valiente** (ver "Seguridad").
 - El abuso en línea incluye acoso, suplantación de identidad, amenazas, difusión de imágenes sin consentimiento, conductas sexuales no deseadas, estafas e intentos de conseguir información privada. La IA puede hacer más fácil crearlo, personalizarlo y difundirlo.
-- La guía es un punto de partida, no una respuesta única: «sospechoso» y «alzar la voz» a veces se superponen. Lo importante es que detecten las señales y sepan qué hacer después.
+- La guía es un punto de partida, no una respuesta única: "sospechoso" y "alzar la voz" a veces se superponen. Lo importante es que detecten las señales y sepan qué hacer después.
 - Podés sumar situaciones de tu comunidad, sin identificar a nadie. Nunca pidas que cuenten experiencias personales.
-- Mantené el tono en tomar conciencia, no en asustar. «No hay respuestas incorrectas»: considerá no declarar ganador, o dar puntos por terminar y no por acertar, para que la velocidad no le gane a la reflexión.
+- Mantené el tono en tomar conciencia, no en asustar. "No hay respuestas incorrectas": considerá no declarar ganador, o dar puntos por terminar y no por acertar, para que la velocidad no le gane a la reflexión.
 - **Tiempo:** con poco tiempo, usá 6 u 8 situaciones, o zonas compartidas para todos los equipos.
 - **Inclusión:** en parejas, uno lee y otro corre; así quien no puede moverse rápido no queda afuera. Roten los roles.
 - Con los más chicos, usá cinco situaciones y leelas vos de a una.
@@ -183,9 +183,9 @@ El tema puede despertar emociones fuertes: alguien del grupo puede haber sufrido
 - Al inicio, que cada uno anote en privado el nombre de una persona con quien hablar si algo de la reunión le preocupa (madre, padre, docente, dirigente o una línea de ayuda).
 - Nunca pidas ver, guardes, reenvíes ni captures una imagen que alguien te cuente: puede ser delito y hace más daño. Anotá lo que te dicen y seguí el procedimiento de tu organización. Si alguien cuenta que le pasó, mantené la calma, escuchá sin juzgar y dejá claro que no es su culpa.
 - No subas fotos, nombres, voces ni datos del grupo a herramientas de IA (chatbots, generadores de imágenes, apps de edición), ni antes ni durante ni después de la reunión.
-- No nombres ni describas aplicaciones o sitios para «desvestir» fotos, para no despertar la curiosidad de buscarlos.
+- No nombres ni describas aplicaciones o sitios para "desvestir" fotos, para no despertar la curiosidad de buscarlos.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad «Actividad 6: ¿Seguro, sospechoso o alzo la voz?».
+Asociación Mundial de las Guías Scouts. 2026. *La IA, género y violencia: una herramienta para aprender y tomar acción #AINeedsHer*. Actividad "Actividad 6: ¿Seguro, sospechoso o alzo la voz?".

@@ -143,7 +143,7 @@ rama_rovers:
 # Rango y Vuelta Carnero
 
 ## Resumen
-Dos ejercicios clásicos de destreza física para los lobatos: saltar al rango (en inglés, «leap-frog») y dar la vuelta carnero.
+Dos ejercicios clásicos de destreza física para los lobatos: saltar al rango (en inglés, "leap-frog") y dar la vuelta carnero.
 
 ## Desarrollo
 **El rango.** Es el juego de saltar por encima de un compañero agachado, apoyando las manos en su espalda. B-P dice que algunos chicos lo hacen espléndido, pero otros parecen una bolsa de carbón cayéndose por la espalda del compañero. Para aprender:

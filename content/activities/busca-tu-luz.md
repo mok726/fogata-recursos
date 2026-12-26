@@ -4,7 +4,7 @@ title: "Buscá Tu Luz"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/busca-tu-luz/"
-description: "Un almendro que florece y pregunta «¿por qué escondés todo lo bueno que hay en vos?». Para trabajar la simbología de la luz y poner lo mejor de cada uno al servicio del bien común."
+description: "Un almendro que florece y pregunta \"¿por qué escondés todo lo bueno que hay en vos?\". Para trabajar la simbología de la luz y poner lo mejor de cada uno al servicio del bien común."
 summary: "Un almendro en flor para pensar cómo ser luz para los demás."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pastoral-la-salle
 
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autora de las actividades originales"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -151,15 +151,15 @@ rama_rovers:
 # Buscá Tu Luz
 
 ## Resumen
-Una actividad para trabajar la simbología de la luz y descubrir lo que cada uno puede aportar al bien común. En la publicación se llama «Comunidad».
+Una actividad para trabajar la simbología de la luz y descubrir lo que cada uno puede aportar al bien común. En la publicación se llama "Comunidad".
 
 ## Desarrollo
-1. **El almendro.** Lean el relato (está en el texto original, al pie): alguien camina por el campo en primavera y le llama la atención un almendro chiquito, de aspecto débil, cubierto de flores blancas y rosadas. Le pregunta de dónde saca tanta belleza. El árbol contesta que siempre estuvo en él: pasa mucho tiempo desnudo, como un tronco seco en el que nadie se fija, pero con la tierra, el agua y el sol justos deja salir toda la riqueza que lleva adentro. Y le pregunta: «¿Y vos, por qué escondés todo lo bueno que hay en vos?».
-2. **Reflexión.** Charlen sobre lo bueno que todos llevamos adentro. En subgrupos, armen murales, carteles o eslóganes sobre qué significa «ser luz en la vida». Preguntas:
+1. **El almendro.** Lean el relato (está en el texto original, al pie): alguien camina por el campo en primavera y le llama la atención un almendro chiquito, de aspecto débil, cubierto de flores blancas y rosadas. Le pregunta de dónde saca tanta belleza. El árbol contesta que siempre estuvo en él: pasa mucho tiempo desnudo, como un tronco seco en el que nadie se fija, pero con la tierra, el agua y el sol justos deja salir toda la riqueza que lleva adentro. Y le pregunta: "¿Y vos, por qué escondés todo lo bueno que hay en vos?".
+2. **Reflexión.** Charlen sobre lo bueno que todos llevamos adentro. En subgrupos, armen murales, carteles o eslóganes sobre qué significa "ser luz en la vida". Preguntas:
    - ¿Cómo podemos ser luz?
    - ¿Dónde y qué podemos iluminar?
    - ¿Por qué? ¿Tiene sentido que seamos luz?
-3. **Canción (opcional):** «Para cambiar el mundo», de Alex Lerner. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=FmNYpe6EKaY) o en una plataforma de música; esta ficha no reproduce la letra.
+3. **Canción (opcional):** "Para cambiar el mundo", de Alex Lerner. Escúchenla en [el video que propone el original](https://www.youtube.com/watch?v=FmNYpe6EKaY) o en una plataforma de música; esta ficha no reproduce la letra.
 4. **Cierre.** Con un ambiente tranquilo y una vela por grupo, cada grupo lee su reflexión o muestra su trabajo.
 
 > **Nota para el educador:** si usan velas, tengan cuidado con el fuego y con el pelo largo; en lugares cerrados, mejor velas LED.

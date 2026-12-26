@@ -185,7 +185,7 @@ Cavá un hoyo de 30 cm en el bosque y observá la estructura del suelo. Dibujá 
 ## Cierre
 - ¿Qué capas de suelo observaste?
 - ¿Qué evidencia de vida encontraste en el suelo?
-- ¿Qué compromiso adquieres para cuidar la salud del suelo?
+- ¿Qué compromiso asumís para cuidar la salud del suelo?
 
 ---
 ## Texto original completo de la actividad

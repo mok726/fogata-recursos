@@ -179,7 +179,7 @@ Aprendé sobre un grupo que cultive en los bosques. Compartí tus hallazgos de f
 ## Cierre
 - ¿Qué aprendiste sobre los agricultores del bosque?
 - ¿Cómo pueden los pueblos gestionar la biodiversidad de manera sostenible?
-- ¿Qué compromiso adquieres para apoyar prácticas agrícolas sostenibles?
+- ¿Qué compromiso asumís para apoyar prácticas agrícolas sostenibles?
 
 ---
 ## Texto original completo de la actividad

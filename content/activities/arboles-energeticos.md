@@ -180,7 +180,7 @@ Investigá de qué formas se usan los recursos forestales como fuentes de energ�
 ## Cierre
 - ¿Qué aprendiste sobre la energía de los bosques?
 - ¿Cómo podemos obtener energía de los bosques de manera sostenible?
-- ¿Qué compromiso adquieres para promover energías renovables?
+- ¿Qué compromiso asumís para promover energías renovables?
 
 ---
 ## Texto original completo de la actividad

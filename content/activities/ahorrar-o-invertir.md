@@ -3,14 +3,14 @@ title: "¿Ahorrar o Invertir?"
 duration: "20-30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/ahorrar-o-invertir/"
-description: "Por equipos, con una tarjeta de «Ahorrar» y otra de «Invertir», el grupo escucha metas de distintas personas y decide qué conviene para cada una según el plazo. Suma un punto cada equipo que acierta."
+description: "Por equipos, con una tarjeta de \"Ahorrar\" y otra de \"Invertir\", el grupo escucha metas de distintas personas y decide qué conviene para cada una según el plazo. Suma un punto cada equipo que acierta."
 summary: "Diferenciar ahorrar de invertir según el plazo de la meta, jugando por equipos."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Saving and investing card game»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Saving and investing card game\""
 original: false
-Origin: "CFPB - Building Blocks «Saving and investing card game»"
+Origin: "CFPB - Building Blocks \"Saving and investing card game\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -22,7 +22,7 @@ age_group:
 - "caminantes"
 momento: "día o noche"
 materials:
-- "Dos tarjetas por equipo: una que diga «Ahorrar» y otra «Invertir»"
+- "Dos tarjetas por equipo: una que diga \"Ahorrar\" y otra \"Invertir\""
 - "Las situaciones de esta ficha"
 - "Pizarrón para el puntaje"
 tools: []
@@ -53,14 +53,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-investing-card-game/"
-  caption: "«Saving and investing card game», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Saving and investing card game\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_saving-investing-card-game_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Saving and investing card game»"
+- title: "Building Blocks Teacher Guide: \"Saving and investing card game\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -124,7 +124,7 @@ Ahorrar e invertir no son lo mismo. En general, la gente **ahorra** para metas a
 - Decidir qué conviene según el plazo de cada meta.
 
 ## Preparación
-Prepará dos tarjetas por equipo («Ahorrar» e «Invertir») y las situaciones para leerlas o mostrarlas una por una, sin la respuesta.
+Prepará dos tarjetas por equipo ("Ahorrar" e "Invertir") y las situaciones para leerlas o mostrarlas una por una, sin la respuesta.
 
 | Situación | Respuesta |
 |---|---|
@@ -152,7 +152,7 @@ Respondé las dudas que hayan quedado sobre la diferencia entre ahorrar e invert
 
 ## Notas para el educador
 - El original dice que la plata de las cajas de ahorro suele estar asegurada por el gobierno federal de EE. UU. En la Argentina también hay una garantía de depósitos con un tope: si preguntan, buscalo actualizado.
-- En un país con inflación alta, «ahorrar» en una cuenta que no paga intereses puede hacer perder valor. Si el grupo es de Caminantes o Rovers, esto da para una buena charla: ¿la regla del plazo sirve igual? ¿Qué cambia?
+- En un país con inflación alta, "ahorrar" en una cuenta que no paga intereses puede hacer perder valor. Si el grupo es de Caminantes o Rovers, esto da para una buena charla: ¿la regla del plazo sirve igual? ¿Qué cambia?
 - La universidad del original se cambió por irse a estudiar a otra ciudad, que en la Argentina es el gasto grande típico.
 
 ## Texto original completo de la actividad
@@ -261,6 +261,6 @@ Invest
 Saving and investing card game
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Saving and investing card game»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-investing-card-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Saving and investing card game"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-investing-card-game/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

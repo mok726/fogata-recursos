@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -134,10 +134,10 @@ rama_rovers:
 # Los Pasos de la Abuela
 
 ## Resumen
-Un juego de acercarse sin ser visto: hay que llegar hasta la «abuela» moviéndose solo cuando está de espaldas.
+Un juego de acercarse sin ser visto: hay que llegar hasta la "abuela" moviéndose solo cuando está de espaldas.
 
 ## Desarrollo
-1. Un jugador es la «abuela». Se para a unos 20 metros de los demás, de espaldas a ellos.
+1. Un jugador es la "abuela". Se para a unos 20 metros de los demás, de espaldas a ellos.
 2. Los demás jugadores se forman en una fila, uno al lado del otro, en la línea de salida.
 3. Mientras la abuela está de espaldas, los jugadores avanzan hacia ella.
 4. En cualquier momento la abuela se da vuelta de golpe. Los jugadores tienen que quedarse quietos como estatuas. El que la abuela ve moviéndose, vuelve a empezar desde la línea de salida.
@@ -150,7 +150,7 @@ Un juego de acercarse sin ser visto: hay que llegar hasta la «abuela» moviénd
 - ¿Qué estrategia usaron: avanzar mucho de golpe o de a poquito?
 
 ## Notas para el educador
-- Es pariente del «Un, dos, tres… ¡estatua!» y de otros juegos de estatuas que se juegan en los patios de toda América.
+- Es pariente del "Un, dos, tres… ¡estatua!" y de otros juegos de estatuas que se juegan en los patios de toda América.
 
 
 ## Texto original completo de la actividad
@@ -162,7 +162,7 @@ Un juego de acercarse sin ser visto: hay que llegar hasta la «abuela» moviénd
 Players in line, one player about 20 yards away back towards them. Players try to move up to the latter without being seen on the move. The player at the end may not turn till he has counted to himself a number between 20 and 40 since he last turned. Each player if caught moving starts again, if caught three times falls out. First to touch “granny” wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, «Granny’s Footsteps». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 5, "Granny’s Footsteps". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

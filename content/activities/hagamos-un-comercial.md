@@ -4,14 +4,14 @@ duration: "2 reuniones"
 duration_detail: "Parte de dos reuniones habituales."
 layout: "layouts/activity.njk"
 permalink: "/activities/hagamos-un-comercial/"
-description: "Cada patrulla elige un artículo de la Ley Scout y un público que suele actuar en contra de ese valor, y actúa en vivo, en una gran pantalla de televisión de cartón, un comercial de dos minutos para «venderle» ese valor."
-summary: "Un comercial en vivo para «vender» un artículo de la Ley a quien lo necesita."
+description: "Cada patrulla elige un artículo de la Ley Scout y un público que suele actuar en contra de ese valor, y actúa en vivo, en una gran pantalla de televisión de cartón, un comercial de dos minutos para \"venderle\" ese valor."
+summary: "Un comercial en vivo para \"vender\" un artículo de la Ley a quien lo necesita."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Hagamos un comercial», área Carácter, p. 125. Idea original: Luis Felipe Fantini, Chile"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Hagamos un comercial\", área Carácter, p. 125. Idea original: Luis Felipe Fantini, Chile"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "medios"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -130,8 +130,8 @@ Cada patrulla elige un artículo de la Ley y, actuando en vivo detrás de una gr
 
 ## Desarrollo
 1. **Primera reunión.** El Equipo de Unidad recuerda la actividad (antes, en el Consejo de Unidad, se repasa con guías y subguías). Un dirigente preparado o un invitado que sepa da orientaciones sobre cómo se hace un comercial. El desafío es usar una técnica comercial para transmitir una idea abstracta, no un producto.
-2. **En patrulla:** analizan los artículos de la Ley, eligen uno e identifican un público que tiende a actuar en contra de ese valor. Por ejemplo, «es amable» para los choferes de colectivo, o «protege la vida y la naturaleza» para los empresarios madereros o los barcos factoría.
-3. **Durante la semana,** cada uno piensa qué conceptos comunicar y mira comerciales de verdad: imágenes, situaciones, textos, música, movimiento, relación entre el producto y la escena. Traen ideas para «vender» el artículo.
+2. **En patrulla:** analizan los artículos de la Ley, eligen uno e identifican un público que tiende a actuar en contra de ese valor. Por ejemplo, "es amable" para los choferes de colectivo, o "protege la vida y la naturaleza" para los empresarios madereros o los barcos factoría.
+3. **Durante la semana,** cada uno piensa qué conceptos comunicar y mira comerciales de verdad: imágenes, situaciones, textos, música, movimiento, relación entre el producto y la escena. Traen ideas para "vender" el artículo.
 4. **La pantalla.** Un equipo, con el Equipo de Unidad, arma una pantalla de televisión simulada para actuar en vivo. Las patrullas tienen que saber sus medidas desde el principio.
 5. **Segunda reunión.** Cada patrulla ordena los conceptos, elige la historia y escribe un guion breve de imágenes y texto, de no más de dos minutos. Reparten papeles, preparan carteles, dibujos, música, efectos y voces en off, y ensayan hasta quedar conformes. Puede haber humor, pero no algo grotesco solo para la risa fácil: el Equipo de Unidad orienta sin meterse.
 6. **Exhibición** de los comerciales ante la Unidad.
@@ -145,11 +145,11 @@ Los dirigentes abren un diálogo sobre la técnica y el contenido: ¿identificar
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Hagamos un comercial». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Hagamos un comercial". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Hagamos un comercial» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Hagamos un comercial" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **HAGAMOS UN COMERCIAL**
 

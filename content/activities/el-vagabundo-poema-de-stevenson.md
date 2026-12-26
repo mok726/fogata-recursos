@@ -5,8 +5,8 @@ duration: "45 min"
 duration_detail: "45 minutos; mejor en un campamento o una salida, al aire libre"
 layout: "layouts/activity.njk"
 permalink: "/activities/el-vagabundo-poema-de-stevenson/"
-description: "En plena naturaleza, la comunidad lee «The Vagabond», de Robert Louis Stevenson, y conversa sobre el modo de vida que propone y sobre el conocimiento de uno mismo."
-summary: "El poema del autor de «La isla del tesoro» leído al aire libre."
+description: "En plena naturaleza, la comunidad lee \"The Vagabond\", de Robert Louis Stevenson, y conversa sobre el modo de vida que propone y sobre el conocimiento de uno mismo."
+summary: "El poema del autor de \"La isla del tesoro\" leído al aire libre."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - El poema «The Vagabond», de R. L. Stevenson (dominio público), y una traducción propia
+  - "El poema \"The Vagabond\", de R. L. Stevenson (dominio público), y una traducción propia"
 tools: []
 responsible:
   - Docente o Scouter
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -134,7 +134,7 @@ rama_rovers:
 # El Vagabundo: Poema de Stevenson
 
 ## Resumen
-Robert Louis Stevenson (1850-1894), el autor de «La isla del tesoro», viajó sin descanso y pasó sus últimos años en las islas del Pacífico. En «The Vagabond» (de *Songs of Travel*) pide solo el cielo sobre su cabeza y un camino para sus pies. Es ideal para leer en un campamento o una salida.
+Robert Louis Stevenson (1850-1894), el autor de "La isla del tesoro", viajó sin descanso y pasó sus últimos años en las islas del Pacífico. En "The Vagabond" (de *Songs of Travel*) pide solo el cielo sobre su cabeza y un camino para sus pies. Es ideal para leer en un campamento o una salida.
 
 > **Sobre el texto:** el poema original en inglés es de dominio público y se encuentra en Project Gutenberg. La traducción que usó ASDE es de una edición con derechos, así que acá no la copiamos. Podés leer el original y una traducción propia, o pedirle a la comunidad que lo traduzca.
 
@@ -162,7 +162,7 @@ ESCULTAS/PIONEROS
 EL VAGABUNDO
 Destinatarios/as: jóvenes de 14 a 17 años
 
-*[Traducción del poema «The Vagabond», de R. L. Stevenson, omitida: la versión de ASDE es de una edición con derechos. El original en inglés es de dominio público]*
+*[Traducción del poema "The Vagabond", de R. L. Stevenson, omitida: la versión de ASDE es de una edición con derechos. El original en inglés es de dominio público]*
 
 **OBJETIVOS**
 

@@ -15,7 +15,7 @@ source:
 image: "/imagenes/actividades/cual-es-la-mas-aterradora.jpg"
 original: false
 Origin: "Insignia de la Reducción del Riesgo de Desastres - FAO"
-version: "1.00"
+version: "1.01"
 
 branch:
   - Naturaleza
@@ -134,8 +134,8 @@ rama_rovers:
 Compartí tus ideas sobre cuál amenaza natural considerás más aterradora, explicá por qué y diseñá un superpoder que te mantendría a salvo.
 
 ## Preparación
-- Siéntate en círculo con tu grupo.
-- Pensá en las diferentes amenazas que has aprendido.
+- Sentate en círculo con tu grupo.
+- Pensá en las diferentes amenazas que aprendiste.
 
 ## Desarrollo
 1. **Compartir** (10 min): Cada persona dice cuál amenaza considera la más aterradora y por qué.

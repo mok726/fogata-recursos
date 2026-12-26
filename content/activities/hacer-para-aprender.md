@@ -186,13 +186,13 @@ Cultivá vegetales o hierbas con tu grupo o visita una granja local para recolec
 1. **Preparación** (20 min): Prepará el huerto o viaja a la granja.
 2. **Cultivo/Recolección** (30 min): Plantá o recolectá frutas y vegetales.
 3. **Procesamiento** (20 min): Usá los productos para hacer algo para comer (ej. sopa) o vender (ej. mermelada).
-4. **Registro** (15 min): Anotá lo que has hecho en cada paso.
+4. **Registro** (15 min): Anotá lo que hiciste en cada paso.
 5. **Reflexión** (15 min): Reflexioná sobre cómo funciona el sistema alimentario.
 
 ## Cierre
 - ¿Qué aprendiste sobre la producción de alimentos?
 - ¿Cómo funciona el sistema alimentario?
-- ¿Qué compromiso adquieres para valorar el trabajo de los agricultores?
+- ¿Qué compromiso asumís para valorar el trabajo de los agricultores?
 
 ---
 ## Texto original completo de la actividad

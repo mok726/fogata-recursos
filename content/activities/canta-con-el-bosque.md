@@ -77,7 +77,7 @@ references:
   - title: "Music All Around Us (actividad similar, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2022
-    series: "World Thinking Day 2023 Activity Pack: «Our World, Our Peaceful Future»"
+    series: "World Thinking Day 2023 Activity Pack: \"Our World, Our Peaceful Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
@@ -184,7 +184,7 @@ Creá y presentá una canción sobre un bosque. Recolectá elementos del bosque 
 ## Cierre
 - ¿Qué aprendiste sobre la música y el bosque?
 - ¿Cómo podés expresar tu amor por la naturaleza a través del arte?
-- ¿Qué compromiso adquieres para seguir creando arte inspirado en la naturaleza?
+- ¿Qué compromiso asumís para seguir creando arte inspirado en la naturaleza?
 
 ---
 ## Texto original completo de la actividad

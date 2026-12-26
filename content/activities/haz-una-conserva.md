@@ -176,7 +176,7 @@ Investigá técnicas tradicionales de conserva de alimentos de tu cultura y de o
 ## Cierre
 - ¿Qué técnicas de conserva encontraste?
 - ¿Cómo han cambiado las técnicas con el tiempo?
-- ¿Qué compromiso adquieres para mantener vivas las tradiciones culinarias?
+- ¿Qué compromiso asumís para mantener vivas las tradiciones culinarias?
 
 ---
 ## Texto original completo de la actividad

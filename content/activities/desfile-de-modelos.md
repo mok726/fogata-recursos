@@ -9,9 +9,9 @@ summary: "Conocer y presentar a quienes trabajan por los demás en el barrio."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Desfile de modelos», área Carácter, p. 130. Idea original: Vania D'Angelo, Equipo REME Brasil"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Desfile de modelos\", área Carácter, p. 130. Idea original: Vania D'Angelo, Equipo REME Brasil"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "valores"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -124,7 +124,7 @@ rama_rovers: []
 Cada patrulla busca en su comunidad cercana una persona o institución que, por su trabajo para los demás, sea un ejemplo digno de imitar.
 
 ## Desarrollo
-1. Cada patrulla elige a su «modelo»: una vecina que sostiene un comedor, los bomberos voluntarios, un médico rural, una biblioteca popular, una ONG del barrio.
+1. Cada patrulla elige a su "modelo": una vecina que sostiene un comedor, los bomberos voluntarios, un médico rural, una biblioteca popular, una ONG del barrio.
 2. Lo entrevista, conoce a fondo su trabajo y prepara una presentación sobre lo que hace.
 3. Lo invita a una reunión de Unidad, que no tiene que ser la misma para todas las patrullas: la acuerdan con el Equipo o el Consejo de Unidad según la planificación.
 4. En esa reunión, la patrulla muestra su presentación y abre una conversación para que las demás compartan con el invitado. Todo el proceso lo organiza y conduce la patrulla.
@@ -137,11 +137,11 @@ Para cerrar, la patrulla y su invitado motivan a la Unidad a hacer un proyecto o
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Desfile de modelos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Desfile de modelos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Desfile de modelos» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Desfile de modelos" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 DESFILE DE MODELOS
 

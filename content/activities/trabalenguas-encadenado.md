@@ -154,9 +154,9 @@ Quien dirige dice "Un único unicornio" a su vecino, y la frase pasa por toda la
 Un juego de memoria en ronda: una cadena de frases que se va alargando y que todos tienen que repetir completa.
 
 1. Los jugadores se sientan en ronda. Uno hace de líder y se aprende de memoria la lista de frases que va más abajo.
-2. El líder se da vuelta hacia su vecino y le dice la primera frase: «Un viejo búho».
+2. El líder se da vuelta hacia su vecino y le dice la primera frase: "Un viejo búho".
 3. El vecino se la repite al que tiene al lado, y así da toda la vuelta a la ronda hasta llegar otra vez al líder.
-4. El líder repite la primera frase y le agrega la segunda: «Un viejo búho. Dos tentadores sapos mansos». Esto también da toda la vuelta.
+4. El líder repite la primera frase y le agrega la segunda: "Un viejo búho. Dos tentadores sapos mansos". Esto también da toda la vuelta.
 5. En cada vuelta, el líder agrega una frase nueva, hasta llegar a la décima.
 6. El que se olvida una parte o se equivoca, sale de la ronda.
 
@@ -169,8 +169,8 @@ Un juego de memoria en ronda: una cadena de frases que se va alargando y que tod
 3. Tres renacuajos temblorosos, tremendos, terribles.
 4. Cuatro tipos gordos, quisquillosos, frívolos y fantásticos.
 5. Cinco flamencos llameantes y aleteantes pescando ranas.
-6. Seis senadores serios y de mal humor, muy buenos para hablar, parados, gritando con fuerza: «Más o menos».
-7. Siete serafines serenos volando veloces hacia el sol, cantando: «Digan, hermanas».
+6. Seis senadores serios y de mal humor, muy buenos para hablar, parados, gritando con fuerza: "Más o menos".
+7. Siete serafines serenos volando veloces hacia el sol, cantando: "Digan, hermanas".
 8. Ocho editores mayores, enérgicos, efusivos, eruditos y emprendedores comiendo ansiosos bayas de saúco.
 9. Nueve millonarios lindos, prolijos, notables, buenos vecinos, marineros y cabeceando, acercándose al norte de Normandía.
 10. Diez vagabundos altos, harapientos, llorosos y turbulentos, hablando a los gritos por trompetas de lata.
@@ -212,10 +212,10 @@ Ten tall, tattered, tearful, turbulent tramps, talking tumultuously through tin 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. IV (Indoor Games), juego 14: «A Memory Game». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. IV (Indoor Games), juego 14: "A Memory Game". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

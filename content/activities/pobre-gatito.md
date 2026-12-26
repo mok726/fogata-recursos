@@ -4,7 +4,7 @@ title: "Pobre Gatito"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/pobre-gatito/"
-description: "El gatito anda en cuatro patas por la ronda y maúlla tres veces frente a alguien, que tiene que acariciarlo y decir «pobre gatito» sin reírse."
+description: "El gatito anda en cuatro patas por la ronda y maúlla tres veces frente a alguien, que tiene que acariciarlo y decir \"pobre gatito\" sin reírse."
 summary: "Acariciar al gatito sin tentarse de risa."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -137,9 +137,9 @@ rama_rovers:
 Un juego de ronda para aguantarse la risa: uno hace de gatito y los demás no tienen que reírse.
 
 ## Desarrollo
-1. Los jugadores se sientan en el piso, en ronda. Uno, el «gatito», se pone en el centro, en cuatro patas.
+1. Los jugadores se sientan en el piso, en ronda. Uno, el "gatito", se pone en el centro, en cuatro patas.
 2. El gatito gatea hasta quien quiera y le maúlla tres veces.
-3. A cada maullido, ese jugador tiene que acariciarle la cabeza y decir «Pobre gatito», con toda seriedad. Son tres caricias y tres «Pobre gatito», sin reírse.
+3. A cada maullido, ese jugador tiene que acariciarle la cabeza y decir "Pobre gatito", con toda seriedad. Son tres caricias y tres "Pobre gatito", sin reírse.
 4. El gatito puede hacer todas las muecas, caras y gestos que quiera para hacerlo reír, pero no puede hablar y tiene que andar siempre en cuatro patas.
 5. Si el jugador se ríe, pierde un punto o pasa a ser el gatito (se acuerda antes cuál de las dos cosas). Si aguanta, el gatito va a probar con otro.
 
@@ -147,7 +147,7 @@ Un juego de ronda para aguantarse la risa: uno hace de gatito y los demás no ti
 - ¿Quién fue el gatito más gracioso? ¿Quién el más serio?
 
 ## Notas para el educador
-- Juego clásico para una ronda de Manada. Cuidá que nadie se sienta obligado a tocar a otro: se puede «acariciar» en el aire.
+- Juego clásico para una ronda de Manada. Cuidá que nadie se sienta obligado a tocar a otro: se puede "acariciar" en el aire.
 
 
 ## Texto original completo de la actividad
@@ -159,7 +159,7 @@ Un juego de ronda para aguantarse la risa: uno hace de gatito y los demás no ti
 Players in a circle seated on floor with “pussy” in centre. Pussy mews three times to anyone he wishes, each mew must be answered by stroking and the words “Poor Pussy.” Any player laughing in the effort loses a point or becomes pussy. Pussy may make any grimaces or actions but must not speak, going all the time on all fours.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, «Poor Pussy». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 17, "Poor Pussy". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

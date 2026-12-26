@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -148,7 +148,7 @@ Un juego de campo: un scout tiene que llevar un mensaje hasta un lugar, y los de
 2. Marcá los límites del área y fijá el tiempo.
 
 ## Desarrollo
-En inglés se llama *Despatch Running*: el «despacho» es un mensaje escrito importante que lleva un correo (el mensajero).
+En inglés se llama *Despatch Running*: el "despacho" es un mensaje escrito importante que lleva un correo (el mensajero).
 
 1. El que dirige elige un punto de llegada, por ejemplo un árbol, una casa o una carpa, y le da a un scout, el correo, una nota escrita.
 2. El correo sale desde un lugar alejado y tiene que llegar con la nota hasta el punto de llegada antes de un tiempo fijo.

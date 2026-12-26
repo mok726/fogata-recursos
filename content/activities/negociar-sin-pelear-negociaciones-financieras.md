@@ -12,7 +12,7 @@ summary: "Preparar y practicar una negociación sobre plata en la que ganen las 
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #17: Financial Negotiations»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #17: Financial Negotiations\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -33,7 +33,7 @@ momento: "día o noche"
 materials:
   - "Afiches y marcadores (o pizarrón y tizas)"
   - "Cuadernos y lapiceras"
-  - "Copias de las instrucciones secretas de Mani y Noemí, del comprador y del vendedor, y del «Plan de negociación» (abajo)"
+  - "Copias de las instrucciones secretas de Mani y Noemí, del comprador y del vendedor, y del \"Plan de negociación\" (abajo)"
   - "Opcional: 11 naranjas para el primer juego"
 tools: []
 responsible:
@@ -150,14 +150,14 @@ Los participantes arman un plan para una negociación financiera y practican sus
 - Armar un plan de negociación para una situación propia (o dada).
 
 ## Preparación
-- Conviene haber hecho antes «El Presupuesto Personal en Cinco Pasos», «Ahorrar: Pagate a Vos Primero» y «Préstamos con Cabeza: ¡No Es Mi Plata!».
-- Prepará los afiches (textos abajo): un **dibujo de 11 naranjas**, **«Qué es negociar»**, **«Algunas situaciones de negociación financiera»**, **«Cómo puede terminar una negociación»**, **«Cómo prepararse para una negociación financiera»** y **«Escuchar durante la negociación»**.
+- Conviene haber hecho antes "El Presupuesto Personal en Cinco Pasos", "Ahorrar: Pagate a Vos Primero" y "Préstamos con Cabeza: ¡No Es Mi Plata!".
+- Prepará los afiches (textos abajo): un **dibujo de 11 naranjas**, **"Qué es negociar"**, **"Algunas situaciones de negociación financiera"**, **"Cómo puede terminar una negociación"**, **"Cómo prepararse para una negociación financiera"** y **"Escuchar durante la negociación"**.
 - Fotocopiá las cinco hojas (instrucciones secretas de Mani y Noemí, del comprador y del vendedor, y el plan de negociación). Adaptá los nombres y los montos.
 
 ## Desarrollo
 **Motivación: el juego de las naranjas (25 minutos)**
-1. «¡Bienvenidos! Armen parejas; si alguien queda sin pareja, que se sume a una. Decidan quién es Mani y quién es Noemí». (Si son impares, en un grupo de tres dos juegan el mismo papel).
-2. Cuando están los papeles, leé la situación: «Mani y Noemí recibieron 11 naranjas de su tío. Decidieron repartirlas, pero no se ponen de acuerdo en cuántas le tocan a cada uno. Se juntan a charlar una forma justa de repartirlas».
+1. "¡Bienvenidos! Armen parejas; si alguien queda sin pareja, que se sume a una. Decidan quién es Mani y quién es Noemí". (Si son impares, en un grupo de tres dos juegan el mismo papel).
+2. Cuando están los papeles, leé la situación: "Mani y Noemí recibieron 11 naranjas de su tío. Decidieron repartirlas, pero no se ponen de acuerdo en cuántas le tocan a cada uno. Se juntan a charlar una forma justa de repartirlas".
 3. Dale a cada Mani sus instrucciones secretas y a cada Noemí las suyas.
 4. Tienen dos minutos para prepararse y después cinco para charlar cómo repartir las naranjas.
 5. Después, preguntá:
@@ -165,54 +165,54 @@ Los participantes arman un plan para una negociación financiera y practican sus
    - ¿Cuál fue el acuerdo? (Anotalo).
    - ¿Qué trataba de hacer cada uno? (*Respuesta esperada:* convencer al otro).
    - ¿Había forma de que los dos se quedaran con las 11 naranjas? (Si alguna pareja llegó a eso, que cuente cómo; no se espera que pase).
-6. Resumí: «Cada uno trató de convencer a su primo de que lo dejara quedarse con la mayor cantidad de naranjas. Algunos repartieron a medias, cinco y media cada uno. Parecía imposible que los dos tuvieran 11. Pero si se hubieran preguntado para qué quería el otro las naranjas, habrían visto que Mani quería solo el jugo y Noemí solo la cáscara. Mani podía quedarse con las 11, exprimirlas y después darle las 11 cáscaras a Noemí. Si no llegaron a eso, no se preocupen: ojalá al final de la reunión les salga».
+6. Resumí: "Cada uno trató de convencer a su primo de que lo dejara quedarse con la mayor cantidad de naranjas. Algunos repartieron a medias, cinco y media cada uno. Parecía imposible que los dos tuvieran 11. Pero si se hubieran preguntado para qué quería el otro las naranjas, habrían visto que Mani quería solo el jugo y Noemí solo la cáscara. Mani podía quedarse con las 11, exprimirlas y después darle las 11 cáscaras a Noemí. Si no llegaron a eso, no se preocupen: ojalá al final de la reunión les salga".
 
 **Información (45 minutos)**
 
 *A. Qué es negociar*
-1. «La mayoría trató de convencer a su primo de que le dejara más de la mitad de las naranjas, hablando».
-2. Mostrá el afiche y leé la definición: **negociar es comunicarse con otros para convencerlos de aceptar una propuesta que te ayuda a alcanzar tus metas. Una negociación financiera busca un acuerdo sobre metas de plata**. «Acuérdense de que un acuerdo no se logra con violencia, sino comunicándose y convenciendo».
+1. "La mayoría trató de convencer a su primo de que le dejara más de la mitad de las naranjas, hablando".
+2. Mostrá el afiche y leé la definición: **negociar es comunicarse con otros para convencerlos de aceptar una propuesta que te ayuda a alcanzar tus metas. Una negociación financiera busca un acuerdo sobre metas de plata**. "Acuérdense de que un acuerdo no se logra con violencia, sino comunicándose y convenciendo".
 
 *B. Situaciones de negociación*
 1. En parejas, piensan una situación en la que haga o pueda hacer falta una negociación financiera.
 2. Cada pareja la cuenta y la anotás.
-3. Mostrá el afiche: «Lo que dijeron entra en cuatro grandes grupos: a. comprar o pagar y vender o dar cosas o servicios; b. acceder a servicios financieros, como préstamos, ahorro, abrir una cuenta; c. acordar un sueldo o beneficios del trabajo; d. manejar plata con otras personas, como amigos, compañeros o familiares».
+3. Mostrá el afiche: "Lo que dijeron entra en cuatro grandes grupos: a. comprar o pagar y vender o dar cosas o servicios; b. acceder a servicios financieros, como préstamos, ahorro, abrir una cuenta; c. acordar un sueldo o beneficios del trabajo; d. manejar plata con otras personas, como amigos, compañeros o familiares".
 
 *C. Cómo puede terminar una negociación*
-1. «Mirando los distintos resultados del juego de las naranjas, ¿de qué maneras puede terminar una negociación?».
-2. Compará sus respuestas con el afiche: «Como vieron, puede haber cinco resultados:
+1. "Mirando los distintos resultados del juego de las naranjas, ¿de qué maneras puede terminar una negociación?".
+2. Compará sus respuestas con el afiche: "Como vieron, puede haber cinco resultados:
    - **Ganar-ganar:** todos alcanzan sus metas. En el juego, Mani y Noemí tienen 11 naranjas cada uno. En una compra, el cliente compra al precio que quiere y el vendedor vende la cantidad que quiere.
    - **Mitad y mitad (50-50):** cada parte consigue la mitad de lo que quiere. Mani y Noemí, cinco naranjas y media cada uno. En una compra, ninguno consigue todo, solo una parte, pero ninguno siente que el otro sacó más. Por ejemplo, el comprador quiere pagar $6 y el vendedor quiere vender a $8, o convencerlo de llevar dos a $7 cada uno; al final acuerdan que se lleva uno solo a $7.
    - **Ganar-perder:** uno consigue lo que quiere y el otro menos, o nada. Uno de los dos se queda con seis naranjas o más. En una compra, el comprador paga lo que quiere y el vendedor vende a un precio que no le deja ganancia o le hace perder (puede pasar si el vendedor necesita plata con urgencia, por una emergencia o para pagar su mercadería).
    - **Perder-perder:** no hay acuerdo. Mani y Noemí no se ponen de acuerdo, quizás se pelean feo y el tío decide llevarse las naranjas. En una compra, no hay venta y comprador y vendedor no quieren volver a hacer negocios.
-   - **Acuerdo con ayuda:** las partes aceptan que no coinciden, frenan la negociación y buscan a alguien que los ayude. Mani y Noemí le piden al tío que los ayude a decidir. A veces el comprador y el vendedor suman a otra persona, un **mediador**, para llegar a un acuerdo; pasa seguido en negocios importantes».
+   - **Acuerdo con ayuda:** las partes aceptan que no coinciden, frenan la negociación y buscan a alguien que los ayude. Mani y Noemí le piden al tío que los ayude a decidir. A veces el comprador y el vendedor suman a otra persona, un **mediador**, para llegar a un acuerdo; pasa seguido en negocios importantes".
 
 *D. Prepararse para una negociación financiera*
-1. Preguntá: «¿Cómo se prepararon para negociar las naranjas?».
-2. «Para llegar a un acuerdo que te deje conforme, es importante prepararse. Estas preguntas ayudan» (mostrá el afiche):
+1. Preguntá: "¿Cómo se prepararon para negociar las naranjas?".
+2. "Para llegar a un acuerdo que te deje conforme, es importante prepararse. Estas preguntas ayudan" (mostrá el afiche):
    - **¿Sé lo suficiente sobre el tema?** Cuanta más información, mejor preparado. Si es una compra, cuanto más sepas de precios, vendedores, etc., mejor vas a negociar el precio. Pedí consejo y aprendé del tema.
    - **¿Qué quiero lograr y por qué?** Cuando sabés qué querés y por qué, te concentrás en lo importante: tus razones.
-3. Volvé a Mani y Noemí: «¿Qué quería Mani?» (más naranjas). «¿Por qué?» (necesitaba más jugo). «¿Qué quiere Noemí?» (más naranjas). «¿Por qué?» (necesita las cáscaras para sus tortas).
-   - **¿Qué quiere el otro y por qué?** Aunque creas que sabés, en la negociación preguntá siempre: «¿Qué querés y por qué?».
-4. «Si Noemí y Mani hubieran sabido para qué quería el otro las naranjas, podrían haber trabajado juntos hacia un acuerdo ganar-ganar».
+3. Volvé a Mani y Noemí: "¿Qué quería Mani?" (más naranjas). "¿Por qué?" (necesitaba más jugo). "¿Qué quiere Noemí?" (más naranjas). "¿Por qué?" (necesita las cáscaras para sus tortas).
+   - **¿Qué quiere el otro y por qué?** Aunque creas que sabés, en la negociación preguntá siempre: "¿Qué querés y por qué?".
+4. "Si Noemí y Mani hubieran sabido para qué quería el otro las naranjas, podrían haber trabajado juntos hacia un acuerdo ganar-ganar".
 5. A veces, aun sabiendo qué quiere el otro y por qué, no se llega a ganar-ganar, pero sí a algo aceptable: mitad y mitad, o aceptar que no coinciden y no hacer trato. Pero sin quedar enojados, como puede pasar con perder-perder o ganar-perder.
-6. «Por ejemplo, en una compra: la compradora quiere pagar un precio porque no tiene más plata que eso. El vendedor quiere vender más caro porque por debajo no gana. Pueden aceptar que no coinciden y no hay venta. O pueden encontrar juntos una solución si, por ejemplo, a ella le gusta mucho el producto y él quiere conservar a la clienta».
+6. "Por ejemplo, en una compra: la compradora quiere pagar un precio porque no tiene más plata que eso. El vendedor quiere vender más caro porque por debajo no gana. Pueden aceptar que no coinciden y no hay venta. O pueden encontrar juntos una solución si, por ejemplo, a ella le gusta mucho el producto y él quiere conservar a la clienta".
    - **¿Qué ventajas tengo?** Depende de la situación. Puede ser tener muchas opciones para lograr tu meta (un comprador que conoce muchos vendedores del mismo producto a distintos precios) o tener más tiempo (el otro está apurado y vos podés esperar).
    - **¿Qué ventajas tiene el otro?** Tratá siempre de entenderlas: te da una mejor idea de la situación y de hasta dónde podés llegar.
-   - **¿Cómo empiezo?** Creá un buen clima: saludá, sé amable y mostrá interés por la persona y por lo que van a negociar. Si se puede, dejá que el otro empiece diciendo qué quiere. Escuchá con atención: quizás te responda «qué quiere y por qué».
+   - **¿Cómo empiezo?** Creá un buen clima: saludá, sé amable y mostrá interés por la persona y por lo que van a negociar. Si se puede, dejá que el otro empiece diciendo qué quiere. Escuchá con atención: quizás te responda "qué quiere y por qué".
 
 *E. Durante la negociación: escuchar*
-1. Preguntá: «En la negociación de las naranjas, ¿cuántos sabían para qué quería el otro las naranjas?».
-2. Después de escucharlos: «Se negocia hablando, y una parte clave de la comunicación es escuchar bien. La única forma de saber qué quiere el otro y por qué es escuchándolo».
-3. Mostrá el afiche: «Escuchás mejor cuando: a. hacés preguntas; b. animás al otro a explicar más; c. resumís lo que dijo para asegurarte de que entendiste. Cuando te toca hablar: a. hablá claro y con respeto; b. mantenete en lo que querés; c. usá, si podés, lo que aprendiste del otro».
-4. Preguntá si hay dudas. Si no: «Apliquemos todo esto».
+1. Preguntá: "En la negociación de las naranjas, ¿cuántos sabían para qué quería el otro las naranjas?".
+2. Después de escucharlos: "Se negocia hablando, y una parte clave de la comunicación es escuchar bien. La única forma de saber qué quiere el otro y por qué es escuchándolo".
+3. Mostrá el afiche: "Escuchás mejor cuando: a. hacés preguntas; b. animás al otro a explicar más; c. resumís lo que dijo para asegurarte de que entendiste. Cuando te toca hablar: a. hablá claro y con respeto; b. mantenete en lo que querés; c. usá, si podés, lo que aprendiste del otro".
+4. Preguntá si hay dudas. Si no: "Apliquemos todo esto".
 
 **Práctica: negociar un jean (45 minutos)**
-1. En parejas, deciden quién vende y quién compra. Leé la situación: «Son las fiestas y todos se preparan para el Año Nuevo. En el mercado, la dueña de un puesto de ropa y un cliente de siempre se conocen: no es la primera vez que compra ahí. En este mercado, el precio marcado se puede regatear. Esta vez negocian el precio de un jean».
-   - *Notas:* si son impares, en un grupo de tres dos hacen de vendedores. Leé en voz alta el «Plan de negociación». Otra opción: grupos chicos preparan cada papel (con un grupo grande, dos grupos preparan al vendedor y dos al comprador) y eligen a uno para actuarlo.
+1. En parejas, deciden quién vende y quién compra. Leé la situación: "Son las fiestas y todos se preparan para el Año Nuevo. En el mercado, la dueña de un puesto de ropa y un cliente de siempre se conocen: no es la primera vez que compra ahí. En este mercado, el precio marcado se puede regatear. Esta vez negocian el precio de un jean".
+   - *Notas:* si son impares, en un grupo de tres dos hacen de vendedores. Leé en voz alta el "Plan de negociación". Otra opción: grupos chicos preparan cada papel (con un grupo grande, dos grupos preparan al vendedor y dos al comprador) y eligen a uno para actuarlo.
 2. Repartí las instrucciones secretas del comprador y del vendedor. No se comparten antes de negociar.
 3. Tienen 10 minutos para prepararse, mirando los afiches sobre cómo prepararse y escuchar.
-4. Dales a todos el «Plan de negociación».
+4. Dales a todos el "Plan de negociación".
 5. Arranca la negociación: dura entre 5 y 10 minutos.
 6. A los 10 minutos, frená y preguntá:
    a. ¿Qué pasó? ¿Compraron? ¿Vendieron? ¿A qué precio?
@@ -223,17 +223,17 @@ Los participantes arman un plan para una negociación financiera y practican sus
    f. ¿Cómo vieron a la persona con la que negociaron?
    g. ¿A alguno le pasó algo así en la vida real?
 7. Felicitá al grupo.
-8. Resumí: «Negociar es comunicarse para llegar a un acuerdo que deje conformes a vos y al otro. Es importante prepararse bien, ser amable, pensar en tus intereses y en los de los demás, y escuchar cuando hablan».
+8. Resumí: "Negociar es comunicarse para llegar a un acuerdo que deje conformes a vos y al otro. Es importante prepararse bien, ser amable, pensar en tus intereses y en los de los demás, y escuchar cuando hablan".
 
 **Aplicación: la negociación y yo (30 minutos)**
-1. «Piensen en una situación real de plata en la que puedan estar metidos. Descríbanla brevemente en el cuaderno y armen un plan de negociación con la hoja».
+1. "Piensen en una situación real de plata en la que puedan estar metidos. Descríbanla brevemente en el cuaderno y armen un plan de negociación con la hoja".
 2. Recorré mientras trabajan.
 3. Al final, uno o dos voluntarios cuentan su plan.
    - *Nota:* asegurate de que todos lo hagan. Quien no escribe con facilidad puede contártelo en voz baja sin interrumpir al resto.
 
 ## Cierre
 - La práctica y la aplicación muestran si se alcanzaron los objetivos.
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" lo que ya entiende, lo que todavía no, lo que sabe usar y lo que va a empezar a usar (5 minutos).
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.

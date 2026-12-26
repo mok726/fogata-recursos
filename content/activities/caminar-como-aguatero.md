@@ -148,7 +148,7 @@ rama_rovers:
 Un desafío para lobatos: aprender a caminar derechos, con buena postura, llevando un peso en equilibrio sobre la cabeza.
 
 ## Desarrollo
-1. **La idea.** B-P dice que algunos caminan y otros «se arrastran»: el que camina bien va derecho, con paso elástico y mirando alrededor; el encorvado lleva los hombros caídos y, como mira el suelo, se pierde todo lo que pasa.
+1. **La idea.** B-P dice que algunos caminan y otros "se arrastran": el que camina bien va derecho, con paso elástico y mirando alrededor; el encorvado lleva los hombros caídos y, como mira el suelo, se pierde todo lo que pasa.
 2. **El desafío.** Cada lobato consigue algo de alrededor de medio kilo que no sea muy duro ni muy firme, por ejemplo una bolsita de arena o de porotos, y se lo pone apoyado en la cabeza.
 3. Después camina lo más lejos que pueda sin que se le caiga. Si se encorva, enseguida se le cae; si camina con los hombros derechos y el mentón un poco levantado, puede llegar muy lejos.
 4. Si cuesta mucho porque la cabeza es redonda, se puede probar con la gorra de lobato puesta.

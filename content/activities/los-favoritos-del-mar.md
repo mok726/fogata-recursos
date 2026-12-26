@@ -176,7 +176,7 @@ Prepará una presentación sobre tu animal o criatura marina favorita.
 ## Cierre
 - ¿Qué aprendiste sobre tu animal marino favorito?
 - ¿Cómo afectan los humanos a esta especie?
-- ¿Qué compromiso adquieres para proteger las especies marinas?
+- ¿Qué compromiso asumís para proteger las especies marinas?
 
 ---
 ## Texto original completo de la actividad

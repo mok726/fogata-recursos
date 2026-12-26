@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -185,12 +185,12 @@ La linterna solar es un sistema fotovoltaico en miniatura: tiene panel solar, ba
 ## Desarrollo
 1. **Cómo soldar:** limpien las piezas, apoyen el costado de la punta del soldador para calentar las dos partes y recién entonces agreguen el estaño. El soldador no es un pincel de estaño. Esperen a que se forme una buena gota, sostengan la pieza unos segundos y tiren suavemente para comprobar que quedó firme. Trabajen de a dos: soldar necesita tres manos.
 2. **Resistencia:** dóblenla, pásenla por los agujeros marcados y suéldenla. No tiene polaridad. Corten lo que sobra de las patas.
-3. **Diodo:** suéldenlo cerca de «PV+» y «B+», con el anillo gris hacia la esquina. Sí tiene polaridad.
+3. **Diodo:** suéldenlo cerca de "PV+" y "B+", con el anillo gris hacia la esquina. Sí tiene polaridad.
 4. **LED:** la pata larga es positiva (agujero cuadrado) y la corta, negativa (agujero redondo). Dejen la cabeza del LED a 1 mm del borde de la placa.
-5. **Panel solar:** suelden un cable rojo al positivo y uno negro al negativo, y conéctenlos a «PV+» y «PV-» de la placa.
+5. **Panel solar:** suelden un cable rojo al positivo y uno negro al negativo, y conéctenlos a "PV+" y "PV-" de la placa.
 6. **Interruptor:** es la soldadura más difícil. Tiene partes de plástico, así que no lo calienten más de 3 segundos.
-7. **Portapilas:** conéctenlo vacío, con el rojo a «B+» y el negro a «B-».
-8. **Prueba:** sin pilas, pongan el panel cerca de una ventana. En una de las dos posiciones del interruptor, el LED tiene que encender, aunque sea tenue. Si funciona, pongan las pilas y dejen el interruptor del portapilas siempre en «ON».
+7. **Portapilas:** conéctenlo vacío, con el rojo a "B+" y el negro a "B-".
+8. **Prueba:** sin pilas, pongan el panel cerca de una ventana. En una de las dos posiciones del interruptor, el LED tiene que encender, aunque sea tenue. Si funciona, pongan las pilas y dejen el interruptor del portapilas siempre en "ON".
 9. **Carcasa:** solo necesita un agujero de 6 mm para el interruptor y otro para que salga la luz. El límite es la imaginación.
 
 ## Cierre
@@ -198,9 +198,9 @@ La linterna solar es un sistema fotovoltaico en miniatura: tiene panel solar, ba
 2. ¿Por qué hace falta el diodo?
 3. ¿Cuántas horas de sol hacen falta para tener una hora de luz?
 
-> **Nota de seguridad:** el soldador se calienta mucho más que cualquier objeto «caliente» de todos los días. Trabajen con supervisión adulta, sobre una superficie que no se queme, y apoyen siempre el soldador en su soporte. El LED es muy potente: nunca lo apunten a los ojos ni a la cara de nadie.
+> **Nota de seguridad:** el soldador se calienta mucho más que cualquier objeto "caliente" de todos los días. Trabajen con supervisión adulta, sobre una superficie que no se queme, y apoyen siempre el soldador en su soporte. El LED es muy potente: nunca lo apunten a los ojos ni a la cara de nadie.
 
-> **Nota para el educador:** el manual explica que hacen falta unas dos horas de sol para tener una hora de luz. Con las pilas nuevas y cargadas, la linterna da por lo menos 6 horas. Para entender el sistema antes de armarla, combiná esta ficha con «Conocer los Componentes de un Sistema Solar».
+> **Nota para el educador:** el manual explica que hacen falta unas dos horas de sol para tener una hora de luz. Con las pilas nuevas y cargadas, la linterna da por lo menos 6 horas. Para entender el sistema antes de armarla, combiná esta ficha con "Conocer los Componentes de un Sistema Solar".
 
 ## Texto original completo de la actividad
 

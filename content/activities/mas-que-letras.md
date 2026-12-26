@@ -150,7 +150,7 @@ Cuatro grupos resuelven en pantalla la misma sopa de letras con siete palabras (
 1. Prepará en las computadoras o tabletas la pantalla de inicio de la actividad (enlace en el material original). Probá el recorrido de uno de los grupos para saber qué va a ver cada equipo.
 2. Explicá primero las siete palabras (convivir, respetar, dialogar, derechos, justicia, educación, igualdad), dejando para el final justicia e igualdad y haciendo especial hincapié en ellas. Si hace falta, dejalas escritas en la pizarra.
 3. Dividí a los chicos en cuatro grupos, cada uno frente a una pantalla, y asignale a cada uno su letra (A, B, C o D). Cada grupo tiene que pulsar el botón con su letra: es importante que no se equivoquen.
-4. Explicá: «Van a resolver una sopa de letras y un desafío. En la primera encontrarán las palabras que comentamos al principio. El desafío consiste en escribir (o encajar en la cuadrícula) correctamente, en cuatro minutos, todas las palabras que encuentren. Para eso usan las letras que les van a aparecer. El grupo que más palabras logre será el ganador».
+4. Explicá: "Van a resolver una sopa de letras y un desafío. En la primera encontrarán las palabras que comentamos al principio. El desafío consiste en escribir (o encajar en la cuadrícula) correctamente, en cuatro minutos, todas las palabras que encuentren. Para eso usan las letras que les van a aparecer. El grupo que más palabras logre será el ganador".
 5. La sopa de letras es igual para todos. Con las siete palabras descubren la clave de la fase siguiente (igualdad), respondiendo: ¿cuál de las palabras descubiertas aparece en el enunciado del ODS 5?
 6. En el desafío, cada grupo tiene un número distinto de letras y, por lo tanto, oportunidades distintas (los grupos A, B, C y D no pueden hacer ninguna, una, dos o tres palabras, según el caso). Tienen cuatro minutos desde que entran en esa pantalla.
 7. Al terminar el tiempo, cada grupo dice cuántas palabras logró y se anota en la pizarra. Se declara ganador al que más palabras hizo.
@@ -270,6 +270,6 @@ A continuación, dialogar con la clase con preguntas como estas:
 En este punto, aprovechar para explicar que esta actividad reproduce las condiciones de desigualdad e injusticia que viven muchas personas,  
 especialmente las mujeres, y cómo las condiciones de injusticia pueden generar situaciones de tensión, e incluso, violencia entre las personas.
 ---
-**Fuente:** *Más que letras*, de Manos Unidas (2026), sección «Paz, Derechos Humanos y Género» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Más que letras*, de Manos Unidas (2026), sección "Paz, Derechos Humanos y Género" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

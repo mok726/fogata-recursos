@@ -4,7 +4,7 @@ title: "Seguí el Rastro"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/segui-el-rastro/"
-description: "Juego de rastreo de Baden-Powell: una «liebre» deja marcas y la patrulla la sigue hasta encontrarla."
+description: "Juego de rastreo de Baden-Powell: una \"liebre\" deja marcas y la patrulla la sigue hasta encontrarla."
 summary: "Seguir un rastro de marcas o señales de pista."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,7 +154,7 @@ Un juego de rastreo para la patrulla: alguien sale adelante dejando marcas y la 
 3. Repasá con el grupo las señales de pista (camino a seguir, camino equivocado, carta escondida a X pasos, fin de la pista).
 
 ## Desarrollo
-1. Se elige a una «liebre», que es el que sale primero y deja el rastro. Puede ir a pie o en bicicleta.
+1. Se elige a una "liebre", que es el que sale primero y deja el rastro. Puede ir a pie o en bicicleta.
 2. La liebre lleva el bolsillo lleno de cosas chicas, como granos de maíz, cáscaras de nuez, papelitos picados o botones, y va dejando caer algunos aquí y allá para marcar el camino.
 3. Un rato después sale la patrulla y sigue ese rastro hasta encontrar a la liebre.
 

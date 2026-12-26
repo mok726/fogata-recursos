@@ -4,12 +4,12 @@ duration: "30 minutos o más"
 duration_detail: "30 minutos para armar los carteles; la exposición se puede preparar en otra reunión."
 layout: "layouts/activity.njk"
 permalink: "/activities/exposicion-de-mis-heroinas/"
-description: "Cada uno elige a su «heroína»: una mujer que lo inspira, famosa o de su familia o barrio. Arma un cartel con su nombre, su foto, lo que hizo y sus frases, lo comparte con el grupo y entre todos montan una exposición abierta a la comunidad."
+description: "Cada uno elige a su \"heroína\": una mujer que lo inspira, famosa o de su familia o barrio. Arma un cartel con su nombre, su foto, lo que hizo y sus frases, lo comparte con el grupo y entre todos montan una exposición abierta a la comunidad."
 summary: "Armar una exposición sobre las mujeres que nos inspiran."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «My Shero Exhibition (all ages)»"
+- "AMGS – International Women's Day Activity Pack: \"My Shero Exhibition (all ages)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -71,7 +71,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -130,7 +130,7 @@ rama_rovers:
 # Exposición de Mis Heroínas
 
 ## Resumen
-Una «heroína» (en inglés, *shero*) es una mujer que inspira: puede ser tu mamá, tu tía, tu abuela, tu dirigente, una activista de tu barrio, de tu país o del mundo, o cualquier mujer líder. No hace falta que sea famosa. Cada uno arma un cartel sobre su heroína y, entre todos, montan una exposición para la comunidad.
+Una "heroína" (en inglés, *shero*) es una mujer que inspira: puede ser tu mamá, tu tía, tu abuela, tu dirigente, una activista de tu barrio, de tu país o del mundo, o cualquier mujer líder. No hace falta que sea famosa. Cada uno arma un cartel sobre su heroína y, entre todos, montan una exposición para la comunidad.
 
 ## Objetivos
 - Identificar mujeres que son referentes en su entorno y reconocer lo que lograron.
@@ -149,10 +149,10 @@ Una «heroína» (en inglés, *shero*) es una mujer que inspira: puede ser tu ma
 - ¿Cómo podemos valorar a otras chicas y mujeres de nuestra vida y celebrar sus logros?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - Si eligen a alguien de la familia o del barrio, que le pidan permiso antes de usar su foto en la exposición, y mejor todavía: que la inviten.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «My Shero Exhibition (all ages)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "My Shero Exhibition (all ages)". Traducción y adaptación: Fogata de Recursos.

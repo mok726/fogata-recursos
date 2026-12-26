@@ -184,7 +184,7 @@ Hacé una entrevista a una persona indígena sobre un desafío que enfrente su p
 ## Cierre
 - ¿Qué aprendiste sobre los desafíos que enfrentan los pueblos indígenas?
 - ¿Cómo podemos apoyar a los pueblos indígenas en su lucha por sus derechos?
-- ¿Qué compromiso adquieres para respetar y valorar la diversidad cultural?
+- ¿Qué compromiso asumís para respetar y valorar la diversidad cultural?
 
 ---
 ## Texto original completo de la actividad

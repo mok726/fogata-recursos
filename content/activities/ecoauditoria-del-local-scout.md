@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad - ASDE Scouts de España"
-version: "1.03"
+version: "1.04"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,7 +80,7 @@ references:
     author: "ASDE - Scouts de España"
     year: 2018
     url: "https://biblioteca.scout.es/wp-content/uploads/tainacan-items/110/17859/concurso-actividades-medio-ambiente-y-espiritualidad_2018_cmp.pdf"
-  - title: "Manual Champions for Nature, «Ecoauditoría» (referencia alternativa)"
+  - title: "Manual Champions for Nature, \"Ecoauditoría\" (referencia alternativa)"
     author: "ASDE - Scouts de España"
     year: 2024
     url: "https://scout.es/wp-content/uploads/2024/09/Manual-Champions-for-Nature.pdf"
@@ -90,7 +90,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación de \"Fichas de actividades. Concurso de actividades de Medio Ambiente y Espiritualidad\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -185,7 +185,7 @@ Las planillas completas están en el texto original de abajo.
 > **Nota para el educador:** la ecoauditoría da más resultado si después se hace algo: el plan del Ecocargo, un arreglo concreto o una campaña en el local. Ver [Ecocargo](https://mok726.github.io/fogata-recursos/activities/ecocargo/) y Auditoría Personal del Agua.
 
 ## Notas para el educador
-- ASDE incluyó esta misma ecoauditoría en su Manual Champions for Nature (2024), como actividad de «Hábitos de consumo» para todas las ramas (enlace en las referencias).
+- ASDE incluyó esta misma ecoauditoría en su Manual Champions for Nature (2024), como actividad de "Hábitos de consumo" para todas las ramas (enlace en las referencias).
 
 ## Texto original completo de la actividad
 

@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pastoral-la-salle
 
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -92,7 +92,7 @@ attributions:
     role: "autora de las actividades originales"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -151,11 +151,11 @@ rama_rovers:
 Una celebración para vivir experiencias juntos y pensar en lo que somos capaces de hacer para ayudar a los demás.
 
 ## Preparación
-Un cartel grande con dibujos de estrellas (los pueden pintar los mismos scouts), lupas de cartulina y una caja como «baúl de los tesoros».
+Un cartel grande con dibujos de estrellas (los pueden pintar los mismos scouts), lupas de cartulina y una caja como "baúl de los tesoros".
 
 ## Desarrollo
 1. **Ambientación.** Con música tranquila, recuerden lo importante que es compartir.
-2. **El cuento: «Una estrella de luz»** (está en el texto original, al pie). Fabián pasa los fines de semana en el campo de su abuela, acampando con sus primos y mirando las estrellas. Una noche ve una estrella que duda, se mueve de un lado a otro y cae detrás de unos árboles. Va a ver y la encuentra sentada en un tronco. La estrella le dice que todos tenemos una estrella adentro, que la de él es ella, y que hay que hacer silencio para escucharla: nos dice cómo actuar para ser felices y hacer felices a los demás. Le encarga que se lo cuente a sus compañeros.
+2. **El cuento: "Una estrella de luz"** (está en el texto original, al pie). Fabián pasa los fines de semana en el campo de su abuela, acampando con sus primos y mirando las estrellas. Una noche ve una estrella que duda, se mueve de un lado a otro y cae detrás de unos árboles. Va a ver y la encuentra sentada en un tronco. La estrella le dice que todos tenemos una estrella adentro, que la de él es ella, y que hay que hacer silencio para escucharla: nos dice cómo actuar para ser felices y hacer felices a los demás. Le encarga que se lo cuente a sus compañeros.
 3. **Preguntas:**
    - ¿Quién es el protagonista? ¿Qué le gusta hacer los fines de semana?
    - ¿Qué le pasa una noche?
@@ -216,14 +216,14 @@ Después de unos instantes, la estrella, que realmente parecía dudar, se de-
 cidió y se precipitó hacia la tierra. Fabián se dio un gran susto, porque creyó
 que se le iba a caer encima, y se agachó. Le pareció que había caído muy
 cerca, detrás de unos árboles.
-«No puede ser; las estrellas no caen así, debe tratarse de otra cosa; esto es
+"No puede ser; las estrellas no caen así, debe tratarse de otra cosa; esto es
 imposible, seguramente es una ilusión óptica por estar fijando tanto tiempo
-la vista...»
+la vista..."
 Fabián trataba de convencerse de que no había pasado nada y ni siquiera
 miraba hacia los árboles donde supuestamente había visto caer la luz. Sin
 
-embargo, su curiosidad fue más grande. «Si no fue nada, ¿qué pierdo con ir
-a ver?», se justificó.
+embargo, su curiosidad fue más grande. "Si no fue nada, ¿qué pierdo con ir
+a ver?", se justificó.
 Se dirigió, entonces, hacia ese lugar tratando de no hacer ruido.
 Llegó hasta donde había varios árboles caídos que formaban un claro. Entonces, la vio.
 No podía creerlo. Se frotaba los ojos, porque creía que estaba soñando; o

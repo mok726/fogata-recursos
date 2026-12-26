@@ -4,7 +4,7 @@ title: "Avance"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/senales-relampago/"
-description: "Todos en línea. El que dirige dice una letra, espera un momento y grita «¡Ya!». Todos la tienen que transmitir enseguida con semáforo o en Morse. El que duda, da un paso adelante."
+description: "Todos en línea. El que dirige dice una letra, espera un momento y grita \"¡Ya!\". Todos la tienen que transmitir enseguida con semáforo o en Morse. El que duda, da un paso adelante."
 summary: "Transmitir letras en semáforo o Morse sin dudar."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -142,15 +142,15 @@ Un juego para practicar las señales (por ejemplo, el semáforo con banderines o
 
 ## Desarrollo
 1. Se marca una línea de partida y todos los jugadores se paran sobre ella, uno al lado del otro.
-2. El que dirige dice una letra, espera un momento y después dice «¡Ya!».
-3. Apenas escuchan «¡Ya!», todos hacen al mismo tiempo la señal de esa letra.
+2. El que dirige dice una letra, espera un momento y después dice "¡Ya!".
+3. Apenas escuchan "¡Ya!", todos hacen al mismo tiempo la señal de esa letra.
 4. El que duda o hace la señal de una letra equivocada da un paso adelante.
 5. Se sigue con otras letras. Cada error es un paso más adelante.
 
 **Cómo se gana:** al final, gana el que quedó más cerca de la línea de partida, es decir, el que se equivocó menos.
 
 ### Variante: Tráiganme…
-El que dirige transmite con señales el nombre de un objeto («jarro», «piña»). La primera patrulla que se lo trae, gana. También puede transmitir una orden: «sentarse», «dar una vuelta».
+El que dirige transmite con señales el nombre de un objeto ("jarro", "piña"). La primera patrulla que se lo trae, gana. También puede transmitir una orden: "sentarse", "dar una vuelta".
 
 ## Cierre
 - ¿Qué letras se confunden más?
@@ -168,7 +168,7 @@ El que dirige transmite con señales el nombre de un objeto («jarro», «piña�
 Players in a straight line, leader mentions a letter and pauses a moment, then says “Go”, each player at once signals that letter. Any player hesitating or sending the wrong letter steps one foot forward, and so on. Player nearest the starting-line at end wins.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, «Progression». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 16, "Progression". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

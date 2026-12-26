@@ -82,7 +82,7 @@ references:
     url: "https://www.argentina.gob.ar/normativa/nacional/ley-27159-249563/texto"
   - title: "Ministerio de Salud de la Nación: Preguntas frecuentes sobre RCP"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP/preguntas"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -153,7 +153,7 @@ rama_rovers:
 # Cazadores de DEA
 
 ## Introducción
-Ante un paro cardíaco, un desfibrilador (DEA) sirve si llega en los primeros minutos. Pero muchas veces, cuando hace falta, nadie sabe dónde hay uno, está encerrado en una oficina que cerró a las seis o no tiene ningún cartel. En esta actividad el grupo sale a «cazar» los DEA de su barrio y arma un mapa que puede salvar una vida.
+Ante un paro cardíaco, un desfibrilador (DEA) sirve si llega en los primeros minutos. Pero muchas veces, cuando hace falta, nadie sabe dónde hay uno, está encerrado en una oficina que cerró a las seis o no tiene ningún cartel. En esta actividad el grupo sale a "cazar" los DEA de su barrio y arma un mapa que puede salvar una vida.
 
 ## Resumen
 Por equipos, se recorre una zona del barrio preguntando en clubes, escuelas, supermercados, estaciones de servicio, bancos y edificios públicos si tienen un DEA, dónde está, si se ve, en qué horario se puede usar y si hay alguien que sepa usarlo. Con los datos se arma un mapa del barrio con el tiempo de ida y vuelta a pie desde el local, que se comparte con las familias y los vecinos.
@@ -167,7 +167,7 @@ Por equipos, se recorre una zona del barrio preguntando en clubes, escuelas, sup
 ## Preparación
 - Mostrá cómo es el cartel de un DEA (un corazón con un rayo, generalmente en verde) y un gabinete típico. Según el Ministerio de Salud, suelen estar en organismos públicos, hipermercados, estadios, clínicas, aeropuertos y terminales, cerca de los matafuegos.
 - Repartí el plano en zonas, una por equipo, y prepará las planillas.
-- Cada equipo sale con un adulto. Ensayen cómo presentarse: «Somos del Grupo Scout ___ y estamos haciendo un mapa de los desfibriladores del barrio. ¿Ustedes tienen uno?».
+- Cada equipo sale con un adulto. Ensayen cómo presentarse: "Somos del Grupo Scout ___ y estamos haciendo un mapa de los desfibriladores del barrio. ¿Ustedes tienen uno?".
 
 ## Desarrollo
 1. **La caza (1 hora 15 min).** Cada equipo recorre su zona. En cada lugar con DEA completa la planilla:
@@ -186,7 +186,7 @@ Por equipos, se recorre una zona del barrio preguntando en clubes, escuelas, sup
 - ¿Cuál es el DEA más cercano al local? ¿Llegamos a tiempo?
 - ¿Qué lugares nos sorprendieron, por tener o por no tener?
 - ¿Qué podemos hacer con lo que falta? (Por ejemplo, una nota al municipio o al club pidiendo un DEA y una capacitación).
-- ¿Quién del grupo sabe usar un DEA? Si nadie, se puede seguir con **[«El DEA Te Habla»](/activities/el-dea-te-habla/)**.
+- ¿Quién del grupo sabe usar un DEA? Si nadie, se puede seguir con **["El DEA Te Habla"](/activities/el-dea-te-habla/)**.
 
 ## Seguridad
 - Cada equipo sale con un adulto, por calles conocidas y de día. Cruzar por las esquinas.
@@ -194,7 +194,7 @@ Por equipos, se recorre una zona del barrio preguntando en clubes, escuelas, sup
 - Si en un lugar no quieren dar datos o fotos, se agradece y se sigue.
 
 ## Notas para el educador
-- La Ley 27.159 obliga a muchos espacios públicos y privados de acceso público a tener DEA y personal capacitado («espacios cardioprotegidos»). Algunas provincias y municipios tienen un registro o un mapa oficial: conviene buscarlo antes y comparar.
+- La Ley 27.159 obliga a muchos espacios públicos y privados de acceso público a tener DEA y personal capacitado ("espacios cardioprotegidos"). Algunas provincias y municipios tienen un registro o un mapa oficial: conviene buscarlo antes y comparar.
 - Si el local scout funciona en una parroquia, un club o una escuela, el mapa es un buen motivo para proponer que el lugar sea cardioprotegido.
 - Para Scouts, se puede convertir en un juego de puntos por DEA encontrado, con bonus por datos completos.
 - Repetirlo cada uno o dos años: los DEA se mudan, se vencen las baterías y los parches, y abren comercios nuevos.

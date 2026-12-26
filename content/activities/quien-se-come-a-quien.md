@@ -177,7 +177,7 @@ Dibujá, hacé un collage o creá un modelo de una red alimentaria que conecte a
 ## Cierre
 - ¿Qué conexiones encontraste en la red alimentaria?
 - ¿Cómo afecta la desaparición de una especie a la red?
-- ¿Qué compromiso adquieres para proteger la biodiversidad?
+- ¿Qué compromiso asumís para proteger la biodiversidad?
 
 ---
 ## Texto original completo de la actividad

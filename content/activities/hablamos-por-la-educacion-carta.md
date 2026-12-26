@@ -8,7 +8,7 @@ summary: "Escribir una carta a quien toma las decisiones para pedir educación p
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: «4. Team Girl speaks out! / 5. #TeamGirl»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: \"4. Team Girl speaks out! / 5. #TeamGirl\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2017)"
 version: "DRAFT"
@@ -79,7 +79,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2017» (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2017\" (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -183,7 +183,7 @@ Cuando hablamos de **quienes toman las decisiones**, hablamos de cualquier perso
 - ¿Qué van a hacer si responde? ¿Y si no responde?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 **Que la carta sea propia** (del original). Adapten los mensajes al lugar:
 - Piensen cómo tratar los temas sensibles en su comunidad o su cultura.
 - Sumen datos de su país y sus propios mensajes sobre lo que les importa.
@@ -195,4 +195,4 @@ Antes de publicar fotos de chicos, pidan permiso a las familias y sigan la polí
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: «4. Team Girl speaks out! / 5. #TeamGirl». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: "4. Team Girl speaks out! / 5. #TeamGirl". Traducción y adaptación: Fogata de Recursos.

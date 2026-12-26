@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -163,7 +163,7 @@ Unas reglas básicas para usar el cuchillo y el hacha en campamento sin lastimar
 **El cuchillo:**
 1. Tallá siempre hacia afuera, alejando el filo de tu cuerpo.
 2. Mantené los dedos detrás del filo, nunca delante.
-3. Preguntate todo el tiempo: «Si se me resbala el cuchillo, ¿me puede cortar los dedos?».
+3. Preguntate todo el tiempo: "Si se me resbala el cuchillo, ¿me puede cortar los dedos?".
 4. Aprendé a afilar tu cuchillo y mantenelo siempre afilado (un cuchillo sin filo se resbala más).
 
 **El tronco de cortar:** es lo primero que hace falta en un campamento. Es un tronco grueso y firme, apoyado en el suelo, sobre el que se corta la leña. Cuando no se usa, el hacha se deja siempre clavada en ese tronco: así todos saben dónde está y nadie se lastima con ella, ni personas ni animales.
@@ -183,7 +183,7 @@ Unas reglas básicas para usar el cuchillo y el hacha en campamento sin lastimar
 
 > **Nota de seguridad:** el hacha y el cuchillo se usan con supervisión de un adulto, siempre en el sector delimitado. Para Manada, alcanza con un pelapapas o con cuchillos sin punta para tallar jabón.
 
-> **Nota para el educador:** el original dice que el hacha clavada en el tajo «no lastima a hombres ni a perros». Hoy se suma la funda: el hacha que no se usa va clavada en el tajo o enfundada, nunca tirada en el suelo.
+> **Nota para el educador:** el original dice que el hacha clavada en el tajo "no lastima a hombres ni a perros". Hoy se suma la funda: el hacha que no se usa va clavada en el tajo o enfundada, nunca tirada en el suelo.
 
 ## Texto original completo de la actividad
 

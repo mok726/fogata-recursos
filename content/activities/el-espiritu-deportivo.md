@@ -9,7 +9,7 @@ summary: "Conocer los valores del espíritu deportivo y escribir un compromiso d
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 53, «El espíritu deportivo»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria (2019), p. 53, \"El espíritu deportivo\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -55,7 +55,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (primaria), en español (PDF)"
   icon: "pdf"
 - url: "https://www.wada-ama.org/en/resources/education-and-awareness/teachers-tool-kit"
-  caption: "Material completo en que se basa: Agencia Mundial Antidopaje (AMA), «Teacher's Tool Kit» (2015), pp. 5-37"
+  caption: "Material completo en que se basa: Agencia Mundial Antidopaje (AMA), \"Teacher's Tool Kit\" (2015), pp. 5-37"
   icon: "link"
 files: []
 references:
@@ -64,14 +64,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300124-4, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Primary_School_Teachers_Spanish.pdf"
-- title: "Agencia Mundial Antidopaje (AMA), «Teacher's Tool Kit» (2015), pp. 5-37"
+- title: "Agencia Mundial Antidopaje (AMA), \"Teacher's Tool Kit\" (2015), pp. 5-37"
   url: "https://www.wada-ama.org/en/resources/education-and-awareness/teachers-tool-kit"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «El espíritu deportivo», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Agencia Mundial Antidopaje (AMA), «Teacher's Tool Kit» (2015), pp. 5-37; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"El espíritu deportivo\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en Agencia Mundial Antidopaje (AMA), \"Teacher's Tool Kit\" (2015), pp. 5-37; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -153,7 +153,7 @@ Los compromisos se pueden leer en una ceremonia corta o colgar en el local.
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria», 2019, p. 53):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación primaria", 2019, p. 53):**
 
 **El espíritu deportivo**
 
@@ -187,7 +187,7 @@ En la última clase se explica a los alumnos el compromiso olímpico y, posterio
 
 **Consejos / Piense sobre esto**
 
-En la unidad se recogen ideas sobre el uso de los valores del espíritu deportivo como tema para tratar en el aula o en el contexto escolar general durante todo un curso. La asignatura de Educación Física o los equipos deportivos podrían utilizar estas clases para animar a los alumnos a reconocer cuándo se demuestran los valores durante el ejercicio y los juegos realizados. Ver el material didáctico «¡Bien jugado!» que se recoge en el presente manual (p. 54).
+En la unidad se recogen ideas sobre el uso de los valores del espíritu deportivo como tema para tratar en el aula o en el contexto escolar general durante todo un curso. La asignatura de Educación Física o los equipos deportivos podrían utilizar estas clases para animar a los alumnos a reconocer cuándo se demuestran los valores durante el ejercicio y los juegos realizados. Ver el material didáctico "¡Bien jugado!" que se recoge en el presente manual (p. 54).
 
 Fuente: Basado en Agencia Mundial Antidopaje (AMA). 2015. Teacher’s Tool Kit. Montreal, Canadá: Agencia Mundial Antidopaje, págs. 5–37. Puede consultarse la información completa sobre este material en la dirección: https://www.wada-ama.org/en/resources/education-and-awareness/teachers-tool-kit
 

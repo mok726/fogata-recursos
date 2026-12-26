@@ -85,7 +85,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Horace Kephart murió en 1931, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -158,7 +158,7 @@ Un texto, tomado de Horace Kephart, un experto en campamentos de principios del 
 
 **Lo que explica Kephart:**
 1. La ropa sirve para ayudar al cuerpo a mantener su temperatura y protegerlo del sol, la helada, el viento, la lluvia y los golpes. *Ayudar*, ojo: el cuerpo también hace su parte.
-2. El cuerpo se regula transpirando. Por eso la ropa tiene que dejar pasar el aire y la humedad: tiene que «respirar».
+2. El cuerpo se regula transpirando. Por eso la ropa tiene que dejar pasar el aire y la humedad: tiene que "respirar".
 3. En verano, lo mejor es ropa que deje evaporar la transpiración por todo el cuerpo. En invierno es igual, pero hacen falta más capas o ropa más gruesa encima para guardar el calor y frenar el viento.
 4. La ropa interior conviene que sea de tejido flojo: el aire que queda atrapado en el tejido aísla y evita tanto enfriarse de golpe como acalorarse.
 5. **Lana contra algodón.** El algodón y el lino absorben la transpiración pero la retienen hasta empaparse, y quedan húmedos y pegajosos. Si después de un esfuerzo te sentás a descansar o te pega un viento frío, como al llegar a la cima de una loma, te enfriás. La lana, en cambio, deja pasar la humedad: por eso abriga en invierno y es fresca en verano. Kephart lo resume así: uno se envuelve en una frazada de lana para guardar el calor adentro, y envuelve el hielo en una frazada para dejar el calor afuera.

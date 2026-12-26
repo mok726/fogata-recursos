@@ -77,7 +77,7 @@ files: []
 # ========== REFERENCIAS ==========
 references:
   - title: "Cuaderno de Campo N.º 12: Fuegos (Campo de Desarrollo de la Técnica Básica, 2004) (idea de base; texto propio)"
-    author: "Juan Manuel «Gaviota Graciosa» Lourenço"
+    author: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     year: 2004
     url: "https://www.geocities.ws/juanmanuellourenco/servicios/dwld.htm"
 
@@ -94,7 +94,7 @@ attributions:
   - entity: "Mariano S. Cosentino"
     role: "creador original"
     year: 2026
-  - entity: "Juan Manuel «Gaviota Graciosa» Lourenço"
+  - entity: "Juan Manuel \"Gaviota Graciosa\" Lourenço"
     role: "recopilador del cuaderno de campo que inspiró la actividad"
 
 # ========== COMPONENTES (escala 1-5) ==========

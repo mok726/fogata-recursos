@@ -18,7 +18,7 @@ source:
 image: "/imagenes/actividades/energia-en-saltos-de-tijera.jpg"
 original: false
 Origin: "Energy Challenge Badge - FAO"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -157,7 +157,7 @@ translation_notice:
 ## Desarrollo
 
 ### Parte I - Energía potencial
-Párate en posición de "X" con los brazos arriba de los hombros y las piernas separadas en V invertida.
+Parate en posición de "X" con los brazos arriba de los hombros y las piernas separadas en V invertida.
 
 En esta posición, estás almacenando **energía potencial** y estás listo para convertir esa energía en energía cinética en movimiento.
 

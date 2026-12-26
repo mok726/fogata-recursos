@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -142,7 +142,7 @@ Un juego de ronda para reconocer a los compañeros por la voz.
 1. Los jugadores forman una ronda. Uno sí y uno no se vendan los ojos: así queda un vendado, uno sin venda, un vendado, y así.
 2. Los que no tienen venda, en silencio, dan una vuelta y se reacomodan en otros lugares, siempre entre dos vendados.
 3. Cada vendado le pide a su vecino de la derecha que hable, que cante o que conteste preguntas, para adivinar quién es por la voz. El vecino puede cambiar la voz para despistar.
-4. Las preguntas directas que delatan, como «¿De qué color tenés el pelo?», no hace falta contestarlas.
+4. Las preguntas directas que delatan, como "¿De qué color tenés el pelo?", no hace falta contestarlas.
 5. Cuando todos los vendados dicen quién creen que es su vecino, se sacan la venda para ver si acertaron. Después se cambian los papeles.
 
 ## Cierre
@@ -158,7 +158,7 @@ Un juego de ronda para reconocer a los compañeros por la voz.
 Players in circle, every other one blindfold. Those not blind move round and take positions between the others. Those blindfold then tell their right-hand neighbours to talk or sing or ask questions with a view to guessing their identity. Direct questions such as “What is the colour of your hair? “need not be answered.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 30, «Neighbours». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 30, "Neighbours". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

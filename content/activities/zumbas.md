@@ -4,14 +4,14 @@ title: "Zumbas"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/zumbas/"
-description: "Cada lobato hace una «zumba»: una cajita de fósforos con piedritas, un cordel y colas de papel crepé, que al hacerla girar dibuja colores en el aire."
+description: "Cada lobato hace una \"zumba\": una cajita de fósforos con piedritas, un cordel y colas de papel crepé, que al hacerla girar dibuja colores en el aire."
 summary: "Hacer una zumba de colores con una cajita."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -79,7 +79,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -132,7 +132,7 @@ rama_rovers:
 # Zumbas
 
 ## Resumen
-Cada lobato hace una «zumba»: una cajita de fósforos con piedritas, un cordel y colas de papel crepé, que al hacerla girar dibuja colores en el aire.
+Cada lobato hace una "zumba": una cajita de fósforos con piedritas, un cordel y colas de papel crepé, que al hacerla girar dibuja colores en el aire.
 
 ## Desarrollo
 Es una actividad entretenida para una reunión de Manada: cada lobato hace una zumba así.
@@ -148,7 +148,7 @@ Es una actividad entretenida para una reunión de Manada: cada lobato hace una z
 ## Notas para el educador
 - La caja tiene que estar vacía: nada de fósforos adentro.
 - Se usa con espacio alrededor, para no pegarle a nadie.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -157,6 +157,6 @@ Es una actividad entretenida para una reunión de Manada: cada lobato hace una z
 Una actividad entretenida para una reunión de Manada es dar a cada Lobato el trabajo de hacer una Zumba que se hace de la siguiente manera: En la parte exterior de una cajita de fósforos se perfora un hoyito y a través de este se enhebra un pedazo de cordel o cinta haciendo un nudo por adentro para que no salga el cordel. La parte interior de la caja se llena con piedrecillas, se cierra la caja completa asegurándola con “Scotch” dando dos o tres vueltas. Finalmente se asegura con “Scotch” dos o tres colas de papel crepé de ancho más o menos de la caja y un metro de largo. Ahora está listo y tomando la punta de ocho se crea un efecto de colorido.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 63.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 63.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

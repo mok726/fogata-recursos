@@ -179,7 +179,7 @@ Utilizá los materiales de Alimentarnos bien para estar sanos para aprender sobr
 ## Cierre
 - ¿Qué aprendiste sobre los macronutrientes y micronutrientes?
 - ¿Cómo influyen en tu salud?
-- ¿Qué compromiso adquieres para mejorar tu dieta?
+- ¿Qué compromiso asumís para mejorar tu dieta?
 
 ---
 ## Texto original completo de la actividad

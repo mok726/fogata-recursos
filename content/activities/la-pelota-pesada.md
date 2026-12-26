@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Sixty Indoor Games for Scouts - J. B. Collyns"
 image: "/imagenes/actividades/la-pelota-pesada.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -69,7 +69,7 @@ references:
     author: "J. B. Collyns"
     series: "Brown, Son & Ferguson, Glasgow"
   - title: "Sixty Indoor Games for Scouts: edición digital (versión alternativa en línea)"
-    author: "«The Dump» en Scoutscan"
+    author: "\"The Dump\" en Scoutscan"
     url: "http://www.thedump.scoutscan.com/"
 
 # ========== LICENCIA ==========
@@ -151,14 +151,14 @@ Como pelota medicinal sirve una pelota de fútbol vieja rellena con papel, o una
 ### Variante: Pares contra impares
 1. Las patrullas forman una ronda y se numeran. Ahora hay dos equipos: los números impares y los números pares.
 2. Una pelota la tiene el n.º 1 y la otra el n.º 8 (si son dieciséis jugadores; con otra cantidad, el jugador par que quede justo enfrente).
-3. A la voz de «¡Ya!», las dos pelotas se pasan en el mismo sentido: la de los impares va de impar en impar y la de los pares, de par en par.
+3. A la voz de "¡Ya!", las dos pelotas se pasan en el mismo sentido: la de los impares va de impar en impar y la de los pares, de par en par.
 4. Gana el equipo cuya pelota alcanza a la del otro. Se pone muy emocionante.
 
 ## Cierre
 - ¿Qué músculos trabajaron? ¿Cómo se puede recibir algo pesado sin lastimarse?
 
 ## Notas para el educador
-- Como dice el original: «un poquito de esto alcanza». Cansa rápido.
+- Como dice el original: "un poquito de esto alcanza". Cansa rápido.
 - Que la pelota no pese más de uno o dos kilos, y que se pase siempre de pecho a pecho, nunca por arriba de la cabeza. El que la recibe tiene que estar mirando.
 
 
@@ -175,8 +175,8 @@ An old football stuffed with paper, or rope (a trek-cart rope does nicely) can b
 Patrols form a circle – number. There are now two teams – odd numbers and even numbers. One ball is given to No. 1, and the other to No. 8 (if there are sixteen players). On the word – Go, the balls are passed round in the same direction, going from odd to odd and from even to even numbers. The first team to catch up the other wins. This game gets very exciting.
 
 ---
-**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego «Medicine Ball». Impreso original en dominio público.
+**Fuente:** *Sixty Indoor Games for Scouts*, recopilado por J. B. Collyns (Brown, Son & Ferguson, Glasgow), juego "Medicine Ball". Impreso original en dominio público.
 
-**Versión alternativa en línea:** edición digital de [«The Dump» en Scoutscan](http://www.thedump.scoutscan.com/).
+**Versión alternativa en línea:** edición digital de ["The Dump" en Scoutscan](http://www.thedump.scoutscan.com/).
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina.

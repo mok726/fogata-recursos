@@ -4,7 +4,7 @@ title: "Refugio de Tres Horquetas y Alero"
 duration: "120 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/refugio-de-tres-horquetas-y-alero/"
-description: "Armar los dos refugios más simples de Beard, el «Scout-Master» de tres horquetas y el alero Adirondack, con palos muertos y un toldo."
+description: "Armar los dos refugios más simples de Beard, el \"Scout-Master\" de tres horquetas y el alero Adirondack, con palos muertos y un toldo."
 summary: "Construir un trípode de horquetas y un alero, y probar que no se mojan."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28255"
   image: ""
-  note: "«Shelters, Shacks and Shanties» se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Shelters, Shacks and Shanties\" se publicó en Estados Unidos en 1914, así que es de dominio público en EE. UU. Daniel Carter Beard murió en 1941, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -150,7 +150,7 @@ rama_rovers:
 # Refugio de Tres Horquetas y Alero
 
 ## Resumen
-Dos refugios de ramas que Dan Beard explica en su libro: uno con forma de carpa india, que él llama «el Scout-Master», y el alero o «Adirondack», que es como medio techo apoyado en un travesaño. Una **horqueta** es un palo que termina en forma de Y; el **ramaje** son ramas con hojas que se usan como techo, como si fueran tejas.
+Dos refugios de ramas que Dan Beard explica en su libro: uno con forma de carpa india, que él llama "el Scout-Master", y el alero o "Adirondack", que es como medio techo apoyado en un travesaño. Una **horqueta** es un palo que termina en forma de Y; el **ramaje** son ramas con hojas que se usan como techo, como si fueran tejas.
 
 ## Preparación
 1. Conseguí o juntá de antemano palos muertos con horqueta y palos rectos. Si en el lugar no se puede juntar nada, llevá cañas o palos de poda.
@@ -183,7 +183,7 @@ Es un refugio abierto por delante, parecido a una carpa de un solo faldón. El l
 
 > **Nota de seguridad:** no armes un refugio debajo de árboles con ramas secas o quebradas, ni en un cauce seco o al pie de una barranca que se desmorona. Nunca se hace fuego adentro ni al lado de un refugio de ramas o paja: se prende como un fósforo. El fuego frente a un alero va a varios metros y solo si el techo es de toldo o lona, nunca de paja u hojas.
 
-> **Nota ambiental:** el original incluye el «refugio del árbol caído», que se hace volteando a medias un abeto vivo, y el techado con corteza arrancada de árboles en pie, que los mata. Se omiten a propósito. Beard escribió en 1914, cuando se cortaban ramas verdes sin pensarlo. Hoy no se corta ni se arranca nada vivo: se usa solo material muerto y caído, restos de poda que te dé el encargado del lugar, cañas o paja que traigas, o un toldo. Seguí las normas del lugar (en muchos parques está prohibido juntar cualquier material) y, al terminar, desarmá todo y devolvé el material a donde estaba.
+> **Nota ambiental:** el original incluye el "refugio del árbol caído", que se hace volteando a medias un abeto vivo, y el techado con corteza arrancada de árboles en pie, que los mata. Se omiten a propósito. Beard escribió en 1914, cuando se cortaban ramas verdes sin pensarlo. Hoy no se corta ni se arranca nada vivo: se usa solo material muerto y caído, restos de poda que te dé el encargado del lugar, cañas o paja que traigas, o un toldo. Seguí las normas del lugar (en muchos parques está prohibido juntar cualquier material) y, al terminar, desarmá todo y devolvé el material a donde estaba.
 
 > **Nota para el educador:** las figuras que cita el texto original se pueden ver en la edición de Project Gutenberg (enlace en las referencias). Conviene mostrarlas antes de construir.
 

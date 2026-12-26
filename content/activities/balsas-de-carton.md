@@ -73,7 +73,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Cardboard box rafts - Akela 2016» (2016)"
+  - title: "Ropes and Poles, \"Cardboard box rafts - Akela 2016\" (2016)"
     url: "https://ropesandpoles.blogspot.com/2016/08/cardboard-box-rafts-akela-2016.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -89,7 +89,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Cardboard box rafts - Akela 2016» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Cardboard box rafts - Akela 2016\" (CC BY-NC-SA 2.5)"
     year: 2016
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -148,7 +148,7 @@ rama_rovers:
 # Balsas de Cartón
 
 ## Resumen
-Un desafío de patrulla para un día de calor: con bastones, hilo, cajas de cartón y bolsas de residuos, cada equipo arma una balsa y tiene que llevar a un «navegante» de su equipo de una punta a la otra de la pileta (unos 10 metros). La idea es armar las cajas, encerrarlas en bolsas para que no se mojen y usar esos «bloques» que flotan para hacer la balsa, con los bastones como armazón.
+Un desafío de patrulla para un día de calor: con bastones, hilo, cajas de cartón y bolsas de residuos, cada equipo arma una balsa y tiene que llevar a un "navegante" de su equipo de una punta a la otra de la pileta (unos 10 metros). La idea es armar las cajas, encerrarlas en bolsas para que no se mojen y usar esos "bloques" que flotan para hacer la balsa, con los bastones como armazón.
 
 ## Preparación
 1. Conseguí cajas de cartón firmes, todas parecidas, y armá un juego completo para cada equipo. Guardá algunas de repuesto: una caja que se moja ya no sirve.
@@ -180,4 +180,4 @@ Un desafío de patrulla para un día de calor: con bastones, hilo, cajas de cart
 - Al terminar, separá el cartón mojado y las bolsas para reciclar o reutilizar lo que se pueda.
 
 ---
-**Fuente:** adaptada de la entrada [«Cardboard box rafts - Akela 2016»](https://ropesandpoles.blogspot.com/2016/08/cardboard-box-rafts-akela-2016.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Cardboard box rafts - Akela 2016"](https://ropesandpoles.blogspot.com/2016/08/cardboard-box-rafts-akela-2016.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

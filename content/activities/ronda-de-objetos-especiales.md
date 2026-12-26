@@ -3,12 +3,12 @@ title: "Ronda de Objetos Especiales"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/ronda-de-objetos-especiales/"
-description: "En una «ronda de charla» inspirada en la tradición de los pueblos originarios de Australia, cada uno muestra un objeto especial y cuenta por qué lo es, mientras el resto escucha para entender."
+description: "En una \"ronda de charla\" inspirada en la tradición de los pueblos originarios de Australia, cada uno muestra un objeto especial y cuenta por qué lo es, mientras el resto escucha para entender."
 summary: "Mostrar un objeto especial y escuchar para entender la historia de cada uno."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion) (2020): «Things we share»"
+  - "AMGS – World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion) (2020): \"Things we share\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2020"
 version: "DRAFT"
@@ -65,7 +65,7 @@ references:
   - title: "Things we share"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2019
-    series: "World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)"
+    series: "World Thinking Day 2020 Activity Pack: \"Living Threads\" (Diversity, Equity and Inclusion)"
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -125,12 +125,12 @@ rama_rovers:
 # Ronda de Objetos Especiales
 
 ## Resumen
-En una «ronda de charla», inspirada en una tradición de los pueblos originarios de Australia, cada uno muestra un objeto especial y cuenta por qué lo es. El resto escucha para entender. Así se explora la diversidad a partir de lo que es importante para cada uno.
+En una "ronda de charla", inspirada en una tradición de los pueblos originarios de Australia, cada uno muestra un objeto especial y cuenta por qué lo es. El resto escucha para entender. Así se explora la diversidad a partir de lo que es importante para cada uno.
 
 ## Objetivos
 - Explorar la diversidad a partir de lo que es importante para cada uno.
 - Entender en qué nos parecemos y en qué nos diferenciamos.
-- Aprender a «escuchar para entender».
+- Aprender a "escuchar para entender".
 
 ## Preparación
 - Pedí que cada uno traiga un objeto que sea especial para él: cualquier cosa, desde una piedra que encontró hasta un recuerdo de familia.
@@ -158,16 +158,16 @@ Con los más grandes:
 Cerrá con esta reflexión (1 minuto): cada objeto era distinto, pero todos eran especiales y alguien los valoraba. Todos tenemos historias distintas detrás, y eso es lo que nos hace especiales. Cuando nos escuchamos y nos entendemos, nos sentimos valorados.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS («Diversidad, Equidad e Inclusión»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2020 de la AMGS ("Diversidad, Equidad e Inclusión"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. 
 - En la Argentina, muchos pueblos originarios tienen también la ronda o el fogón como lugar de palabra y escucha; podés contar alguna costumbre de tu región.
 
 ## Texto original completo de la actividad
 
-Actividad «Things we share» del paquete *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
+Actividad "Things we share" del paquete *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden. El PDF tiene el texto en imágenes: se pasó por reconocimiento óptico (OCR) y puede tener errores de lectura.
 
-• Explore diversity in relation to things that are important to the participants. • Build an understanding for the similarities and differences in diversity. «Learn ‘listening to understand’. «Each participant brings an item that is special to them to the unit meeting. The special item could be anything they like, from a rock they found, to a family treasure. 20 minutes Any (suggestion: divide into small groups of 4 or 5 people) WHAT Sharing (10-15 minutes, approximately 1 minute per person) HAPPENS In this activity, participants form a ‘yarning circle’. A yarning circle is a tradition from the Indigenous people of Australia. A yarning circle is a time when people come together to sit and discuss/share stories (yarn). During the yarning circle, participants are encouraged to be honest and engage in active listening (that is listening to understand), as they know what is being shared is important to the person sharing it. 1. Participants sit in a circle with their special item. Remind the group that sharing a special item is a brave thing to do, so it’s important to show respect for each other's choices and stories. Each participant takes turns showing their item and explaining why it is special to them. After all the participants have had a turn to share, have a group discussion about the things participants found special. Discussion (5 minutes) Lead a discussion on the questions below: • Were there some common themes during this sharing session? What did you notice? • Were some items similar, if so how? • Were some different, if so how? For older ages: • Have you thought about how our stories can define the way we see things? • Are you open to listening, understanding and appreciating everyone's story even if it is different from yours? • Can you find something in each story you have heard that is important for you and your learning? What would that be? Reflection (1 minute) Close with the following reflections: Note that while each item is different, all of the items were special and valued by someone. We all have different stories behind us and that is what makes us special. It is when we listen and understand each other that we feel valued and appreciated.
+• Explore diversity in relation to things that are important to the participants. • Build an understanding for the similarities and differences in diversity. "Learn ‘listening to understand’. "Each participant brings an item that is special to them to the unit meeting. The special item could be anything they like, from a rock they found, to a family treasure. 20 minutes Any (suggestion: divide into small groups of 4 or 5 people) WHAT Sharing (10-15 minutes, approximately 1 minute per person) HAPPENS In this activity, participants form a ‘yarning circle’. A yarning circle is a tradition from the Indigenous people of Australia. A yarning circle is a time when people come together to sit and discuss/share stories (yarn). During the yarning circle, participants are encouraged to be honest and engage in active listening (that is listening to understand), as they know what is being shared is important to the person sharing it. 1. Participants sit in a circle with their special item. Remind the group that sharing a special item is a brave thing to do, so it’s important to show respect for each other's choices and stories. Each participant takes turns showing their item and explaining why it is special to them. After all the participants have had a turn to share, have a group discussion about the things participants found special. Discussion (5 minutes) Lead a discussion on the questions below: • Were there some common themes during this sharing session? What did you notice? • Were some items similar, if so how? • Were some different, if so how? For older ages: • Have you thought about how our stories can define the way we see things? • Are you open to listening, understanding and appreciating everyone's story even if it is different from yours? • Can you find something in each story you have heard that is important for you and your learning? What would that be? Reflection (1 minute) Close with the following reflections: Note that while each item is different, all of the items were special and valued by someone. We all have different stories behind us and that is what makes us special. It is when we listen and understand each other that we feel valued and appreciated.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: «Living Threads» (Diversity, Equity and Inclusion)*. «Things we share». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2019. *World Thinking Day 2020 Activity Pack: "Living Threads" (Diversity, Equity and Inclusion)*. "Things we share". London: WAGGGS.

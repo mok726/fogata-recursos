@@ -3,12 +3,12 @@ title: "Hablemos por Ellas"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/hablemos-por-ellas-pecera-clima-y-genero/"
-description: "Un debate en pecera: cuatro personas discuten en el centro «¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?», mitad por el sí y mitad por el no, y quien está afuera puede tocarle el hombro a alguien para ocupar su lugar. Con una hoja de datos sobre clima y género."
+description: "Un debate en pecera: cuatro personas discuten en el centro \"¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?\", mitad por el sí y mitad por el no, y quien está afuera puede tocarle el hombro a alguien para ocupar su lugar. Con una hoja de datos sobre clima y género."
 summary: "Un debate en pecera sobre el cambio climático y la igualdad de género."
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «Speak up for women (Older years)»"
+- "AMGS – International Women's Day Activity Pack: \"Speak up for women (Older years)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -68,7 +68,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -128,7 +128,7 @@ rama_rovers:
 # Hablemos por Ellas
 
 ## Resumen
-Un debate en formato de pecera: cuatro personas discuten en una ronda chica y el resto escucha en una ronda más grande alrededor. Quien quiera entrar le toca el hombro a alguien de adentro y ocupa su lugar. El tema: «¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?».
+Un debate en formato de pecera: cuatro personas discuten en una ronda chica y el resto escucha en una ronda más grande alrededor. Quien quiera entrar le toca el hombro a alguien de adentro y ocupa su lugar. El tema: "¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?".
 
 ## Objetivos
 - Conocer cómo el cambio climático afecta a las mujeres de todo el mundo.
@@ -140,7 +140,7 @@ Pegá los datos de la hoja de abajo por las paredes del lugar de reunión.
 ## Desarrollo
 1. Recorran el lugar leyendo los datos, para conocer cómo el cambio climático afecta a las mujeres en el mundo.
 2. Armen dos rondas. En la de adentro (la pecera) se sientan cuatro debatientes; en la de afuera, el resto del grupo escucha. Si estás afuera y querés debatir, acercate y tocale el hombro a alguien de adentro para ocupar su lugar.
-3. El tema del debate es **«¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?»**. En todo momento, la mitad de los debatientes defiende el «sí» y la otra mitad el «no». ¡No duden en defender un lado con el que no están de acuerdo!
+3. El tema del debate es **"¿Las mujeres y las chicas sufren más el cambio climático que los varones y los chicos?"**. En todo momento, la mitad de los debatientes defiende el "sí" y la otra mitad el "no". ¡No duden en defender un lado con el que no están de acuerdo!
 4. Se puede entrar al debate en cualquier momento y de cualquier lado. Traten de entrar a la pecera al menos una vez.
 
 **Si el debate se estanca**, podés aportar estos datos para reactivarlo:
@@ -170,10 +170,10 @@ Pegá los datos de la hoja de abajo por las paredes del lugar de reunión.
 - ¿Qué de todo esto se ve en nuestra comunidad?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - Los datos son los del paquete original y algunos tienen varios años. Si podés, actualizalos con los informes recientes de ONU Mujeres o de la FAO antes de la actividad, y sumá datos de la Argentina (por ejemplo, del INDEC sobre el uso del tiempo).
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «Speak up for women (Older years)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "Speak up for women (Older years)". Traducción y adaptación: Fogata de Recursos.

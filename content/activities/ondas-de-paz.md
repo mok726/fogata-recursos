@@ -8,7 +8,7 @@ summary: "Una piedra en el agua para ver cómo un pequeño acto de paz llega lej
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2021 Activity Pack: «Stand Together for Peace» (2021): «Ripples Of Peace»"
+  - "AMGS – World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\" (2021): \"Ripples Of Peace\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2021"
 version: "DRAFT"
@@ -65,12 +65,12 @@ references:
   - title: "Ripples Of Peace"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2020
-    series: "World Thinking Day 2021 Activity Pack: «Stand Together for Peace»"
+    series: "World Thinking Day 2021 Activity Pack: \"Stand Together for Peace\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
   - title: "Impact in Others (actividad similar, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -128,7 +128,7 @@ rama_rovers:
 # Ondas de Paz
 
 ## Resumen
-Una piedra cae en el agua y las ondas llegan hasta el borde. Así se expanden los pequeños actos de paz y de bondad. Cada uno escribe en su piedra una acción de paz para la próxima semana y, juntos, arman una imagen de paz. Es una actividad de la etapa «Juntos».
+Una piedra cae en el agua y las ondas llegan hasta el borde. Así se expanden los pequeños actos de paz y de bondad. Cada uno escribe en su piedra una acción de paz para la próxima semana y, juntos, arman una imagen de paz. Es una actividad de la etapa "Juntos".
 
 ## Objetivos
 - Explorar cómo un solo acto de paz, aunque sea chico, puede tener un impacto grande.
@@ -139,7 +139,7 @@ Una piedra cae en el agua y las ondas llegan hasta el borde. Así se expanden lo
 
 ## Desarrollo
 1. Tiren una piedra en el recipiente con agua. Miren cómo se mueven las ondas: ¿llegan al borde?
-2. Leé en voz alta: «La piedra representa cada pequeño acto de paz y de bondad que hacemos, y las ondas, cómo nuestras acciones llegan a los demás. ¿Qué pasaría si diez millones de Guías y Guías Scouts hicieran, cada una, una acción por la paz? ¿Cómo serían esas ondas? ¿Qué diferencia harían en el mundo?»
+2. Leé en voz alta: "La piedra representa cada pequeño acto de paz y de bondad que hacemos, y las ondas, cómo nuestras acciones llegan a los demás. ¿Qué pasaría si diez millones de Guías y Guías Scouts hicieran, cada una, una acción por la paz? ¿Cómo serían esas ondas? ¿Qué diferencia harían en el mundo?"
 3. Ahora agarren su piedra y cierren los ojos. ¿Cómo se siente en la mano? ¿Cuánto pesa? ¿Qué tan fuerte es? ¿Dónde creen que estuvo?
 4. Piensen en el lugar de donde viene la piedra y en los momentos increíbles, alegres y tranquilos que habrá visto.
 5. ¿Cómo pueden llevar esa misma energía, esa tranquilidad y esa paz a una persona de su comunidad, quizás alguien a quien nunca vieron?
@@ -151,17 +151,17 @@ Una piedra cae en el agua y las ondas llegan hasta el borde. Así se expanden lo
 - En la reunión siguiente, pregunten quién cumplió su acción y cómo le fue.
 
 ## Notas para el educador
-- **Versión del paquete 2018** («Impact in Others», para los más chicos): primero se tiran al agua objetos chicos, grandes, livianos y pesados para ver que cada uno hace ondas distintas. Cada uno escribe su nombre en una piedra, que lo representa; el agua es el grupo, la escuela, la familia o la comunidad. Al tirar su piedra, cada uno cuenta un acto de bondad (un «buen día» puede hacer que otro sonría y lo repita), y al final, en grupos chicos, piensan qué puede hacer el grupo para que sus piedras hagan una ola más grande en la comunidad.
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS («Juntos por la Paz»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Versión del paquete 2018** ("Impact in Others", para los más chicos): primero se tiran al agua objetos chicos, grandes, livianos y pesados para ver que cada uno hace ondas distintas. Cada uno escribe su nombre en una piedra, que lo representa; el agua es el grupo, la escuela, la familia o la comunidad. Al tirar su piedra, cada uno cuenta un acto de bondad (un "buen día" puede hacer que otro sonría y lo repita), y al final, en grupos chicos, piensan qué puede hacer el grupo para que sus piedras hagan una ola más grande en la comunidad.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2021 de la AMGS ("Juntos por la Paz"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - En el original, el dato de los diez millones se refiere a las Guías y Guías Scouts de la AMGS. En grupos scouts, podés sumar que el Movimiento Scout tiene más de 50 millones de integrantes en el mundo.
 
 ## Texto original completo de la actividad
 
-Actividad «Ripples Of Peace» del paquete *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
+Actividad "Ripples Of Peace" del paquete *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden.
 
 RIPPLES OF PEACE Explore how a single small act of peace can have a wider impact. BE PREPARED Fill a wide container with water. This activity works best in small groups. YOU WILL NEED Container with water, medium sized pebbles, markers. ACTIVITY STEPS 1. Drop the pebble into container of water. Watch ripples move, did they reach the edge of the container? 2. Read aloud The pebble represents each small act of peace and kindness we do, and the ripples represent how our actions reach out to others. What would happen if ten million Girl Guides and Girl Scouts all took one action toward peace, what would those ripples look like? What difference would that make in the world? 3. Now pick up the pebble and close your eyes. How does the pebble feel in your hand? How heavy is it? How strong is it? Where do you think it has been? 4. Now think of the pebble’s home and what amazing, joyful, and peaceful moments it has seen. 5. How can you bring that same energy, tranquillity, and peace to one person in your community, perhaps someone who have never met before? 6. On your pebble write down one action you can take within the next week to build this feeling of peace. 7. If you are in a group, put all your pebbles together, and build an image of peace. This can be anything that symbolises peace to you. 8. Keep your pebble as a reminder of the impact that you can make as one of ten million to build peace.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: «Stand Together for Peace»*. «Ripples Of Peace». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2020. *World Thinking Day 2021 Activity Pack: "Stand Together for Peace"*. "Ripples Of Peace". London: WAGGGS.

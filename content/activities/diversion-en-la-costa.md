@@ -188,7 +188,7 @@ Investigá las actividades recreativas en la playa y su impacto en el medio ambi
 ## Cierre
 - ¿Qué actividades son más populares en la playa?
 - ¿Cómo afecta el turismo al medio ambiente marino?
-- ¿Qué compromiso adquieres para promover un turismo sostenible?
+- ¿Qué compromiso asumís para promover un turismo sostenible?
 
 ---
 ## Texto original completo de la actividad

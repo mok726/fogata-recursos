@@ -8,7 +8,7 @@ summary: "Un juego de tablero en el piso para vivir los obstáculos del camino a
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: «2. Team Girl mark the barriers – Option 2: Pathway to education»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2017: \"2. Team Girl mark the barriers – Option 2: Pathway to education\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2017)"
 version: "DRAFT"
@@ -79,7 +79,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2017» (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2017\" (textos de Heather Goult, Rachael Quick y Jean-Ann Ndow). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -142,7 +142,7 @@ rama_rovers:
 # El Camino a la Escuela
 
 ## Resumen
-La educación no formal, como el escultismo, es una manera increíble de aprender habilidades nuevas, ganar confianza y divertirse a la vez. Este juego de tablero «hágalo usted mismo» ayuda al grupo a recorrer su propio camino hacia 12 años de educación gratuita, segura y de calidad. La meta es llegar al último casillero: terminar la escuela.
+La educación no formal, como el escultismo, es una manera increíble de aprender habilidades nuevas, ganar confianza y divertirse a la vez. Este juego de tablero "hágalo usted mismo" ayuda al grupo a recorrer su propio camino hacia 12 años de educación gratuita, segura y de calidad. La meta es llegar al último casillero: terminar la escuela.
 
 ## Objetivos
 - Tomar conciencia de los obstáculos que pueden encontrar las chicas para educarse.
@@ -175,7 +175,7 @@ Dibujá con tiza en el piso (o con un palito en la tierra) un camino de 24 casil
 17. La competencia en la escuela es feroz: jueguen a piedra, papel o tijera con el equipo siguiente. Si ganan, vuelven a tirar; si gana el otro equipo, juega él.
 18. Clase de geografía: si nombran 7 países que empiecen con B, tiran de nuevo. Si no, retroceden 2.
 19. Feriado: no hay escuela. No pasa nada.
-20. Clase de idiomas: digan «hola» en al menos 5 idiomas. Si lo logran, avanzan 2; si no, se quedan donde están.
+20. Clase de idiomas: digan "hola" en al menos 5 idiomas. Si lo logran, avanzan 2; si no, se quedan donde están.
 21. Tu hermana se enferma y tenés que quedarte en casa a cuidarla: perdés un turno.
 22. Preparación de los exámenes finales: si nadie del equipo dice una palabra hasta su próximo turno, avanzan 2 y terminan la escuela. Si alguien habla antes de tirar el dado, retroceden 4.
 23. Querés ir al viaje de estudios pero no tenés plata: otro equipo te puede donar su turno. Si te lo donan, avanzás; si no, te quedás.
@@ -187,12 +187,12 @@ Dibujá con tiza en el piso (o con un palito en la tierra) un camino de 24 casil
 - ¿Qué situaciones del juego les pasan a chicas y chicos de verdad, en la Argentina o en otros países?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
 - El original ofrece el tablero en PDF, en color o blanco y negro, en el sitio de la AMGS, para jugar de manera individual en lugar de por equipos.
 - En el casillero 12, si el equipo es solo de chicas o solo de chicos, el efecto se ve igual: conversen qué sentirían en el otro caso.
-- Es la opción 2 de «Marcar las barreras» del paquete #TeamGirl 2017. La opción 1 es [Chau Barreras](/activities/chau-barreras-educacion-de-las-chicas/).
+- Es la opción 2 de "Marcar las barreras" del paquete #TeamGirl 2017. La opción 1 es [Chau Barreras](/activities/chau-barreras-educacion-de-las-chicas/).
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: «2. Team Girl mark the barriers – Option 2: Pathway to education». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2017. *#TeamGirl 2017: International Day of the Girl activity pack (educación)*: "2. Team Girl mark the barriers – Option 2: Pathway to education". Traducción y adaptación: Fogata de Recursos.

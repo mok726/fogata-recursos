@@ -5,7 +5,7 @@ duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/nos-alimentamos-igual-primaria/"
 description: "Los grupos representan países según su desarrollo humano y reparten, pintando cuadros, los alimentos de los que disponen, para descubrir la desigualdad mundial en la alimentación."
-summary: "Pintando los alimentos de cada «país», se descubre cuán distinto se come en el mundo."
+summary: "Pintando los alimentos de cada \"país\", se descubre cuán distinto se come en el mundo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -33,7 +33,7 @@ age_group:
 materials:
   - "Lápices de colores, cinco por grupo (rojo, azul, amarillo, marrón y verde)"
   - "Fichas de trabajo de cada grupo y plantilla de cuadros de las comidas (impresa, de ser posible en A3)"
-  - "Imagen «Cereal necesario para producir 1 kg de…» (en el material original)"
+  - "Imagen \"Cereal necesario para producir 1 kg de…\" (en el material original)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -155,14 +155,14 @@ rama_rovers:
 # ¿Nos Alimentamos Igual?
 
 ## Resumen
-Se divide al grupo en equipos que representan a los países del mundo agrupados por su Índice de Desarrollo Humano (muy alto, alto, medio y bajo), en proporción a su población. Cada equipo recibe una ficha con los cuadros de cada tipo de alimento que tiene su «país» (cereales, frutas y hortalizas, carne y huevos, lácteos, pescado) y los pinta repartidos en las comidas del día. Al comparar las fichas se ve la desigualdad.
+Se divide al grupo en equipos que representan a los países del mundo agrupados por su Índice de Desarrollo Humano (muy alto, alto, medio y bajo), en proporción a su población. Cada equipo recibe una ficha con los cuadros de cada tipo de alimento que tiene su "país" (cereales, frutas y hortalizas, carne y huevos, lácteos, pescado) y los pinta repartidos en las comidas del día. Al comparar las fichas se ve la desigualdad.
 
 ## Desarrollo
 1. Dividí al grupo en equipos que representan a países según el IDH, con un número de equipos proporcional a la población de cada categoría (por ejemplo 10 equipos: 2 de IDH muy alto, 3 alto, 4 medio y 1 bajo, o cuatro grupos de tamaño proporcional). Imprimí la plantilla de comidas (desayuno, almuerzo, comida, merienda y cena) para cada equipo.
 2. Repartí las fichas de trabajo sin que los equipos sepan cuánto tienen los demás. Cada equipo lee sus instrucciones, las aclaran y deciden juntos cómo repartir los cuadros en las comidas del día, pintando exactamente los cuadros que les tocan (un cuadro rojo no equivale a una pieza de carne).
 3. Cuelguen todas las fichas a la vista. Una persona de cada equipo explica qué alimentos tenía y cómo los repartió.
 4. Reflexionen: ¿qué llama la atención al ver los cuadros? ¿A algún grupo le costó repartir? ¿Les parece justo? ¿A qué país o continente creen que representa su grupo? Después explicales qué países representaba cada grupo. Analicen la distribución por tipo de alimento, quién tenía de sobra y a quién le faltaba, y cuál parece el grupo más equilibrado.
-5. Cerrá viendo la imagen «Cereal necesario para producir 1 kg de…»: ¿son conscientes de cuánto cereal se necesita para alimentar al ganado y producir carne? ¿Cuántos cereales podrían destinarse a la alimentación humana si se consumiera menos carne? Y si subieran los precios mundiales de los cereales, ¿qué pasaría en los países donde son la base de la alimentación?
+5. Cerrá viendo la imagen "Cereal necesario para producir 1 kg de…": ¿son conscientes de cuánto cereal se necesita para alimentar al ganado y producir carne? ¿Cuántos cereales podrían destinarse a la alimentación humana si se consumiera menos carne? Y si subieran los precios mundiales de los cereales, ¿qué pasaría en los países donde son la base de la alimentación?
 
 ## Cierre
 - ¿Qué es lo primero que llama la atención al comparar las fichas? ¿Les parece justo el reparto?
@@ -275,6 +275,6 @@ No tenéis por qué completar todas las comidas, podéis descartar alguna.
 ¡Ojo! Un cuadro rojo no equivale a una pieza de carne, ni un cuadro verde a una pieza de fruta, etc. No hagáis la distribución pensando de esa manera.  
 PLANTILLA de organización de las comidas Desayuno Almuerzo Comida Merienda Cena PLANTILLA de organización de las comidas Desayuno Almuerzo Comida Merienda Cena
 ---
-**Fuente:** *Nos alimentamos… ¿igual?*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Nos alimentamos… ¿igual?*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Eslabones de la cadena"
 image: "/imagenes/actividades/eslabones-de-la-cadena-secundaria.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -155,16 +155,16 @@ Todos forman una gran U pegados a las paredes, separados de modo que solo se toq
 
 ## Cierre
 - La segunda vez, ¿llegaron los objetos? ¿Por qué? Faltando una sola persona, no se pudo cumplir el objetivo: ¿qué nos dice eso de la importancia de cada eslabón?
-- ¿Somos eslabones de alguna cadena? «Una cadena no es más fuerte que el más débil de sus eslabones»: ¿qué piensan de esa frase?
+- ¿Somos eslabones de alguna cadena? "Una cadena no es más fuerte que el más débil de sus eslabones": ¿qué piensan de esa frase?
 - Elijan un tema importante que afecte a todo el grupo: ¿se puede encarar un problema común sin la participación de todas las personas involucradas?
 - ¿Cómo se aplica esto a otros ámbitos (familia, amigos, barrio)? ¿Cuánto participamos en cada uno?
 - Busquen información sobre el ODS 17 y sus metas: ¿se puede lograr sin una amplia cooperación internacional? ¿Cómo podemos colaborar desde nuestra realidad?
 
 ## Notas para el educador
 - En la segunda fase cuidá especialmente que se cumplan las reglas: si se respetan, es imposible que los objetos lleguen.
-- El original dice «el octavo Objetivo» (de los antiguos Objetivos de Desarrollo del Milenio, que trataba de la alianza mundial); hoy corresponde al ODS 17.
+- El original dice "el octavo Objetivo" (de los antiguos Objetivos de Desarrollo del Milenio, que trataba de la alianza mundial); hoy corresponde al ODS 17.
 - Si alguien tiene movilidad reducida, adaptá la cadena para que pueda ser parte.
-- Hay una versión para chicos más chicos: «Eslabones de la Cadena».
+- Hay una versión para chicos más chicos: "Eslabones de la Cadena".
 
 
 ## Texto original completo de la actividad
@@ -221,6 +221,6 @@ Buscar información sobre el octavo Objetivo, cada una de sus metas y lo que sig
 - ¿Cómo podríamos colaborar para concienciar desde nuestra realidad personal?
 
 ---
-**Fuente:** *Eslabones de la cadena*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Eslabones de la cadena*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

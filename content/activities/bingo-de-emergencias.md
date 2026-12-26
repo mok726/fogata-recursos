@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Emergency scenario bingo» (The Scout Association)"
+  - title: "Idea de base: \"Emergency scenario bingo\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/emergency-scenario-bingo/"
 
 # ========== LICENCIA ==========
@@ -154,7 +154,7 @@ Un bingo de experiencias abre la charla sobre quién nos ayuda en una emergencia
 
 ## Desarrollo
 1. **¿Quién nos ayuda?** En ronda, pregunten quién ayuda en una emergencia. Seguramente aparezcan bomberos, ambulancia y policía; sumen Defensa Civil, la guardia del hospital y los adultos de confianza.
-2. **Bingo.** En parejas, cada uno marca en su cartón lo que le pasó o lo que sabe. Después intercambian cartones con su pareja y marcan los casilleros libres que les correspondan. El que completa el cartón grita «¡Bingo!». Si nadie lo logra, se cambian de pareja y siguen.
+2. **Bingo.** En parejas, cada uno marca en su cartón lo que le pasó o lo que sabe. Después intercambian cartones con su pareja y marcan los casilleros libres que les correspondan. El que completa el cartón grita "¡Bingo!". Si nadie lo logra, se cambian de pareja y siguen.
 3. **¿A quién llamo?** En equipos, unen cada tarjeta de situación con la de quién ayuda. Algunas tienen más de una respuesta: está bien, que lo expliquen.
 4. Repasen juntos las respuestas.
 

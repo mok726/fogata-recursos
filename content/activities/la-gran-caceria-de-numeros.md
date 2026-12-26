@@ -64,7 +64,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "CS Unplugged, «The great number hunt (sorted)»"
+  - title: "CS Unplugged, \"The great number hunt (sorted)\""
     url: "https://www.csunplugged.org/en/topics/searching-algorithms/the-great-number-hunt-sorted/"
   - title: "CS Unplugged, Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-SA 4.0"
     url: "https://www.csunplugged.org/es/topics/"
@@ -155,7 +155,7 @@ Se ponen tarjetas boca abajo en fila, cada una con un número. Hay que encontrar
 
 ## Notas para el educador
 - No hace falta saber nada de computación, ni para el dirigente ni para los chicos: la gracia es descubrir cómo piensa una computadora jugando.
-- Conviene jugar antes «Adiviná el Número en Pocas Preguntas», de esta misma insignia.
+- Conviene jugar antes "Adiviná el Número en Pocas Preguntas", de esta misma insignia.
 
 ---
-**Fuente:** adaptada de la lección «The great number hunt (sorted)» de [CS Unplugged](https://www.csunplugged.org/en/topics/searching-algorithms/the-great-number-hunt-sorted/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la lección "The great number hunt (sorted)" de [CS Unplugged](https://www.csunplugged.org/en/topics/searching-algorithms/the-great-number-hunt-sorted/), del Computer Science Education Research Group de la Universidad de Canterbury (Nueva Zelanda), publicada bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El texto y la adaptación de esta ficha son de Fogata de Recursos (2026).

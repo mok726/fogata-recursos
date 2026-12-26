@@ -3,12 +3,12 @@ title: "Documentalista de Fauna"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/documentalista-de-fauna/"
-description: "Salen a buscar un animal chico y nativo (un insecto, un ave) que merezca reconocimiento, lo observan y lo filman o lo dibujan, y después presentan su «documental»: por qué es importante y qué lo pone en peligro."
+description: "Salen a buscar un animal chico y nativo (un insecto, un ave) que merezca reconocimiento, lo observan y lo filman o lo dibujan, y después presentan su \"documental\": por qué es importante y qué lo pone en peligro."
 summary: "Filmar o dibujar un animal chico y poco querido para defenderlo."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «Wildlife filmmaker»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"Wildlife filmmaker\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "Wildlife filmmaker"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # Documentalista de Fauna
 
 ## Resumen
-**Malaika Vaz** es exploradora y documentalista de fauna. Le apasiona filmar animales, sobre todo los que están en peligro. ¿Pensaron alguna vez en los animales chicos y poco populares que nos rodean? Son muy importantes para el ecosistema, pero suelen pasar desapercibidos, y algunos también están en peligro. Es una actividad de la etapa «Actuar».
+**Malaika Vaz** es exploradora y documentalista de fauna. Le apasiona filmar animales, sobre todo los que están en peligro. ¿Pensaron alguna vez en los animales chicos y poco populares que nos rodean? Son muy importantes para el ecosistema, pero suelen pasar desapercibidos, y algunos también están en peligro. Es una actividad de la etapa "Actuar".
 
 ## Objetivos
 - Aprender a presentar especies amenazadas y defender su protección.
@@ -153,17 +153,17 @@ rama_rovers:
 - Observen sin tocar ni molestar al animal, y sin sacarlo de su lugar.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 - **Para los más chicos:** que dibujen el animal que eligieron, imaginen qué podría ponerlo en peligro y digan por qué lo quieren y por qué hay que protegerlo.
 
 ## Texto original completo de la actividad
 
-Actividad «Wildlife filmmaker» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "Wildlife filmmaker" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 creating a better future. Wildlife filmmaker Mins Older years In this activity, learners will learn how to present endangered species and advocate for their preservation. Malaika Vaz is an explorer and a wildlife filmmaker. She is passionate about creating documentaries about animals, especially endangered ones. Do you ever think about the small and unpopular animals around us? They are very important for our ecosystem. Unfortunately, they are often overlooked and some of them are also in danger! Preparation & Materials Prepare some suggestions of endangered animals that can be filmed Middle years Can you imagine what could put this animal in danger? Camera or Poster Why did you choose this animal? Why is it important? Go outside your meeting space. Find a small native animal like an insect or a bird that deserves some recognition and protection. Show your films and explain why you chose this animal. Did the films change your views on the animals? Do you think it is important to film wildlife in their natural habitats? Younger years Observe it for a while Take it further by transforming your film into a short documentary, explaining why this animal is important, if it is endangered, and why we should love and protect it. Film it doing different things, or just for a few minutes. Notes If you don’t have a camera, you can make an audio recording or a poster. Adapting for online / face-to-face You can adapt this activity for younger age groups by asking them to draw the animal they chose, to imagine what could put this animal in danger and to name a few reasons they love this animal and why we should
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «Wildlife filmmaker». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "Wildlife filmmaker". London: WAGGGS.

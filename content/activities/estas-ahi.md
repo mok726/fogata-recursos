@@ -4,7 +4,7 @@ title: "¿Estás Ahí?"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/estas-ahi/"
-description: "Dos jugadores arrodillados y con los ojos vendados: uno pregunta «¿Estás ahí?», el otro contesta, y el primero intenta tocarlo con un diario enrollado."
+description: "Dos jugadores arrodillados y con los ojos vendados: uno pregunta \"¿Estás ahí?\", el otro contesta, y el primero intenta tocarlo con un diario enrollado."
 summary: "Esquivar el diarazo guiándose solo por la voz."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -142,12 +142,12 @@ Un juego de dos jugadores con los ojos vendados, uno que busca y otro que esquiv
 ## Desarrollo
 1. Dos jugadores se arrodillan en el piso, frente a frente, lo bastante cerca como para alcanzarse con el brazo. Los dos tienen los ojos vendados.
 2. Uno tiene un diario enrollado, que hace de garrote blando.
-3. Cuando quiere, el del diario pregunta: «¿Estás ahí?». El otro está obligado a contestar «¡Acá estoy!» (o algo parecido).
+3. Cuando quiere, el del diario pregunta: "¿Estás ahí?". El otro está obligado a contestar "¡Acá estoy!" (o algo parecido).
 4. Apenas escucha la respuesta, el del diario trata de pegarle con el diario, guiándose por la voz. El otro trata de esquivar el golpe moviendo el cuerpo hacia un lado, hacia atrás o agachándose.
 5. Ninguno de los dos puede mover las rodillas del lugar.
 6. Después de un rato, o de varios golpes acertados, se cambian los papeles o pasan otros dos jugadores. Los demás miran en ronda alrededor.
 
-**De la mano (variante del original):** los dos jugadores se toman de la mano izquierda y cada uno tiene un diario enrollado en la derecha. Se turnan para preguntar «¿Estás ahí?»: una vez pregunta uno y la otra el otro.
+**De la mano (variante del original):** los dos jugadores se toman de la mano izquierda y cada uno tiene un diario enrollado en la derecha. Se turnan para preguntar "¿Estás ahí?": una vez pregunta uno y la otra el otro.
 
 **En movimiento (variante del original):** los dos jugadores pueden moverse dentro de una ronda formada por los demás, en lugar de estar arrodillados. Todo lo demás es igual.
 
@@ -171,7 +171,7 @@ Variation.—The two players hold hands (left) and each has a club, calling alte
 Variation.—The two players move about in a circle, otherwise proceeding as above.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, «Are Ye There?». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 11, "Are Ye There?". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

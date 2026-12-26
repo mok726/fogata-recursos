@@ -3,12 +3,12 @@ title: "¿Incidencia o Sensibilización?"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/incidencia-o-sensibilizacion/"
-description: "Un lado del salón es «incidencia», el otro «sensibilización» y el medio «tal vez». Con cada acción que se lee, los chicos corren al lado que les parece y explican por qué. Después, con tarjetas de casos, deciden si cada problema necesita incidencia."
+description: "Un lado del salón es \"incidencia\", el otro \"sensibilización\" y el medio \"tal vez\". Con cada acción que se lee, los chicos corren al lado que les parece y explican por qué. Después, con tarjetas de casos, deciden si cada problema necesita incidencia."
 summary: "Descubrir jugando qué es la incidencia y en qué se diferencia de informar."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «3a. Comprender la propugnación: Tomar posición (Los más jóvenes)» (p. 36-38)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"3a. Comprender la propugnación: Tomar posición (Los más jóvenes)\" (p. 36-38)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -23,9 +23,9 @@ age_group:
   - "manada"
 momento: "día o noche"
 materials:
-  - "La lista de problemas de «Comprender el Problema»"
+  - "La lista de problemas de \"Comprender el Problema\""
   - "Las afirmaciones y tarjetas de casos (en la ficha)"
-  - "Tres carteles: «Incidencia», «Sensibilización» y «Tal vez»"
+  - "Tres carteles: \"Incidencia\", \"Sensibilización\" y \"Tal vez\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -128,11 +128,11 @@ A veces se confunde la **incidencia** con la **sensibilización**. Con un juego 
 - Entender por qué importa y cómo los chicos pueden actuar para lograr cambios sobre un problema que les importa.
 
 ## Preparación
-- Pegá el cartel «Incidencia» en una punta del salón, «Sensibilización» en la otra y «Tal vez» en el medio.
+- Pegá el cartel "Incidencia" en una punta del salón, "Sensibilización" en la otra y "Tal vez" en el medio.
 
 ## Desarrollo
 1. Que recuerden algunos problemas que charlaron antes (por ejemplo, el ciberacoso).
-2. Preguntá si alguien escuchó la palabra «incidencia» y después «sensibilización». Leeles las definiciones:
+2. Preguntá si alguien escuchó la palabra "incidencia" y después "sensibilización". Leeles las definiciones:
 
 **Incidencia y sensibilización.** La **sensibilización** busca cambiar lo que saben y hacen las personas de a una: compartir información para que entiendan un problema. La **incidencia** busca movilizar la acción colectiva para cambiar políticas, prácticas o leyes, y siempre se dirige a quienes toman las decisiones (por ejemplo: escribirle al concejal para que amplíe la formación en habilidades digitales, pedirle una reunión a la directora de la escuela para que se enseñe seguridad en línea, o hablar con un referente del barrio para que se apliquen normas de seguridad en línea). Las dos ayudan, pero no son lo mismo.
 
@@ -154,17 +154,17 @@ A veces se confunde la **incidencia** con la **sensibilización**. Con un juego 
   - *Rumi es de una familia con pocos recursos y solo se conecta en redes inseguras.* Sí, incidencia: todos deberían tener internet seguro; se le puede pedir al gobierno que lo haga más accesible.
   - *La escuela de Freya no enseña seguridad en línea.* Sí, incidencia: hace falta un programa actualizado.
   - *Megan hizo clic en un enlace trampa a pesar de las advertencias.* No: es un error individual; solo haría falta una campaña si le pasara a mucha gente.
-  - *Juni juega en línea y otro jugador se ríe y dice «¡ja, gané!».* No: puede ser una broma amistosa; lo importante es ayudarla a manejar esas situaciones.
+  - *Juni juega en línea y otro jugador se ríe y dice "¡ja, gané!".* No: puede ser una broma amistosa; lo importante es ayudarla a manejar esas situaciones.
   - *Todos los compañeros de Lara usan una aplicación paga que ella no tiene.* No (todavía): está bien querer cosas, pero no es injusto, salvo que sea necesaria para estudiar.
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «3a. Comprender la propugnación: Tomar posición (Los más jóvenes)», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "3a. Comprender la propugnación: Tomar posición (Los más jóvenes)", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - Ante cualquier caso de violencia, acoso o daño, recordá siempre: **primero la protección**, después la incidencia.
-- Para los mayores está «Teatro por la Igualdad Digital».
+- Para los mayores está "Teatro por la Igualdad Digital".
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «3a. Comprender la propugnación: Tomar posición (Los más jóvenes)».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "3a. Comprender la propugnación: Tomar posición (Los más jóvenes)".

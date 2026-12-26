@@ -185,7 +185,7 @@ Organizá una acampada o excursión saludable con menús nutritivos y actividad 
 ## Cierre
 - ¿Qué actividad física disfrutaste más?
 - ¿Cómo te sentiste al cocinar y comer comidas saludables?
-- ¿Qué compromiso adquieres para seguir practicando actividades saludables?
+- ¿Qué compromiso asumís para seguir practicando actividades saludables?
 
 ---
 ## Texto original completo de la actividad

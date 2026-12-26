@@ -11,13 +11,13 @@ summary: "Calcular un promedio sin que nadie revele su dato."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Sharing Secrets (Information Hiding Protocols)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Sharing Secrets (Information Hiding Protocols)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/compartir-secretos.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -73,11 +73,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Sharing Secrets (Information Hiding Protocols)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Sharing Secrets (Information Hiding Protocols)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/information-hiding/unplugged-16-information_hiding_0.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Information Hiding»"
+  - title: "Classic CS Unplugged, página de la actividad \"Information Hiding\""
     url: "https://classic.csunplugged.org/activities/information-hiding/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -157,7 +157,7 @@ Las computadoras guardan mucha información personal: lo que tenemos en el banco
 1. Elegí entre seis y diez chicos (con al menos tres ya funciona). Si sabés que en el grupo las edades son todas iguales, usen otro dato que no sea obvio, por ejemplo cuántos hermanos tiene cada uno o cuántas veces fue de campamento.
 
 ## Desarrollo
-1. Planteá el desafío: «Quiero saber el promedio de edad de ustedes, pero nadie puede decirle su edad a nadie». ¿Se les ocurre cómo? ¿Creen que se puede?
+1. Planteá el desafío: "Quiero saber el promedio de edad de ustedes, pero nadie puede decirle su edad a nadie". ¿Se les ocurre cómo? ¿Creen que se puede?
 2. El primer chico recibe el anotador y, sin mostrarlo, escribe en la primera hoja un número de tres cifras al azar (por ejemplo, 613).
 3. Arranca esa hoja y se la guarda, sin mostrarla. En la hoja siguiente escribe el resultado de sumar su edad al número secreto (si tiene 8 años: 621).
 4. Le pasa el anotador al segundo. Ese suma su edad al número que ve, arranca la hoja, se la guarda y escribe el resultado en la hoja siguiente.
@@ -167,18 +167,18 @@ Las computadoras guardan mucha información personal: lo que tenemos en el banco
 8. Comenten: mientras todos rompan su hoja, nadie puede saber la edad de otro, salvo que dos se pongan de acuerdo para hacer trampa.
 
 ### Variante: Votación secreta
-Cada uno suma 1 si vota «sí» y 0 si vota «no». Al final, el resultado dice cuántos votaron que sí, sin saber quién. ¿Qué pasa si alguien suma 2? Si los votos por el sí superan la cantidad de participantes, se descubre la trampa.
+Cada uno suma 1 si vota "sí" y 0 si vota "no". Al final, el resultado dice cuántos votaron que sí, sin saber quién. ¿Qué pasa si alguien suma 2? Si los votos por el sí superan la cantidad de participantes, se descubre la trampa.
 
 ## Cierre
 - ¿Qué datos nuestros conocen los negocios, los bancos o las aplicaciones cuando pagamos o usamos el celular? ¿Hace falta que sepan todo eso?
-- ¿Para qué podría servir alguien que «junte» toda esa información?
+- ¿Para qué podría servir alguien que "junte" toda esa información?
 - ¿Qué otras cosas se podrían calcular con este truco sin que nadie revele su dato?
 
 ## Notas para el educador
 - Funciona todavía mejor con adultos, que suelen ser más reservados con la edad o el sueldo.
 - Los participantes tienen que saber sumar números de tres cifras y entender qué es un promedio. Para los más chicos, el dirigente puede hacer las cuentas finales con calculadora.
 - En informática, los procedimientos que permiten compartir información sin revelarla se llaman protocolos criptográficos. Existen, por ejemplo, formas de pagar electrónicamente con la misma privacidad que con efectivo.
-- Lectura para el educador: David Chaum, «Security without identification: transaction systems to make Big Brother obsolete», Communications of the ACM, octubre de 1985.
+- Lectura para el educador: David Chaum, "Security without identification: transaction systems to make Big Brother obsolete", Communications of the ACM, octubre de 1985.
 
 ---
-**Fuente:** traducción y adaptación de «Sharing Secrets (Information Hiding Protocols)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/information-hiding/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/information-hiding/unplugged-16-information_hiding_0.pdf).
+**Fuente:** traducción y adaptación de "Sharing Secrets (Information Hiding Protocols)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/information-hiding/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/information-hiding/unplugged-16-information_hiding_0.pdf).

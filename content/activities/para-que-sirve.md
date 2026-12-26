@@ -8,7 +8,7 @@ summary: "Inventar usos locos para objetos comunes y entrenar la creatividad."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «À quoi ça sert ?» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"À quoi ça sert ?\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/para-que-sirve.jpg"
@@ -50,13 +50,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1236-quoi_ca_sert_"
-    caption: "Ficha original: «À quoi ça sert ?» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"À quoi ça sert ?\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://www.universitedepaix.org/wp-content/uploads/2021/12/agir-a-quoi-ca-sert.pdf"
-    caption: "«Agir : À quoi ça sert ?» (Université de Paix, en francés)"
+    caption: "\"Agir : À quoi ça sert ?\" (Université de Paix, en francés)"
     icon: "pdf"
 files: []
 references:
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -116,7 +116,7 @@ rama_rovers:
 # ¿Para Qué Sirve?
 
 ## Resumen
-Un juego de mímica para ejercitar la creatividad usando objetos fuera de su uso habitual. Salir de lo de siempre ayuda a encontrar soluciones nuevas a los problemas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «actuar contra el acoso».
+Un juego de mímica para ejercitar la creatividad usando objetos fuera de su uso habitual. Salir de lo de siempre ayuda a encontrar soluciones nuevas a los problemas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "actuar contra el acoso".
 
 ## Objetivos
 - Ejercitar la creatividad.
@@ -129,7 +129,7 @@ El dirigente explica que van a ejercitar la creatividad dándole a un objeto un 
 - se aceptan las propuestas más disparatadas y originales;
 - una idea puede traer otra.
 
-1. El dirigente toma un objeto, lo muestra y explica para qué podría servir fuera de su uso habitual. Por ejemplo: «Con la bufanda haría un torniquete si me lastimara», «Usaría el zapato para cavar un pozo». Actúa con el objeto el uso que propone.
+1. El dirigente toma un objeto, lo muestra y explica para qué podría servir fuera de su uso habitual. Por ejemplo: "Con la bufanda haría un torniquete si me lastimara", "Usaría el zapato para cavar un pozo". Actúa con el objeto el uso que propone.
 2. Le pasa el objeto al de su derecha, que tiene que encontrar un uso nuevo y actuarlo, y se lo pasa a su vecino, que inventa y actúa otro.
 3. Cuando parece que se agotaron las ideas para el primer objeto, el dirigente le da uno nuevo al que no pudo responder y el juego sigue hasta que se agoten otra vez.
 4. El dirigente relanza la ronda varias veces hasta que todos hayan podido participar.
@@ -147,17 +147,17 @@ Para terminar, remarcá que salir de las ideas habituales permite innovar y enco
 ### Volver sobre uno mismo
 Los dirigentes proponen dos preguntas. Cada uno elige una y la piensa solo o de a dos. Después, quien quiera comparte con el grupo:
 - Acordate de una situación que pudiste destrabar con ideas originales.
-- Acordate de una situación en la que te sentís o te sentiste trabado. ¿Qué salidas «originales» podrías o podrías haber probado para mejorarla?
+- Acordate de una situación en la que te sentís o te sentiste trabado. ¿Qué salidas "originales" podrías o podrías haber probado para mejorarla?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «À quoi ça sert ?»
+### Tous: "À quoi ça sert ?"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1236-quoi_ca_sert_>
 
@@ -201,7 +201,7 @@ L’animateur explique aux scouts que l’activité va leur permettre d’exerce
 - les propositions les plus loufoques, les plus originales sont admises ;
 - une idée peut en amener une autre.
 
-1. L’animateur prend un des objets, le montre et explique à quoi il pourrait servir si on l’utilisait hors de son contexte habituel. Par exemple : « Avec l’écharpe je ferais un garrot si j’étais blessé. », « J’utiliserais la chaussure pour creuser un trou. ». Il mime avec l’objet l’utilisation qu’il propose.
+1. L’animateur prend un des objets, le montre et explique à quoi il pourrait servir si on l’utilisait hors de son contexte habituel. Par exemple : "Avec l’écharpe je ferais un garrot si j’étais blessé.", "J’utiliserais la chaussure pour creuser un trou.". Il mime avec l’objet l’utilisation qu’il propose.
 
 2. L’animateur tend ensuite l’objet au scout qui est à sa droite. Celui-ci doit trouver une nouvelle façon d’utiliser l’objet et la mimer. Le participant tend alors l’objet à son voisin, qui invente et mime à son tour une nouvelle utilisation.
 
@@ -217,8 +217,8 @@ Débriefing
 
 L’animateur suscite le débat autour de questions telles que :
 
-- « Était-ce facile, difficile d’envisager des utilisations loufoques des objets ? Explique. »
-- « Cite des situations vécues pour lesquelles l’imagination et l’originalité ont été utiles. »
+- "Était-ce facile, difficile d’envisager des utilisations loufoques des objets ? Explique."
+- "Cite des situations vécues pour lesquelles l’imagination et l’originalité ont été utiles."
 
 Pour conclure, l’animateur souligne le fait que quitter les représentations courantes permet d’innover et de trouver des utilisations intéressantes ou des solutions nouvelles à des problématiques.
 
@@ -226,8 +226,8 @@ Retour sur soi
 
 Les animateurs proposent deux questions aux scouts. Ceux-ci en choisissent une puis réfléchissent seuls ou en duo. Ensuite, ils partagent le fruit de leurs réflexions au groupe, s’ils le souhaitent.
 
-- « Repense à une situation que tu as déjà pu débloquer par le passé en utilisant des pistes originales. »
-- « Repense à une situation où tu te sens / tu t’es senti bloqué. Quelles seraient les pistes "originales" que tu pourrais/aurais pu mettre en œuvre pour améliorer cette situation ? ».
+- "Repense à une situation que tu as déjà pu débloquer par le passé en utilisant des pistes originales."
+- "Repense à une situation où tu te sens / tu t’es senti bloqué. Quelles seraient les pistes 'originales' que tu pourrais/aurais pu mettre en œuvre pour améliorer cette situation ?".
 - Matériel
 - Différents objets tels qu’un foulard ou une écharpe, une chaussure, un boitier de DVD, un manuel scolaire, une paire de lunettes…
 - Créée le : 08/05/2023

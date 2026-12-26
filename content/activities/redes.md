@@ -180,7 +180,7 @@ Creá una red de jóvenes para luchar contra la malnutrición e intercambiar ide
 ## Cierre
 - ¿Qué aprendiste al trabajar en red con otros jóvenes?
 - ¿Cómo pueden colaborar para combatir la malnutrición?
-- ¿Qué compromiso adquieres para seguir construyendo redes?
+- ¿Qué compromiso asumís para seguir construyendo redes?
 
 ---
 ## Texto original completo de la actividad

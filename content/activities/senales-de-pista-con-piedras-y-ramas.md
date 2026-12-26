@@ -33,7 +33,7 @@ age_group:
 materials:
   - Tarjeta con las señales dibujadas
   - Piedras, ramitas y pasto del lugar
-  - Un premio o «tesoro» al final del recorrido
+  - "Un premio o \"tesoro\" al final del recorrido"
 tools: []
 responsible:
   - Docente o Scouter
@@ -83,7 +83,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -157,29 +157,29 @@ Un texto para aprender las señales de pista que usaban los pueblos originarios 
 
 ## Desarrollo
 **Marcas en los árboles.** Antes se marcaba el camino haciendo con el hacha un corte en la corteza del árbol, que deja una mancha clara visible de lejos. Hoy no se lastiman los árboles, pero conviene conocer qué significaban:
-- un corte simple: «este es el sendero»;
-- un corte alargado hacia un costado: «acá el camino dobla» hacia ese lado (derecha o izquierda). Se hace más largo para que se note bien;
-- ese mismo corte alargado, pero hecho de frente: «atención, acá hay algo de especial importancia»;
-- el corte de frente combinado con un corte largo al costado: «muy importante: acá desviate». Muchas veces se usa para decir «el campamento está cerca»;
-- tres cortes juntos: «advertencia» o «algo de gran importancia». Se combina con las otras marcas; por ejemplo, junto con el giro a la derecha quiere decir «atención, ahora hay algo muy importante a la derecha». Los tramperos la usaban para marcar dónde tenían su trampa o su depósito escondido.
+- un corte simple: "este es el sendero";
+- un corte alargado hacia un costado: "acá el camino dobla" hacia ese lado (derecha o izquierda). Se hace más largo para que se note bien;
+- ese mismo corte alargado, pero hecho de frente: "atención, acá hay algo de especial importancia";
+- el corte de frente combinado con un corte largo al costado: "muy importante: acá desviate". Muchas veces se usa para decir "el campamento está cerca";
+- tres cortes juntos: "advertencia" o "algo de gran importancia". Se combina con las otras marcas; por ejemplo, junto con el giro a la derecha quiere decir "atención, ahora hay algo muy importante a la derecha". Los tramperos la usaban para marcar dónde tenían su trampa o su depósito escondido.
 
-**Con piedras.** Donde hay piedras y rocas, la señal de «este es el camino» es una piedra puesta arriba de otra. Se usaban mucho en las montañas, donde el sendero pasa por pedreros.
+**Con piedras.** Donde hay piedras y rocas, la señal de "este es el camino" es una piedra puesta arriba de otra. Se usaban mucho en las montañas, donde el sendero pasa por pedreros.
 
 **Con pasto.** Donde solo hay pasto o juncos, se retuerce un mechón y se le hace un nudo. La punta del mechón se dobla hacia el lado al que hay que ir. Si es un punto muy importante, se atan tres mechones: con las puntas derechas si el camino sigue derecho, o dobladas hacia donde gira.
 
 **Con ramitas.**
-1. Una ramita quebrada que queda colgando quiere decir «este es el sendero».
-2. Una ramita quebrada del todo y puesta en el suelo, atravesada en el camino, quiere decir «acá dejá el camino recto y seguí hacia donde apunta la parte gruesa».
-3. Si se quiere dar un aviso especial, la parte gruesa se pone apuntando hacia el que viene siguiendo el rastro y se levanta un poco, apoyada en una ramita con horqueta. Si apunta hacia un lado, quiere decir «atención: el campamento, nosotros o algo importante está para allá». Algunos indican la distancia con la altura: baja, está cerca; muy alta, está lejos.
+1. Una ramita quebrada que queda colgando quiere decir "este es el sendero".
+2. Una ramita quebrada del todo y puesta en el suelo, atravesada en el camino, quiere decir "acá dejá el camino recto y seguí hacia donde apunta la parte gruesa".
+3. Si se quiere dar un aviso especial, la parte gruesa se pone apuntando hacia el que viene siguiendo el rastro y se levanta un poco, apoyada en una ramita con horqueta. Si apunta hacia un lado, quiere decir "atención: el campamento, nosotros o algo importante está para allá". Algunos indican la distancia con la altura: baja, está cerca; muy alta, está lejos.
 
 ## Cierre
 - ¿Qué señal fue la más fácil de ver? ¿Y la más difícil?
 - ¿Por qué hay que desarmar la pista al final?
 - ¿En qué otros lugares vieron señales parecidas? (Pircas o apachetas en la montaña, marcas de senderos.)
 
-> **Nota ambiental:** el original empieza por los cortes con hacha en la corteza de los árboles («blazes»). No se hace: dañan el árbol. Se usan piedras, pasto y ramitas caídas, y la pista se desarma al final. En la montaña, no se modifican las pircas o apachetas existentes, que marcan senderos reales.
+> **Nota ambiental:** el original empieza por los cortes con hacha en la corteza de los árboles ("blazes"). No se hace: dañan el árbol. Se usan piedras, pasto y ramitas caídas, y la pista se desarma al final. En la montaña, no se modifican las pircas o apachetas existentes, que marcan senderos reales.
 
-> **Nota para el educador:** complementa «Seguí el Rastro» de la colección de B-P, que usa marcas de tiza y signos de patrulla.
+> **Nota para el educador:** complementa "Seguí el Rastro" de la colección de B-P, que usa marcas de tiza y signos de patrulla.
 
 ## Texto original completo de la actividad
 

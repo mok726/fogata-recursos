@@ -148,7 +148,7 @@ rama_rovers:
 Dos ejercicios físicos que B-P recomendaba a los lobatos para crecer sanos y fuertes. Se pueden enseñar en la reunión para que cada uno los haga en casa.
 
 ## Desarrollo
-**Cuándo y cómo.** B-P pide hacerlos todos los días, o varias veces por día (sobre todo al levantarse y antes de acostarse), y no «una vez cada muerte de obispo». Hay que hacerlos muy despacio, estirando bien cada músculo.
+**Cuándo y cómo.** B-P pide hacerlos todos los días, o varias veces por día (sobre todo al levantarse y antes de acostarse), y no "una vez cada muerte de obispo". Hay que hacerlos muy despacio, estirando bien cada músculo.
 
 **1. Tocarse la punta de los pies.** Trabaja la parte baja del cuerpo y la parte de atrás de los muslos, y también es un ejercicio de respiración.
 1. Parate con los pies un poco separados, apoyá las dos manos en la cabeza y mirá al cielo, inclinándote hacia atrás todo lo que puedas.
@@ -159,7 +159,7 @@ Dos ejercicios físicos que B-P recomendaba a los lobatos para crecer sanos y fu
 
 Al que no llega a los pies, B-P le aconseja tocarse primero las canillas y seguir intentando: en unos días llega. Él se los tocaba con los nudillos, que es más difícil. ¡A ver quién puede!
 
-Si alguien quiere sumar una oración, B-P propone que, al mirar al cielo, le diga a Dios: «Soy tuyo de pies a cabeza».
+Si alguien quiere sumar una oración, B-P propone que, al mirar al cielo, le diga a Dios: "Soy tuyo de pies a cabeza".
 
 **2. Flexión de rodillas.** Trabaja las piernas y los pies.
 1. Parate derecho, en posición de alerta, mejor descalzo (así se fortalecen los dedos de los pies, que ayudan a correr y saltar), con las puntas de los pies hacia afuera y las manos en la cintura.

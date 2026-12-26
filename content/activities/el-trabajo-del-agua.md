@@ -185,7 +185,7 @@ Contá los usos del agua, analizá qué pasaría sin ella e investigá la situac
 ## Cierre
 - ¿Cómo sería tu vida sin acceso a agua potable?
 - ¿Qué problemas de salud causa la falta de agua y saneamiento?
-- ¿Qué compromiso adquieres para ahorrar agua?
+- ¿Qué compromiso asumís para ahorrar agua?
 
 ---
 ## Texto original completo de la actividad

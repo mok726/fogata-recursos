@@ -11,11 +11,11 @@ summary: "Señalar rápido el rumbo del viento que se nombra."
 author:
   - "Mariano S. Cosentino"
 source:
-  - "Inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+  - "Inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: true
-Origin: "Actividad original inspirada en «50 Juegos de Orientación & Topografía» (Juan Manuel Lourenço, 2019)"
+Origin: "Actividad original inspirada en \"50 Juegos de Orientación & Topografía\" (Juan Manuel Lourenço, 2019)"
 version: "DRAFT"
 
 # ========== CLASIFICACIÓN ==========
@@ -63,20 +63,20 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Juan Manuel Lourenço, «50 Juegos de Orientación & Topografía» (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
+  - title: "Juan Manuel Lourenço, \"50 Juegos de Orientación & Topografía\" (cartilla de campo, 2019; recopila juegos de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros)"
 
 # ========== LICENCIA ==========
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Ficha propia. La idea del juego viene de la cartilla «50 Juegos de Orientación & Topografía», de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
+  note: "Ficha propia. La idea del juego viene de la cartilla \"50 Juegos de Orientación & Topografía\", de Juan Manuel Lourenço (2019), que a su vez recopila juegos clásicos de orientación. El texto, la adaptación y el desarrollo son de Fogata de Recursos. No incluye el texto original."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Juan Manuel Lourenço"
-    role: "recopilador del juego que inspiró la ficha («50 Juegos de Orientación & Topografía»)"
+    role: "recopilador del juego que inspiró la ficha (\"50 Juegos de Orientación & Topografía\")"
     year: 2019
   - entity: "Mariano S. Cosentino"
     role: "texto, adaptación y desarrollo"
@@ -133,7 +133,7 @@ rama_rovers:
 # ¡El Viento Sopla de…!
 
 ## Resumen
-Se marcan los cuatro puntos cardinales con estacas alrededor de un círculo. Los jugadores se juntan en el medio. El dirigente camina por afuera del círculo, se para de golpe, toca el silbato y grita «¡El viento sopla del sudeste!». El primero que señala bien esa dirección se lleva un punto. Con dos puntos, sale del círculo como ganador. El último que queda, pierde.
+Se marcan los cuatro puntos cardinales con estacas alrededor de un círculo. Los jugadores se juntan en el medio. El dirigente camina por afuera del círculo, se para de golpe, toca el silbato y grita "¡El viento sopla del sudeste!". El primero que señala bien esa dirección se lleva un punto. Con dos puntos, sale del círculo como ganador. El último que queda, pierde.
 
 ## Preparación
 1. Con una brújula, clavá cuatro estacas con carteles en los puntos cardinales alrededor de un círculo grande.
@@ -150,11 +150,11 @@ Se marcan los cuatro puntos cardinales con estacas alrededor de un círculo. Los
 Se sacan las estacas: hay que acordarse dónde estaban o ubicarse por el sol.
 
 ## Cierre
-- El viento que «sopla del sur», ¿hacia dónde empuja? ¿Por qué se nombra así?
+- El viento que "sopla del sur", ¿hacia dónde empuja? ¿Por qué se nombra así?
 
 ## Notas para el educador
 - El viento se nombra por el lugar de donde viene: el viento sur viene del sur y empuja hacia el norte. Vale la pena aclararlo al final.
 - Estamos en el hemisferio sur: al mediodía el sol queda hacia el norte. Si alguno se orienta por el sol, que lo tenga en cuenta.
 
 ---
-**Fuente:** inspirada en el juego «La Rosa de los Vientos a Toque de Silbato» de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** inspirada en el juego "La Rosa de los Vientos a Toque de Silbato" de la cartilla *50 Juegos de Orientación & Topografía*, recopilada por Juan Manuel Lourenço (2019), que reúne juegos clásicos de orientación de J. J. Loiseau, Baden-Powell y Gilcraft, entre otros. El texto, la adaptación y el desarrollo de esta ficha son de Fogata de Recursos (2026).

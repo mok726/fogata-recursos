@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ references:
     year: 1908
     series: "Project Gutenberg, eBook #65993"
     url: "https://www.gutenberg.org/ebooks/65993"
-  - title: "Juegos de Stalking, juego 5: «El fugitivo» (referencia alternativa)"
+  - title: "Juegos de Stalking, juego 5: \"El fugitivo\" (referencia alternativa)"
     author: "Autor desconocido"
     series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
     url: "https://boyscouts.cl/download/juegos-de-stalking/"
@@ -168,7 +168,7 @@ Un juego de escondida en grande, al aire libre: uno se esconde y todos los demá
 > **Nota de seguridad:** nada de esconderse en lugares peligrosos (agua, zanjas, alturas, vehículos, alambrados), y silbato para terminar el juego y reagrupar.
 
 ## Notas para el educador
-- En «Juegos de Stalking» (juego 5, enlace en las referencias) el fugitivo puede moverse libremente dentro de los límites, pero tiene que silbar cada dos minutos: obliga a orientarse por el sonido.
+- En "Juegos de Stalking" (juego 5, enlace en las referencias) el fugitivo puede moverse libremente dentro de los límites, pero tiene que silbar cada dos minutos: obliga a orientarse por el sonido.
 
 ## Texto original completo de la actividad
 

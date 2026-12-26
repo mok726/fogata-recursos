@@ -8,9 +8,9 @@ summary: "Comparar doce palabras que se dicen distinto según el país."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Versus (VS) de origen»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Versus (VS) de origen\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -116,32 +116,32 @@ rama_rovers: []
 # Versus de Origen
 
 ## Resumen
-¿Sabían que un mismo objeto puede tener otro nombre según el país? Los protagonistas buscan 12 palabras u objetos que se dicen distinto en su país de origen y en el país donde viven. Seis tienen que ser del mundo scout: en Chile al pañuelo le dicen «pañolín» y al anillo, «turco».
+¿Sabían que un mismo objeto puede tener otro nombre según el país? Los protagonistas buscan 12 palabras u objetos que se dicen distinto en su país de origen y en el país donde viven. Seis tienen que ser del mundo scout: en Chile al pañuelo le dicen "pañolín" y al anillo, "turco".
 
 ## Objetivos
-- Descubrir que el castellano cambia de país a país y que ninguna forma es «la correcta».
+- Descubrir que el castellano cambia de país a país y que ninguna forma es "la correcta".
 - Evitar burlas por las palabras distintas que usa alguien que llegó de otro lugar.
 
 ## Desarrollo
 1. Si en la Unidad hay chicos de otros países, armen parejas mezcladas. Si no, pueden preguntar a familiares, vecinos o amigos que hayan nacido en otro lugar, o investigar.
-2. Hagan una lista de dos columnas: «en mi país de origen» y «donde vivo». Por ejemplo: pochoclo, pororó, cabritas, canchita; pileta, piscina, alberca.
+2. Hagan una lista de dos columnas: "en mi país de origen" y "donde vivo". Por ejemplo: pochoclo, pororó, cabritas, canchita; pileta, piscina, alberca.
 3. Seis de las palabras tienen que ser scouts: pañuelo, anillo, campamento, carpa, fogón, olla, mochila…
 
 ## Cierre
 Compártanlas con la Unidad o el grupo. ¿Cuál les sorprendió más?, ¿alguna vez alguien no les entendió una palabra? Idea del original: grabar un video con las palabras.
 
 ## Notas para el educador
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Culturales», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Culturales", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Versus (VS) de origen». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Versus (VS) de origen". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Versus (VS) de origen» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Versus (VS) de origen" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 1 VERSUS (VS)
 

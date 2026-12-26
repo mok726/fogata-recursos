@@ -174,7 +174,7 @@ Menos del 1 por ciento de toda el agua del planeta puede ser utilizada por las p
 ## Preparación
 1. Prepará el espacio al aire libre para la carrera de obstáculos.
 2. Organizá las estaciones con los materiales.
-3. Llená los baldes con agua y mézclala con un poco de tierra para que esté turbia.
+3. Llená los baldes con agua y mezclala con un poco de tierra para que esté turbia.
 
 ## Desarrollo
 
@@ -192,23 +192,23 @@ Menos del 1 por ciento de toda el agua del planeta puede ser utilizada por las p
 
 1. **Caminata con periódicos:** Proporciona a los participantes dos hojas de periódico cada uno. Deben colocar una hoja delante de ellos y pisarla, luego colocar la siguiente hoja delante y pisarla, y luego girar para levantar la hoja anterior para el siguiente paso.
 
-2. **Carrera de escalera:** Coloca una escalera de mano en el suelo y pide a los participantes que corran a través de sus peldaños lo más rápido que puedan.
+2. **Carrera de escalera:** Poné una escalera de mano en el suelo y pide a los participantes que corran a través de sus peldaños lo más rápido que puedan.
 
-3. **Salto de ladrillos:** Coloca bloques de ladrillos a poca distancia entre sí para que los participantes puedan saltar de un ladrillo a otro. Hacé el recorrido en zigzag.
+3. **Salto de ladrillos:** Poné bloques de ladrillos a poca distancia entre sí para que los participantes puedan saltar de un ladrillo a otro. Hacé el recorrido en zigzag.
 
-4. **Carrera de sacos:** Coloca un saco de arpillera como siguiente desafío. Los participantes deben meterse dentro del saco, sostener las esquinas y saltar hasta el siguiente desafío.
+4. **Carrera de sacos:** Poné un saco de arpillera como siguiente desafío. Los participantes deben meterse dentro del saco, sostener las esquinas y saltar hasta el siguiente desafío.
 
-5. **Palanca y neumático:** Coloca dos neumáticos pequeños. Los participantes deben colocar el neumático en posición vertical y luego, usando una vara, hacer rodar el neumático hasta el siguiente desafío.
+5. **Palanca y neumático:** Poné dos neumáticos pequeños. Los participantes deben colocar el neumático en posición vertical y luego, usando una vara, hacer rodar el neumático hasta el siguiente desafío.
 
 6. **Recolección de pelotas:** Proporciona a cada participante una pequeña bolsa de tela. Colocá pelotas de golf en el suelo en línea o en zigzag. Los participantes deben ponerse en cuclillas en la línea de salida y saltar como una rana hacia las pelotas. Cuando lleguen a la pelota, pueden levantarse y ponerla en su bolsa.
 
-7. **Carrera de mandarinas:** Coloca mandarinas en el suelo. Los participantes deben arrodillarse en el suelo y mantener las manos detrás de la espalda. Deben mover la mandarina solo con la nariz hasta la línea de meta.
+7. **Carrera de mandarinas:** Poné mandarinas en el suelo. Los participantes deben arrodillarse en el suelo y mantener las manos detrás de la espalda. Deben mover la mandarina solo con la nariz hasta la línea de meta.
 
 ### Paso 4: Competencia
 8. Dividí a tu grupo en dos equipos. Explicá que competirán contra un miembro del equipo contrario.
 9. A tu señal, ambos participantes deben comenzar la carrera de obstáculos y, una vez que lleguen a la estación final y completen el desafío, deben recoger el balde de agua (asegurate de que no sea demasiado pesado) y correr hasta la línea de salida sin derramar el agua. El primero en terminar obtiene un punto. ¡El equipo que obtenga más puntos es el ganador!
 
-**El agua del balde debe estar un poco turbia, mézclala con un poco de tierra.**
+**El agua del balde debe estar un poco turbia, mezclala con un poco de tierra.**
 
 ## Cierre
 - ¿Creés que podrías hacer esto todos los días solo para obtener un poco de agua?

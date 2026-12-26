@@ -4,14 +4,14 @@ duration: "2 a 3 horas"
 duration_detail: "Cada vez que se abre la ludoteca; antes, el tiempo de investigar y construir los juegos, alternado con otras actividades."
 layout: "layouts/activity.njk"
 permalink: "/activities/ludoteca-de-la-unidad/"
-description: "Las patrullas investigan, juntan y construyen juegos y juguetes (de tablero, de destreza, tradicionales, con material de descarte) para armar una «biblioteca de juegos» de la Unidad, que se abre al público en una feria o como servicio en un hogar, un centro juvenil o un barrio."
+description: "Las patrullas investigan, juntan y construyen juegos y juguetes (de tablero, de destreza, tradicionales, con material de descarte) para armar una \"biblioteca de juegos\" de la Unidad, que se abre al público en una feria o como servicio en un hogar, un centro juvenil o un barrio."
 summary: "Una biblioteca de juegos hecha por la Unidad, abierta a grandes y chicos."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Ludoteca de la Unidad», área Corporalidad, p. 17. Idea original: Valeria Negro, Argentina (anexo)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Ludoteca de la Unidad\", área Corporalidad, p. 17. Idea original: Valeria Negro, Argentina (anexo)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -56,7 +56,7 @@ tags:
   - "feria"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -125,7 +125,7 @@ rama_rovers: []
 # Ludoteca de la Unidad
 
 ## Resumen
-¿Qué es una ludoteca? Nada más y nada menos que una «biblioteca» de juegos y juguetes. Eso es lo que propone esta actividad: convertirse en «ratones de ludoteca» para explorar, investigar, conseguir y construir los juegos y juguetes más variados, novedosos y exóticos. Una vez armada, la ludoteca de la Unidad se abre al público para que disfruten grandes y chicos.
+¿Qué es una ludoteca? Nada más y nada menos que una "biblioteca" de juegos y juguetes. Eso es lo que propone esta actividad: convertirse en "ratones de ludoteca" para explorar, investigar, conseguir y construir los juegos y juguetes más variados, novedosos y exóticos. Una vez armada, la ludoteca de la Unidad se abre al público para que disfruten grandes y chicos.
 
 ## Objetivos
 - Desarrollar habilidades de investigación e innovación.
@@ -159,11 +159,11 @@ Después de cada apertura, la Unidad evalúa, y se puede pedir la opinión de lo
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Ludoteca de la Unidad». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Ludoteca de la Unidad". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Ludoteca de la Unidad» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Ludoteca de la Unidad" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **LUDOTECA DE LA UNIDAD**
 
@@ -359,7 +359,7 @@ Las piezas de un dominó se
 
 Para confeccionar bolos se pueden rellenar con agua o arena
 
-pueden confeccionar con cartón grueso,         10 botellas de plástico, ordenarlas formando un «pino» o «triángulo» y madera o cajas de fósforos. A ellas            luego intentar tirarlas lanzando una pelota o una naranja dura. se les puede dibujar o pegar papeles o cartulinas con los dibujos. Los dibujos pueden hacerse utilizando los clásicos puntos o buscar motivos más novedosos.
+pueden confeccionar con cartón grueso,         10 botellas de plástico, ordenarlas formando un "pino" o "triángulo" y madera o cajas de fósforos. A ellas            luego intentar tirarlas lanzando una pelota o una naranja dura. se les puede dibujar o pegar papeles o cartulinas con los dibujos. Los dibujos pueden hacerse utilizando los clásicos puntos o buscar motivos más novedosos.
 
 Hay juegos entretenidos que se pueden montar con elementos muy simples. Es el caso del memotest, juego que requiere de mucha memoria. Se confeccionan tarjetas que contengan dibujos, fotos o formas; dos de cada una y por lo menos doce pares. Luego de
 

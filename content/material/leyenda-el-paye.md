@@ -6,7 +6,7 @@ origin: "Leyenda guaraní"
 region: "Litoral y Misiones"
 age: "9 años en adelante"
 reading_time: "10 minutos"
-educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. La leyenda empieza en «Payé era el hijo primogénito»; antes hay un repaso del autor sobre los distintos payés que se usaban en su época.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). Se omitió una frase sobre el uso del payé que no es para chicos.</p>"
+educator_note: "<p>Para leer en voz alta en el fogón o en la velada, o para contar con tus palabras. La leyenda empieza en \"Payé era el hijo primogénito\"; antes hay un repaso del autor sobre los distintos payés que se usaban en su época.</p><p>Texto de Ernesto Morales, transcripto fiel de la edición de 1929, con la ortografía actualizada (fue, dio, solo). Se omitió una frase sobre el uso del payé que no es para chicos.</p>"
 source:
   author: "Ernesto Morales"
   title: "Leyendas guaraníes"
@@ -32,7 +32,7 @@ Antes voy a citar algunas curiosas modificaciones del payé que han podido recog
 
 Hay dos payés construidos con dos santos de creación regional: San Son (al que han hecho el patrono de la fuerza, pues suponen santo al Sansón forzudo del Antiguo Testamento) y San la Muerte. Al primero se le construye con cuerno de toro. Al segundo se le da una forma de esqueleto, y se le fabrica en plomo: protege en las peleas; pero no se debe usar sino con precaución: quien pelea con él, mata a su adversario, infaliblemente. e Los ¡payés exigen sus atenciones y mimos; y si quien los llevara no usó unas y otros, el payé "se le pone bravo", según frase popular; se vuelve contra el propio poseedor, y le atrae desgracias. Para librarse de ellas, el poseedor debe ir a la iglesia y hacerlo bendecir de nuevo.
 
-Como se ve, la religión católica se ha apropiado del amuleto, y en manos de sus sacerdotes, por virtud del culto de sus santos, está el «darle virtudes todopoderosas o el quitárselas. El poder de los taumaturgos indígenas, generalmente los constructores de payés, ha pasado al de los curanderos — semiadivino, semibeato — en complicidad con los sacerdotes; y el dinero todopoderoso ha concluido por adueñarse de este amuleto; ya hoy se cobra por fabricar payés. Y ellos que tuvieron su origen en la leyenda y el sacrificio, han terminado por ser objeto de lucro...
+Como se ve, la religión católica se ha apropiado del amuleto, y en manos de sus sacerdotes, por virtud del culto de sus santos, está el "darle virtudes todopoderosas o el quitárselas. El poder de los taumaturgos indígenas, generalmente los constructores de payés, ha pasado al de los curanderos — semiadivino, semibeato — en complicidad con los sacerdotes; y el dinero todopoderoso ha concluido por adueñarse de este amuleto; ya hoy se cobra por fabricar payés. Y ellos que tuvieron su origen en la leyenda y el sacrificio, han terminado por ser objeto de lucro...
 
 Mas purifiquémonos en las aguas lustra- - les del candor popular; abrevemos en lo legendario.
 

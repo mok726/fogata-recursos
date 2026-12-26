@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Manual de construcción de la Maleta Solar USB - Solafrica"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -201,7 +201,7 @@ Una maleta con panel solar, baterías y salidas USB, para llevar al campamento. 
 
 > **Nota de seguridad:** la maleta tiene baterías y piezas con tensión. Un descuido puede hacer chispas y, en casos extremos, las baterías de litio pueden prenderse fuego. Todo el trabajo lo hace o lo supervisa de cerca una persona con experiencia en electrónica y en baterías de litio. Una batería de litio en llamas no se apaga con agua: hace falta un matafuego especial o arena seca. Si conectan baterías en serie, hace falta un sistema de gestión de baterías (BMS); en paralelo, no.
 
-> **Nota para el educador:** consejos del manual: el panel tiene que estar a pleno sol y la maleta, a la sombra. Con un panel de 500 mA, una batería se carga en un día de sol. Una batería llena carga un celular una vez o mantiene la lámpara prendida unas dos horas. En el texto original se corrigió el largo de la batería 18650: el manual dice «650 mm» y en realidad mide 65 mm.
+> **Nota para el educador:** consejos del manual: el panel tiene que estar a pleno sol y la maleta, a la sombra. Con un panel de 500 mA, una batería se carga en un día de sol. Una batería llena carga un celular una vez o mantiene la lámpara prendida unas dos horas. En el texto original se corrigió el largo de la batería 18650: el manual dice "650 mm" y en realidad mide 65 mm.
 
 ## Texto original completo de la actividad
 
@@ -220,9 +220,9 @@ Para la construcción necesitas los siguientes materiales:
 - 1-3 baterías de iones de litio, tamaño 18650 (1)
 - 1-3 portapilas para baterías del tipo 18650
 - 1 portafusibles con fusible (5A o 10A)
-- 1 módulo de carga para baterías de iones de litio («USB 5V 1A 18650 TP4056 Lithium Battery Charger Module»)
+- 1 módulo de carga para baterías de iones de litio ("USB 5V 1A 18650 TP4056 Lithium Battery Charger Module")
 - 2-3 interruptores
-- 2-3 módulos USB Step-up («DC-DC 2.5V-5.5V to 5V 2A Step Up Power Module»)
+- 2-3 módulos USB Step-up ("DC-DC 2.5V-5.5V to 5V 2A Step Up Power Module")
 - 1 bombilla LED (5V) con cable y enchufe USB
 - Cable rojo y negro
 - Soldadura
@@ -231,7 +231,7 @@ Para la construcción necesitas los siguientes materiales:
 - Piezas de contrachapado/triplay de 9 mm de grosor
 
 Opcional:
-- 1 voltímetro digital pequeño («Digital LED Mini Display Module DC0-100V Voltmeter», escoger «3 line»)
+- 1 voltímetro digital pequeño ("Digital LED Mini Display Module DC0-100V Voltmeter", escoger "3 line")
 - 1 interruptor pulsador "normalmente abierto"
 - 1 altavoz Bluetooth con cable de carga
 - Cable alargador USB

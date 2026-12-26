@@ -9,11 +9,11 @@ summary: "Cuestionario, impro y debate sobre qué conservar y qué cambiar."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Ce qui change autour de moi» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Ce qui change autour de moi\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/lo-que-cambia-a-mi-alrededor-caminantes.jpg"
-version: "1.00"
+version: "1.01"
 branch:
   - "Comunidad"
 age: "16-18 años"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/970-ce_qui_change_autour_moi"
-    caption: "Ficha original: «Ce qui change autour de moi» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Ce qui change autour de moi\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -68,7 +68,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -134,7 +134,7 @@ Cada caminante se pregunta por su capacidad de adaptarse al cambio y descubre c�
 Cada uno se ubica respecto de su capacidad de adaptarse y de aceptar el cambio. Responden, solos o en grupos de 3 o 4 como máximo, un cuestionario que define la actitud de cada persona ante el cambio (Les Scouts lo trae en un anexo; pueden armar uno propio con situaciones de la vida diaria). Cuando cada uno sabe qué tipo de comportamiento tiene, hagan una puesta en común para ver cómo se reparte el grupo.
 
 ### 2. Improvisemos juntos (25 min)
-**Improvisemos juntos (25 min).** Se representan situaciones de cambio imaginarias. Cada uno tiene que defender una postura, a favor o en contra del cambio, aunque no sea lo que piensa, con la mayor cantidad de argumentos posible. Les Scouts trae tarjetas de improvisación en un anexo; pueden adaptarlas o inventar otras con lo que vive el grupo (por ejemplo: «la Comunidad decide cambiar el lugar de campamento de siempre», «la escuela pasa a usar solo tablets», «en casa deciden mudarse a otra ciudad»). Cada uno participa en al menos una situación; si puede hacerlo dos veces, una a favor y otra en contra, mejor. Cada impro dura como máximo 5 minutos. Una regla importante de la improvisación: no se puede decir un «no» seco, porque corta a los demás; si estás en contra, proponé otra idea sobre la que el resto pueda seguir.
+**Improvisemos juntos (25 min).** Se representan situaciones de cambio imaginarias. Cada uno tiene que defender una postura, a favor o en contra del cambio, aunque no sea lo que piensa, con la mayor cantidad de argumentos posible. Les Scouts trae tarjetas de improvisación en un anexo; pueden adaptarlas o inventar otras con lo que vive el grupo (por ejemplo: "la Comunidad decide cambiar el lugar de campamento de siempre", "la escuela pasa a usar solo tablets", "en casa deciden mudarse a otra ciudad"). Cada uno participa en al menos una situación; si puede hacerlo dos veces, una a favor y otra en contra, mejor. Cada impro dura como máximo 5 minutos. Una regla importante de la improvisación: no se puede decir un "no" seco, porque corta a los demás; si estás en contra, proponé otra idea sobre la que el resto pueda seguir.
 
 Después tomale la temperatura al grupo: cada uno piensa 2 minutos en lo que acaba de ver y elige tres destinos de vacaciones:
 - un país donde hace calor, que representa un momento en que se sintió bien, que le pareció bueno;
@@ -146,7 +146,7 @@ Cuando todos tienen sus destinos, hagan una ronda. ¡Quién sabe, quizás encuen
 ### 3. Mi futuro en el movimiento (30 min)
 Este paso es colectivo: ¿cómo podemos actuar juntos sobre cambios chicos y grandes? Se hace en subgrupos mezclando los perfiles que salieron en el paso 1.
 
-Los caminantes piensan en el sentido del escultismo. Miran un video sobre qué es ser scout (el original usa «Just scout it», de Les Scouts; pueden usar uno de su organización scout nacional o de la OMMS) y charlan, sin tomar nota:
+Los caminantes piensan en el sentido del escultismo. Miran un video sobre qué es ser scout (el original usa "Just scout it", de Les Scouts; pueden usar uno de su organización scout nacional o de la OMMS) y charlan, sin tomar nota:
 - ¿Cuáles fueron las ideas principales del video?
 - ¿Cómo podría definir el escultismo?
 - Antes de llegar a Caminantes, ¿qué me aportó ser scout?
@@ -155,11 +155,11 @@ Los caminantes piensan en el sentido del escultismo. Miran un video sobre qué e
 
 Después cada grupo anota en una hoja cinco cosas o momentos que valoran y quieren conservar en la Comunidad (y quizás en su próxima rama). Además, cada caminante anota solo, en un papelito, una idea de cambio para la Comunidad o para su futuro.
 
-Juntá las hojas y los papelitos y marcá una línea en el piso que va de «Totalmente de acuerdo» a «Para nada de acuerdo».
-- Leé las ideas de los grupos y cada uno se ubica en la línea según lo que piensa: ¿valora esa «tradición» y quiere conservarla? Quien quiera, explica su posición.
+Juntá las hojas y los papelitos y marcá una línea en el piso que va de "Totalmente de acuerdo" a "Para nada de acuerdo".
+- Leé las ideas de los grupos y cada uno se ubica en la línea según lo que piensa: ¿valora esa "tradición" y quiere conservarla? Quien quiera, explica su posición.
 - Después leé los papelitos con propuestas de cambio y vuelven a ubicarse.
 
-Si querés, sumá una línea perpendicular que vaya de «Fácil de hacer» a «Imposible».
+Si querés, sumá una línea perpendicular que vaya de "Fácil de hacer" a "Imposible".
 
 ## Cierre
 Así cada caminante se ubica frente al cambio, descubre qué piensan los demás y ve que personas de un mismo grupo pueden tener ideas que coinciden… o no. Las propuestas de cambio que tengan apoyo y sean posibles pueden pasar a la asamblea de la Comunidad.
@@ -170,9 +170,9 @@ Así cada caminante se ubica frente al cambio, descubre qué piensan los demás 
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Ce qui change autour de moi»
+### Pionniers: "Ce qui change autour de moi"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/970-ce_qui_change_autour_moi>
 
@@ -194,7 +194,7 @@ Dans cette phase, nous te proposons de vivre et de faire vivre au poste des situ
 
 En annexe 2, tu trouveras des fiches d’improvisation sur le changement. Ces cartes sont une proposition de travail : tu peux les adapter en fonction de ce que tu vis avec le poste. Chaque pionnier doit prendre part à une situation ; s’il a l’occasion de faire deux fois l’exercice pour jouer un personnage pour et un personnage contre le changement, c’est mieux.
 
-Les improvisations ne doivent pas durer plus de 5 minutes. Une règle importante en improvisation : on ne peut pas dire un « non » strict sinon on coupe les autres ; il faut, si on est contre, donner une nouvelle idée sur laquelle les autres pourront rebondir.
+Les improvisations ne doivent pas durer plus de 5 minutes. Une règle importante en improvisation : on ne peut pas dire un "non" strict sinon on coupe les autres ; il faut, si on est contre, donner une nouvelle idée sur laquelle les autres pourront rebondir.
 
 Ensuite, prends la température de ce que le groupe a ressenti durant cette phase :  invite chaque pionnier à réfléchir pendant 2 minutes à ce qu’il vient de voir, à la scène à laquelle il vient d’assister. Puis demande-leur de choisir trois destinations de vacances en Europe :
 
@@ -206,17 +206,17 @@ Lorsque chacun a trouvé ses destinations, fais un tour de table. Qui sait, vous
 
 Étape 3 : Mon futur dans le mouvement (30 minutes)
 
-Cette étape est collective : « Comment, ensemble, pouvons-nous agir sur des changements à petite et à grande échelle ? ».
+Cette étape est collective : "Comment, ensemble, pouvons-nous agir sur des changements à petite et à grande échelle ?".
 
 Elle se vit en sous-groupes, en essayant de créer des groupes hétérogènes mélangeant les différents profils établis lors de la première étape.
 
 Les pionniers doivent réfléchir au sens du scoutisme. Ils regardent la vidéo Just scout it et discuter de ces questions, sans prendre de note :
 
-- «  Quelles ont été les idées principales mises en avant dans la vidéo ? »
-- «  Comment pourrais-je définir le scoutisme ? »
-- «  Avant d'être aux Pionniers, qu’est-ce que ça m’a apporté d’être scout ? »
-- «  Qu’est-ce que ça m’apporte encore aujourd’hui ? »
-- «  Qu’est-ce que ça peut apporter dans mon futur, dans ma vie ou dans le mouvement ? »
+- "Quelles ont été les idées principales mises en avant dans la vidéo ?"
+- "Comment pourrais-je définir le scoutisme ?"
+- "Avant d'être aux Pionniers, qu’est-ce que ça m’a apporté d’être scout ?"
+- "Qu’est-ce que ça m’apporte encore aujourd’hui ?"
+- "Qu’est-ce que ça peut apporter dans mon futur, dans ma vie ou dans le mouvement ?"
 
 Les pionniers peuvent également regarder d’autres vidéos qui traitent du  scoutisme comme :
 
@@ -228,12 +228,12 @@ Ensuite, chaque groupe trouve et note sur une feuille cinq idées de choses/mome
 
 Puis, sur un morceau de feuille, chaque pionnier note individuellement une idée de changement soit pour le poste, soit pour son futur.
 
-Rassemble les feuilles ainsi que les petits papiers et trace une droite au sol. Celle-ci va de « Tout à fait d’accord » à « Pas du tout d’accord » .
+Rassemble les feuilles ainsi que les petits papiers et trace une droite au sol. Celle-ci va de "Tout à fait d’accord" à "Pas du tout d’accord" .
 
 - Lis les idées notées par les groupes et invite chaque pionner à se placer sur la droite en fonction de ce qu’il en pense : apprécie-t-il et veut-il garder cette "tradition" ? Chaque fois, le pionnier qui souhaite expliquer sa position sur la droite peut s’exprimer.
 - Ensuite, lis les papiers proposant un changement et, à nouveau, invite les pionniers à se positionner.
 
-Tu peux, si tu le souhaites, ajouter une droite perpendiculaire allant de « Réalisable facilement » à « Pas envisageable du tout » .
+Tu peux, si tu le souhaites, ajouter une droite perpendiculaire allant de "Réalisable facilement" à "Pas envisageable du tout" .
 
 Cette activité permet à chaque pionnier de se positionner par rapport au changement, mais aussi de découvrir ce que les autres en pensent et de voir ainsi que différentes personnes appartenant à un même groupe peuvent avoir des idées qui se rejoignent, ou pas…
 

@@ -76,7 +76,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -137,7 +137,7 @@ rama_rovers:
 # La Tribu Ciega
 
 ## Resumen
-Un juego de ronda en el que dos jugadores atados tienen que escaparse de una «tribu» de jugadores con los ojos vendados.
+Un juego de ronda en el que dos jugadores atados tienen que escaparse de una "tribu" de jugadores con los ojos vendados.
 
 ## Desarrollo
 1. Los jugadores forman una ronda, separados de modo que, con los brazos estirados hacia los costados, se toquen apenas las puntas de los dedos con los vecinos. Todos se vendan los ojos: son la tribu ciega.
@@ -164,7 +164,7 @@ Un juego de ronda en el que dos jugadores atados tienen que escaparse de una «t
 Players in circle so that, with arms extended, their fingers just touch, and blindfold. Two other players in centre tied as in a 3-legged race but not blindfold. The victims try to get out of the circle without being touched by the blind men, who may reach out but must not move from their original positions.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 10, «Blind Tribe». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 10, "Blind Tribe". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

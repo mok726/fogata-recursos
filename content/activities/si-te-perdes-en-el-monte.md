@@ -4,7 +4,7 @@ title: "Si Te Perdés en el Monte"
 duration: "60 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/si-te-perdes-en-el-monte/"
-description: "«No estás perdido: lo que se perdió es la carpa». Qué hacer si te perdés, con los consejos de Seton y las reglas actuales."
+description: "\"No estás perdido: lo que se perdió es la carpa\". Qué hacer si te perdés, con los consejos de Seton y las reglas actuales."
 summary: "Qué hacer si te perdés: calma, quedarse, hacer señales y ayudar a que te encuentren."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. Ernest Thompson Seton murió en 1946, hace más de 70 años, así que el pasaje también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -155,11 +155,11 @@ rama_rovers:
 Un texto para leer y charlar con la patrulla antes de una salida: qué hacer si una se pierde en el monte. La idea central es que perderse no es grave si se mantiene la calma.
 
 ## Preparación
-1. Prepará tarjetas con situaciones: «se hizo de noche», «me separé del grupo en la caminata», «no veo a nadie y escucho un silbato lejos».
+1. Prepará tarjetas con situaciones: "se hizo de noche", "me separé del grupo en la caminata", "no veo a nadie y escucho un silbato lejos".
 2. Elegí un sector seguro y delimitado para el simulacro.
 
 ## Desarrollo
-**Lo primero.** El original cita un dicho de los pueblos originarios de Norteamérica: «No estás perdido; lo que se perdió es la carpa». No es grave, salvo que hagas alguna tontería.
+**Lo primero.** El original cita un dicho de los pueblos originarios de Norteamérica: "No estás perdido; lo que se perdió es la carpa". No es grave, salvo que hagas alguna tontería.
 
 1. Subí a una loma, a un árbol o a otro lugar alto y buscá alguna referencia que esté cerca del campamento.
 2. Acordate de tres cosas: no estás tan lejos del campamento como creés; tus amigos te van a encontrar pronto; y la mejor forma de ayudarlos es hacer señales.
@@ -167,7 +167,7 @@ Un texto para leer y charlar con la patrulla antes de una salida: qué hacer si 
 4. Si hay nieve, podés volver siguiendo tus propias huellas.
 5. Si no ves ninguna referencia, buscá el humo del fogón del campamento.
 6. Gritá cada tanto y esperá: aunque hayan pasado horas, puede que tus amigos estén lo bastante cerca para oírte. Si tenés silbato, tocalo dos veces seguidas desde tu lugar alto, esperá y escuchá. Repetilo varias veces y esperá bastante, quizás una hora.
-7. Si así no llega ayuda, el original indica hacer una señal de auxilio: dos fuegos con mucho humo (echándoles hojas verdes y madera podrida), separados por lo menos 15 metros para que el viento no los mezcle. Dos señales seguidas, dos silbatos o dos humos, quieren decir «estoy en problemas». Los del campamento, al verlas, contestan con un solo humo, que quiere decir «el campamento está acá».
+7. Si así no llega ayuda, el original indica hacer una señal de auxilio: dos fuegos con mucho humo (echándoles hojas verdes y madera podrida), separados por lo menos 15 metros para que el viento no los mezcle. Dos señales seguidas, dos silbatos o dos humos, quieren decir "estoy en problemas". Los del campamento, al verlas, contestan con un solo humo, que quiere decir "el campamento está acá".
 
 **En una palabra:** mantené la calma, ponete cómoda, dejá un registro de tu recorrido y ayudá a tus amigos a encontrarte.
 

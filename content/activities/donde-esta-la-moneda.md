@@ -74,7 +74,7 @@ references:
   - title: "Collaboration brings Impact (juego similar con la moneda pasada en fila, referencia alternativa)"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2017
-    series: "World Thinking Day 2018 Activity Pack: «Impact»"
+    series: "World Thinking Day 2018 Activity Pack: \"Impact\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 
 # ========== LICENCIA ==========
@@ -82,7 +82,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -148,7 +148,7 @@ Un juego de mesa entre dos equipos: hay que descubrir quién esconde la moneda.
 ## Desarrollo
 1. Los dos equipos se sientan uno a cada lado de una mesa. Cada equipo tiene un capitán.
 2. Un equipo tiene una moneda chica. Con las manos debajo de la mesa, se la pasan entre ellos hasta que uno se la queda escondida en el puño.
-3. El capitán del otro equipo grita: «¡Arriba, Jenkins!» (es la frase del juego original inglés; se puede decir «¡Arriba las manos!»). Todos los del equipo de la moneda levantan los puños cerrados.
+3. El capitán del otro equipo grita: "¡Arriba, Jenkins!" (es la frase del juego original inglés; se puede decir "¡Arriba las manos!"). Todos los del equipo de la moneda levantan los puños cerrados.
 4. El capitán dice cómo apoyar las manos sobre la mesa: despacio, de golpe, arrastrándolas como arañas, etc. Todos lo hacen con la palma para abajo, tratando de que no se vea ni se escuche la moneda.
 5. El capitán va señalando manos para que se saquen de la mesa, tratando de dejar para el final la que tiene la moneda. Solo se obedece al capitán; el que obedece a otro hace perder un punto a su equipo.
 
@@ -175,7 +175,7 @@ Un juego de mesa entre dos equipos: hay que descubrir quién esconde la moneda.
 Players in two teams on each side of a table. One side has a small coin (6d.) which one of the players conceals in his hand. When the opposing captain says “up jenkins” all raise their hands, and place them on the table, as he may direct (slowly, with a crash, crawling about, etc.). If the captain then clears all empty hands off the table, his side score one. If he spots the 6d. without moving any hands he scores 5. If he is wrong he loses 1 or 5 as the case may be. If the “holders” lose, the 6d. changes sides. Only the captain must be obeyed or a point is lost. Captain changes each game.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 25, «Up Jenkins». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 25, "Up Jenkins". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

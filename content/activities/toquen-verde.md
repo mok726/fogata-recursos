@@ -4,14 +4,14 @@ title: "¡Toquen Verde!"
 duration: "10 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/toquen-verde/"
-description: "Los Viejos Lobos gritan «¡Toquen verde!» o «¡Toquen madera!» y cada lobato corre a tocar el objeto así más cercano."
+description: "Los Viejos Lobos gritan \"¡Toquen verde!\" o \"¡Toquen madera!\" y cada lobato corre a tocar el objeto así más cercano."
 summary: "Correr a tocar lo que pide el Viejo Lobo."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -75,7 +75,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -129,16 +129,16 @@ rama_rovers:
 # ¡Toquen Verde!
 
 ## Resumen
-Los Viejos Lobos gritan «¡Toquen verde!» o «¡Toquen madera!» y cada lobato corre a tocar el objeto así más cercano.
+Los Viejos Lobos gritan "¡Toquen verde!" o "¡Toquen madera!" y cada lobato corre a tocar el objeto así más cercano.
 
 ## Desarrollo
-1. Cuando los Viejos Lobos dicen «¡Toquen verde!», los lobatos corren a tocar el objeto de ese color más cercano (cada uno, un solo objeto).
-2. Lo siguiente puede ser «¡Toquen madera!», y así.
+1. Cuando los Viejos Lobos dicen "¡Toquen verde!", los lobatos corren a tocar el objeto de ese color más cercano (cada uno, un solo objeto).
+2. Lo siguiente puede ser "¡Toquen madera!", y así.
 3. Es un juego útil, sobre todo si los objetos se eligen antes según el lugar donde va a ser la reunión.
 
 ## Notas para el educador
 - Para que sea más difícil: el último en tocar queda afuera una vuelta, o no se puede tocar el mismo objeto que otro.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -147,6 +147,6 @@ Los Viejos Lobos gritan «¡Toquen verde!» o «¡Toquen madera!» y cada lobato
 Cuando los Viejos Lobos digan “Toquen verde” los Lobatos correrán a tocar el objeto de ese color más próximo a ellos (cada uno con un solo objeto). Lo siguiente será “Toquen madera”. Es un juego útil, especialmente si se seleccionan los objetos previamente de acuerdo con el lugar donde se vaya a desarrollar la reunión.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 36.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 36.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

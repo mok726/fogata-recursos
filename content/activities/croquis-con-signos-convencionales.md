@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -34,7 +34,7 @@ materials:
   - Lápices y goma
   - Brújula
   - Regla
-  - Tarjeta de medidas personales (ver «Tu Cuerpo como Regla»)
+  - "Tarjeta de medidas personales (ver \"Tu Cuerpo como Regla\")"
   - Un mapa del lugar como ejemplo
 tools: []
 responsible:
@@ -87,7 +87,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -178,7 +178,7 @@ Una actividad para aprender a hacer y a leer mapas. Con un buen mapa podés guia
 - ¿Por qué el norte va arriba y la escala siempre se anota?
 - ¿Qué pondría el manual en el mapa de un barrio? (Teléfono público, médico, comisaría, buzón.) ¿Qué pondríamos hoy?
 
-> **Nota para el educador:** el manual pide que el mapa de una ciudad muestre el teléfono público, el médico, la comisaría y la alarma de incendio. Se puede unir con «Mapa de Emergencias del Barrio» de la colección de B-P.
+> **Nota para el educador:** el manual pide que el mapa de una ciudad muestre el teléfono público, el médico, la comisaría y la alarma de incendio. Se puede unir con "Mapa de Emergencias del Barrio" de la colección de B-P.
 
 > **Opción:** comparen el croquis con un mapa satelital del lugar en el celular, al final y no antes.
 

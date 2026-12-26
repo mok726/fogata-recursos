@@ -182,7 +182,7 @@ Investigá la información nutricional de diferentes alimentos y creá una tabla
 ## Cierre
 - ¿Qué nutrientes encontraste en los alimentos?
 - ¿Qué información te sorprendió más?
-- ¿Qué compromiso adquieres para leer las etiquetas de los alimentos?
+- ¿Qué compromiso asumís para leer las etiquetas de los alimentos?
 
 ---
 ## Texto original completo de la actividad

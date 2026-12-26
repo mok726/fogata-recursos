@@ -9,9 +9,9 @@ summary: "Dibujar a la familia y nombrar a cada uno en otro idioma."
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Reunión familiar»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Reunión familiar\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -116,7 +116,7 @@ rama_rovers: []
 # Reunión Familiar en Otro Idioma
 
 ## Resumen
-¡Planifiquen un encuentro con otro grupo o Unidad! En él, cada protagonista dibuja a la familia con la que vive todos los días y, con ayuda de un adulto, escribe sobre cada uno cómo se dice en un idioma que elija: si dibuja al papá, arriba pone «dad» (en inglés), «pai» (en portugués), «túva» (en guaraní)…
+¡Planifiquen un encuentro con otro grupo o Unidad! En él, cada protagonista dibuja a la familia con la que vive todos los días y, con ayuda de un adulto, escribe sobre cada uno cómo se dice en un idioma que elija: si dibuja al papá, arriba pone "dad" (en inglés), "pai" (en portugués), "túva" (en guaraní)…
 
 ## Objetivos
 - Hablar de la propia familia y conocer la de los demás.
@@ -128,21 +128,21 @@ rama_rovers: []
 3. En el encuentro, comparen los idiomas que eligió cada uno.
 
 ## Cierre
-Si te gustó una palabra que no sabías, ¡anotala! Armen entre todos un cartel con la palabra «familia» en todos los idiomas que aparecieron.
+Si te gustó una palabra que no sabías, ¡anotala! Armen entre todos un cartel con la palabra "familia" en todos los idiomas que aparecieron.
 
 ## Notas para el educador
 - Las familias son muy distintas entre sí: que cada uno dibuje a la suya, como es, sin modelos. Si alguien no quiere dibujar a su familia, puede dibujar a las personas que lo cuidan o a su seisena.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Amigos y Amigas del Mundo», eje «Encuentro», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Amigos y Amigas del Mundo", eje "Encuentro", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Reunión familiar». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Reunión familiar". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Reunión familiar» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Reunión familiar" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 REUNIÓN C FAMILIAR
 

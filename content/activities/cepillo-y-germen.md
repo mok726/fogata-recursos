@@ -146,7 +146,7 @@ Un juego de ronda y persecución para lobatos, pensado para hablar de la higiene
 
 ## Desarrollo
 1. Los lobatos forman una ronda tomados de las manos, con los brazos bien estirados para que haya lugar entre uno y otro.
-2. Un lobato se para en el centro: es el «cepillo de dientes». Otro se queda afuera de la ronda: es el «germen».
+2. Un lobato se para en el centro: es el "cepillo de dientes". Otro se queda afuera de la ronda: es el "germen".
 3. El cepillo tiene que atrapar al germen, tocándolo.
 4. El cepillo puede entrar y salir de la ronda libremente: los de la ronda levantan los brazos para dejarlo pasar.
 5. Al germen, en cambio, los de la ronda tratan de no dejarlo entrar ni salir: bajan los brazos o se juntan para cerrarle el paso.

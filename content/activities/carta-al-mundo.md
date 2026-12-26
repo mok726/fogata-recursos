@@ -8,7 +8,7 @@ summary: "Escribir una carta al mundo con la esperanza y el compromiso del grupo
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «My letter to our world, for our future»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"My letter to our world, for our future\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -66,7 +66,7 @@ references:
   - title: "My letter to our world, for our future"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -149,16 +149,16 @@ Es el cierre del paquete 2022. Inspirados por los cambios positivos que hacen mu
 - Si quieren, compártanla en las redes del grupo.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 
 ## Texto original completo de la actividad
 
-Actividad «My letter to our world, for our future» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "My letter to our world, for our future" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 Share your voice with the world MY LETTER TO OUR WORLD, FOR OUR FUTURE Now that you are inspired by the positive change that women around the world are making to the environment, join with 10 million girls and women around the world and share your hope for the future. What is the world you want to see? 1 Use the images on the reverse side of the changemaker cards on pages 78-81 to create the world you want to see by joining all the pieces together, then express your thoughts and ideas creatively using words or by drawing pictures on the world template. Tips You may choose to make a larger world picture as a group to display with your letters. Display your inspiring plans by creating an exhibition (either in person or online) and invite people and share your vision for the future. Share your letters on social media and tell the world the changes you want to see. CONGRATULATIONS! 2 Reflect on these ideas and write a letter to the world. Think about: If you could tell the world how you feel and what you would do to help it, what would you say? Tell the world what your hope is for the future and a healthy planet. You have completed the World Thinking Day 2022 challenge! 3 Write your letter and display it with your future world that you have created. Share your inspirational thoughts and ideas with others, using #OurWorldOurFuture #WTD2022 #WAGGGS Single Use Plastic In Our Lives Activity
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «My letter to our world, for our future». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "My letter to our world, for our future". London: WAGGGS.

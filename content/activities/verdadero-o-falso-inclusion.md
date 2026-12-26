@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -144,7 +144,7 @@ Un juego de persecución para aprender cómo tratar con respeto a las personas c
 
 ## Preparación
 Prepará frases como estas (entre paréntesis, la respuesta):
-1. Al hablar de alguien con discapacidad, decimos primero «persona». (V)
+1. Al hablar de alguien con discapacidad, decimos primero "persona". (V)
 2. Para ayudar a una persona ciega a cruzar la calle, la agarramos del brazo. (F: le ofrecemos nuestro brazo o hombro)
 3. A una persona con discapacidad intelectual la tratamos según su edad, no como a un nene. (V)
 4. A una persona sorda le hablamos a los gritos y con gestos exagerados. (F)
@@ -156,9 +156,9 @@ Prepará frases como estas (entre paréntesis, la respuesta):
 10. Le pedimos su opinión para organizar un juego, como a todos. (V)
 
 ## Desarrollo
-1. Marcá un campo. Dos equipos en filas paralelas en el centro: uno es «Verdad» y el otro, «Mentira».
+1. Marcá un campo. Dos equipos en filas paralelas en el centro: uno es "Verdad" y el otro, "Mentira".
 2. Leé una frase. No digas si es verdadera o falsa.
-3. Si el equipo cree que es verdadera, «Verdad» corre hacia su fondo y «Mentira» lo persigue. Si es falsa, al revés.
+3. Si el equipo cree que es verdadera, "Verdad" corre hacia su fondo y "Mentira" lo persigue. Si es falsa, al revés.
 4. Los atrapados pasan al otro equipo.
 5. **Debate obligatorio** al terminar.
 

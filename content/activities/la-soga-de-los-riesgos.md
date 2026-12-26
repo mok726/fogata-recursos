@@ -4,7 +4,7 @@ title: "La Soga de los Riesgos"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-soga-de-los-riesgos/"
-description: "Con una soga en el piso que va de «poco riesgo» a «mucho riesgo», el grupo ordena problemas de internet y discute por qué cada uno es más o menos peligroso y qué hacer."
+description: "Con una soga en el piso que va de \"poco riesgo\" a \"mucho riesgo\", el grupo ordena problemas de internet y discute por qué cada uno es más o menos peligroso y qué hacer."
 summary: "Ordenar y discutir los riesgos de internet."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Online problems on the line» (The Scout Association)"
+  - title: "Idea de base: \"Online problems on the line\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/online-problems-on-the-line/"
 
 # ========== LICENCIA ==========
@@ -137,7 +137,7 @@ rama_rovers:
 # La Soga de los Riesgos
 
 ## Resumen
-Una soga en el piso va de «poco riesgo» a «mucho riesgo». Cada persona o pareja recibe una tarjeta con un problema de internet y lo ubica donde le parece. Después todos revisan la soga, discuten y mueven tarjetas hasta ponerse de acuerdo, o no.
+Una soga en el piso va de "poco riesgo" a "mucho riesgo". Cada persona o pareja recibe una tarjeta con un problema de internet y lo ubica donde le parece. Después todos revisan la soga, discuten y mueven tarjetas hasta ponerse de acuerdo, o no.
 
 ## Objetivos
 - Conocer los riesgos más comunes de internet.
@@ -145,7 +145,7 @@ Una soga en el piso va de «poco riesgo» a «mucho riesgo». Cada persona o par
 - Saber qué hacer y a quién pedir ayuda.
 
 ## Preparación
-1. Extendé la soga y poné un cartel en cada punta: «POCO RIESGO» y «MUCHO RIESGO».
+1. Extendé la soga y poné un cartel en cada punta: "POCO RIESGO" y "MUCHO RIESGO".
 2. Escribí tarjetas con problemas como:
    - Pasar muchas horas jugando en línea.
    - Que alguien comparta una foto tuya sin permiso.
@@ -163,7 +163,7 @@ Una soga en el piso va de «poco riesgo» a «mucho riesgo». Cada persona o par
 2. Leé las tarjetas en voz alta y asegurate de que todos entiendan cada una.
 3. Repartilas (de a una por persona o pareja). Cada uno la ubica en la soga donde le parece.
 4. **Revisión.** Recorran la soga juntos. ¿Alguien movería alguna? Que explique por qué. Cuando hay desacuerdo, discútanlo: muchas veces el riesgo depende de la situación.
-5. **¿Qué hago?** Para las tarjetas de «mucho riesgo», piensen juntos qué hacer: no responder, bloquear, guardar capturas, denunciar en la plataforma y, sobre todo, **contarle a un adulto de confianza**.
+5. **¿Qué hago?** Para las tarjetas de "mucho riesgo", piensen juntos qué hacer: no responder, bloquear, guardar capturas, denunciar en la plataforma y, sobre todo, **contarle a un adulto de confianza**.
 
 ## Cierre
 - ¿Qué tarjeta generó más discusión?

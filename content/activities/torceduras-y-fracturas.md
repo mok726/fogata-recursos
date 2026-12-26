@@ -73,9 +73,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Hesperian Health Guides, «Donde no hay doctor (Serie)»: Fracturas, dislocaciones y esguinces. Solo se cita, no se reproduce."
+  - title: "Hesperian Health Guides, \"Donde no hay doctor (Serie)\": Fracturas, dislocaciones y esguinces. Solo se cita, no se reproduce."
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Fracturas,_dislocaciones_y_esguinces"
-  - title: "Idea de base: «Be an emergency aider: sprains, strains and broken bones» (The Scout Association)"
+  - title: "Idea de base: \"Be an emergency aider: sprains, strains and broken bones\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/be-an-emergency-aider-sprains-strains-and-broken-bones/"
 
 # ========== LICENCIA ==========
@@ -153,7 +153,7 @@ Torcerse un tobillo en una caminata o caerse mal en un juego es bastante común.
 
 ## Qué hacer
 1. Que la persona **no mueva** la zona lastimada.
-2. **No intentes enderezar** un hueso ni «acomodar» nada.
+2. **No intentes enderezar** un hueso ni "acomodar" nada.
 3. **Inmovilizá en la posición en que está**, sosteniendo la zona con ropa, mantas o una férula improvisada.
 4. Poné **frío** envuelto en un trapo (nunca directo sobre la piel), unos 20 minutos.
 5. Si se puede, **elevá** la zona sin forzarla.

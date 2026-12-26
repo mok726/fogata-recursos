@@ -8,7 +8,7 @@ summary: "Resolver dilemas morales y revisarlos con pautas para decidir con éti
 author:
 - "UNESCO y UNODC"
 source:
-- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 52, «Dilemas»"
+- "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria (2019), p. 52, \"Dilemas\""
 original: false
 Origin: "UNESCO y UNODC – Empoderar a los alumnos para crear sociedades justas (2019)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ link:
   caption: "Manual de la UNESCO y la UNODC (secundaria), en español (PDF)"
   icon: "pdf"
 - url: "https://unesdoc.unesco.org/ark:/48223/pf0000261349"
-  caption: "Material completo en que se basa: UNESCO-IICBA, «Transformative pedagogy for peace-building: A guide for teachers» (2017), pp. 56-57"
+  caption: "Material completo en que se basa: UNESCO-IICBA, \"Transformative pedagogy for peace-building: A guide for teachers\" (2017), pp. 56-57"
   icon: "link"
 files: []
 references:
@@ -61,14 +61,14 @@ references:
   year: 2019
   series: "ISBN 978-92-3-300125-1, CC BY-SA 3.0 IGO"
   url: "https://grace.unodc.org/grace/uploads/documents/UNESCO-UNODC/UNODC-UNESCO_Handbook_for_Secondary_School_Teachers_Spanish.pdf"
-- title: "UNESCO-IICBA, «Transformative pedagogy for peace-building: A guide for teachers» (2017), pp. 56-57"
+- title: "UNESCO-IICBA, \"Transformative pedagogy for peace-building: A guide for teachers\" (2017), pp. 56-57"
   url: "https://unesdoc.unesco.org/ark:/48223/pf0000261349"
 license:
   name: "Creative Commons BY-SA 3.0 IGO"
   url: "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.es"
   image: "https://licensebuttons.net/l/by-sa/3.0/igo/88x31.png"
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
-  note: "Adaptación de «Dilemas», del manual de la UNESCO y la UNODC «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria» (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en UNESCO-IICBA, «Transformative pedagogy for peace-building: A guide for teachers» (2017), pp. 56-57; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
+  note: "Adaptación de \"Dilemas\", del manual de la UNESCO y la UNODC \"Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria\" (2019), publicado con licencia CC BY-SA 3.0 IGO. La actividad que resume el manual está basada en UNESCO-IICBA, \"Transformative pedagogy for peace-building: A guide for teachers\" (2017), pp. 56-57; sus autores se citan como fuente, pero el texto que se adapta es el de la UNESCO y la UNODC. Adaptación al castellano rioplatense y a grupos scouts de Fogata de Recursos, compartida con la misma licencia. La UNESCO y la UNODC no revisaron ni respaldan esta adaptación."
 attributions:
 - entity: "UNESCO y UNODC"
   role: "autoras del manual (CC BY-SA 3.0 IGO)"
@@ -123,7 +123,7 @@ Los chicos toman decisiones éticas sobre dilemas y después reflexionan sobre c
 - Usar los propios valores para guiar decisiones y acciones.
 
 ## Preparación
-Prepará algunos dilemas morales cercanos al grupo. Un buen dilema plantea una situación concreta en la que cualquier opción tiene un costo, sin una respuesta obviamente correcta. Por ejemplo: «Tu mejor amigo copió en una prueba y la docente culpa a otro compañero. ¿Qué hacés?».
+Prepará algunos dilemas morales cercanos al grupo. Un buen dilema plantea una situación concreta en la que cualquier opción tiene un costo, sin una respuesta obviamente correcta. Por ejemplo: "Tu mejor amigo copió en una prueba y la docente culpa a otro compañero. ¿Qué hacés?".
 
 Prepará también unas pautas para tomar decisiones éticas. Por ejemplo: ¿a quiénes afecta mi decisión?, ¿es legal?, ¿es justa para todos?, ¿me animaría a contarla en público?, ¿qué haría alguien a quien admiro?, ¿es coherente con la Ley Scout?
 
@@ -142,7 +142,7 @@ Anímalos a pensar en dilemas éticos que vivieron y a aplicarles las pautas.
 
 ## Texto original completo de la actividad
 
-**Versión original (UNESCO y UNODC, «Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria», 2019, p. 52):**
+**Versión original (UNESCO y UNODC, "Empoderar a los alumnos para crear sociedades justas: manual para docentes de educación secundaria", 2019, p. 52):**
 
 **Dilemas**
 

@@ -178,7 +178,7 @@ Creá un collage de una dieta sana y respetuosa con el medio ambiente usando rev
 ## Cierre
 - ¿Qué alimentos elegiste para tu collage?
 - ¿Cómo representan una dieta sostenible?
-- ¿Qué compromiso adquieres para seguir una dieta verde?
+- ¿Qué compromiso asumís para seguir una dieta verde?
 
 ---
 ## Texto original completo de la actividad

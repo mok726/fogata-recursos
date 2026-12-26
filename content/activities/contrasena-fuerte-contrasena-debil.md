@@ -33,7 +33,7 @@ age_group:
 materials:
   - "Papelitos o notas adhesivas, cinco por persona"
   - "Lápices"
-  - "Dos carteles: «FUERTE» y «DÉBIL»"
+  - "Dos carteles: \"FUERTE\" y \"DÉBIL\""
 tools: []
 responsible:
   - Scouter
@@ -69,9 +69,9 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Strong password, weak password» (The Scout Association)"
+  - title: "Idea de base: \"Strong password, weak password\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/strong-password-weak-password/"
-  - title: "Actividad parecida: «Contraseña perfecta» y «Crea la más fuerte», en «Surf Smart 2.0» (AMGS / WAGGGS, 2025), p. 84-85. Sólo se menciona: no se reproduce."
+  - title: "Actividad parecida: \"Contraseña perfecta\" y \"Crea la más fuerte\", en \"Surf Smart 2.0\" (AMGS / WAGGGS, 2025), p. 84-85. Sólo se menciona: no se reproduce."
     url: ""
 
 # ========== LICENCIA ==========
@@ -139,7 +139,7 @@ rama_rovers: []
 # Contraseña Fuerte, Contraseña Débil
 
 ## Resumen
-El dirigente lee contraseñas y cada uno corre al cartel «FUERTE» o «DÉBIL». Después, cada uno inventa contraseñas fuertes que pueda recordar usando tres palabras al azar, y el grupo las pone a prueba.
+El dirigente lee contraseñas y cada uno corre al cartel "FUERTE" o "DÉBIL". Después, cada uno inventa contraseñas fuertes que pueda recordar usando tres palabras al azar, y el grupo las pone a prueba.
 
 ## Objetivos
 - Saber qué hace fuerte a una contraseña y qué la hace débil.
@@ -147,14 +147,14 @@ El dirigente lee contraseñas y cada uno corre al cartel «FUERTE» o «DÉBIL»
 - Entender por qué no hay que compartir las contraseñas.
 
 ## Preparación
-1. Pegá los carteles «FUERTE» y «DÉBIL» en dos puntas del salón.
+1. Pegá los carteles "FUERTE" y "DÉBIL" en dos puntas del salón.
 2. Prepará una lista de contraseñas de ejemplo (inventadas, nunca reales): `123456`, `river2015`, `contraseña`, `Martina`, `Perro-Mate-Volcán7`, `qwerty`, `TortaFritaLluvia!92`, `fecha de cumpleaños`, `NubeZapatillaCarpincho`.
 
 ## Desarrollo
 1. **¿Dónde usamos contraseñas?** Charlen: el celular, juegos, correo, aplicaciones. Recordá que las redes sociales tienen edad mínima y que, antes de abrir una cuenta, siempre conviene hablarlo con un adulto de confianza.
 2. **¿Qué pasa si alguien adivina mi contraseña?** Podría hacerse pasar por mí, publicar cosas feas o ver datos míos, de mi familia o de mis amigos.
 3. **¿Fuerte o débil?** Leé las contraseñas de ejemplo de a una; todos corren al cartel que les parece. Después preguntá por qué:
-   - **Débiles:** cortas, números seguidos, nombres, fechas de cumpleaños, el club, la mascota, la palabra «contraseña».
+   - **Débiles:** cortas, números seguidos, nombres, fechas de cumpleaños, el club, la mascota, la palabra "contraseña".
    - **Fuertes:** largas, con palabras que no tienen relación entre sí, mayúsculas, números y algún símbolo.
 4. **Las tres palabras.** Cada uno inventa en sus papelitos contraseñas hechas con tres palabras al azar, por ejemplo `Pingüino-Bicicleta-Azul`, y les agrega un número o un símbolo. Así son largas, difíciles de adivinar y fáciles de recordar.
 5. **A prueba.** En parejas, cada uno lee una de sus contraseñas de práctica y el otro dice si la podría adivinar sabiendo cosas de él.

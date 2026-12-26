@@ -56,13 +56,13 @@ tags:
 - "reflexion"
 link:
 - url: "https://www.educ.ar/recursos/157307/toma-la-voz"
-  caption: "«Tomá la voz» en educ.ar (ficha del recurso y licencia)"
+  caption: "\"Tomá la voz\" en educ.ar (ficha del recurso y licencia)"
   icon: "link"
 - url: "https://www.educ.ar/recursos/adjuntos/descarga/48385/toma-la-voz?disposition=inline"
-  caption: "«Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo» (PDF, 2021)"
+  caption: "\"Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo\" (PDF, 2021)"
   icon: "pdf"
 - url: "http://bit.ly/consumosproblema"
-  caption: "«¿Qué es lo problemático de los consumos problemáticos?», Seguimos Educando (video sugerido por la fuente para seguir el tema)"
+  caption: "\"¿Qué es lo problemático de los consumos problemáticos?\", Seguimos Educando (video sugerido por la fuente para seguir el tema)"
   icon: "youtube"
 files: []
 references:
@@ -75,7 +75,7 @@ license:
   name: "Creative Commons BY-NC-SA (Ministerio de Educación de la Nación, educ.ar)"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad tomada de «Tomá la voz» (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
+  note: "Actividad tomada de \"Tomá la voz\" (Ministerio de Educación de la Nación y SEDRONAR, 2021), que educ.ar publica con licencia Creative Commons Atribución – No Comercial – Compartir Igual (la ficha del recurso no indica la versión). La adaptación a grupos scouts y educación no formal es de Fogata de Recursos. Los videos, cuentos y materiales de terceros que menciona la actividad pertenecen a sus autores: no se reproducen, solo se enlazan."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Ministerio de Educación de la Nación"
@@ -137,7 +137,7 @@ rama_rovers:
 
 ## Objetivos
 - Pensar los consumos como parte de la cultura en la que vivimos, no solo como decisiones individuales.
-- Reconocer la influencia de la publicidad en la creación de «nuevas necesidades».
+- Reconocer la influencia de la publicidad en la creación de "nuevas necesidades".
 - Revisar los mensajes de lo inmediato, el descarte, el reemplazo constante y el entretenimiento sin pausa.
 
 ## Preparación
@@ -151,8 +151,8 @@ rama_rovers:
    - ¿Por qué piensan que les hace bien?
    - ¿Se gasta con el tiempo? ¿Cuándo y por qué cambió su relación con ese objeto?
 3. En ronda, cada uno cuenta su línea de tiempo (quien no quiera, puede pasar).
-4. A partir de lo que cuentan, conversá sobre los mensajes de la inmediatez, el descarte y el reemplazo constante, y la diversión como estímulo continuo. Señalá la influencia de la publicidad en crear «nuevas necesidades».
-5. Orientá la reflexión hacia una idea: lejos de ser consumidores «libres», nuestras elecciones son el resultado de una construcción social, cultural y económica.
+4. A partir de lo que cuentan, conversá sobre los mensajes de la inmediatez, el descarte y el reemplazo constante, y la diversión como estímulo continuo. Señalá la influencia de la publicidad en crear "nuevas necesidades".
+5. Orientá la reflexión hacia una idea: lejos de ser consumidores "libres", nuestras elecciones son el resultado de una construcción social, cultural y económica.
 
 ## Cierre
 - ¿Alguien descubrió algo de su relación con el objeto que no había pensado antes?
@@ -162,11 +162,11 @@ rama_rovers:
 ## Notas para el educador
 - Escuchá sin juzgar: el objetivo no es sentir culpa por lo que se tiene, sino mirar con más libertad cómo elegimos.
 - Si la conversación lleva a hablar de sustancias, de las redes o de malestares, sostené el espacio y buscá después un momento a solas con quien lo necesite.
-- Para seguir el tema, la fuente propone ver y debatir un fragmento del capítulo «¿Qué es lo problemático de los consumos problemáticos?» de Seguimos Educando (enlace en los recursos de la ficha).
+- Para seguir el tema, la fuente propone ver y debatir un fragmento del capítulo "¿Qué es lo problemático de los consumos problemáticos?" de Seguimos Educando (enlace en los recursos de la ficha).
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, «Tomá la voz», 2021, Capítulo 3. Propuestas de enseñanza):**
+**Versión original en español (Ministerio de Educación de la Nación y SEDRONAR, "Tomá la voz", 2021, Capítulo 3. Propuestas de enseñanza):**
 
 **Eje 1. El sistema está enchufado: sociedad y lógica de consumo (Nivel Secundario). Actividad 1. Línea de tiempo, nuestra relación con un objeto**
 
@@ -176,7 +176,7 @@ La propuesta es hacer una línea de tiempo y registrar cómo fue el inicio de la
 
 ¿De dónde surgió la idea de tener ese objeto? ¿Fue una necesidad? ¿Un deseo? ¿Lo vieron publicado en algún lugar? ¿Lo usa o consume alguien que admirás? ¿Tus amigas y amigos? ¿Por qué pensás que te hace bien? ¿Se gasta con el tiempo? ¿Cuándo y por qué fueron cambiando la relación con ese objeto o sustancia?
 
-Tomando como punto de partida la producción de cada estudiante, la idea es armar una puesta en común donde compartan lo elaborado. En el intercambio y a partir de los comentarios, explicamos la importancia de revisar los mensajes permanentes de la inmediatez, del descarte y el reemplazo constante, de la diversión y el entretenimiento como estímulo continuo. Señalamos también la influencia de la publicidad en la construcción de «nuevas necesidades» y su incidencia a la hora de elegir nuestros consumos. Orientamos las preguntas y la reflexión a visualizar que, lejos de ser consumidores «libres», nuestras elecciones son el resultado de una compleja construcción social, cultural y económica.
+Tomando como punto de partida la producción de cada estudiante, la idea es armar una puesta en común donde compartan lo elaborado. En el intercambio y a partir de los comentarios, explicamos la importancia de revisar los mensajes permanentes de la inmediatez, del descarte y el reemplazo constante, de la diversión y el entretenimiento como estímulo continuo. Señalamos también la influencia de la publicidad en la construcción de "nuevas necesidades" y su incidencia a la hora de elegir nuestros consumos. Orientamos las preguntas y la reflexión a visualizar que, lejos de ser consumidores "libres", nuestras elecciones son el resultado de una compleja construcción social, cultural y económica.
 
 ---
 **Cita:** Ministerio de Educación de la Nación y SEDRONAR (2021). *Tomá la voz: ejes y propuestas para el abordaje de los consumos problemáticos en el ámbito educativo.* Buenos Aires: Ministerio de Educación de la Nación. CC BY-NC-SA. https://www.educ.ar/recursos/157307/toma-la-voz

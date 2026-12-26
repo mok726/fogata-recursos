@@ -8,7 +8,7 @@ summary: "Pensar qué puede y qué no puede darnos un chatbot, diseñando uno pr
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Chatbot de un compañero de IA (con «¿Puede la IA ser su amiga?»)» (p. 81-83)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Chatbot de un compañero de IA (con '¿Puede la IA ser su amiga?')\" (p. 81-83)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -63,7 +63,7 @@ link:
     icon: "link"
 files: []
 references:
-  - title: "Chatbot de un compañero de IA (con «¿Puede la IA ser su amiga?»)"
+  - title: "Chatbot de un compañero de IA (con \"¿Puede la IA ser su amiga?\")"
     author: "Asociación Mundial de las Guías Scouts"
     year: 2025
     series: "Surf Smart 2.0 – Generación Digital (4.ª edición, 2025)"
@@ -152,11 +152,11 @@ Hoy se puede chatear con una IA como si fuera una persona. Hay chatbots que ayud
 - ¿En qué casos le preguntarían algo a un chatbot? ¿En cuáles hablarían con una persona?
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Chatbot de un compañero de IA (con «¿Puede la IA ser su amiga?»)», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Chatbot de un compañero de IA (con '¿Puede la IA ser su amiga?')", traducida al rioplatense y adaptada.
 - Usalo como trampolín para hablar de empatía digital, seguridad y conciencia sobre la IA. La meta es imaginar una IA que responda a necesidades reales sin perder la ética ni la seguridad.
 - Dejá claro que, ante un problema serio (tristeza que no se va, acoso, ganas de lastimarse), la ayuda la dan personas: la familia, un dirigente, un docente o un profesional.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Chatbot de un compañero de IA (con «¿Puede la IA ser su amiga?»)».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Chatbot de un compañero de IA (con '¿Puede la IA ser su amiga?')".

@@ -177,7 +177,7 @@ Investigá una especie de ave forestal que migra a través de continentes. Compa
 ## Cierre
 - ¿Qué aprendiste sobre las aves migratorias?
 - ¿Cómo se adaptan a diferentes ecosistemas?
-- ¿Qué compromiso adquieres para proteger las rutas migratorias?
+- ¿Qué compromiso asumís para proteger las rutas migratorias?
 
 ---
 ## Texto original completo de la actividad

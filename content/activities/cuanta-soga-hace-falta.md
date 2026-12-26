@@ -66,7 +66,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Finding the length of rope needed for a square lashing» (2012)"
+  - title: "Ropes and Poles, \"Finding the length of rope needed for a square lashing\" (2012)"
     url: "https://ropesandpoles.blogspot.com/2012/08/finding-length-of-rope-needed-for.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -82,7 +82,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Finding the length of rope needed for a square lashing» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Finding the length of rope needed for a square lashing\" (CC BY-NC-SA 2.5)"
     year: 2012
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -150,7 +150,7 @@ Cuando se prepara una construcción grande hay que saber cuánta soga llevar. Si
 3. Desaten y midan cuánta soga usaron.
 4. Repitan con palos más gruesos y más finos, y con otra soga.
 5. Anoten todo en una tabla: grosor de los palos, grosor de la soga y soga usada.
-6. ¿Encuentran una regla? Por ejemplo: «para palos de tal grosor, tantos metros».
+6. ¿Encuentran una regla? Por ejemplo: "para palos de tal grosor, tantos metros".
 7. Usen la tabla para calcular cuánta soga necesita la próxima construcción de la patrulla.
 
 ## Cierre
@@ -162,4 +162,4 @@ Cuando se prepara una construcción grande hay que saber cuánta soga llevar. Si
 - Cuidar las sogas es parte del pionerismo: no se cortan si se puede evitar.
 
 ---
-**Fuente:** adaptada de la entrada «Finding the length of rope needed for a square lashing» del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/08/finding-length-of-rope-needed-for.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada "Finding the length of rope needed for a square lashing" del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/2012/08/finding-length-of-rope-needed-for.html) (pionerismo scout, Sudáfrica), publicada bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

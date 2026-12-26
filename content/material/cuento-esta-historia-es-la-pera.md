@@ -1,11 +1,11 @@
 ---
 title: "Esta Historia Es la Pera"
-summary: "Cuento de Manos Unidas que acompaña la actividad «Esta Historia Es la Pera»."
+summary: "Cuento de Manos Unidas que acompaña la actividad \"Esta Historia Es la Pera\"."
 category: cuento
 origin: "Manos Unidas, recursos educativos"
 age: "6-12 años"
 reading_time: "13 minutos"
-educator_note: "<p>Texto original de Manos Unidas, sin cambios, en castellano de España. Al leerlo en voz alta podés pasarlo al uso argentino: «vosotros/os» por «ustedes/les», «cole» por «escuela», «coger» por «agarrar», etc.</p><p>El PDF original trae las ilustraciones del cuento: conviene mostrarlas mientras leés. <a href=\"https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20P.pdf\">Ver el PDF de Manos Unidas</a>.</p>"
+educator_note: "<p>Texto original de Manos Unidas, sin cambios, en castellano de España. Al leerlo en voz alta podés pasarlo al uso argentino: \"vosotros/os\" por \"ustedes/les\", \"cole\" por \"escuela\", \"coger\" por \"agarrar\", etc.</p><p>El PDF original trae las ilustraciones del cuento: conviene mostrarlas mientras leés. <a href=\"https://www.manosunidas.org/sites/default/files/2026-08/Actividades%20hambre%20castellano%20P.pdf\">Ver el PDF de Manos Unidas</a>.</p>"
 source:
   author: "Manos Unidas"
   title: "Esta Historia Es la Pera"
@@ -75,4 +75,4 @@ Todas nos sentimos contentas. Habíamos estado a punto de acabar en la basura, �
 Y para esta historia terminar, una canción vamos a cantar,  
 porque si la has comprendido, debes ayudar a difundir lo aprendido:
 
-*[El cuento termina con un rap, «Ponle música a este rap», que está en el PDF de Manos Unidas.]*
+*[El cuento termina con un rap, "Ponle música a este rap", que está en el PDF de Manos Unidas.]*

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -136,7 +136,7 @@ rama_rovers:
 A partir de juguetes viejos o rotos, los castores piensan que se puede seguir jugando y divirtiéndose con ellos. Después llevan esa idea a las personas: valorar a cada uno como es.
 
 ## Objetivos
-- Valorar a las personas y las cosas aunque no sean «perfectas».
+- Valorar a las personas y las cosas aunque no sean "perfectas".
 - No consumir de más.
 - Aceptar a los demás como son.
 
@@ -149,7 +149,7 @@ Durante unas semanas, pedí a los castores que traigan juguetes viejos con los q
 3. Conversen: ¿se puede seguir jugando con un juguete aunque le falte algo? ¿Nos divertimos igual?
 4. Lleven la charla a las personas: nadie es menos por ser distinto o porque algo le cueste más.
 
-> **Nota para el educador:** cuidá la comparación. Las personas no son juguetes «rotos». La idea es que lo distinto no es motivo para dejar de lado a nadie. Los juguetes que estén en buen estado se pueden donar.
+> **Nota para el educador:** cuidá la comparación. Las personas no son juguetes "rotos". La idea es que lo distinto no es motivo para dejar de lado a nadie. Los juguetes que estén en buen estado se pueden donar.
 
 ## Cierre
 ¿Trajeron juguetes? ¿Pudieron contar lo que sentían? ¿Qué aprendimos?

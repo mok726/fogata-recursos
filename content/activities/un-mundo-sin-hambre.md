@@ -178,7 +178,7 @@ Organizá una obra de teatro o musical corto imaginando un mundo sin hambre.
 ## Cierre
 - ¿Cómo imaginaste el mundo sin hambre?
 - ¿Cómo podemos contribuir a hacerlo realidad?
-- ¿Qué compromiso adquieres para actuar contra el hambre?
+- ¿Qué compromiso asumís para actuar contra el hambre?
 
 ---
 ## Texto original completo de la actividad

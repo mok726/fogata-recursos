@@ -3,12 +3,12 @@ title: "No al Acoso Sexual, Tampoco en Línea"
 duration: "40 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/no-al-acoso-sexual-en-linea/"
-description: "Con frases que se leen en voz alta, el grupo se ubica entre «siempre», «a veces» y «nunca» es acoso sexual, y descubre que todas lo son. Después califica de 0 a 3 la gravedad de situaciones de acoso sexual en línea, construye una definición y aprende qué hacer y a quién recurrir."
+description: "Con frases que se leen en voz alta, el grupo se ubica entre \"siempre\", \"a veces\" y \"nunca\" es acoso sexual, y descubre que todas lo son. Después califica de 0 a 3 la gravedad de situaciones de acoso sexual en línea, construye una definición y aprende qué hacer y a quién recurrir."
 summary: "Reconocer el acoso sexual, también en internet, y saber cómo protegerse y pedir ayuda."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Declárate en contra del acoso sexual» (p. 99-101)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Declárate en contra del acoso sexual\" (p. 99-101)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -26,7 +26,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Las frases de la ficha impresas"
-  - "Tres carteles: «Siempre», «A veces» y «Nunca»"
+  - "Tres carteles: \"Siempre\", \"A veces\" y \"Nunca\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -127,7 +127,7 @@ rama_rovers:
 # No al Acoso Sexual, Tampoco en Línea
 
 ## Resumen
-El acoso sexual es una forma de violencia que sufren sobre todo las chicas y las mujeres jóvenes, y también pasa en internet. Mucha gente no lo reconoce o cree que es «parte normal de la vida», pero lastima y no es normal. Esta actividad ayuda a ponerle nombre, a ver cómo aparece en línea y a saber qué hacer.
+El acoso sexual es una forma de violencia que sufren sobre todo las chicas y las mujeres jóvenes, y también pasa en internet. Mucha gente no lo reconoce o cree que es "parte normal de la vida", pero lastima y no es normal. Esta actividad ayuda a ponerle nombre, a ver cómo aparece en línea y a saber qué hacer.
 
 ## Objetivos
 - Definir qué es el acoso sexual y cómo se da en internet.
@@ -139,13 +139,13 @@ El acoso sexual es una forma de violencia que sufren sobre todo las chicas y las
 - Avisá que puede haber momentos incómodos y que cualquiera puede tomarse un descanso.
 
 ## Desarrollo
-1. **¿Es acoso? (15 min).** Explicá que la reunión es sobre acoso sexual, una forma de violencia contra chicas y mujeres jóvenes. Todos de pie: un lado del lugar es «Siempre», el otro «Nunca» y el medio «A veces». Leé en voz alta las frases de abajo; cada uno se ubica según si le parece acoso sexual. Preguntá por qué eligieron ese lugar y animá a cambiar si alguien los convence. Es probable que muchos se queden en el medio, pensando que a veces está bien y a veces no. Explicá que **todas** las frases son acoso sexual. Entre todos, armen una definición.
+1. **¿Es acoso? (15 min).** Explicá que la reunión es sobre acoso sexual, una forma de violencia contra chicas y mujeres jóvenes. Todos de pie: un lado del lugar es "Siempre", el otro "Nunca" y el medio "A veces". Leé en voz alta las frases de abajo; cada uno se ubica según si le parece acoso sexual. Preguntá por qué eligieron ese lugar y animá a cambiar si alguien los convence. Es probable que muchos se queden en el medio, pensando que a veces está bien y a veces no. Explicá que **todas** las frases son acoso sexual. Entre todos, armen una definición.
 
    *El acoso sexual es un comportamiento sexual no deseado que se mete en tu vida: algo que no te gusta o no querés.* Por ejemplo: vas sentada en el colectivo y el hombre de al lado empieza a tocarte; pasás frente a un grupo de varones que te dicen comentarios sexuales; estás en una fila y el que está al lado te toca la cola.
 
    **Frases: ¿es acoso sexual?**
    - Hacer comentarios sexuales fuera de lugar.
-   - Hacer circular fotos «sexys» de alguien por internet o por el celular.
+   - Hacer circular fotos "sexys" de alguien por internet o por el celular.
    - Tirar del bretel del corpiño de alguien.
    - Tocarle la cola a un chico.
    - Manosear o tocar el cuerpo de una chica sin su permiso.
@@ -156,11 +156,11 @@ El acoso sexual es una forma de violencia que sufren sobre todo las chicas y las
    - Gritarle algo sobre su cuerpo a una chica que pasa, de forma que la incomode.
 2. **Acoso en línea (15 min).** ¿Creen que el acoso sexual puede pasar en internet? ¿Qué comportamientos y en qué plataformas? ¿Les parece que afecta más a chicos o a chicas? Distribuí por el lugar las frases de acoso en línea. Recorren y le ponen a cada una un puntaje de 0 a 3 según qué tan grave les parece. Charlen. Explicá que todas son acoso sexual en línea y que **siempre es grave**: puede hacer sentir amenazado, explotado, presionado, humillado, angustiado, sexualizado o discriminado, igual que en persona. Le puede pasar a cualquiera, pero afecta más a chicas y mujeres. Armen una definición.
 
-   *El acoso sexual en línea es cualquier conducta sexual no deseada a través de una plataforma digital.* Es una forma de violencia sexual con contenido digital (fotos, videos, publicaciones, mensajes, páginas) en plataformas privadas o públicas. Por ejemplo, cuando alguien: hace comentarios o «chistes» sexuales (por ejemplo, en tus fotos); te manda contenido sexual sin tu permiso; comparte fotos o videos sexuales tuyos sacados sin permiso; te presiona para que mandes fotos sexuales o hagas algo sexual, o te amenaza sexualmente; te acosa por tu género o tu orientación sexual; publica chismes, rumores o mentiras sobre tu vida sexual, nombrándote directa o indirectamente.
+   *El acoso sexual en línea es cualquier conducta sexual no deseada a través de una plataforma digital.* Es una forma de violencia sexual con contenido digital (fotos, videos, publicaciones, mensajes, páginas) en plataformas privadas o públicas. Por ejemplo, cuando alguien: hace comentarios o "chistes" sexuales (por ejemplo, en tus fotos); te manda contenido sexual sin tu permiso; comparte fotos o videos sexuales tuyos sacados sin permiso; te presiona para que mandes fotos sexuales o hagas algo sexual, o te amenaza sexualmente; te acosa por tu género o tu orientación sexual; publica chismes, rumores o mentiras sobre tu vida sexual, nombrándote directa o indirectamente.
 
    **Frases de acoso en línea (de 0 a 3, ¿qué tan grave es?)**
-   - Grabar videos «sexys» de alguien con su permiso y subirlos a internet.
-   - Pedirle plata a una chica a cambio de no publicar fotos «sexys» de ella.
+   - Grabar videos "sexys" de alguien con su permiso y subirlos a internet.
+   - Pedirle plata a una chica a cambio de no publicar fotos "sexys" de ella.
    - Difundir rumores en internet sobre la vida sexual de un chico.
    - Comentar la foto en malla de alguien de una forma que lo incomode.
    - Compartir el perfil de un chico e invitar a otros a acosarlo sexualmente.
@@ -186,12 +186,12 @@ El acoso sexual es una forma de violencia que sufren sobre todo las chicas y las
 - Tema sensible: cuidá el clima, no pidas que nadie cuente experiencias propias y dejá que cualquiera se tome un descanso. Si alguien cuenta algo que le pasó, escuchalo en privado, no prometas guardar el secreto y seguí el protocolo de protección de tu organización.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Declárate en contra del acoso sexual», traducida al rioplatense y adaptada.
-- En un grupo mixto, cuidá que los varones no queden como «los acusados» ni las chicas como «las víctimas»: la idea es que todos reconozcan el acoso y sepan actuar. Las frases sobre chicos también son acoso.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Declárate en contra del acoso sexual", traducida al rioplatense y adaptada.
+- En un grupo mixto, cuidá que los varones no queden como "los acusados" ni las chicas como "las víctimas": la idea es que todos reconozcan el acoso y sepan actuar. Las frases sobre chicos también son acoso.
 - En Argentina, por ejemplo, el acoso callejero está contemplado en la Ley 26.485 y la violencia digital en la Ley 27.736 (Ley Olimpia); la línea 144 atiende violencia de género y la 137 violencia familiar y sexual.
-- La AMGS adaptó esta actividad de su programa «Voces contra la Violencia» (manual para la franja intermedia). Los consejos sobre qué hacer están adaptados de un artículo de Harvard Business Review (2020).
+- La AMGS adaptó esta actividad de su programa "Voces contra la Violencia" (manual para la franja intermedia). Los consejos sobre qué hacer están adaptados de un artículo de Harvard Business Review (2020).
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Declárate en contra del acoso sexual».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Declárate en contra del acoso sexual".

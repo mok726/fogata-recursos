@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manos Unidas, La petición de las estrellas"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "El cuento «La petición de las estrellas» (en Material de apoyo) y sus imágenes"
+  - "El cuento \"La petición de las estrellas\" (en Material de apoyo) y sus imágenes"
   - "Plantilla de estrella para cada protagonista"
   - "Fibras o crayones"
   - "Letra y canción del cuento"
@@ -153,7 +153,7 @@ rama_rovers:
 Se lee el cuento de unas estrellas que no se animaban a salir por vergüenza y de la lechuza Huju, que las convence: cada vez que una persona haga algo bueno por otra, sin esperar nada a cambio, una estrella se va a encender en el cielo. Después se arma un cielo estrellado con las buenas acciones de cada protagonista, se escucha la canción del cuento y se representa la historia.
 
 ## Desarrollo
-> **El texto del cuento** está en el material de apoyo: [«La Petición de las Estrellas»](../../material/cuento-la-peticion-de-las-estrellas/). El PDF de Manos Unidas trae además las ilustraciones.
+> **El texto del cuento** está en el material de apoyo: ["La Petición de las Estrellas"](../../material/cuento-la-peticion-de-las-estrellas/). El PDF de Manos Unidas trae además las ilustraciones.
 
 ### Lectura del cuento
 1. Leé el cuento a los protagonistas, acompañándolo con las imágenes de la presentación.
@@ -173,7 +173,7 @@ Se lee el cuento de unas estrellas que no se animaban a salir por vergüenza y d
 
 ### La canción de las estrellas
 1. Sentados en ronda, con su estrella, avisales que van a escuchar la canción del cuento y que tienen que prestar mucha atención a la letra.
-2. Después de escucharla, repasen la letra y detenganse en la estrofa final: «No te importe hacer esfuerzo si hay una razón / gracias a los buenos gestos… ¡el cielo brilló!». Comenten qué quiere decir.
+2. Después de escucharla, repasen la letra y detenganse en la estrofa final: "No te importe hacer esfuerzo si hay una razón / gracias a los buenos gestos… ¡el cielo brilló!". Comenten qué quiere decir.
 
 ### Teatro: la petición de las estrellas
 1. Coloreen entre todos las plantillas del Sol, la Luna, la lechuza Huju y las estrellas.
@@ -306,6 +306,6 @@ Desarrollo Colorear las plantillas de los personajes del cuento.
 Repartir los papeles entre las niñas y niños de la clase: Sol, Luna y lechuza Huju, el resto serán las Estrellas. Explicar que deben representar su personaje cuando aparezca en el cuento.
 
 ---
-**Fuente:** *La petición de las estrellas*, de Manos Unidas (2026), sección «Cuentos para Castores» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *La petición de las estrellas*, de Manos Unidas (2026), sección "Cuentos para Castores" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

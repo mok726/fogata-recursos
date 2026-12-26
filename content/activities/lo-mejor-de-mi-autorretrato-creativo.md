@@ -8,7 +8,7 @@ summary: "Descubrir las propias cualidades y hacer un autorretrato creativo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Autoportrait créatif» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Autoportrait créatif\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/925-autoportrait_creatif"
-    caption: "Ficha original: «Autoportrait créatif» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Autoportrait créatif\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -71,7 +71,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -123,7 +123,7 @@ rama_rovers:
 # Lo Mejor de Mí: Autorretrato Creativo
 
 ## Resumen
-La «jornada de las palabras lindas». Cada caminante lleva una hoja en la espalda donde los demás le escriben cualidades; después hace un autorretrato creativo con lo que descubrió de sí mismo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Pionniers (Caminantes).
+La "jornada de las palabras lindas". Cada caminante lleva una hoja en la espalda donde los demás le escriben cualidades; después hace un autorretrato creativo con lo que descubrió de sí mismo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Pionniers (Caminantes).
 
 ## Objetivos
 - Tomar conciencia de las propias características.
@@ -131,19 +131,19 @@ La «jornada de las palabras lindas». Cada caminante lleva una hoja en la espal
 
 ## Desarrollo
 
-1. **Lo que ya sabemos (5 min).** Hoy es el día de las palabras lindas. «¿Qué cualidades conocen?» Hagan la lista entre todos.
+1. **Lo que ya sabemos (5 min).** Hoy es el día de las palabras lindas. "¿Qué cualidades conocen?" Hagan la lista entre todos.
 2. **Carrera de postas (15 min).** Dividan al grupo en dos o tres equipos y pongan una hoja grande al final de cada recorrido. Al silbato, griten una letra: el que sale corre y escribe en la hoja de su equipo la mayor cantidad de cualidades que empiecen con esa letra.
 
-   **Variante:** avisen antes que, si una palabra se repite en las hojas de varios equipos, vale menos puntos. Así buscan palabras menos obvias que «bueno», «lindo» o «copado».
+   **Variante:** avisen antes que, si una palabra se repite en las hojas de varios equipos, vale menos puntos. Así buscan palabras menos obvias que "bueno", "lindo" o "copado".
 3. **¡Un montón de palabras lindas! (20 min).** Cada uno se prende una hoja blanca en la espalda. Circulan libremente y en la espalda de quien se cruzan escriben una cualidad que lo describa bien, una sola por persona. Dos consignas: empezar por los que menos conocen o con quienes pasan menos tiempo, y recordar que se pueden reconocer cualidades en alguien aunque no sea un amigo. Puede que no se llenen todas las hojas, pero cuiden que cada uno tenga al menos 5 cualidades.
 4. **Leer y explicar (5 min).** Cada uno lee sus mensajes. Quien quiera cuenta cuáles le gustaron más y por qué, y cualquiera puede pedir que le expliquen un mensaje que no entiende bien.
 
-5. **Autorretrato creativo (50 min).** Después de pensar en las cualidades de los demás, cada uno piensa en las suyas. Arma un afiche «autorretrato» a partir de su nombre escrito en vertical, con palabras e imágenes recortadas de revistas: lo que le gusta, sus fortalezas, sus cualidades, lo que sabe hacer y también quién le gustaría llegar a ser. Repartan hojas blancas y dejen a mano lápices, marcadores, plasticola, tijeras y revistas. Pongan música suave.
-   - **Consigna 1 (20 min):** «Escriban en vertical las letras de su nombre (o de su tótem, si tienen). A cada letra hagan corresponder una palabra (adjetivo, sustantivo o verbo) que diga cómo se ven ustedes y también cómo los ven los demás. Pueden usar cualidades de la hoja de la espalda. Cada palabra puede ser una aptitud, una fortaleza, una cualidad, un punto fuerte.»
-   - **Consigna 2 (20 min):** «Alrededor del nombre, sumen palabras, dibujos e imágenes que completen su perfil: lo que les gusta, lo que odian, otras cualidades y fortalezas, y la persona que les gustaría llegar a ser. Hojeen las revistas y recorten letras, palabras o imágenes que les digan algo, o simplemente dibujen o escriban.»
-   - **Consigna 3 (5 a 10 min):** «Si quieren, preséntense al resto del grupo con su afiche.»
+5. **Autorretrato creativo (50 min).** Después de pensar en las cualidades de los demás, cada uno piensa en las suyas. Arma un afiche "autorretrato" a partir de su nombre escrito en vertical, con palabras e imágenes recortadas de revistas: lo que le gusta, sus fortalezas, sus cualidades, lo que sabe hacer y también quién le gustaría llegar a ser. Repartan hojas blancas y dejen a mano lápices, marcadores, plasticola, tijeras y revistas. Pongan música suave.
+   - **Consigna 1 (20 min):** "Escriban en vertical las letras de su nombre (o de su tótem, si tienen). A cada letra hagan corresponder una palabra (adjetivo, sustantivo o verbo) que diga cómo se ven ustedes y también cómo los ven los demás. Pueden usar cualidades de la hoja de la espalda. Cada palabra puede ser una aptitud, una fortaleza, una cualidad, un punto fuerte."
+   - **Consigna 2 (20 min):** "Alrededor del nombre, sumen palabras, dibujos e imágenes que completen su perfil: lo que les gusta, lo que odian, otras cualidades y fortalezas, y la persona que les gustaría llegar a ser. Hojeen las revistas y recorten letras, palabras o imágenes que les digan algo, o simplemente dibujen o escriban."
+   - **Consigna 3 (5 a 10 min):** "Si quieren, preséntense al resto del grupo con su afiche."
 
-   **Consejo:** si alguien se traba y no tiene ideas, denle el «retrato chino» (anexo 9.1 del original): el juego de «si fuera un animal sería…, si fuera un color sería…». Puede armar el afiche inspirándose en sus respuestas.
+   **Consejo:** si alguien se traba y no tiene ideas, denle el "retrato chino" (anexo 9.1 del original): el juego de "si fuera un animal sería…, si fuera un color sería…". Puede armar el afiche inspirándose en sus respuestas.
 
 ## Cierre
 Para terminar, cada uno presenta su autorretrato. Si el clima da, pregunten: ¿alguna cualidad que les escribieron los sorprendió? ¿Cuál se quieren llevar?
@@ -155,9 +155,9 @@ Para terminar, cada uno presenta su autorretrato. Si el clima da, pregunten: ¿a
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Autoportrait créatif»
+### Pionniers: "Autoportrait créatif"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/925-autoportrait_creatif>
 
@@ -167,7 +167,7 @@ Prendre conscience de ses caractéristiques, du regard positif du groupe sur soi
 
 Explique à tes participants que c’est la journée des mots gentils, qu’ils vont tous s’attribuer des qualités !
 
-« Quelles qualités connaissez-vous ? »
+"Quelles qualités connaissez-vous ?"
 
 Listez avec les participants toutes les qualités qu’ils connaissent.
 
@@ -181,7 +181,7 @@ Au coup de sifflet, crie la lettre de ton choix, le participant devra courir et 
 
 Variante :
 
-Avant de commencer, précise aux participants que s’il y a plusieurs fois le même mot sur les différentes feuilles, les équipes gagnent moins de points. Il faut donc que les participants trouvent des mots un peu plus complexes que « gentil, beau, chouette… ».
+Avant de commencer, précise aux participants que s’il y a plusieurs fois le même mot sur les différentes feuilles, les équipes gagnent moins de points. Il faut donc que les participants trouvent des mots un peu plus complexes que "gentil, beau, chouette…".
 
 Étape 3 : Plein de mots gentils ! (20 min)
 
@@ -204,17 +204,17 @@ Prends un temps pour que chacun puisse lire les messages qui lui sont destinés.
 
 Étape 5 : Autoportrait créatif (50 min)
 
-Après avoir réfléchi sur les qualités des autres, les participants vont réfléchir à leurs qualités et leur profil à eux. Chaque participant va réaliser une affiche « autoportrait » à partir de son prénom écrit verticalement et de mots et d’images découpés dans des magazines. De cette manière, il présente ce qu’il aime, ses forces, ses qualités, ses compétences mais aussi ce qu’il aimerait devenir. Cette activité combine l’écriture, le dessin et le collage de façon originale.
+Après avoir réfléchi sur les qualités des autres, les participants vont réfléchir à leurs qualités et leur profil à eux. Chaque participant va réaliser une affiche "autoportrait" à partir de son prénom écrit verticalement et de mots et d’images découpés dans des magazines. De cette manière, il présente ce qu’il aime, ses forces, ses qualités, ses compétences mais aussi ce qu’il aimerait devenir. Cette activité combine l’écriture, le dessin et le collage de façon originale.
 
 Distribue une feuille blanche à chaque participant et mets à leur disposition des crayons de couleur, des marqueurs, de la colle, des ciseaux et des magazines pour réaliser leur autoportrait tout en couleur. Pour cette activité, installe un climat calme en mettant de la musique douce (ex : Comptine d’un autre été - Amélie Poulain).
 
 Voici les consignes à donner aux participants au fur et à mesure de l’activité :
 
-- Consigne 1 (20 min) : « Tout d’abord, écrivez sur la feuille blanche les lettres de votre prénom ou votre totem de manière verticale. A chaque lettre, faites correspondre un mot, un adjectif, un nom ou un verbe qui correspond à la manière dont vous vous percevez mais également à ce que les autres perçoivent de vous. Vous pouvez ainsi reprendre des qualités présentent sur votre feuille de l’activité précédente (cfr. étape 3). Tous ces mots peuvent représenter une aptitude, une force, une qualité, un atout ».
-- Consigne 2 (20 min) : « Ensuite, ajoutez autour de votre prénom des mots, des dessins, des images qui complètent votre profil. Vous représentez des choses que vous aimez, que vous détestez, d’autres qualités, forces mais également la personne que vous aimeriez devenir. Pour cela, feuilletez les magazines et découpez des lettres, des mots, des images qui vous parlent et qui permettront de créer votre profil. Vous pouvez aussi simplement dessiner ou écrire. »
-- Consigne 3 (5-10 min): « Si vous le souhaitez, présentez-vous au reste du groupe à partir de votre affiche créative. »
+- Consigne 1 (20 min) : "Tout d’abord, écrivez sur la feuille blanche les lettres de votre prénom ou votre totem de manière verticale. A chaque lettre, faites correspondre un mot, un adjectif, un nom ou un verbe qui correspond à la manière dont vous vous percevez mais également à ce que les autres perçoivent de vous. Vous pouvez ainsi reprendre des qualités présentent sur votre feuille de l’activité précédente (cfr. étape 3). Tous ces mots peuvent représenter une aptitude, une force, une qualité, un atout".
+- Consigne 2 (20 min) : "Ensuite, ajoutez autour de votre prénom des mots, des dessins, des images qui complètent votre profil. Vous représentez des choses que vous aimez, que vous détestez, d’autres qualités, forces mais également la personne que vous aimeriez devenir. Pour cela, feuilletez les magazines et découpez des lettres, des mots, des images qui vous parlent et qui permettront de créer votre profil. Vous pouvez aussi simplement dessiner ou écrire."
+- Consigne 3 (5-10 min): "Si vous le souhaitez, présentez-vous au reste du groupe à partir de votre affiche créative."
 
-Conseil : si certains participants bloquent et n’ont pas d’idées, fournis-leur l’annexe 1 « Le portrait chinois ». Ils peuvent constituer leur affiche créative en s’inspirant de leur portrait chinois.
+Conseil : si certains participants bloquent et n’ont pas d’idées, fournis-leur l’annexe 1 "Le portrait chinois". Ils peuvent constituer leur affiche créative en s’inspirant de leur portrait chinois.
 
 - Matériel
 - - Feuilles blanches

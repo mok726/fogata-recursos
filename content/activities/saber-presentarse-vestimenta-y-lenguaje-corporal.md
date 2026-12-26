@@ -11,7 +11,7 @@ summary: "Aprender a presentarse con la ropa y el lenguaje corporal adecuados pa
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): «Sesión 9 — Saber Presentarse: Vestimenta y Lenguaje Corporal Adecuado»"
+  - "Peace Corps – Medios de vida juveniles: Empleabilidad (M0102, edición en español): \"Sesión 9 — Saber Presentarse: Vestimenta y Lenguaje Corporal Adecuado\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -157,29 +157,29 @@ Los empleadores sacan conclusiones sobre nosotros en muy poco tiempo, por cómo 
 ## Desarrollo
 **Motivación: lenguaje corporal en el trabajo, mímica (30 minutos)**
 1. Antes de explicar nada, pedí que te digan cómo te sentís, solo mirándote. En silencio, actuá impaciencia y fastidio: golpeá el piso con el pie, mirá el reloj, cruzá los brazos. (Van a decir: impaciente, molesto, frustrado, esperando algo).
-2. «¿Cómo supieron? Yo no dije nada». (Golpeabas el pie, mirabas el reloj, tenías cara de frustración).
+2. "¿Cómo supieron? Yo no dije nada". (Golpeabas el pie, mirabas el reloj, tenías cara de frustración).
 3. Explicá el juego: de a dos pasan al frente, sacan una tarjeta y actúan en silencio lo que dice. El resto tiene un minuto para adivinar. Después pasa otra pareja. ¡Que sea divertido!
-4. Comenten: «¿Qué tarjetas fueron más fáciles de adivinar? ¿Por qué? ¿Cómo supieron lo que sentían o hacían sin oírlos? ¿Qué tiene que ver esto con conseguir y mantener un trabajo?».
-5. Concluí: muchas veces nos damos cuenta de lo que alguien siente o piensa por cómo usa el cuerpo; a eso le decimos lenguaje corporal (o comunicación no verbal), y nos comunicamos con él todo el tiempo. Podés usar un ejemplo gracioso del grupo: «Yo sé que cuando Fulano hace tal cosa, es porque…». Cómo nos presentamos importa, ya sea por el cuerpo, la ropa o el CV: los posibles empleadores y compañeros de trabajo sacan conclusiones a partir de cómo nos vemos y actuamos, y tenemos que asegurarnos de que esas conclusiones se acerquen lo más posible a la realidad.
+4. Comenten: "¿Qué tarjetas fueron más fáciles de adivinar? ¿Por qué? ¿Cómo supieron lo que sentían o hacían sin oírlos? ¿Qué tiene que ver esto con conseguir y mantener un trabajo?".
+5. Concluí: muchas veces nos damos cuenta de lo que alguien siente o piensa por cómo usa el cuerpo; a eso le decimos lenguaje corporal (o comunicación no verbal), y nos comunicamos con él todo el tiempo. Podés usar un ejemplo gracioso del grupo: "Yo sé que cuando Fulano hace tal cosa, es porque…". Cómo nos presentamos importa, ya sea por el cuerpo, la ropa o el CV: los posibles empleadores y compañeros de trabajo sacan conclusiones a partir de cómo nos vemos y actuamos, y tenemos que asegurarnos de que esas conclusiones se acerquen lo más posible a la realidad.
 
 **Información (55 minutos)**
 
 *A. El lenguaje corporal adecuado (30 minutos)*
-1. «Vimos lo que no hay que hacer. ¿Cómo tenemos que usar el cuerpo para presentarnos en el mundo del trabajo? ¿Cambia si sos chico o chica? ¿En qué?». Hagan una lista en un afiche. Algunos aspectos cambian mucho entre culturas: si se mira a los ojos o no, cómo se saluda, si se da la mano (cuándo y cómo), cuándo pararse o sentarse.
+1. "Vimos lo que no hay que hacer. ¿Cómo tenemos que usar el cuerpo para presentarnos en el mundo del trabajo? ¿Cambia si sos chico o chica? ¿En qué?". Hagan una lista en un afiche. Algunos aspectos cambian mucho entre culturas: si se mira a los ojos o no, cómo se saluda, si se da la mano (cuándo y cómo), cuándo pararse o sentarse.
 2. Cuando la lista esté completa, leé ítems al azar y que todos los actúen en silencio. Destacá los ejemplos especialmente buenos.
 3. Resumí: es importante ser consciente del lenguaje corporal y sentirse cómodo usándolo en situaciones de trabajo, pero sin obsesionarse con hacer siempre el movimiento exacto: la idea no es parecer nervioso, duro o poco natural, sino seguro, relajado e interesado.
 
 *B. La ropa adecuada: paseo por la galería (25 minutos)*
 1. Una de las formas más fuertes en que comunicamos con el cuerpo es la ropa: suele generar muchas suposiciones sobre quiénes somos y qué hacemos.
 2. Destapá las fotos. Con su Plan de acción en la mano, recorren el salón unos diez minutos y anotan, para cada foto, qué piensan de la persona por su ropa y qué trabajo creen que tiene.
-3. En plenario, repasen cada foto: qué piensan de cada persona, qué trabajo creen que tiene y por qué, con ejemplos concretos de la ropa. Después: «¿Qué les llama la atención? ¿Cuál es la ropa adecuada para el trabajo? ¿Cambia para varones y mujeres? ¿En qué?».
-4. Concluí que depende del trabajo, y preguntá: «Sea cual sea el trabajo, ¿qué tenemos que cuidar siempre?» (ropa limpia, sin arrugas, usada como corresponde, por ejemplo la camisa adentro si esa es la costumbre).
-5. «¿Hay diferencia entre la ropa de todos los días en el trabajo y la ropa para la entrevista? ¿Cómo cambia para varones y mujeres?». Muchas veces conviene ir un poco más formal a la entrevista que en el día a día; y si el trabajo pide uniforme, a la entrevista no se va de uniforme.
+3. En plenario, repasen cada foto: qué piensan de cada persona, qué trabajo creen que tiene y por qué, con ejemplos concretos de la ropa. Después: "¿Qué les llama la atención? ¿Cuál es la ropa adecuada para el trabajo? ¿Cambia para varones y mujeres? ¿En qué?".
+4. Concluí que depende del trabajo, y preguntá: "Sea cual sea el trabajo, ¿qué tenemos que cuidar siempre?" (ropa limpia, sin arrugas, usada como corresponde, por ejemplo la camisa adentro si esa es la costumbre).
+5. "¿Hay diferencia entre la ropa de todos los días en el trabajo y la ropa para la entrevista? ¿Cómo cambia para varones y mujeres?". Muchas veces conviene ir un poco más formal a la entrevista que en el día a día; y si el trabajo pide uniforme, a la entrevista no se va de uniforme.
 
 **Práctica: presentarse adecuadamente para el trabajo (25 minutos)**
-1. «Abran su Plan de acción. Piensen en el trabajo que buscan: ¿cuál sería la ropa adecuada? ¿Qué usarían todos los días? ¿Y para la entrevista? Dibujen cómo irían vestidos a trabajar y cómo irían a la entrevista. Sean realistas: basen el dibujo en la ropa que tienen o que pueden conseguir». Dales 5 a 10 minutos.
+1. "Abran su Plan de acción. Piensen en el trabajo que buscan: ¿cuál sería la ropa adecuada? ¿Qué usarían todos los días? ¿Y para la entrevista? Dibujen cómo irían vestidos a trabajar y cómo irían a la entrevista. Sean realistas: basen el dibujo en la ropa que tienen o que pueden conseguir". Dales 5 a 10 minutos.
 2. De a dos, cada uno le describe al otro su dibujo durante cinco minutos; después cambian.
-3. En plenario: «¿Qué ropa les pareció más adecuada para el trabajo que buscan? ¿Y para la entrevista? ¿Es distinta? ¿En qué?».
+3. En plenario: "¿Qué ropa les pareció más adecuada para el trabajo que buscan? ¿Y para la entrevista? ¿Es distinta? ¿En qué?".
 
 **Aplicación: un plan para la ropa y el lenguaje corporal (10 minutos)**
 1. Cada uno escribe un plan para conseguir o preparar la ropa para la entrevista. Puede que hoy no tengan acceso a la ropa adecuada y necesiten una estrategia para conseguirla; o que la tengan pero haya que juntarla, lavarla y plancharla.
@@ -192,8 +192,8 @@ Recogé los Planes de acción para revisarlos antes de la próxima sesión (o re
 ## Notas para el educador
 - **Tarjetas de mímica (ejemplos de conductas inadecuadas, adaptalas a tu cultura):** Estás mascando chicle en la entrevista de trabajo. Cortás una conversación para atender el celular y te quedás chateando con un amigo. Esperás que te atiendan para la entrevista y actuás impaciente y frustrado. No prestás atención a lo que te dice un compañero de trabajo y te distraés fácilmente. Revoleás los ojos y te mostrás fastidioso con un cliente. Estás inquieto en la entrevista: te acomodás la ropa, te arreglás el pelo, te movés en la silla. Seguís comiendo tu almuerzo mientras atendés a un cliente por teléfono.
 - Cuidá que las conclusiones sobre la ropa no se vuelvan burlas ni discriminación por lo que cada uno puede comprar. El mensaje es: limpio, prolijo y adecuado al trabajo, con lo que tengas.
-- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión «Cruzando el Puente hacia la Empleabilidad» (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
-- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como «Plan de acción», para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
+- **El Puente hacia la Empleabilidad:** es el afiche grande que se arma en la sesión "Cruzando el Puente hacia la Empleabilidad" (/activities/cruzando-el-puente-hacia-la-empleabilidad/) y que el curso vuelve a mostrar en cada encuentro: de un lado la persona con sus destrezas, talentos y valores; en el medio, los tablones (las destrezas de empleabilidad); del otro lado, estar empleado.
+- **Plan de acción:** el curso propone que cada participante tenga un cuaderno barato (25 a 30 hojas) como "Plan de acción", para anotar en cada sesión lo que aprendió, ideas para su búsqueda de trabajo y lo que va a hacer después.
 - **Fuente:** sesión del manual *Medios de vida juveniles: Empleabilidad* (2013) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país y con edición oficial en español. Es de dominio público; la adaptación al rioplatense es mía. Las sesiones forman un curso de 21 encuentros, pero cada una funciona sola: si la hacés suelta, salteá las referencias a las otras sesiones.
 
 ## Texto original completo de la actividad

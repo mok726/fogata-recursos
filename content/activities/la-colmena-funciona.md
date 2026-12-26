@@ -3,12 +3,12 @@ title: "La Colmena Funciona"
 duration: "20 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-colmena-funciona/"
-description: "Con los ojos vendados, las «abejas» tienen que formar un cuadrado perfecto con una soga. En la segunda ronda, un «pesticida» deja mudas a algunas abejas: para ver cómo un cambio chico rompe el equilibrio de un ecosistema."
+description: "Con los ojos vendados, las \"abejas\" tienen que formar un cuadrado perfecto con una soga. En la segunda ronda, un \"pesticida\" deja mudas a algunas abejas: para ver cómo un cambio chico rompe el equilibrio de un ecosistema."
 summary: "Un cuadrado de soga a ciegas y un pesticida que deja mudas a las abejas."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future» (2022): «The Hive Works»"
+  - "AMGS – World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\" (2022): \"The Hive Works\""
 original: false
 Origin: "AMGS - Día Mundial del Pensamiento 2022"
 version: "DRAFT"
@@ -67,7 +67,7 @@ references:
   - title: "The Hive Works"
     author: "World Association of Girl Guides and Girl Scouts (WAGGGS)"
     year: 2021
-    series: "World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»"
+    series: "World Thinking Day 2022 Activity Pack: \"Our World, Our Equal Future\""
     url: "https://www.wagggs.org/en/what-we-do/world-thinking-day/"
 license:
   name: "© World Association of Girl Guides and Girl Scouts (WAGGGS) – Todos los derechos reservados"
@@ -127,7 +127,7 @@ rama_rovers:
 # La Colmena Funciona
 
 ## Resumen
-**Leydy Pech** es una apicultora de la comunidad maya de Campeche, en México. Se hizo activista luchando para que se prohibiera la siembra de soja transgénica en su zona. Con este juego, el grupo ve cómo la actividad humana puede romper el equilibrio de un ecosistema. Es una actividad de la etapa «Entender el problema».
+**Leydy Pech** es una apicultora de la comunidad maya de Campeche, en México. Se hizo activista luchando para que se prohibiera la siembra de soja transgénica en su zona. Con este juego, el grupo ve cómo la actividad humana puede romper el equilibrio de un ecosistema. Es una actividad de la etapa "Entender el problema".
 
 ## Objetivos
 - Entender cómo pequeños cambios negativos pueden afectar el equilibrio de un ecosistema.
@@ -149,16 +149,16 @@ rama_rovers:
 - Hace muchos años que las mujeres mayas de la zona de Leydy Pech producen miel de unas abejas muy especiales, las meliponas, que no tienen aguijón. Por los pesticidas contaminantes de los campos de soja, muchas abejas mueren y la población baja de forma preocupante: eso pone en riesgo la forma de vida de la comunidad.
 
 ## Notas para el educador
-- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS («Nuestro Mundo, Nuestro Futuro Igualitario»), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
+- **Sobre el original:** es una actividad del paquete del Día Mundial del Pensamiento 2022 de la AMGS ("Nuestro Mundo, Nuestro Futuro Igualitario"), escrito para grupos de Guías y Guías Scouts. Acá va para grupos mixtos, con el lenguaje y las costumbres de la Argentina. El original no da edades: marca cada actividad para años menores, medios o mayores, y así quedaron las ramas de esta ficha.
 - **Las agentes de cambio del paquete 2022:** Isatou Ceesay (Gambia, reciclaje de bolsas plásticas), Tessa Khan (Reino Unido, abogada de derechos humanos y clima), Leydy Pech (México, apicultora maya), Hindou Oumarou Ibrahim (Chad, activista indígena mbororo), Greta Thunberg (Suecia, activista climática), Rachel Carson (Estados Unidos, bióloga marina y escritora, autora de *Primavera silenciosa*) y Malaika Vaz (India, documentalista de fauna). El original propone elegir una y seguir sus tres actividades, o mezclar.
 
 ## Texto original completo de la actividad
 
-Actividad «The Hive Works» del paquete *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
+Actividad "The Hive Works" del paquete *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"* (AMGS / WAGGGS), en inglés, tal como sale del PDF. Algunos recuadros pueden aparecer en otro orden (el PDF está armado en columnas y recuadros: el texto sale mezclado).
 
 In this activity, learners will learn how small negatives changes can affect the balance of the ecosystem. Preparation & Materials Leydy Pech is a beekeeper who belongs to the community Maya de Campeche in Mexico. She became an activist by fighting for the ban of genetically modified soya planting in the area where she lives. Let’s play a game to understand how human activity can disturb ecosystems. Rope Middle years Older years The Hive Works Mins 2. Younger years 3. Bindfold Once you’re done, take off your blindfolds and compare the result to the first one. Sit down in a circle. All players are bees. Put on blindfolds and take a long piece of rope all together (so it goes around the circle). Your task is to form a perfect square together. Once you’re done, you can take off your blindfolds and see what you have accomplished. Play a second round. This time, one player is outside the circle, It represents a pesticide. At any moment, this player can tap a bee on the shoulder. This bee then becomes mute. You can adapt the number of bees the pesticide is able to tap on the shoulder depending on the size of your group. Notes Leydy Pech is from Mexico, the location of Our Cabaña, one of the five WAGGGS World Centres. Managed and operated by Guías de Mexico, it is located in the "City of Eternal Spring", Cuernavaca. Since opening in 1957 we have been welcoming guests from all around the world and offering a range of activities and programmes for all our visitors and participants to engage with and enjoy! Adapting for online / face-to-face This activity can be adapted online by using an online teamwork challenge and adapting the role of the pesticide to add an extra difficulty to the game. You can adapt the challenge and the difficulty to the age of your group. Debrief: Did the first round work better than the second round? Why? How did it feel to disturb your collaboration by muting players? In the natural environment, all living things have a role to play. Together, they form ecosystems that are balanced. When we disturb that balance (by using pesticides for example), we put the ecosystems at risk. For many years, the Maya women of the area that Leydy Pech is from have cultivated honey from very special bees. Because of the use of pollutant pesticides in the soya fields many bees are dying and the population is decreasing worryingly, putting at risk the community’s lifestyle. See Activities Do you want to learn more about bees? Continue exploring Leydy Pech by doing the “Build you hive” activity page 40. Like plants and animals in an ecosystem, people all play an important role in society. Learn how to take everyone’s perspective into account by doing the “Community mapping” activity on page 38. Biodiversity preservation and wildlife conservation are crucial issues for a better future. Learn how girls can take part by doing the “Hunt for wildlife trade” activity on page 46. Older years
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: «Our World, Our Equal Future»*. «The Hive Works». London: WAGGGS.
+World Association of Girl Guides and Girl Scouts. 2021. *World Thinking Day 2022 Activity Pack: "Our World, Our Equal Future"*. "The Hive Works". London: WAGGGS.

@@ -9,9 +9,9 @@ summary: "Un día fotografiando a fondo un rincón de la ciudad, y una muestra p
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007), ficha de actividad «Safari fotográfico urbano», área Creatividad, p. 91. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007), ficha de actividad \"Safari fotográfico urbano\", área Creatividad, p. 91. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Proyectos y actividades educativas para jóvenes de 15 a 21 años» (2007)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (2007)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -58,7 +58,7 @@ tags:
   - "arte"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ProyectosActividadesEducativas15a21.pdf"
-    caption: "«Proyectos y actividades educativas para jóvenes de 15 a 21 años» (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Proyectos y actividades educativas para jóvenes de 15 a 21 años\" (REME, 2007), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -142,7 +142,7 @@ Los equipos recorren y observan durante un buen rato una calle u otro lugar inte
 2. Los jóvenes eligen el lugar del safari: atractivo por su movimiento, historia o belleza (una calle comercial, una avenida con edificios notables, un punto de encuentro de jóvenes, una feria de artesanías o un mercado, la plaza principal, un parque, un sitio histórico).
 3. Cada equipo elige un tema: arquitectura, personas, naturaleza, detalles, curiosidades, actitudes, carteles, el ambiente, situaciones que habría que denunciar. El objetivo son fotos con calidad artística, no un simple registro.
 4. Fijan día y hora y se organizan con materiales, costos y financiamiento. Si hace falta más técnica, más reuniones con el fotógrafo.
-5. **El día del safari.** Primero, solo caminar y observar, tratando de «sentir» el lugar. Charlar con la gente que lo frecuenta, averiguar su historia y sus personajes.
+5. **El día del safari.** Primero, solo caminar y observar, tratando de "sentir" el lugar. Charlar con la gente que lo frecuenta, averiguar su historia y sus personajes.
 6. Divididas en dos o tres sesiones, se sacan las fotos. Entre sesiones, los equipos se juntan a evaluar, intercambiar y definir la muestra; así también capturan el lugar a distintas horas, con otra luz y otro ambiente.
 7. Se puede cerrar con una foto de toda la Comunidad en un lugar característico, invitando a la gente que colaboró.
 8. Se reparten tareas: imprimir, diseñar el montaje, elegir lugar y fecha, invitados y responsables. Las reuniones siguientes se dedican a terminar todo.
@@ -153,15 +153,15 @@ Los equipos recorren y observan durante un buen rato una calle u otro lugar inte
 ## Notas para el educador
 - **Personas:** pedí permiso antes de fotografiar a alguien de cerca, y más para exponer o publicar la foto. Con chicos, nunca sin el permiso de sus adultos.
 - Que los equipos vayan con un adulto o con un plan de horarios y puntos de encuentro.
-- Para la Unidad Scout, la colección tiene una versión centrada en el barrio y en la investigación: «Reportaje Fotográfico del Barrio».
+- Para la Unidad Scout, la colección tiene una versión centrada en el barrio y en la investigación: "Reportaje Fotográfico del Barrio".
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. «Safari fotográfico urbano». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2007). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. Santiago de Chile. "Safari fotográfico urbano". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Safari fotográfico urbano» del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Safari fotográfico urbano" del libro *Proyectos y actividades educativas para jóvenes de 15 a 21 años* (REME, 2007), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **SAFARI FOTOGRÁFICO URBANO**
 

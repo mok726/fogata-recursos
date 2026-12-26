@@ -8,9 +8,9 @@ summary: "Vivir una entrevista de préstamo desde los dos lados y calcular cuán
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Role-playing borrowing and lending»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Role-playing borrowing and lending\""
 original: false
-Origin: "CFPB - Building Blocks «Role-playing borrowing and lending»"
+Origin: "CFPB - Building Blocks \"Role-playing borrowing and lending\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -56,7 +56,7 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/role-playing-borrowing-lending/"
-  caption: "«Role-playing borrowing and lending», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Role-playing borrowing and lending\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_role-playing-borrowing-lending_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
@@ -72,7 +72,7 @@ link:
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Role-playing borrowing and lending»"
+- title: "Building Blocks Teacher Guide: \"Role-playing borrowing and lending\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -205,7 +205,7 @@ Vuelvan a juntarse y compartan algunas reflexiones. Preguntales a los deudores c
 - El original usa el APR y los puntajes crediticios de EE. UU. (FICO, VantageScore). Se reemplazaron por el costo financiero total y por una descripción del historial, que en la Argentina se consulta en la Central de Deudores del BCRA. Los nombres de bancos se cambiaron por otros igual de ficticios.
 - Las tasas son de referencia de los préstamos en pesos en la Argentina a fines de 2026 (en el Banco Nación, por ejemplo, un personal de libre destino rondaba el 71 % de TNA y uno con cuenta sueldo, el 54 %; los prendarios, entre 19 y 46 %). El original de EE. UU. usaba del 3 al 12 %. Cambian rápido: si el grupo es grande, comparen con lo que hoy cobra un banco real (el CFT tiene que figurar en toda publicidad de préstamos). En pesos hay inflación, así que parte de esa tasa solo compensa la suba de precios; en dólares casi no se prestan a personas, salvo algunos hipotecarios.
 - Los montos están en dólares, con valores de referencia de la Argentina a fines de 2026, para que no queden viejos con la inflación. Los sueldos son en mano y aproximados para cada trabajo.
-- La «multa por cancelar antes» existe acá como comisión por precancelación.
+- La "multa por cancelar antes" existe acá como comisión por precancelación.
 
 ## Texto original completo de la actividad
 
@@ -577,6 +577,6 @@ How did you determine which loan candidates were a good risk for your lending in
 Role-playing borrowing and lending – You’re the lender
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Role-playing borrowing and lending»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/role-playing-borrowing-lending/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Role-playing borrowing and lending"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/role-playing-borrowing-lending/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

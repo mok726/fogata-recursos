@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,7 +154,7 @@ Un juego en recorrido para aprender a calcular a ojo a qué distancia están las
 3. Medí de antemano las distancias reales para poder corregir.
 
 ## Desarrollo
-1. **El «enemigo».** Una patrulla hace de enemigo. El que dirige ubica a sus integrantes en distintos lugares y direcciones, con fondos diferentes (contra un árbol, contra el cielo, contra un pastizal), pensando en el color de su ropa: algunos se van a ver fácil y otros, no.
+1. **El "enemigo".** Una patrulla hace de enemigo. El que dirige ubica a sus integrantes en distintos lugares y direcciones, con fondos diferentes (contra un árbol, contra el cielo, contra un pastizal), pensando en el color de su ropa: algunos se van a ver fácil y otros, no.
 2. **Las estaciones.** Se marcan tres puntos de observación, o estaciones, separados por unos 270 metros entre sí.
 3. **Los observadores.** Otra patrulla hace las observaciones. Sus scouts salen de a dos, por turno.
 4. En la primera estación, a la pareja solo se le da el rumbo de brújula hacia la estación siguiente (en qué dirección tiene que ir).

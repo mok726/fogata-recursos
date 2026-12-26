@@ -161,7 +161,7 @@ El **fogón altar** es una plataforma de palos, a la altura de la cintura, cubie
 
 ## Desarrollo
 1. **Diseño (15 min).** La patrulla dibuja el altar antes de cortar nada: dos patas por lado, un marco cuadrado a unos **80 cm** del suelo (a la altura de la cintura del más bajo) y la base de palos finos encima. Decidan quién mide, quién amarra y quién junta la tierra.
-2. **Los dos lados (40 min).** Armen primero dos «escaleras»: dos patas unidas por un palo del marco con **amarre cuadrado**, a 80 cm del suelo. Si el terreno lo permite, entierren las patas unos 20 cm.
+2. **Los dos lados (40 min).** Armen primero dos "escaleras": dos patas unidas por un palo del marco con **amarre cuadrado**, a 80 cm del suelo. Si el terreno lo permite, entierren las patas unos 20 cm.
 3. **Unir y trabar (40 min).** Paren los dos lados y únanlos con los otros dos palos del marco, también con amarre cuadrado. Agreguen dos **diagonales** en lados opuestos, con amarre diagonal: sin diagonales, el altar se va de costado cuando se carga.
 4. **La base (30 min).** Apoyen los palos finos uno al lado del otro sobre el marco y átenlos con un amarre continuo o con vueltas de sisal en las puntas, como en la [Mesa de Patrulla con Amarre Continuo](../mesa-de-patrulla-con-amarre-continuo/). Si tienen una chapa, va encima de los palos.
 5. **Prueba de carga (5 min).** Antes de echar la tierra, que se apoyen con fuerza dos personas sobre la base. Si algo se mueve, se ajusta ahora.

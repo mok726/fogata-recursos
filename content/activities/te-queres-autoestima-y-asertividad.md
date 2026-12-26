@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - Pizarrón
-  - Copias de los «Derechos asertivos» (en el texto original)
+  - "Copias de los \"Derechos asertivos\" (en el texto original)"
 tools: []
 responsible:
   - Docente o Scouter
@@ -78,7 +78,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -145,7 +145,7 @@ Una actividad de expresión oral para entender dos conceptos clave para orientar
 Informate sobre los dos conceptos. El anexo del texto original trae definiciones, indicadores, ideas para recuperar la autoestima y una lista de derechos asertivos.
 
 ## Desarrollo
-1. **Lluvia de ideas positiva:** ¿qué nos sugieren «autoestima» y «asertividad» en su lado positivo? El dirigente anota todo en el pizarrón.
+1. **Lluvia de ideas positiva:** ¿qué nos sugieren "autoestima" y "asertividad" en su lado positivo? El dirigente anota todo en el pizarrón.
 2. **Lluvia de ideas negativa:** lo mismo, con el lado negativo.
 3. Cada uno explica por qué dijo lo que dijo. Se abre el debate.
 4. El dirigente retoma las ideas y llegan juntos a las definiciones.

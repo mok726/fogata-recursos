@@ -179,7 +179,7 @@ Aprendé sobre diferentes biomas forestales, sus características y ubicación. 
 ## Cierre
 - ¿Qué biomas forestales te parecieron más interesantes?
 - ¿Cómo afecta la ubicación geográfica al tipo de bosque?
-- ¿Qué compromiso adquieres para aprender más sobre los bosques del mundo?
+- ¿Qué compromiso asumís para aprender más sobre los bosques del mundo?
 
 ---
 ## Texto original completo de la actividad

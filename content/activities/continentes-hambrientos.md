@@ -191,7 +191,7 @@ Investigá las estadísticas de hambre por continente y país. Creá pósters y 
 ## Cierre
 - ¿Qué continentes tienen las tasas más altas de hambre?
 - ¿Qué similitudes y diferencias encontraste?
-- ¿Qué compromiso adquieres para ayudar a reducir el hambre global?
+- ¿Qué compromiso asumís para ayudar a reducir el hambre global?
 
 ---
 ## Texto original completo de la actividad

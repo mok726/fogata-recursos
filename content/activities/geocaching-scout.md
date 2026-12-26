@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Manual básico de Orientación - Técnicas scouts ambientales - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -86,7 +86,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación del «Manual básico de Orientación» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
+  note: "Adaptación del \"Manual básico de Orientación\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC), que permite obras derivadas sin uso comercial. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -170,7 +170,7 @@ El geocaching es un juego que se juega en todo el mundo: personas de todas las e
 3. Al encontrarlo, firmen la libreta.
 4. Si toman algo del geocache, dejen algo de igual o mayor valor.
 5. Vuelvan a dejarlo como estaba, bien escondido.
-6. **Tesoro sí, basura no («Cache In, Trash Out»):** en el camino, junten la basura que encuentren.
+6. **Tesoro sí, basura no ("Cache In, Trash Out"):** en el camino, junten la basura que encuentren.
 7. Registren el hallazgo en la aplicación.
 
 ## Cierre

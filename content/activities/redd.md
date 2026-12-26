@@ -181,7 +181,7 @@ Grabá un podcast o escribí un artículo para explicar el REDD+, cómo funciona
 ## Cierre
 - ¿Qué aprendiste sobre REDD+ y su importancia?
 - ¿Cómo puede REDD+ ayudar a proteger los bosques?
-- ¿Qué compromiso adquieres para apoyar iniciativas de conservación?
+- ¿Qué compromiso asumís para apoyar iniciativas de conservación?
 
 ---
 ## Texto original completo de la actividad

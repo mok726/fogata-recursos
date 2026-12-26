@@ -187,7 +187,7 @@ Revisá once mitos sobre el hambre y discutí si son verdaderos o falsos. Tomá 
 ## Cierre
 - ¿Qué mito te sorprendió más y por qué?
 - ¿Cómo podemos ayudar a desmentir estos mitos?
-- ¿Qué compromiso adquieres para compartir información precisa sobre el hambre?
+- ¿Qué compromiso asumís para compartir información precisa sobre el hambre?
 
 ---
 ## Texto original completo de la actividad

@@ -149,18 +149,18 @@ rama_rovers:
 Cada scout lleva un número en la espalda. Uno es el fugitivo: sale con diez minutos de ventaja dejando un rastro. Los demás lo siguen. Si un cazador se acerca sin ser visto y le lee el número, lo atrapó. Pero si el fugitivo lee el número de un cazador, ese cazador queda fuera.
 
 ## Desarrollo
-Un juego de rastreo y acecho para una patrulla sola: todos persiguen a un fugitivo, pero el fugitivo también puede «cazar» a sus perseguidores.
+Un juego de rastreo y acecho para una patrulla sola: todos persiguen a un fugitivo, pero el fugitivo también puede "cazar" a sus perseguidores.
 
 1. Cada scout lleva prendido en la espalda de la camisa o del buzo un disco de cartón blanco con un número grande y bien claro.
-2. Se elige a un scout como «fugitivo». Los demás son los «cazadores».
-3. El fugitivo va dejando un rastro para que lo puedan seguir: marcas en el suelo, señales de rastreo o cualquier otra pista. El original habla de «hierros de rastreo», unas suelas especiales que dejan una huella fácil de reconocer.
+2. Se elige a un scout como "fugitivo". Los demás son los "cazadores".
+3. El fugitivo va dejando un rastro para que lo puedan seguir: marcas en el suelo, señales de rastreo o cualquier otra pista. El original habla de "hierros de rastreo", unas suelas especiales que dejan una huella fácil de reconocer.
 4. El fugitivo sale con unos diez minutos de ventaja. Después salen los cazadores siguiendo el rastro.
 5. Si un cazador logra acercarse sin ser visto hasta poder leer el número del fugitivo, el fugitivo queda atrapado.
 6. Pero si el fugitivo logra leer el número de alguno de sus perseguidores, ese perseguidor queda eliminado.
 7. El que lee un número lo tiene que gritar en voz alta, para que el otro sepa que quedó afuera.
 8. Todo se resuelve acechando con cuidado: no se vale el juego brusco, como agarrarse o patearse los tobillos.
 
-**Consejo del original:** para fugitivo conviene elegir a un scout despierto, porque tiene que escaparse de seis o siete perseguidores y además tratar de «capturarlos» antes de que lo atrapen a él.
+**Consejo del original:** para fugitivo conviene elegir a un scout despierto, porque tiene que escaparse de seis o siete perseguidores y además tratar de "capturarlos" antes de que lo atrapen a él.
 
 ## Cierre
 - ¿Cómo se acercaron sin que el fugitivo los viera?
@@ -178,10 +178,10 @@ Here is a Scouting game which Patrol-leaders will find useful when engaged in pa
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 18: «Fugitives». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 18: "Fugitives". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

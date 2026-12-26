@@ -3,14 +3,14 @@ title: "Los Cocineros Perezosos"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/los-cocineros-perezosos/"
-description: "Un Kim de olfato: los «cocineros perezosos» llevan colgada una bolsita con un olor (ajo, canela, café, menta…) y se esconden entre los comensales, que tienen que descubrirlos por el olfato y mandarlos de vuelta a su plato."
+description: "Un Kim de olfato: los \"cocineros perezosos\" llevan colgada una bolsita con un olor (ajo, canela, café, menta…) y se esconden entre los comensales, que tienen que descubrirlos por el olfato y mandarlos de vuelta a su plato."
 summary: "Kim de olfato: descubrir por el olor a qué plato tiene que volver cada cocinero."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Los cocineros perezosos», área Creatividad, p. 81. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Los cocineros perezosos\", área Creatividad, p. 81. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -51,7 +51,7 @@ tags:
   - "juego"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -126,7 +126,7 @@ Los juegos de Kim (de observación) son un clásico de la Manada, pero siempre s
 ## Desarrollo
 1. La Manada se divide en dos: **cocineros perezosos** y **comensales**. Cada cocinero se cuelga una bolsita.
 2. A la señal, los cocineros se mezclan con los comensales. Se anuncia que hay que encontrar a los cocineros perezosos y mandarlos a trabajar.
-3. Cada comensal tiene que reconocer los olores de la mesa y los de cada cocinero. Cuando cree haber encontrado uno, grita su nombre y le dice a qué plato volver: «¡Alto, cocinero Juan, andá a preparar tu ensalada de cebolla!».
+3. Cada comensal tiene que reconocer los olores de la mesa y los de cada cocinero. Cuando cree haber encontrado uno, grita su nombre y le dice a qué plato volver: "¡Alto, cocinero Juan, andá a preparar tu ensalada de cebolla!".
 4. Si acierta, suma tres puntos para su seisena y el cocinero se queda junto a ese alimento. Si se equivoca, pierde un punto.
 5. Cuando todos los cocineros fueron descubiertos, se cambian los roles. Mejor tener olores de sobra para que no se repitan en la segunda vuelta (si no se puede, se usan los mismos).
 6. Se puede jugar por seisenas: dos son cocineros y dos comensales, y después al revés. Gana la seisena con más puntos.
@@ -139,11 +139,11 @@ Los juegos de Kim (de observación) son un clásico de la Manada, pero siempre s
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Los cocineros perezosos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Los cocineros perezosos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Los cocineros perezosos» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Los cocineros perezosos" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LOS COCINEROS PEREZOSOS
 

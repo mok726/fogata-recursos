@@ -9,9 +9,9 @@ summary: "Prevenir intoxicaciones y saber a quién llamar."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Envenenamiento»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Envenenamiento\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -29,9 +29,9 @@ age_group:
 momento: "día o noche"
 materials:
   - "Envases vacíos y limpios de productos de limpieza, insecticidas, combustibles y medicamentos (sin contenido)"
-  - "Botellas de gaseosa vacías con etiquetas caseras de «lavandina», «querosén», etc. (vacías)"
+  - "Botellas de gaseosa vacías con etiquetas caseras de \"lavandina\", \"querosén\", etc. (vacías)"
   - "Etiquetas autoadhesivas y fibras"
-  - "Una planilla de «búsqueda de peligros»"
+  - "Una planilla de \"búsqueda de peligros\""
   - "Cartulina para el afiche con los teléfonos"
 tools: []
 responsible:
@@ -60,27 +60,27 @@ tags:
   - "hogar-seguro"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Envenenamiento"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Envenenamiento"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Envenenamiento"
     icon: "link"
   - url: "https://www.argentina.gob.ar/node/203034"
     caption: "Ministerio de Salud de la Nación: prevención de intoxicaciones y centros de toxicología"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Envenenamiento"
+  - title: "\"Donde no hay doctor (Serie)\": Envenenamiento"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Envenenamiento"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -135,7 +135,7 @@ Los equipos recorren el local o el campamento buscando productos peligrosos mal 
 - Conocer el teléfono del centro de intoxicaciones.
 
 ## Preparación
-- Escondé en el lugar, **solo con envases vacíos y limpios**, «peligros»: un desinfectante bajo la pileta de la cocina, una botella de gaseosa con etiqueta de «lavandina», remedios sobre una mesa baja, un insecticida junto a los fideos, combustible en una botella de agua cerca del fogón.
+- Escondé en el lugar, **solo con envases vacíos y limpios**, "peligros": un desinfectante bajo la pileta de la cocina, una botella de gaseosa con etiqueta de "lavandina", remedios sobre una mesa baja, un insecticida junto a los fideos, combustible en una botella de agua cerca del fogón.
 - Averiguá el teléfono del centro de intoxicaciones. En Argentina, por ejemplo: **Centro Nacional de Intoxicaciones (Hospital Posadas), 0800 333 0160**, y **Hospital de Niños Ricardo Gutiérrez, 0800 444 8694**, las 24 horas.
 
 ## Desarrollo
@@ -146,7 +146,7 @@ Los equipos recorren el local o el campamento buscando productos peligrosos mal 
    - **Nunca en envases de comida o bebida**, ni siquiera lavados; y nunca usar envases vacíos de productos químicos para guardar comida o agua.
    - No mezclar productos de limpieza (por ejemplo, lavandina con detergente o amoníaco).
    - En el campamento: combustibles en su bidón, marcados y lejos de la cocina y del fogón.
-3. **Etiquetado.** Cada equipo etiqueta con letras grandes los envases encontrados y los lleva a un «estante seguro».
+3. **Etiquetado.** Cada equipo etiqueta con letras grandes los envases encontrados y los lleva a un "estante seguro".
 4. **Si alguien tragó algo.**
    - Si **no respira bien o se está desmayando**, llamar al **107**: lo primero es la respiración. No darle nada por la boca.
    - Si está bien, llamar al **centro de intoxicaciones** y tener a mano el envase para decir qué tomó y cuánto.
@@ -164,14 +164,14 @@ Los equipos recorren el local o el campamento buscando productos peligrosos mal 
 - Los productos de verdad del local los ordena un adulto, con guantes.
 
 ## Notas para el educador
-- Basada en «Envenenamiento» de «Donde no hay doctor (Serie)» de Hesperian, que incluye una tabla de venenos, síntomas y tratamientos. Se dejaron afuera los tratamientos con carbón activado y antídotos, y la indicación de provocar el vómito en algunos casos: en Argentina se llama al centro de intoxicaciones, que indica qué hacer.
+- Basada en "Envenenamiento" de "Donde no hay doctor (Serie)" de Hesperian, que incluye una tabla de venenos, síntomas y tratamientos. Se dejaron afuera los tratamientos con carbón activado y antídotos, y la indicación de provocar el vómito en algunos casos: en Argentina se llama al centro de intoxicaciones, que indica qué hacer.
 - Con la Manada, la búsqueda puede ser un juego de detectives en el local; con Caminantes y Rovers se puede extender a sus casas, con una lista para revisar con la familia.
 - El libro recuerda que guardar bajo llave venenos y otros materiales peligrosos también previene daños intencionales. Si en el grupo surge el tema de alguien que quiere lastimarse, no lo dejes pasar: escuchá, no lo dejes solo y buscá ayuda profesional.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Envenenamiento**
 

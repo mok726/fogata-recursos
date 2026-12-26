@@ -5,8 +5,8 @@ duration: "2 h"
 duration_detail: "2 horas (90 min de película y 30 de charla)"
 layout: "layouts/activity.njk"
 permalink: "/activities/cine-debate-bwana/"
-description: "Cine-debate con «Bwana» (España, 1996) sobre el racismo y el rechazo a las personas migrantes, y cómo aparece incluso en quienes dicen no ser racistas."
-summary: "Ver «Bwana» y charlar sobre racismo y migración."
+description: "Cine-debate con \"Bwana\" (España, 1996) sobre el racismo y el rechazo a las personas migrantes, y cómo aparece incluso en quienes dicen no ser racistas."
+summary: "Ver \"Bwana\" y charlar sobre racismo y migración."
 
 # ========== AUTORÍA Y FUENTES ==========
 author:
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -28,7 +28,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - La película «Bwana» (cada Grupo la consigue por su cuenta)
+  - "La película \"Bwana\" (cada Grupo la consigue por su cuenta)"
   - Proyector o televisor
   - Hojas y lapiceras
 tools: []
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Aprendiendo a ser II» de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
+  note: "Adaptación de \"Aprendiendo a ser II\" de ASDE - Scouts de España, publicado bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. Esta actividad es de autoría de ASDE según la publicación. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. Las películas y canciones citadas pertenecen a sus autores y no se reproducen."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -152,7 +152,7 @@ Un taxista y su familia, en un paseo por la costa andaluza, se cruzan con Ombasi
 
 Sirve para conocer el rechazo a la inmigración, entender las distintas posturas ante la discriminación racial y valorar cómo actúa cada personaje frente a Ombasi.
 
-> **Película:** «Bwana» (España, 1996, 90 min, dirigida por Imanol Uribe). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
+> **Película:** "Bwana" (España, 1996, 90 min, dirigida por Imanol Uribe). Esta ficha no incluye la película: cada Grupo la consigue por su cuenta, en una plataforma, una biblioteca o un videoclub, respetando sus derechos. Mírenla antes los dirigentes y revisen su calificación por edad.
 
 > **Nota para el educador:** es una película para público adulto, con escenas de violencia racista. Mírenla antes y decidan si la ven entera o por escenas con su unidad. Si la unidad es de chicos de 11 o 12 años, piénsenlo dos veces. Transcurre en España, pero el tema no es lejano: piensen también en cómo se trata a las personas migrantes en su país.
 
@@ -160,11 +160,11 @@ Sirve para conocer el rechazo a la inmigración, entender las distintas posturas
 - Describan a cada personaje con una frase corta o unos adjetivos: Antonio, Dori, Ombasi, los hijos, los contrabandistas, el grupo de *skins*.
 - ¿Cuáles son las dos razones por las que Antonio y su familia se sienten amenazados y buscan ayuda?
 - ¿Qué personaje dice cada una de estas frases?
-  - «¡Andate o llamo a la Guardia Civil!»
-  - «No, hija, esta gente es muy inculta.»
-  - «Estos están llenos de microbios, lo dicen todos los días en la tele.»
-  - «Él es bueno, no hizo nada.»
-  - «¡Andate de acá, ¿no entendés? ¡Te van a matar, corré! ¡No puedo ayudarte!»
+  - "¡Andate o llamo a la Guardia Civil!"
+  - "No, hija, esta gente es muy inculta."
+  - "Estos están llenos de microbios, lo dicen todos los días en la tele."
+  - "Él es bueno, no hizo nada."
+  - "¡Andate de acá, ¿no entendés? ¡Te van a matar, corré! ¡No puedo ayudarte!"
 - ¿Cuál es el tema principal de la película? ¿Y el mensaje que nos deja?
 - ¿Escucharon frases parecidas en su barrio, en la escuela o en las redes? ¿Qué hacemos cuando las escuchamos?
 

@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Repensar el mundo - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -36,7 +36,7 @@ responsible:
 prep_time: "10 min"
 participants: ""
 location: "Interior o exterior"
-space_required: "Un espacio amplio con dos «orillas» marcadas"
+space_required: "Un espacio amplio con dos \"orillas\" marcadas"
 
 # ========== OBJETIVOS DE DESARROLLO SOSTENIBLE ==========
 sdgs:
@@ -79,7 +79,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Repensar el mundo. Educación para la Paz y el Desarrollo» de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Repensar el mundo. Educación para la Paz y el Desarrollo\" de ASDE - Scouts de España (2003), publicado en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -154,7 +154,7 @@ Ambientá el espacio como un gran lago congelado, con una orilla de partida y ot
 ### Variantes
 - Dales mucho o poco papel, en hojas grandes o chicas.
 - Pediles que crucen todos a la vez, levantando los papeles de atrás para usarlos adelante.
-- Andá «achicando» el puente para que tengan que organizarse en menos espacio y cuidar que nadie se caiga.
+- Andá "achicando" el puente para que tengan que organizarse en menos espacio y cuidar que nadie se caiga.
 - Poné un tiempo límite: cuando se cumple, el hielo se quiebra.
 
 > **Nota de seguridad:** el papel de diario resbala sobre piso liso. Jueguen sobre pasto, alfombra o un piso que no sea encerado, y sin correr.

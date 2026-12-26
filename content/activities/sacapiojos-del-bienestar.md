@@ -65,7 +65,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Five ways to wellbeing chatterbox» (The Scout Association)"
+  - title: "Idea de base: \"Five ways to wellbeing chatterbox\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/five-ways-to-wellbeing-chatterbox/"
 
 # ========== LICENCIA ==========

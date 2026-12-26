@@ -179,7 +179,7 @@ Creá una obra de arte inspirada en los bosques, escribí una declaración del a
 ## Cierre
 - ¿Qué te inspiró a crear tu obra?
 - ¿Cómo te hizo sentir crear arte sobre los bosques?
-- ¿Qué compromiso adquieres para seguir expresando tu amor por la naturaleza a través del arte?
+- ¿Qué compromiso asumís para seguir expresando tu amor por la naturaleza a través del arte?
 
 ---
 ## Texto original completo de la actividad

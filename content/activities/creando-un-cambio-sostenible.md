@@ -8,7 +8,7 @@ summary: "Planear cómo seguir para que el cambio logrado dure."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «15. Creando un cambio sostenible» (p. 83-84)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"15. Creando un cambio sostenible\" (p. 83-84)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -133,7 +133,7 @@ El proyecto terminó, pero eso no quiere decir que todo se acabó. Hay que pensa
 - Armar un plan para que los cambios del proyecto duren.
 
 ## Desarrollo
-1. Contá esta historia: «Un grupo de chicos plantó un árbol para que la gente tomara conciencia sobre el ambiente. Años después, ese árbol era un bosque, porque compartieron su misión y otros también plantaron árboles». Sostenibilidad es seguir con el buen trabajo para que el cambio perdure.
+1. Contá esta historia: "Un grupo de chicos plantó un árbol para que la gente tomara conciencia sobre el ambiente. Años después, ese árbol era un bosque, porque compartieron su misión y otros también plantaron árboles". Sostenibilidad es seguir con el buen trabajo para que el cambio perdure.
 2. Charlen qué quieren hacer para que el proyecto continúe y deje legado. Intercambien ideas y armen un plan en un papel: qué, cuándo y cómo (por ejemplo, una jornada anual sobre seguridad en internet en el barrio).
 3. Imaginen la visión a largo plazo: ¿cómo se verá el éxito en 1, 5 o 10 años?
 4. ¿Cómo pueden darles herramientas a otros (personas u organizaciones) para que sigan lo que empezaron? Si pueden, inviten a alguien con experiencia en cambios sociales a largo plazo para que cuente su mirada.
@@ -146,11 +146,11 @@ El proyecto terminó, pero eso no quiere decir que todo se acabó. Hay que pensa
 Armen un cronograma detallado con hitos concretos y medibles. Para cada hito, definan un indicador: ¿cómo sabrán que lo lograron?
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «15. Creando un cambio sostenible», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "15. Creando un cambio sostenible", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «15. Creando un cambio sostenible».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "15. Creando un cambio sostenible".

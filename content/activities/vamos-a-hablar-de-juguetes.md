@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -81,7 +81,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -152,7 +152,7 @@ Unos días antes, pediles que traigan su juguete o juego preferido. Si van a hac
 
 ## Desarrollo
 1. **Juego libre**, unos minutos. Observá qué hacen con los juguetes: si hay acciones violentas, si varones y mujeres juegan por separado, si alguien queda aislado.
-2. **Presentación en ronda.** Cada lobato presenta su juguete y conversan: ¿por qué te gusta? ¿Quién te lo regaló? ¿Por qué lo pediste? Si fuera una persona, ¿qué cualidad tendría? ¿Es para jugar solo o con otros? ¿Es «para nenes» o «para nenas»? ¿Lo elegiste porque lo viste en la tele o porque lo tenían otros? Sumá lo que observaste en el juego libre.
+2. **Presentación en ronda.** Cada lobato presenta su juguete y conversan: ¿por qué te gusta? ¿Quién te lo regaló? ¿Por qué lo pediste? Si fuera una persona, ¿qué cualidad tendría? ¿Es para jugar solo o con otros? ¿Es "para nenes" o "para nenas"? ¿Lo elegiste porque lo viste en la tele o porque lo tenían otros? Sumá lo que observaste en el juego libre.
 3. **Intercambio.** Cada uno le pasa su juguete al compañero de la derecha, que lo presenta como si fuera suyo, con otras cualidades y un uso nuevo.
 4. **Mural** del país de los juguetes, con todos los juguetes del grupo relacionándose.
 5. **Juguetes reciclados**, mejor en otra reunión: un camión con un tetrabrik y tapitas, un cocodrilo con una huevera y lana… Se divierten, el juguete es gratis y suma conciencia ambiental.

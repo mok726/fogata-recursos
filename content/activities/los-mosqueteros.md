@@ -8,7 +8,7 @@ summary: "Aguantar posiciones y reemplazarse a tiempo leyendo el cansancio del o
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Les mousquetaires» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Les mousquetaires\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/los-mosqueteros.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1222-mousquetaires"
-    caption: "Ficha original: «Les mousquetaires» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Les mousquetaires\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # Los Mosqueteros
 
 ## Resumen
-Un juego por equipos en el que hay que aguantar posiciones cansadoras y darse cuenta, sin palabras, de cuándo un compañero necesita ser reemplazado. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+Un juego por equipos en el que hay que aguantar posiciones cansadoras y darse cuenta, sin palabras, de cuándo un compañero necesita ser reemplazado. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Experimentar la empatía.
@@ -127,7 +127,7 @@ Un juego por equipos en el que hay que aguantar posiciones cansadoras y darse cu
 ## Desarrollo
 Juegan juntos varios equipos de 4. En cada equipo, cada integrante tiene una posición:
 - uno tiene los brazos estirados, paralelos al piso, con un almohadón en cada mano;
-- el segundo está en «posición de silla»: espalda contra la pared y piernas flexionadas a 90°;
+- el segundo está en "posición de silla": espalda contra la pared y piernas flexionadas a 90°;
 - el tercero está parado en un pie;
 - el cuarto es el comodín: corre alrededor de todo el grupo atento a las señales de cansancio de sus compañeros, para reemplazarlos si aflojan.
 
@@ -141,15 +141,15 @@ Hacé algunas preguntas:
 - ¿Cómo sabían que el comodín tenía que reemplazar a alguien? ¿Qué estrategias usaron?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Cuidado del cuerpo:** que nadie aguante hasta el dolor; cambiar a tiempo es parte del juego.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Les mousquetaires»
+### Tous: "Les mousquetaires"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1222-mousquetaires>
 

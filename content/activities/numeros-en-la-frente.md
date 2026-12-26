@@ -80,7 +80,7 @@ references:
   - title: "Scouting Games, by Robert Baden-Powell"
     author: "The Online Books Page"
     url: "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141"
-  - title: "Juegos de Stalking, juego 11: «Equipo contra equipo» (referencia alternativa)"
+  - title: "Juegos de Stalking, juego 11: \"Equipo contra equipo\" (referencia alternativa)"
     author: "Autor desconocido"
     series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
     url: "https://boyscouts.cl/download/juegos-de-stalking/"
@@ -165,7 +165,7 @@ Un juego de avance a cubierto y de vista: unas patrullas atacan un campamento y 
 5. Si un defensor lee el número de un atacante, lo grita y el árbitro lo anota. Los atacantes hacen lo mismo con los defensores que se dejan ver.
 6. No se puede sacar ni dar vuelta el sombrero, ni taparse el número con las manos. Un buen scout se asoma por el costado de un arbusto o una roca, no por arriba, y lo hace muy rápido.
 7. Cuando quedan solo 50 metros entre los dos bandos, los árbitros dicen los nombres de los eliminados, que dejan de jugar.
-8. Cuando el jefe de los atacantes cree que ya se acercó todo lo posible a cubierto, grita «¡carga!». Los atacantes cruzan corriendo el espacio abierto hasta el campamento, mientras los defensores gritan los números tan rápido como pueden leerlos.
+8. Cuando el jefe de los atacantes cree que ya se acercó todo lo posible a cubierto, grita "¡carga!". Los atacantes cruzan corriendo el espacio abierto hasta el campamento, mientras los defensores gritan los números tan rápido como pueden leerlos.
 
 **Cómo se gana:** si los atacantes llegan al campamento con más jugadores que los que le quedan a la defensa, ganan. Si en la carga final la defensa elimina a casi todos, el campamento se salva.
 
@@ -176,7 +176,7 @@ Un juego de avance a cubierto y de vista: unas patrullas atacan un campamento y 
 > **Nota de seguridad:** marcá bien los límites del terreno, que nadie juegue solo fuera de la vista de un adulto y contá a todos al terminar.
 
 ## Notas para el educador
-- En «Juegos de Stalking» (juego 11, enlace en las referencias) los dos equipos llevan número en la frente y una marca de equipo; cada número bien anotado vale un punto y cada error resta dos.
+- En "Juegos de Stalking" (juego 11, enlace en las referencias) los dos equipos llevan número en la frente y una marca de equipo; cada número bien anotado vale un punto y cada error resta dos.
 
 ## Texto original completo de la actividad
 
@@ -188,10 +188,10 @@ This game is admirable for training the eyesight and teaching the art of advanci
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 7: «Numbers». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 7: "Numbers". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

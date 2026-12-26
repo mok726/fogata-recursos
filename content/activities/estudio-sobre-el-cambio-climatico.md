@@ -178,9 +178,9 @@ Investigá los cambios climáticos en tu área durante los últimos 50 años y s
 5. **Presentación** (15 min): Compartí tu póster con el grupo.
 
 ## Cierre
-- ¿Qué cambios climáticos has observado en tu área?
+- ¿Qué cambios climáticos observaste en tu área?
 - ¿Cómo afectarán estos cambios a la producción de alimentos?
-- ¿Qué compromiso adquieres para actuar frente al cambio climático?
+- ¿Qué compromiso asumís para actuar frente al cambio climático?
 
 ---
 ## Texto original completo de la actividad

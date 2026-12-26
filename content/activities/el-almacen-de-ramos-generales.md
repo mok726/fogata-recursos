@@ -73,7 +73,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -138,8 +138,8 @@ Un juego de correr y pensar a la vez.
 
 ## Desarrollo
 1. Cada dirigente (o ayudante) se para en un lugar distinto del salón: cada uno es un negocio (almacén, ferretería, librería, verdulería, farmacia…). Los jugadores se ubican alrededor del salón, numerados.
-2. El que dirige dice el nombre de un negocio y una letra, **hace una pausa** y después dice un número. Por ejemplo: «Ferretería… con C… ¡número 3!».
-3. Los jugadores que tienen ese número piensan algo que empiece con esa letra y que se venda en ese negocio («clavos»), y apenas lo tienen, corren hasta el dirigente que es ese negocio y se lo dicen.
+2. El que dirige dice el nombre de un negocio y una letra, **hace una pausa** y después dice un número. Por ejemplo: "Ferretería… con C… ¡número 3!".
+3. Los jugadores que tienen ese número piensan algo que empiece con esa letra y que se venda en ese negocio ("clavos"), y apenas lo tienen, corren hasta el dirigente que es ese negocio y se lo dicen.
 4. El primero que llega con una respuesta correcta se anota 1 punto; el segundo, 2; y así.
 
 **Cómo se gana:** gana el que tiene el total **más bajo** al final.
@@ -162,7 +162,7 @@ Un juego de correr y pensar a la vez.
 Players round room, all Scouters are various shops. Leader calls out name of shop, a letter, PAUSES, and then a number. Players of that number, as soon as they have thought of something beginning with that letter which is sold by that particular shop, run to that shop and tell the Scouter “in charge.” First scores 1 and second 2, etc. Lowest total at end wins. N.B. The pause is essential to make all think.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 109, «Shops». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 109, "Shops". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

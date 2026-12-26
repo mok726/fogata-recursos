@@ -4,14 +4,14 @@ duration: "2 semanas"
 duration_detail: "Una reunión para elegir las tareas, un plazo para aprenderlas y otra reunión para contarlo."
 layout: "layouts/activity.njk"
 permalink: "/activities/mecanicas-y-nineros/"
-description: "Cada uno nombra una tarea cotidiana que considera «del otro sexo» (arreglar una canilla, coser una prenda) y por qué; después tiene que aprenderla y hacerla, y en una reunión posterior cuenta la experiencia y se revisan los argumentos del principio."
-summary: "Aprender y hacer la tarea que creías «del otro sexo»."
+description: "Cada uno nombra una tarea cotidiana que considera \"del otro sexo\" (arreglar una canilla, coser una prenda) y por qué; después tiene que aprenderla y hacerla, y en una reunión posterior cuenta la experiencia y se revisan los argumentos del principio."
+summary: "Aprender y hacer la tarea que creías \"del otro sexo\"."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), idea de actividad «Mecánicas y niñeros», área Afectividad, p. 147. Idea original: Central de Coordinación REME"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), idea de actividad \"Mecánicas y niñeros\", área Afectividad, p. 147. Idea original: Central de Coordinación REME"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -51,7 +51,7 @@ tags:
   - "habilidades"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -138,11 +138,11 @@ Revisan los argumentos que dieron al principio y comparten cómo cambió su mira
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Mecánicas y niñeros». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Mecánicas y niñeros". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Mecánicas y niñeros» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Mecánicas y niñeros" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 MECÁNICAS Y NIÑEROS
 

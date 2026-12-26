@@ -172,7 +172,7 @@ rama_rovers:
 - ¿Qué cambio concreto podrían hacer en el menú del próximo campamento?
 
 ## Notas para el educador
-- La consigna de ASDE no dice cómo se decide un «acierto». Una forma práctica: ofrecer tres opciones por alimento, o aceptar la respuesta que quede dentro de un margen (por ejemplo, el 25 % del valor real).
+- La consigna de ASDE no dice cómo se decide un "acierto". Una forma práctica: ofrecer tres opciones por alimento, o aceptar la respuesta que quede dentro de un margen (por ejemplo, el 25 % del valor real).
 - Los valores de huella hídrica son promedios mundiales y varían mucho según el lugar y la forma de producción (por ejemplo, la ganadería a pasto con agua de lluvia frente al engorde a corral). Sirven para comparar, no como datos exactos.
 - En la Argentina el asado es parte de la cultura: el objetivo no es culpar a nadie, sino abrir la conversación sobre comer menos carne y elegir mejor.
 - Para ver cuánto pesa el agua en todo lo que usamos, ver [Ecoauditoría del Local Scout](/activities/ecoauditoria-del-local-scout/), que revisa el agua, la energía y los residuos del propio local.

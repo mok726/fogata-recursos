@@ -8,9 +8,9 @@ summary: "Cada seisena inventa un juego con los materiales que recibe y lo dirig
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «Juegos nunca vistos», área Corporalidad, p. 30. Idea original: Equipo REME, México"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"Juegos nunca vistos\", área Corporalidad, p. 30. Idea original: Equipo REME, México"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -50,7 +50,7 @@ tags:
   - "liderazgo"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -116,7 +116,7 @@ rama_rovers: []
 # Juegos Nunca Vistos
 
 ## Resumen
-Cada seisena recibe materiales y, con mucha imaginación, inventa un juego que cumpla tres condiciones: que dure como máximo quince minutos, que use todos los materiales recibidos y que pueda jugar toda la Manada. Después, cada seisena dirige su «juego nunca visto».
+Cada seisena recibe materiales y, con mucha imaginación, inventa un juego que cumpla tres condiciones: que dure como máximo quince minutos, que use todos los materiales recibidos y que pueda jugar toda la Manada. Después, cada seisena dirige su "juego nunca visto".
 
 ## Objetivos
 - Moverse y jugar con otros respetando las reglas.
@@ -126,7 +126,7 @@ Cada seisena recibe materiales y, con mucha imaginación, inventa un juego que c
 ## Desarrollo
 1. Entregá a cada seisena su conjunto de materiales y explicá las tres condiciones.
 2. Cada seisena tiene un tiempo (15 a 20 minutos) para inventar su juego y probarlo.
-3. La Manada se junta y, guiada por los propios autores, juega uno por uno los «juegos nunca vistos».
+3. La Manada se junta y, guiada por los propios autores, juega uno por uno los "juegos nunca vistos".
 
 ## Cierre
 ¿Qué juego les gustó más y por qué? ¿Qué fue lo difícil de explicar las reglas? Los juegos que más gusten pueden pasar al libro de juegos de la Manada y, si quieren, compartirse con otras Manadas en un encuentro de distrito o zona.
@@ -136,11 +136,11 @@ Cada seisena recibe materiales y, con mucha imaginación, inventa un juego que c
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Juegos nunca vistos». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Juegos nunca vistos". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «Juegos nunca vistos» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "Juegos nunca vistos" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 JUEGOS NUNCA VISTOS
 

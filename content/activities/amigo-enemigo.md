@@ -8,7 +8,7 @@ summary: "Elegir con quién hablaríamos y descubrir nuestros prejuicios."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Ami - Ennemi» (Louveteaux et Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Ami - Ennemi\" (Louveteaux et Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/amigo-enemigo.jpg"
@@ -48,7 +48,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1243-ami_-_ennemi"
-    caption: "Ficha original: «Ami - Ennemi» – Louveteaux et Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Ami - Ennemi\" – Louveteaux et Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -63,7 +63,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente a la Université de Paix (Bélgica)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -113,7 +113,7 @@ rama_rovers:
 # Amigo – Enemigo
 
 ## Resumen
-Con fotos de personas muy diversas, los chicos eligen con quién hablarían y con quién no, y en la charla descubren en qué se basan sus juicios. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «decodificar los prejuicios».
+Con fotos de personas muy diversas, los chicos eligen con quién hablarían y con quién no, y en la charla descubren en qué se basan sus juicios. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "decodificar los prejuicios".
 
 ## Objetivos
 - Darse cuenta de que a veces categorizamos a los demás.
@@ -133,15 +133,15 @@ Distribuí en el centro del salón las fotos de personas. Cuidá que haya varied
 ¿Qué muestra esta actividad? ¿Qué se llevan?
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Si aparecen comentarios discriminatorios:** puede que algunos chicos digan cosas que te sorprendan por racistas, sexistas, etc. Mostrale que lo escuchaste, pero explicale que en los scouts vivimos la apertura a todos y respetamos las diferencias. Podés apoyarte en libros o juegos sobre la diversidad (el original propone, en francés, «Toutes les familles de mon village», la serie «Mes p’tites questions et moi» o los afiches de Élise Gravel).
+- **Si aparecen comentarios discriminatorios:** puede que algunos chicos digan cosas que te sorprendan por racistas, sexistas, etc. Mostrale que lo escuchaste, pero explicale que en los scouts vivimos la apertura a todos y respetamos las diferencias. Podés apoyarte en libros o juegos sobre la diversidad (el original propone, en francés, "Toutes les familles de mon village", la serie "Mes p’tites questions et moi" o los afiches de Élise Gravel).
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux et Éclaireurs: «Ami - Ennemi»
+### Louveteaux et Éclaireurs: "Ami - Ennemi"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1243-ami_-_ennemi>
 
@@ -190,7 +190,7 @@ Point d'attention
 
 Peut-être certains enfants tiendront-ils des propos qui pourraient t’étonner par leur caractère discriminant (raciste, sexiste, etc.).
 
-Montre à l’enfant qu’il a été entendu, mais explique-lui que chez les scouts, on vit l’ouverture à tous et on respecte les différences. Tu peux utiliser des supports pédagogiques (livres ou jeux) pour appuyer tes propos, comme les livres « Toutes les familles de mon village » ou la série « Mes p’tites questions et moi », ou les affiches d’Élise Gravel.
+Montre à l’enfant qu’il a été entendu, mais explique-lui que chez les scouts, on vit l’ouverture à tous et on respecte les différences. Tu peux utiliser des supports pédagogiques (livres ou jeux) pour appuyer tes propos, comme les livres "Toutes les familles de mon village" ou la série "Mes p’tites questions et moi", ou les affiches d’Élise Gravel.
 
 - Matériel
 - Minimum 30 photos de personnes

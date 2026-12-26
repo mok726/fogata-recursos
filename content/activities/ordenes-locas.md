@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,7 +143,7 @@ rama_rovers:
 Un juego caótico y muy divertido: cada uno tiene una orden secreta que cumplir, y algunas órdenes chocan con las de otros.
 
 ## Desarrollo
-1. Antes de jugar, el que dirige prepara una tarjeta para cada jugador, cada una con una orden escrita. Por ejemplo: «Juntá tres zapatillas de otros», «Hacé que todos se sienten», «Llevá la silla de la punta al otro rincón», «No dejes que nadie toque la puerta».
+1. Antes de jugar, el que dirige prepara una tarjeta para cada jugador, cada una con una orden escrita. Por ejemplo: "Juntá tres zapatillas de otros", "Hacé que todos se sienten", "Llevá la silla de la punta al otro rincón", "No dejes que nadie toque la puerta".
 2. Algunas órdenes tienen que ser para impedir que se cumplan otras. Por ejemplo, si uno tiene que juntar las mochilas en un rincón, otro puede tener la orden de que no haya ninguna mochila en ese rincón.
 3. Se reparte una tarjeta a cada jugador, que la lee en secreto.
 4. Apenas el que dirige da la señal de empezar, todos tratan de cumplir su orden al mismo tiempo.
@@ -170,7 +170,7 @@ Each player is given a card on which is an order. As soon as the game starts all
 Variation.—To put the orders in a very simple code.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, «Pandemonium». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 23, "Pandemonium". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

@@ -9,7 +9,7 @@ summary: "Pensar los límites de la libertad de expresión y actuar por otros."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Liberté d'expression» (Éclaireurs)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Liberté d'expression\" (Éclaireurs)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/libertad-de-expresion-se-puede-decir-todo.jpg"
@@ -53,7 +53,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1148-liberte_expression"
-    caption: "Ficha original: «Liberté d'expression» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Liberté d'expression\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -164,7 +164,7 @@ Este paso permite pensar en los límites de la libertad de expresión. Dividí e
 En subgrupos de 5 a 7, completan una tabla de afirmaciones (anexo de Les Scouts), marcando con una cruz las columnas que corresponden según lo que piensan. Discutan si se cruzaron límites. Las frases pueden generar debate y quizás alguien haga comentarios negativos sobre grupos o comunidades culturales: estate atento y aprovechá para aclarar que la ley castiga con dureza los dichos racistas, de odio, difamatorios y el acoso.
 
 ### 3. Participar en una acción de Amnistía Internacional
-Con el grupo, participen en una «Acción Urgente» de Amnistía Internacional: actuar en unos minutos por personas en peligro. Es simple, eficaz y tiene peso. Las acciones urgentes son alertas para defender a una persona que enfrenta una situación dramática que necesita una reacción inmediata: una condena a muerte, una detención, un desalojo forzoso… Apenas se identifica un caso, Amnistía lanza la acción y la publica en su sitio.
+Con el grupo, participen en una "Acción Urgente" de Amnistía Internacional: actuar en unos minutos por personas en peligro. Es simple, eficaz y tiene peso. Las acciones urgentes son alertas para defender a una persona que enfrenta una situación dramática que necesita una reacción inmediata: una condena a muerte, una detención, un desalojo forzoso… Apenas se identifica un caso, Amnistía lanza la acción y la publica en su sitio.
 
 ## Cierre
 Repasen el marco legal de su país sobre la libertad de expresión y sus límites (en Argentina, por ejemplo, la Constitución Nacional, los tratados de derechos humanos con jerarquía constitucional y la ley antidiscriminatoria). Pueden aprovechar para revisar o crear la carta de convivencia de la Tropa: algunas reglas se pueden negociar, otras no, y otras las impone la ley. 
@@ -175,9 +175,9 @@ Repasen el marco legal de su país sobre la libertad de expresión y sus límite
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Liberté d'expression»
+### Éclaireurs: "Liberté d'expression"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1148-liberte_expression>
 
@@ -207,7 +207,7 @@ Cette activité permet de réfléchir aux limites de la liberté d’expression.
 
 Sépare le groupe en deux. Expose aux participants l’affiche reprise dans l’annexe_E_13.2_Affiche. Explique qu’un scout souhaite afficher ça dans le local mais que l’animateur d’unité refuse et lui demande de l’enlever. Ce scout refuse, prétendant avoir le droit d’exprimer ses opinions. Demande à chaque groupe de rédiger un argumentaire pour ou contre l’avis des protagonistes. Débattez sur quel protagoniste a raison. Si certains participants sont convaincus que le scout peut accrocher son affiche, il faudra s’attarder sur la définition du concept de liberté d’expression.
 
-« La liberté d’expression est donc le droit de toute personne d’exprimer ce qu’elle pense, ce qu’elle ressent, quel que soit le moyen utilisé (en écrivant, en dessinant, en parlant, en chantant, en dansant, en communiquant via les réseaux sociaux…), mais c’est aussi le droit à être informé et à pouvoir diffuser des informations. Toute restriction de la liberté d’expression doit poursuivre un objectif légitime : le respect des droits ou de la réputation d’autrui, la sauvegarde de la sécurité nationale, de l’ordre public, de la santé publique ou des bonnes mœurs »
+"La liberté d’expression est donc le droit de toute personne d’exprimer ce qu’elle pense, ce qu’elle ressent, quel que soit le moyen utilisé (en écrivant, en dessinant, en parlant, en chantant, en dansant, en communiquant via les réseaux sociaux…), mais c’est aussi le droit à être informé et à pouvoir diffuser des informations. Toute restriction de la liberté d’expression doit poursuivre un objectif légitime : le respect des droits ou de la réputation d’autrui, la sauvegarde de la sécurité nationale, de l’ordre public, de la santé publique ou des bonnes mœurs"
 
 Répartis ton groupe en sous-groupes de 5 à 7 personnes. Distribue à chaque groupe l’annexe_E_13.3_Affirmations. Demande à chacun des groupes de compléter le tableau selon ce qu’ils pensent classer. Les participants doivent mettre une croix dans la ou les colonne(s) appropriée(s).
 
@@ -215,7 +215,7 @@ Discutez ensemble si vous pensez que certaines limites ont été franchies. Les 
 
 Étape 3 : Participer à une action Amnesty International
 
-Avec le groupe, participez à une « Action Urgente » d’Amnesty International.  Il s’agit d’agir en quelques minutes pour des personnes en danger. Simple et efficace, de mode d’action a du poids. Les Actions urgentes sont des alertes que vous lancez pour défendre une personne faisant face à une situation dramatique qui nécessite une réaction immédiate. Condamnation à mort, emprisonnement, expulsion forcée... Dès qu’un cas est identifié, Amnesty déclenche une Action urgente, et la publie sur leur site.
+Avec le groupe, participez à une "Action Urgente" d’Amnesty International.  Il s’agit d’agir en quelques minutes pour des personnes en danger. Simple et efficace, de mode d’action a du poids. Les Actions urgentes sont des alertes que vous lancez pour défendre une personne faisant face à une situation dramatique qui nécessite une réaction immédiate. Condamnation à mort, emprisonnement, expulsion forcée... Dès qu’un cas est identifié, Amnesty déclenche une Action urgente, et la publie sur leur site.
 
 Infos pour l’animateur
 

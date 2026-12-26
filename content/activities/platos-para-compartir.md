@@ -183,7 +183,7 @@ Organizá una comida compartida donde cada persona trae un plato y todos adivina
 ## Cierre
 - ¿Qué nutrientes encontraste en los platos?
 - ¿Qué plato te pareció más nutritivo?
-- ¿Qué compromiso adquieres para incluir más nutrientes en tu dieta?
+- ¿Qué compromiso asumís para incluir más nutrientes en tu dieta?
 
 ---
 ## Texto original completo de la actividad

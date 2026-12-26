@@ -4,14 +4,14 @@ duration: "6 semanas"
 duration_detail: "Un mes y medio, en paralelo con otras actividades, hasta el campamento."
 layout: "layouts/activity.njk"
 permalink: "/activities/congreso-de-inventores/"
-description: "Antes de un campamento, cada patrulla detecta una necesidad de la vida en campamento, diseña un invento que la resuelva y presenta su maqueta en un «Congreso de Inventores»; el invento elegido (o todos) se construye y se prueba en el campamento."
+description: "Antes de un campamento, cada patrulla detecta una necesidad de la vida en campamento, diseña un invento que la resuelva y presenta su maqueta en un \"Congreso de Inventores\"; el invento elegido (o todos) se construye y se prueba en el campamento."
 summary: "Inventar algo que mejore el campamento, presentarlo y probarlo de verdad."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para jóvenes de 11 a 15 años» (2003), ficha de actividad «Congreso de inventores», área Creatividad, p. 37. Idea original: Provincia de Puebla, Equipo REME México, y Equipo REME Brasil"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para jóvenes de 11 a 15 años\" (2003), ficha de actividad \"Congreso de inventores\", área Creatividad, p. 37. Idea original: Provincia de Puebla, Equipo REME México, y Equipo REME Brasil"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para jóvenes de 11 a 15 años» (2003)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para jóvenes de 11 a 15 años\" (2003)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -53,7 +53,7 @@ tags:
   - "feria-cientifica"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/Act_Educativas_11_15.pdf"
-    caption: "«Actividades educativas para jóvenes de 11 a 15 años» (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para jóvenes de 11 a 15 años\" (REME, 2003), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -122,7 +122,7 @@ rama_rovers: []
 # Congreso de Inventores
 
 ## Resumen
-Cada patrulla diseña y construye un elemento que mejore la vida en campamento. Después de probarlo «en el terreno», pasa a formar parte del equipo de la patrulla o de la Unidad. Se puede sumar al programa aunque no se haya elegido para el ciclo, sobre todo para levantar el entusiasmo antes de un campamento largo.
+Cada patrulla diseña y construye un elemento que mejore la vida en campamento. Después de probarlo "en el terreno", pasa a formar parte del equipo de la patrulla o de la Unidad. Se puede sumar al programa aunque no se haya elegido para el ciclo, sobre todo para levantar el entusiasmo antes de un campamento largo.
 
 ## Objetivos
 - Aprender a reconocer necesidades y darles soluciones adecuadas.
@@ -148,11 +148,11 @@ Antes de levantar el campamento, la Unidad comenta el trabajo y los resultados. 
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. «Congreso de inventores». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2003). *Actividades educativas para jóvenes de 11 a 15 años*. Santiago de Chile. "Congreso de inventores". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Congreso de inventores» del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Congreso de inventores" del libro *Actividades educativas para jóvenes de 11 a 15 años* (REME, 2003), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **CONGRESO DE INVENTORES**
 

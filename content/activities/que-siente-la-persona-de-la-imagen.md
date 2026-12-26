@@ -8,7 +8,7 @@ summary: "Adivinar qué siente la persona de cada imagen."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Devine l'émotion» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Devine l'émotion\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/que-siente-la-persona-de-la-imagen.jpg"
@@ -51,13 +51,13 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1220-devine_emotion"
-    caption: "Ficha original: «Devine l'émotion» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Devine l'émotion\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
     icon: "link"
   - url: "https://papapositive.fr/20-scenes-pour-developper-lempathie-des-enfants-2/"
-    caption: "«20 scènes pour développer l’empathie des enfants» (Papa Positive, en francés)"
+    caption: "\"20 scènes pour développer l’empathie des enfants\" (Papa Positive, en francés)"
     icon: "link"
 files: []
 references:
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio «Papa Positive»."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio \"Papa Positive\"."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -117,7 +117,7 @@ rama_rovers:
 # ¿Qué Siente la Persona de la Imagen?
 
 ## Resumen
-Una variante de las actividades con tarjetas de emociones: el grupo mira imágenes de la vida diaria y cada uno elige qué emoción cree que siente la persona de la imagen. Así reconocen, nombran y entienden las emociones, y descubren que una misma situación se puede vivir de formas distintas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+Una variante de las actividades con tarjetas de emociones: el grupo mira imágenes de la vida diaria y cada uno elige qué emoción cree que siente la persona de la imagen. Así reconocen, nombran y entienden las emociones, y descubren que una misma situación se puede vivir de formas distintas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -138,15 +138,15 @@ Elegí imágenes de escenas cotidianas: scouts divirtiéndose en un campamento, 
 Es importante aclarar que no hay respuestas correctas: cada uno puede ver cosas distintas en la misma escena, y eso también nos dice algo de cómo la viviríamos nosotros.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
-- **Tarjetas de emociones:** Les Scouts usa su propio juego de «cartes Émotions-Besoins» (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
+- **Tarjetas de emociones:** Les Scouts usa su propio juego de "cartes Émotions-Besoins" (emociones y necesidades). Sirve cualquier juego de tarjetas con caritas o fotos que muestren emociones (alegría, tristeza, enojo, miedo, asco y sus matices) y una lista de necesidades.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Devine l'émotion»
+### Tous: "Devine l'émotion"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1220-devine_emotion>
 
@@ -184,7 +184,7 @@ Objectifs
 
 Activité
 
-Ceci est une variante de l’activité « Découvrir ses émotions – vivre différemment ses émotions » du jeu de cartes émotions.
+Ceci est une variante de l’activité "Découvrir ses émotions – vivre différemment ses émotions" du jeu de cartes émotions.
 
 Le but de l’activité de deviner les émotions ressenties par la ou les personne(s) présente(s) sur l’image et de poser une carte émotion dessus.
 

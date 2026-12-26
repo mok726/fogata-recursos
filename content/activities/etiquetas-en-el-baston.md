@@ -153,7 +153,7 @@ Es una carrera de liebres y sabuesos común, pero las liebres dejan, junto a cad
 ## Desarrollo
 Una versión de la carrera de papelitos en la que cada uno junta puntos en su bastón.
 
-Una «carrera de papelitos» es un juego de rastreo: unos jugadores, las «liebres», salen primero y van dejando un rastro (papelitos u otras marcas) y los demás, los «sabuesos», tienen que seguirlo para alcanzarlas.
+Una "carrera de papelitos" es un juego de rastreo: unos jugadores, las "liebres", salen primero y van dejando un rastro (papelitos u otras marcas) y los demás, los "sabuesos", tienen que seguirlo para alcanzarlas.
 
 1. Se juega como una carrera de papelitos común, pero las liebres llevan además etiquetas autoadhesivas chicas y redondas, como las que se usan para marcar precios.
 2. Cada vez que las liebres dejan una marca del rastro, ponen junto a ella, escondidas cerca, no más de dos etiquetas.
@@ -181,10 +181,10 @@ This game is played in the same way as an ordinary paper chase, except that the 
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 21: «Spot Your Staves». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. I (Scouting Games), juego 21: "Spot Your Staves". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

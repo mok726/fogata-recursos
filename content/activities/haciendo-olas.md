@@ -180,7 +180,7 @@ Experimentá cómo se forman las olas usando una bandeja, agua y un abanico.
 ## Cierre
 - ¿Cómo se forman las olas?
 - ¿Cómo afectan las olas la línea costera?
-- ¿Qué compromiso adquieres para cuidar el océano?
+- ¿Qué compromiso asumís para cuidar el océano?
 
 ---
 ## Texto original completo de la actividad

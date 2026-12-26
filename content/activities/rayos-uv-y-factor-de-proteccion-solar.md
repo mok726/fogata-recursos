@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Cuaderno de Trabajo Solar (2022) - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -174,7 +174,7 @@ Investiguen qué dicen los envases de protector solar. ¿El FPS protege contra l
 2. ¿Qué otras formas de protección existen además del protector?
 3. ¿Qué reglas de cuidado del sol queremos para nuestros campamentos?
 
-> **Nota para el educador:** el cálculo de «cuánto tiempo podés estar al sol» con un FPS es solo orientativo. Depende del tipo de piel, de la hora, del índice UV y de cuánto producto se aplica. El protector no reemplaza la sombra, la ropa y evitar el sol del mediodía. En Argentina, por ejemplo, el Servicio Meteorológico Nacional publica el índice UV diario.
+> **Nota para el educador:** el cálculo de "cuánto tiempo podés estar al sol" con un FPS es solo orientativo. Depende del tipo de piel, de la hora, del índice UV y de cuánto producto se aplica. El protector no reemplaza la sombra, la ropa y evitar el sol del mediodía. En Argentina, por ejemplo, el Servicio Meteorológico Nacional publica el índice UV diario.
 
 ## Texto original completo de la actividad
 

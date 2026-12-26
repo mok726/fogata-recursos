@@ -85,7 +85,7 @@ references:
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/RCP/preguntas"
   - title: "Ministerio de Salud de la Nación: Atragantamiento"
     url: "https://www.argentina.gob.ar/salud/primerosauxilios/situaciones/atragantamiento"
-  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): «RCP y DEA. Guía del alumno» (2026), basada en AIDER, «Primeros Socorros Estándares con RCP y DEA» (Canadá, 2026). Solo se cita, no se reproduce."
+  - title: "ACES (Asociación para la Capacitación en Emergencias y Socorros): \"RCP y DEA. Guía del alumno\" (2026), basada en AIDER, \"Primeros Socorros Estándares con RCP y DEA\" (Canadá, 2026). Solo se cita, no se reproduce."
     url: "https://www.acesint.org"
 
 # ========== LICENCIA ==========
@@ -157,7 +157,7 @@ rama_rovers:
 Que un chico o un bebé tenga un paro es raro, y por eso casi nadie se prepara. Pero si pasa, en una casa, una plaza o un campamento, la ambulancia tarda, y lo que haga quien esté al lado en esos minutos puede cambiar todo. Haber hecho esta actividad, aunque sea una vez y aunque sea básica, no te convierte en experto, pero te da **una chance más** de actuar en vez de quedarte paralizado. Si nadie más actúa, intentarlo siempre es mejor que no hacer nada.
 
 ## Resumen
-Para quienes ya practicaron la RCP de adultos (**[«Las Manos que Salvan»](/activities/las-manos-que-salvan/)**), esta ficha muestra **qué cambia** en un chico (de 1 año hasta la pubertad) y en un bebé (menor de 1 año): con qué se comprime, cuánto se hunde el pecho, por qué las respiraciones importan más y cómo se usa el DEA. Se practica en dos estaciones, sobre maniquíes o muñecos.
+Para quienes ya practicaron la RCP de adultos (**["Las Manos que Salvan"](/activities/las-manos-que-salvan/)**), esta ficha muestra **qué cambia** en un chico (de 1 año hasta la pubertad) y en un bebé (menor de 1 año): con qué se comprime, cuánto se hunde el pecho, por qué las respiraciones importan más y cómo se usa el DEA. Se practica en dos estaciones, sobre maniquíes o muñecos.
 
 ## Objetivos
 - Reconocer un paro en un chico o un bebé y pedir ayuda enseguida.
@@ -167,12 +167,12 @@ Para quienes ya practicaron la RCP de adultos (**[«Las Manos que Salvan»](/act
 - Tener claro que esto es una orientación y que el entrenamiento real se hace en un curso.
 
 ## Preparación
-- Requiere haber hecho antes **[«Las Manos que Salvan»](/activities/las-manos-que-salvan/)**.
+- Requiere haber hecho antes **["Las Manos que Salvan"](/activities/las-manos-que-salvan/)**.
 - Conseguí al instructor y los maniquíes. Los de bebé se pueden pedir a bomberos, Cruz Roja, hospitales o empresas de capacitación.
-- Armá dos estaciones: una «chico» en el piso, con colchoneta, y una «bebé» sobre una mesa firme.
+- Armá dos estaciones: una "chico" en el piso, con colchoneta, y una "bebé" sobre una mesa firme.
 
 ## Desarrollo
-1. **Lo que es igual (10 min).** El instructor repasa en voz alta: escena segura, «¿me escuchás?» (al bebé se le toca la planta del pie), pedir ayuda y que alguien llame al **107** con altavoz, mirar si respira hasta 10 segundos. Si no respira o solo boquea, es un paro.
+1. **Lo que es igual (10 min).** El instructor repasa en voz alta: escena segura, "¿me escuchás?" (al bebé se le toca la planta del pie), pedir ayuda y que alguien llame al **107** con altavoz, mirar si respira hasta 10 segundos. Si no respira o solo boquea, es un paro.
 2. **Lo que cambia (5 min).** El instructor lo muestra en cada maniquí:
 
    | | **Chico** (1 año a pubertad) | **Bebé** (menor de 1 año) |
@@ -186,8 +186,8 @@ Para quienes ya practicaron la RCP de adultos (**[«Las Manos que Salvan»](/act
 
 3. **¿Por qué importan las respiraciones?** En los adultos el paro suele empezar en el corazón; en chicos y bebés casi siempre empieza porque les faltó el aire (atragantamiento, ahogamiento, una enfermedad respiratoria). Por eso, **quien sepa dar respiraciones y tenga máscara, que las dé**. Quien no sepa, no pueda o no quiera, que haga **solo compresiones**: siempre es mejor que no hacer nada.
 4. **Si estás solo.** Gritá pidiendo ayuda y llamá al 107 con el altavoz mientras empezás. Si no tenés teléfono y no hay nadie, hacé unos 2 minutos de RCP antes de ir a buscar ayuda (a un bebé lo podés llevar en brazos).
-5. **Estación «chico» (25 min).** Cada participante hace ciclos de 30 compresiones con una mano y 2 respiraciones con máscara sobre el maniquí; el instructor corrige la profundidad. Relevos cada 2 minutos.
-6. **Estación «bebé» (25 min).** Sobre la mesa: dos dedos debajo de la línea de las tetillas, compresiones cortas y rápidas; respiraciones cubriendo boca y nariz, apenas lo justo para que el pecho suba. Se prueban también los dos pulgares rodeando el pecho, que cansa menos.
+5. **Estación "chico" (25 min).** Cada participante hace ciclos de 30 compresiones con una mano y 2 respiraciones con máscara sobre el maniquí; el instructor corrige la profundidad. Relevos cada 2 minutos.
+6. **Estación "bebé" (25 min).** Sobre la mesa: dos dedos debajo de la línea de las tetillas, compresiones cortas y rápidas; respiraciones cubriendo boca y nariz, apenas lo justo para que el pecho suba. Se prueban también los dos pulgares rodeando el pecho, que cansa menos.
 7. **El DEA (5 min).** En menores de 8 años se usan parches **pediátricos** si hay; si no, los de adulto. Si en un chico chico o un bebé los parches se tocarían, uno va en el centro del pecho y el otro en la espalda, entre los omóplatos. El DEA es seguro en chicos.
 
 ## Cierre

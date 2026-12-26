@@ -4,7 +4,7 @@ title: "La Fiesta del Compartir de la Manada"
 duration: "30 a 45 min"
 layout: "layouts/activity.njk"
 permalink: "/activities/la-fiesta-del-compartir-de-la-manada/"
-description: "Dos cuentos sobre ayudar a los demás (el ángel del aire y «El príncipe feliz» de Oscar Wilde) y un compromiso de Buena Acción escrito en un ángel o un hada."
+description: "Dos cuentos sobre ayudar a los demás (el ángel del aire y \"El príncipe feliz\" de Oscar Wilde) y un compromiso de Buena Acción escrito en un ángel o un hada."
 summary: "Dos cuentos sobre ayudar y un compromiso de Buena Acción."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 permiso_opcional:
   - pastoral-la-salle
 
@@ -85,7 +85,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad de ASDE - Scouts de España, publicada en «Aprendiendo a ser II» (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
+  note: "Actividad de ASDE - Scouts de España, publicada en \"Aprendiendo a ser II\" (2011) bajo licencia Creative Commons Reconocimiento-NoComercial (BY-NC 3.0), que permite obras derivadas sin uso comercial. ASDE la elaboró a partir de actividades de Pastoral de La Salle, adaptadas por ASDE - Scouts de España; sus autores se citan entre las fuentes. La adaptación es de Fogata de Recursos y se comparte bajo CC BY-NC-SA 4.0. El material adicional (los cuentos y canciones que cita la actividad) pertenece a sus autores: no se reproduce por no contar con su permiso, solo se enlaza o se cita."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -94,7 +94,7 @@ attributions:
     role: "autora de las actividades originales"
     year: 2011
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -154,8 +154,8 @@ Una celebración para que los lobatos piensen en sí mismos y en lo que son capa
 ## Desarrollo
 1. **Ambientación.** Con música, recuerden lo importante que es compartir, algo que vienen trabajando desde Castores.
 2. **Los cuentos.**
-   - «El bondadoso ángel aire»: cuatro ángeles (tierra, fuego, agua y aire) ayudan a las personas. El aire le pide a Dios más fuerza para ayudar a los chicos que tienen frío, a los campesinos con calor, a los aviones en peligro y a las aves que migran. (El texto está en el original, al pie; es de Juan Gabriel Marcelo Lalupú.)
-   - «El príncipe feliz», de Oscar Wilde: pueden leerlo completo en cualquier edición; es de dominio público.
+   - "El bondadoso ángel aire": cuatro ángeles (tierra, fuego, agua y aire) ayudan a las personas. El aire le pide a Dios más fuerza para ayudar a los chicos que tienen frío, a los campesinos con calor, a los aviones en peligro y a las aves que migran. (El texto está en el original, al pie; es de Juan Gabriel Marcelo Lalupú.)
+   - "El príncipe feliz", de Oscar Wilde: pueden leerlo completo en cualquier edición; es de dominio público.
 3. **Preguntas:**
    - ¿Qué quería el ángel del aire? ¿Y el príncipe feliz?
    - ¿Alguna vez desearon tener cerca a alguien que los ayude? ¿Cuándo?

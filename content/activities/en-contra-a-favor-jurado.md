@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -80,7 +80,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -165,7 +165,7 @@ Escribí el **acta de acusación**: qué se juzga y por qué. Dos casos de ejemp
 ### Variantes
 Repetir con los roles invertidos: quienes estaban en contra ahora defienden. También es muy buena para rovers y para el equipo de dirigentes.
 
-> **Nota para el educador:** la técnica del Jurado 13 aparece en libros de educación popular, como «Técnicas participativas para la educación popular» (Vargas, Bustillos y Marfán). Hoy el enfoque de la inclusión parte de los derechos y de lo que la persona quiere y puede: aprovechá el debate para mostrarlo.
+> **Nota para el educador:** la técnica del Jurado 13 aparece en libros de educación popular, como "Técnicas participativas para la educación popular" (Vargas, Bustillos y Marfán). Hoy el enfoque de la inclusión parte de los derechos y de lo que la persona quiere y puede: aprovechá el debate para mostrarlo.
 
 ## Cierre
 ¿Qué fue más fácil, estar a favor o en contra? Muchas veces el miedo a incluir viene de no conocer. ¿Qué aprendimos? ¿Cambiamos alguna actitud?

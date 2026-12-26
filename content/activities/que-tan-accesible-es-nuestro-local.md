@@ -70,7 +70,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Discover how accessible your meeting place is» (The Scout Association)"
+  - title: "Idea de base: \"Discover how accessible your meeting place is\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/discover-how-accessible-your-meeting-place-is/"
 
 # ========== LICENCIA ==========
@@ -173,5 +173,5 @@ Armá una lista de control con preguntas como:
 - ¿Qué mejora vamos a hacer primero?
 
 ## Notas para el educador
-- Tratá el tema con respeto y en primera persona: nadie es «un discapacitado», es una persona con discapacidad.
+- Tratá el tema con respeto y en primera persona: nadie es "un discapacitado", es una persona con discapacidad.
 - La actividad también se puede hacer en otro lugar del barrio (una biblioteca, un club), siempre pidiendo permiso antes.

@@ -3,14 +3,14 @@ title: "Dedos Titiriteros"
 duration: "1 hora"
 layout: "layouts/activity.njk"
 permalink: "/activities/dedos-titiriteros/"
-description: "Cada protagonista inventa un personaje y lo dibuja y viste en uno de sus dedos; en grupos de 5 o 6 inventan una historia que reúna a todos sus personajes y la presentan en «La Gran Función de Dedos Titiriteros»."
+description: "Cada protagonista inventa un personaje y lo dibuja y viste en uno de sus dedos; en grupos de 5 o 6 inventan una historia que reúna a todos sus personajes y la presentan en \"La Gran Función de Dedos Titiriteros\"."
 summary: "Títeres de dedo inventados por cada uno, una historia por grupo y una gran función."
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «Dedos titiriteros», área Creatividad, p. 39. Idea original: Ramiro Alexandro, REME Uruguay. Redacción: Carolina Carrasco"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"Dedos titiriteros\", área Creatividad, p. 39. Idea original: Ramiro Alexandro, REME Uruguay. Redacción: Carolina Carrasco"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -54,7 +54,7 @@ tags:
   - "cuentos"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -117,7 +117,7 @@ rama_rovers: []
 # Dedos Titiriteros
 
 ## Resumen
-Cada uno inventa un personaje, lo dibuja en uno de sus dedos y lo viste con retazos y lana. En grupos inventan una historia donde se encuentren todos sus personajes y la presentan detrás de un telón en «La Gran Función de Dedos Titiriteros».
+Cada uno inventa un personaje, lo dibuja en uno de sus dedos y lo viste con retazos y lana. En grupos inventan una historia donde se encuentren todos sus personajes y la presentan detrás de un telón en "La Gran Función de Dedos Titiriteros".
 
 ## Objetivos
 - Estimular la imaginación.
@@ -130,7 +130,7 @@ Cada uno inventa un personaje, lo dibuja en uno de sus dedos y lo viste con reta
 
 ## Desarrollo
 1. Para entusiasmarlos, recuerden personajes de cuentos, películas o series. Charlen que muchas veces los personajes se crean exagerando rasgos de alguien real o imaginario.
-2. Cada uno «piensa» su personaje sin más límite que la imaginación: cómo es, su cara, su pelo, su voz, su ropa, su comida preferida… Cuando lo tiene, lo dibuja y viste en uno de sus dedos. Se puede aprovechar cada dedo: un señor bajito y gordo en el pulgar, un nene en el meñique, alguien flaco y de carácter fuerte en el índice.
+2. Cada uno "piensa" su personaje sin más límite que la imaginación: cómo es, su cara, su pelo, su voz, su ropa, su comida preferida… Cuando lo tiene, lo dibuja y viste en uno de sus dedos. Se puede aprovechar cada dedo: un señor bajito y gordo en el pulgar, un nene en el meñique, alguien flaco y de carácter fuerte en el índice.
 3. En grupos de 5 o 6, inventan una historia corta que incluya a todos los personajes. Seguro salen relaciones fabulosas y graciosas: mejor. Intervení solo si un grupo se traba.
 4. Unos minutos de ensayo. No hace falta guion ni memorizar: alcanza con tener clara la idea y animarse a improvisar.
 5. Mientras tanto, armá el escenario: una sábana o tela estirada a una altura que tape a los titiriteros. El público, bien cerca del telón para ver los títeres.
@@ -141,11 +141,11 @@ Charlen sobre lo que hicieron y propongan variantes para la próxima vez.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «Dedos titiriteros». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "Dedos titiriteros". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «Dedos titiriteros» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "Dedos titiriteros" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **DEDOS TITIRITEROS**
 

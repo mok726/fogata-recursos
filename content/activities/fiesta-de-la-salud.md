@@ -187,7 +187,7 @@ Organizá un Día de la Salud en tu comunidad con actividades divertidas, juegos
 ## Cierre
 - ¿Qué aprendiste sobre la salud y la nutrición?
 - ¿Cómo te sentiste al participar en las actividades?
-- ¿Qué compromiso adquieres para llevar un estilo de vida más saludable?
+- ¿Qué compromiso asumís para llevar un estilo de vida más saludable?
 
 ---
 ## Texto original completo de la actividad

@@ -143,10 +143,10 @@ rama_rovers:
 # Saltar en un Pie
 
 ## Resumen
-Una prueba de equilibrio y resistencia para lobatos: cruzar un «río» saltando en un solo pie, sin parar.
+Una prueba de equilibrio y resistencia para lobatos: cruzar un "río" saltando en un solo pie, sin parar.
 
 ## Desarrollo
-1. Se marca en el suelo un «río»: dos líneas que hacen de orillas, con algunas «piedras» para pisar (dibujadas con tiza o marcadas con aros o cartones) y un «vado», que es una parte poco profunda por donde se puede cruzar.
+1. Se marca en el suelo un "río": dos líneas que hacen de orillas, con algunas "piedras" para pisar (dibujadas con tiza o marcadas con aros o cartones) y un "vado", que es una parte poco profunda por donde se puede cruzar.
 2. El lobato se para en una orilla y tiene que cruzar hasta la otra saltando en un pie, de punta a punta.
 3. No puede descansar en ninguna de las dos orillas: tiene que seguir saltando todo el tiempo, sin apoyar el otro pie.
 

@@ -4,12 +4,12 @@ duration: "30 minutos"
 duration_detail: "30 minutos. El desafío (11 años o más) dura una semana."
 layout: "layouts/activity.njk"
 permalink: "/activities/tiempo-de-pantalla/"
-description: "Con cinco fichas de 30 minutos, cada equipo «compra» en una tienda las actividades de su tarde ideal, pero la tienda tiene trampa: casi todo es de pantalla. Después, el desafío de una semana con no más de dos horas de pantalla por día y un registro de en qué se usó cada ficha."
+description: "Con cinco fichas de 30 minutos, cada equipo \"compra\" en una tienda las actividades de su tarde ideal, pero la tienda tiene trampa: casi todo es de pantalla. Después, el desafío de una semana con no más de dos horas de pantalla por día y un registro de en qué se usó cada ficha."
 summary: "Darse cuenta de cuánto tiempo pasamos frente a la pantalla y equilibrarlo."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): «Tiempo en línea / Un desafío» (p. 71-76)"
+  - "AMGS – Surf Smart 2.0 – Generación Digital (4.ª edición, 2025): \"Tiempo en línea / Un desafío\" (p. 71-76)"
 original: false
 Origin: "AMGS - Surf Smart 2.0"
 version: "DRAFT"
@@ -29,7 +29,7 @@ age_group:
 momento: "día o noche"
 materials:
   - "Tarjetas de actividades (en la ficha)"
-  - "5 fichas de «30 minutos» por equipo"
+  - "5 fichas de \"30 minutos\" por equipo"
   - "Lápices"
   - "Para el desafío: 3 fichas por día por persona y una planilla de registro semanal"
 tools: []
@@ -139,14 +139,14 @@ Todo el tiempo que pasamos mirando tele, usando la compu o internet, mandando me
 
 ## Preparación
 - Armá tarjetas con dibujos o fotos de actividades (lista de abajo; podés cambiarlas según el grupo). **Poné muchas tarjetas de pantalla y pocas de las otras**, sin que el grupo lo sepa: así, cuando lleguen los últimos equipos, sólo van a quedar actividades de pantalla.
-- Recortá 5 fichas de «30 minutos» por equipo.
+- Recortá 5 fichas de "30 minutos" por equipo.
 
 **Actividades para la tienda:** jugar juegos de mesa con la familia o amigos · ir a la plaza · ir a la playa o al río · ver una película en una plataforma · ir al cine · leer un libro · escuchar música · probar una aplicación nueva · ir a ver un partido · mirar videos en YouTube · comprar en línea · recorrer tu red social favorita · crear contenido para tu red favorita · plantar flores · practicar tu deporte favorito · jugar videojuegos con amigos · mirar tu serie favorita · leer noticias o chismes en internet · jugar en el celular · chatear con amigos o familia · transmitir en vivo tu tarde ideal · sacar fotos de una de las actividades que compraste.
 
 ## Desarrollo
 1. En grupos chicos, cada equipo planifica su tarde ideal.
 2. Tienen 5 fichas; cada ficha compra una actividad de 30 minutos.
-3. Se toman 5 minutos para mirar la lista y decidir. Después, un representante por equipo va a la «tienda» (vos) a cambiar las fichas por tarjetas.
+3. Se toman 5 minutos para mirar la lista y decidir. Después, un representante por equipo va a la "tienda" (vos) a cambiar las fichas por tarjetas.
 4. Cuando todos compraron, charlen qué es el tiempo de pantalla y nombren las pantallas que tienen en casa. Contá que podían elegir entre actividades con y sin pantalla. Cada equipo cuenta qué eligió y por qué:
    - ¿Todos eligieron actividades de pantalla? ¿Qué les gusta de ellas?
    - ¿Y las actividades sin pantalla? ¿Qué las hace lindas?
@@ -162,9 +162,9 @@ Todo el tiempo que pasamos mirando tele, usando la compu o internet, mandando me
 - **Consejo:** pongan una alarma cuando jueguen o usen pantallas para acordarse de tomar un descanso.
 
 ## Notas para el educador
-- **Sobre el original:** «Surf Smart 2.0» (en español, «Navegación Inteligente 2.0») es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad «Tiempo en línea / Un desafío», traducida al rioplatense y adaptada.
+- **Sobre el original:** "Surf Smart 2.0" (en español, "Navegación Inteligente 2.0") es el programa de seguridad y ciudadanía digital de la AMGS, para grupos de 5 a 25 años, sólo de chicas o mixtos. Esta ficha es la actividad "Tiempo en línea / Un desafío", traducida al rioplatense y adaptada.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad «Tiempo en línea / Un desafío».
+Asociación Mundial de las Guías Scouts. 2025. *Surf Smart 2.0: Generación Digital* (Navegación Inteligente 2.0), 4.ª edición en español. Londres: WAGGGS. Actividad "Tiempo en línea / Un desafío".

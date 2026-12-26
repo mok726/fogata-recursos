@@ -177,7 +177,7 @@ Evaluá tus hábitos de higiene personal y en casa, y buscá formas de mejorarlo
 ## Cierre
 - ¿Qué hábitos de higiene podés mejorar?
 - ¿Cómo afectaría a tu vida una mejor higiene?
-- ¿Qué compromiso adquieres para mantenerte limpio?
+- ¿Qué compromiso asumís para mantenerte limpio?
 
 ---
 ## Texto original completo de la actividad

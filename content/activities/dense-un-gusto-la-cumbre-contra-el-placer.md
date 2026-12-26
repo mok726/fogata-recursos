@@ -8,7 +8,7 @@ summary: "Juntar placeres contra la cumbre y planear un momento de puro disfrute
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Faites-vous plaisir!» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Faites-vous plaisir!\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/924-faites-vous_plaisir_pionniers_fiche_8"
-    caption: "Ficha original: «Faites-vous plaisir!» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Faites-vous plaisir!\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -69,7 +69,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -132,7 +132,7 @@ En la última cumbre, los grandes líderes decidieron que el placer frena el des
 
 1. **Un pequeño placer (5 min).** Cada uno anota en un papel el último placer que vivió esta semana, aunque sea algo muy chiquito. Quien quiera lo comparte. Después de definir juntos qué es el placer, arranca el juego de pistas.
 2. **La historia (3 min).** En la última cumbre, los grandes líderes políticos llegaron a la conclusión de que todo placer frena el desarrollo económico de la sociedad. Así que la Comunidad va a juntar la mayor cantidad posible de placeres para darles un lugar de honor en nuestras vidas.
-3. **¡Vamos! (50 min).** Por equipos, salen a buscar placeres en un juego de pistas. La meta es juntar la mayor cantidad posible (por ejemplo, caramelos o pelotitas de cotillón). En cada posta hay un dirigente. Siempre se llevan el pequeño placer, porque no hay respuestas buenas ni malas. Las postas son las mismas siete de Scouts, con un cambio en la posta 4: «¿Mirar una película con tus amigos o mirarla solo?».
+3. **¡Vamos! (50 min).** Por equipos, salen a buscar placeres en un juego de pistas. La meta es juntar la mayor cantidad posible (por ejemplo, caramelos o pelotitas de cotillón). En cada posta hay un dirigente. Siempre se llevan el pequeño placer, porque no hay respuestas buenas ni malas. Las postas son las mismas siete de Scouts, con un cambio en la posta 4: "¿Mirar una película con tus amigos o mirarla solo?".
 4. **La defensa (2 min).** Al terminar, los equipos les presentan a los grandes líderes políticos (el equipo de dirigentes) sus argumentos a favor del placer.
 5. **Una reunión de puro gusto (45 min).** Organicen un momento para que planeen juntos un día perfecto para vivir en el campamento, lleno de cosas que les gusten.
    - Cada uno piensa todo lo que le gustaría hacer en su día perfecto de campamento.
@@ -151,9 +151,9 @@ Charlen un momento: ¿qué placeres descubrieron? ¿Hay algo que les guste y que
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Pionniers: «Faites-vous plaisir!»
+### Pionniers: "Faites-vous plaisir!"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/924-faites-vous_plaisir_pionniers_fiche_8>
 
@@ -201,7 +201,7 @@ Il n’y a pas de bonne ou mauvaise réponse, l’importance est de discuter en 
 
 - Tu préfères chanter seul sous la douche ou faire un karaoké avec des amis ?
 - Tu préfères regarder un film avec ton/tes super/s pote/s ou regarder ton film tout(e) seul(e) ?
-- Tu décides d’aller à la pizzeria du coin avec tes amis, tu préfères manger une seule pizza tout(e) seul(e) ou faire « moit’ moit’ » avec ton pote pour goûter plusieurs pizzas ?
+- Tu décides d’aller à la pizzeria du coin avec tes amis, tu préfères manger une seule pizza tout(e) seul(e) ou faire "moit’ moit’" avec ton pote pour goûter plusieurs pizzas ?
 
 5. Quel est la différence entre le bonheur et le plaisir ?
 
@@ -236,9 +236,9 @@ Découvre d’autres techniques de vote pour imaginer ta journée parfaite dans 
 
 Infos pour l’animateur
 
-Libre à toi de créer la « machine à déprime » comme bon te semble, sois créatif !
+Libre à toi de créer la "machine à déprime" comme bon te semble, sois créatif !
 
-Au lieu d’organiser une réunion plaisir à vivre pendant le camp, ce moment peut être prévu pour permettre aux pionniers de se mettre en projet pour leur Trek (cfr. p.84 dans « Balises pour l’animation scoute).
+Au lieu d’organiser une réunion plaisir à vivre pendant le camp, ce moment peut être prévu pour permettre aux pionniers de se mettre en projet pour leur Trek (cfr. p.84 dans "Balises pour l’animation scoute).
 
 - Matériel
 - Feuilles blanches, de quoi noter.

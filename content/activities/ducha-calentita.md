@@ -4,12 +4,12 @@ duration: "15 min"
 duration_detail: "Unos minutos por persona; se repite en distintas reuniones hasta que pasen todos."
 layout: "layouts/activity.njk"
 permalink: "/activities/ducha-calentita/"
-description: "Todos en ronda; uno se sienta en el centro con los ojos cerrados. Por turno, los demás se acercan y le dicen al oído algo lindo: una cualidad, un mensaje de aliento. Una «ducha» de palabras amables para cuidar el buen clima del grupo."
+description: "Todos en ronda; uno se sienta en el centro con los ojos cerrados. Por turno, los demás se acercan y le dicen al oído algo lindo: una cualidad, un mensaje de aliento. Una \"ducha\" de palabras amables para cuidar el buen clima del grupo."
 summary: "Una lluvia de palabras lindas al oído para uno del grupo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Douche chaude» (Tous)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Douche chaude\" (Tous)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/ducha-calentita.jpg"
@@ -51,7 +51,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1217-douche_chaude"
-    caption: "Ficha original: «Douche chaude» – Tous (Les Scouts, en francés)"
+    caption: "Ficha original: \"Douche chaude\" – Tous (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio «Papa Positive»."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos. La ficha original cita como fuente el sitio \"Papa Positive\"."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -114,7 +114,7 @@ rama_rovers:
 # Ducha Calentita
 
 ## Resumen
-Una ronda en la que uno se sienta en el centro, con los ojos cerrados, y los demás se acercan de a uno a decirle al oído algo lindo. Una «ducha» de palabras amables para desarrollar la empatía y cuidar un clima positivo en el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía».
+Una ronda en la que uno se sienta en el centro, con los ojos cerrados, y los demás se acercan de a uno a decirle al oído algo lindo. Una "ducha" de palabras amables para desarrollar la empatía y cuidar un clima positivo en el grupo. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía".
 
 ## Objetivos
 - Desarrollar la empatía.
@@ -129,15 +129,15 @@ Una ronda en la que uno se sienta en el centro, con los ojos cerrados, y los dem
 Repitan la actividad seguido, con distintos protagonistas, para que la amabilidad sea parte de la vida de la rama.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Buenas prácticas:** elegí bien el momento y generá un clima tranquilo, íntimo y cálido. Cuidá que todos tengan su turno en el centro (no siempre los más populares) y que los mensajes sean de verdad amables.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Tous: «Douche chaude»
+### Tous: "Douche chaude"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1217-douche_chaude>
 

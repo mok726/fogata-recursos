@@ -11,7 +11,7 @@ summary: "Entender para qué sirve la plata y qué cosas no puede comprar."
 author:
   - "Cuerpo de Paz de los Estados Unidos (Peace Corps)"
 source:
-  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): «Session #2: Let’s Talk about Money! Functions of Money»"
+  - "Peace Corps – Youth Livelihoods: Financial Literacy (M0092): \"Session #2: Let’s Talk about Money! Functions of Money\""
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -155,49 +155,49 @@ La sesión da a conocer las funciones del dinero en la economía y desafía a pe
 - Conseguí billetes y monedas.
 - Pegá el afiche de lo que quieren aprender, de la primera reunión.
 - Prepará una historia corta de cómo era el dinero antes en el país o la región (¿qué usaban los antepasados? ¿cuentas, conchillas, sal, cueros?).
-- Prepará estos afiches: **«Lo que se puede hacer con la plata»** (dos columnas: *Cosas que se pueden comprar y servicios que se pueden obtener* | *Otras cosas que la plata nos permite hacer: pedir prestado, ahorrar, invertir*), **«Las cuatro funciones del dinero»**, **«Las funciones del dinero y yo»** y **«Preguntas sobre la historia de Noemí y Manu»**.
+- Prepará estos afiches: **"Lo que se puede hacer con la plata"** (dos columnas: *Cosas que se pueden comprar y servicios que se pueden obtener* | *Otras cosas que la plata nos permite hacer: pedir prestado, ahorrar, invertir*), **"Las cuatro funciones del dinero"**, **"Las funciones del dinero y yo"** y **"Preguntas sobre la historia de Noemí y Manu"**.
 
 ## Desarrollo
 **Motivación: ideas sobre la plata (15 minutos)**
-1. Decí: «Todos usamos la plata para distintas cosas. Hoy vamos a responder estas preguntas: ¿Qué es la plata? ¿Qué nos ayuda a hacer? ¿Qué cosas no se pueden conseguir ni dar con plata? Para eso vamos a usar la historia de dos amigos imaginarios, Noemí y Manu, y la experiencia de ustedes».
-2. Preguntá: «¿Alguien sabe cómo hacía negocios o pagaba las cosas la gente de este país o de esta región antes de que existieran los billetes que conocemos?».
+1. Decí: "Todos usamos la plata para distintas cosas. Hoy vamos a responder estas preguntas: ¿Qué es la plata? ¿Qué nos ayuda a hacer? ¿Qué cosas no se pueden conseguir ni dar con plata? Para eso vamos a usar la historia de dos amigos imaginarios, Noemí y Manu, y la experiencia de ustedes".
+2. Preguntá: "¿Alguien sabe cómo hacía negocios o pagaba las cosas la gente de este país o de esta región antes de que existieran los billetes que conocemos?".
 3. Escuchá, confirmá lo que esté bien y contá la historia corta del dinero en el país o la región.
-4. Preguntá: «¿Qué cosas nos permite hacer hoy la plata como la conocemos, billetes y monedas?». Anotá las respuestas.
-5. Mostrá el afiche «Lo que se puede hacer con la plata» y, con el grupo, ubicá cada respuesta en la columna que corresponde.
-   - *Nota:* si no salen ejemplos para todas las columnas, agregalos vos. Respuestas esperadas en «Otras cosas que la plata nos permite hacer»: pagar sueldos, devolver deudas, conocer el valor o el costo de las cosas (bienes y servicios) para ahorrar para gastos futuros, etc.
+4. Preguntá: "¿Qué cosas nos permite hacer hoy la plata como la conocemos, billetes y monedas?". Anotá las respuestas.
+5. Mostrá el afiche "Lo que se puede hacer con la plata" y, con el grupo, ubicá cada respuesta en la columna que corresponde.
+   - *Nota:* si no salen ejemplos para todas las columnas, agregalos vos. Respuestas esperadas en "Otras cosas que la plata nos permite hacer": pagar sueldos, devolver deudas, conocer el valor o el costo de las cosas (bienes y servicios) para ahorrar para gastos futuros, etc.
 
 **Información (25 minutos)**
 
 *A. Qué es el dinero y para qué sirve*
-1. Mostrá el afiche y explicá: «El dinero muchas veces se define por sus cuatro funciones, es decir, por lo que le permite hacer a la gente:
+1. Mostrá el afiche y explicá: "El dinero muchas veces se define por sus cuatro funciones, es decir, por lo que le permite hacer a la gente:
    a. **Medio de cambio:** para pagar las cosas.
    b. **Unidad de valor:** para fijar el precio y saber cuánto cuestan las cosas.
    c. **Reserva de valor:** para guardar el valor de las cosas a lo largo del tiempo.
-   d. **Medio de pago futuro:** permite pagar cosas más adelante, como un sueldo o un préstamo».
+   d. **Medio de pago futuro:** permite pagar cosas más adelante, como un sueldo o un préstamo".
    - *Nota:* podés saltear los nombres técnicos y usar las letras (a, b, c, d) con ejemplos. Decidilo según el nivel de estudios del grupo.
 2. Explicá y trabajá cada función con estas notas:
    - **Medio de cambio:** la plata hace posible el intercambio de bienes y servicios. Es algo que la gente acepta a cambio de bienes y servicios, y te permite comprar lo que no tenés. Por ejemplo, si alguien tiene tomates y quiere comprar harina, no necesita encontrar a alguien que tenga harina y necesite tomates: vende los tomates en la feria y con esa plata compra la harina.
    - **Unidad de valor:** es la unidad con la que se expresa el valor de los bienes y servicios. Vamos a ver un ejemplo.
-3. Preguntá: «¿Cuánto sale el celular más barato del barrio?».
-   a. Elegí uno de los precios que digan y pedí que cada uno imagine cuánto costaría ese celular en «vacas» (cuántas vacas habría que cambiar por un celular). Es individual: no se cuentan las respuestas.
+3. Preguntá: "¿Cuánto sale el celular más barato del barrio?".
+   a. Elegí uno de los precios que digan y pedí que cada uno imagine cuánto costaría ese celular en "vacas" (cuántas vacas habría que cambiar por un celular). Es individual: no se cuentan las respuestas.
    b. Cada uno lee su respuesta.
    - *Nota:* no hace falta que sea una vaca; usá el animal que tenga sentido en el lugar (y evitá uno que sea sagrado para el grupo). Es un momento liviano que puede sacar risas, pero lo importante es que vean lo difícil que es ponerle precio a algo sin plata.
-   c. Marcá las diferencias de «precio» y lo difícil que es fijarlo: «El valor de cada bien o servicio se expresa como un precio, es decir, la cantidad de unidades de dinero necesarias para intercambiarlo. Si no hubiera plata, sería difícil dar el valor de un celular en vacas, como acaban de ver. Imagínense un celular que cueste una pata de vaca (¿qué hacen con el resto si nadie se lo quiere cambiar por otra cosa?), o un auto que cueste un millón de tomates. Para eso todos los tomates tendrían que tener la misma forma y el mismo peso y aguantar frescos mucho tiempo. Y todas las partes del auto (el caucho de las ruedas, el cuero de los asientos…) también tendrían precio en tomates».
+   c. Marcá las diferencias de "precio" y lo difícil que es fijarlo: "El valor de cada bien o servicio se expresa como un precio, es decir, la cantidad de unidades de dinero necesarias para intercambiarlo. Si no hubiera plata, sería difícil dar el valor de un celular en vacas, como acaban de ver. Imagínense un celular que cueste una pata de vaca (¿qué hacen con el resto si nadie se lo quiere cambiar por otra cosa?), o un auto que cueste un millón de tomates. Para eso todos los tomates tendrían que tener la misma forma y el mismo peso y aguantar frescos mucho tiempo. Y todas las partes del auto (el caucho de las ruedas, el cuero de los asientos…) también tendrían precio en tomates".
    - **Reserva de valor:** la plata sirve para guardar el valor de los bienes y servicios. En vez de guardar los tomates o las vacas, podés convertirlos y guardar el valor en plata (como la plata es una unidad de valor, quien la tiene puede gastarla más adelante a cambio de bienes y servicios). Algunas cosas no se pueden guardar mucho tiempo porque se echan a perder, como los tomates, los chocolates y algunos animales. Otras sí guardan valor (por ejemplo, edificios o terrenos), pero guardarlas puede tener un costo y no siempre se pueden convertir en plata sin perder algo de valor. Como reserva de valor, la plata se puede ahorrar en el banco, llevar encima o incluso mandar por el celular.
    - **Medio de pago futuro:** la plata se puede usar para pagos futuros. Por ejemplo, podés trabajar ahora y aceptar que te paguen dentro de un mes. O pedir prestada una suma hoy y devolverla después.
-4. Armá grupos de cuatro (que se numeren 1, 2, 3, 4 y se junten los del mismo número) y pedí que cada grupo encuentre un ejemplo de lo que nos permite hacer cada función: «La plata como [función] nos permite…». Pueden escribir en el afiche, en el pizarrón o en el piso, por turnos.
+4. Armá grupos de cuatro (que se numeren 1, 2, 3, 4 y se junten los del mismo número) y pedí que cada grupo encuentre un ejemplo de lo que nos permite hacer cada función: "La plata como [función] nos permite…". Pueden escribir en el afiche, en el pizarrón o en el piso, por turnos.
 
 *B. Los límites de la plata: lo que la plata no puede hacer*
-1. «Acabamos de ver que la plata tiene cuatro funciones, pero hay cosas que no puede comprar ni hacer: cosas que no tienen valor en plata. Por ejemplo:
+1. "Acabamos de ver que la plata tiene cuatro funciones, pero hay cosas que no puede comprar ni hacer: cosas que no tienen valor en plata. Por ejemplo:
    a. La plata no puede comprar sentimientos: el amor, las personas, la confianza…
    b. La plata no puede comprar derechos: el derecho a votar, etc.
-   c. La ley puede limitar el uso de la plata: los menores de 18 no pueden comprar cigarrillos».
+   c. La ley puede limitar el uso de la plata: los menores de 18 no pueden comprar cigarrillos".
    Usá los ejemplos de leyes del país que juntaste.
 2. Pedí a algunos voluntarios ejemplos de bienes, servicios u otras cosas que no se pueden cambiar ni hacer con plata.
    - *Nota:* después de esto podés hacer un recreo de 10 minutos.
 
 **Práctica: las funciones del dinero en una historia (45 minutos)**
-1. «Dos compañeros van a actuar una historia sobre la amistad entre Noemí y Manu. Después les voy a hacer unas preguntas sobre cómo se usa la plata en la historia».
+1. "Dos compañeros van a actuar una historia sobre la amistad entre Noemí y Manu. Después les voy a hacer unas preguntas sobre cómo se usa la plata en la historia".
    - *Nota:* si no conseguís voluntarios, leé la historia vos o repartí copias para que la lean. Si el grupo lee con facilidad, podés usar la primera historia (*Noemí y Manu*), que tiene más ejemplos.
 2. Después de la dramatización, que agradezcan a los actores. En grupos nuevos de cuatro, responden (afiche de preguntas):
    a. ¿Cómo se usa la plata en la historia?
@@ -207,7 +207,7 @@ La sesión da a conocer las funciones del dinero en la economía y desafía a pe
    - *Respuestas esperadas:* a. Manu venía ahorrando para comprarse un juego de pinceles. b. No guardan el valor porque no duran mucho ni se pueden llevar fácilmente, y es difícil usarlos para fijar el precio de distintas cosas. c. La amistad, el talento de Manu para pintar, la bondad de Noemí, etc.
 
 **Aplicación: la plata y mi vida (30 minutos)**
-1. Pegá el afiche «Las funciones del dinero y yo» y pedí que cada uno complete las frases con ejemplos de su vida:
+1. Pegá el afiche "Las funciones del dinero y yo" y pedí que cada uno complete las frases con ejemplos de su vida:
    - La plata como medio de cambio me permite…
    - La plata como forma de fijar precios y saber cuánto cuestan las cosas me permite…
    - La plata como reserva de valor me permite…
@@ -215,16 +215,16 @@ La sesión da a conocer las funciones del dinero en la economía y desafía a pe
    - Pero para mí, la plata no puede… [dos ejemplos]
    - *Respuestas esperadas:* comprarme un celular nuevo; saber de antemano cuánto sale el próximo pantalón; ahorrar para gastos futuros; devolver un préstamo que saqué el mes pasado. Recorré el lugar para ayudar; quizás tengas que dar ejemplos antes.
 2. Algunos voluntarios comparten sus respuestas.
-3. «Ya casi terminamos esta reunión sobre la plata. ¿Quién quiere contar qué ideas nuevas aprendió?». Escuchá y agradecé a todos.
+3. "Ya casi terminamos esta reunión sobre la plata. ¿Quién quiere contar qué ideas nuevas aprendió?". Escuchá y agradecé a todos.
 
 ## Cierre
-- Al irse, cada uno marca en la tabla de «Cosas que me gustaría aprender» (de la primera reunión) en qué columna está cada tema: *ya lo entiendo*, *todavía no lo entiendo*, *sé cómo usarlo*, *voy a empezar a usarlo* (5 minutos).
-- Los ejemplos de cada función, las respuestas sobre la historia y las frases de «Las funciones del dinero y yo» te muestran si se alcanzaron los objetivos.
+- Al irse, cada uno marca en la tabla de "Cosas que me gustaría aprender" (de la primera reunión) en qué columna está cada tema: *ya lo entiendo*, *todavía no lo entiendo*, *sé cómo usarlo*, *voy a empezar a usarlo* (5 minutos).
+- Los ejemplos de cada función, las respuestas sobre la historia y las frases de "Las funciones del dinero y yo" te muestran si se alcanzaron los objetivos.
 
 ## Notas para el educador
 - **Fuente:** sesión del manual *Youth Livelihoods: Financial Literacy* (2012) del Cuerpo de Paz de los Estados Unidos, pensado para jóvenes de 16 a 30 años de cualquier país. Es de dominio público; la traducción y la adaptación son mías. Las sesiones están pensadas en secuencia, pero cada una funciona sola.
 - **Montos:** el original usa dólares de 2012. Los pasé a pesos con los mismos números para no cambiar las cuentas; si querés que suenen reales, multiplicalos todos por el mismo número y ajustalos a los precios de hoy.
-- El original cita como referencias a Richard A. Depatri, *Financial Literacy Curriculum Guide: Grade 5–12* (Brevard Public Schools, 2007) y a Velde y Weber, «Commodity Money», *The New Palgrave Dictionary of Economics* (2008).
+- El original cita como referencias a Richard A. Depatri, *Financial Literacy Curriculum Guide: Grade 5–12* (Brevard Public Schools, 2007) y a Velde y Weber, "Commodity Money", *The New Palgrave Dictionary of Economics* (2008).
 
 ### Historia 1: Una historia de amistad, Noemí y Manu
 Noemí y Manu son primos y mejores amigos. Cumplen años el mismo día y viven en un pueblo chico. Sus mamás son hermanas y muy unidas, y sus papás son grandes amigos.

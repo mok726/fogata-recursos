@@ -9,9 +9,9 @@ summary: "Treinta acciones sencillas, una por día, para construir paz empezando
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)» (2017), actividad «Calendario de vivencias por un mundo de paz»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Set de actividades 'Yo trabajo por la paz' (Día Internacional de la Paz)\" (2017), actividad \"Calendario de vivencias por un mundo de paz\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)» (2017)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Set de actividades 'Yo trabajo por la paz' (Día Internacional de la Paz)\" (2017)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -65,7 +65,7 @@ link:
     icon: "link"
 files: []
 references:
-  - title: "Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz): Calendario de vivencias por un mundo de paz"
+  - title: "Set de actividades \"Yo trabajo por la paz\" (Día Internacional de la Paz): Calendario de vivencias por un mundo de paz"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2017
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -73,7 +73,7 @@ license:
   name: "© Asociación de Guías y Scouts de Chile. Todos los derechos reservados"
   url: "https://guiasyscoutsdechile.org/"
   image: ""
-  note: "El set no trae licencia; el sitio de AGSCh dice «Todos los derechos reservados»."
+  note: "El set no trae licencia; el sitio de AGSCh dice \"Todos los derechos reservados\"."
   pending: "Autorización de la Asociación de Guías y Scouts de Chile para adaptar y publicar esta actividad: pedida el 17/11/2026, sin respuesta todavía."
   status: "permiso-pendiente"
 attributions:
@@ -131,7 +131,7 @@ rama_rovers:
 # Calendario de Vivencias por un Mundo de Paz
 
 ## Resumen
-Para construir entre todos una cultura de paz hay que tener claro que todo cambio positivo empieza por uno: «la paz empieza conmigo». Este calendario propone una acción sencilla para cada día del mes, para hacer de forma individual. Todas generan un impacto positivo en la propia vida, en la familia, los amigos, los vecinos y el ambiente.
+Para construir entre todos una cultura de paz hay que tener claro que todo cambio positivo empieza por uno: "la paz empieza conmigo". Este calendario propone una acción sencilla para cada día del mes, para hacer de forma individual. Todas generan un impacto positivo en la propia vida, en la familia, los amigos, los vecinos y el ambiente.
 
 ## Objetivos
 - Convertir pequeñas acciones de paz y de servicio en un hábito.
@@ -178,7 +178,7 @@ Cada día, una acción (hagan todas o algunas):
 En una reunión a fin de mes, cada uno cuenta qué acciones hizo, cuál le costó más, cuál le gustó más y qué cambió a su alrededor. Pueden armar un mural con las experiencias o compartirlas en las redes del grupo.
 
 ## Notas para el educador
-- Es parte del set «Yo trabajo por la paz» que Guías y Scouts de Chile preparó para el Día Internacional de la Paz (21 de septiembre) de 2017, dentro de su programa internacional «Mensajeros de la Paz» (la red de servicio de la OMMS). En el original, hacer la actividad o el calendario daba la insignia «Mensajeros de la Paz» de AGSCh; en Fogata no otorga ninguna insignia.
+- Es parte del set "Yo trabajo por la paz" que Guías y Scouts de Chile preparó para el Día Internacional de la Paz (21 de septiembre) de 2017, dentro de su programa internacional "Mensajeros de la Paz" (la red de servicio de la OMMS). En el original, hacer la actividad o el calendario daba la insignia "Mensajeros de la Paz" de AGSCh; en Fogata no otorga ninguna insignia.
 - El calendario no tiene un orden obligatorio: cada uno puede marcar las acciones a medida que las hace. En Manada funciona mejor si la familia acompaña y se repasa en cada reunión.
 - El día 18 del original invita a bailar una cueca (danza nacional de Chile); se cambió por una danza típica del lugar.
 - Las acciones en redes sociales son opcionales, y para los más chicos, siempre con un adulto.
@@ -186,11 +186,11 @@ En una reunión a fin de mes, cada uno cuenta qué acciones hizo, cuál le cost�
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2017). *Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)*. «Calendario de vivencias por un mundo de paz». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2017). *Set de actividades "Yo trabajo por la paz" (Día Internacional de la Paz)*. "Calendario de vivencias por un mundo de paz". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Calendario de vivencias por un mundo de paz» de *Set de actividades «Yo trabajo por la paz» (Día Internacional de la Paz)* (AGSCh, 2017), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Calendario de vivencias por un mundo de paz" de *Set de actividades "Yo trabajo por la paz" (Día Internacional de la Paz)* (AGSCh, 2017), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 Calendario de vivencias por un mundo de paz ¿En qué consiste?
 Para poder construir entre todos y todas una Cultura de Paz, tenemos que tener claro que todo cambio positivo inicia con uno, en efecto, “la paz empieza conmigo”.

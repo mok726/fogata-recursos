@@ -86,9 +86,9 @@ license:
   name: "Material de terceros – Permiso pendiente"
   url: ""
   image: ""
-  note: "Actividad tomada de «Fichas de actividades para las ramas/secciones educativas» (ASDE - Scouts de España, 2001), que indica como fuente «Educación para la paz», compilado por David Hicks (Ediciones Morata, 1993), e incluye como anexo el Código de conducta de las ONG. La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
+  note: "Actividad tomada de \"Fichas de actividades para las ramas/secciones educativas\" (ASDE - Scouts de España, 2001), que indica como fuente \"Educación para la paz\", compilado por David Hicks (Ediciones Morata, 1993), e incluye como anexo el Código de conducta de las ONG. La licencia CC BY-NC-SA 4.0 de ASDE cubre su propio aporte, no el material original de terceros: esta ficha se publica cuando llegue el permiso."
   allowed: "ASDE - Scouts de España: su adaptación y edición (CC BY-NC-SA 4.0). No cubre el material original de terceros."
-  pending: "Pedir permiso a Ediciones Morata por la actividad tomada de «Educación para la paz» (D. Hicks)."
+  pending: "Pedir permiso a Ediciones Morata por la actividad tomada de \"Educación para la paz\" (D. Hicks)."
   status: "permiso-pendiente"
 
 # ========== ATRIBUCIONES ==========
@@ -97,7 +97,7 @@ attributions:
     role: "autoría del material original"
     year: 2001
   - entity: "ASDE - Scouts de España"
-    role: "adaptación y edición en «Fichas de actividades para las ramas/secciones educativas»"
+    role: "adaptación y edición en \"Fichas de actividades para las ramas/secciones educativas\""
     year: 2001
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -147,16 +147,16 @@ rama_rovers:
 # Ayuda: ¿Caridad o Solidaridad?
 
 ## Resumen
-Una actividad para explorar la ayuda a otros países: por qué se da, cómo se da y qué suponemos sobre lo que «es» y «debería ser» la ayuda.
+Una actividad para explorar la ayuda a otros países: por qué se da, cómo se da y qué suponemos sobre lo que "es" y "debería ser" la ayuda.
 
 ## Objetivos
 - Ver que los programas de ayuda esconden supuestos, valores y prácticas distintas según cómo se entienda la pobreza.
-- Evaluar el impacto de la «caridad» y de la «solidaridad» en la vida de las personas.
+- Evaluar el impacto de la "caridad" y de la "solidaridad" en la vida de las personas.
 - Conocer distintos tipos de ayuda y sus posibilidades.
 
 ## Roles
-- **Grupo A: ONG «Alimentos para quienes tienen hambre».** Sus campañas muestran chicos desnutridos para despertar lástima. Creen que los pobres están atrapados en un círculo y que los ricos tienen que dar plata para sacarlos. Individualizan la pobreza (apadrinar un chico). Los expertos de afuera y las élites locales dirigen los proyectos. La política, afuera.
-- **Grupo B: ONG «Ayuda y Cooperación».** Señala la desigualdad y la explotación como causas de la pobreza y ve a los pueblos capaces de organizarse. Sus voluntarios trabajan a la par de la gente, que planifica y maneja los proyectos. Rechazan el apadrinamiento. Creen que hay que despertar conciencia política.
+- **Grupo A: ONG "Alimentos para quienes tienen hambre".** Sus campañas muestran chicos desnutridos para despertar lástima. Creen que los pobres están atrapados en un círculo y que los ricos tienen que dar plata para sacarlos. Individualizan la pobreza (apadrinar un chico). Los expertos de afuera y las élites locales dirigen los proyectos. La política, afuera.
+- **Grupo B: ONG "Ayuda y Cooperación".** Señala la desigualdad y la explotación como causas de la pobreza y ve a los pueblos capaces de organizarse. Sus voluntarios trabajan a la par de la gente, que planifica y maneja los proyectos. Rechazan el apadrinamiento. Creen que hay que despertar conciencia política.
 - **Grupo C: la audiencia.** Va a escuchar a las dos ONG y decidir, cada uno, a cuál apoya. Antes, prepara preguntas.
 
 ## Desarrollo

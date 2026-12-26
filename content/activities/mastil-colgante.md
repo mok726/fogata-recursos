@@ -77,7 +77,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Ropes and Poles, «Suspended flagpole» (2012)"
+  - title: "Ropes and Poles, \"Suspended flagpole\" (2012)"
     url: "https://ropesandpoles.blogspot.com/2012/04/suspended-flagpole.html"
   - title: "Ropes and Poles, blog de pionerismo scout (Sudáfrica), CC BY-NC-SA 2.5"
     url: "https://ropesandpoles.blogspot.com/"
@@ -93,7 +93,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Ropes and Poles (blog de pionerismo scout, Sudáfrica)"
-    role: "autor de la entrada «Suspended flagpole» (CC BY-NC-SA 2.5)"
+    role: "autor de la entrada \"Suspended flagpole\" (CC BY-NC-SA 2.5)"
     year: 2012
   - entity: "Mariano S. Cosentino"
     role: "traducción, adaptación y desarrollo"
@@ -181,4 +181,4 @@ Un mástil clásico de campamento que no se entierra: queda colgado en el aire, 
 - Para un mástil enterrado con vientos, mirá la ficha [Mástil de Campamento](/activities/mastil-de-campamento/).
 
 ---
-**Fuente:** adaptada de la entrada [«Suspended flagpole»](https://ropesandpoles.blogspot.com/2012/04/suspended-flagpole.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).
+**Fuente:** adaptada de la entrada ["Suspended flagpole"](https://ropesandpoles.blogspot.com/2012/04/suspended-flagpole.html) del blog [Ropes and Poles](https://ropesandpoles.blogspot.com/) (pionerismo scout, Sudáfrica), publicado bajo licencia [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). El texto, la traducción y la adaptación de esta ficha son de Fogata de Recursos (2026).

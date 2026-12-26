@@ -9,9 +9,9 @@ summary: "Muestra, feria de manualidades, campaña de reciclaje o safari fotogr�
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), idea de actividad «¡A la caza de basura!», área Corporalidad, p. 29. Idea original: Equipos REME Canadá y México, complementada con «Hazlo y Muéstralo» (OMMS y WWF)"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), idea de actividad \"¡A la caza de basura!\", área Corporalidad, p. 29. Idea original: Equipos REME Canadá y México, complementada con \"Hazlo y Muéstralo\" (OMMS y WWF)"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -57,7 +57,7 @@ tags:
   - "campana"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -79,7 +79,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2001
-  - entity: "Idea original: Equipos REME Canadá y México, complementada con «Hazlo y Muéstralo» (OMMS y WWF)"
+  - entity: "Idea original: Equipos REME Canadá y México, complementada con \"Hazlo y Muéstralo\" (OMMS y WWF)"
     role: "idea original y redacción (según el libro)"
     year: 2001
   - entity: "Mariano S. Cosentino"
@@ -133,10 +133,10 @@ La basura mal tirada es uno de los problemas más serios de hoy y se resuelve en
 
 ## Desarrollo
 Elegí una de estas propuestas (o varias):
-1. **Muestra «descartable».** Con fotos, recortes de diarios, información de grupos ambientalistas de la zona y otras fuentes, arman una muestra sobre la gravedad del problema y las soluciones al alcance de todos. Se puede exponer en el local del Grupo, en una plaza o en las escuelas del barrio.
-2. **Feria de manualidades «descartables».** Solo con material de descarte juntado antes, hacen manualidades originales: esculturas con latas y plásticos, muñecos con retazos de tela y lana, animales de corcho.
+1. **Muestra "descartable".** Con fotos, recortes de diarios, información de grupos ambientalistas de la zona y otras fuentes, arman una muestra sobre la gravedad del problema y las soluciones al alcance de todos. Se puede exponer en el local del Grupo, en una plaza o en las escuelas del barrio.
+2. **Feria de manualidades "descartables".** Solo con material de descarte juntado antes, hacen manualidades originales: esculturas con latas y plásticos, muñecos con retazos de tela y lana, animales de corcho.
 3. **Campaña de separación y reciclaje.** Invitan a sus familias y a los vecinos del Grupo a separar la basura que producen. Con un buen sistema de recolección se lleva a una cooperativa o punto limpio de la zona, o se vende para juntar fondos para la Manada.
-4. **Safari fotográfico.** Hacen un mapa con los lugares a visitar, van y sacan fotos de cómo están, limpian esos lugares, sacan fotos de cómo quedaron y arman una muestra con el mapa y el «antes y después» de cada lugar.
+4. **Safari fotográfico.** Hacen un mapa con los lugares a visitar, van y sacan fotos de cómo están, limpian esos lugares, sacan fotos de cómo quedaron y arman una muestra con el mapa y el "antes y después" de cada lugar.
 
 Ideas no faltan: ahora, a ponerse los guantes y… ¡manos a la obra!
 
@@ -148,16 +148,16 @@ Charlen qué encontraron, qué les sorprendió y qué pueden cambiar en sus casa
 - Lavado de manos al terminar.
 
 ## Notas para el educador
-- Hoy se habla de las «tres R» como reducir, reutilizar y reciclar (y a veces más R: rechazar, reparar). Conviene empezar por **reducir**, que es la más importante.
+- Hoy se habla de las "tres R" como reducir, reutilizar y reciclar (y a veces más R: rechazar, reparar). Conviene empezar por **reducir**, que es la más importante.
 - Averiguá si tu municipio tiene puntos limpios o cooperativas de recuperadores urbanos: sumarlos a la actividad la enriquece mucho.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «¡A la caza de basura!». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "¡A la caza de basura!". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Idea de actividad «¡A la caza de basura!» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Idea de actividad "¡A la caza de basura!" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 ¡A LA CAZA
 

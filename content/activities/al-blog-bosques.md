@@ -184,7 +184,7 @@ Empezá un blog en tu grupo sobre tu bosque local y sobre las diferentes formas 
 ## Cierre
 - ¿Qué aprendiste al crear y mantener el blog?
 - ¿Cómo puede un blog ayudar a proteger los bosques?
-- ¿Qué compromiso adquieres para seguir difundiendo información sobre los bosques?
+- ¿Qué compromiso asumís para seguir difundiendo información sobre los bosques?
 
 ---
 ## Texto original completo de la actividad

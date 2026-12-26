@@ -180,7 +180,7 @@ Elegí tu animal favorito del bosque entre aquellos que están enfrentando la ex
 ## Cierre
 - ¿Qué aprendiste sobre los animales del bosque en peligro de extinción?
 - ¿Cómo podemos contribuir a proteger estas especies?
-- ¿Qué compromiso adquieres para ayudar a conservar la biodiversidad?
+- ¿Qué compromiso asumís para ayudar a conservar la biodiversidad?
 
 ---
 ## Texto original completo de la actividad

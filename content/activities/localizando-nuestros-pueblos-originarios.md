@@ -8,9 +8,9 @@ summary: "Ubicar en un mapa gigante los pueblos originarios del país, en equipo
 author:
   - "Asociación de Guías y Scouts de Chile (AGSCh)"
 source:
-  - "Asociación de Guías y Scouts de Chile (AGSCh) – «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022), actividad «Localizando nuestras etnias»"
+  - "Asociación de Guías y Scouts de Chile (AGSCh) – \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022), actividad \"Localizando nuestras etnias\""
 original: false
-Origin: "Asociación de Guías y Scouts de Chile (AGSCh), «Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)» (2022)"
+Origin: "Asociación de Guías y Scouts de Chile (AGSCh), \"Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)\" (2022)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Asociación de Guías y Scouts de Chile (el material reserva todos los derechos)"
@@ -136,23 +136,23 @@ Un juego para conocer los pueblos originarios del país y su zona. En el centro 
 4. Al terminar, revisen juntos el mapa con la lista.
 
 ## Cierre
-El equipo con más aciertos gana el «tótem de los pueblos originarios» (puede ser un tótem hecho por los dirigentes). Después, para cada pueblo, contá un dato: cómo se llama su lengua, alguna palabra, alguna costumbre.
+El equipo con más aciertos gana el "tótem de los pueblos originarios" (puede ser un tótem hecho por los dirigentes). Después, para cada pueblo, contá un dato: cómo se llama su lengua, alguna palabra, alguna costumbre.
 
 ## Notas para el educador
-- El original es de Chile: «En Chile viven nueve pueblos indígenas; el más grande es el mapuche, seguido por el aymara, diaguita, atacameño y quechua». Agrega que Chile es el único país de América Latina cuya Constitución no reconoce a los pueblos indígenas. La Argentina, en cambio, los reconoce desde la reforma de 1994 (artículo 75, inciso 17).
+- El original es de Chile: "En Chile viven nueve pueblos indígenas; el más grande es el mapuche, seguido por el aymara, diaguita, atacameño y quechua". Agrega que Chile es el único país de América Latina cuya Constitución no reconoce a los pueblos indígenas. La Argentina, en cambio, los reconoce desde la reforma de 1994 (artículo 75, inciso 17).
 - Varios pueblos viven a ambos lados de las fronteras (mapuche, kolla, guaraní, wichí): es una buena oportunidad para charlar que las fronteras son más nuevas que los pueblos.
-- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa «Consejeros y Consejeras Internacionales», temática «Etnias ancestrales», nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no «el tema» de la actividad, y siempre con su acuerdo y el de su familia.
+- Es una de las actividades del **Desafío Migrantes** de Guías y Scouts de Chile, etapa "Consejeros y Consejeras Internacionales", temática "Etnias ancestrales", nivel 1 (7 a 10 años). El programa busca la inclusión de chicos y familias migrantes en el grupo scout a través del juego: si en tu Unidad hay chicos que llegaron de otro país, que sean protagonistas y no "el tema" de la actividad, y siempre con su acuerdo y el de su familia.
 - El original está escrito desde Chile (país de llegada) y en plena pandemia: acá se adaptó a la Argentina y a reuniones presenciales, con la opción virtual como alternativa.
 - En el original la actividad es parte de un recorrido para obtener una insignia de AGSCh; en Fogata no otorga ninguna insignia.
 - En esta etapa el original propone que los protagonistas planifiquen su propia actividad sobre una temática (objetivo, duración, motivación, materiales, descripción paso a paso y cierre con evaluación) y da esta como ejemplo: se puede usar tal cual o como modelo para crear otra.
 
 ---
 
-**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. «Localizando nuestras etnias». Adaptación de Fogata de Recursos.
+**Cita:** Asociación de Guías y Scouts de Chile (AGSCh) (2022). *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)*. "Localizando nuestras etnias". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Actividad «Localizando nuestras etnias» de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
+Actividad "Localizando nuestras etnias" de *Desafío Migrantes: una aventura sin fronteras (Programa Migrantes)* (AGSCh, 2022), tal como sale del PDF. El original está diagramado en recuadros y columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 LOCALIZANDO NUESTRAS ETNIAS
 

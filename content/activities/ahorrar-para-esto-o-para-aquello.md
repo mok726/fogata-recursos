@@ -8,9 +8,9 @@ summary: "Elegir entre dos metas de ahorro y descubrir por qué sirve tener una 
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Saving for this or that»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Saving for this or that\""
 original: false
-Origin: "CFPB - Building Blocks «Saving for this or that»"
+Origin: "CFPB - Building Blocks \"Saving for this or that\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -48,14 +48,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-this-that/"
-  caption: "«Saving for this or that», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Saving for this or that\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_saving-this-that_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Saving for this or that»"
+- title: "Building Blocks Teacher Guide: \"Saving for this or that\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -64,7 +64,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -145,7 +145,7 @@ Ahorrar es un hábito importante porque ayuda a conseguir lo que queremos. Poner
 Vuelvan a sentarse. Invitá a contar por qué creen que sirve tener una meta cuando se ahorra.
 
 ## Notas para el educador
-- El partido de béisbol del original pasó a ser de básquet, y el «bounce house», un pelotero.
+- El partido de béisbol del original pasó a ser de básquet, y el "bounce house", un pelotero.
 - Con la Manada podés sumar metas propias del grupo: ahorrar para el campamento de invierno, para una carpa nueva de la seisena, para una salida.
 
 ## Texto original completo de la actividad
@@ -250,6 +250,6 @@ a national forest?
 Saving for this or that
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Saving for this or that»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-this-that/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Saving for this or that"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/saving-this-that/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

@@ -8,7 +8,7 @@ summary: "Pensar el respeto con situaciones y el juego de las etiquetas."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Respect» (Éclaireurs); «Respect» (Pionniers)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Respect\" (Éclaireurs); \"Respect\" (Pionniers)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,10 +52,10 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1149-respect"
-    caption: "Ficha original: «Respect» – Éclaireurs (Les Scouts, en francés)"
+    caption: "Ficha original: \"Respect\" – Éclaireurs (Les Scouts, en francés)"
     icon: "link"
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1152-respect"
-    caption: "Ficha original: «Respect» – Pionniers (Les Scouts, en francés)"
+    caption: "Ficha original: \"Respect\" – Pionniers (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -74,7 +74,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -154,7 +154,7 @@ Respetarse a uno mismo también es muy importante, y para eso es clave mejorar l
 Cuando todos escribieron en la espalda de todos, cada uno mira su hoja. Pregunten: ¿les costó escribirles a los demás? ¿Les gustó? ¿Sabían todo eso? ¿Alguien se lo había dicho alguna vez? Después, invítenlos a escribir ellos mismos sus fortalezas y cualidades. A algunos les puede costar: propónganles que, en cambio, escriban un momento en el que se sintieron orgullosos de sí mismos. Que se lleven la idea de que son únicos, con su propia identidad, y que pueden exigir que los demás los respeten.
 
 ## Cierre
-A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia (los acuerdos) de su Unidad, y vuelvan a ella cuando haga falta. Les Scouts ofrece herramientas para tomar decisiones en grupo en su plataforma («Kit conseil»).
+A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia (los acuerdos) de su Unidad, y vuelvan a ella cuando haga falta. Les Scouts ofrece herramientas para tomar decisiones en grupo en su plataforma ("Kit conseil").
 
 ## Notas para el educador
 - **Las etiquetas:** elijan comportamientos que no humillen a nadie y estén atentos a cómo se siente cada uno. Al terminar, que todos se saquen la etiqueta y la lean, y charlen sobre lo vivido antes de pasar a los elogios.
@@ -162,9 +162,9 @@ A partir de lo que vivieron y charlaron, armen o mejoren la carta de convivencia
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Éclaireurs: «Respect»
+### Éclaireurs: "Respect"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1149-respect>
 
@@ -220,7 +220,7 @@ Fais-leur comprendre qu’ils sont uniques avec leur propre identité et qu’il
 - Mise à jour le : 14/02/2023
 - Auteur : Les Scouts
 
-### Pionniers: «Respect»
+### Pionniers: "Respect"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1152-respect>
 

@@ -11,13 +11,13 @@ summary: "Ordenar pesos de a dos, como ordena una computadora."
 author:
   - "Tim Bell, Ian H. Witten y Mike Fellows (CS Unplugged)"
 source:
-  - "Classic CS Unplugged, «Lightest and Heaviest (Sorting Algorithms)» (Universidad de Canterbury, CC BY-NC-SA 4.0)"
+  - "Classic CS Unplugged, \"Lightest and Heaviest (Sorting Algorithms)\" (Universidad de Canterbury, CC BY-NC-SA 4.0)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Traducción y adaptación de una actividad de Classic CS Unplugged (CC BY-NC-SA 4.0)"
 image: "/imagenes/actividades/del-mas-liviano-al-mas-pesado.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -72,11 +72,11 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Classic CS Unplugged, «Lightest and Heaviest (Sorting Algorithms)» (PDF de la actividad)"
+  - title: "Classic CS Unplugged, \"Lightest and Heaviest (Sorting Algorithms)\" (PDF de la actividad)"
     url: "https://classic.csunplugged.org/documents/activities/sorting-algorithms/unplugged-07-sorting_algorithms.pdf"
-  - title: "Classic CS Unplugged, página de la actividad «Sorting Algorithms»"
+  - title: "Classic CS Unplugged, página de la actividad \"Sorting Algorithms\""
     url: "https://classic.csunplugged.org/activities/sorting-algorithms/"
-  - title: "Tim Bell, Ian H. Witten y Mike Fellows, «CS Unplugged», Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
+  - title: "Tim Bell, Ian H. Witten y Mike Fellows, \"CS Unplugged\", Computer Science Education Research Group, Universidad de Canterbury (Nueva Zelanda), CC BY-NC-SA 4.0"
     url: "https://classic.csunplugged.org/activities/"
 
 # ========== LICENCIA ==========
@@ -181,7 +181,7 @@ Las computadoras se pasan mucho tiempo ordenando cosas: nombres por orden alfab�
 - Tres frascos se ordenan con tres pesadas, y a veces con dos si se dan cuenta de que si A es más liviano que B y B más liviano que C, A es más liviano que C.
 - Con ocho frascos, la selección siempre necesita 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28 pesadas. El método rápido, si tienen la suerte de elegir justo el frasco del medio, necesita 14. Nunca es peor que la selección y casi siempre es mucho mejor.
 - Para expertos: con n objetos, la selección necesita 1 + 2 + … + (n − 1) = n × (n − 1) ÷ 2 comparaciones. Se puede sumar rápido juntando el primero con el último: (1 + 20) + (2 + 19) + … = 21 × 10 = 210.
-- El método rápido usa la idea de «dividir para conquistar»: partir el problema en partes más chicas y resolver cada una con el mismo método (recursión). Las computadoras usan casi siempre métodos rápidos como este.
+- El método rápido usa la idea de "dividir para conquistar": partir el problema en partes más chicas y resolver cada una con el mismo método (recursión). Las computadoras usan casi siempre métodos rápidos como este.
 
 ---
-**Fuente:** traducción y adaptación de «Lightest and Heaviest (Sorting Algorithms)», actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/sorting-algorithms/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/sorting-algorithms/unplugged-07-sorting_algorithms.pdf).
+**Fuente:** traducción y adaptación de "Lightest and Heaviest (Sorting Algorithms)", actividad de [Classic CS Unplugged](https://classic.csunplugged.org/activities/sorting-algorithms/) (Tim Bell, Ian H. Witten y Mike Fellows; Computer Science Education Research Group, Universidad de Canterbury, Nueva Zelanda), publicada bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las hojas de trabajo y los dibujos están en el [PDF original](https://classic.csunplugged.org/documents/activities/sorting-algorithms/unplugged-07-sorting_algorithms.pdf).

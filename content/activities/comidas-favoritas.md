@@ -179,7 +179,7 @@ Explorá los nutrientes de tus comidas favoritas y buscá formas de hacerlas má
 ## Cierre
 - ¿Qué nutrientes encontraste en tus comidas favoritas?
 - ¿Cómo podés hacerlas más saludables?
-- ¿Qué compromiso adquieres para mejorar tu alimentación?
+- ¿Qué compromiso asumís para mejorar tu alimentación?
 
 ---
 ## Texto original completo de la actividad

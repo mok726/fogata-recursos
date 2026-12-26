@@ -81,7 +81,7 @@ references:
     year: 2018
     series: "Serie 'Aprender y actuar' de la YUNGA"
     url: "https://www.fao.org/3/I6590es/i6590es.pdf"
-  - title: "Set de actividades Día Mundial de la Alimentación: «Planta tus propias frutas y verduras» (referencia alternativa)"
+  - title: "Set de actividades Día Mundial de la Alimentación: \"Planta tus propias frutas y verduras\" (referencia alternativa)"
     author: "Asociación de Guías y Scouts de Chile (AGSCh)"
     year: 2024
     url: "https://guiasyscoutsdechile.org/biblioteca-programasinternacionales-yespeciales/"
@@ -196,12 +196,12 @@ Cultivá tus propias frutas, verduras y especias en el jardín, balcón o huerto
 ## Cierre
 - ¿Qué plantas elegiste y por qué?
 - ¿Cómo te sentiste al cultivar tus propios alimentos?
-- ¿Qué compromiso adquieres para seguir cultivando alimentos?
+- ¿Qué compromiso asumís para seguir cultivando alimentos?
 
 ---
 
 ## Notas para el educador
-- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título «Planta tus propias frutas y verduras», en «Set de actividades Día Mundial de la Alimentación» (2024); enlace en las referencias.
+- Guías y Scouts de Chile publicó la misma actividad, tomada de este material de la FAO, con el título "Planta tus propias frutas y verduras", en "Set de actividades Día Mundial de la Alimentación" (2024); enlace en las referencias.
 
 ## Texto original completo de la actividad
 

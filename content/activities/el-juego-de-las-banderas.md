@@ -150,17 +150,17 @@ Una carrera de postas entre seisenas para repasar lo que aprendieron sobre la ba
 2. Que cada seisena dibuje antes su juego de tarjetas (eso ya es parte de la actividad).
 
 ## Desarrollo
-En el original, los lobatos antes fabricaron unas tarjetas con dibujos de las partes de la bandera británica: la cruz de Inglaterra, la de Escocia y la de Irlanda, más algunas tarjetas «falsas» con dibujos que no corresponden a ninguna. Con esas tarjetas se juega.
+En el original, los lobatos antes fabricaron unas tarjetas con dibujos de las partes de la bandera británica: la cruz de Inglaterra, la de Escocia y la de Irlanda, más algunas tarjetas "falsas" con dibujos que no corresponden a ninguna. Con esas tarjetas se juega.
 
 1. Cada seisena (el grupito de seis lobatos) recibe un paquete de tarjetas mezcladas.
 2. Las seisenas se forman en fila india. Las tarjetas se ponen boca abajo, en pila, delante del seisenero, que es el primero de la fila.
-3. En el otro extremo del local, frente a cada seisena, se dibujan con tiza cuatro casilleros en el piso: en el original se llaman Inglaterra, Escocia, Irlanda y «Falsa».
-4. A la voz de «¡Ya!», el seisenero sale corriendo con la tarjeta de arriba, la mira, la deja en el casillero que le corresponde y vuelve corriendo a tocar al siguiente de la fila.
+3. En el otro extremo del local, frente a cada seisena, se dibujan con tiza cuatro casilleros en el piso: en el original se llaman Inglaterra, Escocia, Irlanda y "Falsa".
+4. A la voz de "¡Ya!", el seisenero sale corriendo con la tarjeta de arriba, la mira, la deja en el casillero que le corresponde y vuelve corriendo a tocar al siguiente de la fila.
 5. El siguiente hace lo mismo, y así hasta que todas las tarjetas quedan en los casilleros.
 
 **Cómo se gana:** al final, Akela (el dirigente) revisa los casilleros de cada seisena, cuenta cuántas tarjetas están bien puestas y decide cuál jugó mejor.
 
-**Para nosotros:** las tarjetas y los casilleros se pueden armar con lo que la Manada esté aprendiendo sobre la Bandera Argentina y otras banderas (por ejemplo: Bandera Argentina, bandera de la provincia, bandera del grupo y «Falsa»), siempre con un casillero para las tarjetas falsas.
+**Para nosotros:** las tarjetas y los casilleros se pueden armar con lo que la Manada esté aprendiendo sobre la Bandera Argentina y otras banderas (por ejemplo: Bandera Argentina, bandera de la provincia, bandera del grupo y "Falsa"), siempre con un casillero para las tarjetas falsas.
 
 ## Cierre
 - ¿Qué banderas conocían y cuáles aprendieron hoy?

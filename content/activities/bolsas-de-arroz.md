@@ -182,7 +182,7 @@ Medí y dividí una bolsa de arroz en porciones de 60 g para entender la cantida
 ## Cierre
 - ¿Cómo te sentiste al ver cuánto es 60 g de arroz?
 - ¿Qué dificultades creés que enfrenta una persona que vive con esta cantidad de comida?
-- ¿Qué compromiso adquieres para ayudar a reducir el hambre?
+- ¿Qué compromiso asumís para ayudar a reducir el hambre?
 
 ---
 ## Texto original completo de la actividad

@@ -177,7 +177,7 @@ Averiguá cómo tu municipalidad y/o tu país maneja los incendios forestales. C
 ## Cierre
 - ¿Qué aprendiste sobre el manejo de incendios forestales en tu área?
 - ¿Cómo podés ayudar a prevenir incendios accidentales y descontrolados?
-- ¿Qué compromiso adquieres para contribuir a la prevención de incendios?
+- ¿Qué compromiso asumís para contribuir a la prevención de incendios?
 
 ---
 ## Texto original completo de la actividad

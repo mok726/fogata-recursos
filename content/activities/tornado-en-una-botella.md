@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -141,7 +141,7 @@ rama_rovers: []
 # Tornado en una Botella
 
 ## Resumen
-Cuando el agua baja girando, forma un remolino con un «embudo» en el medio, parecido al de un tornado. La patrulla arma el aparato con dos botellas, compite a ver quién vacía la botella más rápido y, después, charla sobre tornados y tormentas fuertes: dónde pasan, cómo se avisan y qué hacer.
+Cuando el agua baja girando, forma un remolino con un "embudo" en el medio, parecido al de un tornado. La patrulla arma el aparato con dos botellas, compite a ver quién vacía la botella más rápido y, después, charla sobre tornados y tormentas fuertes: dónde pasan, cómo se avisan y qué hacer.
 
 ## Objetivos
 - Ver cómo se forma un remolino (vórtice).
@@ -167,4 +167,4 @@ Un adulto hace un agujero de unos 8 mm en el centro de las dos tapas (con el cla
 
 > **Nota para el educador:** el cierre conecta con las actividades de reducción de riesgos de desastres. Si acampan, revisen con la patrulla cuál sería el refugio en caso de tormenta fuerte.
 
-> **Serie «Estación meteorológica de patrulla»:** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).
+> **Serie "Estación meteorológica de patrulla":** [Anemómetro de Vasitos](/activities/anemometro-de-vasitos/), [Veleta y Manga de Viento](/activities/veleta-y-manga-de-viento/), [Pluviómetro Casero](/activities/pluviometro-casero/), [Barómetro de Frasco](/activities/barometro-de-frasco/), [Termómetro Casero](/activities/termometro-casero/), [Arco Iris a Pedido](/activities/arco-iris-a-pedido/) y [Tornado en una Botella](/activities/tornado-en-una-botella/). Juntos arman la estación que propone Midiendo el Clima, y se pueden combinar con [Refranes del Tiempo: ¿Ciencia o Mito?](/activities/refranes-del-tiempo-ciencia-o-mito/).

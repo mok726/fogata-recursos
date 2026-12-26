@@ -9,9 +9,9 @@ summary: "Un libro gigante de los derechos del niño, contado e ilustrado por la
 author:
   - "Oficina Scout Mundial – Región Interamericana (REME)"
 source:
-  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – «Actividades educativas para niños y niñas de 7 a 11 años» (2001), ficha de actividad «El libro gigante de los derechos del niño», área Sociabilidad, p. 125. Idea original: Central de Coordinación REME, en base a una idea del libro «Campamento Urbano, una propuesta para el tiempo libre en la ciudad», de H. Otero y X. Iglesias (Editorial CCS, Madrid). Redacción y edición: Loreto González"
+  - "Oficina Scout Mundial – Región Interamericana, Red de Elaboración de Material Educativo (REME) – \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001), ficha de actividad \"El libro gigante de los derechos del niño\", área Sociabilidad, p. 125. Idea original: Central de Coordinación REME, en base a una idea del libro \"Campamento Urbano, una propuesta para el tiempo libre en la ciudad\", de H. Otero y X. Iglesias (Editorial CCS, Madrid). Redacción y edición: Loreto González"
 original: false
-Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, «Actividades educativas para niños y niñas de 7 a 11 años» (2001)"
+Origin: "Organización Mundial del Movimiento Scout, Región Interamericana – REME, \"Actividades educativas para niños y niñas de 7 a 11 años\" (2001)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Pendiente de permiso de la Oficina Scout Mundial – Región Interamericana (el libro reserva todos los derechos, incluso traducir o adaptar)"
@@ -55,7 +55,7 @@ tags:
   - "convencion"
 link:
   - url: "https://www.scoutspanama.com/es-ES/sites/default/files/literatura/ActividadesManada.pdf"
-    caption: "«Actividades educativas para niños y niñas de 7 a 11 años» (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
+    caption: "\"Actividades educativas para niños y niñas de 7 a 11 años\" (REME, 2001), PDF completo en el sitio de la Asociación Scouts de Panamá"
     icon: "pdf"
   - url: "https://www.scout.org/es/interamerica"
     caption: "Organización Mundial del Movimiento Scout – Región Interamericana"
@@ -77,7 +77,7 @@ attributions:
   - entity: "Organización Mundial del Movimiento Scout – Región Interamericana (REME)"
     role: "autor y titular de los derechos de autor"
     year: 2001
-  - entity: "Idea original: Central de Coordinación REME, en base a una idea del libro «Campamento Urbano, una propuesta para el tiempo libre en la ciudad», de H. Otero y X. Iglesias (Editorial CCS, Madrid). Redacción y edición: Loreto González"
+  - entity: "Idea original: Central de Coordinación REME, en base a una idea del libro \"Campamento Urbano, una propuesta para el tiempo libre en la ciudad\", de H. Otero y X. Iglesias (Editorial CCS, Madrid). Redacción y edición: Loreto González"
     role: "idea original y redacción (según el libro)"
     year: 2001
   - entity: "Mariano S. Cosentino"
@@ -134,24 +134,24 @@ Después de charlar en grupos sobre los derechos del niño, la Manada arma un li
 ## Desarrollo
 1. Explicá la forma de trabajo, armá los grupos (uno por derecho elegido), asignale uno a cada grupo y entregá los materiales.
 2. Cada grupo charla sobre su derecho: ¿qué quiere decir?, ¿por qué es importante para los chicos del mundo?, ¿cómo se ve en la vida diaria?, ¿se respeta en nuestro país?, ¿qué se podría hacer para que se cumpla? Los dirigentes acompañan para orientar la charla y responder dudas.
-3. Cada grupo prepara su «hoja del libro gigante» con la técnica que elija: lo que concluyeron, cómo lo interpretan o qué creen que hay que hacer para que se respete.
-4. Se unen las hojas y se reparten las terminaciones: portada y contratapa, presentación de «los autores», dedicatoria, dónde buscar más información. En vez de libro, las hojas pueden formar un pliego largo para pegar en la pared del local.
+3. Cada grupo prepara su "hoja del libro gigante" con la técnica que elija: lo que concluyeron, cómo lo interpretan o qué creen que hay que hacer para que se respete.
+4. Se unen las hojas y se reparten las terminaciones: portada y contratapa, presentación de "los autores", dedicatoria, dónde buscar más información. En vez de libro, las hojas pueden formar un pliego largo para pegar en la pared del local.
 
 ## Cierre
 - El libro se muestra a las otras ramas del grupo y, por turnos, cada chico lo lleva a su casa para compartirlo con su familia.
 - Cuando todas las familias lo vieron, la Manada se toma un rato para compartir lo que pasó. Los comentarios de los chicos, de las familias y de los demás miembros del grupo sirven para evaluar la actividad y lo que aportó a cada uno.
 
 ## Notas para el educador
-- El original habla de la «Declaración Universal de los Derechos del Niño» (ONU, 1959, diez principios). Hoy rige la **Convención sobre los Derechos del Niño** (1989), que en la Argentina tiene jerarquía constitucional y se completa con la Ley 26.061. UNICEF publica versiones para chicos: elegí algunos artículos en lugar de intentar los 54.
+- El original habla de la "Declaración Universal de los Derechos del Niño" (ONU, 1959, diez principios). Hoy rige la **Convención sobre los Derechos del Niño** (1989), que en la Argentina tiene jerarquía constitucional y se completa con la Ley 26.061. UNICEF publica versiones para chicos: elegí algunos artículos en lugar de intentar los 54.
 - Si algún chico cuenta una situación de vulneración de derechos propia, no la expongas al grupo: escuchá, y seguí los protocolos de cuidado de tu organización.
 
 ---
 
-**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. «El libro gigante de los derechos del niño». Adaptación de Fogata de Recursos.
+**Cita:** Oficina Scout Mundial – Región Interamericana, REME (2001). *Actividades educativas para niños y niñas de 7 a 11 años*. Santiago de Chile. "El libro gigante de los derechos del niño". Adaptación de Fogata de Recursos.
 
 ## Texto original completo de la actividad
 
-Ficha de actividad «El libro gigante de los derechos del niño» del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
+Ficha de actividad "El libro gigante de los derechos del niño" del libro *Actividades educativas para niños y niñas de 7 a 11 años* (REME, 2001), tal como sale del PDF. El libro está diagramado en columnas: algún párrafo puede quedar cortado o fuera de orden.
 
 **EL LIBRO GIGANTE DE LOS DERECHOS DEL NIÑO**
 

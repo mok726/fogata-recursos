@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Girls - Girl Scouts of the USA (1920)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -82,7 +82,7 @@ license:
   name: "Dominio público"
   url: "https://www.gutenberg.org/ebooks/28490"
   image: ""
-  note: "«Scouting for Girls» se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
+  note: "\"Scouting for Girls\" se publicó en Estados Unidos en 1920, así que es de dominio público en EE. UU. El texto institucional de Girl Scouts of the USA tiene más de cien años y también es de dominio público en Argentina. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,10 +143,10 @@ rama_rovers:
 La margarita es un nudo para acortar una cuerda por un rato sin tener que cortarla ni desatarla de donde está. Sirve, por ejemplo, para tensar un viento de carpa que quedó flojo o para achicar una cuerda de remolque.
 
 ## Desarrollo
-Antes de empezar, dos palabras: el **seno** es la curva o «U» que se forma cuando doblás la cuerda sobre sí misma, y el **sobrante** es la parte de cuerda que está de más y queda floja.
+Antes de empezar, dos palabras: el **seno** es la curva o "U" que se forma cuando doblás la cuerda sobre sí misma, y el **sobrante** es la parte de cuerda que está de más y queda floja.
 
 1. Cruzá las manos y agarrá la cuerda con las dos.
-2. Recogé el sobrante deslizando las manos una al lado de la otra, en sentido contrario. Así la cuerda queda doblada en tres tramos, como una «S» alargada, con dos lazos largos, uno en cada punta.
+2. Recogé el sobrante deslizando las manos una al lado de la otra, en sentido contrario. Así la cuerda queda doblada en tres tramos, como una "S" alargada, con dos lazos largos, uno en cada punta.
 3. Sostené firme esos dos lazos largos con una sola mano, para que no se desarme.
 4. Con la otra mano, en el tramo de cuerda que va entre uno de los lazos y la punta de la cuerda, hacé un seno chico (una vuelta de la cuerda sobre sí misma).
 5. Pasá el lazo largo por adentro de ese seno.

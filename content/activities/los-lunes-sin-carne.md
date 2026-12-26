@@ -180,7 +180,7 @@ Reducí el impacto ambiental de tu dieta con un día sin carne a la semana.
 ## Cierre
 - ¿Qué platos vegetarianos probaste?
 - ¿Cómo te sentiste al comer sin carne?
-- ¿Qué compromiso adquieres para reducir el consumo de carne?
+- ¿Qué compromiso asumís para reducir el consumo de carne?
 
 ---
 ## Texto original completo de la actividad

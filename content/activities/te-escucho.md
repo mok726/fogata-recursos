@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, ¿Te escucho?"
 image: "/imagenes/actividades/te-escucho.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -143,7 +143,7 @@ rama_rovers:
 # ¿Te Escucho?
 
 ## Resumen
-Cada participante recibe una tarjeta con una palabra de una de tres frases («Lo más difícil es saber escuchar», «Nos gusta que nos escuchen», «Aprendemos más escuchando que hablando»). Todos leen su palabra a la vez y no se entiende nada; luego la leen por turnos escuchando con atención, y descubren el mensaje.
+Cada participante recibe una tarjeta con una palabra de una de tres frases ("Lo más difícil es saber escuchar", "Nos gusta que nos escuchen", "Aprendemos más escuchando que hablando"). Todos leen su palabra a la vez y no se entiende nada; luego la leen por turnos escuchando con atención, y descubren el mensaje.
 
 ## Desarrollo
 ### Primera fase
@@ -220,6 +220,6 @@ Reflexionar con la clase a través de preguntas como estas:
 Profundizad sobre los problemas de comunicación que se generan por no saber escuchar a los demás:
 - ¿Recordáis el ejemplo de algún problema que os haya surgido porque no habíais escuchado con atención (un recado, un favor, un encargo, etc.) Ponedlos en común.
 ---
-**Fuente:** *¿Te escucho?*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *¿Te escucho?*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

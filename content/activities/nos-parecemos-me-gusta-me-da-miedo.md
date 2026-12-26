@@ -17,7 +17,7 @@ source:
 original: false
 Origin: "Manos Unidas, Nos parecemos"
 image: "/imagenes/actividades/nos-parecemos-me-gusta-me-da-miedo.jpg"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -29,7 +29,7 @@ age_group:
 # ========== LOGÍSTICA ==========
 materials:
   - "Una pizarra o afiche para anotar"
-  - "La plantilla de dos columnas «Me gusta» y «Me da miedo» (en el material original)"
+  - "La plantilla de dos columnas \"Me gusta\" y \"Me da miedo\" (en el material original)"
 tools: []
 responsible:
   - Educador o Scouter
@@ -145,11 +145,11 @@ rama_rovers:
 # Nos Parecemos: Me Gusta y Me Da Miedo
 
 ## Resumen
-Sentados en ronda, cada uno dice «Me gusta…» (algo que le gusta o una afición) y «Me da miedo…». Los que comparten el gusto o el miedo levantan la mano. El educador anota las coincidencias y al terminar se conversa sobre cuánto nos parecemos y por qué es importante respetar a quienes sienten distinto.
+Sentados en ronda, cada uno dice "Me gusta…" (algo que le gusta o una afición) y "Me da miedo…". Los que comparten el gusto o el miedo levantan la mano. El educador anota las coincidencias y al terminar se conversa sobre cuánto nos parecemos y por qué es importante respetar a quienes sienten distinto.
 
 ## Desarrollo
 1. Sentá al grupo en ronda. Elegí a quien empieza, al azar o como prefieras.
-2. Pedile que diga en voz alta algo que le gusta especialmente o una afición y algo que le asusta, así: «Me gusta…» y «Me da miedo…». Los que sienten lo mismo levantan la mano.
+2. Pedile que diga en voz alta algo que le gusta especialmente o una afición y algo que le asusta, así: "Me gusta…" y "Me da miedo…". Los que sienten lo mismo levantan la mano.
 3. Anotá los gustos y miedos y las coincidencias en la plantilla de dos columnas. Seguí en el sentido de las agujas del reloj hasta completar la ronda.
 4. Escribí en la pizarra un resumen con los gustos y miedos que más coincidencias tuvieron y conversen.
 
@@ -208,6 +208,6 @@ saber que no somos los únicos nos ayuda a superarlos. También a entender a los
 entenderemos los miedos de los demás y nunca les obligaremos a hacer algo que les asusta o no quieren hacer.  
 Lo que genera el sentimiento   Apuntar en cada columna las coincidencias Me gusta                    Me da miedo
 ---
-**Fuente:** *Nos parecemos*, de Manos Unidas (2026), sección «Valores y Convivencia» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Nos parecemos*, de Manos Unidas (2026), sección "Valores y Convivencia" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

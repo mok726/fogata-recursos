@@ -8,7 +8,7 @@ summary: "Dibujar personas en distintos trabajos para descubrir los estereotipos
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – International Women's Day Activity Pack: «At Work (younger years)»"
+- "AMGS – International Women's Day Activity Pack: \"At Work (younger years)\""
 original: false
 Origin: "AMGS - Día Internacional de la Mujer"
 version: "DRAFT"
@@ -67,7 +67,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «International Women's Day Activities» (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"International Women's Day Activities\" (sin fecha; curado por Nefeli Themeli y Elsa Cardona, diseño de Sayuni Dabare y Kushani Benaragama). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -145,17 +145,17 @@ Los chicos dibujan personas que trabajan de distintas cosas y les inventan una h
 3. Pongan todos los dibujos a la vista y miren juntos: las personas que apagan incendios, operan y pilotean, ¿son varones o mujeres? ¿Y las que cuidan enfermos? ¿Y las que dan clases?
 
 ## Cierre
-- ¿Hay trabajos que pensamos que son más «de varones»? ¿Y otros más «de mujeres»? ¿Por qué? ¿De dónde sale esa idea?
+- ¿Hay trabajos que pensamos que son más "de varones"? ¿Y otros más "de mujeres"? ¿Por qué? ¿De dónde sale esa idea?
 - ¿Cómo afectan estas expectativas o estereotipos de género a las ganas de las chicas de ser lo que quieren ser?
 - ¿Conocen mujeres de su barrio o de su país que trabajen en profesiones donde casi todos son varones? ¿Alguna contó qué dificultades tuvo por ser mujer en su trabajo?
 - ¿Cómo podemos entender mejor y desafiar los estereotipos de género en la vida de todos los días?
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- En castellano, el nombre del oficio ya trae género («el bombero», «la enfermera»). Por eso la consigna está escrita sin decirlo: si nombrás los oficios en masculino o femenino, el resultado viene marcado de antemano.
-- Es la actividad para los más chicos del bloque «Entender el género» del paquete del Día de la Mujer. Para 12 a 15 años está [La Lamparita del Género](/activities/la-lamparita-del-genero/) y para 15 en adelante, [Rompe-Estereotipos](/activities/rompe-estereotipos/).
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- En castellano, el nombre del oficio ya trae género ("el bombero", "la enfermera"). Por eso la consigna está escrita sin decirlo: si nombrás los oficios en masculino o femenino, el resultado viene marcado de antemano.
+- Es la actividad para los más chicos del bloque "Entender el género" del paquete del Día de la Mujer. Para 12 a 15 años está [La Lamparita del Género](/activities/la-lamparita-del-genero/) y para 15 en adelante, [Rompe-Estereotipos](/activities/rompe-estereotipos/).
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: «At Work (younger years)». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). s. f.. *International Women's Day Activities: Gender and women's rights*: "At Work (younger years)". Traducción y adaptación: Fogata de Recursos.

@@ -154,7 +154,7 @@ Un juego nocturno con linternas: un corredor tiene que descubrir unos puestos es
 Hay tres papeles:
 - Los **puestos**: parejas que se esconden con una linterna y no se pueden mover de su lugar.
 - El **corredor**: el que sale a encontrar a los puestos, con una linterna o farol a pilas que siempre tiene que llevar prendido.
-- Los **cazadores** (en el original, «los scouts»): todos los demás, que salen a atrapar tanto al corredor como a los puestos.
+- Los **cazadores** (en el original, "los scouts"): todos los demás, que salen a atrapar tanto al corredor como a los puestos.
 
 1. Las parejas de puestos (dos o más, según cuántos jueguen) salen con una linterna común y se ubican a no menos de 400 metros del punto de partida, u otra distancia que se acuerde.
 2. Unos diez minutos después sale el corredor, con su farol prendido. No lo puede tapar ni apagar.
@@ -180,10 +180,10 @@ Two or more Scouts (according to number taking part) go out in pairs with ordina
 
 
 ---
-**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 6: «Night Outposts». Impreso original en dominio público.
+**Fuente:** *Scouting Games*, de Robert Baden-Powell (The Scout Library n.º 4, C. Arthur Pearson, Londres), 6.ª edición, 1921, cap. VIII (Night Games), juego 6: "Night Outposts". Impreso original en dominio público.
 
 **Versión alternativa en línea:** transcripción de la 6.ª edición en [MacScouter](http://www.macscouter.com/Games/BPGames.html) y ficha del libro en [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp11141).
 
-**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, «jefe de tropa» por «dirigente»).
+**Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron las medidas a metros y se cambiaron algunos términos por los que se usan hoy en la Argentina (por ejemplo, "jefe de tropa" por "dirigente").
 
 ---

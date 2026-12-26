@@ -180,7 +180,7 @@ Creá una transmisión de radio sobre tsunamis y consejos para sobrevivir.
 ## Cierre
 - ¿Qué aprendiste sobre los tsunamis?
 - ¿Cómo podés mantenerte a salvo?
-- ¿Qué compromiso adquieres para estar preparado ante desastres?
+- ¿Qué compromiso asumís para estar preparado ante desastres?
 
 ---
 ## Texto original completo de la actividad

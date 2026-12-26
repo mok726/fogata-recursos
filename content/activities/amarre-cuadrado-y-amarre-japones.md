@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Pathfinder Wiki: Amarres - Pathfinder Wiki (2022)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -83,7 +83,7 @@ license:
   name: "Creative Commons BY-SA 4.0"
   url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-sa/4.0/88x31.png"
-  note: "Adaptación de «AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)», de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
+  note: "Adaptación de \"AY Honors/Lashing/Answer Key (Especialidad JA de Amarres)\", de Pathfinder Wiki, publicada bajo CC BY-SA 3.0, que permite compartir las adaptaciones con una versión posterior de la misma licencia. Por eso esta ficha usa CC BY-SA 4.0 y no la licencia BY-NC-SA del resto del sitio. La adaptación es de Fogata de Recursos y no está respaldada por Pathfinder Wiki."
   allowed: "Copiar, distribuir y adaptar, también con fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -156,7 +156,7 @@ El amarre cuadrado une dos palos que se cruzan en ángulo recto y es la base de 
 ## Desarrollo
 1. Explicá la diferencia entre vuelta (rodea los dos palos) y ligada (va entre los palos y aprieta).
 2. Calculen la cuerda: sumen los diámetros de los dos palos y multipliquen por 36. ¿Cuánto da en centímetros? Corten o elijan un tramo de ese largo.
-3. Amarre cuadrado paso a paso: vuelta de braza en el palo vertical, debajo del horizontal; tres vueltas «en cuadrado»; dos o tres ligadas, apretando cada vez; dos medios cotes en el horizontal, ajustados como ballestrinque.
+3. Amarre cuadrado paso a paso: vuelta de braza en el palo vertical, debajo del horizontal; tres vueltas "en cuadrado"; dos o tres ligadas, apretando cada vez; dos medios cotes en el horizontal, ajustados como ballestrinque.
 4. Controlen la calidad: las vueltas tienen que quedar paralelas y sin cruzarse. Prueben girar un palo: si se mueve, falta apretar.
 5. Amarre japonés: el medio de la cuerda debajo del palo de abajo, tres vueltas cruzando por arriba y por abajo, ligadas y cierre con nudo llano.
 6. Comparen: ¿cuál fue más rápido? ¿Cuál quedó más firme? ¿Con cuál sobró más cuerda?
@@ -171,9 +171,9 @@ El amarre cuadrado une dos palos que se cruzan en ángulo recto y es la base de 
 
 > **Nota ambiental:** usá palos o cañas que ya tenga el grupo o que te dé el encargado del lugar. No se cortan árboles ni ramas vivas para practicar amarres.
 
-> **Nota para el educador:** la traducción de la wiki usa «vuelta de braza» para el *timber hitch* (en Argentina se le dice también «nudo de leñador» o «vuelta de braza») y llama «wrap» y «frap» a las vueltas: las «vueltas» rodean los dos palos y las «ligadas» (o «ahorcadas») van entre los palos y aprietan las anteriores.
+> **Nota para el educador:** la traducción de la wiki usa "vuelta de braza" para el *timber hitch* (en Argentina se le dice también "nudo de leñador" o "vuelta de braza") y llama "wrap" y "frap" a las vueltas: las "vueltas" rodean los dos palos y las "ligadas" (o "ahorcadas") van entre los palos y aprietan las anteriores.
 
-> **Nota para el educador:** la regla de «suma de diámetros × 36» da un largo aproximado. Con palos finos de práctica alcanza con 2 m; para palos de campamento de 8 a 10 cm hacen falta 6 m o más.
+> **Nota para el educador:** la regla de "suma de diámetros × 36" da un largo aproximado. Con palos finos de práctica alcanza con 2 m; para palos de campamento de 8 a 10 cm hacen falta 6 m o más.
 
 ## Texto original completo de la actividad
 

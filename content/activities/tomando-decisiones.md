@@ -54,10 +54,10 @@ tags:
   - "scouts-de-espana"
 link:
   - url: "https://scoutsfee.es/wp-content/uploads/2022/04/Manual-Paz-FEE_final.pdf"
-    caption: "«Scouts por la Paz», manual de la Federación de Escultismo en España (PDF, 2022)"
+    caption: "\"Scouts por la Paz\", manual de la Federación de Escultismo en España (PDF, 2022)"
     icon: "pdf"
   - url: "https://www.prensa.com/opinion/Vivir-EI-bombas_0_4354814569.html"
-    caption: "«Vivir bajo el EI y las bombas», de Natalia Sancha (2015): el texto de lectura que usa la ficha original (material de terceros, solo se enlaza)"
+    caption: "\"Vivir bajo el EI y las bombas\", de Natalia Sancha (2015): el texto de lectura que usa la ficha original (material de terceros, solo se enlaza)"
     icon: "link"
   - url: "https://www.acnur.org/es/tendencias-globales"
     caption: "Tendencias Globales de ACNUR: datos actualizados de personas refugiadas y desplazadas"
@@ -72,11 +72,11 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Tomando decisiones», del manual «Scouts por la Paz» (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia. El texto periodístico que la ficha original usa como lectura («Vivir bajo el EI y las bombas», Natalia Sancha, 2015) pertenece a sus autores: no se reproduce, solo se resume y se enlaza."
+  note: "Adaptación de \"Tomando decisiones\", del manual \"Scouts por la Paz\" (Federación de Escultismo en España y ASDE Scouts de España, 2022), publicado en scoutsfee.es, sitio que declara la licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia. El texto periodístico que la ficha original usa como lectura (\"Vivir bajo el EI y las bombas\", Natalia Sancha, 2015) pertenece a sus autores: no se reproduce, solo se resume y se enlaza."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
   - entity: "Federación de Escultismo en España (FEE)"
-    role: "editora del manual «Scouts por la Paz»"
+    role: "editora del manual \"Scouts por la Paz\""
     year: 2022
   - entity: "ASDE - Scouts de España"
     role: "coautora (el manual lleva su marca)"
@@ -133,7 +133,7 @@ Un juego de roles para que la unidad se ponga en el lugar de una persona refugia
 - Fomentar una actitud crítica y comprometida con la construcción de la paz.
 
 ## Preparación
-1. Prepará la lectura de ambientación. La ficha original usa un texto periodístico de 2015 con testimonios de habitantes de Raqa y Deir Zor (Siria) bajo el control del Estado Islámico y los bombardeos (es «Vivir bajo el EI y las bombas», de Natalia Sancha, y está en los enlaces). Ese texto no se reproduce acá porque pertenece a sus autores. Lo que tiene que transmitir la lectura:
+1. Prepará la lectura de ambientación. La ficha original usa un texto periodístico de 2015 con testimonios de habitantes de Raqa y Deir Zor (Siria) bajo el control del Estado Islámico y los bombardeos (es "Vivir bajo el EI y las bombas", de Natalia Sancha, y está en los enlaces). Ese texto no se reproduce acá porque pertenece a sus autores. Lo que tiene que transmitir la lectura:
    - una ciudad aislada, sin internet, de la que no se puede salir;
    - bombardeos desde el aire de varios ejércitos, que matan sobre todo a civiles;
    - un grupo armado que controla toda la vida cotidiana (ropa, religión, castigos públicos);
@@ -174,12 +174,12 @@ Cada uno responde:
 ## Notas para el educador
 - **Datos de la fuente:** el texto de la ficha original es de 2015. El Estado Islámico perdió Raqa en 2017 y la zona de Deir Zor en los años siguientes. Podés presentarlo como una historia real de esos años o cambiar la ambientación por un conflicto actual que obligue a la población a huir; los datos actualizados de ACNUR están en los enlaces.
 - La lectura original incluye castigos públicos muy violentos. Para scouts de 14 años, alcanza con nombrar que el grupo armado castigaba con violencia a quien no cumplía sus reglas.
-- Para seguir con el tema, ver [Refugiados y Fronteras](/activities/refugiados-y-fronteras/), que es la misma actividad que el manual propone para la rama scout («Refugiados y refugiadas por un día»).
+- Para seguir con el tema, ver [Refugiados y Fronteras](/activities/refugiados-y-fronteras/), que es la misma actividad que el manual propone para la rama scout ("Refugiados y refugiadas por un día").
 - La fuente sugiere seguir con información sobre la propia cultura y otras, contacto con chicos de otros lugares por cartas o videos, y talleres de juegos del mundo.
 
 ## Texto original completo de la actividad
 
-**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, «Scouts por la Paz», 2022, actividad para Unidad):**
+**Versión original en español (Federación de Escultismo en España y ASDE Scouts de España, "Scouts por la Paz", 2022, actividad para Unidad):**
 
 **ACTIVIDAD: TOMANDO DECISIONES**
 
@@ -201,7 +201,7 @@ Role playing dirigido a que la unidad empatice con las emociones que una persona
 
 Lectura de Texto
 
-*[El original reproduce aquí un texto periodístico de 2015 con testimonios de habitantes y refugiados de Raqa y Deir Zor (Siria) sobre la vida bajo el Estado Islámico y los bombardeos. No se reproduce: pertenece a sus autores. Es «Vivir bajo el EI y las bombas», de Natalia Sancha (noviembre de 2015), y está en los enlaces de la ficha.]*
+*[El original reproduce aquí un texto periodístico de 2015 con testimonios de habitantes y refugiados de Raqa y Deir Zor (Siria) sobre la vida bajo el Estado Islámico y los bombardeos. No se reproduce: pertenece a sus autores. Es "Vivir bajo el EI y las bombas", de Natalia Sancha (noviembre de 2015), y está en los enlaces de la ficha.]*
 
 Actúa
 

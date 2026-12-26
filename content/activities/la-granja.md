@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -143,7 +143,7 @@ Un juego de ruidos de animales: cada uno tiene que encontrar a su pareja imitand
 2. El que dirige le dice a cada uno, en secreto al oído, el nombre de un pájaro o de un animal: vaca, perro, gallo, pato, gato, oveja… Cada animal se le da a dos jugadores, que forman una pareja sin saberlo.
 3. A la señal, todos hacen el sonido de su animal y caminan por el salón buscando a quien hace el mismo sonido.
 4. Cuando dos jugadores se encuentran, se van a sentar juntos.
-5. Para que sea más divertido, el que dirige puede darle el «burro» a un solo jugador. Ese jugador nunca va a encontrar pareja y se va a quedar solo rebuznando hasta el final.
+5. Para que sea más divertido, el que dirige puede darle el "burro" a un solo jugador. Ese jugador nunca va a encontrar pareja y se va a quedar solo rebuznando hasta el final.
 
 ## Cierre
 - ¿Qué animal fue el más difícil de imitar?
@@ -162,7 +162,7 @@ Un juego de ruidos de animales: cada uno tiene que encontrar a su pareja imitand
 Players in circle round room are each in secret allotted names of some bird or animal, two players to each animal. On word to go each makes his appropriate noise and tries to find his pair. Pairs, when “found,” go and sit down. Donkey may be allotted to one only, who is therefore left alone braying.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 24, «Farmyard». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 24, "Farmyard". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

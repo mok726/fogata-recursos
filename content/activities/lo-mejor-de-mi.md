@@ -8,7 +8,7 @@ summary: "Descubrir las propias cualidades y armar un pitufo."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Le village des schtroumpfs» (Baladins)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Le village des schtroumpfs\" (Baladins)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -49,7 +49,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/905-village_schtroumpfs"
-    caption: "Ficha original: «Le village des schtroumpfs» – Baladins (Les Scouts, en francés)"
+    caption: "Ficha original: \"Le village des schtroumpfs\" – Baladins (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -119,7 +119,7 @@ rama_rovers:
 # Lo Mejor de Mí: el Pueblo de los Pitufos
 
 ## Resumen
-La «jornada de las palabras lindas». Cada Castor lleva una hoja en la espalda donde los demás le marcan cualidades; después elige las que más le gustan y arma su propio pitufo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Baladins (Castores).
+La "jornada de las palabras lindas". Cada Castor lleva una hoja en la espalda donde los demás le marcan cualidades; después elige las que más le gustan y arma su propio pitufo. Es la ficha 9 de Sens'Action, de Les Scouts (Bélgica), en su versión 2020, para Baladins (Castores).
 
 ## Objetivos
 - Tomar conciencia de las propias características.
@@ -127,13 +127,13 @@ La «jornada de las palabras lindas». Cada Castor lleva una hoja en la espalda 
 
 ## Desarrollo
 
-1. **¡Un montón de cualidades! (25 min).** «Bienvenidos al mundo de los pitufos. Hoy se van a transformar en pitufos… ¿Los conocen a todos? Cada uno tiene cualidades distintas, como el pitufo carpintero o el pitufo bromista. ¿Saben qué son las cualidades? ¿Y ustedes, qué cualidades creen que tienen?»
+1. **¡Un montón de cualidades! (25 min).** "Bienvenidos al mundo de los pitufos. Hoy se van a transformar en pitufos… ¿Los conocen a todos? Cada uno tiene cualidades distintas, como el pitufo carpintero o el pitufo bromista. ¿Saben qué son las cualidades? ¿Y ustedes, qué cualidades creen que tienen?"
 
    Prendan en la espalda de cada castor, con un alfiler de gancho o cinta, una hoja celeste con una lista de cualidades (en el original es el anexo 9.1). Cada uno circula con un lápiz de color y, en la espalda de quien se cruza, encierra en un círculo la frase que mejor describe a esa persona. Encierra una sola cualidad por persona. Una misma cualidad puede quedar marcada por varios.
 
    Antes de empezar, lean las cualidades en voz alta y verifiquen que todos entienden qué quieren decir. Durante el juego, ayuden a quienes todavía no leen bien. Fíjense que cada uno termine con al menos 4 cualidades marcadas. Propongan empezar por los que menos conocen, y aclaren que se pueden reconocer cualidades en alguien aunque no sea un amigo.
 2. **A leer (10 min).** Cada uno descubre las cualidades que le marcaron (ayuden a quien lo necesite) y elige las tres que más le gustan.
-3. **Mi pitufo (20 min).** Cada uno recibe el dibujo de un pitufo para personalizar (anexo 9.2). Escribe alrededor sus tres cualidades y lo pinta o decora con accesorios que tengan que ver con ellas: una gran sonrisa, una remera deportiva, un instrumento… Dejen a mano lápices de colores, brillantina, hojas de colores, tijera y plasticola, y pongan música tranquila (por ejemplo, «Comptine d'un autre été», de la película Amélie).
+3. **Mi pitufo (20 min).** Cada uno recibe el dibujo de un pitufo para personalizar (anexo 9.2). Escribe alrededor sus tres cualidades y lo pinta o decora con accesorios que tengan que ver con ellas: una gran sonrisa, una remera deportiva, un instrumento… Dejen a mano lápices de colores, brillantina, hojas de colores, tijera y plasticola, y pongan música tranquila (por ejemplo, "Comptine d'un autre été", de la película Amélie).
 
    **Variante:** pueden sumar alrededor del pitufo algo que hacen muy bien, algo que no les gusta nada y algo que les encanta.
 4. **El pueblo de los pitufos (10 min).** Para cerrar, cuelguen todos los pitufos en el local, para recordarle a cada uno lo genial que es y la banda de castores geniales que forman.
@@ -149,9 +149,9 @@ Cuelguen todos los pitufos en el local. Si el clima da, pregunten: ¿alguna cual
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Baladins: «Le village des schtroumpfs»
+### Baladins: "Le village des schtroumpfs"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/905-village_schtroumpfs>
 
@@ -159,7 +159,7 @@ Prendre conscience de ses caractéristiques, du regard positif du groupe sur soi
 
 - Étape 1 : Plein de qualités ! (25 min)
 
-« Bienvenue dans le monde des schtroumpfs. Aujourd’hui, vous allez vous transformer en schtroumpfs… Vous les connaissez tous ? Ils ont tous des qualités différentes. Comme le schtroumpf bricoleur ou le schtroumpf blagueur... C’est quoi des qualités, vous savez ? Et vous ? Quelles qualités pensez-vous avoir ? »
+"Bienvenue dans le monde des schtroumpfs. Aujourd’hui, vous allez vous transformer en schtroumpfs… Vous les connaissez tous ? Ils ont tous des qualités différentes. Comme le schtroumpf bricoleur ou le schtroumpf blagueur... C’est quoi des qualités, vous savez ? Et vous ? Quelles qualités pensez-vous avoir ?"
 
 Accroche sur le dos des participants avec une épingle à nourrice ou du papier collant, la feuille bleue avec les différentes qualités dessus (Annexe 9.1). Explique-leur que sur leur dos, de nombreuses qualités sont notées. Ils vont circuler avec un crayon de couleur et entourer, sur le dos de la personne qu’ils rencontrent, la phrase qui qualifie le plus la personne selon eux. Chacun entoure une seule qualité. Une qualité peut être entourée plusieurs fois par des participants différents.
 

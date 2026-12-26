@@ -155,7 +155,7 @@ rama_rovers:
 # Desperdicio de Alimentos: Investigamos
 
 ## Resumen
-En grupos, los chicos observan y anotan durante una semana qué alimentos se desperdician (en la escuela, en reuniones y fiestas, en salidas a comer y en parques cercanos) y por qué motivos. Luego ponen en común qué se tira más y cuáles son las causas principales, y ven videos de la FAO y WWF. Se enlaza con «Haciendo campaña».
+En grupos, los chicos observan y anotan durante una semana qué alimentos se desperdician (en la escuela, en reuniones y fiestas, en salidas a comer y en parques cercanos) y por qué motivos. Luego ponen en común qué se tira más y cuáles son las causas principales, y ven videos de la FAO y WWF. Se enlaza con "Haciendo campaña".
 
 ## Desarrollo
 ### Primera fase: una semana de observación
@@ -166,7 +166,7 @@ En grupos, los chicos observan y anotan durante una semana qué alimentos se des
 1. En cada grupo, comparan qué alimentos se desperdician más y los motivos principales.
 2. Cada grupo expone y anotás los resultados en la pizarra para ver coincidencias.
 3. Reflexionen: ¿fue difícil investigar? ¿Dónde se desperdicia más? ¿Qué llamó más la atención? ¿Sorprenden los resultados? Igual que nos conciencian sobre no gastar energía ni agua, ¿no deberíamos hacerlo con la comida? ¿Cómo afecta a otras personas? ¿Nuestro exceso puede significar que otros consuman menos?
-4. Para terminar, vean los videos propuestos, deteniéndose cuando haga falta. Con los resultados pasen a «Haciendo campaña».
+4. Para terminar, vean los videos propuestos, deteniéndose cuando haga falta. Con los resultados pasen a "Haciendo campaña".
 
 ## Cierre
 - ¿Cuál es el lugar donde más se desperdicia comida y por qué?
@@ -235,6 +235,6 @@ Lugar: indicar dónde se han localizado los alimentos desperdiciados (papeleras,
 Cantidad: anotar el tipo de alimentos desperdiciados y las cantidades aproximadas.  
 Fecha         Lugar               Tipo alimento/Cantidad                               Observaciones
 ---
-**Fuente:** *Desperdicio de alimentos*, de Manos Unidas (2026), sección «Alimentos y Agua» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *Desperdicio de alimentos*, de Manos Unidas (2026), sección "Alimentos y Agua" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

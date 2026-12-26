@@ -3,14 +3,14 @@ title: "Seguros en Acción"
 duration: "30-45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/seguros-en-accion/"
-description: "De a dos, los chicos escuchan situaciones y deciden qué seguro haría falta: auto, salud o casa. Al grito de «¡Acción!» responden con un gesto: manejar, abrazarse o hacer un techo con los brazos."
+description: "De a dos, los chicos escuchan situaciones y deciden qué seguro haría falta: auto, salud o casa. Al grito de \"¡Acción!\" responden con un gesto: manejar, abrazarse o hacer un techo con los brazos."
 summary: "Conocer los seguros más comunes y qué riesgos cubre cada uno, respondiendo con gestos."
 author:
 - "Consumer Financial Protection Bureau (CFPB)"
 source:
-- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide «Learning about insurance»"
+- "Consumer Financial Protection Bureau (EE. UU.) - Building Blocks Teacher Guide \"Learning about insurance\""
 original: false
-Origin: "CFPB - Building Blocks «Learning about insurance»"
+Origin: "CFPB - Building Blocks \"Learning about insurance\""
 version: "DRAFT"
 estado: "oculta"
 motivo_estado: ""
@@ -50,14 +50,14 @@ tags:
 - "dominio-publico"
 link:
 - url: "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/learning-about-insurance/"
-  caption: "«Learning about insurance», página de la actividad en el sitio del CFPB (en inglés)"
+  caption: "\"Learning about insurance\", página de la actividad en el sitio del CFPB (en inglés)"
   icon: "link"
 - url: "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_learning-about-insurance_guide.pdf"
   caption: "Guía docente original (PDF, en inglés)"
   icon: "pdf"
 files: []
 references:
-- title: "Building Blocks Teacher Guide: «Learning about insurance»"
+- title: "Building Blocks Teacher Guide: \"Learning about insurance\""
   author: "Consumer Financial Protection Bureau"
   year: 2022
   series: "Youth financial education, Building blocks activities"
@@ -66,7 +66,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: «la información creada por el CFPB es de dominio público» y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
+  note: "El original es una obra del Consumer Financial Protection Bureau (CFPB), agencia del gobierno de los Estados Unidos: \"la información creada por el CFPB es de dominio público\" y se puede reproducir, publicar o usar sin su permiso. La traducción y la adaptación a la Argentina son de Fogata de Recursos y se publican con esta licencia. El CFPB no revisó ni respalda esta adaptación."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 attributions:
 - entity: "Consumer Financial Protection Bureau (CFPB), Estados Unidos"
@@ -126,12 +126,12 @@ Un **riesgo** es algo que puede causar un peligro, un daño o una pérdida. Enfe
    - **Seguro de hogar:** cubre la casa y lo que hay adentro si hay un daño o un robo; ayuda a pagar los arreglos o a reponer las cosas.
    - **Seguro para inquilinos:** cubre las cosas de quien alquila una casa o un departamento si se las roban o se dañan.
    Palabras clave: seguro, proteger, riesgo.
-2. **El juego.** Armá parejas. Vas a leer una situación en la que alguien necesitaría uno de esos seguros. Cada pareja charla un momento y decide cuál. Cuando digas **«¡Acción!»**, se paran y responden con un gesto, sin palabras:
+2. **El juego.** Armá parejas. Vas a leer una situación en la que alguien necesitaría uno de esos seguros. Cada pareja charla un momento y decide cuál. Cuando digas **"¡Acción!"**, se paran y responden con un gesto, sin palabras:
    - **Seguro del auto:** hacen que manejan con un volante.
    - **Cobertura de salud:** se dan un abrazo a sí mismos.
    - **Seguro de hogar o de inquilinos:** hacen un techo con los brazos sobre la cabeza.
    Mostrá los gestos antes de empezar.
-3. Leé cada situación, dales tiempo para pensar y gritá «¡Acción!». Después contá la respuesta.
+3. Leé cada situación, dales tiempo para pensar y gritá "¡Acción!". Después contá la respuesta.
 
 | Situación | Respuesta |
 |---|---|
@@ -256,6 +256,6 @@ Automobile insurance
 Learning about insurance
 
 ---
-**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: «Learning about insurance»* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/learning-about-insurance/)). Obra del gobierno de los Estados Unidos, de dominio público.
+**Fuente:** Consumer Financial Protection Bureau (EE. UU.), *Building Blocks Teacher Guide: "Learning about insurance"* ([página de la actividad](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/learning-about-insurance/)). Obra del gobierno de los Estados Unidos, de dominio público.
 
 **Traducción y adaptación:** Fogata de Recursos (2026). Se pasaron los ejemplos y los montos a la Argentina (pesos, instituciones y costumbres locales); los cambios de fondo están explicados en las notas para el educador.

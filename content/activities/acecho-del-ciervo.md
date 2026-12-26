@@ -77,7 +77,7 @@ references:
     year: 1944
     series: "Internet Archive, 2015.206592"
     url: "https://archive.org/details/in.ernet.dli.2015.206592"
-  - title: "Juegos de Stalking, juegos 2 y 3: «La aproximación» y «Aproximación adivinada» (referencia alternativa)"
+  - title: "Juegos de Stalking, juegos 2 y 3: \"La aproximación\" y \"Aproximación adivinada\" (referencia alternativa)"
     author: "Autor desconocido"
     series: "Biblioteca de la Agrupación Nacional de Boy Scouts de Chile"
     url: "https://boyscouts.cl/download/juegos-de-stalking/"
@@ -153,21 +153,21 @@ rama_rovers:
 Un juego para aprender a acercarse sin ser visto, como un cazador que se acerca a un ciervo.
 
 ## Desarrollo
-1. El Jefe de Manada hace de «ciervo». No se esconde: se queda parado en un lugar abierto y de vez en cuando se mueve o gira para mirar a su alrededor.
+1. El Jefe de Manada hace de "ciervo". No se esconde: se queda parado en un lugar abierto y de vez en cuando se mueve o gira para mirar a su alrededor.
 2. Toda la Manada sale desde lejos a buscarlo. Cada lobato trata, a su manera, de acercarse al ciervo sin que lo vea: escondiéndose detrás de árboles o matas, agachándose, arrastrándose.
 3. En cuanto el ciervo ve a un lobato, lo señala y le indica que se ponga de pie: ese lobato falló y se queda parado donde está.
-4. Después de un rato, el Jefe grita «¡Tiempo!». Todos se paran en el lugar al que llegaron.
+4. Después de un rato, el Jefe grita "¡Tiempo!". Todos se paran en el lugar al que llegaron.
 
 **Cómo se gana:** gana el lobato que quedó más cerca del ciervo.
 
-**Pisar sin hacer ruido (variante del original):** el mismo juego sirve para aprender a pisar suave. Esta vez el árbitro tiene los ojos vendados, y conviene jugarlo en un lugar con ramitas secas, piedras o ripio en el suelo, que hacen ruido al pisarlos. Cada lobato, por turno, sale desde unos 90 metros y tiene que acercarse al «enemigo ciego» bastante rápido, en más o menos un minuto y medio. Cuando el árbitro oye un paso, lo dice y señala: el lobato queda frenado ahí. Gana el que llega más cerca del árbitro antes de que lo oigan.
+**Pisar sin hacer ruido (variante del original):** el mismo juego sirve para aprender a pisar suave. Esta vez el árbitro tiene los ojos vendados, y conviene jugarlo en un lugar con ramitas secas, piedras o ripio en el suelo, que hacen ruido al pisarlos. Cada lobato, por turno, sale desde unos 90 metros y tiene que acercarse al "enemigo ciego" bastante rápido, en más o menos un minuto y medio. Cuando el árbitro oye un paso, lo dice y señala: el lobato queda frenado ahí. Gana el que llega más cerca del árbitro antes de que lo oigan.
 
 ## Cierre
 - ¿Qué técnica funcionó mejor para no ser visto?
 - ¿Cómo se pisa sin hacer ruido?
 
 ## Notas para el educador
-- Variante con más reglas en «Juegos de Stalking» (juegos 2 y 3, enlace en las referencias): el árbitro, quieto en un círculo, nombra a cada jugador que ve; al final gana el que quedó más cerca, y en la variante el árbitro se esconde y silba de vez en cuando. Otra forma parecida: [El Invisible](/activities/el-invisible/).
+- Variante con más reglas en "Juegos de Stalking" (juegos 2 y 3, enlace en las referencias): el árbitro, quieto en un círculo, nombra a cada jugador que ve; al final gana el que quedó más cerca, y en la variante el árbitro se esconde y silba de vez en cuando. Otra forma parecida: [El Invisible](/activities/el-invisible/).
 
 ## Texto original completo de la actividad
 

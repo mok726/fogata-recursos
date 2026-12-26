@@ -9,7 +9,7 @@ summary: "Elegir un problema de la comunidad, imaginar la solución y armar un p
 author:
 - "Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)"
 source:
-- "AMGS – #TeamGirl, Día Internacional de la Niña 2016: «Steps towards action / Our vision / #TeamGirl»"
+- "AMGS – #TeamGirl, Día Internacional de la Niña 2016: \"Steps towards action / Our vision / #TeamGirl\""
 original: false
 Origin: "AMGS - #TeamGirl (Día de la Niña 2016)"
 version: "DRAFT"
@@ -85,7 +85,7 @@ license:
   name: "© Asociación Mundial de las Guías Scouts (WAGGGS) – Todos los derechos reservados"
   url: "https://www.wagggs.org/"
   image: ""
-  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete «#TeamGirl – International Day of the Girl 2016» (texto de Jenny Giangrande). Traducción al rioplatense y adaptación de Fogata de Recursos."
+  note: "Titular de los derechos: Asociación Mundial de las Guías Scouts (AMGS / WAGGGS). Paquete \"#TeamGirl – International Day of the Girl 2016\" (texto de Jenny Giangrande). Traducción al rioplatense y adaptación de Fogata de Recursos."
   pending: "Autorización de la AMGS para traducir, adaptar y publicar estas actividades: solicitada en noviembre de 2026, en espera de respuesta."
   status: "permiso-pendiente"
 attributions:
@@ -173,7 +173,7 @@ Si hay tiempo, es una gran manera de imaginar con creatividad qué cambiaría en
 Algunas ideas: boceto, lluvia de ideas, rap, galería de fotos, afiche, mural, pintura, historieta, canción, poema, obra de teatro, mímica, video, cuadro vivo, collage de palabras, fotografía participativa, blog, pódcast, baile, grito, declaración, serie de posteos, documental, entrevista, escultura, papel maché, animación, cortometraje, mosaico, maqueta, grafiti, *stop motion*, audio.
 
 **3. Armar el plan (20 minutos)**
-*Nube de ideas:* escriban el tema elegido o hagan un dibujo que lo represente en el centro de una hoja o en un papelito autoadhesivo. (Si hicieron «Nuestra visión», tengan a mano lo que crearon para inspirarse.)
+*Nube de ideas:* escriban el tema elegido o hagan un dibujo que lo represente en el centro de una hoja o en un papelito autoadhesivo. (Si hicieron "Nuestra visión", tengan a mano lo que crearon para inspirarse.)
 
 Algunos ejemplos de temas. En nuestra comunidad…
 - no se anima a las chicas a seguir estudiando;
@@ -201,7 +201,7 @@ Asegurate de conocer los planes de todos los grupos y de haber acordado acompañ
 
 **Tres ejemplos de plan** (del original):
 - *Tema:* en el barrio no entienden que el cambio climático es una gran amenaza. *Plan:* hacer conocer el tema en un evento del barrio que se viene. *Qué haremos:* Tara reserva un puesto en el evento; Ginnie consigue voluntarios para atenderlo todo el día; Fliss y Amina investigan y hacen afiches sobre el cambio climático en la zona; la mamá de Tara es profesora de ciencias, así que Tara le pide que sea la experta del puesto; Ginnie consigue pintura facial para pintar a los más chicos como animales en peligro; Anouk y Kat preparan una actividad para adultos y chicos más grandes.
-- *Tema:* no se anima a las chicas a seguir estudiando. *Plan:* una muestra de «Quiero ser…» con lo que nos gustaría hacer de grandes y para lo que vamos a necesitar la escuela. *Qué haremos:* todos dibujamos lo que queremos ser y armamos la muestra; Sara y Una hacen las invitaciones y todos las reparten (familia, amigos, compañeros de escuela); los dirigentes invitan a la radio o el diario local y a algún político del lugar; todos estamos listos para contarle a cada visitante qué queremos ser.
+- *Tema:* no se anima a las chicas a seguir estudiando. *Plan:* una muestra de "Quiero ser…" con lo que nos gustaría hacer de grandes y para lo que vamos a necesitar la escuela. *Qué haremos:* todos dibujamos lo que queremos ser y armamos la muestra; Sara y Una hacen las invitaciones y todos las reparten (familia, amigos, compañeros de escuela); los dirigentes invitan a la radio o el diario local y a algún político del lugar; todos estamos listos para contarle a cada visitante qué queremos ser.
 - *Tema:* llegaron personas refugiadas a la comunidad y les cuesta integrarse. *Plan:* convencer a los grupos de la comunidad de que las inviten a participar. *Qué haremos:* Amina coordina cartas al concejal o diputado y a los responsables de los grupos de la comunidad contándoles el tema y pidiéndoles que trabajen más para incluir a las personas refugiadas; Jacinta y Kinga se reúnen con los responsables del Distrito para que apoyen la campaña e inviten a chicas refugiadas a las reuniones; Laura avisa a los medios locales y difunde la campaña en redes para inspirar a otros.
 
 **4. El cartel #TeamGirl (20 minutos)**
@@ -218,10 +218,10 @@ Asegurate de conocer los planes de todos los grupos y de haber acordado acompañ
 - Antes de publicar fotos de chicos en redes, pidan permiso a las familias y sigan la política de tu organización.
 
 ## Notas para el educador
-- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de «las chicas» conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
-- Son las partes 3 y 4 del paquete #TeamGirl 2016 («Actuar en equipo» y «#TeamGirl»). Si los planes son grandes, van a necesitar más de una reunión: puede ser el comienzo de un proyecto de la patrulla o de la Unidad.
+- **Sobre el original:** la AMGS escribe sus paquetes para grupos de Guías y Guías Scouts, que en muchos países son solo de chicas. Acá van para grupos mixtos: el foco en la igualdad de género se mantiene, porque es el corazón de la actividad, y donde el original habla de "las chicas" conviene que todo el grupo piense en las chicas y mujeres de su vida y de su comunidad.
+- Son las partes 3 y 4 del paquete #TeamGirl 2016 ("Actuar en equipo" y "#TeamGirl"). Si los planes son grandes, van a necesitar más de una reunión: puede ser el comienzo de un proyecto de la patrulla o de la Unidad.
 
 ---
 
 **Citación requerida / Required citation:**
-World Association of Girl Guides and Girl Scouts (WAGGGS). 2016. *#TeamGirl: International Day of the Girl 2016 activity pack*: «Steps towards action / Our vision / #TeamGirl». Traducción y adaptación: Fogata de Recursos.
+World Association of Girl Guides and Girl Scouts (WAGGGS). 2016. *#TeamGirl: International Day of the Girl 2016 activity pack*: "Steps towards action / Our vision / #TeamGirl". Traducción y adaptación: Fogata de Recursos.

@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -95,16 +95,16 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en las «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en «Aprendiendo a ser II» (2011, CC BY-NC 3.0)."
+  note: "Basado en las \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en \"Aprendiendo a ser II\" (2011, CC BY-NC 3.0)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0. ASDE - Scouts de España: su traducción y edición (CC BY-NC 3.0)."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
-    role: "autora de las «Fiches Sensaction» en las que se basa la actividad (adaptada con permiso)"
+    role: "autora de las \"Fiches Sensaction\" en las que se basa la actividad (adaptada con permiso)"
     year: 2006
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -162,9 +162,9 @@ rama_rovers:
 # Un Tótem para Dios
 
 ## Resumen
-Una actividad para pensar en la idea de Dios y en la existencia de un ser superior. En la publicación se llama «La totemización de Dios».
+Una actividad para pensar en la idea de Dios y en la existencia de un ser superior. En la publicación se llama "La totemización de Dios".
 
-> **¿Qué es un tótem?** En muchas tradiciones scouts, sobre todo en Europa, cada scout recibe un nombre de animal con una cualidad («Castor Trabajador», «Halcón Atento») que lo representa. Si en su unidad no se usa, explíquenlo antes de empezar.
+> **¿Qué es un tótem?** En muchas tradiciones scouts, sobre todo en Europa, cada scout recibe un nombre de animal con una cualidad ("Castor Trabajador", "Halcón Atento") que lo representa. Si en su unidad no se usa, explíquenlo antes de empezar.
 
 ## Objetivos
 - Pensar en la idea de Dios y en la existencia de un ser superior.
@@ -172,7 +172,7 @@ Una actividad para pensar en la idea de Dios y en la existencia de un ser superi
 ## Desarrollo
 ### Parte 1: Dios no tiene tótem
 1. El dirigente anuncia que la unidad se va a reunir para elegir el tótem más adecuado para Dios, porque Dios no tiene.
-2. Cada uno escribe en un papel el mejor tótem que le pondría. Vale cualquier cosa: «Hormiga Trabajadora», «Gorila Destructor», «Paloma de la Paz» o «Unicornio Inmortal».
+2. Cada uno escribe en un papel el mejor tótem que le pondría. Vale cualquier cosa: "Hormiga Trabajadora", "Gorila Destructor", "Paloma de la Paz" o "Unicornio Inmortal".
 3. Tienen diez minutos. Después doblan el papel y lo meten en una urna o caja cerrada.
 
 ### Parte 2: la elección

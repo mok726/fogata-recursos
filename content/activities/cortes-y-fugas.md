@@ -71,7 +71,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Emergency loop chase game» (The Scout Association)"
+  - title: "Idea de base: \"Emergency loop chase game\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/emergency-loop-chase-game/"
 
 # ========== LICENCIA ==========
@@ -149,22 +149,22 @@ Cada persona recibe una tarjeta con una respuesta y una pregunta. Quien tiene la
 ## Preparación
 1. Averiguá los teléfonos de emergencia de las empresas de luz, gas y agua de la zona y escribilos en carteles.
 2. Escribí las tarjetas. Cada una tiene arriba **una respuesta** y abajo **una pregunta**, y la respuesta a la pregunta de una está arriba de la siguiente. La última pregunta se responde con la primera tarjeta. Ejemplo de cadena:
-   - «**Empiezo yo.** ¿Cómo se llama cuando se va la electricidad en todo el barrio?»
-   - «**Un corte de luz.** ¿Qué conviene tener a mano para un corte de luz?»
-   - «**Una linterna con pilas.** Si hay olor a gas en casa, ¿se prenden las luces?»
-   - «**No, nunca: una chispa puede encenderlo.** Entonces, ¿qué hacemos primero si hay olor a gas?»
-   - «**Abrir puertas y ventanas y salir.** ¿Dónde se cierra el gas de toda la casa?»
-   - «**En la llave de paso, junto al medidor.** ¿Y a quién llamamos después?»
-   - «**A la emergencia de la empresa de gas o al 100 (bomberos).** ¿Qué hacemos si vemos un cable caído en la calle?»
-   - «**No tocarlo, alejarnos y avisar a la empresa de luz.** Si se rompe un caño y sale mucha agua, ¿qué cerramos?»
-   - «**La llave de paso del agua.** ¿Por qué no hay que tocar aparatos eléctricos con las manos mojadas?»
-   - «**Porque el agua conduce la electricidad.** ¿Qué hacemos con la heladera durante un corte largo?» → la respuesta («Abrirla lo menos posible») va arriba de la primera tarjeta.
+   - "**Empiezo yo.** ¿Cómo se llama cuando se va la electricidad en todo el barrio?"
+   - "**Un corte de luz.** ¿Qué conviene tener a mano para un corte de luz?"
+   - "**Una linterna con pilas.** Si hay olor a gas en casa, ¿se prenden las luces?"
+   - "**No, nunca: una chispa puede encenderlo.** Entonces, ¿qué hacemos primero si hay olor a gas?"
+   - "**Abrir puertas y ventanas y salir.** ¿Dónde se cierra el gas de toda la casa?"
+   - "**En la llave de paso, junto al medidor.** ¿Y a quién llamamos después?"
+   - "**A la emergencia de la empresa de gas o al 100 (bomberos).** ¿Qué hacemos si vemos un cable caído en la calle?"
+   - "**No tocarlo, alejarnos y avisar a la empresa de luz.** Si se rompe un caño y sale mucha agua, ¿qué cerramos?"
+   - "**La llave de paso del agua.** ¿Por qué no hay que tocar aparatos eléctricos con las manos mojadas?"
+   - "**Porque el agua conduce la electricidad.** ¿Qué hacemos con la heladera durante un corte largo?" → la respuesta ("Abrirla lo menos posible") va arriba de la primera tarjeta.
 3. Recortá las tarjetas; guardá una copia entera para controlar.
 
 ## Desarrollo
-1. **¿Qué usamos todos los días?** Charlen: ¿qué pasa si en casa hace frío, está oscuro o tenemos sed? Así aparecen la luz, el gas y el agua, que son los «servicios».
+1. **¿Qué usamos todos los días?** Charlen: ¿qué pasa si en casa hace frío, está oscuro o tenemos sed? Así aparecen la luz, el gas y el agua, que son los "servicios".
 2. **¿Qué puede salir mal?** Pregunten qué emergencias puede haber con cada uno: cortes, fugas, cables caídos, caños rotos.
-3. **La cadena.** Repartí las tarjetas (si son pocos, de a dos por persona o en parejas). Quien tiene «Empiezo yo» lee su pregunta. Quien tiene la respuesta la lee en voz alta y después lee su pregunta, y así hasta volver al principio.
+3. **La cadena.** Repartí las tarjetas (si son pocos, de a dos por persona o en parejas). Quien tiene "Empiezo yo" lee su pregunta. Quien tiene la respuesta la lee en voz alta y después lee su pregunta, y así hasta volver al principio.
 4. Se juega de nuevo contra reloj: ¿pueden cerrar la cadena más rápido?
 5. **Los teléfonos.** Mostrá los carteles y que cada uno averigüe en casa dónde están las llaves de paso del gas y del agua.
 

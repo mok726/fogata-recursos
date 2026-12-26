@@ -17,7 +17,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Food loss & waste Challenge Badge - FAO"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -74,7 +74,7 @@ references:
   - title: "Food loss & waste – Challenge badge"
     author: "FAO"
     year: 2026
-    series: "Serie «Aprender y actuar» de YUNGA, insignias de desafío n.º 15"
+    series: "Serie \"Aprender y actuar\" de YUNGA, insignias de desafío n.º 15"
     url: "https://doi.org/10.4060/ce0688en"
 
 # ========== LICENCIA ==========
@@ -145,11 +145,11 @@ Cada uno (o cada seisena o patrulla) hace un afiche con metas concretas y mensaj
 
 ## Desarrollo
 1. Conversen: ¿qué comida se tira más en el grupo, en la escuela o en casa?
-2. Elijan una meta concreta (por ejemplo, «no dejar comida en el plato en el campamento») y un mensaje corto.
+2. Elijan una meta concreta (por ejemplo, "no dejar comida en el plato en el campamento") y un mensaje corto.
 3. Armen el afiche usando restos de comida secos y otros materiales para las imágenes, o sáquenles fotos y úsenlas.
 4. Expongan los afiches y voten los que mejor transmiten el mensaje.
 
-> **Nota para el educador:** usen restos secos y limpios (semillas, cáscaras secas, yerba seca) para que el afiche no se pudra ni atraiga bichos. Lo húmedo, mejor fotografiarlo. Votar entre todos el «mejor mensaje», más que el «más lindo», ayuda a que nadie se sienta mal.
+> **Nota para el educador:** usen restos secos y limpios (semillas, cáscaras secas, yerba seca) para que el afiche no se pudra ni atraiga bichos. Lo húmedo, mejor fotografiarlo. Votar entre todos el "mejor mensaje", más que el "más lindo", ayuda a que nadie se sienta mal.
 
 ## Cierre
 - ¿Qué mensaje les pareció más convincente? ¿Por qué?

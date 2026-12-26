@@ -179,7 +179,7 @@ Juego de adivinanzas sobre animales y plantas marinas.
 ## Cierre
 - ¿Qué animal o planta fue más difícil de adivinar?
 - ¿Qué aprendiste sobre la vida marina?
-- ¿Qué compromiso adquieres para seguir aprendiendo?
+- ¿Qué compromiso asumís para seguir aprendiendo?
 
 ---
 ## Texto original completo de la actividad

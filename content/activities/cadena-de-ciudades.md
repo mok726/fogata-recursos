@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -146,8 +146,8 @@ Un juego de palabras por equipos: hay que nombrar ciudades que empiecen con la �
 1. Los jugadores se dividen en dos grupos, uno frente al otro.
 2. Cada grupo elige un jefe. Los demás le pueden soplar ideas al jefe, pero solo en voz baja.
 3. En el medio se para un árbitro con un reloj. Cada equipo tiene 15 segundos, o menos, para contestar.
-4. El jefe de un equipo empieza diciendo el nombre de una ciudad, por ejemplo «Córdoba».
-5. Dentro del tiempo, el jefe del otro equipo tiene que decir una ciudad que empiece con la última letra de la anterior: con la «a» de Córdoba, por ejemplo, «Azul». Después el primer equipo sigue con la «l»: «Lules». Y así sigue la cadena.
+4. El jefe de un equipo empieza diciendo el nombre de una ciudad, por ejemplo "Córdoba".
+5. Dentro del tiempo, el jefe del otro equipo tiene que decir una ciudad que empiece con la última letra de la anterior: con la "a" de Córdoba, por ejemplo, "Azul". Después el primer equipo sigue con la "l": "Lules". Y así sigue la cadena.
 6. Si un jefe no contesta a tiempo, el jefe contrario elige a un jugador del equipo que falló y se lo lleva a su propio equipo. Después ese mismo jefe, el que eligió al jugador, empieza una cadena nueva con otra ciudad.
 
 **Cómo se gana:** el original no lo dice; se puede jugar hasta que un equipo se quede sin jugadores, o un tiempo fijo, y gana el que tiene más.

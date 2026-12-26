@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: true
 Origin: "Actividad original"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -154,7 +154,7 @@ Un juego de búsqueda para la noche. En el bosque se esconden estrellas de color
 
 ## Desarrollo
 1. Los chicos salen de a 2 o 3, con una linterna por grupo.
-2. Cuando encuentran una estrella, la llevan al dirigente o a la «Roca del Consejo» (un punto con luz) y responden la pregunta.
+2. Cuando encuentran una estrella, la llevan al dirigente o a la "Roca del Consejo" (un punto con luz) y responden la pregunta.
 3. Si responden bien, se quedan la estrella. Si no, la estrella vuelve al bosque, a otro escondite.
 4. Al silbato, todos vuelven. Se cuentan los puntos por grupo o por seisena.
 

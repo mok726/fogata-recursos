@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouts go Solar - Solar Campfire Manual - Solafrica"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -171,7 +171,7 @@ Un fogón que no quema: unos ventiladores levantan llamas de tela liviana ilumin
 2. Consigan los materiales. Para la versión grande hace falta una fuente solar de 12 V, por ejemplo una maleta solar de 12 V. Hay una versión chica y autónoma de 5 V, con pilas recargables y un panel de 6 V, que da llamas de unos 30 cm.
 
 ## Desarrollo
-1. **Cómo funciona:** el ventilador sopla la tela hacia arriba, como en las llamas decorativas de algunos restaurantes. Una «bolsa» de tela transparente necesita menos potencia para mantenerse inflada que una tela suelta, por eso se usa como llama principal.
+1. **Cómo funciona:** el ventilador sopla la tela hacia arriba, como en las llamas decorativas de algunos restaurantes. Una "bolsa" de tela transparente necesita menos potencia para mantenerse inflada que una tela suelta, por eso se usa como llama principal.
 2. **Base:** armen una placa de terciado elevada unos 10 cm del piso para que entre aire a los ventiladores. Lleven el cableado hasta la ficha de 12 V, con fusible de 5 A.
 3. **Llama exterior:** cosan la tela en forma de bolsa, con aberturas chicas arriba para que salga el aire. Prueben hasta encontrar la llama más grande que sus ventiladores pueden levantar: en la prueba del manual, 15 W sostenían una llama de unos 70 cm y una de 1 m necesitó unos 30 W.
 4. **Llamas interiores:** corten tiras largas y finas de tela naranja y roja y fíjenlas adentro de la llama exterior. Van a moverse todo el tiempo. Prueben cuántas hacen falta.
@@ -192,10 +192,10 @@ Un fogón que no quema: unos ventiladores levantan llamas de tela liviana ilumin
 
 **Versión en español (Solar Campfire Manual, Solafrica (en inglés)):**
 
-El manual original («Solar Campfire Manual», Solafrica) está solo en inglés y tiene medidas, esquemas y fotos que no se pueden reproducir aquí. Descargalo desde los enlaces de esta ficha. Esta ficha es una adaptación resumida en español.
+El manual original ("Solar Campfire Manual", Solafrica) está solo en inglés y tiene medidas, esquemas y fotos que no se pueden reproducir aquí. Descargalo desde los enlaces de esta ficha. Esta ficha es una adaptación resumida en español.
 
 **Resumen del manual:**
-- El fogón solar es una de las cuatro «portadoras de mensajes» del proyecto Scouts go Solar. Funciona mejor junto con una maleta solar que alimenta un fogón de 12 V de corriente continua, con llamas de 60 cm a 1 m. Hay una versión chica y autónoma de 5 V, con pilas recargables y un panel solar de 6 V, con llamas de unos 30 cm.
+- El fogón solar es una de las cuatro "portadoras de mensajes" del proyecto Scouts go Solar. Funciona mejor junto con una maleta solar que alimenta un fogón de 12 V de corriente continua, con llamas de 60 cm a 1 m. Hay una versión chica y autónoma de 5 V, con pilas recargables y un panel solar de 6 V, con llamas de unos 30 cm.
 - Algunos scouts usan fogones eléctricos con chicos muy pequeños, y también son una alternativa donde no se permite hacer fuego.
 - Partes: base elevada de terciado; llama exterior en forma de bolsa; llamas interiores; decoración de leña y carbón; luces LED; efectos UV y fluorescentes; otros materiales (celofán arrugado, usado por scouts de Filipinas, y papel de seda); modelo de 1 m para el 23.º Jamboree Scout Mundial; modelo chico autónomo, con ventiladores de 6 V o USB, cuatro pilas AA de NiMH y un diodo Schottky; cálculo de la resistencia de cada LED con la ley de Ohm (R = V / I).
 

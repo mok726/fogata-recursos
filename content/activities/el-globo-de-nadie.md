@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -149,14 +149,14 @@ Un juego bajo techo con un globo, entre dos patrullas sentadas frente a frente.
 > **Nota de seguridad:** nadie se levanta del banco, y se juntan los restos de globos reventados.
 
 ## Desarrollo
-El nombre en inglés, *Nobody's Airship*, quiere decir «el dirigible de nadie»: el globo flota en el medio y no es de ningún equipo, cada uno trata de sacárselo de encima.
+El nombre en inglés, *Nobody's Airship*, quiere decir "el dirigible de nadie": el globo flota en el medio y no es de ningún equipo, cada uno trata de sacárselo de encima.
 
 1. Se ponen dos bancos (o dos filas de sillas) enfrentados. Cada patrulla se sienta en uno, mirando a la otra, con las rodillas a unos 30 cm de las rodillas del equipo de enfrente.
 2. El que dirige tira un globo inflado entre los dos equipos.
 3. Los jugadores le pegan al globo con las manos para que no caiga y tratan de mandarlo lejos, por encima de las cabezas del otro equipo.
 4. Si el globo cae al suelo detrás de un equipo, ese equipo pierde un punto. Después se vuelve a tirar el globo en el medio.
 
-**Cómo se gana:** el original dice solo que el juego es «al mejor de cinco puntos», sin aclarar más. Como los puntos se pierden, una forma de entenderlo es jugar cinco globos y que gane el equipo que pierde menos; otra, que pierda el primer equipo que deja caer tres globos detrás suyo. Una aclaración que el original no hace: conviene que todos jueguen sin levantarse del banco.
+**Cómo se gana:** el original dice solo que el juego es "al mejor de cinco puntos", sin aclarar más. Como los puntos se pierden, una forma de entenderlo es jugar cinco globos y que gane el equipo que pierde menos; otra, que pierda el primer equipo que deja caer tres globos detrás suyo. Una aclaración que el original no hace: conviene que todos jueguen sin levantarse del banco.
 
 ## Cierre
 - ¿Cómo se organizaron para que el globo no cayera de su lado?

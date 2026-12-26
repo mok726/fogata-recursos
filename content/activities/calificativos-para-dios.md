@@ -8,7 +8,7 @@ summary: "Elegir calificativos para Dios y escuchar cómo lo piensa cada uno."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «Qualification divine» (Adultes)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"Qualification divine\" (Adultes)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 version: "DRAFT"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1115-qualification_divine"
-    caption: "Ficha original: «Qualification divine» – Adultes (Les Scouts, en francés)"
+    caption: "Ficha original: \"Qualification divine\" – Adultes (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -70,7 +70,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -134,7 +134,7 @@ Distribuyan en el piso papelitos con calificativos (Les Scouts los trae en un an
    - cuando alguien trata de convencer a otro de que su elección es mejor: el objetivo no es ponerse de acuerdo en un único calificativo, sino escucharse, compartir cómo lo ve cada uno y ampliar la propia mirada;
    - la diferencia entre **creer** y **saber**. Creer es pensar que algo es verdad, adherir a algo por principio; una creencia puede incluir una opinión. Es un camino personal, que le pertenece a cada uno y hay que respetar. Saber es poder afirmar que algo es real; un saber se apoya en hechos comprobables;
    - no toda reflexión espiritual implica creer en Dios.
-3. **Dios en otras culturas (10 min).** Al terminar la charla, el dirigente cuenta que los calificativos vienen de la tradición musulmana, que se los atribuye a Alá. Para alabarlo y adorarlo, el Corán y la Sunna lo nombran con muchos nombres y atributos; habitualmente se cuentan 99. El número se basa en un hadiz (dicho) del Profeta transmitido por Abu Huraira: «Dios tiene 99 nombres, cien menos uno. Quien los enumere entrará en el Paraíso». Para mostrar que es interesante saber cómo piensan a Dios otras culturas, el dirigente lee un texto musulmán sobre la existencia de Dios (anexo de Les Scouts).
+3. **Dios en otras culturas (10 min).** Al terminar la charla, el dirigente cuenta que los calificativos vienen de la tradición musulmana, que se los atribuye a Alá. Para alabarlo y adorarlo, el Corán y la Sunna lo nombran con muchos nombres y atributos; habitualmente se cuentan 99. El número se basa en un hadiz (dicho) del Profeta transmitido por Abu Huraira: "Dios tiene 99 nombres, cien menos uno. Quien los enumere entrará en el Paraíso". Para mostrar que es interesante saber cómo piensan a Dios otras culturas, el dirigente lee un texto musulmán sobre la existencia de Dios (anexo de Les Scouts).
 
 ## Cierre
 **Vuelta sobre la actividad (5 min).** Cada uno comparte cómo se queda después de la charla.
@@ -147,9 +147,9 @@ Distribuyan en el piso papelitos con calificativos (Les Scouts los trae en un an
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Adultes: «Qualification divine»
+### Adultes: "Qualification divine"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1115-qualification_divine>
 
@@ -175,9 +175,9 @@ Au fil de l’échange, l’animateur peut apporter ces quelques précisions :
 
 Une fois la discussion terminée, l’animateur explique que les qualificatifs qu’ils ont découverts dans cette animation viennent de la tradition musulmane et sont attribués à Allah. Pour en faire ses louanges, le vénérer et l’adorer, le Coran et la Sunnah désignent Allah sous beaucoup d’autres noms, adjectifs et attributs. Habituellement, on en compte 99. Ce chiffre est fondé sur un hadith du Prophète (Recueil des actes et paroles de Mahomet) rapporté par Abü Hurayra :
 
-« Certes Dieu a 99 noms, cent moins un. Quiconque les énumère entrera dans le Paradis. »
+"Certes Dieu a 99 noms, cent moins un. Quiconque les énumère entrera dans le Paradis."
 
-Enfin, pour illustrer qu’il est intéressant de savoir comment d’autres cultures que la sienne envisagent Dieu, l’animateur lit le texte musulman : « Sur l’existence de Dieu » (Annexe 6.2.).
+Enfin, pour illustrer qu’il est intéressant de savoir comment d’autres cultures que la sienne envisagent Dieu, l’animateur lit le texte musulman : "Sur l’existence de Dieu" (Annexe 6.2.).
 
 Étape 4 : Retour sur l’activité (5 minutes)
 

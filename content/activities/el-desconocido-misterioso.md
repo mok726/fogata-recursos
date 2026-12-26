@@ -11,7 +11,7 @@ summary: "Descubrir las mentiras del viajero."
 author:
   - "Autor desconocido"
 source:
-  - "«100 Ideas para Reuniones de Manadas y Rondas» (folleto chileno sin autor ni fecha)"
+  - "\"100 Ideas para Reuniones de Manadas y Rondas\" (folleto chileno sin autor ni fecha)"
 
 # ========== IMAGEN Y ESTADO ==========
 original: false
@@ -76,7 +76,7 @@ license:
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Autor desconocido"
-    role: "autor del texto original («100 Ideas para Reuniones de Manadas y Rondas»)"
+    role: "autor del texto original (\"100 Ideas para Reuniones de Manadas y Rondas\")"
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
     year: 2026
@@ -142,8 +142,8 @@ Un viajero que renguea llega a la reunión a contar sus aventuras en la selva…
 - ¿Qué errores encontraron? ¿Cuál fue el primero que notaron?
 
 ## Notas para el educador
-- El original ubica las aventuras «en el África»; conviene una selva genérica o una de nuestra región (el monte misionero, las yungas) y errores pensados para la edad: rengo de un pie y herido en el otro, tigres en lugares donde no hay, etc.
-- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, «Ud.» por «vos», «ampolleta» por «lamparita», «calugas» por «caramelos»).
+- El original ubica las aventuras "en el África"; conviene una selva genérica o una de nuestra región (el monte misionero, las yungas) y errores pensados para la edad: rengo de un pie y herido en el otro, tigres en lugares donde no hay, etc.
+- El texto original es de un folleto chileno: se pasó al castellano rioplatense con voseo y se cambiaron algunos términos (por ejemplo, "Ud." por "vos", "ampolleta" por "lamparita", "calugas" por "caramelos").
 
 ## Texto original completo de la actividad
 
@@ -152,6 +152,6 @@ Un viajero que renguea llega a la reunión a contar sus aventuras en la selva…
 Un desconocido cojeando con el pié derecho llega a la reunión de Manada para contar sus aventuras en el África. Al contar sus peleas con tigres que comen hombres y que hirieron su pié izquierdo, de sus viajes sólo a través de la selva durante las noches guiado sólo por un reloj de pulsera, etc. Los Lobatos fascinados poco a poco se dan cuenta de la incertidumbre de la narración tan misteriosamente como apareció, dejar a los Lobatos explicar los errores y las contradicciones de su narración.
 
 ---
-**Fuente:** «100 Ideas para Reuniones de Manadas y Rondas», folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 97.
+**Fuente:** "100 Ideas para Reuniones de Manadas y Rondas", folleto mecanografiado sin autor ni fecha (traducción chilena de un original en inglés), idea n.º 97.
 
 **Adaptación:** Fogata de Recursos (2026). Se pasó el texto al castellano rioplatense y se ordenó en pasos; los agregados (cierre y notas) son de Fogata.

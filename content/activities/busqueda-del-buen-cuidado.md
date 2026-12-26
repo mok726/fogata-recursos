@@ -67,7 +67,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Play a pet care scavenger hunt» (The Scout Association)"
+  - title: "Idea de base: \"Play a pet care scavenger hunt\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/play-a-pet-care-scavenger-hunt/"
 
 # ========== LICENCIA ==========
@@ -140,14 +140,14 @@ Por el local hay imágenes escondidas de cosas que necesitan las mascotas. El di
 - Trabajar en equipo resolviendo adivinanzas.
 
 ## Preparación
-1. Imprimí o dibujá imágenes de: correa, chapita con nombre y teléfono, plato de agua, alimento balanceado, cucha o cama, piedras sanitarias, cepillo, juguete, libreta de vacunas, transportadora, pala y bolsita para la caca. Agregá algunas imágenes «trampa» de cosas que no hay que darles (chocolate, uvas, huesos de pollo cocidos).
+1. Imprimí o dibujá imágenes de: correa, chapita con nombre y teléfono, plato de agua, alimento balanceado, cucha o cama, piedras sanitarias, cepillo, juguete, libreta de vacunas, transportadora, pala y bolsita para la caca. Agregá algunas imágenes "trampa" de cosas que no hay que darles (chocolate, uvas, huesos de pollo cocidos).
 2. Escondelas por el local (una de cada una, o una por equipo).
 3. Escribí una adivinanza por objeto, por ejemplo:
-   - «Me ponés en el cuello y llevo tu teléfono: si me perdés, te encuentran». (La chapita)
-   - «Sin mí, el paseo por la calle es peligroso». (La correa)
-   - «El gato me usa como baño». (Las piedras sanitarias)
-   - «Tengo anotadas todas las vacunas». (La libreta sanitaria)
-   - «Cuando salís a pasear, me llevás para dejar la vereda limpia». (La bolsita)
+   - "Me ponés en el cuello y llevo tu teléfono: si me perdés, te encuentran". (La chapita)
+   - "Sin mí, el paseo por la calle es peligroso". (La correa)
+   - "El gato me usa como baño". (Las piedras sanitarias)
+   - "Tengo anotadas todas las vacunas". (La libreta sanitaria)
+   - "Cuando salís a pasear, me llevás para dejar la vereda limpia". (La bolsita)
 
 ## Desarrollo
 1. Formá equipos mezclando edades.

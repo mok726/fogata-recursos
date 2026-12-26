@@ -4,14 +4,14 @@ duration: "1 hora"
 duration_detail: "10 min de explicación, 35 min de práctica por parejas y escenas, 15 min de cierre"
 layout: "layouts/activity.njk"
 permalink: "/activities/de-la-cabeza-a-los-pies/"
-description: "Después de comprobar que la persona respira y no sangra mucho, revisarla entera, de la cabeza a los pies, para encontrar lesiones escondidas, y repartir tareas entre los que se acercan: práctica en parejas con tarjetas de «lesiones ocultas»."
+description: "Después de comprobar que la persona respira y no sangra mucho, revisarla entera, de la cabeza a los pies, para encontrar lesiones escondidas, y repartir tareas entre los que se acercan: práctica en parejas con tarjetas de \"lesiones ocultas\"."
 summary: "Revisar a un herido de la cabeza a los pies y repartir tareas."
 author:
   - Mariano S. Cosentino
 source:
-  - "Hesperian Health Guides, «Donde no hay doctor (Serie)», capítulo «Primeros auxilios»: «Mantenga la calma y el control»"
+  - "Hesperian Health Guides, \"Donde no hay doctor (Serie)\", capítulo \"Primeros auxilios\": \"Mantenga la calma y el control\""
 original: true
-Origin: "Hesperian Health Guides – «Donde no hay doctor (Serie)», WikiSalud (es.hesperian.org)"
+Origin: "Hesperian Health Guides – \"Donde no hay doctor (Serie)\", WikiSalud (es.hesperian.org)"
 version: "DRAFT"
 estado: oculta
 motivo_estado: "Falta el permiso de Hesperian para uso digital y la revisión de alguien con formación en primeros auxilios"
@@ -27,7 +27,7 @@ age_group:
   - rovers
 momento: "día o noche"
 materials:
-  - "Tarjetas de «lesiones ocultas» (una lesión por tarjeta: tobillo que duele, muñeca hinchada, costilla que duele al respirar, raspón en la espalda, hormigueo en una pierna…)"
+  - "Tarjetas de \"lesiones ocultas\" (una lesión por tarjeta: tobillo que duele, muñeca hinchada, costilla que duele al respirar, raspón en la espalda, hormigueo en una pierna…)"
   - "Cinta de papel para pegar las tarjetas debajo de la ropa"
   - "Guantes descartables de práctica"
   - "Mantas o colchonetas"
@@ -40,7 +40,7 @@ prep_time: "15 minutos"
 participants: "6-24"
 participants_detail: "Parejas o tríos: un herido, un socorrista y un observador"
 location: "Interior o exterior"
-space_required: "Un piso limpio donde cada pareja pueda acostar al «herido»"
+space_required: "Un piso limpio donde cada pareja pueda acostar al \"herido\""
 sdgs:
   - 3
 activity_badges:
@@ -57,24 +57,24 @@ tags:
   - "accidentes"
 link:
   - url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Cap%C3%ADtulo_3:_Primeros_auxilios"
-    caption: "Hesperian, «Donde no hay doctor (Serie)»: Mantenga la calma y el control"
+    caption: "Hesperian, \"Donde no hay doctor (Serie)\": Mantenga la calma y el control"
     icon: "link"
 files: []
 references:
-  - title: "«Donde no hay doctor (Serie)»: Mantenga la calma y el control"
+  - title: "\"Donde no hay doctor (Serie)\": Mantenga la calma y el control"
     author: "Hesperian Health Guides"
     url: "https://es.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Cap%C3%ADtulo_3:_Primeros_auxilios"
 license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Actividad original. El contenido técnico se basa en «Donde no hay doctor (Serie)» de Hesperian Health Guides (© Hesperian, política de «copyright abierto»: permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
+  note: "Actividad original. El contenido técnico se basa en \"Donde no hay doctor (Serie)\" de Hesperian Health Guides (© Hesperian, política de \"copyright abierto\": permite adaptar sin fines de lucro citando a Hesperian, pero el uso en formato digital requiere su permiso escrito). Los fragmentos usados se citan textualmente al final. El juego, la adaptación al contexto argentino y el desarrollo son propios."
   allowed: "Copiar, distribuir y adaptar con fines no comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
   pending: "Permiso escrito de Hesperian Health Guides para usar su material en formato digital (permissions@hesperian.org): a solicitar."
   status: "permiso-pendiente"
 attributions:
   - entity: "Hesperian Health Guides"
-    role: "autor del contenido técnico («Donde no hay doctor (Serie)»)"
+    role: "autor del contenido técnico (\"Donde no hay doctor (Serie)\")"
   - entity: "Mariano S. Cosentino"
     role: "creador original de la actividad"
     year: 2026
@@ -118,7 +118,7 @@ rama_rovers:
 Después de un accidente, lo que más se ve no siempre es lo más grave. Quien se cayó de un árbol puede llorar por el raspón de la rodilla y no darse cuenta de que le duele la muñeca. Por eso, una vez que la persona respira y el sangrado está controlado, hay que revisarla entera, con calma y en orden.
 
 ## Resumen
-Se repasan los pasos para no perder la cabeza en una emergencia y se practica la **revisión de la cabeza a los pies**: preguntar, mirar y palpar con cuidado cada parte del cuerpo, comparar los dos lados y anotar lo que se encuentra. Cada «herido» tiene escondidas una o dos tarjetas con lesiones que el socorrista tiene que encontrar. También se practica cómo repartir tareas entre los curiosos.
+Se repasan los pasos para no perder la cabeza en una emergencia y se practica la **revisión de la cabeza a los pies**: preguntar, mirar y palpar con cuidado cada parte del cuerpo, comparar los dos lados y anotar lo que se encuentra. Cada "herido" tiene escondidas una o dos tarjetas con lesiones que el socorrista tiene que encontrar. También se practica cómo repartir tareas entre los curiosos.
 
 ## Objetivos
 - Conocer el orden de prioridades: seguridad, respiración, sangrado y después el resto.
@@ -128,22 +128,22 @@ Se repasan los pasos para no perder la cabeza en una emergencia y se practica la
 
 ## Preparación
 - Prepará las tarjetas de lesiones (dos por herido) y pegalas con cinta debajo de la ropa (tobillo, muñeca, espalda, costado) sin que el socorrista vea dónde.
-- Repasá antes con el grupo **[«Primero, Mirar»](/activities/primero-mirar/)**: esta ficha empieza donde termina aquella.
+- Repasá antes con el grupo **["Primero, Mirar"](/activities/primero-mirar/)**: esta ficha empieza donde termina aquella.
 
 ## Desarrollo
 1. **Los pasos para mantener la calma.** El instructor los cuenta y el grupo los repite:
    - **Respirá hondo.** Cuanto más tranquilo estés, mejor vas a ayudar; tu calma también tranquiliza al herido.
-   - **¿El lugar es seguro?** Alejá a la persona del fuego, del tránsito u otros peligros (si puede tener lesionado el cuello o la columna, no la muevas: ver **[«Quieto, No Lo Muevas»](/activities/quieto-no-lo-muevas/)**).
+   - **¿El lugar es seguro?** Alejá a la persona del fuego, del tránsito u otros peligros (si puede tener lesionado el cuello o la columna, no la muevas: ver **["Quieto, No Lo Muevas"](/activities/quieto-no-lo-muevas/)**).
    - **¿Respira?** Es lo primero, sea cual sea la lesión.
-   - **¿Sangra mucho?** Un sangrado abundante puede matar: **[«Apretá Fuerte»](/activities/apreta-fuerte/)**.
+   - **¿Sangra mucho?** Un sangrado abundante puede matar: **["Apretá Fuerte"](/activities/apreta-fuerte/)**.
    - **Recién después, la revisión completa.**
 2. **La revisión.** Con guantes y hablándole todo el tiempo:
    - **Preguntá:** ¿Te duele algo? ¿Sentís alguna parte dormida? ¿Podés mover las manos y los pies? ¿Te cuesta respirar?
    - **Mirá:** sangre, hinchazón, moretones, enrojecimiento, partes torcidas. **Compará los dos lados** del cuerpo.
    - **Palpá suavemente,** de arriba hacia abajo: cabeza, cuello, hombros, brazos y manos, pecho, panza, cadera, piernas y pies, y la espalda si se puede sin moverla.
    - **Observá cómo habla:** si está confundida, habla raro o no puede mover un lado de la cara, hay que llamar al 107 enseguida.
-3. **Práctica en tríos.** El herido se acuesta; el socorrista hace la revisión completa y busca las tarjetas (cuando toca la zona, el herido dice «¡ay!» y le da la tarjeta); el observador anota si salteó alguna parte. Se rotan los roles.
-4. **Los curiosos ayudan.** Escena con todo el grupo: un herido, un socorrista y el resto «curiosos». El socorrista practica dar tareas concretas, señalando a cada uno: «Vos, llamá al 107», «Vos, traé el botiquín y una manta», «Ustedes dos, hagan lugar». Si el herido puede, se le pide que apriete él mismo una gasa sobre su herida.
+3. **Práctica en tríos.** El herido se acuesta; el socorrista hace la revisión completa y busca las tarjetas (cuando toca la zona, el herido dice "¡ay!" y le da la tarjeta); el observador anota si salteó alguna parte. Se rotan los roles.
+4. **Los curiosos ayudan.** Escena con todo el grupo: un herido, un socorrista y el resto "curiosos". El socorrista practica dar tareas concretas, señalando a cada uno: "Vos, llamá al 107", "Vos, traé el botiquín y una manta", "Ustedes dos, hagan lugar". Si el herido puede, se le pide que apriete él mismo una gasa sobre su herida.
 5. **Volver a mirar.** Al final de cada escena, el socorrista vuelve a revisar la respiración y el sangrado: alguien que parece bien puede empeorar de golpe.
 
 ## Cierre
@@ -156,14 +156,14 @@ Se repasan los pasos para no perder la cabeza en una emergencia y se practica la
 - Quien no quiera ser revisado puede hacer de socorrista o de observador. Respetá siempre que alguien no quiera ser tocado y usá un muñeco si hace falta.
 
 ## Notas para el educador
-- Basada en «Mantenga la calma y el control», del capítulo de primeros auxilios de «Donde no hay doctor (Serie)» de Hesperian.
+- Basada en "Mantenga la calma y el control", del capítulo de primeros auxilios de "Donde no hay doctor (Serie)" de Hesperian.
 - En Argentina el número de emergencias médicas es el **107** (o el 911 en muchas localidades).
-- Para grupos con experiencia, sumá tarjetas con señales de alarma («hormigueo en las piernas», «me cuesta respirar», «no me acuerdo qué pasó») para que el socorrista decida si llamar al 107 o no mover a la persona.
+- Para grupos con experiencia, sumá tarjetas con señales de alarma ("hormigueo en las piernas", "me cuesta respirar", "no me acuerdo qué pasó") para que el socorrista decida si llamar al 107 o no mover a la persona.
 
 > **Importante:** esta ficha no reemplaza un curso de primeros auxilios. La actividad la conduce alguien con formación reconocida (Cruz Roja, bomberos, profesional de la salud). Las prácticas son siempre simuladas, sobre un maniquí o con mímica, nunca con maniobras reales sobre un compañero. Ante cualquier duda, llamá al **107** (o al número de emergencias médicas de tu localidad).
 
 ## Texto original completo de la actividad
-Fragmentos de «Donde no hay doctor (Serie)» de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
+Fragmentos de "Donde no hay doctor (Serie)" de Hesperian Health Guides (WikiSalud, es.hesperian.org) en los que se basa la ficha, tal como se publican. Se dejaron afuera las partes que requieren formación sanitaria (medicamentos, inyecciones, suturas).
 
 **Mantenga la calma y el control**
 

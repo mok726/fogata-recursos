@@ -148,7 +148,7 @@ rama_rovers:
 Consejos de B-P para una de las pruebas de la Segunda Estrella de los lobatos: llevar un mensaje corriendo. Sirven para practicar en la reunión.
 
 ## Desarrollo
-**La idea.** Muchos, cuando les toman esta prueba, piensan solo en correr rápido y muy poco en el mensaje. B-P propone darlo vuelta: no es «correr con un mensaje», sino «aprender el mensaje y después correr con él». Si el mensaje llega mal, no sirve de nada haber llegado primero: hay que volver a buscarlo.
+**La idea.** Muchos, cuando les toman esta prueba, piensan solo en correr rápido y muy poco en el mensaje. B-P propone darlo vuelta: no es "correr con un mensaje", sino "aprender el mensaje y después correr con él". Si el mensaje llega mal, no sirve de nada haber llegado primero: hay que volver a buscarlo.
 
 **Cómo llevar un mensaje:**
 1. Escuchá con atención las palabras exactas del mensaje.

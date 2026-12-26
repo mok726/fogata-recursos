@@ -176,7 +176,7 @@ Juego divertido para moverse más asignando movimientos de animales a cada parti
 ## Cierre
 - ¿Qué animal te resultó más divertido de imitar?
 - ¿Cómo te sentiste al moverte como un animal?
-- ¿Qué compromiso adquieres para moverte más cada día?
+- ¿Qué compromiso asumís para moverte más cada día?
 
 ---
 ## Texto original completo de la actividad

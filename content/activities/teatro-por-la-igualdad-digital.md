@@ -4,12 +4,12 @@ duration: "45 minutos"
 duration_detail: "30 a 45 minutos."
 layout: "layouts/activity.njk"
 permalink: "/activities/teatro-por-la-igualdad-digital/"
-description: "En grupos de cuatro, arman una escena de dos minutos sobre una situación de desigualdad digital (afectado, responsable, espectador y narrador). Al representarla, el público grita «¡Paren!» y entra a reemplazar a un personaje para cambiar el final: teatro foro al estilo de Augusto Boal."
+description: "En grupos de cuatro, arman una escena de dos minutos sobre una situación de desigualdad digital (afectado, responsable, espectador y narrador). Al representarla, el público grita \"¡Paren!\" y entra a reemplazar a un personaje para cambiar el final: teatro foro al estilo de Augusto Boal."
 summary: "Practicar cómo intervenir ante la desigualdad digital con teatro foro."
 author:
   - Asociación Mundial de las Guías Scouts (AMGS / WAGGGS)
 source:
-  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: «3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)» (p. 39-41)"
+  - "AMGS – Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales – un programa de Surf Smart: \"3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)\" (p. 39-41)"
 original: false
 Origin: "AMGS - Surf Smart: Propugnación de la Generación Digital"
 version: "DRAFT"
@@ -26,8 +26,8 @@ age_group:
   - "rovers"
 momento: "día o noche"
 materials:
-  - "La lista de problemas de «Comprender el Problema»"
-  - "Tarjetas de casos (en «¿Incidencia o Sensibilización?»)"
+  - "La lista de problemas de \"Comprender el Problema\""
+  - "Tarjetas de casos (en \"¿Incidencia o Sensibilización?\")"
   - "Espacio libre"
 tools: []
 responsible:
@@ -139,7 +139,7 @@ La incidencia busca movilizar la acción colectiva para cambiar políticas, prá
 - Asegurate de crear un espacio seguro y de confianza antes de empezar.
 
 ## Desarrollo
-1. Que recuerden algunos problemas de «Comprender el Problema» (por ejemplo, el ciberacoso).
+1. Que recuerden algunos problemas de "Comprender el Problema" (por ejemplo, el ciberacoso).
 2. Preguntá si alguien escuchó hablar de incidencia y explicala. ¡Cualquiera puede ser defensor!
 3. Presentá el teatro foro: el público participa activamente y puede meterse en la obra para probar soluciones a problemas sociales.
 4. En grupos de hasta cuatro, cada uno arma una escena de **dos minutos** que muestre una situación de desigualdad digital (pueden usar las tarjetas de casos). Tiene que haber:
@@ -147,7 +147,7 @@ La incidencia busca movilizar la acción colectiva para cambiar políticas, prá
    - una persona cuyas acciones o decisiones crean la injusticia;
    - una persona que mira (espectadora);
    - un narrador, que anima al público a participar.
-5. Cada grupo representa su escena. Después, el narrador invita al público a intervenir: cuando alguien grita **«¡Paren!»**, la escena se congela. Cualquiera del público puede entrar en lugar de un personaje (el afectado, el responsable o el espectador) y probar otras acciones o palabras para cambiar lo que sigue. La idea es cuestionar la injusticia, apoyar al afectado o cambiar las circunstancias.
+5. Cada grupo representa su escena. Después, el narrador invita al público a intervenir: cuando alguien grita **"¡Paren!"**, la escena se congela. Cualquiera del público puede entrar en lugar de un personaje (el afectado, el responsable o el espectador) y probar otras acciones o palabras para cambiar lo que sigue. La idea es cuestionar la injusticia, apoyar al afectado o cambiar las circunstancias.
 6. Después de cada intervención, reflexionen:
    - ¿Funcionó? ¿Cómo cambió la situación?
    - ¿La persona afectada ganó control o apoyo?
@@ -165,13 +165,13 @@ La incidencia busca movilizar la acción colectiva para cambiar políticas, prá
 Discutan qué harían para que los problemas de las tarjetas no pasen: ¿qué **cambios sistémicos** hacen falta?
 
 ## Notas para el educador
-- **Sobre el original:** «Propugnación de la Generación Digital» es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad «3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)», traducida al rioplatense y adaptada.
-- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos («Ver el cambio», «Planificar el cambio», «Liderar el cambio» y «Compartir el cambio») para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
-- El original dice «propugnación» (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos «incidencia», que es como se dice en la región.
+- **Sobre el original:** "Propugnación de la Generación Digital" es el programa de incidencia de la AMGS que acompaña a Surf Smart: los chicos eligen un problema de seguridad en línea y hacen campaña para cambiarlo. Esta ficha es la actividad "3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)", traducida al rioplatense y adaptada.
+- Esta actividad es parte de un programa de cuatro sesiones de unos 90 minutos ("Ver el cambio", "Planificar el cambio", "Liderar el cambio" y "Compartir el cambio") para armar un proyecto de **incidencia** sobre seguridad en internet. Funciona mejor si el grupo ya hizo algunas actividades de seguridad en internet de esta colección.
+- El original dice "propugnación" (en inglés, *advocacy*): influir en las personas que toman decisiones para que tomen las que mejoran nuestras vidas y las de otros. Acá usamos "incidencia", que es como se dice en la región.
 - Para seguir: que cada grupo invente su propia escena sobre el problema que eligieron.
 - Ante situaciones de violencia, acoso o daño, recordá siempre que primero está la protección.
 
 ---
 
 **Citación requerida / Required citation:**
-Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad «3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)».
+Asociación Mundial de las Guías Scouts. *Propugnación de la Generación Digital (A4GD): Nuestros superhéroes digitales*. Un programa de Surf Smart. Londres: WAGGGS. Actividad "3b. Comprender la propugnación: Teatro interactivo (Los del medio y los mayores)".

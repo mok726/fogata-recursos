@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - "Infografía «¿Cómo influyen nuestros hábitos de consumo cotidianos en los ODS?» (enlace en el material original)"
+  - "Infografía \"¿Cómo influyen nuestros hábitos de consumo cotidianos en los ODS?\" (enlace en el material original)"
   - "Proyector o pantalla"
   - "Pizarra"
 tools: []
@@ -204,6 +204,6 @@ Reflexionar ahora sobre la pregunta que aparece abajo en la infografía: ¿Qué 
 Dejar que comenten, para después, pinchar en el texto y ver la respuesta.
 - ¿Somos conscientes de nuestro papel como consumidores y consumidoras?
 ---
-**Fuente:** *El poder del consumo*, de Manos Unidas (2026), sección «Consumo y Ambiente» de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
+**Fuente:** *El poder del consumo*, de Manos Unidas (2026), sección "Consumo y Ambiente" de sus [recursos educativos](https://www.manosunidas.org/donde-trabajamos/espana/profesores-alumnos/recursos-educativos). Publicada con autorización de Manos Unidas.
 
 **Adaptación:** Fogata de Recursos (2026). Se adaptó el lenguaje y las costumbres a la Argentina y se pasó la propuesta al formato del sitio.

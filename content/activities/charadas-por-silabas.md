@@ -74,7 +74,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -139,7 +139,7 @@ rama_rovers:
 Un juego de teatro para adivinar una palabra por partes.
 
 ## Desarrollo
-1. Un equipo elige en secreto una palabra de 2, 3 o 4 sílabas que se pueda separar en partes con sentido. Por ejemplo: «girasol» (gira + sol).
+1. Un equipo elige en secreto una palabra de 2, 3 o 4 sílabas que se pueda separar en partes con sentido. Por ejemplo: "girasol" (gira + sol).
 2. Prepara una escena corta para cada parte y una última escena para la palabra entera. En cada escena tiene que aparecer, de alguna forma, esa parte de la palabra.
 3. Actúa las escenas en orden: primera parte, segunda parte, palabra entera.
 4. Los demás tratan de adivinar la palabra.
@@ -162,7 +162,7 @@ Un juego de teatro para adivinar una palabra por partes.
 One team is chosen to act. They choose a 2, 3 or 4 syllable word. They then act a scene for each syllable and one for the whole word into each of which they introduce the respective syllables or word. The rest try to guess the word. N.B. Choose a good topical scene and fit in the word somehow.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 78, «Charades». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 78, "Charades". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

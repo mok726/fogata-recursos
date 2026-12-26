@@ -4,7 +4,7 @@ title: "Diseño que Atrapa"
 duration: "45 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/diseno-que-atrapa/"
-description: "Juego de tarjetas para unir trucos del «diseño persuasivo» (videos que siguen solos, rachas, notificaciones, cajas sorpresa) con lo que son y lo que provocan, y pensar cómo defenderse."
+description: "Juego de tarjetas para unir trucos del \"diseño persuasivo\" (videos que siguen solos, rachas, notificaciones, cajas sorpresa) con lo que son y lo que provocan, y pensar cómo defenderse."
 summary: "Los trucos de las apps para que no las soltemos."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -68,7 +68,7 @@ files: []
 
 # ========== REFERENCIAS ==========
 references:
-  - title: "Idea de base: «Discover the power of digital persuasion» (The Scout Association)"
+  - title: "Idea de base: \"Discover the power of digital persuasion\" (The Scout Association)"
     url: "https://www.scouts.org.uk/activities/discover-the-power-of-digital-persuasion/"
 
 # ========== LICENCIA ==========
@@ -140,7 +140,7 @@ rama_rovers:
 Las apps y los juegos están diseñados para que pasemos el mayor tiempo posible en ellos o gastemos plata. En equipos, unen cada truco con lo que es y con lo que nos provoca. Después buscan ejemplos en las apps que usan y piensan cómo defenderse.
 
 ## Objetivos
-- Conocer qué es el «diseño persuasivo».
+- Conocer qué es el "diseño persuasivo".
 - Reconocer los trucos en las apps y juegos que usamos.
 - Pensar estrategias para usar la tecnología sin que nos use a nosotros.
 
@@ -155,7 +155,7 @@ Armá, para cada equipo, tarjetas en tres colores:
 | Rachas | Premios por entrar todos los días | Sentimos que tenemos que volver aunque no queramos |
 | Cajas sorpresa | Pagás sin saber qué te va a tocar | Parecido a apostar: queremos probar otra vez |
 | Me gusta y contadores | Números visibles de reacciones | Nos comparamos y buscamos aprobación |
-| Ofertas por tiempo limitado | «Solo por hoy», cuenta regresiva | Compramos apurados, sin pensar |
+| Ofertas por tiempo limitado | "Solo por hoy", cuenta regresiva | Compramos apurados, sin pensar |
 
 ## Desarrollo
 1. En ronda: ¿qué tecnología usan todos los días?

@@ -4,7 +4,7 @@ title: "¡Agarrá!"
 duration: "15 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/agarra-el-objeto/"
-description: "En el centro de la ronda hay un objeto menos que jugadores. Cuando el que dirige grita «¡Agarrá!», todos corren a buscar uno."
+description: "En el centro de la ronda hay un objeto menos que jugadores. Cuando el que dirige grita \"¡Agarrá!\", todos corren a buscar uno."
 summary: "Agarrar un objeto del centro cuando suena la orden."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -75,7 +75,7 @@ license:
   name: "Dominio público"
   url: "http://www.seascouts.ca/"
   image: ""
-  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo «Gilcraft» del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
+  note: "Gilcraft's Book of Games se publicó en 1928 bajo el seudónimo colectivo \"Gilcraft\" del equipo de formación de The Boy Scouts Association: el texto original es de dominio público. La traducción y la adaptación son de Fogata de Recursos."
   allowed: "Copiar, traducir, adaptar y difundir el texto original sin restricciones."
 
 # ========== ATRIBUCIONES ==========
@@ -140,8 +140,8 @@ Un juego de ronda para estar atentos a las órdenes y ser rápidos: hay que agar
 
 ## Desarrollo
 1. Los jugadores forman una ronda. En el centro se ponen varios objetos chicos (pañuelos, piedras, tapitas, lo que haya), uno menos que la cantidad de jugadores. Si juegan 10, se ponen 9 objetos.
-2. El que dirige va dando distintas órdenes, y los jugadores las cumplen: «¡manos arriba!», «¡un paso atrás!», «¡en cuclillas!», «¡den una vuelta!».
-3. Pero cada vez que dice «¡Agarrá!», todos se tiran al centro para tratar de agarrar uno de los objetos.
+2. El que dirige va dando distintas órdenes, y los jugadores las cumplen: "¡manos arriba!", "¡un paso atrás!", "¡en cuclillas!", "¡den una vuelta!".
+3. Pero cada vez que dice "¡Agarrá!", todos se tiran al centro para tratar de agarrar uno de los objetos.
 4. Como hay un objeto menos que jugadores, uno se queda sin nada: ese jugador sale del juego.
 5. Todos devuelven los objetos al centro, el que dirige saca uno más (para que siga habiendo uno menos que jugadores) y el juego sigue.
 
@@ -163,7 +163,7 @@ Un juego de ronda para estar atentos a las órdenes y ser rápidos: hay que agar
 Players in circle, in centre a number of small objects, one less than the number of players. Leader gives sundry orders, which are carried out, but whenever he says “Grab,” all dive to the centre to try to get one of the objects. Unsuccessful player falls out, one object is removed, game continues.
 
 ---
-**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, «Grab». Impreso original en dominio público.
+**Fuente:** *Gilcraft's Book of Games*, de Gilcraft (C. Arthur Pearson, Londres, 1928), juego n.º 8, "Grab". Impreso original en dominio público.
 
 **Versión alternativa en línea:** edición digital de [The Canadian Sea Scouts Homeport](http://www.seascouts.ca/).
 

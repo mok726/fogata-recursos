@@ -4,7 +4,7 @@ title: "Una Cucharadita de Felicidad"
 duration: "30 minutos"
 layout: "layouts/activity.njk"
 permalink: "/activities/una-cucharadita-de-felicidad/"
-description: "Los protagonistas escriben mensajes de agradecimiento y cariño para amigos o familiares y arman con ellos un «muro de la felicidad», para practicar la gratitud y la empatía."
+description: "Los protagonistas escriben mensajes de agradecimiento y cariño para amigos o familiares y arman con ellos un \"muro de la felicidad\", para practicar la gratitud y la empatía."
 summary: "Mensajes de cariño para las personas que querés, en un muro de felicidad."
 
 # ========== AUTORÍA Y FUENTES ==========
@@ -38,7 +38,7 @@ materials:
   - "Marcadores"
   - "Tijeras"
   - "Cinta adhesiva"
-  - "Una pared para el «muro de la felicidad»"
+  - "Una pared para el \"muro de la felicidad\""
 tools: []
 responsible:
   - Docente o Scouter
@@ -159,7 +159,7 @@ rama_rovers:
 # Una Cucharadita de Felicidad
 
 ## Resumen
-Cada protagonista piensa en las personas que quiere y en lo bueno que trajeron a su vida, y les escribe mensajes de cariño y agradecimiento. Con los mensajes arman un «muro de la felicidad».
+Cada protagonista piensa en las personas que quiere y en lo bueno que trajeron a su vida, y les escribe mensajes de cariño y agradecimiento. Con los mensajes arman un "muro de la felicidad".
 
 Se puede hacer de forma individual o por patrulla, con un muro compartido por equipo.
 

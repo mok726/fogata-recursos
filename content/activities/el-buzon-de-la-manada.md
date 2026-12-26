@@ -9,7 +9,7 @@ summary: "Un buzón para decir lo que uno siente sin hablar delante de todos."
 author:
   - Les Scouts – Fédération des Scouts Baden-Powell de Belgique
 source:
-  - "Les Scouts ASBL, fichas Sens'Action: «La boite aux lettres» (Louveteaux)"
+  - "Les Scouts ASBL, fichas Sens'Action: \"La boite aux lettres\" (Louveteaux)"
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/el-buzon-de-la-manada.jpg"
@@ -52,7 +52,7 @@ tags:
   - "les-scouts"
 link:
   - url: "https://partage.lesscouts.be/fr/activites/sensaction/1215-boite_aux_lettres"
-    caption: "Ficha original: «La boite aux lettres» – Louveteaux (Les Scouts, en francés)"
+    caption: "Ficha original: \"La boite aux lettres\" – Louveteaux (Les Scouts, en francés)"
     icon: "link"
   - url: "https://www.lesscouts.be/"
     caption: "Les Scouts (Bélgica)"
@@ -67,7 +67,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
+  note: "Basado en \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Traducción del francés y adaptación de Fogata de Recursos."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0."
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
@@ -120,10 +120,10 @@ rama_rovers:
 # El Buzón de la Manada
 
 ## Resumen
-Un buzón donde los lobatos pueden dejar, cuando quieran y sin firmar, lo que tienen en el corazón. En los consejos, la Manada lo abre y charla lo que hay: así se detectan y se tratan rápido los problemas, y se festejan las cosas buenas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje «desarrollar la empatía», para Louveteaux (Manada).
+Un buzón donde los lobatos pueden dejar, cuando quieran y sin firmar, lo que tienen en el corazón. En los consejos, la Manada lo abre y charla lo que hay: así se detectan y se tratan rápido los problemas, y se festejan las cosas buenas. Es una ficha de la campaña de prevención del acoso de Les Scouts (Bélgica), del engranaje "desarrollar la empatía", para Louveteaux (Manada).
 
 ## Objetivos
-- Usar el «mensaje yo» y el «mensaje claro».
+- Usar el "mensaje yo" y el "mensaje claro".
 - Formular un pedido claro, concreto, negociable y realista.
 - Escuchar un pedido.
 - Encontrar soluciones satisfactorias para las dos partes.
@@ -136,7 +136,7 @@ Un buzón donde los lobatos pueden dejar, cuando quieran y sin firmar, lo que ti
    - expresarse ante la Manada sin hablar delante de todos;
    - buscar soluciones juntos si hay un problema.
 2. Elijan juntos dónde va a estar.
-3. Presentá los soportes para escribir: tarjetas para dar la opinión en el consejo (Les Scouts las trae en el cuadernillo de primer año, «Traces de loup rouge») y hojitas en blanco para escribir libremente. Dejá suficientes para que todos puedan dejar un mensaje en cualquier momento del año, con lápices al lado.
+3. Presentá los soportes para escribir: tarjetas para dar la opinión en el consejo (Les Scouts las trae en el cuadernillo de primer año, "Traces de loup rouge") y hojitas en blanco para escribir libremente. Dejá suficientes para que todos puedan dejar un mensaje en cualquier momento del año, con lápices al lado.
 
 Para que se animen de verdad, no hace falta firmar los mensajes.
 
@@ -144,18 +144,18 @@ Para que se animen de verdad, no hace falta firmar los mensajes.
 De vez en cuando, abran el buzón en un consejo y charlen con los lobatos los mensajes que dejaron. Así van a darse cuenta si hay un problema y tratarlo lo antes posible. Y con las tarjetas positivas, ¡tienen una buena excusa para alegrarse juntos!
 
 ## Cierre
-Cuando surja un conflicto, ayudá a los lobatos a hablar en «mensaje yo» («yo me sentí… cuando…») y a hacer pedidos claros y posibles, y busquen juntos una solución que les sirva a todos.
+Cuando surja un conflicto, ayudá a los lobatos a hablar en "mensaje yo" ("yo me sentí… cuando…") y a hacer pedidos claros y posibles, y busquen juntos una solución que les sirva a todos.
 
 ## Notas para el educador
-- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección «Convivir sin Acoso» de esta insignia.
+- **Prevenir el acoso:** esta ficha es parte de la campaña de prevención del acoso de Les Scouts (2023), basada en la metodología de la Université de Paix (Bélgica). Tiene cuatro engranajes: **convivir** (conocerse, presentarse, jugar en colaboración), **desarrollar la empatía** (descubrir al otro y lo que siente), **desarmar los prejuicios** (darse cuenta de que a veces encasillamos a los demás) y **actuar contra el acoso** (pensar en nuestros comportamientos y su impacto). Para que la prevención funcione, propongan a lo largo del año actividades de los cuatro tipos: las van a encontrar en la sección "Convivir sin Acoso" de esta insignia.
 - **Si hay acoso en el grupo:** no lo manejen solos. Sigan el protocolo de cuidado y protección de su organización scout nacional y pidan ayuda a su equipo de dirigentes y a los responsables de protección. Si un chico les cuenta algo, escúchenlo sin juzgar, créanle y no prometan guardar el secreto si está en riesgo.
 - **Leelo antes:** conviene que un dirigente lea los mensajes antes del consejo. Si alguno habla de algo serio o íntimo (un chico que la está pasando mal, una situación de riesgo), no se lee delante de todos: se trata aparte, con cuidado, siguiendo los protocolos de cuidado de su organización scout nacional.
 
 ## Texto original completo de la actividad
 
-Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
+Fichas originales de **Les Scouts ASBL** (Bélgica), en francés, tal como se publican en su plataforma Sens'Action (consultadas el 30/11/2026). Basado en "Fiches Sensaction", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique. Adaptado con permiso.
 
-### Louveteaux: «La boite aux lettres»
+### Louveteaux: "La boite aux lettres"
 
 Fuente: <https://partage.lesscouts.be/fr/activites/sensaction/1215-boite_aux_lettres>
 
@@ -187,7 +187,7 @@ La problématique du harcèlement t’interpelle : visite la page Prévention 
 
 Objectifs
 
-- Utiliser le message « je » et le message « clair »
+- Utiliser le message "je" et le message "clair"
 - Formuler une demande claire, concrète, négociable et réaliste
 - Écouter une demande
 - Trouver des solutions satisfaisantes pour chacune des parties
@@ -209,7 +209,7 @@ Avec toute la meute
 
 3. Présente enfin aux louveteaux les supports sur lesquels ils peuvent écrire :
 
-- les « Cartes pour donner son avis au conseil » issues du Traces de loup rouge ;
+- les "Cartes pour donner son avis au conseil" issues du Traces de loup rouge ;
 - des petites feuilles blanches où les loups pourront s’exprimer librement.
 
 Pour ces deux supports, pense à en mettre suffisamment à disposition pour que tous les loups puissent, à n’importe quel moment de l’année, glisser un mot dans la boite aux lettres. Laisse aussi de quoi écrire à proximité des petites cartes.

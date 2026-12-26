@@ -18,7 +18,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Aprendiendo a ser II - ASDE Scouts de España"
-version: "1.02"
+version: "1.03"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -30,7 +30,7 @@ age_group:
 
 # ========== LOGÍSTICA ==========
 materials:
-  - Un ejemplar de «Tierra de hombres» de Saint-Exupéry
+  - "Un ejemplar de \"Tierra de hombres\" de Saint-Exupéry"
   - Copias del fragmento completo y con 12 palabras tapadas
   - Un formulario de respuestas por patrulla
   - Lapiceras
@@ -96,16 +96,16 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Basado en las «Fiches Sensaction», © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en «Aprendiendo a ser II» (2011, CC BY-NC 3.0)."
+  note: "Basado en las \"Fiches Sensaction\", © Les Scouts – Fédération des Scouts Baden-Powell de Belgique, 2006. Adaptado con permiso. Les Scouts ASBL autorizó el 30/11/2026 la traducción y adaptación de sus fichas Sens'Action bajo CC BY-NC-SA 4.0. Esta versión sale de la traducción al español de ASDE - Scouts de España en \"Aprendiendo a ser II\" (2011, CC BY-NC 3.0)."
   allowed: "Les Scouts ASBL (30/11/2026): traducir, adaptar y publicar bajo CC BY-NC-SA 4.0. ASDE - Scouts de España: su traducción y edición (CC BY-NC 3.0)."
 
 # ========== ATRIBUCIONES ==========
 attributions:
   - entity: "Les Scouts – Fédération des Scouts Baden-Powell de Belgique"
-    role: "autora de las «Fiches Sensaction» en las que se basa la actividad (adaptada con permiso)"
+    role: "autora de las \"Fiches Sensaction\" en las que se basa la actividad (adaptada con permiso)"
     year: 2006
   - entity: "ASDE - Scouts de España"
-    role: "traducción, adaptación y edición en «Aprendiendo a ser II»"
+    role: "traducción, adaptación y edición en \"Aprendiendo a ser II\""
     year: 2011
   - entity: "Mariano S. Cosentino"
     role: "Adaptación y compilación para publicación WEB"
@@ -165,9 +165,9 @@ rama_rovers:
 # El Milagro de una Conciencia
 
 ## Resumen
-Una actividad para pensar en la dignidad humana a partir de un fragmento de «Tierra de hombres», de Antoine de Saint-Exupéry (el autor de «El principito»). En él recuerda su primera noche de vuelo sobre Argentina: abajo, en la oscuridad del campo, cada lucecita era una casa, y en cada casa alguien vivía, pensaba y soñaba. «El milagro de una conciencia».
+Una actividad para pensar en la dignidad humana a partir de un fragmento de "Tierra de hombres", de Antoine de Saint-Exupéry (el autor de "El principito"). En él recuerda su primera noche de vuelo sobre Argentina: abajo, en la oscuridad del campo, cada lucecita era una casa, y en cada casa alguien vivía, pensaba y soñaba. "El milagro de una conciencia".
 
-> **El texto:** la publicación reproduce el fragmento en una traducción al español. Esta ficha no lo copia: el permiso de Les Scouts cubre la actividad, no la obra de Saint-Exupéry ni esa traducción. Búsquenlo en cualquier edición de «Tierra de hombres»: es el pasaje del comienzo del libro, el recuerdo de la primera noche de vuelo sobre Argentina.
+> **El texto:** la publicación reproduce el fragmento en una traducción al español. Esta ficha no lo copia: el permiso de Les Scouts cubre la actividad, no la obra de Saint-Exupéry ni esa traducción. Búsquenlo en cualquier edición de "Tierra de hombres": es el pasaje del comienzo del libro, el recuerdo de la primera noche de vuelo sobre Argentina.
 
 ## Objetivos
 - Pensar en el concepto de dignidad humana.

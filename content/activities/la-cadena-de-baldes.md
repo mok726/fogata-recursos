@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Scouting for Boys - Baden-Powell (1908)"
-version: "1.01"
+version: "1.02"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -147,7 +147,7 @@ rama_rovers:
 Una práctica de B-P para estar preparados ante un incendio: pasarse baldes de agua de mano en mano, en una cadena humana, desde donde está el agua hasta donde está el fuego.
 
 ## Desarrollo
-1. Los jugadores se forman en dos filas paralelas, que van desde la fuente de agua (una canilla, un tanque, un arroyo) hasta el lugar del «incendio».
+1. Los jugadores se forman en dos filas paralelas, que van desde la fuente de agua (una canilla, un tanque, un arroyo) hasta el lugar del "incendio".
 2. Una fila pasa los baldes llenos, de mano en mano, desde el agua hasta el fuego. El último de esa fila tira el agua.
 3. La otra fila devuelve los baldes vacíos, también de mano en mano, hasta el que llena.
 4. Cada tanto, el que dirige da la orden y las dos filas cambian de tarea: la que pasaba los llenos pasa los vacíos y al revés. Así se reparten el esfuerzo, porque pasar baldes llenos cansa mucho más.

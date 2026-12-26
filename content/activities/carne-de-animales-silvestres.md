@@ -177,7 +177,7 @@ Encontrá tres países donde las personas coman carne de animales silvestres. In
 ## Cierre
 - ¿Qué aprendiste sobre el consumo de carne de animales silvestres?
 - ¿Cómo afecta la caza a los bosques y la biodiversidad?
-- ¿Qué compromiso adquieres para contribuir a la conservación de las especies?
+- ¿Qué compromiso asumís para contribuir a la conservación de las especies?
 
 ---
 ## Texto original completo de la actividad

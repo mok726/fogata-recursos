@@ -16,7 +16,7 @@ source:
 # ========== IMAGEN Y ESTADO ==========
 original: false
 Origin: "Fichas de actividades para las ramas/secciones educativas - ASDE Scouts de España"
-version: "1.00"
+version: "1.01"
 
 # ========== CLASIFICACIÓN ==========
 branch:
@@ -77,7 +77,7 @@ license:
   name: "Creative Commons BY-NC-SA 4.0"
   url: "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
   image: "https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
-  note: "Adaptación de «Fichas de actividades para las ramas/secciones educativas» de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
+  note: "Adaptación de \"Fichas de actividades para las ramas/secciones educativas\" de ASDE - Scouts de España (2001), publicada en la Biblioteca Scout de ASDE bajo licencia Creative Commons BY-NC-SA 4.0. La adaptación es de Fogata de Recursos y se comparte bajo la misma licencia."
   allowed: "Copiar, distribuir y adaptar sin fines comerciales, citando la fuente y compartiendo las adaptaciones bajo la misma licencia."
 
 # ========== ATRIBUCIONES ==========
@@ -134,20 +134,20 @@ rama_rovers:
 # Muñecos de Nieve
 
 ## Resumen
-Un juego de comunicación no verbal: la manada «construye» muñecos de nieve que necesitan calor humano para no derretirse. Fortalece la confianza en uno mismo y en los demás.
+Un juego de comunicación no verbal: la manada "construye" muñecos de nieve que necesitan calor humano para no derretirse. Fortalece la confianza en uno mismo y en los demás.
 
 ## Objetivos
 - Comunicarse sin palabras.
 - Aprender a dar y recibir afecto.
 - Ganar seguridad en uno mismo y en el grupo.
 
-> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir «no» sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
+> **Nota de cuidado:** el contacto físico tiene que ser siempre con consentimiento. Antes de empezar, acuerden juntos qué gestos valen (chocar los cinco, un abrazo, una palmada en la espalda) y que cualquiera puede decir "no" sin dar explicaciones. Los besos no son una consigna del juego. Seguí las políticas de cuidado y protección de tu organización scout nacional.
 
 ## Desarrollo
 1. Todo el juego se hace **en silencio**.
 2. Un tercio de los lobatos se acuesta en el piso: es la nieve que cayó.
 3. Los demás, de a dos, salen a juntar nieve: caminan entre los cuerpos, eligen uno y lo llevan, con cuidado, a otro lugar.
-4. Arman el muñeco: lo ponen en la posición que quieren, lo «visten» y le dan cariño, porque estos muñecos necesitan calor para no derretirse. Si un muñeco siente que le falta afecto, se derrite y vuelve al piso.
+4. Arman el muñeco: lo ponen en la posición que quieren, lo "visten" y le dan cariño, porque estos muñecos necesitan calor para no derretirse. Si un muñeco siente que le falta afecto, se derrite y vuelve al piso.
 5. Se cambian los roles.
 
 ## Cierre
