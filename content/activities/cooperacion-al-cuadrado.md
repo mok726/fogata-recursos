@@ -18,8 +18,7 @@ source:
 original: false
 Origin: "Manos Unidas, Cooperación al cuadrado"
 image: "/imagenes/actividades/cooperacion-al-cuadrado.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 
 # ========== CLASIFICACIÓN ==========
 branch:
