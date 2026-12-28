@@ -12,8 +12,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/ser-o-tener.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Salud"
 age: "12-16 años"
