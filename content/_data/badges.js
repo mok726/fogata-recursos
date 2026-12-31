@@ -4467,6 +4467,21 @@ sections: {
   // Insignias oficiales: las YUNGA se reconocen por yunga_url; el resto
   // lleva `oficial` cargado a mano. Lo que no es oficial es solo una
   // colección de actividades.
+  // Hero por convención: si no hay hero_image cargado y existe
+  // imagenes/insignias/<id>-hero.(jpg|png|webp), se usa ese.
+  const fs = require("fs");
+  const path = require("path");
+  const raiz = path.join(__dirname, "..", "..");
+  for (const b of lista) {
+    if (!b.hero_image) {
+      const ext = ["jpg", "png", "webp"].find(e => {
+        const f = path.join(raiz, "imagenes", "insignias", `${b.id}-hero.${e}`);
+        return fs.existsSync(f) && fs.statSync(f).size > 0;
+      });
+      if (ext) b.hero_image = `/imagenes/insignias/${b.id}-hero.${ext}`;
+    }
+  }
+
   for (const b of lista) {
     if (!b.oficial && b.yunga_url) {
       b.oficial = { sigla: "YUNGA", org: "YUNGA (FAO)", programa: "Insignias de desafío YUNGA", url: b.yunga_url };
