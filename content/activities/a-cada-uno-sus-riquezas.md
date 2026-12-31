@@ -12,8 +12,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/a-cada-uno-sus-riquezas.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Salud"
 age: "5-8 años"

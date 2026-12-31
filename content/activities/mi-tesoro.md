@@ -12,8 +12,7 @@ source:
 original: false
 Origin: "Sens'Action - Les Scouts (Bélgica)"
 image: "/imagenes/actividades/mi-tesoro.jpg"
-version: "DRAFT"
-estado: oculta
+version: "1.00"
 branch:
   - "Salud"
 age: "8-12 años"
